@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-21-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights", "disproportionate-punishment"],
+  "description": "Prescribes burning a priest's daughter for prostitution.",
+  "passages": [
+    {
+      "reference": "Leviticus 21:9",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“‘The daughter of any priest, if she profanes herself by playing the prostitute, she profanes her father. She shall be burned with fire.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit de brûler la fille d'un prêtre pour prostitution.",
+      "passages": [
+        {
+          "reference": "Lévitique 21:9",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Si la fille d'un sacrificateur se déshonore en se prostituant, elle déshonore son père: elle sera brûlée au feu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 21:9"
+        }
+      ]
+    }
+  }
+}

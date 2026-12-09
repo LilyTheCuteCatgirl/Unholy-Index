@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-john-3-18-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "States that unbelievers are already condemned for not believing in God's Son.",
+  "passages": [
+    {
+      "reference": "John 3:18",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "He who believes in him is not judged. He who doesn’t believe has been judged already, because he has not believed in the name of the only born Son of God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/John.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déclare les non-croyants déjà condamnés pour ne pas croire au Fils de Dieu.",
+      "passages": [
+        {
+          "reference": "Jean 3:18",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Celui qui croit en lui n'est point jugé; mais celui qui ne croit pas est déjà jugé, parce qu'il n'a pas cru au nom du Fils unique de Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/John.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 3:18"
+        }
+      ]
+    }
+  }
+}

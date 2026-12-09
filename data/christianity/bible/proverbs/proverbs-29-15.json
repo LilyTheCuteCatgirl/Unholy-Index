@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-29-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["children-rights"],
+  "description": "Presents the rod and correction as means of imparting wisdom.",
+  "passages": [
+    {
+      "reference": "Proverbs 29:15",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The rod of correction gives wisdom, but a child left to himself causes shame to his mother.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Prov.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présente la verge et la correction comme des moyens de transmettre la sagesse.",
+      "passages": [
+        {
+          "reference": "Proverbes 29:15",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "La verge et la correction donnent la sagesse, Mais l'enfant livré à lui-même fait honte à sa mère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Prov.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Proverbs 29:15"
+        }
+      ]
+    }
+  }
+}

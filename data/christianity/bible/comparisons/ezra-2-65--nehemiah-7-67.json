@@ -1,0 +1,76 @@
+{
+  "id": "christianity-bible-ezra-2-65--nehemiah-7-67-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "The lists give different numbers of male and female singers.",
+  "explanation": "Ezra counts 200 singers; Nehemiah counts 245.",
+  "passages": [
+    {
+      "reference": "Ezra 2:65",
+      "book": "Ezra",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "in addition to their male servants and their female servants, of whom there were seven thousand three hundred thirty-seven; and they had two hundred singing men and singing women.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Ezra.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    },
+    {
+      "reference": "Nehemiah 7:67",
+      "book": "Nehemiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "in addition to their male servants and their female servants, of whom there were seven thousand three hundred thirty-seven. They had two hundred forty-five singing men and singing women.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Neh.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les listes donnent des nombres différents de chanteurs et de chanteuses.",
+      "explanation": "Esdras compte 200 chanteurs et chanteuses ; Néhémie en compte 245.",
+      "passages": [
+        {
+          "reference": "Esdras 2:65",
+          "book": "Esdras",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "sans compter leurs serviteurs et leurs servantes, au nombre de sept mille trois cent trente-sept. Parmi eux se trouvaient deux cents chantres et chanteuses.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Ezra.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezra 2:65"
+        },
+        {
+          "reference": "Néhémie 7:67",
+          "book": "Néhémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "sans compter leurs serviteurs et leurs servantes, au nombre de sept mille trois cent trente-sept. Parmi eux se trouvaient deux cent quarante-cinq chantres et chanteuses.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Neh.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Nehemiah 7:67"
+        }
+      ]
+    }
+  }
+}

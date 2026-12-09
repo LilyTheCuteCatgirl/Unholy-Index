@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-11-7-8-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["discrimination"],
+  "description": "Prohibits eating pork and touching pig carcasses as ritually unclean.",
+  "passages": [
+    {
+      "reference": "Leviticus 11:7-8",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 The pig, because it has a split hoof, and is cloven-footed, but doesn’t chew the cud, is unclean to you.\n8 You shall not eat their meat. You shall not touch their carcasses. They are unclean to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Interdit de manger du porc et de toucher sa carcasse, considérés rituellement impurs.",
+      "passages": [
+        {
+          "reference": "Lévitique 11:7-8",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 Vous ne mangerez pas le porc, qui a la corne fendue et le pied fourchu, mais qui ne rumine pas: vous le regarderez comme impur.\n8 Vous ne mangerez pas de leur chair, et vous ne toucherez pas leurs corps morts: vous les regarderez comme impurs.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 11:7-8"
+        }
+      ]
+    }
+  }
+}

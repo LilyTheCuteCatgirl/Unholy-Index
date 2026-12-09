@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-exodus-3-2-4-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports a bush burning without being consumed and God speaking from it.",
+  "explanation": "Moses sees a bush on fire that is not consumed. God calls to him from the bush.",
+  "passages": [
+    {
+      "reference": "Exodus 3:2-4",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 The LORD’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed.\n3 Moses said, “I will go now, and see this great sight, why the bush is not burned.”\n4 When the LORD saw that he came over to see, God called to him out of the middle of the bush, and said, “Moses! Moses!” He said, “Here I am.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un buisson brûle sans se consumer et que Dieu parle depuis celui-ci.",
+      "explanation": "Moïse voit un buisson en feu qui ne se consume pas. Dieu l'appelle du milieu du buisson.",
+      "passages": [
+        {
+          "reference": "Exode 3:2-4",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 L'ange de l'Eternel lui apparut dans une flamme de feu, au milieu d'un buisson. Moïse regarda; et voici, le buisson était tout en feu, et le buisson ne se consumait point.\n3 Moïse dit: Je veux me détourner pour voir quelle est cette grande vision, et pourquoi le buisson ne se consume point.\n4 L'Eternel vit qu'il se détournait pour voir; et Dieu l'appela du milieu du buisson, et dit: Moïse! Moïse! Et il répondit: Me voici!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 3:2-4"
+        }
+      ]
+    }
+  }
+}

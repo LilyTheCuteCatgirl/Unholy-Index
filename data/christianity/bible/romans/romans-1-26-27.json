@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-1-26-27-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["lgbt-discrimination"],
+  "description": "Condemns same-sex sexual relations as contrary to nature.",
+  "passages": [
+    {
+      "reference": "Romans 1:26-27",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "26 For this reason, God gave them up to vile passions. For their women changed the natural function into that which is against nature.\n27 Likewise also the men, leaving the natural function of the woman, burned in their lust toward one another, men doing what is inappropriate with men, and receiving in themselves the due penalty of their error.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Rom.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Condamne les rapports homosexuels comme contraires à la nature.",
+      "passages": [
+        {
+          "reference": "Romains 1:26-27",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "26 C'est pourquoi Dieu les a livrés à des passions infâmes: car leurs femmes ont changé l'usage naturel en celui qui est contre nature;\n27 et de même les hommes, abandonnant l'usage naturel de la femme, se sont enflammés dans leurs désirs les uns pour les autres, commettant homme avec homme des choses infâmes, et recevant en eux-mêmes le salaire que méritait leur égarement.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Rom.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Romans 1:26-27"
+        }
+      ]
+    }
+  }
+}

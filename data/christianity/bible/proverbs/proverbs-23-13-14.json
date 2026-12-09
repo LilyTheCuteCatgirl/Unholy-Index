@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-23-13-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["children-rights"],
+  "description": "Recommends striking a child with a rod as a means of saving the child from death.",
+  "passages": [
+    {
+      "reference": "Proverbs 23:13-14",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 Don’t withhold correction from a child. If you punish him with the rod, he will not die.\n14 Punish him with the rod, and save his soul from Sheol.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Prov.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Recommande de frapper l'enfant avec une verge pour le sauver de la mort.",
+      "passages": [
+        {
+          "reference": "Proverbes 23:13-14",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 N'épargne pas la correction à l'enfant; Si tu le frappes de la verge, il ne mourra point.\n14 En le frappant de la verge, Tu délivres son âme du séjour des morts.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Prov.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Proverbs 23:13-14"
+        }
+      ]
+    }
+  }
+}

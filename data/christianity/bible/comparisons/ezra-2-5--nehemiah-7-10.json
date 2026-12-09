@@ -1,0 +1,76 @@
+{
+  "id": "christianity-bible-ezra-2-5--nehemiah-7-10-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "The lists give different numbers of descendants of Arah.",
+  "explanation": "Ezra counts 775; Nehemiah counts 652.",
+  "passages": [
+    {
+      "reference": "Ezra 2:5",
+      "book": "Ezra",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The children of Arah, seven hundred seventy-five.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Ezra.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    },
+    {
+      "reference": "Nehemiah 7:10",
+      "book": "Nehemiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The children of Arah: six hundred fifty-two.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Neh.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les listes donnent des nombres différents de descendants d'Arach.",
+      "explanation": "Esdras en compte 775 ; Néhémie en compte 652.",
+      "passages": [
+        {
+          "reference": "Esdras 2:5",
+          "book": "Esdras",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les fils d'Arach, sept cent soixante-quinze;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Ezra.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezra 2:5"
+        },
+        {
+          "reference": "Néhémie 7:10",
+          "book": "Néhémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les fils d'Arach, six cent cinquante-deux;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Neh.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Nehemiah 7:10"
+        }
+      ]
+    }
+  }
+}

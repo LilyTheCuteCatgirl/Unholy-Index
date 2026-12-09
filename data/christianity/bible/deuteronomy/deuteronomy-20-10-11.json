@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-20-10-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery", "warfare"],
+  "description": "Requires conquered cities that surrender to perform forced labor.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 20:10-11",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 When you draw near to a city to fight against it, then proclaim peace to it.\n11 It shall be, if it gives you answer of peace and opens to you, then it shall be that all the people who are found therein shall become forced laborers to you, and shall serve you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Deut.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Impose le travail forcé aux villes conquises qui se rendent.",
+      "passages": [
+        {
+          "reference": "Deutéronome 20:10-11",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Quand tu t'approcheras d'une ville pour l'attaquer, tu lui offriras la paix.\n11 Si elle accepte la paix et t'ouvre ses portes, tout le peuple qui s'y trouvera te sera tributaire et asservi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Deut.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 20:10-11"
+        }
+      ]
+    }
+  }
+}

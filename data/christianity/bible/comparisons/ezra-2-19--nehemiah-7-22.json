@@ -1,0 +1,76 @@
+{
+  "id": "christianity-bible-ezra-2-19--nehemiah-7-22-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "The lists give different numbers of descendants of Hashum.",
+  "explanation": "Ezra counts 223; Nehemiah counts 328.",
+  "passages": [
+    {
+      "reference": "Ezra 2:19",
+      "book": "Ezra",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The children of Hashum, two hundred twenty-three.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Ezra.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    },
+    {
+      "reference": "Nehemiah 7:22",
+      "book": "Nehemiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The children of Hashum: three hundred twenty-eight.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Neh.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les listes donnent des nombres différents de descendants de Haschum.",
+      "explanation": "Esdras en compte 223 ; Néhémie en compte 328.",
+      "passages": [
+        {
+          "reference": "Esdras 2:19",
+          "book": "Esdras",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les fils de Haschum, deux cent vingt-trois;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Ezra.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezra 2:19"
+        },
+        {
+          "reference": "Néhémie 7:22",
+          "book": "Néhémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les fils de Haschum, trois cent vingt-huit;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Neh.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Nehemiah 7:22"
+        }
+      ]
+    }
+  }
+}

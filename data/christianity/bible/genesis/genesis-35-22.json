@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-genesis-35-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["sexual-ethics"],
+  "description": "Reuben sleeps with his father's concubine Bilhah.",
+  "passages": [
+    {
+      "reference": "Genesis 35:22",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "While Israel lived in that land, Reuben went and lay with Bilhah, his father’s concubine, and Israel heard of it. Now the sons of Jacob were twelve.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ruben couche avec Bilha, concubine de son père.",
+      "passages": [
+        {
+          "reference": "Genèse 35:22",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Pendant qu'Israël habitait cette contrée, Ruben alla coucher avec Bilha, concubine de son père. Et Israël l'apprit. Les fils de Jacob étaient au nombre de douze.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 35:22"
+        }
+      ]
+    }
+  }
+}

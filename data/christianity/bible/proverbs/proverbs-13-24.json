@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-13-24-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["children-rights"],
+  "description": "Endorses the rod as a means of disciplining children.",
+  "passages": [
+    {
+      "reference": "Proverbs 13:24",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "One who spares the rod hates his son, but one who loves him is careful to discipline him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Prov.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Approuve l'usage de la verge pour discipliner les enfants.",
+      "passages": [
+        {
+          "reference": "Proverbes 13:24",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Celui qui ménage sa verge hait son fils, Mais celui qui l'aime cherche à le corriger.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Prov.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Proverbs 13:24"
+        }
+      ]
+    }
+  }
+}

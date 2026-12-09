@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-20-18-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes exclusion from the community for sex during menstruation.",
+  "passages": [
+    {
+      "reference": "Leviticus 20:18",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“‘If a man lies with a woman having her monthly period, and uncovers her nakedness, he has made her fountain naked, and she has uncovered the fountain of her blood. Both of them shall be cut off from among their people.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit l'exclusion de la communauté pour des rapports sexuels pendant les menstruations.",
+      "passages": [
+        {
+          "reference": "Lévitique 20:18",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Si un homme couche avec une femme qui a son indisposition, et découvre sa nudité, s'il découvre son flux, et qu'elle découvre le flux de son sang, ils seront tous deux retranchés du milieu de leur peuple.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 20:18"
+        }
+      ]
+    }
+  }
+}

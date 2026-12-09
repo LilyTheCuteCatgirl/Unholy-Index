@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-20-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty", "children-rights"],
+  "description": "God describes visiting parents' iniquity upon later generations of those who hate him.",
+  "passages": [
+    {
+      "reference": "Exodus 20:5",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "you shall not bow yourself down to them, nor serve them, for I, the LORD your God, am a jealous God, visiting the iniquity of the fathers on the children, on the third and on the fourth generation of those who hate me,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu annonce que la faute des parents atteindra les générations suivantes de ceux qui le haïssent.",
+      "passages": [
+        {
+          "reference": "Exode 20:5",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Tu ne te prosterneras point devant elles, et tu ne les serviras point; car moi, l'Eternel, ton Dieu, je suis un Dieu jaloux, qui punis l'iniquité des pères sur les enfants jusqu'à la troisième et la quatrième génération de ceux qui me haïssent,",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 20:5"
+        }
+      ]
+    }
+  }
+}

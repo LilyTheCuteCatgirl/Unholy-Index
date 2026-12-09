@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-matthew-27-51-53-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports tombs opening and deceased saints appearing to many after Jesus' resurrection.",
+  "explanation": "The narrative describes graves opening, bodies of deceased saints being raised, and the risen saints entering Jerusalem.",
+  "passages": [
+    {
+      "reference": "Matthew 27:51-53",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "51 Behold, the veil of the temple was torn in two from the top to the bottom. The earth quaked and the rocks were split.\n52 The tombs were opened, and many bodies of the saints who had fallen asleep were raised;\n53 and coming out of the tombs after his resurrection, they entered into the holy city and appeared to many.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte l'ouverture de tombeaux et l'apparition de saints décédés après la résurrection de Jésus.",
+      "explanation": "Le récit décrit l'ouverture de tombeaux, la résurrection des corps de saints décédés et leur entrée dans Jérusalem.",
+      "passages": [
+        {
+          "reference": "Matthieu 27:51-53",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "51 Et voici, le voile du temple se déchira en deux, depuis le haut jusqu'en bas, la terre trembla, les rochers se fendirent,\n52 les sépulcres s'ouvrirent, et plusieurs corps des saints qui étaient morts ressuscitèrent.\n53 Etant sortis des sépulcres, après la résurrection de Jésus, ils entrèrent dans la ville sainte, et apparurent à un grand nombre de personnes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 27:51-53"
+        }
+      ]
+    }
+  }
+}

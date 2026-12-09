@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-genesis-9-28-29-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["scientific-tensions"],
+  "description": "Assigns Noah a lifespan of 950 years.",
+  "explanation": "Noah is said to live 350 years after the flood and 950 years in total, exceeding any verified human lifespan.",
+  "passages": [
+    {
+      "reference": "Genesis 9:28-29",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "28 Noah lived three hundred fifty years after the flood.\n29 All the days of Noah were nine hundred fifty years, and then he died.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue à Noé une durée de vie de 950 ans.",
+      "explanation": "Noé est censé vivre 350 ans après le déluge et 950 ans au total, dépassant toute durée de vie humaine vérifiée.",
+      "passages": [
+        {
+          "reference": "Genèse 9:28-29",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "28 Noé vécut, après le déluge, trois cent cinquante ans.\n29 Tous les jours de Noé furent de neuf cent cinquante ans; puis il mourut.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 9:28-29"
+        }
+      ]
+    }
+  }
+}

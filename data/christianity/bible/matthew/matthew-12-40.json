@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-matthew-12-40-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Jesus refers to Jonah spending three days and nights inside a great fish.",
+  "explanation": "Jesus compares Jonah's stay inside a great fish to his own burial. A human cannot breathe normally inside a fish's digestive tract.",
+  "passages": [
+    {
+      "reference": "Matthew 12:40",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "For as Jonah was three days and three nights in the belly of the huge fish, so will the Son of Man be three days and three nights in the heart of the earth.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus évoque Jonas passant trois jours et trois nuits dans un grand poisson.",
+      "explanation": "Jésus compare le séjour de Jonas dans un grand poisson à sa propre mise au tombeau. Un humain ne peut respirer normalement dans le tube digestif d'un poisson.",
+      "passages": [
+        {
+          "reference": "Matthieu 12:40",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Car, de même que Jonas fut trois jours et trois nuits dans le ventre d'un grand poisson, de même le Fils de l'homme sera trois jours et trois nuits dans le sein de la terre.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 12:40"
+        }
+      ]
+    }
+  }
+}

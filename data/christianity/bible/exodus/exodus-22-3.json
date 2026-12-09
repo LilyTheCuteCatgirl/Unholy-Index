@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-3-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Requires a thief unable to make restitution to be sold for his theft.",
+  "passages": [
+    {
+      "reference": "Exodus 22:3",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "If the sun has risen on him, he is guilty of bloodshed. He shall make restitution. If he has nothing, then he shall be sold for his theft.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de vendre le voleur incapable de restituer le bien volé.",
+      "passages": [
+        {
+          "reference": "Exode 22:3",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "mais si le soleil est levé, on sera coupable de meurtre envers lui. Il fera restitution; s'il n'a rien, il sera vendu pour son vol;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 22:3"
+        }
+      ]
+    }
+  }
+}

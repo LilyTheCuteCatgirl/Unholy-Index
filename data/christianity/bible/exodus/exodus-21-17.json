@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-21-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["children-rights", "disproportionate-punishment"],
+  "description": "Prescribes death for cursing one's father or mother.",
+  "passages": [
+    {
+      "reference": "Exodus 21:17",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“Anyone who curses his father or his mother shall surely be put to death.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la mort pour avoir maudit son père ou sa mère.",
+      "passages": [
+        {
+          "reference": "Exode 21:17",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Celui qui maudira son père ou sa mère sera puni de mort.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 21:17"
+        }
+      ]
+    }
+  }
+}

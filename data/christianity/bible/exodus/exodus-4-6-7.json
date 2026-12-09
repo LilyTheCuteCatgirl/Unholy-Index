@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-exodus-4-6-7-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Moses's hand becoming diseased and then being instantly restored.",
+  "explanation": "Moses puts his hand inside his garment twice. It first emerges white with disease and then returns to its normal condition.",
+  "passages": [
+    {
+      "reference": "Exodus 4:6-7",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 The LORD said furthermore to him, “Now put your hand inside your cloak.” He put his hand inside his cloak, and when he took it out, behold, his hand was leprous, as white as snow.\n7 He said, “Put your hand inside your cloak again.” He put his hand inside his cloak again, and when he took it out of his cloak, behold, it had turned again as his other flesh.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que la main de Moïse devient malade puis retrouve instantanément son état normal.",
+      "explanation": "Moïse place deux fois sa main dans son vêtement. Elle ressort d'abord blanche de maladie, puis retrouve son état normal.",
+      "passages": [
+        {
+          "reference": "Exode 4:6-7",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 L'Eternel lui dit encore: Mets ta main dans ton sein. Il mit sa main dans son sein; puis il la retira, et voici, sa main était couverte de lèpre, blanche comme la neige.\n7 L'Eternel dit: Remets ta main dans ton sein. Il remit sa main dans son sein; puis il la retira de son sein, et voici, elle était redevenue comme sa chair.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 4:6-7"
+        }
+      ]
+    }
+  }
+}

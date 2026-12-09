@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-john-14-6-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "Presents Jesus as the exclusive way to the Father.",
+  "passages": [
+    {
+      "reference": "John 14:6",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/John.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présente Jésus comme l'unique chemin vers le Père.",
+      "passages": [
+        {
+          "reference": "Jean 14:6",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/John.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 14:6"
+        }
+      ]
+    }
+  }
+}

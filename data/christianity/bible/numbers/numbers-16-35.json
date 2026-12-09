@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-16-35-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment", "divine-cruelty"],
+  "description": "Fire from God consumes 250 men offering incense during Korah's rebellion.",
+  "passages": [
+    {
+      "reference": "Numbers 16:35",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Fire came out from the LORD, and devoured the two hundred fifty men who offered the incense.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Num.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un feu divin consume 250 hommes offrant de l'encens lors de la révolte de Coré.",
+      "passages": [
+        {
+          "reference": "Nombres 16:35",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Un feu sortit d'auprès de l'Eternel, et consuma les deux cent cinquante hommes qui offraient le parfum.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Num.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 16:35"
+        }
+      ]
+    }
+  }
+}

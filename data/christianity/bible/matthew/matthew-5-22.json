@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-5-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty", "disproportionate-punishment"],
+  "description": "Warns of hellfire in connection with insulting another person.",
+  "passages": [
+    {
+      "reference": "Matthew 5:22",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "But I tell you that everyone who is angry with his brother without a cause will be in danger of the judgment. Whoever says to his brother, ‘Raca!’ will be in danger of the council. Whoever says, ‘You fool!’ will be in danger of the fire of Gehenna.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace du feu de l'enfer pour avoir insulté autrui.",
+      "passages": [
+        {
+          "reference": "Matthieu 5:22",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Mais moi, je vous dis que quiconque se met en colère contre son frère mérite d'être puni par les juges; que celui qui dira à son frère: Raca! mérite d'être puni par le sanhédrin; et que celui qui lui dira: Insensé! mérite d'être puni par le feu de la géhenne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 5:22"
+        }
+      ]
+    }
+  }
+}

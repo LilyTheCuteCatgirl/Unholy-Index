@@ -1,0 +1,76 @@
+{
+  "id": "christianity-bible-ezra-2-6--nehemiah-7-11-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "Parallel lists give different numbers of descendants of Pahath-Moab.",
+  "explanation": "Ezra counts 2,812 people; Nehemiah counts 2,818.",
+  "passages": [
+    {
+      "reference": "Ezra 2:6",
+      "book": "Ezra",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The children of Pahathmoab, of the children of Jeshua and Joab, two thousand eight hundred twelve.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Ezra.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    },
+    {
+      "reference": "Nehemiah 7:11",
+      "book": "Nehemiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The children of Pahathmoab, of the children of Jeshua and Joab: two thousand eight hundred eighteen.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Neh.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les listes parallèles donnent des nombres différents de descendants de Pachath-Moab.",
+      "explanation": "Esdras compte 2 812 personnes ; Néhémie en compte 2 818.",
+      "passages": [
+        {
+          "reference": "Esdras 2:6",
+          "book": "Esdras",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les fils de Pachath-Moab, des fils de Josué et de Joab, deux mille huit cent douze;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Ezra.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezra 2:6"
+        },
+        {
+          "reference": "Néhémie 7:11",
+          "book": "Néhémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les fils de Pachath-Moab, des fils de Josué et de Joab, deux mille huit cent dix-huit;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Neh.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Nehemiah 7:11"
+        }
+      ]
+    }
+  }
+}

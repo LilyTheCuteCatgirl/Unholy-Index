@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-exodus-14-21-22-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports the sea dividing so Israelites cross on dry ground between walls of water.",
+  "explanation": "Moses stretches out his hand; a wind drives the sea back, leaving dry ground with water on both sides.",
+  "passages": [
+    {
+      "reference": "Exodus 14:21-22",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 Moses stretched out his hand over the sea, and the LORD caused the sea to go back by a strong east wind all night, and made the sea dry land, and the waters were divided.\n22 The children of Israel went into the middle of the sea on the dry ground, and the waters were a wall to them on their right hand and on their left.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que la mer se divise et que les Israélites traversent à sec entre des murs d'eau.",
+      "explanation": "Moïse étend la main ; un vent repousse la mer, laissant un sol sec entre des eaux de part et d'autre.",
+      "passages": [
+        {
+          "reference": "Exode 14:21-22",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 Moïse étendit sa main sur la mer. Et l'Eternel refoula la mer par un vent d'orient, qui souffla avec impétuosité toute la nuit; il mit la mer à sec, et les eaux se fendirent.\n22 Les enfants d'Israël entrèrent au milieu de la mer à sec, et les eaux formaient comme une muraille à leur droite et à leur gauche.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 14:21-22"
+        }
+      ]
+    }
+  }
+}

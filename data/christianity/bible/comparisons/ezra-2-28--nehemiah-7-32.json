@@ -1,0 +1,76 @@
+{
+  "id": "christianity-bible-ezra-2-28--nehemiah-7-32-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "The lists give different population totals for Bethel and Ai.",
+  "explanation": "Ezra counts 223 people; Nehemiah counts 123.",
+  "passages": [
+    {
+      "reference": "Ezra 2:28",
+      "book": "Ezra",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The men of Bethel and Ai, two hundred twenty-three.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Ezra.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    },
+    {
+      "reference": "Nehemiah 7:32",
+      "book": "Nehemiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The men of Bethel and Ai: one hundred twenty-three.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Neh.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les listes donnent des effectifs différents pour Béthel et Aï.",
+      "explanation": "Esdras compte 223 personnes ; Néhémie en compte 123.",
+      "passages": [
+        {
+          "reference": "Esdras 2:28",
+          "book": "Esdras",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les gens de Béthel et d'Aï, deux cent vingt-trois;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Ezra.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezra 2:28"
+        },
+        {
+          "reference": "Néhémie 7:32",
+          "book": "Néhémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les gens de Béthel et d'Aï, cent vingt-trois;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Neh.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Nehemiah 7:32"
+        }
+      ]
+    }
+  }
+}

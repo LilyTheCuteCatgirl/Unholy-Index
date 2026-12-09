@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-22-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["children-rights"],
+  "description": "Recommends the rod to drive foolishness from a child.",
+  "passages": [
+    {
+      "reference": "Proverbs 22:15",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Folly is bound up in the heart of a child; the rod of discipline drives it far from him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Prov.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Recommande la verge pour chasser la folie d'un enfant.",
+      "passages": [
+        {
+          "reference": "Proverbes 22:15",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "La folie est attachée au coeur de l'enfant; La verge de la correction l'éloignera de lui.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Prov.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Proverbs 22:15"
+        }
+      ]
+    }
+  }
+}

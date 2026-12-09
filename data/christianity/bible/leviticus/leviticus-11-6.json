@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-leviticus-11-6-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["scientific-tensions"],
+  "description": "Classifies the hare as chewing the cud while lacking divided hooves.",
+  "explanation": "Hares reingest nutrient-rich fecal pellets through cecotrophy. They do not regurgitate cud as ruminants do.",
+  "passages": [
+    {
+      "reference": "Leviticus 11:6",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The hare, because it chews the cud but doesn’t have a parted hoof, is unclean to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Classe le lièvre parmi les animaux qui ruminent mais n'ont pas le sabot fendu.",
+      "explanation": "Les lièvres réingèrent des déjections riches en nutriments par cæcotrophie. Ils ne régurgitent pas leur nourriture comme les ruminants.",
+      "passages": [
+        {
+          "reference": "Lévitique 11:6",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Vous ne mangerez pas le lièvre, qui rumine, mais qui n'a pas le sabot fendu: vous le regarderez comme impur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 11:6"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-john-11-43-44-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Jesus raising Lazarus from death and calling him out of his tomb.",
+  "explanation": "Lazarus emerges from his tomb still wrapped in burial cloths after Jesus calls him.",
+  "passages": [
+    {
+      "reference": "John 11:43-44",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "43 When he had said this, he cried with a loud voice, “Lazarus, come out!”\n44 He who was dead came out, bound hand and foot with wrappings, and his face was wrapped around with a cloth. Jesus said to them, “Free him, and let him go.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/John.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus ressuscite Lazare et l'appelle hors de son tombeau.",
+      "explanation": "Lazare sort de son tombeau encore enveloppé de ses linges funéraires après que Jésus l'a appelé.",
+      "passages": [
+        {
+          "reference": "Jean 11:43-44",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "43 Ayant dit cela, il cria d'une voix forte: Lazare, sors!\n44 Et le mort sortit, les pieds et les mains liés de bandes, et le visage enveloppé d'un linge. Jésus leur dit: Déliez-le, et laissez-le aller.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/John.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 11:43-44"
+        }
+      ]
+    }
+  }
+}

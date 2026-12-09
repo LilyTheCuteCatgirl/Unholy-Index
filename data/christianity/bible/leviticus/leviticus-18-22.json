@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-18-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["lgbt-discrimination"],
+  "description": "Prohibits sexual intercourse between men.",
+  "passages": [
+    {
+      "reference": "Leviticus 18:22",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“‘You shall not lie with a man as with a woman. That is detestable.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Interdit les rapports sexuels entre hommes.",
+      "passages": [
+        {
+          "reference": "Lévitique 18:22",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Tu ne coucheras point avec un homme comme on couche avec une femme. C'est une abomination.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 18:22"
+        }
+      ]
+    }
+  }
+}

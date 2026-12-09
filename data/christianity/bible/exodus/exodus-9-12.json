@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-9-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God hardens Pharaoh's heart during the plagues.",
+  "passages": [
+    {
+      "reference": "Exodus 9:12",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The LORD hardened the heart of Pharaoh, and he didn’t listen to them, as the LORD had spoken to Moses.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu endurcit le cœur de Pharaon pendant les plaies.",
+      "passages": [
+        {
+          "reference": "Exode 9:12",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "L'Eternel endurcit le coeur de Pharaon, et Pharaon n'écouta point Moïse et Aaron, selon ce que l'Eternel avait dit à Moïse.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 9:12"
+        }
+      ]
+    }
+  }
+}

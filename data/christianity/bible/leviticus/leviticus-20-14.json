@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-20-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes burning a man and the women involved if he marries both a woman and her mother.",
+  "passages": [
+    {
+      "reference": "Leviticus 20:14",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“‘If a man takes a wife and her mother, it is wickedness. They shall be burned with fire, both he and they, that there may be no wickedness among you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit de brûler un homme et les femmes concernées s'il épouse une femme et sa mère.",
+      "passages": [
+        {
+          "reference": "Lévitique 20:14",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Si un homme prend pour femmes la fille et la mère, c'est un crime: on les brûlera au feu, lui et elles, afin que ce crime n'existe pas au milieu de vous.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 20:14"
+        }
+      ]
+    }
+  }
+}

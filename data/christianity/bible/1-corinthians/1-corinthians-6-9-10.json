@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-6-9-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["lgbt-discrimination"],
+  "description": "Excludes people described by terms often translated as male same-sex conduct from God's kingdom; meanings debated.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 6:9-10",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 Or don’t you know that the unrighteous will not inherit God’s Kingdom? Don’t be deceived. Neither the sexually immoral, nor idolaters, nor adulterers, nor male prostitutes, nor homosexuals,\n10 nor thieves, nor covetous, nor drunkards, nor slanderers, nor extortionists, will inherit God’s Kingdom.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/1Cor.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exclut du royaume de Dieu des personnes désignées par des termes souvent associés aux rapports homosexuels masculins ; sens débattu.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 6:9-10",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Ne savez-vous pas que les injustes n'hériteront point le royaume de Dieu? Ne vous y trompez pas: ni les impudiques, ni les idolâtres, ni les adultères, ni les efféminés, ni les infâmes,\n10 ni les voleurs, ni les cupides, ni les ivrognes, ni les ravisseurs, n'hériteront le royaume de Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/1Cor.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Corinthians 6:9-10"
+        }
+      ]
+    }
+  }
+}

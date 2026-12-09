@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-genesis-19-24-25-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["mass-killing", "divine-cruelty"],
+  "description": "God destroys Sodom and Gomorrah and their inhabitants.",
+  "passages": [
+    {
+      "reference": "Genesis 19:24-25",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24 Then the LORD rained on Sodom and on Gomorrah sulfur and fire from the LORD out of the sky.\n25 He overthrew those cities, all the plain, all the inhabitants of the cities, and that which grew on the ground.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu détruit Sodome, Gomorrhe et leurs habitants.",
+      "passages": [
+        {
+          "reference": "Genèse 19:24-25",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24 Alors l'Eternel fit pleuvoir du ciel sur Sodome et sur Gomorrhe du soufre et du feu, de par l'Eternel.\n25 Il détruisit ces villes, toute la plaine et tous les habitants des villes, et les plantes de la terre.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 19:24-25"
+        }
+      ]
+    }
+  }
+}

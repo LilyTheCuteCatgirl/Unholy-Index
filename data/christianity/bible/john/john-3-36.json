@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-john-3-36-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "Says those who reject or disobey the Son will not see life and remain under God's wrath.",
+  "passages": [
+    {
+      "reference": "John 3:36",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "One who believes in the Son has eternal life, but one who disobeys the Son won’t see life, but the wrath of God remains on him.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/John.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déclare que ceux rejetant le Fils ne verront pas la vie et resteront sous la colère divine.",
+      "passages": [
+        {
+          "reference": "Jean 3:36",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Celui qui croit au Fils a la vie éternelle; celui qui ne croit pas au Fils ne verra point la vie, mais la colère de Dieu demeure sur lui.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/John.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 3:36"
+        }
+      ]
+    }
+  }
+}

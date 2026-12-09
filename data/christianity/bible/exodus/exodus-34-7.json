@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-34-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty", "children-rights"],
+  "description": "Describes punishment extending to children and grandchildren for parental iniquity.",
+  "passages": [
+    {
+      "reference": "Exodus 34:7",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "keeping loving kindness for thousands, forgiving iniquity and disobedience and sin; and who will by no means clear the guilty, visiting the iniquity of the fathers on the children, and on the children’s children, on the third and on the fourth generation.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit une punition des enfants et petits-enfants pour les fautes de leurs parents.",
+      "passages": [
+        {
+          "reference": "Exode 34:7",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "qui conserve son amour jusqu'à mille générations, qui pardonne l'iniquité, la rébellion et le péché, mais qui ne tient point le coupable pour innocent, et qui punit l'iniquité des pères sur les enfants et sur les enfants des enfants jusqu'à la troisième et à la quatrième génération!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 34:7"
+        }
+      ]
+    }
+  }
+}

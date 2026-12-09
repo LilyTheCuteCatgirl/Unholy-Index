@@ -1,0 +1,76 @@
+{
+  "id": "christianity-bible-ezra-2-12--nehemiah-7-17-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "The lists give different numbers of descendants of Azgad.",
+  "explanation": "Ezra counts 1,222; Nehemiah counts 2,322.",
+  "passages": [
+    {
+      "reference": "Ezra 2:12",
+      "book": "Ezra",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The children of Azgad, one thousand two hundred twenty-two.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Ezra.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    },
+    {
+      "reference": "Nehemiah 7:17",
+      "book": "Nehemiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The children of Azgad: two thousand three hundred twenty-two.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Neh.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les listes donnent des nombres différents de descendants d'Azgad.",
+      "explanation": "Esdras en compte 1 222 ; Néhémie en compte 2 322.",
+      "passages": [
+        {
+          "reference": "Esdras 2:12",
+          "book": "Esdras",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les fils d'Azgad, mille deux cent vingt-deux;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Ezra.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezra 2:12"
+        },
+        {
+          "reference": "Néhémie 7:17",
+          "book": "Néhémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les fils d'Azgad, deux mille trois cent vingt-deux;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Neh.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Nehemiah 7:17"
+        }
+      ]
+    }
+  }
+}

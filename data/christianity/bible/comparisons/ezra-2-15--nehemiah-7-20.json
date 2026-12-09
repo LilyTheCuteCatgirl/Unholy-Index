@@ -1,0 +1,76 @@
+{
+  "id": "christianity-bible-ezra-2-15--nehemiah-7-20-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "The lists give different numbers of descendants of Adin.",
+  "explanation": "Ezra counts 454; Nehemiah counts 655.",
+  "passages": [
+    {
+      "reference": "Ezra 2:15",
+      "book": "Ezra",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The children of Adin, four hundred fifty-four.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Ezra.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    },
+    {
+      "reference": "Nehemiah 7:20",
+      "book": "Nehemiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The children of Adin: six hundred fifty-five.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Neh.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les listes donnent des nombres différents de descendants d'Adin.",
+      "explanation": "Esdras en compte 454 ; Néhémie en compte 655.",
+      "passages": [
+        {
+          "reference": "Esdras 2:15",
+          "book": "Esdras",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les fils d'Adin, quatre cent cinquante-quatre;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Ezra.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezra 2:15"
+        },
+        {
+          "reference": "Néhémie 7:20",
+          "book": "Néhémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "les fils d'Adin, six cent cinquante-cinq;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Neh.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Nehemiah 7:20"
+        }
+      ]
+    }
+  }
+}

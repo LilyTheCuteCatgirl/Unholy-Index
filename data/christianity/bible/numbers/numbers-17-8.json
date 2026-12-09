@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-numbers-17-8-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Aaron's detached staff growing buds, blossoms and ripe almonds overnight.",
+  "explanation": "The staff placed before the testimony produces buds, flowers and almonds by the next day, bypassing ordinary plant growth times.",
+  "passages": [
+    {
+      "reference": "Numbers 17:8",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "On the next day, Moses went into the Tent of the Testimony; and behold, Aaron’s rod for the house of Levi had sprouted, budded, produced blossoms, and bore ripe almonds.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Num.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que le bâton détaché d'Aaron produit des bourgeons, des fleurs et des amandes en une nuit.",
+      "explanation": "Le bâton placé devant le témoignage produit des bourgeons, des fleurs et des amandes dès le lendemain, dépassant les délais normaux de croissance végétale.",
+      "passages": [
+        {
+          "reference": "Nombres 17:8",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Le lendemain, lorsque Moïse entra dans la tente du témoignage, voici, la verge d'Aaron, pour la maison de Lévi, avait fleuri, elle avait poussé des boutons, produit des fleurs, et mûri des amandes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Num.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 17:8"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-colossians-3-18-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Instructs wives to submit to husbands.",
+  "passages": [
+    {
+      "reference": "Colossians 3:18",
+      "book": "Colossians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Wives, be in subjection to your husbands, as is fitting in the Lord.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Col.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux épouses de se soumettre à leurs maris.",
+      "passages": [
+        {
+          "reference": "Colossiens 3:18",
+          "book": "Colossiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Femmes, soyez soumises à vos maris, comme il convient dans le Seigneur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Col.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Colossians 3:18"
+        }
+      ]
+    }
+  }
+}

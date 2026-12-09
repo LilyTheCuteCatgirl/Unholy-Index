@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-john-9-6-7-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports a man born blind gaining sight after washing off clay made with saliva.",
+  "explanation": "Jesus applies clay mixed with his saliva to the man's eyes and sends him to wash. The man returns able to see.",
+  "passages": [
+    {
+      "reference": "John 9:6-7",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 When he had said this, he spat on the ground, made mud with the saliva, anointed the blind man’s eyes with the mud,\n7 and said to him, “Go, wash in the pool of Siloam” (which means “Sent”). So he went away, washed, and came back seeing.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/John.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un aveugle de naissance recouvre la vue après avoir lavé de la boue faite avec de la salive.",
+      "explanation": "Jésus applique de la boue mêlée à sa salive sur les yeux de l'homme et lui demande de se laver. L'homme revient capable de voir.",
+      "passages": [
+        {
+          "reference": "Jean 9:6-7",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Après avoir dit cela, il cracha à terre, et fit de la boue avec sa salive. Puis il appliqua cette boue sur les yeux de l'aveugle,\n7 et lui dit: Va, et lave-toi au réservoir de Siloé nom qui signifie envoyé). Il y alla, se lava, et s'en retourna voyant clair.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/John.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 9:6-7"
+        }
+      ]
+    }
+  }
+}

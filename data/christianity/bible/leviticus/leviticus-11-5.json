@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-leviticus-11-5-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["scientific-tensions"],
+  "description": "Classifies the rock hyrax as chewing the cud.",
+  "explanation": "The text classifies the animal as cud-chewing. Rock hyraxes are not ruminants and do not regurgitate and rechew cud.",
+  "passages": [
+    {
+      "reference": "Leviticus 11:5",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The hyrax, because it chews the cud but doesn’t have a parted hoof, is unclean to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Classe le daman parmi les animaux qui ruminent.",
+      "explanation": "Le texte classe cet animal parmi ceux qui ruminent. Les damans ne sont pas des ruminants et ne régurgitent pas leur nourriture pour la remâcher.",
+      "passages": [
+        {
+          "reference": "Lévitique 11:5",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Vous ne mangerez pas le daman, qui rumine, mais qui n'a pas la corne fendue: vous le regarderez comme impur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 11:5"
+        }
+      ]
+    }
+  }
+}

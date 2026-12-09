@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-colossians-3-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Instructs slaves to obey earthly masters in everything.",
+  "passages": [
+    {
+      "reference": "Colossians 3:22",
+      "book": "Colossians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Servants, obey in all things those who are your masters according to the flesh, not just when they are looking, as men pleasers, but in singleness of heart, fearing God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Col.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux esclaves d'obéir en tout à leurs maîtres terrestres.",
+      "passages": [
+        {
+          "reference": "Colossiens 3:22",
+          "book": "Colossiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Serviteurs, obéissez en toutes choses à vos maîtres selon la chair, non pas seulement sous leurs yeux, comme pour plaire aux hommes, mais avec simplicité de coeur, dans la crainte du Seigneur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Col.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Colossians 3:22"
+        }
+      ]
+    }
+  }
+}
