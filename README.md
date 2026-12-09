@@ -5,9 +5,3 @@ a simple site that compiles all of the moraly questionable things said/ordered i
 website : https://lilythecutecatgirl.github.io/Unholy-Index/
 
 
-## current books:
-
-- bible 
-
-- quran 
-- hadith
