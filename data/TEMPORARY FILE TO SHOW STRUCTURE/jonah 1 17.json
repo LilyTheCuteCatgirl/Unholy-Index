@@ -1,0 +1,43 @@
+{
+  "id": "Jonah 1:17",
+  "type": "absurdity",
+  "description": "Jonah is described as surviving inside a huge fish for three days and three nights.",
+  "religion": "christianity",
+  "category": "supernatural-claim",
+  "passages": [
+    {
+      "reference": "Jonah 1:17",
+      "book": "Jonah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The LORD prepared a huge fish to swallow up Jonah, and Jonah was in the belly of the fish three days and three nights."
+    }
+  ],
+  "sources": [
+    {
+      "reference": "Jonah 1:17",
+      "version": "WEB",
+      "url": "https://ebible.org/engwebp/JON01.htm"
+    },
+    {
+      "reference": "Jonas 2:1",
+      "version": "LSG 1910",
+      "url": "https://ebible.org/fraLSG/JON02.htm"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jonas est présenté comme ayant survécu trois jours et trois nuits dans le ventre d’un grand poisson.",
+      "passages": [
+        {
+          "reference": "Jonas 2:1",
+          "book": "Jonas",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "L’Éternel fit venir un grand poisson pour engloutir Jonas, et Jonas fut dans le ventre du poisson trois jours et trois nuits.",
+          "originalReference": "Jonah 1:17"
+        }
+      ]
+    }
+  }
+}
