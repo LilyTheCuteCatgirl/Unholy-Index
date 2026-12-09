@@ -1,0 +1,48 @@
+{
+  "id": "judaism-torah-leviticus-20-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "judaism",
+  "categories": [
+    "disproportionate-punishment",
+    "animal-cruelty"
+  ],
+  "description": "Prescribes death for both a man who has intercourse with an animal and the animal itself.",
+  "passages": [
+    {
+      "reference": "Leviticus 20:15",
+      "book": "Leviticus",
+      "work": "Torah",
+      "version": "JPS (1917)",
+      "text": "And if a man lie with a beast, he shall surely be put to death; and ye shall slay the beast.",
+      "sources": [
+        {
+          "url": "https://mechon-mamre.org/p/pt/pt0320.htm",
+          "label": "JPS (1917)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la mort d’un homme ayant des rapports sexuels avec un animal, ainsi que celle de l’animal.",
+      "passages": [
+        {
+          "reference": "Lévitique 20:15",
+          "book": "Lévitique",
+          "work": "Torah",
+          "version": "Bible du Rabbinat (1899)",
+          "text": "Un homme qui s'accouplerait avec un animal doit être mis à mort, et l'animal, vous le tuerez;",
+          "sources": [
+            {
+              "url": "https://mechon-mamre.org/f/ft/ft0320.htm",
+              "label": "Bible du Rabbinat (1899)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 20:15"
+        }
+      ]
+    }
+  }
+}

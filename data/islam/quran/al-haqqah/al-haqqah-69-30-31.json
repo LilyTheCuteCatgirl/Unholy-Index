@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-haqqah-69-30-31-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": [
+    "divine-cruelty"
+  ],
+  "description": "Describes a condemned person being bound and exposed to hellfire.",
+  "passages": [
+    {
+      "reference": "Al-Haqqah (69:30-31)",
+      "book": "Al-Haqqah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "30 (It will be said): Take him and fetter him\n31 And then expose him to hell-fire",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/main/data/extra/english_pickthall.json",
+          "label": "Pickthall — Quran JSON"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit un condamné enchaîné puis exposé au feu de l’enfer.",
+      "passages": [
+        {
+          "reference": "Al-Haqqah (69:30-31)",
+          "book": "Al-Haqqah",
+          "work": "Coran",
+          "version": "Kazimirski (1869)",
+          "text": "30 Dieu dira alors aux gardiens de l’enfer : Saisissez-le et liez-le,\n31 Puis chauffez-le au feu de l’enfer.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/69",
+              "label": "Kazimirski — Wikisource"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Haqqah (69:30-31)"
+        }
+      ],
+      "explanation": "Les versets 33–34 évoquent l’absence de foi et le fait de ne pas encourager à nourrir les pauvres parmi les motifs du châtiment."
+    }
+  },
+  "explanation": "Verses 33–34 identify disbelief and failure to encourage feeding the poor among the reasons for punishment."
+}

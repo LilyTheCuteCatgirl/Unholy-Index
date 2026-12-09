@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-deuteronomy-20-16-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "mass-killing"
+  ],
+  "description": "Commands leaving nothing alive in the cities of specified peoples during the conquest.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 20:16-17",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 But of the cities of these peoples that the LORD your God gives you for an inheritance, you shall save alive nothing that breathes;\n17 but you shall utterly destroy them: the Hittite, the Amorite, the Canaanite, the Perizzite, the Hivite, and the Jebusite, as the LORD your God has commanded you;",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Deut.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de ne laisser aucun être vivant dans les villes de peuples désignés lors de la conquête.",
+      "passages": [
+        {
+          "reference": "Deutéronome 20:16-17",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Mais dans les villes de ces peuples dont l'Eternel, ton Dieu, te donne le pays pour héritage, tu ne laisseras la vie à rien de ce qui respire.\n17 Car tu dévoueras ces peuples par interdit, les Héthiens, les Amoréens, les Cananéens, les Phéréziens, les Héviens, et les Jébusiens, comme l'Eternel, ton Dieu, te l'a ordonné,",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Deut.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 20:16-17"
+        }
+      ]
+    }
+  }
+}

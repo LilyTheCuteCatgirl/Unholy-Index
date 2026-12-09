@@ -1,0 +1,47 @@
+{
+  "id": "buddhism-sutta-pitaka-majjhima-nikaya-86-5-2-absurdity",
+  "type": "absurdity",
+  "religion": "buddhism",
+  "categories": [
+    "supernatural-claim"
+  ],
+  "description": "Reports that the Buddha used psychic power to prevent a pursuer from catching him.",
+  "passages": [
+    {
+      "reference": "Majjhima Nikaya 86:5.2",
+      "book": "Majjhima Nikaya",
+      "work": "Sutta Pitaka",
+      "version": "Bhikkhu Sujato",
+      "text": "But the Buddha used his psychic power to will that Aṅgulimāla could not catch up with him no matter how hard he tried, even though the Buddha kept walking at a normal speed.",
+      "sources": [
+        {
+          "url": "https://github.com/suttacentral/bilara-data/blob/published/translation/en/sujato/sutta/mn/mn86_translation-en-sujato.json",
+          "label": "Bhikkhu Sujato"
+        }
+      ],
+      "license": "CC0 1.0"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que le Bouddha utilise un pouvoir surnaturel pour empêcher un poursuivant de le rattraper.",
+      "passages": [
+        {
+          "reference": "Majjhima Nikaya 86:5.2",
+          "book": "Majjhima Nikaya",
+          "work": "Sutta Pitaka",
+          "version": "Christelle Ah-Mouck",
+          "text": "Mais le Bouddha se servit de ses pouvoirs surnaturels pour éviter qu’ Aṅgulimāla ne le rattrappe quelque soit son effort, alors même que le Bouddha continuait à marcher à une vitesse normale.",
+          "sources": [
+            {
+              "url": "https://github.com/suttacentral/bilara-data/blob/published/translation/fr/christelle/sutta/mn/mn86_translation-fr-christelle.json",
+              "label": "Christelle Ah-Mouck"
+            }
+          ],
+          "license": "CC0 1.0",
+          "originalReference": "Majjhima Nikaya 86:5.2"
+        }
+      ]
+    }
+  }
+}

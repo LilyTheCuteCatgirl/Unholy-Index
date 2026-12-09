@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-exodus-21-32-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "slavery"
+  ],
+  "description": "Compensation for an enslaved person gored by an ox is paid to the master.",
+  "passages": [
+    {
+      "reference": "Exodus 21:32",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "If the bull gores a male servant or a female servant, thirty shekels of silver shall be given to their master, and the ox shall be stoned.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L'indemnité pour un esclave encorné par un bœuf est versée au maître.",
+      "passages": [
+        {
+          "reference": "Exode 21:32",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "mais si le boeuf frappe un esclave, homme ou femme, on donnera trente sicles d'argent au maître de l'esclave, et le boeuf sera lapidé.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 21:32"
+        }
+      ]
+    }
+  }
+}

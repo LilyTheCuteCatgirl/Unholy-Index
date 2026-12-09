@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-exodus-22-20-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance"
+  ],
+  "description": "Prescribes destruction for sacrifice to another god.",
+  "passages": [
+    {
+      "reference": "Exodus 22:20",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“He who sacrifices to any god, except to the LORD only, shall be utterly destroyed.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit l'extermination pour un sacrifice offert à un autre dieu.",
+      "passages": [
+        {
+          "reference": "Exode 22:20",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Celui qui offre des sacrifices à d'autres dieux qu'à l'Eternel seul sera voué à l'extermination.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 22:20"
+        }
+      ]
+    }
+  }
+}

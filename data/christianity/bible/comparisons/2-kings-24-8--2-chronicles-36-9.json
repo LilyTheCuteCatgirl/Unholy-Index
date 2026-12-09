@@ -1,0 +1,78 @@
+{
+  "id": "christianity-bible-2-kings-24-8--2-chronicles-36-9-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "numerical-discrepancies"
+  ],
+  "description": "The two accounts give different ages for Jehoiachin at his accession.",
+  "passages": [
+    {
+      "reference": "2 Kings 24:8",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Jehoiachin was eighteen years old when he began to reign, and he reigned in Jerusalem three months. His mother’s name was Nehushta the daughter of Elnathan of Jerusalem.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    },
+    {
+      "reference": "2 Chronicles 36:9",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Jehoiachin was eight years old when he began to reign, and he reigned three months and ten days in Jerusalem. He did that which was evil in the LORD’s sight.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les deux récits donnent des âges différents à Jojakin lors de son accession au trône.",
+      "passages": [
+        {
+          "reference": "2 Rois 24:8",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Jojakin avait dix-huit ans lorsqu'il devint roi, et il régna trois mois à Jérusalem. Sa mère s'appelait Nehuschtha, fille d'Elnathan, de Jérusalem.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 24:8"
+        },
+        {
+          "reference": "2 Chroniques 36:9",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Jojakin avait huit ans lorsqu'il devint roi, et il régna trois mois et dix jours à Jérusalem. Il fit ce qui est mal aux yeux de l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 36:9"
+        }
+      ],
+      "explanation": "Les éditions citées indiquent respectivement 18 et 8 ans. D’autres traditions textuelles ou éditions peuvent différer."
+    }
+  },
+  "explanation": "The quoted editions read 18 and 8 respectively. Other textual traditions or editions may differ."
+}

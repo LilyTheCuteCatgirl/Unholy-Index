@@ -1,0 +1,47 @@
+{
+  "id": "islam-quran-al-inshiqaq-84-22-24-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": [
+    "divine-cruelty"
+  ],
+  "description": "Announces painful punishment for those who disbelieve and deny the message.",
+  "passages": [
+    {
+      "reference": "Al-Inshiqaq (84:22-24)",
+      "book": "Al-Inshiqaq",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "22 Nay, but those who disbelieve will deny\n23 And Allah knoweth best what they are hiding\n24 So give them tidings of a painful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/main/data/extra/english_pickthall.json",
+          "label": "Pickthall — Quran JSON"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Annonce un châtiment douloureux pour ceux qui ne croient pas et rejettent le message.",
+      "passages": [
+        {
+          "reference": "Al-Inshiqaq (84:22-24)",
+          "book": "Al-Inshiqaq",
+          "work": "Coran",
+          "version": "Kazimirski (1869)",
+          "text": "22 Bien plus : Les infidèles le traitent d’imposture.\n23 Mais Dieu connaît leur haine secrète.\n24 Annonce le châtiment terrible,",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/84",
+              "label": "Kazimirski — Wikisource"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Inshiqaq (84:22-24)"
+        }
+      ]
+    }
+  }
+}

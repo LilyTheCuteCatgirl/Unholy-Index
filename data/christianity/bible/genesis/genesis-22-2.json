@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-genesis-22-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "divine-cruelty",
+    "children-rights"
+  ],
+  "description": "God tells Abraham to offer Isaac as a burnt offering in a test; the sacrifice is stopped later in the chapter.",
+  "passages": [
+    {
+      "reference": "Genesis 22:2",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "He said, “Now take your son, your only son, Isaac, whom you love, and go into the land of Moriah. Offer him there as a burnt offering on one of the mountains which I will tell you of.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu ordonne à Abraham d'offrir Isaac en holocauste pour le mettre à l'épreuve ; le sacrifice est interrompu plus loin.",
+      "passages": [
+        {
+          "reference": "Genèse 22:2",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Dieu dit: Prends ton fils, ton unique, celui que tu aimes, Isaac; va-t'en au pays de Morija, et là offre-le en holocauste sur l'une des montagnes que je te dirai.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 22:2"
+        }
+      ]
+    }
+  }
+}

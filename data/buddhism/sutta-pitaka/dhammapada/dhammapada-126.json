@@ -1,0 +1,47 @@
+{
+  "id": "buddhism-sutta-pitaka-dhammapada-126-absurdity",
+  "type": "absurdity",
+  "religion": "buddhism",
+  "categories": [
+    "supernatural-claim"
+  ],
+  "description": "Describes rebirth and postmortem destinations including hell and heaven.",
+  "passages": [
+    {
+      "reference": "Dhammapada 126",
+      "book": "Dhammapada",
+      "work": "Sutta Pitaka",
+      "version": "Bhikkhu Sujato",
+      "text": "Some are born in a womb;\nevildoers go to hell;\nthe virtuous go to heaven;\nthe undefiled are fully extinguished.",
+      "sources": [
+        {
+          "url": "https://github.com/suttacentral/bilara-data/blob/published/translation/en/sujato/sutta/kn/dhp/dhp116-128_translation-en-sujato.json",
+          "label": "Bhikkhu Sujato"
+        }
+      ],
+      "license": "CC0 1.0"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit la renaissance et des destinations après la mort, dont l’enfer et le ciel.",
+      "passages": [
+        {
+          "reference": "Dhammapada 126",
+          "book": "Dhammapada",
+          "work": "Sutta Pitaka",
+          "version": "Fernand Hû (1878)",
+          "text": "Les uns retournent dans le sein (d'une mère). Les autres vont dans l'enfer, s'ils ont fait le mal, dans le ciel, s'ils ont fait le bien. Ceux-là entrent dans le Nirvâna, qui ont détruit en eux la concupiscence.",
+          "sources": [
+            {
+              "url": "https://github.com/suttacentral/sc-data/blob/master/html_text/fr/pli/sutta/kn/dhp/dhp116-128.html",
+              "label": "Fernand Hû (1878)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Dhammapada 126"
+        }
+      ]
+    }
+  }
+}

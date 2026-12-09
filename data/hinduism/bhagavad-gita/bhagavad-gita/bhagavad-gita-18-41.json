@@ -1,0 +1,49 @@
+{
+  "id": "hinduism-bhagavad-gita-bhagavad-gita-18-41-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": [
+    "caste-discrimination"
+  ],
+  "description": "Describes duties assigned to the four social classes according to qualities attributed to their nature.",
+  "passages": [
+    {
+      "reference": "Bhagavad Gita 18:41",
+      "book": "Bhagavad Gita",
+      "work": "Bhagavad Gita",
+      "version": "Annie Besant (4th edition)",
+      "text": "Of Brâhmanas, Kshattriyas, Vaishyas and Shûdras, O Parantapa, the duties have been distributed, according to the qualities born of their own natures.",
+      "sources": [
+        {
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_18",
+          "label": "Annie Besant (4th edition)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit la répartition des fonctions entre les quatre classes sociales selon les qualités attribuées à leur nature.",
+      "passages": [
+        {
+          "reference": "Bhagavad-Gîtâ 18:41",
+          "book": "Bhagavad-Gîtâ",
+          "work": "Bhagavad-Gîtâ",
+          "version": "Émile-Louis Burnouf (1861)",
+          "text": "Entre les Brâhmanes, les Xatriyas, les Viças et les Çûdras, les fonctions ont été partagées conformément à leurs qualités naturelles.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/La_Bhagavad-G%C3%AEt%C3%A2,_ou_le_Chant_du_Bienheureux/Chapitre_18",
+              "label": "Émile-Louis Burnouf (1861)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Bhagavad Gita 18:41"
+        }
+      ],
+      "explanation": "Les interprétations divergent sur la question de savoir si le passage décrit une caste héréditaire ou des distinctions de qualités et d’activités."
+    }
+  },
+  "explanation": "Interpretations differ on whether the passage describes birth-based caste or distinctions of qualities and activity."
+}

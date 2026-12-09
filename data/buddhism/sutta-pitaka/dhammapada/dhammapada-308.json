@@ -1,0 +1,49 @@
+{
+  "id": "buddhism-sutta-pitaka-dhammapada-308-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "buddhism",
+  "categories": [
+    "disproportionate-punishment"
+  ],
+  "description": "Uses the image of swallowing burning iron to condemn immoral recipients of alms.",
+  "passages": [
+    {
+      "reference": "Dhammapada 308",
+      "book": "Dhammapada",
+      "work": "Sutta Pitaka",
+      "version": "Bhikkhu Sujato",
+      "text": "It’d be better for the immoral and unrestrained\nto eat an iron ball,\nscorching, like a burning flame,\nthan to eat the nation’s alms.",
+      "sources": [
+        {
+          "url": "https://github.com/suttacentral/bilara-data/blob/published/translation/en/sujato/sutta/kn/dhp/dhp306-319_translation-en-sujato.json",
+          "label": "Bhikkhu Sujato"
+        }
+      ],
+      "license": "CC0 1.0"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Utilise l’image du fer brûlant avalé pour condamner les bénéficiaires d’aumônes jugés immoraux.",
+      "passages": [
+        {
+          "reference": "Dhammapada 308",
+          "book": "Dhammapada",
+          "work": "Sutta Pitaka",
+          "version": "Fernand Hû (1878)",
+          "text": "Mieux vaudrait pour un homme vicieux, avaler une boule de fer rouge, semblable à une langue de feu, que vivre, étant incontinent, aux dépens de la charité publique.",
+          "sources": [
+            {
+              "url": "https://github.com/suttacentral/sc-data/blob/master/html_text/fr/pli/sutta/kn/dhp/dhp306-319.html",
+              "label": "Fernand Hû (1878)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Dhammapada 308"
+        }
+      ],
+      "explanation": "Il s’agit d’une comparaison rhétorique dans un contexte d’éthique monastique, et non d’un ordre d’avaler du fer."
+    }
+  },
+  "explanation": "This is a rhetorical comparison in a monastic ethical context, not an instruction to swallow iron."
+}

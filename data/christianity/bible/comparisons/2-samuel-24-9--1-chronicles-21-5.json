@@ -1,0 +1,78 @@
+{
+  "id": "christianity-bible-2-samuel-24-9--1-chronicles-21-5-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "numerical-discrepancies"
+  ],
+  "description": "The two accounts give different totals for David’s census.",
+  "passages": [
+    {
+      "reference": "2 Samuel 24:9",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Joab gave up the sum of the counting of the people to the king; and there were in Israel eight hundred thousand valiant men who drew the sword, and the men of Judah were five hundred thousand men.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/2Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    },
+    {
+      "reference": "1 Chronicles 21:5",
+      "book": "1 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Joab gave the sum of the census of the people to David. All those of Israel were one million one hundred thousand men who drew a sword; and in Judah were four hundred seventy thousand men who drew a sword.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/1Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les deux récits donnent des totaux différents pour le recensement de David.",
+      "passages": [
+        {
+          "reference": "2 Samuel 24:9",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Joab remit au roi le rôle du dénombrement du peuple: il y avait en Israël huit cent mille hommes de guerre tirant l'épée, et en Juda cinq cent mille hommes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/2Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 24:9"
+        },
+        {
+          "reference": "1 Chroniques 21:5",
+          "book": "1 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Joab remit à David le rôle du dénombrement du peuple: il y avait dans tout Israël onze cent mille hommes tirant l'épée, et en Juda quatre cent soixante-dix mille hommes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/1Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Chronicles 21:5"
+        }
+      ],
+      "explanation": "Les chiffres diffèrent pour Israël et Juda dans ces éditions. Des méthodes de comptage différentes font partie des interprétations possibles."
+    }
+  },
+  "explanation": "The counts differ for Israel and Judah in these editions. Differences in counting methods are possible interpretations."
+}

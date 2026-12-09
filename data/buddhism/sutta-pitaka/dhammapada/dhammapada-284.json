@@ -1,0 +1,49 @@
+{
+  "id": "buddhism-sutta-pitaka-dhammapada-284-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "buddhism",
+  "categories": [
+    "women-rights"
+  ],
+  "description": "Uses a gendered image of attachment to women as a spiritual obstacle for men.",
+  "passages": [
+    {
+      "reference": "Dhammapada 284",
+      "book": "Dhammapada",
+      "work": "Sutta Pitaka",
+      "version": "Bhikkhu Sujato",
+      "text": "So long as the vine, no matter how small,\nthat ties a man to women is not cut,\nhis mind remains trapped,\nlike a calf suckling its mother.",
+      "sources": [
+        {
+          "url": "https://github.com/suttacentral/bilara-data/blob/published/translation/en/sujato/sutta/kn/dhp/dhp273-289_translation-en-sujato.json",
+          "label": "Bhikkhu Sujato"
+        }
+      ],
+      "license": "CC0 1.0"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présente l’attachement aux femmes comme un obstacle spirituel pour les hommes.",
+      "passages": [
+        {
+          "reference": "Dhammapada 284",
+          "book": "Dhammapada",
+          "work": "Sutta Pitaka",
+          "version": "Fernand Hû (1878)",
+          "text": "Aussi longtemps que l'homme n'a point coupé par le pied le désir, même le moindre, qui le pousse vers les femmes, aussi longtemps est enchaîné son esprit, comme le veau qui tète l'est à sa mère.",
+          "sources": [
+            {
+              "url": "https://github.com/suttacentral/sc-data/blob/master/html_text/fr/pli/sutta/kn/dhp/dhp273-289.html",
+              "label": "Fernand Hû (1878)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Dhammapada 284"
+        }
+      ],
+      "explanation": "Le contexte est celui du renoncement au désir ; le verset ne prescrit pas de faire du mal aux femmes."
+    }
+  },
+  "explanation": "The context is renunciation of desire; it does not prescribe harm to women."
+}

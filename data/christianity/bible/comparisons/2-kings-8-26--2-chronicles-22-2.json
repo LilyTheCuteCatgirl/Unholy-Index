@@ -1,0 +1,78 @@
+{
+  "id": "christianity-bible-2-kings-8-26--2-chronicles-22-2-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "numerical-discrepancies"
+  ],
+  "description": "The two accounts give different ages for Ahaziah at his accession.",
+  "passages": [
+    {
+      "reference": "2 Kings 8:26",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Ahaziah was twenty-two years old when he began to reign; and he reigned one year in Jerusalem. His mother’s name was Athaliah the daughter of Omri king of Israel.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    },
+    {
+      "reference": "2 Chronicles 22:2",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Ahaziah was forty-two years old when he began to reign, and he reigned one year in Jerusalem. His mother’s name was Athaliah the daughter of Omri.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les deux récits donnent des âges différents à Achazia lors de son accession au trône.",
+      "passages": [
+        {
+          "reference": "2 Rois 8:26",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Achazia avait vingt-deux ans lorsqu'il devint roi, et il régna un an à Jérusalem. Sa mère s'appelait Athalie, fille d'Omri, roi d'Israël.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 8:26"
+        },
+        {
+          "reference": "2 Chroniques 22:2",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Achazia avait quarante-deux ans lorsqu'il devint roi, et il régna un an à Jérusalem. Sa mère s'appelait Athalie, fille d'Omri.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 22:2"
+        }
+      ],
+      "explanation": "Les éditions citées indiquent respectivement 22 et 42 ans. Certaines autres éditions retiennent une lecture différente dans les Chroniques."
+    }
+  },
+  "explanation": "The quoted editions read 22 and 42 respectively. Some other editions use a different reading in Chronicles."
+}

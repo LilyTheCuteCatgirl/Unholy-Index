@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-numbers-15-32-36-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "disproportionate-punishment"
+  ],
+  "description": "A man is executed for gathering sticks on the Sabbath, at God's instruction.",
+  "passages": [
+    {
+      "reference": "Numbers 15:32-36",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "32 While the children of Israel were in the wilderness, they found a man gathering sticks on the Sabbath day.\n33 Those who found him gathering sticks brought him to Moses and Aaron, and to all the congregation.\n34 They put him in custody, because it had not been declared what should be done to him.\n35 The LORD said to Moses, “The man shall surely be put to death. All the congregation shall stone him with stones outside of the camp.”\n36 All the congregation brought him outside of the camp, and stoned him to death with stones, as the LORD commanded Moses.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Num.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un homme est exécuté pour avoir ramassé du bois le jour du sabbat, sur ordre divin.",
+      "passages": [
+        {
+          "reference": "Nombres 15:32-36",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "32 Comme les enfants d'Israël étaient dans le désert, on trouva un homme qui ramassait du bois le jour du sabbat.\n33 Ceux qui l'avaient trouvé ramassant du bois l'amenèrent à Moïse, à Aaron, et à toute l'assemblée.\n34 On le mit en prison, car ce qu'on devait lui faire n'avait pas été déclaré.\n35 L'Eternel dit à Moïse: Cet homme sera puni de mort, toute l'assemblée le lapidera hors du camp.\n36 Toute l'assemblée le fit sortir du camp et le lapida, et il mourut, comme l'Eternel l'avait ordonné à Moïse.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Num.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 15:32-36"
+        }
+      ]
+    }
+  }
+}

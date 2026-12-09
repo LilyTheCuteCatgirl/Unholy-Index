@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-leviticus-20-27-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance",
+    "disproportionate-punishment"
+  ],
+  "description": "Prescribes stoning for mediums and diviners.",
+  "passages": [
+    {
+      "reference": "Leviticus 20:27",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“‘A man or a woman that is a medium or is a wizard shall surely be put to death. They shall be stoned with stones. Their blood shall be upon themselves.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la lapidation des médiums et des devins.",
+      "passages": [
+        {
+          "reference": "Lévitique 20:27",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Si un homme ou une femme ont en eux l'esprit d'un mort ou un esprit de divination, ils seront punis de mort; on les lapidera: leur sang retombera sur eux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 20:27"
+        }
+      ]
+    }
+  }
+}

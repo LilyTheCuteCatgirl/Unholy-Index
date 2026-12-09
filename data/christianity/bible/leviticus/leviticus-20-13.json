@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-leviticus-20-13-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "lgbt-discrimination",
+    "disproportionate-punishment"
+  ],
+  "description": "Prescribes death for sex between men.",
+  "passages": [
+    {
+      "reference": "Leviticus 20:13",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“‘If a man lies with a male, as with a woman, both of them have committed an abomination. They shall surely be put to death. Their blood shall be upon themselves.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la mort pour les rapports sexuels entre hommes.",
+      "passages": [
+        {
+          "reference": "Lévitique 20:13",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Si un homme couche avec un homme comme on couche avec une femme, ils ont fait tous deux une chose abominable; ils seront punis de mort: leur sang retombera sur eux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 20:13"
+        }
+      ]
+    }
+  }
+}

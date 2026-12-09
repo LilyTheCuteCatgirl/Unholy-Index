@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-1-timothy-2-11-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "women-rights"
+  ],
+  "description": "Instructs women to learn in submission and prohibits them from teaching or exercising authority over men.",
+  "passages": [
+    {
+      "reference": "1 Timothy 2:11-12",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 Let a woman learn in quietness with full submission.\n12 But I don’t permit a woman to teach, nor to exercise authority over a man, but to be in quietness.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/1Tim.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux femmes d'apprendre dans la soumission et leur interdit d'enseigner ou d'exercer une autorité sur les hommes.",
+      "passages": [
+        {
+          "reference": "1 Timothée 2:11-12",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Que la femme écoute l'instruction en silence, avec une entière soumission.\n12 Je ne permets pas à la femme d'enseigner, ni de prendre de l'autorité sur l'homme; mais elle doit demeurer dans le silence.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/1Tim.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Timothy 2:11-12"
+        }
+      ]
+    }
+  }
+}

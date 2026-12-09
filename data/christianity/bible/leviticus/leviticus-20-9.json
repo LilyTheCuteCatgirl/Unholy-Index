@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-leviticus-20-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "disproportionate-punishment"
+  ],
+  "description": "Prescribes death for cursing one's parents.",
+  "passages": [
+    {
+      "reference": "Leviticus 20:9",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“‘For everyone who curses his father or his mother shall surely be put to death. He has cursed his father or his mother. His blood shall be upon himself.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la mort pour avoir maudit ses parents.",
+      "passages": [
+        {
+          "reference": "Lévitique 20:9",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Si un homme quelconque maudit son père ou sa mère, il sera puni de mort; il a maudit son père ou sa mère: son sang retombera sur lui.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 20:9"
+        }
+      ]
+    }
+  }
+}

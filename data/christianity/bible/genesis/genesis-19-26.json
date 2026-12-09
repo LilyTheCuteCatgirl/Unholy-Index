@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-genesis-19-26-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "supernatural-claim"
+  ],
+  "description": "Lot's wife is said to become a pillar of salt after looking back.",
+  "passages": [
+    {
+      "reference": "Genesis 19:26",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "But Lot’s wife looked back from behind him, and she became a pillar of salt.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La femme de Lot devient une statue de sel après s'être retournée.",
+      "passages": [
+        {
+          "reference": "Genèse 19:26",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "La femme de Lot regarda en arrière, et elle devint une statue de sel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 19:26"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-exodus-22-18-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance",
+    "disproportionate-punishment"
+  ],
+  "description": "Prescribes death for a sorceress.",
+  "passages": [
+    {
+      "reference": "Exodus 22:18",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“You shall not allow a sorceress to live.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la mort pour une magicienne.",
+      "passages": [
+        {
+          "reference": "Exode 22:18",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Tu ne laisseras point vivre la magicienne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 22:18"
+        }
+      ]
+    }
+  }
+}

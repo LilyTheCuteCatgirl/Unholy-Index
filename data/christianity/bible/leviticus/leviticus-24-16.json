@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-leviticus-24-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance",
+    "disproportionate-punishment"
+  ],
+  "description": "Prescribes stoning to death for blaspheming God's name.",
+  "passages": [
+    {
+      "reference": "Leviticus 24:16",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "He who blasphemes the LORD’s name, he shall surely be put to death. All the congregation shall certainly stone him. The foreigner as well as the native-born shall be put to death when he blasphemes the Name.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la lapidation à mort pour avoir blasphémé le nom de Dieu.",
+      "passages": [
+        {
+          "reference": "Lévitique 24:16",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Celui qui blasphémera le nom de l'Eternel sera puni de mort: toute l'assemblée le lapidera. Qu'il soit étranger ou indigène, il mourra, pour avoir blasphémé le nom de Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 24:16"
+        }
+      ]
+    }
+  }
+}

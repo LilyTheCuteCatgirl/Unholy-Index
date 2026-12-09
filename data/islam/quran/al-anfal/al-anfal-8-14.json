@@ -1,0 +1,47 @@
+{
+  "id": "islam-quran-al-anfal-8-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": [
+    "divine-cruelty"
+  ],
+  "description": "Warns of punishment in the Fire in a passage about battle.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:14)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "That (is the award), so taste it, and (know) that for disbelievers is the torment of the Fire",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/main/data/extra/english_pickthall.json",
+          "label": "Pickthall — Quran JSON"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Annonce le châtiment du feu dans un passage relatif au combat.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:14)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Kazimirski (1869)",
+          "text": "Telle est votre rétribution, souffrez-la ; le feu est préparé pour les infidèles.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
+              "label": "Kazimirski — Wikisource"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anfal (8:14)"
+        }
+      ]
+    }
+  }
+}

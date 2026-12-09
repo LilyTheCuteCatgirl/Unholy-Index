@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-leviticus-25-44-46-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "slavery"
+  ],
+  "description": "Allows purchasing and inheriting enslaved foreigners permanently, distinguishing them from fellow Israelites.",
+  "passages": [
+    {
+      "reference": "Leviticus 25:44-46",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "44 “‘As for your male and your female slaves, whom you may have from the nations that are around you, from them you may buy male and female slaves.\n45 Moreover, of the children of the aliens who live among you, of them you may buy, and of their families who are with you, which they have conceived in your land; and they will be your property.\n46 You may make them an inheritance for your children after you, to hold for a possession. Of them you may take your slaves forever, but over your brothers the children of Israel you shall not rule, one over another, with harshness.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Autorise l'achat et la transmission héréditaire d'esclaves étrangers à perpétuité, en les distinguant des Israélites.",
+      "passages": [
+        {
+          "reference": "Lévitique 25:44-46",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "44 C'est des nations qui vous entourent que tu prendras ton esclave et ta servante qui t'appartiendront, c'est d'elles que vous achèterez l'esclave et la servante.\n45 Vous pourrez aussi en acheter des enfants des étrangers qui demeureront chez toi, et de leurs familles qu'ils engendreront dans votre pays; et ils seront votre propriété.\n46 Vous les laisserez en héritage à vos enfants après vous, comme une propriété; vous les garderez comme esclaves à perpétuité. Mais à l'égard de vos frères, les enfants d'Israël, aucun de vous ne dominera avec dureté sur son frère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 25:44-46"
+        }
+      ]
+    }
+  }
+}

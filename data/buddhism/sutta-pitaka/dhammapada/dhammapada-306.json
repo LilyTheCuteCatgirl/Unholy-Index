@@ -1,0 +1,47 @@
+{
+  "id": "buddhism-sutta-pitaka-dhammapada-306-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "buddhism",
+  "categories": [
+    "disproportionate-punishment"
+  ],
+  "description": "Describes rebirth in hell as a consequence of lying or denying one’s actions.",
+  "passages": [
+    {
+      "reference": "Dhammapada 306",
+      "book": "Dhammapada",
+      "work": "Sutta Pitaka",
+      "version": "Bhikkhu Sujato",
+      "text": "A liar goes to hell,\nas does one who denies what they did.\nBoth are equal in the hereafter,\nthose men of base deeds.",
+      "sources": [
+        {
+          "url": "https://github.com/suttacentral/bilara-data/blob/published/translation/en/sujato/sutta/kn/dhp/dhp306-319_translation-en-sujato.json",
+          "label": "Bhikkhu Sujato"
+        }
+      ],
+      "license": "CC0 1.0"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présente l’enfer comme conséquence du mensonge ou de la négation de ses actes.",
+      "passages": [
+        {
+          "reference": "Dhammapada 306",
+          "book": "Dhammapada",
+          "work": "Sutta Pitaka",
+          "version": "Fernand Hû (1878)",
+          "text": "Celui qui affirme des choses qui ne sont point arrivées, va dans l'enfer, ainsi que celui qui, faisant une action, dit : « Je ne la fais point. » Une fois morts, ils deviennent égaux dans l'autre monde, ces deux hommes pervers.",
+          "sources": [
+            {
+              "url": "https://github.com/suttacentral/sc-data/blob/master/html_text/fr/pli/sutta/kn/dhp/dhp306-319.html",
+              "label": "Fernand Hû (1878)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Dhammapada 306"
+        }
+      ]
+    }
+  }
+}

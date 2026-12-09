@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-deuteronomy-25-11-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "disproportionate-punishment",
+    "women-rights"
+  ],
+  "description": "Commands cutting off a woman's hand for grabbing a man's genitals while defending her husband.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 25:11-12",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 When men strive against each other, and the wife of one draws near to deliver her husband out of the hand of him who strikes him, and puts out her hand, and grabs him by his private parts,\n12 then you shall cut off her hand. Your eye shall have no pity.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Deut.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de couper la main d'une femme qui saisit les parties génitales d'un homme en défendant son mari.",
+      "passages": [
+        {
+          "reference": "Deutéronome 25:11-12",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Lorsque des hommes se querelleront ensemble, l'un avec l'autre, si la femme de l'un s'approche pour délivrer son mari de la main de celui qui le frappe, si elle avance la main et saisit ce dernier par les parties honteuses,\n12 tu lui couperas la main, tu ne jetteras sur elle aucun regard de pitié.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Deut.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 25:11-12"
+        }
+      ]
+    }
+  }
+}

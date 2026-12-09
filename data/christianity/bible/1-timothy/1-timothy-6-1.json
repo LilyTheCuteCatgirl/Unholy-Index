@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-1-timothy-6-1-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "slavery"
+  ],
+  "description": "Tells people under the yoke of slavery to regard their masters as worthy of honor.",
+  "passages": [
+    {
+      "reference": "1 Timothy 6:1",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Let as many as are bondservants under the yoke count their own masters worthy of all honor, that the name of God and the doctrine not be blasphemed.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/1Tim.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Demande aux personnes sous le joug de l'esclavage de considérer leurs maîtres comme dignes d'honneur.",
+      "passages": [
+        {
+          "reference": "1 Timothée 6:1",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Que tous ceux qui sont sous le joug de la servitude regardent leurs maîtres comme dignes de tout honneur, afin que le nom de Dieu et la doctrine ne soient pas blasphémés.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/1Tim.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Timothy 6:1"
+        }
+      ]
+    }
+  }
+}

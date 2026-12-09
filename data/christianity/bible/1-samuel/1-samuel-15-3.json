@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-1-samuel-15-3-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "mass-killing",
+    "children-rights"
+  ],
+  "description": "Samuel relays an instruction to destroy Amalek, including children and livestock.",
+  "passages": [
+    {
+      "reference": "1 Samuel 15:3",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Now go and strike Amalek, and utterly destroy all that they have, and don’t spare them; but kill both man and woman, infant and nursing baby, ox and sheep, camel and donkey.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Samuel transmet l'ordre de détruire Amalek, y compris les enfants et le bétail.",
+      "passages": [
+        {
+          "reference": "1 Samuel 15:3",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Va maintenant, frappe Amalek, et dévouez par interdit tout ce qui lui appartient; tu ne l'épargneras point, et tu feras mourir hommes et femmes, enfants et nourrissons, boeufs et brebis, chameaux et ânes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Samuel 15:3"
+        }
+      ]
+    }
+  }
+}

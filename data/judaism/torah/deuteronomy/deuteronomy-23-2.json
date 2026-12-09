@@ -1,0 +1,49 @@
+{
+  "id": "judaism-torah-deuteronomy-23-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "judaism",
+  "categories": [
+    "discrimination"
+  ],
+  "description": "Excludes men with certain genital injuries from the assembly of the Lord.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 23:2",
+      "book": "Deuteronomy",
+      "work": "Torah",
+      "version": "JPS (1917)",
+      "text": "He that is crushed or maimed in his privy parts shall not enter into the assembly of the LORD.",
+      "sources": [
+        {
+          "url": "https://mechon-mamre.org/p/pt/pt0523.htm",
+          "label": "JPS (1917)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exclut de l’assemblée du Seigneur les hommes présentant certaines mutilations génitales.",
+      "passages": [
+        {
+          "reference": "Deutéronome 23:2",
+          "book": "Deutéronome",
+          "work": "Torah",
+          "version": "Bible du Rabbinat (1899)",
+          "text": "Celui qui a les génitoires écrasés ou mutilés ne sera pas admis dans l'assemblée du Seigneur.",
+          "sources": [
+            {
+              "url": "https://mechon-mamre.org/f/ft/ft0523.htm",
+              "label": "Bible du Rabbinat (1899)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 23:2"
+        }
+      ],
+      "explanation": "Ce verset porte le numéro 23:1 dans de nombreuses éditions chrétiennes. La portée de l’assemblée fait l’objet d’interprétations dans le droit juif ultérieur."
+    }
+  },
+  "explanation": "This is 23:1 in many Christian editions. The scope of the assembly is interpreted differently in later Jewish law."
+}

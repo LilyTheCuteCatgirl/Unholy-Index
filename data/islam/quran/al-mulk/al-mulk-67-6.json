@@ -1,0 +1,48 @@
+{
+  "id": "islam-quran-al-mulk-67-6-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": [
+    "divine-cruelty",
+    "disproportionate-punishment"
+  ],
+  "description": "Describes hell as the fate of those who disbelieve in their Lord.",
+  "passages": [
+    {
+      "reference": "Al-Mulk (67:6)",
+      "book": "Al-Mulk",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And for those who disbelieve in their Lord there is the doom of hell, a hapless journey's end",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/main/data/extra/english_pickthall.json",
+          "label": "Pickthall — Quran JSON"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présente la géhenne comme le sort de ceux qui ne croient pas en leur Seigneur.",
+      "passages": [
+        {
+          "reference": "L’Empire (67:6)",
+          "book": "L’Empire",
+          "work": "Coran",
+          "version": "Kazimirski (1869)",
+          "text": "Ceux qui ne croient pas en Dieu recevront le châtiment de la géhenne. Quel affreux séjour !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/67",
+              "label": "Kazimirski — Wikisource"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mulk (67:6)"
+        }
+      ]
+    }
+  }
+}

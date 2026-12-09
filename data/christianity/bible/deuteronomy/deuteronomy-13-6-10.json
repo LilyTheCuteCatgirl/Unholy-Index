@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-deuteronomy-13-6-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance"
+  ],
+  "description": "Commands killing a close relative or friend who secretly encourages worship of other gods.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 13:6-10",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 If your brother, the son of your mother, or your son, or your daughter, or the wife of your bosom, or your friend who is as your own soul, entices you secretly, saying, “Let’s go and serve other gods”—which you have not known, you, nor your fathers;\n7 of the gods of the peoples who are around you, near to you, or far off from you, from the one end of the earth even to the other end of the earth—\n8 you shall not consent to him nor listen to him; neither shall your eye pity him, neither shall you spare, neither shall you conceal him;\n9 but you shall surely kill him. Your hand shall be first on him to put him to death, and afterwards the hands of all the people.\n10 You shall stone him to death with stones, because he has sought to draw you away from the LORD your God, who brought you out of the land of Egypt, out of the house of bondage.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Deut.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de tuer un proche ou un ami qui incite secrètement à adorer d'autres dieux.",
+      "passages": [
+        {
+          "reference": "Deutéronome 13:6-10",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Si ton frère, fils de ta mère, ou ton fils, ou ta fille, ou la femme qui repose sur ton sein, ou ton ami que tu aimes comme toi-même, t'incite secrètement en disant: Allons, et servons d'autres dieux! -des dieux que ni toi ni tes pères n'avez connus,\n7 d'entre les dieux des peuples qui vous entourent, près de toi ou loin de toi, d'une extrémité de la terre à l'autre-\n8 tu n'y consentiras pas, et tu ne l'écouteras pas; tu ne jetteras pas sur lui un regard de pitié, tu ne l'épargneras pas, et tu ne le couvriras pas.\n9 Mais tu le feras mourir; ta main se lèvera la première sur lui pour le mettre à mort, et la main de tout le peuple ensuite;\n10 tu le lapideras, et il mourra, parce qu'il a cherché à te détourner de l'Eternel, ton Dieu, qui t'a fait sortir du pays d'Egypte, de la maison de servitude.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Deut.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 13:6-10"
+        }
+      ]
+    }
+  }
+}

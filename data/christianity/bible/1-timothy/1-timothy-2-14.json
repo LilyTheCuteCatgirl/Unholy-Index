@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-1-timothy-2-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "women-rights"
+  ],
+  "description": "Contrasts Adam with Eve, attributing deception and disobedience to the woman in a passage about women's roles.",
+  "passages": [
+    {
+      "reference": "1 Timothy 2:14",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Adam wasn’t deceived, but the woman, being deceived, has fallen into disobedience;",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/1Tim.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Oppose Adam à Ève, attribuant la séduction et la désobéissance à la femme dans un passage sur le rôle des femmes.",
+      "passages": [
+        {
+          "reference": "1 Timothée 2:14",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "et ce n'est pas Adam qui a été séduit, c'est la femme qui, séduite, s'est rendue coupable de transgression.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/1Tim.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Timothy 2:14"
+        }
+      ]
+    }
+  }
+}

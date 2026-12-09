@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-genesis-38-9-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "disproportionate-punishment"
+  ],
+  "description": "God kills Onan after he deliberately avoids providing offspring for his deceased brother.",
+  "passages": [
+    {
+      "reference": "Genesis 38:9-10",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 Onan knew that the offspring wouldn’t be his; and when he went in to his brother’s wife, he spilled his semen on the ground, lest he should give offspring to his brother.\n10 The thing which he did was evil in the LORD’s sight, and he killed him also.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu tue Onan après qu'il a délibérément évité de donner une descendance à son frère défunt.",
+      "passages": [
+        {
+          "reference": "Genèse 38:9-10",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Onan, sachant que cette postérité ne serait pas à lui, se souillait à terre lorsqu'il allait vers la femme de son frère, afin de ne pas donner de postérité à son frère.\n10 Ce qu'il faisait déplut à l'Eternel, qui le fit aussi mourir.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 38:9-10"
+        }
+      ]
+    }
+  }
+}

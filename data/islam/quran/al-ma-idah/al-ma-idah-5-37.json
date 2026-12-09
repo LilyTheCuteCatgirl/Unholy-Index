@@ -1,0 +1,50 @@
+{
+  "id": "islam-quran-al-ma-idah-5-37-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": [
+    "divine-cruelty",
+    "disproportionate-punishment"
+  ],
+  "description": "Describes lasting punishment in the Fire for those who disbelieve.",
+  "passages": [
+    {
+      "reference": "Al-Ma'idah (5:37)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "They will wish to come forth from the Fire, but they will not come forth from it. Theirs will be a lasting doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/main/data/extra/english_pickthall.json",
+          "label": "Pickthall — Quran JSON"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit un châtiment durable dans le feu pour ceux qui ne croient pas.",
+      "passages": [
+        {
+          "reference": "La Table (5:41)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Kazimirski (1869)",
+          "text": "Ils voudraient sortir du feu, mais ils n’en sortiront jamais. Le châtiment qui leur est réservé est éternel,",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
+              "label": "Kazimirski — Wikisource"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ma'idah (5:37)"
+        }
+      ],
+      "explanation": "Le verset précédent désigne ceux qui ne croient pas. L’édition française emploie une numérotation différente."
+    }
+  },
+  "explanation": "The preceding verse identifies those who disbelieve. The French edition uses different verse numbering."
+}

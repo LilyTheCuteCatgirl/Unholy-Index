@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-psalms-137-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "children-rights",
+    "warfare"
+  ],
+  "description": "In a lament about Babylon, the psalm pronounces happy the person who kills its infants; this is a wish for revenge, not a divine command.",
+  "passages": [
+    {
+      "reference": "Psalms 137:9",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Happy shall he be, who takes and dashes your little ones against the rock.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Ps.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dans une lamentation sur Babylone, le psaume déclare heureux celui qui tue ses nourrissons ; il s'agit d'un souhait de vengeance, pas d'un ordre divin.",
+      "passages": [
+        {
+          "reference": "Psaumes 137:9",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Heureux qui saisit tes enfants, Et les écrase sur le roc!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Ps.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Psalms 137:9"
+        }
+      ]
+    }
+  }
+}

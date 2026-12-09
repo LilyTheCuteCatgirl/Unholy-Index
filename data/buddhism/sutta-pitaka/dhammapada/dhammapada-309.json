@@ -1,0 +1,47 @@
+{
+  "id": "buddhism-sutta-pitaka-dhammapada-309-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "buddhism",
+  "categories": [
+    "disproportionate-punishment"
+  ],
+  "description": "Lists hell among the consequences for a man who sleeps with another man’s wife.",
+  "passages": [
+    {
+      "reference": "Dhammapada 309",
+      "book": "Dhammapada",
+      "work": "Sutta Pitaka",
+      "version": "Bhikkhu Sujato",
+      "text": "Four things befall a heedless man\nwho sleeps with another’s wife:\nwickedness, poor sleep,\nill-repute, and rebirth in hell.",
+      "sources": [
+        {
+          "url": "https://github.com/suttacentral/bilara-data/blob/published/translation/en/sujato/sutta/kn/dhp/dhp306-319_translation-en-sujato.json",
+          "label": "Bhikkhu Sujato"
+        }
+      ],
+      "license": "CC0 1.0"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Compte l’enfer parmi les conséquences pour un homme qui couche avec la femme d’autrui.",
+      "passages": [
+        {
+          "reference": "Dhammapada 309",
+          "book": "Dhammapada",
+          "work": "Sutta Pitaka",
+          "version": "Fernand Hû (1878)",
+          "text": "L'homme qui courtise la femme d'autrui a quatre choses en partage : l'acquisition du démérite, une couche peu enviable, troisièmement la réprobation de tous, et quatrièmement l'enfer.",
+          "sources": [
+            {
+              "url": "https://github.com/suttacentral/sc-data/blob/master/html_text/fr/pli/sutta/kn/dhp/dhp306-319.html",
+              "label": "Fernand Hû (1878)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Dhammapada 309"
+        }
+      ]
+    }
+  }
+}

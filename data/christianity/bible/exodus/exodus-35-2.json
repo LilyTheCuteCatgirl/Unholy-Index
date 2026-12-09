@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-exodus-35-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "disproportionate-punishment"
+  ],
+  "description": "Prescribes death for working on the Sabbath.",
+  "passages": [
+    {
+      "reference": "Exodus 35:2",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "‘Six days shall work be done, but on the seventh day there shall be a holy day for you, a Sabbath of solemn rest to the LORD: whoever does any work in it shall be put to death.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la mort pour avoir travaillé le jour du sabbat.",
+      "passages": [
+        {
+          "reference": "Exode 35:2",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "On travaillera six jours; mais le septième jour sera pour vous une chose sainte; c'est le sabbat, le jour du repos, consacré à l'Eternel. Celui qui fera quelque ouvrage ce jour-là, sera puni de mort.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 35:2"
+        }
+      ]
+    }
+  }
+}

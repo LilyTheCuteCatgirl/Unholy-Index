@@ -1,0 +1,47 @@
+{
+  "id": "christianity-bible-ephesians-6-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "slavery"
+  ],
+  "description": "Instructs servants to obey their earthly masters with fear and trembling, as they obey Christ.",
+  "passages": [
+    {
+      "reference": "Ephesians 6:5",
+      "book": "Ephesians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Servants, be obedient to those who according to the flesh are your masters, with fear and trembling, in singleness of your heart, as to Christ,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/Eph.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux serviteurs d'obéir à leurs maîtres terrestres avec crainte et tremblement, comme au Christ.",
+      "passages": [
+        {
+          "reference": "Éphésiens 6:5",
+          "book": "Éphésiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Serviteurs, obéissez à vos maîtres selon la chair, avec crainte et tremblement, dans la simplicité de votre coeur, comme à Christ,",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/Eph.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ephesians 6:5"
+        }
+      ]
+    }
+  }
+}

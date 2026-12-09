@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-2-kings-2-23-24-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "children-rights",
+    "divine-cruelty"
+  ],
+  "description": "Two bears maul forty-two youths after Elisha curses them for mocking him.",
+  "passages": [
+    {
+      "reference": "2 Kings 2:23-24",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23 He went up from there to Bethel. As he was going up by the way, some youths came out of the city and mocked him, and said to him, “Go up, you baldy! Go up, you baldy!”\n24 He looked behind him and saw them, and cursed them in the LORD’s name. Then two female bears came out of the woods and mauled forty-two of those youths.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/main/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Deux ours attaquent quarante-deux jeunes après qu'Élisée les a maudits pour leurs moqueries.",
+      "passages": [
+        {
+          "reference": "2 Rois 2:23-24",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23 Il monta de là à Béthel; et comme il cheminait à la montée, des petits garçons sortirent de la ville, et se moquèrent de lui. Ils lui disaient: Monte, chauve! monte, chauve!\n24 Il se retourna pour les regarder, et il les maudit au nom de l'Eternel. Alors deux ours sortirent de la forêt, et déchirèrent quarante-deux de ces enfants.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/main/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 2:23-24"
+        }
+      ]
+    }
+  }
+}
