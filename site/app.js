@@ -227,7 +227,7 @@ function themeStats(items) {
 
 const COLORS = ["#f4d03f", "#f29b38", "#e34b45", "#7ca4cf", "#9d83c6", "#68b1a3", "#d68db4"];
 
-function overviewCard(items, religion = "") {
+function overviewCard(items, religion = "", maxCount = 1) {
   const b = el("button", `religion-card${religion ? "" : " all-religions-card"}`);
 
   b.append(
@@ -299,7 +299,7 @@ function overviewCard(items, religion = "") {
 
       heading.append(el("span", "", label(c)), el("span", "theme-count", String(n)));
 
-      bar.style.width = `${(100 * n) / stats[0][1]}%`;
+      bar.style.clipPath = `inset(0 ${100 - (100 * n) / maxCount}% 0 0 round 3px)`;
 
       track.append(bar);
       row.append(heading, track);
@@ -323,15 +323,15 @@ function renderHome(target, items) {
 
   const grid = el("div", "overview-grid");
 
+  const groups = sortLabels(unique(items.map((e) => e.religion))).map((r) => [
+    r,
+    items.filter((e) => e.religion === r),
+  ]);
+  const maxCount = Math.max(1, ...groups.map(([, group]) => themeStats(group)[0][1]));
+
   grid.append(overviewCard(items));
 
-  for (const r of sortLabels(unique(items.map((e) => e.religion))))
-    grid.append(
-      overviewCard(
-        items.filter((e) => e.religion === r),
-        r,
-      ),
-    );
+  for (const [religion, group] of groups) grid.append(overviewCard(group, religion, maxCount));
 
   target.append(
     intro,
