@@ -1,0 +1,30 @@
+{
+  "name": "unholy-index",
+  "version": "1.0.0",
+  "description": "a simple site that compiles all of the moraly questionable things said/ordered in religious books",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "prettier --write . && eslint . --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LilyTheCuteCatgirl/Unholy-Index.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LilyTheCuteCatgirl/Unholy-Index/issues"
+  },
+  "homepage": "https://github.com/LilyTheCuteCatgirl/Unholy-Index#readme",
+  "devDependencies": {
+    "@stylistic/eslint-plugin": "^6.1.0",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2"
+  }
+}
