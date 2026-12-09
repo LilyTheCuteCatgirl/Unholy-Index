@@ -1,0 +1,564 @@
+- etical problem - **Anguttara Nikaya 8.51**
+- etical problem - **Majjhima Nikaya 115**
+- etical problem - **Anguttara Nikaya 5.229-230**
+- etical problem - **Majjhima Nikaya 130**
+- etical problem - **Mahavagga I.47.1**
+- etical problem - **Mahavagga I.39.7**
+- etical problem - **Mahavagga I.46.1**
+- etical problem - **Mahavagga I.61.2**
+- etical problem - **Mahavagga I.68**
+- etical problem - **Mahavagga I.62.3**
+- etical problem - **Genesis 9:24-27**
+- etical problem - **Genesis 16:1-6**
+- etical problem - **Genesis 47:19-23**
+- etical problem - **Exodus 21:2-6**
+- etical problem - **Exodus 21:7-11**
+- etical problem - **Exodus 21:26-27**
+- etical problem - **Leviticus 19:20-22**
+- etical problem - **Leviticus 25:39-46**
+- etical problem - **Deuteronomy 15:12-17**
+- etical problem - **Joshua 9:22-27**
+- etical problem - **1 Kings 9:20-21**
+- etical problem - **Joel 3:7-8**
+- etical problem - **Luke 12:47-48**
+- etical problem - **Ephesians 6:5-8**
+- etical problem - **1 Timothy 6:1-2**
+- etical problem - **Titus 2:9-10**
+- etical problem - **1 Peter 2:18-20**
+- etical problem - **Genesis 34:25-29**
+- etical problem - **Genesis 6:5-7, 7:21-23**
+- etical problem - **Exodus 12:29-30**
+- etical problem - **Exodus 17:14-16**
+- etical problem - **Exodus 23:23-24**
+- etical problem - **Exodus 32:27-28**
+- etical problem - **Numbers 21:33-35**
+- etical problem - **Numbers 31:7-18**
+- etical problem - **Deuteronomy 2:32-34**
+- etical problem - **Deuteronomy 3:3-6**
+- etical problem - **Deuteronomy 7:1-5**
+- etical problem - **Deuteronomy 20:10-15**
+- etical problem - **Deuteronomy 20:16-18**
+- etical problem - **Deuteronomy 25:17-19**
+- etical problem - **Joshua 6:17-21**
+- etical problem - **Joshua 8:24-29**
+- etical problem - **Joshua 10:28-40**
+- etical problem - **Joshua 11:10-15**
+- etical problem - **Joshua 11:20**
+- etical problem - **Judges 20:48**
+- etical problem - **Judges 21:10-12**
+- etical problem - **1 Samuel 15:2-3**
+- etical problem - **1 Samuel 15:18-23**
+- etical problem - **2 Samuel 8:2**
+- etical problem - **2 Kings 10:1-11**
+- etical problem - **Psalm 137:8-9**
+- etical problem - **Isaiah 13:15-18**
+- etical problem - **Jeremiah 50:21-27**
+- etical problem - **Ezekiel 9:4-7**
+- etical problem - **Hosea 13:16**
+- etical problem - **Genesis 19:4-8**
+- etical problem - **Genesis 34:1-4**
+- etical problem - **Deuteronomy 21:10-14**
+- etical problem - **Deuteronomy 22:23-24**
+- etical problem - **Judges 5:28-30**
+- etical problem - **Judges 19:22-30**
+- etical problem - **Judges 21:19-23**
+- etical problem - **2 Samuel 12:11-12**
+- etical problem - **2 Samuel 13:11-22**
+- etical problem - **Zechariah 14:1-2**
+- etical problem - **Genesis 12:11-20**
+- etical problem - **Genesis 20:1-7**
+- etical problem - **Exodus 20:17**
+- etical problem - **Leviticus 12:1-5**
+- etical problem - **Leviticus 15:19-30**
+- etical problem - **Leviticus 27:1-7**
+- etical problem - **Numbers 5:11-31**
+- etical problem - **Numbers 27:1-11**
+- etical problem - **Numbers 30:3-16**
+- etical problem - **Numbers 36:6-9**
+- etical problem - **Deuteronomy 22:13-21**
+- etical problem - **Deuteronomy 24:1-4**
+- etical problem - **Deuteronomy 25:5-10**
+- etical problem - **1 Corinthians 11:3-10**
+- etical problem - **Ephesians 5:22-24**
+- etical problem - **1 Timothy 2:11-15**
+- etical problem - **Titus 2:3-5**
+- etical problem - **1 Peter 3:1-6**
+- etical problem - **Genesis 22:1-12**
+- etical problem - **Deuteronomy 21:18-21**
+- etical problem - **Judges 11:30-40**
+- etical problem - **2 Samuel 12:13-18**
+- etical problem - **Hebrews 12:5-11**
+- etical problem - **1 Timothy 1:9-10**
+- etical problem - **Jude 1:7**
+- etical problem - **Exodus 34:12-16**
+- etical problem - **Leviticus 24:10-16**
+- etical problem - **Deuteronomy 12:2-3**
+- etical problem - **Deuteronomy 13:1-5**
+- etical problem - **Deuteronomy 13:6-11**
+- etical problem - **Deuteronomy 13:12-18**
+- etical problem - **Deuteronomy 17:2-7**
+- etical problem - **Deuteronomy 18:9-14**
+- etical problem - **1 Kings 18:40**
+- etical problem - **2 Kings 10:18-28**
+- etical problem - **2 Chronicles 15:12-13**
+- etical problem - **Ezra 10:10-11**
+- etical problem - **Matthew 10:34-37**
+- etical problem - **2 Corinthians 6:14-17**
+- etical problem - **Galatians 1:8-9**
+- etical problem - **2 John 1:9-11**
+- etical problem - **Genesis 19:26**
+- etical problem - **Exodus 21:23-25**
+- etical problem - **Exodus 31:14-15**
+- etical problem - **Leviticus 10:1-2**
+- etical problem - **Leviticus 20:11-12**
+- etical problem - **Leviticus 20:15-16**
+- etical problem - **Leviticus 24:19-20**
+- etical problem - **Numbers 25:6-13**
+- etical problem - **Deuteronomy 17:8-13**
+- etical problem - **Deuteronomy 19:16-21**
+- etical problem - **Deuteronomy 25:1-3**
+- etical problem - **1 Samuel 6:19**
+- etical problem - **2 Samuel 6:6-7**
+- etical problem - **Acts 5:1-11**
+- etical problem - **Acts 12:21-23**
+- etical problem - **Jeremiah 19:9**
+- etical problem - **Genesis 3:17-19**
+- etical problem - **Exodus 7:3-5**
+- etical problem - **Exodus 10:1-2**
+- etical problem - **Leviticus 26:14-39**
+- etical problem - **Numbers 11:33-34**
+- etical problem - **Numbers 14:26-35**
+- etical problem - **Numbers 16:27-33**
+- etical problem - **Numbers 16:41-49**
+- etical problem - **Numbers 21:4-6**
+- etical problem - **Numbers 25:1-9**
+- etical problem - **Deuteronomy 28:15-68**
+- etical problem - **Joshua 7:24-26**
+- etical problem - **2 Samuel 21:1-9**
+- etical problem - **2 Samuel 24:1-17**
+- etical problem - **1 Chronicles 21:1-17**
+- etical problem - **1 Kings 14:9-16**
+- etical problem - **1 Kings 21:29**
+- etical problem - **2 Kings 5:27**
+- etical problem - **Job 1:8-19**
+- etical problem - **Job 2:3-7**
+- etical problem - **Isaiah 14:21**
+- etical problem - **Jeremiah 19:7-9**
+- etical problem - **Ezekiel 5:8-17**
+- etical problem - **Ezekiel 24:15-24**
+- etical problem - **Amos 4:6-11**
+- etical problem - **Isaiah 66:24**
+- etical problem - **Daniel 12:2**
+- etical problem - **Matthew 5:29-30**
+- etical problem - **Matthew 13:40-43**
+- etical problem - **Matthew 13:49-50**
+- etical problem - **Matthew 18:8-9**
+- etical problem - **Matthew 25:41-46**
+- etical problem - **Mark 9:43-48**
+- etical problem - **Luke 16:19-31**
+- etical problem - **2 Thessalonians 1:7-9**
+- etical problem - **Revelation 14:9-11**
+- etical problem - **Revelation 20:10**
+- etical problem - **Revelation 20:11-15**
+- etical problem - **Revelation 21:8**
+- etical problem - **Genesis 27:1-40**
+- etical problem - **Exodus 1:15-21**
+- etical problem - **1 Kings 22:19-23**
+- etical problem - **Ezekiel 14:9**
+- etical problem - **2 Thessalonians 2:10-12**
+- etical problem - **Leviticus 21:16-23**
+- etical problem - **Deuteronomy 23:1-3**
+- etical problem - **1 Nephi 4:10-18**
+- etical problem - **3 Nephi 9:2-13**
+- etical problem - **Alma 14:8-11**
+- etical problem - **2 Nephi 5:20-24**
+- etical problem - **Alma 3:6-10**
+- etical problem - **3 Nephi 2:14-16**
+- etical problem - **Alma 30:46-50**
+- etical problem - **2 Nephi 9:15-16**
+- etical problem - **Doctrine and Covenants 132:37-39**
+- etical problem - **Doctrine and Covenants 132:52-55**
+- etical problem - **Doctrine and Covenants 132:61-65**
+- etical problem - **Doctrine and Covenants 132:36**
+- etical problem - **Doctrine and Covenants 64:23-25**
+- etical problem - **Doctrine and Covenants 84:92-97**
+- etical problem - **Gautama Dharmasutra 10.39-44**
+- etical problem - **Gautama Dharmasutra 10.50-59**
+- etical problem - **Gautama Dharmasutra 10.61-66**
+- etical problem - **Gautama Dharmasutra 12.8-14**
+- etical problem - **Gautama Dharmasutra 12.46-47**
+- etical problem - **Gautama Dharmasutra 18.24-27**
+- etical problem - **Gautama Dharmasutra 4.16-21**
+- etical problem - **Gautama Dharmasutra 4.25-28**
+- etical problem - **Gautama Dharmasutra 9.10-11**
+- etical problem - **Gautama Dharmasutra 9.16-18**
+- etical problem - **Gautama Dharmasutra 12.1**
+- etical problem - **Gautama Dharmasutra 12.2-3**
+- etical problem - **Gautama Dharmasutra 12.4-6**
+- etical problem - **Gautama Dharmasutra 12.7**
+- etical problem - **Gautama Dharmasutra 23.1-2**
+- etical problem - **Gautama Dharmasutra 23.8-11**
+- etical problem - **Gautama Dharmasutra 23.14-16**
+- etical problem - **Gautama Dharmasutra 18.1-3**
+- etical problem - **Gautama Dharmasutra 18.4-8**
+- etical problem - **Gautama Dharmasutra 18.15-17**
+- etical problem - **Gautama Dharmasutra 18.20-23**
+- etical problem - **Gautama Dharmasutra 23.29-31**
+- etical problem - **Manusmriti 8.410-414**
+- etical problem - **Manusmriti 8.415**
+- etical problem - **Manusmriti 8.417**
+- etical problem - **Manusmriti 5.147-149**
+- etical problem - **Manusmriti 5.151-152**
+- etical problem - **Manusmriti 5.154**
+- etical problem - **Manusmriti 5.155-156**
+- etical problem - **Manusmriti 5.157-162**
+- etical problem - **Manusmriti 5.164**
+- etical problem - **Manusmriti 5.168**
+- etical problem - **Manusmriti 8.416**
+- etical problem - **Manusmriti 9.13-17**
+- etical problem - **Manusmriti 9.18**
+- etical problem - **Manusmriti 9.77-79**
+- etical problem - **Manusmriti 9.80-82**
+- etical problem - **Manusmriti 9.83-84**
+- etical problem - **Manusmriti 9.85**
+- etical problem - **Manusmriti 9.88**
+- etical problem - **Manusmriti 9.94**
+- etical problem - **Manusmriti 8.267-268**
+- etical problem - **Manusmriti 8.374-378**
+- etical problem - **Manusmriti 8.379-381**
+- etical problem - **Manusmriti 10.46-50**
+- etical problem - **Manusmriti 10.51-56**
+- etical problem - **Manusmriti 10.57-59**
+- etical problem - **Manusmriti 10.126-128**
+- etical problem - **Manusmriti 10.129**
+- etical problem - **Manusmriti 8.270-272**
+- etical problem - **Manusmriti 8.279-280**
+- etical problem - **Manusmriti 8.281**
+- etical problem - **Manusmriti 8.282-283**
+- etical problem - **Manusmriti 8.299-300**
+- etical problem - **Manusmriti 8.371-372**
+- etical problem - **Manusmriti 8.369-370**
+- etical problem - **Manusmriti 8.378**
+- etical problem - **Sahih al-Bukhari 5133**
+- etical problem - **Sunan an-Nasa'i 3255 [Sahih]**
+- etical problem - **Sahih al-Bukhari 304**
+- etical problem - **Sahih al-Bukhari 5193**
+- etical problem - **Sahih al-Bukhari 7099**
+- etical problem - **Sunan Abi Dawud 2147 [Da'if]**
+- etical problem - **Sahih al-Bukhari 5825**
+- etical problem - **Sahih al-Bukhari 5096**
+- etical problem - **Sahih Muslim 510a**
+- etical problem - **Sahih Muslim 1468a**
+- etical problem - **Sahih Muslim 1456a**
+- etical problem - **Sahih Muslim 1438a**
+- etical problem - **Sahih al-Bukhari 2542**
+- etical problem - **Sahih al-Bukhari 5083**
+- etical problem - **Sahih al-Bukhari 6922**
+- etical problem - **Sahih al-Bukhari 6923**
+- etical problem - **Sahih Muslim 1767a**
+- etical problem - **Sahih Muslim 21a**
+- etical problem - **Sahih Muslim 2922**
+- etical problem - **Sunan Abi Dawud 4462 [Hasan Sahih, al-Albani]**
+- etical problem - **Sahih al-Bukhari 5885**
+- etical problem - **Sahih Muslim 1691a**
+- etical problem - **Sahih al-Bukhari 6814**
+- etical problem - **Sahih Muslim 1695a**
+- etical problem - **Sahih Muslim 1671a**
+- etical problem - **Sahih al-Bukhari 3012**
+- etical problem - **Sahih Muslim 1572**
+- etical problem - **Sahih Muslim 2240a**
+- etical problem - **Al-Kafi, vol. 7, Chapter on the Punishment for Apostasy [grading varies]**
+- etical problem - **Al-Kafi, vol. 7, Chapter on the Punishment for Sodomy [grading varies]**
+- etical problem - **Al-Kafi, vol. 7, Chapter on the Punishment for Lesbianism [grading varies]**
+- etical problem - **Al-Kafi, vol. 5, book 2, chapter 96, hadith 2 [grading varies]**
+- etical problem - **Al-Kafi, vol. 5, A Woman's Marriage with Her Slave [grading varies]**
+- etical problem - **Al-Khisal 10-27 [grading varies]**
+- etical problem - **Al-Baqarah (2:178)**
+- etical problem - **An-Nisa (4:25)**
+- etical problem - **An-Nahl (16:71)**
+- etical problem - **An-Nahl (16:75)**
+- etical problem - **An-Nur (24:32)**
+- etical problem - **An-Nur (24:33)**
+- etical problem - **Ar-Rum (30:28)**
+- etical problem - **An-Nisa (4:3)**
+- etical problem - **An-Nisa (4:24)**
+- etical problem - **Al-Muminun (23:5-7)**
+- etical problem - **Al-Ahzab (33:50)**
+- etical problem - **Al-Ahzab (33:52)**
+- etical problem - **Al-Maarij (70:29-31)**
+- etical problem - **Al-Baqarah (2:222)**
+- etical problem - **Al-Baqarah (2:223)**
+- etical problem - **Al-Baqarah (2:228)**
+- etical problem - **Al-Baqarah (2:229-230)**
+- etical problem - **Al-Baqarah (2:282)**
+- etical problem - **An-Nisa (4:11)**
+- etical problem - **An-Nisa (4:12)**
+- etical problem - **An-Nisa (4:15)**
+- etical problem - **An-Nisa (4:34)**
+- etical problem - **An-Nisa (4:128)**
+- etical problem - **An-Nisa (4:129)**
+- etical problem - **An-Nisa (4:176)**
+- etical problem - **Al-Maidah (5:5)**
+- etical problem - **An-Nur (24:31)**
+- etical problem - **An-Nur (24:60)**
+- etical problem - **Al-Ahzab (33:32-33)**
+- etical problem - **Al-Ahzab (33:53)**
+- etical problem - **Al-Ahzab (33:59)**
+- etical problem - **Al-Mujadilah (58:2-4)**
+- etical problem - **Al-Mumtahanah (60:10)**
+- etical problem - **At-Talaq (65:1-2)**
+- etical problem - **At-Talaq (65:4)**
+- etical problem - **Al-Ahqaf (46:17-18)**
+- etical problem - **Al-Kahf (18:74, 18:80-81)**
+- etical problem - **Al-Araf (7:80-84)**
+- etical problem - **Hud (11:77-83)**
+- etical problem - **Al-Hijr (15:67-77)**
+- etical problem - **Ash-Shuara (26:165-173)**
+- etical problem - **An-Naml (27:54-58)**
+- etical problem - **Al-Ankabut (29:28-35)**
+- etical problem - **Al-Baqarah (2:161-162)**
+- etical problem - **Al-Baqarah (2:217)**
+- etical problem - **Al-Baqarah (2:221)**
+- etical problem - **Ali Imran (3:28)**
+- etical problem - **Ali Imran (3:85)**
+- etical problem - **Ali Imran (3:86-91)**
+- etical problem - **Ali Imran (3:110)**
+- etical problem - **Ali Imran (3:118)**
+- etical problem - **An-Nisa (4:89-91)**
+- etical problem - **An-Nisa (4:137-138)**
+- etical problem - **An-Nisa (4:139-144)**
+- etical problem - **Al-Maidah (5:51)**
+- etical problem - **Al-Maidah (5:57)**
+- etical problem - **Al-Maidah (5:60)**
+- etical problem - **Al-Maidah (5:72-73)**
+- etical problem - **Al-Anam (6:70)**
+- etical problem - **Al-Anfal (8:55)**
+- etical problem - **At-Tawbah (9:23)**
+- etical problem - **At-Tawbah (9:28)**
+- etical problem - **At-Tawbah (9:30)**
+- etical problem - **At-Tawbah (9:65-66)**
+- etical problem - **At-Tawbah (9:84)**
+- etical problem - **At-Tawbah (9:113)**
+- etical problem - **Al-Fath (48:29)**
+- etical problem - **Al-Mujadilah (58:22)**
+- etical problem - **Al-Mumtahanah (60:1)**
+- etical problem - **Al-Mumtahanah (60:4)**
+- etical problem - **Al-Bayyinah (98:6)**
+- etical problem - **Al-Baqarah (2:190-193)**
+- etical problem - **Al-Baqarah (2:216)**
+- etical problem - **Al-Baqarah (2:244)**
+- etical problem - **An-Nisa (4:74)**
+- etical problem - **An-Nisa (4:76)**
+- etical problem - **An-Nisa (4:89)**
+- etical problem - **An-Nisa (4:95)**
+- etical problem - **Al-Anfal (8:12)**
+- etical problem - **Al-Anfal (8:15-16)**
+- etical problem - **Al-Anfal (8:39)**
+- etical problem - **Al-Anfal (8:41)**
+- etical problem - **Al-Anfal (8:57)**
+- etical problem - **Al-Anfal (8:60)**
+- etical problem - **Al-Anfal (8:65-66)**
+- etical problem - **Al-Anfal (8:67-69)**
+- etical problem - **At-Tawbah (9:5)**
+- etical problem - **At-Tawbah (9:12-14)**
+- etical problem - **At-Tawbah (9:29)**
+- etical problem - **At-Tawbah (9:36)**
+- etical problem - **At-Tawbah (9:38-39)**
+- etical problem - **At-Tawbah (9:41)**
+- etical problem - **At-Tawbah (9:73)**
+- etical problem - **At-Tawbah (9:111)**
+- etical problem - **At-Tawbah (9:123)**
+- etical problem - **Al-Ahzab (33:26-27)**
+- etical problem - **Muhammad (47:4)**
+- etical problem - **Muhammad (47:35)**
+- etical problem - **Al-Fath (48:16)**
+- etical problem - **Al-Hashr (59:2-5)**
+- etical problem - **As-Saff (61:4)**
+- etical problem - **As-Saff (61:10-12)**
+- etical problem - **At-Tahrim (66:9)**
+- etical problem - **Al-Baqarah (2:54)**
+- etical problem - **Al-Baqarah (2:178-179)**
+- etical problem - **An-Nisa (4:15-16)**
+- etical problem - **Al-Maidah (5:33)**
+- etical problem - **Al-Maidah (5:38)**
+- etical problem - **Al-Maidah (5:45)**
+- etical problem - **An-Nur (24:2)**
+- etical problem - **An-Nur (24:4)**
+- etical problem - **An-Nur (24:6-9)**
+- etical problem - **Al-Baqarah (2:6-7)**
+- etical problem - **Al-Baqarah (2:65-66)**
+- etical problem - **Al-Anam (6:110)**
+- etical problem - **Al-Araf (7:78-79)**
+- etical problem - **Al-Araf (7:91-93)**
+- etical problem - **Al-Araf (7:130-136)**
+- etical problem - **Al-Araf (7:163-166)**
+- etical problem - **Al-Anfal (8:25)**
+- etical problem - **Yunus (10:88-89)**
+- etical problem - **Hud (11:36-44)**
+- etical problem - **Hud (11:67-68)**
+- etical problem - **Hud (11:82-83)**
+- etical problem - **Ibrahim (14:4)**
+- etical problem - **An-Nahl (16:93)**
+- etical problem - **Al-Isra (17:16)**
+- etical problem - **Al-Kahf (18:57)**
+- etical problem - **Maryam (19:83)**
+- etical problem - **Al-Qasas (28:76-81)**
+- etical problem - **As-Sajdah (32:13-14)**
+- etical problem - **Ya-Sin (36:8-10)**
+- etical problem - **Az-Zukhruf (43:36-39)**
+- etical problem - **Al-Jathiyah (45:23)**
+- etical problem - **Al-Qamar (54:9-16)**
+- etical problem - **Al-Qamar (54:18-21)**
+- etical problem - **Al-Qamar (54:23-31)**
+- etical problem - **Al-Qamar (54:33-39)**
+- etical problem - **Al-Hashr (59:3-4)**
+- etical problem - **As-Saff (61:5)**
+- etical problem - **Nuh (71:26-28)**
+- etical problem - **Al-Muddaththir (74:31)**
+- etical problem - **Al-Insan (76:29-31)**
+- etical problem - **Al-Buruj (85:17-20)**
+- etical problem - **Al-Fil (105:1-5)**
+- etical problem - **Al-Baqarah (2:24)**
+- etical problem - **Al-Baqarah (2:39)**
+- etical problem - **Al-Baqarah (2:81)**
+- etical problem - **Al-Baqarah (2:167)**
+- etical problem - **Al-Baqarah (2:174)**
+- etical problem - **Ali Imran (3:10-12)**
+- etical problem - **Ali Imran (3:88)**
+- etical problem - **Ali Imran (3:116)**
+- etical problem - **An-Nisa (4:14)**
+- etical problem - **An-Nisa (4:30)**
+- etical problem - **An-Nisa (4:56)**
+- etical problem - **An-Nisa (4:93)**
+- etical problem - **An-Nisa (4:145)**
+- etical problem - **An-Nisa (4:168-169)**
+- etical problem - **Al-Maidah (5:36-37)**
+- etical problem - **Al-Maidah (5:72)**
+- etical problem - **Al-Anam (6:128)**
+- etical problem - **Al-Araf (7:36)**
+- etical problem - **Al-Araf (7:40-41)**
+- etical problem - **Al-Araf (7:50)**
+- etical problem - **Al-Anfal (8:36)**
+- etical problem - **At-Tawbah (9:17)**
+- etical problem - **At-Tawbah (9:35)**
+- etical problem - **At-Tawbah (9:63)**
+- etical problem - **At-Tawbah (9:68)**
+- etical problem - **Yunus (10:4)**
+- etical problem - **Yunus (10:27)**
+- etical problem - **Yunus (10:52)**
+- etical problem - **Hud (11:106-107)**
+- etical problem - **Ar-Rad (13:5)**
+- etical problem - **Ibrahim (14:16-17)**
+- etical problem - **Ibrahim (14:49-50)**
+- etical problem - **Al-Hijr (15:43-44)**
+- etical problem - **An-Nahl (16:29)**
+- etical problem - **An-Nahl (16:88)**
+- etical problem - **Al-Isra (17:97)**
+- etical problem - **Al-Kahf (18:29)**
+- etical problem - **Maryam (19:68-72)**
+- etical problem - **Ta-Ha (20:74)**
+- etical problem - **Al-Anbiya (21:98-100)**
+- etical problem - **Al-Hajj (22:19-22)**
+- etical problem - **Al-Hajj (22:72)**
+- etical problem - **Al-Muminun (23:103-108)**
+- etical problem - **Al-Furqan (25:11-14)**
+- etical problem - **Al-Furqan (25:68-69)**
+- etical problem - **As-Sajdah (32:20)**
+- etical problem - **Al-Ahzab (33:64-66)**
+- etical problem - **Saba (34:42)**
+- etical problem - **Fatir (35:36-37)**
+- etical problem - **Ya-Sin (36:63-64)**
+- etical problem - **As-Saffat (37:62-68)**
+- etical problem - **Sad (38:55-58)**
+- etical problem - **Az-Zumar (39:16)**
+- etical problem - **Az-Zumar (39:71-72)**
+- etical problem - **Ghafir (40:10-12)**
+- etical problem - **Ghafir (40:46)**
+- etical problem - **Ghafir (40:70-76)**
+- etical problem - **Fussilat (41:19-24)**
+- etical problem - **Fussilat (41:27-28)**
+- etical problem - **Az-Zukhruf (43:74-77)**
+- etical problem - **Ad-Dukhan (44:43-50)**
+- etical problem - **Al-Jathiyah (45:34-35)**
+- etical problem - **Muhammad (47:15)**
+- etical problem - **Al-Fath (48:6)**
+- etical problem - **Qaf (50:24-30)**
+- etical problem - **Adh-Dhariyat (51:13-14)**
+- etical problem - **At-Tur (52:11-16)**
+- etical problem - **Al-Qamar (54:47-48)**
+- etical problem - **Ar-Rahman (55:41-44)**
+- etical problem - **Al-Waqiah (56:41-56)**
+- etical problem - **Al-Hadid (57:13-15)**
+- etical problem - **Al-Mujadilah (58:17)**
+- etical problem - **At-Taghabun (64:10)**
+- etical problem - **At-Tahrim (66:6)**
+- etical problem - **Al-Mulk (67:6-11)**
+- etical problem - **Al-Haqqah (69:25-37)**
+- etical problem - **Al-Maarij (70:15-18)**
+- etical problem - **Al-Jinn (72:23)**
+- etical problem - **Al-Muzzammil (73:12-13)**
+- etical problem - **Al-Muddaththir (74:26-30)**
+- etical problem - **Al-Insan (76:4)**
+- etical problem - **Al-Mursalat (77:29-33)**
+- etical problem - **An-Naba (78:21-30)**
+- etical problem - **An-Naziat (79:37-39)**
+- etical problem - **Al-Infitar (82:14-16)**
+- etical problem - **Al-Mutaffifin (83:14-17)**
+- etical problem - **Al-Inshiqaq (84:10-15)**
+- etical problem - **Al-Buruj (85:10)**
+- etical problem - **Al-Ala (87:11-13)**
+- etical problem - **Al-Ghashiyah (88:2-7)**
+- etical problem - **Al-Fajr (89:23-26)**
+- etical problem - **Al-Balad (90:19-20)**
+- etical problem - **Al-Layl (92:14-16)**
+- etical problem - **Al-Qariah (101:8-11)**
+- etical problem - **Al-Humazah (104:1-9)**
+- etical problem - **Al-Masad (111:1-5)**
+- etical problem - **Al-Baqarah (2:187)**
+- etical problem - **Al-Baqarah (2:219)**
+- etical problem - **Al-Maidah (5:90-91)**
+- etical problem - **Al-Ahzab (33:37)**
+- etical problem - **Al-Ahzab (33:51)**
+- etical problem - **Uttaradhyayana Sutra 8.18-19**
+- etical problem - **Uttaradhyayana Sutra 32.13-16**
+- etical problem - **Uttaradhyayana Sutra 32.17-18**
+- etical problem - **Mishnah Kiddushin 1:2**
+- etical problem - **Mishnah Kiddushin 1:3**
+- etical problem - **Mishnah Ketubot 4:4**
+- etical problem - **Mishnah Ketubot 4:5**
+- etical problem - **Mishnah Sotah 1:5**
+- etical problem - **Mishnah Sotah 3:4**
+- etical problem - **Mishnah Niddah 5:4**
+- etical problem - **Mishnah Sanhedrin 8:1-5**
+- etical problem - **Mishnah Sanhedrin 7:4**
+- etical problem - **Mishnah Sanhedrin 7:5**
+- etical problem - **Mishnah Sanhedrin 7:6**
+- etical problem - **Mishnah Sanhedrin 7:10**
+- etical problem - **Mishnah Sanhedrin 10:4-5**
+- etical problem - **Mishnah Sanhedrin 7:1-3**
+- etical problem - **Mishneh Torah, Testimony 9:2**
+- etical problem - **Mishneh Torah, Sanctification of the New Month 2**
+- etical problem - **Mishneh Torah, Marriage 21:10**
+- etical problem - **Mishneh Torah, Slaves 9:1**
+- etical problem - **Mishneh Torah, Slaves 9:8**
+- etical problem - **Mishneh Torah, Kings and Wars 9:14**
+- etical problem - **Mishneh Torah, Kings and Wars 10:9**
+- etical problem - **Mishneh Torah, Kings and Wars 6:4**
+- etical problem - **Vendidad 4.5-10**
+- etical problem - **Vendidad 4.11-16**
+- etical problem - **Vendidad 14.1-4**
+- etical problem - **Vendidad 16.13-16**
+- etical problem - **Vendidad 18.74-76**
+- etical problem - **Vendidad 7.36-40**
+- etical problem - **Vendidad 15.1-2**
+- etical problem - **Vendidad 18.8-10**
+- etical problem - **Vendidad 7.60-64**
+- etical problem - **Vendidad 7.65-72**
+- etical problem - **Vendidad 15.9-12**
+- etical problem - **Vendidad 15.13-14**
+- etical problem - **Vendidad 16.1-7**
+- etical problem - **Vendidad 16.8-12**
+- etical problem - **Vendidad 8.27-30**
+- etical problem - **Vendidad 8.31-32**
+- etical problem - **Vendidad 14.5-6**
+- etical problem - **Vendidad 18.70-73**

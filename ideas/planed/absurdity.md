@@ -1,0 +1,77 @@
+- absurdity - **Joshua 10:12-14**
+- absurdity - **Numbers 22:28-30**
+- absurdity - **Exodus 7:10-12**
+- absurdity - **2 Kings 2:11**
+- absurdity - **2 Kings 6:5-7**
+- absurdity - **2 Kings 13:20-21**
+- absurdity - **Matthew 14:25-33**
+- absurdity - **John 2:7-11**
+- absurdity - **Genesis 3:1-5**
+- absurdity - **Genesis 21:1-5**
+- absurdity - **Exodus 16:13-15**
+- absurdity - **Exodus 17:5-6**
+- absurdity - **Joshua 6:15-20**
+- absurdity - **Judges 6:36-40**
+- absurdity - **Judges 14:5-6**
+- absurdity - **1 Kings 17:4-6**
+- absurdity - **1 Kings 17:14-16**
+- absurdity - **1 Kings 17:17-24**
+- absurdity - **1 Kings 18:33-39**
+- absurdity - **2 Kings 4:1-7**
+- absurdity - **2 Kings 4:32-37**
+- absurdity - **2 Kings 20:8-11**
+- absurdity - **Daniel 3:24-27**
+- absurdity - **Daniel 5:5-6**
+- absurdity - **Daniel 6:22-23**
+- absurdity - **Matthew 1:18-25**
+- absurdity - **Matthew 8:23-27**
+- absurdity - **Matthew 14:15-21**
+- absurdity - **Matthew 17:24-27**
+- absurdity - **Matthew 21:18-22**
+- absurdity - **Mark 5:35-43**
+- absurdity - **Luke 7:12-15**
+- absurdity - **Acts 2:1-4**
+- absurdity - **Acts 8:39-40**
+- absurdity - **Acts 9:36-41**
+- absurdity - **Acts 12:6-10**
+- absurdity - **Genesis 1:11-19**
+- absurdity - **Genesis 5:25-27**
+- absurdity - **Genesis 7:19-24**
+- absurdity - **Genesis 5:3-5**
+- absurdity - **Genesis 30:37-39**
+- absurdity - **An-Naml (27:18-19)**
+- absurdity - **Al-Qamar (54:1-2)**
+- absurdity - **Al-Baqarah (2:260)**
+- absurdity - **Al-Baqarah (2:259)**
+- absurdity - **Ali 'Imran (3:49)**
+- absurdity - **Maryam (19:29-33)**
+- absurdity - **Al-Anbiya (21:68-70)**
+- absurdity - **An-Naml (27:38-40)**
+- absurdity - **Ash-Shu'ara (26:63-66)**
+- absurdity - **Al-Kahf (18:25-26)**
+- absurdity - **Al-Qasas (28:31)**
+- absurdity - **Al-Baqarah (2:60)**
+- absurdity - **Al-Baqarah (2:72-73)**
+- absurdity - **Al-Baqarah (2:65-66)**
+- absurdity - **Al-A'raf (7:107-108)**
+- absurdity - **Al-A'raf (7:143)**
+- absurdity - **Al-A'raf (7:171)**
+- absurdity - **Maryam (19:16-22)**
+- absurdity - **Maryam (19:2-9)**
+- absurdity - **Al-Anbiya (21:81-82)**
+- absurdity - **An-Naml (27:20-28)**
+- absurdity - **Saba (34:12-13)**
+- absurdity - **Saba (34:14)**
+- absurdity - **As-Saffat (37:139-145)**
+- absurdity - **Al-Qamar (54:11-15)**
+- absurdity - **Al-Isra (17:1)**
+- absurdity - **Al-Fil (105:1-5)**
+- absurdity - **Al-Jinn (72:1-2)**
+- absurdity - **Al-Ahqaf (46:29-32)**
+- absurdity - **Al-Isra (17:50-52)**
+- absurdity - **Al-Kahf (18:86)**
+- absurdity - **At-Tariq (86:5-7)**
+- absurdity - **Al-Mulk (67:5)**
+- absurdity - **An-Nahl (16:15)**
+- absurdity - **Al-Ankabut (29:14)**
+- absurdity - **Al-Mu'minun (23:12-14)**
