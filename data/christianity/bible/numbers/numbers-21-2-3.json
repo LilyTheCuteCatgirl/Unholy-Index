@@ -1,28 +1,23 @@
 {
-  "id": "Numbers 21:2-3",
+  "id": "christianity-bible-numbers-21-2-3-ethical-concern",
   "type": "ethical_concern",
-  "description": "Israel destroys the Canaanites and their cities after making a vow to God.",
   "religion": "christianity",
-  "category": "mass-killing",
+  "categories": [
+    "mass-killing"
+  ],
+  "description": "Israel destroys the Canaanites and their cities after making a vow to God.",
   "passages": [
     {
       "reference": "Numbers 21:2-3",
       "book": "Numbers",
       "work": "Bible",
       "version": "WEB",
-      "text": "2 Israel vowed a vow to the LORD, and said, “If you will indeed deliver this people into my hand, then I will utterly destroy their cities.”\n3 The LORD listened to the voice of Israel, and delivered up the Canaanites; and they utterly destroyed them and their cities. The name of the place was called Hormah."
-    }
-  ],
-  "sources": [
-    {
-      "reference": "Numbers 21:2-3",
-      "version": "WEB",
-      "url": "https://ebible.org/engwebp/NUM21.htm"
-    },
-    {
-      "reference": "Nombres 21:2-3",
-      "version": "LSG 1910",
-      "url": "https://ebible.org/fraLSG/NUM21.htm"
+      "text": "2 Israel vowed a vow to the LORD, and said, “If you will indeed deliver this people into my hand, then I will utterly destroy their cities.”\n3 The LORD listened to the voice of Israel, and delivered up the Canaanites; and they utterly destroyed them and their cities. The name of the place was called Hormah.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM21.htm"
+        }
+      ]
     }
   ],
   "translations": {
@@ -35,6 +30,11 @@
           "work": "Bible",
           "version": "LSG 1910",
           "text": "2 Alors Israël fit un vœu à l’Éternel, et dit: Si tu livres ce peuple entre mes mains, je dévouerai ses villes par interdit.\n3 L’Éternel entendit la voix d’Israël, et livra les Cananéens. On les dévoua par interdit, eux et leurs villes; et l’on nomma ce lieu Horma.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM21.htm"
+            }
+          ],
           "originalReference": "Numbers 21:2-3"
         }
       ]

@@ -1,45 +1,35 @@
 {
-  "id": "2 Samuel 24:1 + 1 Chronicles 21:1",
+  "id": "christianity-bible-2-samuel-24-1--1-chronicles-21-1-contradiction",
   "type": "contradiction",
-  "description": "Samuel attributes the incitement of David to the LORD, while Chronicles attributes it to Satan.",
   "religion": "christianity",
-  "category": "conflicting-accounts",
+  "categories": [
+    "conflicting-accounts"
+  ],
+  "description": "Samuel attributes the incitement of David to the LORD, while Chronicles attributes it to Satan.",
   "passages": [
     {
       "reference": "2 Samuel 24:1",
       "book": "2 Samuel",
       "work": "Bible",
       "version": "WEB",
-      "text": "Again the LORD’s anger burned against Israel, and he moved David against them, saying, “Go, count Israel and Judah.”"
+      "text": "Again the LORD’s anger burned against Israel, and he moved David against them, saying, “Go, count Israel and Judah.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2SA24.htm"
+        }
+      ]
     },
     {
       "reference": "1 Chronicles 21:1",
       "book": "1 Chronicles",
       "work": "Bible",
       "version": "WEB",
-      "text": "Satan stood up against Israel, and moved David to take a census of Israel."
-    }
-  ],
-  "sources": [
-    {
-      "reference": "2 Samuel 24:1",
-      "version": "WEB",
-      "url": "https://ebible.org/engwebp/2SA24.htm"
-    },
-    {
-      "reference": "1 Chronicles 21:1",
-      "version": "WEB",
-      "url": "https://ebible.org/engwebp/1CH21.htm"
-    },
-    {
-      "reference": "2 Samuel 24:1",
-      "version": "LSG 1910",
-      "url": "https://www.biblegateway.com/passage/?search=1+Chroniques+21:1,+2+Samuel+24:1&version=LSG%3BSG21%3BNIV"
-    },
-    {
-      "reference": "1 Chroniques 21:1",
-      "version": "LSG 1910",
-      "url": "https://www.biblegateway.com/passage/?search=1+Chroniques+21:1,+2+Samuel+24:1&version=LSG%3BSG21%3BNIV"
+      "text": "Satan stood up against Israel, and moved David to take a census of Israel.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1CH21.htm"
+        }
+      ]
     }
   ],
   "translations": {
@@ -52,6 +42,11 @@
           "work": "Bible",
           "version": "LSG 1910",
           "text": "La colère de l'Éternel s'enflamma de nouveau contre Israël, et il excita David contre eux, en disant: Va, fais le dénombrement d'Israël et de Juda.",
+          "sources": [
+            {
+              "url": "https://www.biblegateway.com/passage/?search=1+Chroniques+21:1,+2+Samuel+24:1&version=LSG%3BSG21%3BNIV"
+            }
+          ],
           "originalReference": "2 Samuel 24:1"
         },
         {
@@ -60,6 +55,11 @@
           "work": "Bible",
           "version": "LSG 1910",
           "text": "Satan se leva contre Israël, et il excita David à faire le dénombrement d'Israël.",
+          "sources": [
+            {
+              "url": "https://www.biblegateway.com/passage/?search=1+Chroniques+21:1,+2+Samuel+24:1&version=LSG%3BSG21%3BNIV"
+            }
+          ],
           "originalReference": "1 Chronicles 21:1"
         }
       ]

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Unholy Index entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "religion", "categories", "description", "passages"],
+  "properties": {
+    "id": {"$ref": "#/$defs/slug"},
+    "type": {"enum": ["ethical_concern", "contradiction", "absurdity"]},
+    "religion": {"$ref": "#/$defs/slug"},
+    "categories": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/slug"}},
+    "description": {"$ref": "#/$defs/nonblank"},
+    "explanation": {"$ref": "#/$defs/nonblank"},
+    "tradition": {"$ref": "#/$defs/nonblank"},
+    "passages": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/passage"}},
+    "sources": {"$ref": "#/$defs/sources"},
+    "translations": {"type": "object", "propertyNames": {"pattern": "^(?!en$)[a-z]{2,3}(?:-[a-z0-9]{2,8})*$"}, "additionalProperties": {"$ref": "#/$defs/translation"}}
+  },
+  "if": {"properties": {"type": {"const": "contradiction"}}},
+  "then": {"properties": {"passages": {"minItems": 2}}},
+  "$defs": {
+    "nonblank": {"type": "string", "pattern": "\\S"},
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-+[a-z0-9]+)*$"},
+    "sources": {"type": "array", "uniqueItems": true, "items": {"type": "object", "additionalProperties": false, "required": ["url"], "properties": {"url": {"type": "string", "pattern": "^https?://[^\\s]+$", "format": "uri"}, "label": {"$ref": "#/$defs/nonblank"}}}},
+    "context": {"type": "object", "additionalProperties": false, "minProperties": 1, "properties": {"before": {"$ref": "#/$defs/nonblank"}, "after": {"$ref": "#/$defs/nonblank"}}},
+    "passageFields": {
+      "type": "object",
+      "required": ["reference", "book", "work", "text", "sources"],
+      "properties": {
+        "reference": {"$ref": "#/$defs/nonblank"}, "book": {"$ref": "#/$defs/nonblank"}, "work": {"$ref": "#/$defs/nonblank"},
+        "version": {"$ref": "#/$defs/nonblank"}, "text": {"anyOf": [{"$ref": "#/$defs/nonblank"}, {"type": "null"}]},
+        "sources": {"allOf": [{"$ref": "#/$defs/sources"}, {"minItems": 1}]}, "context": {"$ref": "#/$defs/context"}, "license": {"$ref": "#/$defs/nonblank"}
+      },
+      "if": {"properties": {"text": {"type": "string"}}},
+      "then": {"required": ["version"]},
+      "else": {"not": {"required": ["context"]}}
+    },
+    "passage": {"$ref": "#/$defs/passageFields", "unevaluatedProperties": false},
+    "translatedPassage": {"$ref": "#/$defs/passageFields", "required": ["originalReference"], "properties": {"originalReference": {"$ref": "#/$defs/nonblank"}}, "unevaluatedProperties": false},
+    "translation": {"type": "object", "additionalProperties": false, "properties": {"description": {"$ref": "#/$defs/nonblank"}, "explanation": {"$ref": "#/$defs/nonblank"}, "passages": {"type": "array", "items": {"$ref": "#/$defs/translatedPassage"}}}}
+  }
+}
