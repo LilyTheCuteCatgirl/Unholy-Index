@@ -278,3 +278,102 @@
 - etical problem - **Mishnah Kiddushin 3:13**
 - etical problem - **Mishnah Sotah 3:8**
 - etical problem - **Mishnah Yevamot 6:6**
+- etical problem - **Tobit 4:12-13**
+- etical problem - **Tobit 7:10-14**
+- etical problem - **Tobit 13:16-18**
+- etical problem - **Judith 2:9-13**
+- etical problem - **Judith 9:2-4**
+- etical problem - **Judith 16:17**
+- etical problem - **Wisdom of Solomon 3:16-19**
+- etical problem - **Wisdom of Solomon 4:3-6**
+- etical problem - **Wisdom of Solomon 12:3-11**
+- etical problem - **Wisdom of Solomon 14:22-31**
+- etical problem - **Wisdom of Solomon 18:5-12**
+- etical problem - **Sirach 9:1-9**
+- etical problem - **Sirach 12:1-7**
+- etical problem - **Sirach 16:1-10**
+- etical problem - **Sirach 36:1-10**
+- etical problem - **Sirach 38:24-34**
+- etical problem - **Sirach 41:5-10**
+- etical problem - **Baruch 2:1-5**
+- etical problem - **1 Esdras 8:88-93**
+- etical problem - **1 Esdras 9:7-13**
+- etical problem - **1 Maccabees 1:54-64**
+- etical problem - **1 Maccabees 3:3-9**
+- etical problem - **1 Maccabees 5:1-5**
+- etical problem - **1 Maccabees 10:83-85**
+- etical problem - **2 Maccabees 4:13-17**
+- etical problem - **2 Maccabees 5:11-14**
+- etical problem - **2 Maccabees 6:12-17**
+- etical problem - **2 Maccabees 8:9-11**
+- etical problem - **2 Maccabees 12:13-16**
+- etical problem - **2 Maccabees 13:3-8**
+- etical problem - **3 Maccabees 2:27-33**
+- etical problem - **3 Maccabees 3:25-30**
+- etical problem - **3 Maccabees 7:10-15**
+- etical problem - **4 Maccabees 15:1-7**
+- etical problem - **4 Maccabees 17:20-22**
+- etical problem - **2 Esdras 7:45-61**
+- etical problem - **2 Esdras 8:1-3**
+- etical problem - **2 Esdras 9:9-13**
+- etical problem - **Daniel (Greek) 13:19-25**
+- etical problem - **Daniel (Greek) 13:59-63**
+- etical problem - **Moses 5:36-41**
+- etical problem - **Moses 7:7-8**
+- etical problem - **Abraham 1:21-27**
+- etical problem - **Doctrine and Covenants 19:15-20**
+- etical problem - **Doctrine and Covenants 29:15-21**
+- etical problem - **Doctrine and Covenants 42:74-81**
+- etical problem - **Doctrine and Covenants 56:14-18**
+- etical problem - **Doctrine and Covenants 68:25-28**
+- etical problem - **Doctrine and Covenants 76:31-38**
+- etical problem - **Doctrine and Covenants 84:40-42**
+- etical problem - **Doctrine and Covenants 98:39-48**
+- etical problem - **Doctrine and Covenants 109:25-34**
+- etical problem - **Doctrine and Covenants 121:16-22**
+- etical problem - **Doctrine and Covenants 132:15-20**
+- etical problem - **Doctrine and Covenants 132:41-44**
+- etical problem - **Doctrine and Covenants 134:12**
+- etical problem - **Bhagavad Gita 1:38-44**
+- etical problem - **Bhagavad Gita 2:31-38**
+- etical problem - **Bhagavad Gita 3:35**
+- etical problem - **Bhagavad Gita 4:13**
+- etical problem - **Bhagavad Gita 9:30-33**
+- etical problem - **Bhagavad Gita 11:31-34**
+- etical problem - **Bhagavad Gita 16:16-20**
+- etical problem - **Bhagavad Gita 18:43-48**
+- etical problem - **Bhagavad Gita 18:59-61**
+- etical problem - **Al-Ma'idah (5:18)**
+- etical problem - **Yusuf (12:24-29)**
+- etical problem - **Yusuf (12:32-35)**
+- etical problem - **Al-Ahzab (33:28-31)**
+- etical problem - **At-Tahrim (66:10)**
+- etical problem - **Sahih al-Bukhari 2534**
+- etical problem - **Sahih al-Bukhari 3324**
+- etical problem - **Sahih al-Bukhari 3475**
+- etical problem - **Sahih al-Bukhari 4788**
+- etical problem - **Sahih al-Bukhari 6241**
+- etical problem - **Mishnah Arakhin 1:1**
+- etical problem - **Mishnah Arakhin 3:3**
+- etical problem - **Mishnah Arakhin 3:4**
+- etical problem - **Mishnah Bava Metzia 1:5**
+- etical problem - **Mishnah Bava Metzia 4:9**
+- etical problem - **Mishnah Chagigah 1:1**
+- etical problem - **Mishnah Demai 2:3**
+- etical problem - **Mishnah Gittin 4:4**
+- etical problem - **Mishnah Gittin 4:5**
+- etical problem - **Mishnah Gittin 4:6**
+- etical problem - **Mishnah Ketubot 1:2**
+- etical problem - **Mishnah Ketubot 1:4**
+- etical problem - **Mishnah Ketubot 11:6**
+- etical problem - **Mishnah Ketubot 6:1**
+- etical problem - **Mishnah Kiddushin 4:1**
+- etical problem - **Mishnah Kiddushin 4:12**
+- etical problem - **Mishnah Nedarim 11:1**
+- etical problem - **Mishnah Parah 3:2**
+- etical problem - **Mishnah Sanhedrin 10:3**
+- etical problem - **Mishnah Yevamot 13:1**
+- etical problem - **Mishnah Yevamot 8:2**
+- etical problem - **Mishnah Yevamot 8:3**
+- etical problem - **Majjhima Nikaya 129:25.1-25.6**
+- etical problem - **Majjhima Nikaya 135:7.1-8.3**

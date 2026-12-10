@@ -243,3 +243,146 @@
 - absurdity - **Digha Nikaya 27:10.1-12.9**
 - absurdity - **Digha Nikaya 30:1.1.7-1.3.1**
 - absurdity - **Majjhima Nikaya 123:20.1-20.3**
+- absurdity - **Tobit 6:1-9**
+- absurdity - **Tobit 8:1-4**
+- absurdity - **Tobit 11:7-15**
+- absurdity - **Wisdom of Solomon 5:17-23**
+- absurdity - **Wisdom of Solomon 10:6-8**
+- absurdity - **Wisdom of Solomon 16:5-12**
+- absurdity - **Wisdom of Solomon 17:3-10**
+- absurdity - **Wisdom of Solomon 18:14-19**
+- absurdity - **Wisdom of Solomon 19:6-10**
+- absurdity - **Sirach 24:3-10**
+- absurdity - **Sirach 43:13-22**
+- absurdity - **Sirach 46:17-20**
+- absurdity - **Baruch 3:32-35**
+- absurdity - **2 Maccabees 1:18-22**
+- absurdity - **2 Maccabees 5:1-4**
+- absurdity - **2 Maccabees 9:5-12**
+- absurdity - **3 Maccabees 2:21-24**
+- absurdity - **3 Maccabees 4:18-21**
+- absurdity - **3 Maccabees 5:10-15**
+- absurdity - **3 Maccabees 6:16-23**
+- absurdity - **2 Esdras 4:35-42**
+- absurdity - **2 Esdras 5:1-13**
+- absurdity - **2 Esdras 6:18-24**
+- absurdity - **2 Esdras 6:49-52**
+- absurdity - **2 Esdras 7:26-35**
+- absurdity - **2 Esdras 7:75-87**
+- absurdity - **2 Esdras 10:25-33**
+- absurdity - **2 Esdras 11:1-10**
+- absurdity - **2 Esdras 13:1-13**
+- absurdity - **2 Esdras 14:37-48**
+- absurdity - **Daniel (Greek) 3:46-50**
+- absurdity - **Daniel (Greek) 14:30-39**
+- absurdity - **Moses 1:2-11**
+- absurdity - **Moses 1:19-25**
+- absurdity - **Moses 1:27-35**
+- absurdity - **Moses 5:5-9**
+- absurdity - **Moses 6:34-39**
+- absurdity - **Moses 7:13-17**
+- absurdity - **Moses 7:21-31**
+- absurdity - **Moses 7:60-64**
+- absurdity - **Abraham 3:1-10**
+- absurdity - **Abraham 3:22-28**
+- absurdity - **Abraham 4:1-5**
+- absurdity - **Abraham 5:13-18**
+- absurdity - **Joseph Smith—History 1:15-20**
+- absurdity - **Joseph Smith—History 1:30-35**
+- absurdity - **Joseph Smith—History 1:68-73**
+- absurdity - **Doctrine and Covenants 7:1-8**
+- absurdity - **Doctrine and Covenants 17:1-7**
+- absurdity - **Doctrine and Covenants 27:5-13**
+- absurdity - **Doctrine and Covenants 29:22-27**
+- absurdity - **Doctrine and Covenants 45:48-54**
+- absurdity - **Doctrine and Covenants 49:23-25**
+- absurdity - **Doctrine and Covenants 50:29-35**
+- absurdity - **Doctrine and Covenants 63:49-53**
+- absurdity - **Doctrine and Covenants 76:20-29**
+- absurdity - **Doctrine and Covenants 76:50-62**
+- absurdity - **Doctrine and Covenants 76:98-106**
+- absurdity - **Doctrine and Covenants 77:1-4**
+- absurdity - **Doctrine and Covenants 77:6-8**
+- absurdity - **Doctrine and Covenants 84:65-73**
+- absurdity - **Doctrine and Covenants 88:42-47**
+- absurdity - **Doctrine and Covenants 88:87-94**
+- absurdity - **Doctrine and Covenants 89:18-21**
+- absurdity - **Doctrine and Covenants 93:29-35**
+- absurdity - **Doctrine and Covenants 101:23-34**
+- absurdity - **Doctrine and Covenants 107:53-57**
+- absurdity - **Doctrine and Covenants 110:1-10**
+- absurdity - **Doctrine and Covenants 110:11-16**
+- absurdity - **Doctrine and Covenants 116:1**
+- absurdity - **Doctrine and Covenants 129:1-9**
+- absurdity - **Doctrine and Covenants 130:4-11**
+- absurdity - **Doctrine and Covenants 130:22-23**
+- absurdity - **Doctrine and Covenants 131:7-8**
+- absurdity - **Doctrine and Covenants 133:22-35**
+- absurdity - **Doctrine and Covenants 137:1-9**
+- absurdity - **Doctrine and Covenants 138:11-24**
+- absurdity - **Bhagavad Gita 4:5-9**
+- absurdity - **Bhagavad Gita 7:4-7**
+- absurdity - **Bhagavad Gita 8:16-19**
+- absurdity - **Bhagavad Gita 8:23-26**
+- absurdity - **Bhagavad Gita 9:4-10**
+- absurdity - **Bhagavad Gita 9:20-21**
+- absurdity - **Bhagavad Gita 10:19-23**
+- absurdity - **Bhagavad Gita 11:8-14**
+- absurdity - **Bhagavad Gita 11:23-30**
+- absurdity - **Bhagavad Gita 14:14-18**
+- absurdity - **Bhagavad Gita 15:12-15**
+- absurdity - **Al-Baqarah (2:30-34)**
+- absurdity - **Ali 'Imran (3:123-126)**
+- absurdity - **An-Nisa (4:153-154)**
+- absurdity - **Al-A'raf (7:172-174)**
+- absurdity - **At-Tawbah (9:40)**
+- absurdity - **Yusuf (12:4-6)**
+- absurdity - **Ar-Rad (13:12-15)**
+- absurdity - **Al-Isra (17:44)**
+- absurdity - **Al-Kahf (18:47-49)**
+- absurdity - **Maryam (19:88-93)**
+- absurdity - **Al-Anbiya (21:30-33)**
+- absurdity - **An-Nur (24:43-44)**
+- absurdity - **An-Naml (27:82)**
+- absurdity - **Az-Zumar (39:42)**
+- absurdity - **Ash-Shura (42:29)**
+- absurdity - **An-Najm (53:13-18)**
+- absurdity - **Ar-Rahman (55:14-16)**
+- absurdity - **At-Tahrim (66:11-12)**
+- absurdity - **Al-Haqqah (69:5-8)**
+- absurdity - **Al-Muzzammil (73:17-18)**
+- absurdity - **Al-Insan (76:12-21)**
+- absurdity - **Al-Qadr (97:1-5)**
+- absurdity - **Al-Adiyat (100:9-11)**
+- absurdity - **Sahih al-Bukhari 3199**
+- absurdity - **Sahih al-Bukhari 3207**
+- absurdity - **Sahih al-Bukhari 3260**
+- absurdity - **Sahih al-Bukhari 3265**
+- absurdity - **Sahih al-Bukhari 3269**
+- absurdity - **Sahih al-Bukhari 3277**
+- absurdity - **Sahih al-Bukhari 3289**
+- absurdity - **Sahih al-Bukhari 3292**
+- absurdity - **Sahih al-Bukhari 3295**
+- absurdity - **Sahih al-Bukhari 3303**
+- absurdity - **Sahih al-Bukhari 3304**
+- absurdity - **Sahih al-Bukhari 3320**
+- absurdity - **Sahih al-Bukhari 3326**
+- absurdity - **Sahih al-Bukhari 3364**
+- absurdity - **Sahih al-Bukhari 3398**
+- absurdity - **Sahih al-Bukhari 3404**
+- absurdity - **Sahih al-Bukhari 3407**
+- absurdity - **Sahih al-Bukhari 3436**
+- absurdity - **Sahih al-Bukhari 3471**
+- absurdity - **Sahih al-Bukhari 5687**
+- absurdity - **Sahih al-Bukhari 5752**
+- absurdity - **Sahih al-Bukhari 5763**
+- absurdity - **Sahih al-Bukhari 5779**
+- absurdity - **Sahih al-Bukhari 7047**
+- absurdity - **Mishnah Avot 5:5**
+- absurdity - **Mishnah Avot 5:6**
+- absurdity - **Mishnah Eduyot 2:10**
+- absurdity - **Mishnah Sotah 9:12**
+- absurdity - **Mishnah Yoma 6:8**
+- absurdity - **Majjhima Nikaya 12:17.1-17.2**
+- absurdity - **Majjhima Nikaya 50:21.5-23.4**
+- absurdity - **Majjhima Nikaya 83:4.1-4.9**
