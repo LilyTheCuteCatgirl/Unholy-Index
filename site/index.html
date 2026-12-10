@@ -20,7 +20,10 @@
       </div>
       <div class="search-bar" role="search">
         <div class="search-field">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 4 4" /></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.5" />
+            <path d="m16 16 4 4" />
+          </svg>
           <input
             id="search"
             type="search"
@@ -36,7 +39,9 @@
           aria-controls="drawer"
           aria-expanded="false"
         >
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16M8 4v4m8 2v4m-6 2v4" /></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16M8 4v4m8 2v4m-6 2v4" />
+          </svg>
           <span data-i18n="Filters">Filters</span>
           <span id="filter-count" class="filter-count" hidden></span>
         </button>
@@ -51,12 +56,23 @@
         </button>
       </div>
       <div class="drawer-content">
-        <label><span data-i18n="Religion">Religion</span><select id="religion"></select></label>
-        <label><span data-i18n="Book">Book</span><select id="book"></select></label>
-        <label><span id="theme-label" data-i18n="Theme">Theme</span><select id="theme"></select></label>
+        <label
+          ><span data-i18n="Religion">Religion</span
+          ><select id="religion"></select
+        ></label>
+        <label
+          ><span data-i18n="Book">Book</span
+          ><select id="book"></select
+        ></label>
+        <label
+          ><span id="theme-label" data-i18n="Theme">Theme</span
+          ><select id="theme"></select
+        ></label>
         <div class="drawer-actions">
           <button id="drawer-clear" data-i18n="Clear filters">Clear filters</button>
-          <button id="drawer-done" class="primary-button" data-i18n="Show results">Show results</button>
+          <button id="drawer-done" class="primary-button" data-i18n="Show results">
+            Show results
+          </button>
         </div>
       </div>
     </dialog>

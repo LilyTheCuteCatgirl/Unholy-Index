@@ -193,6 +193,7 @@ function renderNav() {
       const b = el("button", "section-tab", tr(t));
 
       b.setAttribute("aria-pressed", String(section === v));
+
       b.onclick = () => switchSection(v);
 
       return b;
@@ -220,6 +221,7 @@ function routeURL() {
     url.searchParams.delete(name);
 
   url.hash = "";
+
   url.searchParams.set("section", section);
   url.searchParams.set("lang", LANG);
 
@@ -247,12 +249,14 @@ function navigate(change, { replace = false, scroll = true } = {}) {
   if (!loaded) return;
 
   clearTimeout(searchTimer);
+
   searchTimer = null;
 
   if (!replace) history.replaceState(snapshot(), "", location.href);
 
   activeEntry = "";
   searchSession = false;
+
   change();
   render(false);
 
@@ -266,12 +270,15 @@ function switchSection(value) {
   if (!Object.hasOwn(SECTIONS, value)) return;
 
   searchSession = false;
+
   navigate(() => {
     const query = $("search").value;
     const searching = Boolean(query.trim());
 
     section = value;
+
     resetFilters();
+
     view = searching ? "list" : "home";
     $("search").value = query;
   });
@@ -279,16 +286,20 @@ function switchSection(value) {
 
 function goHome() {
   searchSession = false;
+
   navigate(() => {
     resetFilters();
+
     view = "home";
   });
 }
 
 function showList(religion = "", theme = "") {
   searchSession = false;
+
   navigate(() => {
     resetFilters();
+
     filters.religion = religion;
     filters.theme = theme;
     view = "list";
@@ -297,20 +308,25 @@ function showList(religion = "", theme = "") {
 
 function localize() {
   document.documentElement.lang = LANG;
+
   document.querySelectorAll("[data-i18n]").forEach((n) => (n.textContent = tr(n.dataset.i18n)));
-  document.querySelectorAll("[data-language]").forEach((n) =>
-    n.setAttribute("aria-pressed", String(n.dataset.language === LANG)),
-  );
+
+  document
+    .querySelectorAll("[data-language]")
+    .forEach((n) => n.setAttribute("aria-pressed", String(n.dataset.language === LANG)));
 
   $("search").placeholder = tr("Search passages");
   $("search").title = tr("Search references or keywords...");
+
   $("search").setAttribute("aria-label", tr("Search passages"));
   $("home").setAttribute("aria-label", tr("Home"));
   $("menu").setAttribute("aria-label", tr("Open filters"));
   $("close-menu").setAttribute("aria-label", tr("Close filters"));
   $("section-nav").setAttribute("aria-label", tr("Sections"));
   $("back-top").setAttribute("aria-label", tr("Back to top"));
+
   $("back-top").title = tr("Back to top");
+
   document.querySelector(".language-switch").setAttribute("aria-label", tr("Language"));
 }
 
@@ -356,7 +372,9 @@ function overviewCard(items, religion = "", maxCount = 1) {
     heading.append(el("span", "overview-count", countLabel(items.length)));
 
   heading.append(icon("chevron"));
+
   heading.onclick = () => showList(religion);
+
   b.append(heading);
 
   if (!religion && stats.length) {
@@ -368,8 +386,10 @@ function overviewCard(items, religion = "", maxCount = 1) {
       el("span", "donut-total", String(items.length)),
       el("span", "muted", tr(items.length === 1 ? "entry" : "entries")),
     );
+
     donut.append(center);
     donut.setAttribute("aria-label", `${tr("Browse all passages")} (${countLabel(items.length)})`);
+
     donut.onclick = () => showList();
 
     const total = stats.reduce((n, [, v]) => n + v, 0);
@@ -383,12 +403,14 @@ function overviewCard(items, religion = "", maxCount = 1) {
       const color = CATEGORY_COLORS[c] ?? `hsl(${hash % 360} 45% 60%)`;
 
       stops.push(`${color} ${start}% ${end}%`);
+
       start = end;
 
       const row = el("button", "legend-row");
       const swatch = el("span", "legend-swatch");
 
       swatch.style.backgroundColor = color;
+
       row.append(
         swatch,
         el("span", "legend-label", label(c)),
@@ -399,12 +421,16 @@ function overviewCard(items, religion = "", maxCount = 1) {
         ),
         icon("chevron"),
       );
+
       row.onclick = () => showList("", c);
+
       legend.append(row);
     });
 
     donut.style.background = `conic-gradient(${stops.join(",")})`;
+
     layout.append(donut, legend);
+
     b.append(
       layout,
       el("span", "muted distribution-note", tr("Percentages are shares of category assignments.")),
@@ -421,10 +447,14 @@ function overviewCard(items, religion = "", maxCount = 1) {
 
       end.append(el("span", "theme-count", String(n)), icon("chevron"));
       heading.append(el("span", "", label(c)), end);
+
       bar.style.clipPath = `inset(0 ${100 - (100 * n) / maxCount}% 0 0 round 3px)`;
+
       track.append(bar);
       row.append(heading, track);
+
       row.onclick = () => showList(religion, c);
+
       chart.append(row);
     }
 
@@ -561,6 +591,7 @@ function actionBar(e, p = null, includeLink = true) {
   }
 
   buttonContent(share, "link", tr("Copy link"));
+
   share.onclick = () => copy(shareURL(e));
 
   if (includeLink) bar.append(share);
@@ -569,6 +600,7 @@ function actionBar(e, p = null, includeLink = true) {
     const button = el("button", "", tr("Copy passage"));
 
     buttonContent(button, "copy", tr("Copy passage"));
+
     button.disabled = p.text === null;
 
     button.onclick = () =>
@@ -671,6 +703,7 @@ function entryCard(e) {
     summary.append(el("span", "muted", tr("English fallback")));
 
   card.append(summary);
+
   card.addEventListener("toggle", () => {
     if (card.open && !card.querySelector(":scope > .expanded")) fillEntry(card, e, multi);
   });
@@ -724,9 +757,9 @@ function fillEntry(card, e, multi = e.passages.length > 1) {
 
   const tags = el("div", "entry-tags");
 
-    for (const c of e.categories) {
-      tags.append(el("span", "category-tag", label(c)));
-    }
+  for (const c of e.categories) {
+    tags.append(el("span", "category-tag", label(c)));
+  }
 
   panel.prepend(tags);
   panel.append(sourceList(e.sources ?? [], "Further reading"));
@@ -761,6 +794,7 @@ function highlight(target, value) {
 
     while (start !== -1) {
       ranges.push([start, start + term.length]);
+
       start = plain.indexOf(term, start + term.length);
     }
   }
@@ -776,6 +810,7 @@ function highlight(target, value) {
 
   positions.push(value.length);
   ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+
   let cursor = 0;
 
   for (const [a, b] of ranges) {
@@ -788,6 +823,7 @@ function highlight(target, value) {
       document.createTextNode(value.slice(cursor, start)),
       el("mark", "", value.slice(start, end)),
     );
+
     cursor = end;
   }
 
@@ -949,6 +985,7 @@ function renderList(target, items, previous) {
       el("h2", "", label(r)),
       el("span", "muted", countLabel(items.filter((e) => e.religion === r).length)),
     );
+
     group.append(heading);
 
     const works = religions.get(r);
@@ -976,6 +1013,7 @@ function renderList(target, items, previous) {
 
           if (previous?.openEntries?.includes(e.id) || e.id === activeEntry) {
             card.open = true;
+
             fillEntry(card, e);
           }
 
@@ -1000,7 +1038,12 @@ function openEntry(id) {
   if (!node) return;
 
   node.open = true;
-  fillEntry(node, entries.find((e) => e.id === id));
+
+  fillEntry(
+    node,
+    entries.find((e) => e.id === id),
+  );
+
   requestAnimationFrame(() => node.scrollIntoView({ block: "start" }));
 }
 
@@ -1010,9 +1053,13 @@ function openRandom(items) {
   const choices = items.length > 1 ? items.filter((e) => e.id !== activeEntry) : items;
   const entry = choices[Math.floor(Math.random() * choices.length)];
 
-  navigate(() => {
-    activeEntry = entry.id;
-  }, { scroll: false });
+  navigate(
+    () => {
+      activeEntry = entry.id;
+    },
+    { scroll: false },
+  );
+
   openEntry(entry.id);
 }
 
@@ -1028,7 +1075,9 @@ function renderToolbar(items) {
   $("count").textContent = countLabel(items.length);
   $("random").hidden = home || !items.length;
   $("random").textContent = tr("Random passage");
+
   $("active-filters").replaceChildren();
+
   $("filter-row").hidden = !selected.length && !$("search").value.trim();
 
   for (const [name, value] of selected) {
@@ -1037,11 +1086,14 @@ function renderToolbar(items) {
 
     chip.append(el("span", "", text ?? value), icon("close"));
     chip.setAttribute("aria-label", `${tr("Remove filter")}: ${text ?? value}`);
-    chip.onclick = () => navigate(() => {
-      filters[name] = "";
 
-      if (name === "religion") filters.book = "";
-    });
+    chip.onclick = () =>
+      navigate(() => {
+        filters[name] = "";
+
+        if (name === "religion") filters.book = "";
+      });
+
     $("active-filters").append(chip);
   }
 
@@ -1050,7 +1102,9 @@ function renderToolbar(items) {
 
     chip.append(el("span", "", $("search").value), icon("close"));
     chip.setAttribute("aria-label", tr("Clear search"));
+
     chip.onclick = () => navigate(() => ($("search").value = ""));
+
     $("active-filters").append(chip);
   }
 }
@@ -1080,10 +1134,12 @@ function render(preserve = true, restored = null) {
         (!filters.theme || e.categories.includes(filters.theme)) &&
         matches(e, terms),
     );
+
     renderList(target, items, previous);
   }
 
   visibleItems = items;
+
   renderToolbar(items);
 }
 
@@ -1097,6 +1153,7 @@ function readRoute() {
   section = Object.hasOwn(SECTIONS, requested) ? requested : "ethical_concern";
   view = params.get("view") === "list" ? "list" : "home";
   activeEntry = "";
+
   resetFilters();
 
   for (const name of Object.keys(filters)) filters[name] = params.get(name) ?? "";
@@ -1135,7 +1192,9 @@ $("menu").onclick = () => {
   drawer.showModal();
   $("menu").setAttribute("aria-expanded", "true");
 };
+
 $("close-menu").onclick = () => drawer.close();
+
 $("drawer-done").onclick = () => {
   if (view === "home") navigate(() => (view = "list"));
 
@@ -1146,6 +1205,7 @@ drawer.addEventListener("close", () => {
   $("menu").setAttribute("aria-expanded", "false");
   $("menu").focus();
 });
+
 drawer.addEventListener("click", (e) => {
   if (e.target !== drawer) return;
 
@@ -1156,10 +1216,12 @@ drawer.addEventListener("click", (e) => {
 });
 
 $("home").onclick = goHome;
+
 $("drawer-clear").onclick = () =>
   navigate(() => {
     Object.assign(filters, { religion: "", book: "", theme: "" });
   });
+
 $("random").onclick = () => openRandom(visibleItems);
 
 for (const name of ["religion", "book", "theme"])
@@ -1167,6 +1229,7 @@ for (const name of ["religion", "book", "theme"])
     const value = e.target.value;
 
     searchSession = false;
+
     navigate(() => {
       filters[name] = value;
 
@@ -1183,16 +1246,23 @@ for (const name of ["religion", "book", "theme"])
 
 $("search").addEventListener("input", () => {
   clearTimeout(searchTimer);
+
   searchTimer = setTimeout(() => {
     searchTimer = null;
+
     const first = !searchSession;
 
-    navigate(() => {
-      view = "list";
-    }, { replace: !first });
+    navigate(
+      () => {
+        view = "list";
+      },
+      { replace: !first },
+    );
+
     searchSession = document.activeElement === $("search");
   }, 140);
 });
+
 $("search").addEventListener("blur", () => {
   if (!searchTimer) searchSession = false;
 });
@@ -1213,6 +1283,7 @@ window.addEventListener("popstate", (event) => {
   if (!loaded) return;
 
   clearTimeout(searchTimer);
+
   searchTimer = null;
   searchSession = false;
 
@@ -1227,22 +1298,28 @@ window.addEventListener("popstate", (event) => {
 });
 
 history.scrollRestoration = "manual";
+
 $("back-top").onclick = () =>
   window.scrollTo({
     top: 0,
     behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
   });
+
 window.addEventListener("scroll", () => ($("back-top").hidden = window.scrollY < 600), {
   passive: true,
 });
 
 if ("ResizeObserver" in window)
   new ResizeObserver(() =>
-    document.documentElement.style.setProperty("--header-height", `${$("site-header").offsetHeight}px`),
+    document.documentElement.style.setProperty(
+      "--header-height",
+      `${$("site-header").offsetHeight}px`,
+    ),
   ).observe($("site-header"));
 
 async function init() {
   localize();
+
   $("count").textContent = tr("Loading…");
 
   try {
@@ -1257,6 +1334,7 @@ async function init() {
     const route = readRoute();
 
     loaded = true;
+
     render(false);
     history.replaceState(snapshot(), "", routeURL());
 
@@ -1264,7 +1342,9 @@ async function init() {
     else if (route.missing) $("results").prepend(el("p", "muted", tr("Entry not found.")));
   } catch (error) {
     console.error(error);
+
     $("page-meta").hidden = false;
+
     $("count").textContent = tr(
       "Could not load the database. Run the local server or check the build.",
     );
