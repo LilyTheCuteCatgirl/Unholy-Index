@@ -51,7 +51,6 @@ const ICONS = {
   close: "m6 6 12 12M18 6 6 18",
   copy: "M8 8h12v12H8zM16 8V4H4v12h4",
   link: "M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2m3 5a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2",
-  shuffle: "M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c5 0 7-12 12-12h3m-4-4 4 4-4 4",
   book: "M3 5h7l2 2 2-2h7v14h-7l-2 2-2-2H3zM12 7v14",
   external: "M13 4h7v7m0-7-10 10M10 4H4v16h16v-6",
 };
@@ -437,14 +436,8 @@ function overviewCard(items, religion = "", maxCount = 1) {
 
 function renderHome(target, items) {
   const intro = el("div", "overview-intro");
-  const introText = el("div");
-  const random = el("button", "compact-button");
 
-  introText.append(el("h2", "", tr(SECTIONS[section])), el("p", "muted", tr(INTRO[section])));
-  buttonContent(random, "shuffle", tr("Random passage"));
-  random.disabled = !items.length;
-  random.onclick = () => openRandom(items);
-  intro.append(introText, random);
+  intro.append(el("h2", "", tr(SECTIONS[section])), el("p", "muted", tr(INTRO[section])));
 
   const grid = el("div", "overview-grid");
 
@@ -612,51 +605,49 @@ function passagePanel(e, original, includeLink = true) {
 
   if (edition.length) quote.append(el("div", "muted edition", edition.join(" · ")));
 
-  panel.append(quote);
-
   if (p.context) {
-    const b = el("button", "context-button"),
-      context = el("div", "context-panel");
+    const b = el("button", "context-button");
+    const parts = [];
 
-    context.hidden = true;
-    context.lang = p.lang;
     buttonContent(b, "book", tr("Show surrounding context"));
     b.setAttribute("aria-expanded", "false");
 
-    for (const [value, selected] of [
-      [p.context.before, false],
-      [p.text, true],
-      [p.context.after, false],
-    ])
-      if (value) {
-        const part = el(
-          "div",
-          `verse context-body context-line${selected ? " context-selected" : ""}`,
-        );
+    for (const position of ["before", "after"]) {
+      const value = p.context[position];
 
-        verseText(part, value);
-        context.append(part);
-      }
+      if (!value) continue;
+
+      const part = el("div", `verse context-surrounding context-${position}`);
+
+      part.id = `context-${e.id}-${e.passages.indexOf(original)}-${position}`;
+      part.hidden = true;
+      part.lang = p.lang;
+
+      verseText(part, value);
+      parts.push(part);
+
+      if (position === "before") verse.before(part);
+      else verse.after(part);
+    }
+
+    b.setAttribute("aria-controls", parts.map((part) => part.id).join(" "));
 
     b.onclick = () => {
-      context.hidden = !context.hidden;
-      quote.hidden = !context.hidden;
+      const expanded = b.getAttribute("aria-expanded") !== "true";
 
-      b.setAttribute("aria-expanded", String(!context.hidden));
+      for (const part of parts) part.hidden = !expanded;
 
-      buttonContent(
-        b,
-        "book",
-        tr(context.hidden ? "Show surrounding context" : "Hide surrounding context"),
+      b.setAttribute("aria-expanded", String(expanded));
+
+      b.lastElementChild.textContent = tr(
+        expanded ? "Hide surrounding context" : "Show surrounding context",
       );
     };
 
-    if (edition.length) context.append(el("div", "muted edition", edition.join(" · ")));
-
-    panel.append(b, context);
+    panel.append(b);
   }
 
-  panel.append(sourceList(p.sources, "Sources"), actionBar(e, p, includeLink));
+  panel.append(quote, sourceList(p.sources, "Sources"), actionBar(e, p, includeLink));
 
   return panel;
 }
@@ -733,21 +724,9 @@ function fillEntry(card, e, multi = e.passages.length > 1) {
 
   const tags = el("div", "entry-tags");
 
-  for (const c of e.categories) {
-    const tag = el("button", "filter-chip", label(c));
-
-    tag.onclick = () => {
-      searchSession = false;
-      navigate(() => {
-        resetFilters();
-        section = e.type;
-        view = "list";
-        filters.religion = e.religion;
-        filters.theme = c;
-      });
-    };
-    tags.append(tag);
-  }
+    for (const c of e.categories) {
+      tags.append(el("span", "category-tag", label(c)));
+    }
 
   panel.prepend(tags);
   panel.append(sourceList(e.sources ?? [], "Further reading"));
@@ -1026,18 +1005,13 @@ function openEntry(id) {
 }
 
 function openRandom(items) {
-  if (!items.length) return;
+  if (view === "home" || !items.length) return;
 
   const choices = items.length > 1 ? items.filter((e) => e.id !== activeEntry) : items;
   const entry = choices[Math.floor(Math.random() * choices.length)];
 
   navigate(() => {
     activeEntry = entry.id;
-
-    if (view === "home") {
-      view = "list";
-      filters.religion = entry.religion;
-    }
   }, { scroll: false });
   openEntry(entry.id);
 }
@@ -1053,7 +1027,7 @@ function renderToolbar(items) {
   $("results-title").textContent = tr(SECTIONS[section]);
   $("count").textContent = countLabel(items.length);
   $("random").hidden = home || !items.length;
-  buttonContent($("random"), "shuffle", tr("Random passage"));
+  $("random").textContent = tr("Random passage");
   $("active-filters").replaceChildren();
   $("filter-row").hidden = !selected.length && !$("search").value.trim();
 
@@ -1182,16 +1156,10 @@ drawer.addEventListener("click", (e) => {
 });
 
 $("home").onclick = goHome;
-function clearFilters(includeSearch) {
+$("drawer-clear").onclick = () =>
   navigate(() => {
     Object.assign(filters, { religion: "", book: "", theme: "" });
-
-    if (includeSearch) $("search").value = "";
   });
-}
-
-$("clear-filters").onclick = () => clearFilters(true);
-$("drawer-clear").onclick = () => clearFilters(false);
 $("random").onclick = () => openRandom(visibleItems);
 
 for (const name of ["religion", "book", "theme"])

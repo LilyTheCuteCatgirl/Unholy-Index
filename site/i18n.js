@@ -7,7 +7,6 @@ const FR = {
   "Random passage": "Passage aléatoire",
   "Clear filters": "Effacer les filtres",
   "Show results": "Afficher les résultats",
-  "Clear all": "Tout effacer",
   "Remove filter": "Retirer le filtre",
   "Clear search": "Effacer la recherche",
   "Back to top": "Retour en haut",
