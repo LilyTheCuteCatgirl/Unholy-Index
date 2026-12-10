@@ -1038,3 +1038,47 @@ mark {
     }
   }
 }
+/* Give passages more reading space on phones. */
+@media (max-width: 620px) {
+  .religion-group {
+    border: 0;
+    overflow: visible;
+  }
+
+  .religion-title {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+
+  .collection-group {
+    padding: 12px 0;
+  }
+
+  .entry > .expanded {
+    padding: 8px;
+  }
+
+  .quote-block {
+    padding: 8px;
+  }
+
+  .comparison-grid > details.entry {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  .comparison-grid > .entry > summary {
+    padding: 10px 28px 10px 0;
+  }
+
+  .comparison-grid > .entry > .expanded {
+    padding: 8px 0 0;
+    border-top: 0;
+  }
+
+  .verse-line {
+    grid-template-columns: minmax(1.6em, max-content) minmax(0, 1fr);
+    column-gap: 0.5em;
+  }
+}
