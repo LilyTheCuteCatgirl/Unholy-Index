@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-a-raf-7-36-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Assigns enduring fire to those who deny divine signs arrogantly.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:36)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "But they who deny Our revelations and scorn them - each are rightful owners of the Fire; they will abide therein",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "34 And every nation hath its term, and when its term cometh, they cannot put it off an hour nor yet advance (it)\n35 O Children of Adam! When messengers of your own come unto you who narrate unto you My revelations, then whosoever refraineth from evil and amendeth - there shall no fear come upon them neither shall they grieve",
+        "after": "37 Who doeth greater wrong than he who inventeth a lie concerning Allah or denieth Our tokens. (For such) their appointed portion of the Book (of destiny) reacheth them till, when Our messengers come to gather them, they say: Where (now) is that to which ye cried beside Allah? They say: They have departed from us. And they testify against themselves that they were disbelievers\n38 He saith: Enter into the Fire among nations of the jinn and humankind who passed away before you. Every time a nation entereth, it curseth its sister (nation) till, when they have all been made to follow one another thither, the last of them saith unto the first of them: Our Lord! These led us astray, so give them double torment of the Fire. He saith: For each one there is double (torment), but ye know not"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Destine au feu durable ceux niant les signes divins par arrogance.",
+      "passages": [
+        {
+          "reference": "El-araf (7:36)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 7:34",
+          "text": "Ceux qui traitent mes signes de mensonges, ceux qui les dédaignent, seront livrés au feu et y demeureront éternellement.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/7/36?translations=31",
+              "label": "Muhammad Hamidullah · 7:36"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-A'raf (7:36)",
+          "context": {
+            "before": "32 Chaque nation a son terme. Quand leur terme est arrivé, les hommes ne sauraient ni le reculer ni l’avancer.\n33 O enfants d’Adam ! Il s’élèvera au milieu de vous des apôtres, ils vous réciteront mes enseignements. Quiconque craint le Seigneur et fait le bien sera à l’abri de toute crainte et ne sera point attristé.",
+            "after": "35 Qui est plus impie que celui qui forge des mensonges sur le compte de Dieu, ou qui traite ses signes d’imposture ? À ces hommes une part des biens de ce monde, conformément au Livre éternel, sera accordée jusqu’au moment où nos envoyés, en les recueillant, leur demanderont : Ou sont les idoles que vous invoquiez à côté de Dieu ? Ils répondront : Elles ont disparu ; et ils témoigneront ainsi eux-mêmes qu’ils étaient infidèles.\n36 Dieu leur dira : Entrez dans le feu pour rejoindre les générations des hommes et des génies qui ont disparu avant vous. Toutes les fois qu’une nouvelle génération y entre, elle maudit sa sœur jusqu’au moment ou elles seront toutes réunies ensemble ; la dernière dira alors en montrant la première : Seigneur, voilà ceux qui nous ont égarés, inflige-leur un double châtiment du feu ; et Dieu leur dira : Le double sera pour vous tous ; Mais vous l’ignorez."
+          }
+        }
+      ]
+    }
+  }
+}

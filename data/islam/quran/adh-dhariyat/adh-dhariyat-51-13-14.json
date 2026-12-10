@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-adh-dhariyat-51-13-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes deniers being tested or tormented over fire.",
+  "passages": [
+    {
+      "reference": "Adh-Dhariyat (51:13-14)",
+      "book": "Adh-Dhariyat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "13 (It is) the day when they will be tormented at the Fire\n14 (And it will be said unto them): Taste your torment (which ye inflicted). This is what ye sought to hasten",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11 Who are careless in an abyss\n12 They ask: When is the Day of Judgment",
+        "after": "15 Lo! those who keep from evil will dwell amid gardens and watersprings\n16 Taking that which their Lord giveth them; for lo! aforetime they were doers of good"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les négateurs éprouvés ou tourmentés sur le feu.",
+      "passages": [
+        {
+          "reference": "Qui éparpillent (51:13-14)",
+          "book": "Qui éparpillent",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 51:13-14",
+          "text": "13 Ce jour-là ils seront brûlés au feu.\n14 On leur dira : Subissez la peine que vous hâtiez.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/51",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/51/13-14?translations=31",
+              "label": "Muhammad Hamidullah · 51:13–14"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Adh-Dhariyat (51:13-14)",
+          "context": {
+            "before": "11 Les menteurs qui s’égarent dans la profondeur de l’ignorance.\n12 Ils demandent quand viendra le jour de la rétribution.",
+            "after": "15 Ceux qui craignent Dieu seront au milieu des jardins et des sources,\n16 Jouissant de ce que leur Seigneur leur a donné, parce qu’ils avaient pratiqué le bien."
+          }
+        }
+      ]
+    }
+  }
+}

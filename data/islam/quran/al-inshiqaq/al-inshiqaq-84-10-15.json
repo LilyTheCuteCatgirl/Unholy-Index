@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-inshiqaq-84-10-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes a condemned person calling for destruction and entering blazing fire.",
+  "passages": [
+    {
+      "reference": "Al-Inshiqaq (84:10-15)",
+      "book": "Al-Inshiqaq",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "10 But whoso is given his account behind his back\n11 He surely will invoke destruction\n12 And be thrown to scorching fire\n13 He verily lived joyous with his folk\n14 He verily deemed that he would never return (unto Allah)\n15 Nay, but lo! his Lord is ever looking on him",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9 And will return unto his folk in joy",
+        "after": "16 Oh, I swear by the afterglow of sunset"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit un condamné appelant à sa destruction et entrant dans un feu ardent.",
+      "passages": [
+        {
+          "reference": "Al-Inshiqaq (84:10-15)",
+          "book": "Al-Inshiqaq",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 84:10-15",
+          "text": "10 Celui à qui on donnera le livre de ses œuvres derrière le dos,\n11 Invoquera la mort,\n12 Pendant qu’il brûlera au feu.\n13 Sur la terre il se réjouissait au sein de sa famille ;\n14 Il s’imaginait qu’il ne comparaîtrait Jamais devant Dieu.\n15 Mais Dieu voyait tout.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/84",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/84/10-15?translations=31",
+              "label": "Muhammad Hamidullah · 84:10–15"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Inshiqaq (84:10-15)",
+          "context": {
+            "before": "9 Il retournera Joyeux à sa famille.",
+            "after": "16 Je ne jurerai pas par le crépuscule,"
+          }
+        }
+      ]
+    }
+  }
+}

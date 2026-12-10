@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ma-idah-5-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Permits Muslim men to marry chaste Jewish and Christian women without stating reciprocal permission for women.",
+  "passages": [
+    {
+      "reference": "Al-Ma'idah (5:5)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "This day are (all) good things made lawful for you. The food of those who have received the Scripture is lawful for you, and your food is lawful for them. And so are the virtuous women of the believers and the virtuous women of those who received the Scripture before you (lawful for you) when ye give them their marriage portions and live with them in honour, not in fornication, nor taking them as secret concubines. Whoso denieth the faith, his work is vain and he will be among the losers in the Hereafter",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3 Forbidden unto you (for food) are carrion and blood and swineflesh, and that which hath been dedicated unto any other than Allah, and the strangled, and the dead through beating, and the dead through falling from a height, and that which hath been killed by (the goring of) horns, and the devoured of wild beasts, saving that which ye make lawful (by the death-stroke), and that which hath been immolated unto idols. And (forbidden is it) that ye swear by the divining arrows. This is an abomination. This day are those who disbelieve in despair of (ever harming) your religion; so fear them not, fear Me! This day have I perfected your religion for you and completed My favour unto you, and have chosen for you as religion al-Islam. Whoso is forced by hunger, not by will, to sin: (for him) lo! Allah is Forgiving, Merciful\n4 They ask thee (O Muhammad) what is made lawful for them. Say: (all) good things are made lawful for you. And those beasts and birds of prey which ye have trained as hounds are trained, ye teach them that which Allah taught you; so eat of that which they catch for you and mention Allah's name upon it, and observe your duty to Allah. Lo! Allah is swift to take account",
+        "after": "6 O ye who believe! When ye rise up for prayer, wash you faces, and your hands up to the elbows, and lightly rub your heads and (wash) your feet up to the ankles. And if ye are unclean, purify yourselves. And if ye are sick or on a journey, or one of you cometh from the closet, or ye have had contact with women, and ye find not water, then go to clean, high ground and rub your faces and your hands with some of it. Allah would not place a burden on you, but He would purify you and would perfect His grace upon you, that ye may give thanks\n7 Remember Allah's grace upon you and His covenant by which He bound you when ye said: We hear and we obey; And keep your duty to Allah. Lo! He knoweth what is in the breasts (of men)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Autorise les musulmans à épouser des juives ou chrétiennes chastes sans permission réciproque explicite pour les musulmanes.",
+      "passages": [
+        {
+          "reference": "La Table (5:5)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 5:7",
+          "text": "Aujourd’hui on vous a permis tout ce qui est bon ; la nourriture de ceux qui ont reçu les Écritures est licite pour vous, et la vôtre C’est également pour eux. Il vous est permis d’épouser les filles honnêtes des croyants et de ceux qui ont reçu les Écritures avant vous, pourvu que vous leur donniez leur récompense. Vivez chastement avec elles, en vous gardant de la débauche et sans prendre de concubines. Celui qui trahira sa foi perdra le fruit de ses bonnes œuvres, et sera dans l’autre monde au nombre des malheureux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/5/5?translations=31",
+              "label": "Muhammad Hamidullah · 5:5"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ma'idah (5:5)",
+          "context": {
+            "before": "5 Aujourd’hui j’ai parfait votre religion et mis le comble à mes bienfaits pour vous. Il m’a plu de vous donner l’islam pour religion. Celui qui cédant à la nécessité de la faim, et sans dessein de mal faire, aura transgressé nos dispositions, celui-là sera absous, car Dieu est indulgent et miséricordieux.\n6 Ils te demanderont ce qui leur est permis. Réponds-leur : Les choses bonnes vous sont permises. La proie des animaux de chasse que vous aurez dressés à la manière des chiens, d’après la science que vous avez reçue de Dieu, vous est permise. Mangez ce qu’ils vous auront procuré en invoquant le nom de Dieu. Craignez-le, car il est prompt à faire rendre compte.",
+            "after": "8 Ô croyants ! quand vous vous disposez à faire la prière, lavez-vous le visage et les mains jusqu’au coude ; essuyez-vous la tête et les pieds jusqu’aux talons.\n9 Purifiez-vous après la cohabitation avec vos épouses ; mais lorsque vous êtes malades ou en voyage, lorsque vous venez de satisfaire vos besoins naturels, et lorsque vous aurez eu commerce avec une femme, si vous ne trouvez pas d’eau, frottez-vous le visage et les mains avec du sable fin et pur. Dieu ne veut vous Imposer aucune charge ; mais il veut vous rendre purs et mettre le comble à ses bienfaits, afin que vous lui soyez reconnaissants."
+          }
+        }
+      ]
+    }
+  }
+}

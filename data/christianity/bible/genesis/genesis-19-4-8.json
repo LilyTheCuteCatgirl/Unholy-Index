@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-19-4-8-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["sexual-ethics"],
+  "description": "When the men of Sodom demand that Lot hand over his guests for sex, Lot offers them his two daughters and tells the crowd it may do as it pleases with them.",
+  "passages": [
+    {
+      "reference": "Genesis 19:4-8",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:4 But before they lay down, the men of the city, the men of Sodom, surrounded the house, both young and old, all the people from every quarter.\n19:5 They called to Lot, and said to him, “Where are the men who came in to you this night? Bring them out to us, that we may have sex with them.”\n19:6 Lot went out to them through the door, and shut the door after himself.\n19:7 He said, “Please, my brothers, don’t act so wickedly.\n19:8 See now, I have two virgin daughters. Please let me bring them out to you, and you may do to them what seems good to you. Only don’t do anything to these men, because they have come under the shadow of my roof.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN19.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:3 He urged them greatly, and they came in with him, and entered into his house. He made them a feast, and baked unleavened bread, and they ate.",
+        "after": "19:9 They said, “Stand back!” Then they said, “This one fellow came in to live as a foreigner, and he appoints himself a judge. Now we will deal worse with you than with them!” They pressed hard on the man Lot, and came near to break the door."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Lorsque les hommes de Sodome exigent que Lot leur livre ses hôtes pour avoir des rapports sexuels avec eux, Lot leur propose ses deux filles et dit à la foule qu’elle peut en faire ce qu’elle voudra.",
+      "passages": [
+        {
+          "reference": "Genèse 19:4-8",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:4 Ils n’étaient pas encore couchés que les gens de la ville, les gens de Sodome, entourèrent la maison, depuis les enfants jusqu’aux vieillards; toute la population était accourue.\n19:5 Ils appelèrent Lot, et lui dirent: Où sont les hommes qui sont entrés chez toi cette nuit? Fais-les sortir vers nous, pour que nous les connaissions.\n19:6 Lot sortit vers eux à l’entrée de la maison, et ferma la porte derrière lui.\n19:7 Et il dit: Mes frères, je vous prie, ne faites pas le mal!\n19:8 Voici, j’ai deux filles qui n’ont point connu d’homme; je vous les amènerai dehors, et vous leur ferez ce qu’il vous plaira. Seulement, ne faites rien à ces hommes puisqu’ils sont venus à l’ombre de mon toit.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN19.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 19:4-8",
+          "context": {
+            "before": "19:3 Mais Lot les pressa tellement qu’ils vinrent chez lui et entrèrent dans sa maison. Il leur donna un festin, et fit cuire des pains sans levain. Et ils mangèrent.",
+            "after": "19:9 Ils dirent: Retire-toi! Ils dirent encore: Celui-ci est venu comme étranger, et il veut faire le juge! Eh bien, nous te ferons pis qu’à eux. Et, pressant Lot avec violence, ils s’avancèrent pour briser la porte."
+          }
+        }
+      ]
+    }
+  }
+}

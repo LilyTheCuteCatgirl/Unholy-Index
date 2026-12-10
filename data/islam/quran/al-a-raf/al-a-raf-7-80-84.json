@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-a-raf-7-80-84-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["lgbt-discrimination"],
+  "description": "Lot condemns men approaching men with desire rather than women; divine destruction follows.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:80-84)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "80 And Lot! (Remember) when he said unto his folk: Will ye commit abomination such as no creature ever did before you\n81 Lo! ye come with lust unto men instead of women. Nay, but ye are wanton folk\n82 And the answer of his people was only that they said (one to another): Turn them out of your township. They are folk, forsooth, who keep pure\n83 And We rescued him and his household, save his wife, who was of those who stayed behind\n84 And We rained a rain upon them. See now the nature of the consequence of evil-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "79 And (Salih) turned from them and said: O my people! I delivered my Lord's message unto you and gave you good advice, but ye love not good advisers",
+        "after": "85 And unto Midian (We sent) their brother, Shu'eyb. He said: O my people! Serve Allah. Ye have no other Allah save Him. Lo! a clear proof hath come unto you from your Lord; so give full measure and full weight and wrong not mankind in their goods, and work not confusion in the earth after the fair ordering thereof. That will be better for you, if ye are believers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Lot condamne les hommes désirant des hommes plutôt que des femmes ; une destruction divine suit.",
+      "passages": [
+        {
+          "reference": "El-araf (7:80-84)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 7:78-82",
+          "text": "78 Nous avons aussi envoyé Loth vers les siens. Il leur dit : Commettrez-vous des turpitudes qu’aucun peuple n’a jamais commises avant vous ?\n79 Abuserez-vous des hommes au lieu de femmes pour assouvir vos appétits charnels ? En vérité, vous êtes un peuple livré aux excès.\n80 Et quelle fut la réponse du peuple de Loth ? Ils se dirent les uns aux autres : Chassez-les (Loth et sa famille). Ce sont des gens qui se piquent d’être chastes.\n81 Nous sauvâmes Loth et sa famille, excepté sa femme, qui demeura en arrière.\n82 Nous fîmes pleuvoir sur eux une pluie… Regarde quelle a été la fin des coupables.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/7/80-84?translations=31",
+              "label": "Muhammad Hamidullah · 7:80–84"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-A'raf (7:80-84)",
+          "context": {
+            "before": "77 Saleh les laissa en disant : Je vous ai annonce l’avertissement de Dieu, et je vous ai donné des conseils ; mais vous n’aimez point ceux qui vous donnent des conseils.",
+            "after": "83 Nous avons envoyé vers les Madianites Choaïb leur frère, qui leur dit : O mon peuple ! Adore Dieu ; pourquoi adorerais-tu d’autres divinités que lui ? Un signe évident du ciel vous a apparu. Observez rigoureusement la mesure et le poids ; n’enlevez point aux hommes leur dû, ne commettez pas de désordres sur la terre quand tout y a déjà été disposé pour le mieux. Cela vous sera plus avantageux si vous voulez le croire."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-al-qiyamah-75-22-23--al-an-am-6-103-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "Faces look toward God in the afterlife, while vision is described as unable to encompass him.",
+  "explanation": "Al-Qiyamah describes radiant faces looking toward their Lord. Al-An'am states that sight cannot perceive or encompass God, while he perceives all sight.",
+  "passages": [
+    {
+      "reference": "Al-Qiyamah (75:22-23)",
+      "book": "Al-Qiyamah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "22 That day will faces be resplendent\n23 Looking toward their Lord",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20 Nay, but ye do love the fleeting Now\n21 And neglect the Hereafter",
+        "after": "24 And that day will other faces be despondent\n25 Thou wilt know that some great disaster is about to fall on them"
+      }
+    },
+    {
+      "reference": "Al-An'am (6:103)",
+      "book": "Al-An'am",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Vision comprehendeth Him not, but He comprehendeth (all) vision. He is the Subtile, the Aware",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "101 The Originator of the heavens and the earth! How can He have a child, when there is for Him no consort, when He created all things and is Aware of all things\n102 Such is Allah, your Lord. There is no Allah save Him, the Creator of all things, so worship Him. And He taketh care of all things",
+        "after": "104 Proofs have come unto you from your Lord, so whoso seeth, it is for his own good, and whoso is blind is blind to his own hurt. And I am not a keeper over you\n105 Thus do We display Our revelations that they may say (unto thee, Muhammad): \"Thou hast studied,\" and that We may make (it) clear for people who have knowledge"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Des visages regardent vers Dieu dans l'au-delà, alors que la vue ne peut le saisir.",
+      "explanation": "Al-Qiyamah décrit des visages rayonnants regardant vers leur Seigneur. Al-An'am affirme que la vue ne peut percevoir ou saisir Dieu, alors qu'il saisit toute vue.",
+      "passages": [
+        {
+          "reference": "La résurrection (75:22-23)",
+          "book": "La résurrection",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 75:22-23",
+          "text": "22 Ce jour-là, il y aura des visages qui brilleront d’un vif éclat,\n23 Et qui tourneront leurs regards vers leur Seigneur.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/75",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/75/22-23?translations=31",
+              "label": "Muhammad Hamidullah · 75:22–23"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Qiyamah (75:22-23)",
+          "context": {
+            "before": "20 Ne le faites pas dorénavant. Mais vous, hommes, vous aimez tous la prompte actualité (Le monde d’ici-bas).\n21 Et vous laissez là l’avenir (la vie future).",
+            "after": "24 Il y aura ce jour-là des visages ternes,\n25 Qui se douteront qu’une grande calamité va fondre sur eux."
+          }
+        },
+        {
+          "reference": "Le bétail (6:103)",
+          "book": "Le bétail",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 6:103",
+          "text": "Les regards des hommes ne sauraient l’atteindre ; lui il atteint tous les regards : Le Subtil, l’Instruit.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/6/103?translations=31",
+              "label": "Muhammad Hamidullah · 6:103"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-An'am (6:103)",
+          "context": {
+            "before": "101 Créateur du ciel et de la terre, comment aurait-il des enfants, lui qui n’a point de compagne, qui a créé toutes choses et qui connait toutes choses ?\n102 Celui-là est Dieu, votre Seigneur ; il n’y a point d’autre dieu que lui. Créateur de toutes choses, adorez-le ; Il veille sur toutes choses.",
+            "after": "104 L’évidence vous est venue de la part de votre Seigneur. Quiconque voit, voit à son propre profit ; quiconque est aveugle, l’est à son propre détriment. Moi, je ne suis point votre gardien.\n105 C’est ainsi que nous nous servons de nos signes (versets), afin qu’ils te disent : Tu as de l’instruction ; et afin que nous en instruisions ceux qui comprennent."
+          }
+        }
+      ]
+    }
+  }
+}

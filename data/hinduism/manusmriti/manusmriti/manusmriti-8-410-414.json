@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-410-414-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["slavery"],
+  "description": "Assigns compulsory service to Shudras, even after emancipation.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.410-414",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "8:410 (The king) should order a Vaisya to trade, to lend money, to cultivate the land, or to tend cattle, and a Sudra to serve the twice-born castes\n8:411 (Some wealthy) Brahmana shall compassionately support both a Kshatriya and a Vaisya, if they are distressed for a livelihood, employing them on work (which is suitable for) their (castes).\n8:412 But a Brahmana who, because he is powerful, out of greed makes initiated (men of the) twice-born (castes) against their will do the work of slaves, shall be fined by the king six hundred (panas).\n8:413 But a Sudra, whether bought or unbought, he may compel to do servile work; for he was created by the Self-existent (Svayambhu) to be the slave of a Brahmana.\n8:414 A Sudra, though emancipated by his master, is not released from servitude; since that is innate in him, who can set him free from it?",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:409 This decision in suits (brought) by passengers (holds good only) in case the boatmen are culpably negligent on the water; in the case of (an accident) caused by (the will of) the gods, no fine can be (inflicted on them).",
+        "after": "8:415 There are slaves of seven kinds, (viz.) he who is made a captive under a standard, he who serves for his daily food, he who is born in the house, he who is bought and he who is given, he who is inherited from ancestors, and he who is enslaved by way of punishment."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Impose aux Shudras un service obligatoire, même après leur affranchissement.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.410-414",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "8:410 Que (le roi) oblige les Vaisyas (à faire) le commerce, le prêt d'argent, la culture, l'élève du bétail, et les Soudras à servir les Dvidjas.\n8:411 Un Brahmane par charité devra aider un Kchatriya et un Vaisya dans l'indigence, en leur faisant exécuter les travaux propres (à leur caste respective).\n8:412 Si un Brahmane par avarice (abuse de) sa puissance pour contraindre malgré eux des Dvidjas ayant reçu l'initiation à faire œuvre servile, que le roi le punisse d'une amende de six cents (panas).\n8:413 Quant au Soudra, acheté ou non, qu'il l'oblige à faire œuvre servile, car il a été créé par l'Être existant de lui-même pour le service des Brahmanes.\n8:414 Un Soudra même affranchi par son maître n'est pas dégagé de la servitude ; car ce (caractère) étant inné en lui, qui donc pourrait l'effacer ?",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.410-414",
+          "context": {
+            "before": "8:409 Telle est la décision établie en cas de contestation des passagers, si les bateliers sont en faute pendant la traversée ; (quand l'accident est l'effet) de la fatalité, (ils ne doivent) aucune indemnité.",
+            "after": "8:415 Il y a sept espèces d'esclaves : celui qui a été fait prisonnier sous les drapeaux, celui qui entre au service pour la nourriture, celui qui est né dans la maison, celui qui est acheté et celui qui est donné, celui qui est transmis de père en fils (par héritage), et celui qui est devenu esclave par suite d'une amende (non payée)."
+          }
+        }
+      ]
+    }
+  }
+}

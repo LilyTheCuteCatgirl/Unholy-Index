@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-az-zukhruf-43-36-39-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes assigning a devil as a companion to those who turn away from remembrance of God.",
+  "passages": [
+    {
+      "reference": "Az-Zukhruf (43:36-39)",
+      "book": "Az-Zukhruf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "36 And he whose sight is dim to the remembrance of the Beneficent, We assign unto him a devil who becometh his comrade\n37 And lo! they surely turn them from the way of Allah, and yet they deem that they are rightly guided\n38 Till, when he cometh unto Us, he saith (unto his comrade): Ah, would that between me and thee there were the distance of the two horizons - an evil comrade\n39 And it profiteth you not this day, because ye did wrong, that ye will be sharers in the doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "35 And ornaments of gold. Yet all that would have been but a provision of the life of the world. And the Hereafter with your Lord would have been for those who keep from evil",
+        "after": "40 Canst thou (Muhammad) make the deaf to hear, or canst thou guide the blind or him who is in error manifest"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit l'attribution d'un démon comme compagnon à ceux se détournant du rappel de Dieu.",
+      "passages": [
+        {
+          "reference": "Ornement d’or (43:36-39)",
+          "book": "Ornement d’or",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 43:35-38",
+          "text": "35 Celui qui cherchera à se soustraire aux exhortations du Très-Haut, nous lui attacherons Satan avec une chaîne ; il sera son compagnon inséparable.\n36 Les démons détourneront les hommes du sentier de Dieu, et ils croiront cependant suivre le droit chemin,\n37 Jusqu’au moment où, arrivé devant nous, l’homme s’écriera : Plût à Dieu qu’il y eût entre moi et Satan la distance des deux levers du soleil ! Quel détestable compagnon que Satan !\n38 Mais ces regret ne vous serviront de rien dans ce jour ; si vous avec été injustes, vous serez encore compagnons dans le supplice.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/43",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/43/36-39?translations=31",
+              "label": "Muhammad Hamidullah · 43:36–39"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Az-Zukhruf (43:36-39)",
+          "context": {
+            "before": "34 Et des ORNEMENTS D’OR. Tout ceci n’est qu’une jouissance passagère de cette vie, car la vie future, ton Seigneur la réserve aux pieux.",
+            "after": "39 Saurais-tu, ô Mohammed ! faire entendre le sourd, et diriger l’aveugle et l’homme engagé évidement dans une fausse route ?"
+          }
+        }
+      ]
+    }
+  }
+}

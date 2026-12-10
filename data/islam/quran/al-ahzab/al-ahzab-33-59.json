@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ahzab-33-59-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Instructs believing women to draw outer garments around themselves to be recognized and avoid harassment.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:59)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O Prophet! Tell thy wives and thy daughters and the women of the believers to draw their cloaks close round them (when they go abroad). That will be better, so that they may be recognised and not annoyed. Allah is ever Forgiving, Merciful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "57 Lo! those who malign Allah and His messenger, Allah hath cursed them in the world and the Hereafter, and hath prepared for them the doom of the disdained\n58 And those who malign believing men and believing women undeservedly, they bear the guilt of slander and manifest sin",
+        "after": "60 If the hypocrites, and those in whose hearts is a disease, and the alarmists in the city do not cease, We verily shall urge thee on against them, then they will be your neighbours in it but a little while\n61 Accursed, they will be seized wherever found and slain with a (fierce) slaughter"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux croyantes de se couvrir de vêtements extérieurs pour être reconnues et éviter le harcèlement.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:59)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 33:59",
+          "text": "O prophète ! prescris à tes épouses, à tes filles et aux femmes des croyants de laisser tomber leur voile jusqu’en bas ; ainsi il sera plus facile d’obtenir qu’elles ne soient ni méconnues ni calomniées. Dieu est indulgent et miséricordieux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/33/59?translations=31",
+              "label": "Muhammad Hamidullah · 33:59"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ahzab (33:59)",
+          "context": {
+            "before": "57 Ceux qui offenseront Dieu et son envoyé seront maudits dans ce monde et dans l’autre, et voués au supplice ignominieux,\n58 Ceux qui font du mal aux croyants, hommes ou femmes, sans qu’ils l’aient mérité, commettent un mensonge et un énorme péché.",
+            "after": "60 Si les hypocrites, les hommes dont le cœur est atteint d’une maladie, et les propagateurs de fausses nouvelles à Médine, ne cessent leurs méfaits, nous t’exciterons contre eux pour les châtier, et nous ne les laisserons demeurer à côté de toi que très-peu de temps.\n61 Maudits en quelque lieu qu’ils soient, ils seront saisis et tués dans un carnage terrible."
+          }
+        }
+      ]
+    }
+  }
+}

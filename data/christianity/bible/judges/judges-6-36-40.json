@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-judges-6-36-40-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports dew appearing selectively on a fleece and then on the ground.",
+  "explanation": "Gideon requests two signs. First the fleece is wet while the ground remains dry; the next night the fleece stays dry while the ground becomes wet.",
+  "passages": [
+    {
+      "reference": "Judges 6:36-40",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:36 Gideon said to God, “If you will save Israel by my hand, as you have spoken,\n6:37 behold, I will put a fleece of wool on the threshing floor. If there is dew on the fleece only, and it is dry on all the ground, then I’ll know that you will save Israel by my hand, as you have spoken.”\n6:38 It was so; for he rose up early on the next day, and pressed the fleece together, and wrung the dew out of the fleece, a bowl full of water.\n6:39 Gideon said to God, “Don’t let your anger be kindled against me, and I will speak but this once. Please let me make a trial just this once with the fleece. Let it now be dry only on the fleece, and on all the ground let there be dew.”\n6:40 God did so that night; for it was dry on the fleece only, and there was dew on all the ground.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JDG06.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:35 He sent messengers throughout all Manasseh, and they also were gathered together to follow him. He sent messengers to Asher, to Zebulun, and to Naphtali; and they came up to meet them."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que la rosée apparaît sélectivement sur une toison, puis sur le sol.",
+      "explanation": "Gédéon demande deux signes. La toison est d'abord mouillée tandis que le sol reste sec ; la nuit suivante, la toison reste sèche tandis que le sol devient humide.",
+      "passages": [
+        {
+          "reference": "Juges 6:36-40",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:36 Gédéon dit à Dieu: Si tu veux délivrer Israël par ma main, comme tu l’as dit,\n6:37 voici, je vais mettre une toison de laine dans l’aire; si la toison seule se couvre de rosée et que tout le terrain reste sec, je connaîtrai que tu délivreras Israël par ma main, comme tu l’as dit.\n6:38 Et il arriva ainsi. Le jour suivant, il se leva de bon matin, pressa la toison, et en fit sortir la rosée, qui donna de l’eau plein une coupe.\n6:39 Gédéon dit à Dieu: Que ta colère ne s’enflamme point contre moi, et je ne parlerai plus que cette fois: Je voudrais seulement faire encore une épreuve avec la toison: que la toison seule reste sèche, et que tout le terrain se couvre de rosée.\n6:40 Et Dieu fit ainsi cette nuit-là. La toison seule resta sèche, et tout le terrain se couvrit de rosée.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JDG06.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 6:36-40",
+          "context": {
+            "before": "6:35 Il envoya des messagers dans tout Manassé, qui fut aussi convoqué pour marcher à sa suite. Il envoya des messagers dans Aser, dans Zabulon et dans Nephthali, qui montèrent à leur rencontre."
+          }
+        }
+      ]
+    }
+  }
+}

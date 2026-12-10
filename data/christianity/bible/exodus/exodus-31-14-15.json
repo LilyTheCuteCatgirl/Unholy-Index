@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-31-14-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes death for desecrating the Sabbath through work.",
+  "passages": [
+    {
+      "reference": "Exodus 31:14-15",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "31:14 You shall keep the Sabbath therefore, for it is holy to you. Everyone who profanes it shall surely be put to death; for whoever does any work therein, that soul shall be cut off from among his people.\n31:15 Six days shall work be done, but on the seventh day is a Sabbath of solemn rest, holy to the LORD. Whoever does any work on the Sabbath day shall surely be put to death.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO31.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "31:12 The LORD spoke to Moses, saying,\n31:13 “Speak also to the children of Israel, saying, ‘Most certainly you shall keep my Sabbaths; for it is a sign between me and you throughout your generations, that you may know that I am the LORD who sanctifies you.",
+        "after": "31:16 Therefore the children of Israel shall keep the Sabbath, to observe the Sabbath throughout their generations, for a perpetual covenant.\n31:17 It is a sign between me and the children of Israel forever; for in six days the LORD made heaven and earth, and on the seventh day he rested, and was refreshed.’”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la mort pour avoir profané le sabbat en travaillant.",
+      "passages": [
+        {
+          "reference": "Exode 31:14-15",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "31:14 Vous observerez le sabbat, car il sera pour vous une chose sainte. Celui qui le profanera, sera puni de mort; celui qui fera quelque ouvrage ce jour-là, sera retranché du milieu de son peuple.\n31:15 On travaillera six jours; mais le septième jour est le sabbat, le jour du repos, consacré à l’Éternel. Celui qui fera quelque ouvrage le jour du sabbat, sera puni de mort.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO31.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 31:14-15",
+          "context": {
+            "before": "31:12 L’Éternel parla à Moïse, et dit:\n31:13 Parle aux enfants d’Israël, et dis-leur: Vous ne manquerez pas d’observer mes sabbats, car ce sera entre moi et vous, et parmi vos descendants, un signe auquel on connaîtra que je suis l’Éternel qui vous sanctifie.",
+            "after": "31:16 Les enfants d’Israël observeront le sabbat, en le célébrant, eux et leurs descendants, comme une alliance perpétuelle.\n31:17 Ce sera entre moi et les enfants d’Israël un signe qui devra durer à perpétuité; car en six jours l’Éternel a fait les cieux et la terre, et le septième jour il a cessé son œuvre et il s’est reposé."
+          }
+        }
+      ]
+    }
+  }
+}

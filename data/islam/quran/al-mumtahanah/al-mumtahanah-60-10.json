@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-mumtahanah-60-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Prohibits returning believing female emigrants to unbelieving husbands and treats those marriages as unlawful.",
+  "passages": [
+    {
+      "reference": "Al-Mumtahanah (60:10)",
+      "book": "Al-Mumtahanah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! When believing women come unto you as fugitives, examine them. Allah is Best Aware of their faith. Then, if ye know them for true believers, send them not back unto the disbelievers. They are not lawful for them (the disbelievers), nor are they (the disbelievers) lawful for them. And give them (the disbelievers) that which they have spent (upon them). And it is no sin for you to marry such women when ye have given them their dues. And hold not to the ties of disbelieving women; and ask for (the return of) that which ye have spent; and let them (the disbelievers) ask for that which they have spent. That is the judgment of Allah. He judgeth between you. Allah is Knower, Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8 Allah forbiddeth you not those who warred not against you on account of religion and drove you not out from your homes, that ye should show them kindness and deal justly with them. Lo! Allah loveth the just dealers\n9 Allah forbiddeth you only those who warred against you on account of religion and have driven you out from your homes and helped to drive you out, that ye make friends of them. Whosoever maketh friends of them - (All) such are wrong-doers",
+        "after": "11 And if any of your wives have gone from you unto the disbelievers and afterward ye have your turn (of triumph), then give unto those whose wives have gone the like of that which they have spent, and keep your duty to Allah in Whom ye are believers\n12 O Prophet! If believing women come unto thee, taking oath of allegiance unto thee that they will ascribe no thing as partner unto Allah, and will neither steal nor commit adultery nor kill their children, nor produce any lie that they have devised between their hands and feet, nor disobey thee in what is right, then accept their allegiance and ask Allah to forgive them. Lo! Allah is Forgiving, Merciful"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Interdit de rendre les croyantes émigrées à leurs maris incroyants et considère ces mariages illicites.",
+      "passages": [
+        {
+          "reference": "Mise à l’épreuve (60:10)",
+          "book": "Mise à l’épreuve",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 60:10",
+          "text": "Lorsque des femmes croyantes, fuyant l’idolâtrie, viennent à vous, mettez leur foi à L’ÉPREUVE. Dieu connaît bien leur foi ; mais vous, éprouvez-les, et, si vous êtes sûrs qu’elles sont croyantes, ne les laissez plus retourner auprès des infidèles ; il n’est pas légitime qu’elles soient à eux, ni qu’eux soient leurs maris ; mais restituez ce qu’ils leur ont donné (leur dot). Il n’y a pas de crime pour vous à les épouser, mais assurez-leur leur dot. Ne gardez point les femmes infidèles, mais demandez la restitution de ce que vous leur avez donné à titre de dot, de même que les infidèles vous redemanderont ce qu’ils auront donné aux leurs. C’est un précepte que Dieu établit entre vous ; il est savant et sage.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/60",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/60/10?translations=31",
+              "label": "Muhammad Hamidullah · 60:10"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mumtahanah (60:10)",
+          "context": {
+            "before": "8 Dieu ne vous défend pas d’être bons et équitables envers ceux qui n’ont point combattu contre vous à cause de votre religion, et qui ne vous ont point bannis de vos foyers. Ils aiment ceux qui agissent avec équité.\n9 Mais il vous interdit toute liaison avec ceux qui vous ont combattus pour cause de religion, qui vous ont chassés de vos foyers, ou qui ont aidé les autres a le faire. Ceux qui les prendraient pour amis seraient des méchants.",
+            "after": "11 O vous qui croyez ! si quelqu’une de vos femmes disparaissait pour se rendre chez les infidèles, et que vous preniez un butin, restituez à ceux dont les femmes auraient fui la dot égale à celle de la femme qui a fui.\n12 O prophète ! si des femmes fidèles prêtent serment de fidélité entre tes mains, et s’engagent à ne point associer d’autres divinités à Dieu, à ne point dérober, à ne point commettre d’adultère, à ne point tuer leurs enfants, à ne point tenir de propos calomnieux, à ne point te désobéir en rien de ce qui est bon, accueille leur pacte, et implore le pardon de Dieu pour elles. Il est indulgent et miséricordieux."
+          }
+        }
+      ]
+    }
+  }
+}

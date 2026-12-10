@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-job-1-8-19-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God permits Satan to test Job, whose servants and children die during the test.",
+  "passages": [
+    {
+      "reference": "Job 1:8-19",
+      "book": "Job",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:8 The LORD said to Satan, “Have you considered my servant, Job? For there is no one like him on the earth, a blameless and an upright man, one who fears God, and turns away from evil.”\n1:9 Then Satan answered the LORD, and said, “Does Job fear God for nothing?\n1:10 Haven’t you made a hedge around him, and around his house, and around all that he has, on every side? You have blessed the work of his hands, and his substance is increased in the land.\n1:11 But stretch out your hand now, and touch all that he has, and he will renounce you to your face.”\n1:12 The LORD said to Satan, “Behold, all that he has is in your power. Only on himself don’t stretch out your hand.” So Satan went out from the presence of the LORD.\n1:13 It fell on a day when his sons and his daughters were eating and drinking wine in their oldest brother’s house,\n1:14 that a messenger came to Job, and said, “The oxen were plowing, and the donkeys feeding beside them,\n1:15 and the Sabeans attacked, and took them away. Yes, they have killed the servants with the edge of the sword, and I alone have escaped to tell you.”\n1:16 While he was still speaking, another also came and said, “The fire of God has fallen from the sky, and has burned up the sheep and the servants, and consumed them, and I alone have escaped to tell you.”\n1:17 While he was still speaking, another also came and said, “The Chaldeans made three bands, and swept down on the camels, and have taken them away, yes, and killed the servants with the edge of the sword; and I alone have escaped to tell you.”\n1:18 While he was still speaking, there came also another, and said, “Your sons and your daughters were eating and drinking wine in their oldest brother’s house,\n1:19 and behold, there came a great wind from the wilderness, and struck the four corners of the house, and it fell on the young men, and they are dead. I alone have escaped to tell you.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JOB01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:7 The LORD said to Satan, “Where have you come from?” Then Satan answered the LORD, and said, “From going back and forth on the earth, and from walking up and down in it.”",
+        "after": "1:20 Then Job arose, and tore his robe, and shaved his head, and fell down on the ground, and worshiped."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu autorise Satan à éprouver Job ; ses serviteurs et ses enfants meurent pendant l'épreuve.",
+      "passages": [
+        {
+          "reference": "Job 1:8-19",
+          "book": "Job",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:8 L’Éternel dit à Satan: As-tu remarqué mon serviteur Job? Il n’y a personne comme lui sur la terre; c’est un homme intègre et droit, craignant Dieu, et se détournant du mal.\n1:9 Et Satan répondit à l’Éternel: Est-ce d’une manière désintéressée que Job craint Dieu?\n1:10 Ne l’as-tu pas protégé, lui, sa maison, et tout ce qui est à lui? Tu as béni l’œuvre de ses mains, et ses troupeaux couvrent le pays.\n1:11 Mais étends ta main, touche à tout ce qui lui appartient, et je suis sûr qu’il te maudit en face.\n1:12 L’Éternel dit à Satan: Voici, tout ce qui lui appartient, je te le livre; seulement, ne porte pas la main sur lui. Et Satan se retira de devant la face de l’Éternel.\n1:13 Un jour que les fils et les filles de Job mangeaient et buvaient du vin dans la maison de leur frère aîné,\n1:14 il arriva auprès de Job un messager qui dit: Les bœufs labouraient et les ânesses paissaient à côté d’eux;\n1:15 des Sabéens se sont jetés dessus, les ont enlevés, et ont passé les serviteurs au fil de l’épée. Et je me suis échappé moi seul, pour t’en apporter la nouvelle.\n1:16 Il parlait encore, lorsqu’un autre vint et dit: Le feu de Dieu est tombé du ciel, a embrasé les brebis et les serviteurs, et les a consumés. Et je me suis échappé moi seul, pour t’en apporter la nouvelle.\n1:17 Il parlait encore, lorsqu’un autre vint et dit: Des Chaldéens, formés en trois bandes, se sont jetés sur les chameaux, les ont enlevés, et ont passé les serviteurs au fil de l’épée. Et je me suis échappé moi seul, pour t’en apporter la nouvelle.\n1:18 Il parlait encore, lorsqu’un autre vint et dit: Tes fils et tes filles mangeaient et buvaient du vin dans la maison de leur frère aîné;\n1:19 et voici, un grand vent est venu de l’autre côté du désert, et a frappé contre les quatre coins de la maison; elle s’est écroulée sur les jeunes gens, et ils sont morts. Et je me suis échappé moi seul, pour t’en apporter la nouvelle.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JOB01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Job 1:8-19",
+          "context": {
+            "before": "1:7 L’Éternel dit à Satan: D’où viens-tu? Et Satan répondit à l’Éternel: De parcourir la terre et de m’y promener.",
+            "after": "1:20 Alors Job se leva, déchira son manteau, et se rasa la tête; puis, se jetant par terre, il se prosterna,"
+          }
+        }
+      ]
+    }
+  }
+}

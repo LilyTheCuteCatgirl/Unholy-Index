@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-baqarah-2-72-73-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports a slain person being struck with part of a sacrificed cow as a sign of resurrection.",
+  "explanation": "After a killing and a dispute about it, God commands that the victim be struck with part of the cow. The passage presents this as a demonstration of how God brings the dead to life.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:72-73)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "72 And (remember) when ye slew a man and disagreed concerning it and Allah brought forth that which ye were hiding\n73 And We said: Smite him with some of it. Thus Allah bringeth the dead to life and showeth you His portents so that ye may understand",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "70 They said: Pray for us unto thy Lord that He make clear to us what (cow) she is. Lo! cows are much alike to us; and Lo! if Allah wills, we may be led aright\n71 (Moses) answered: Lo! He saith: Verily she is a cow unyoked; she plougheth not the soil nor watereth the tilth; whole and without mark. They said: Now thou bringest the truth. So they sacrificed her, though almost they did not",
+        "after": "74 Then, even after that, your hearts were hardened and became as rocks, or worse than rocks, for hardness. For indeed there are rocks from out which rivers gush, and indeed there are rocks which split asunder so that water floweth from them. And indeed there are rocks which fall down for the fear of Allah. Allah is not unaware of what ye do\n75 Have ye any hope that they will be true to you when a party of them used to listen to the word of Allah, then used to change it, after they had understood it, knowingly"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'une personne tuée est frappée avec une partie d'une vache sacrifiée comme signe de résurrection.",
+      "explanation": "Après un meurtre et une dispute à son sujet, Dieu ordonne de frapper la victime avec une partie de la vache. Le passage présente cela comme une démonstration de la manière dont Dieu ressuscite les morts.",
+      "passages": [
+        {
+          "reference": "La vache (2:72-73)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:67-68",
+          "text": "67 Rappelez-vous ce meurtre qui a été commis sur un homme d’entre vous ; ce meurtre était l’objet de vos disputes. Dieu fit voir au grand jour ce que vous cachiez.\n68 Nous ordonnâmes de frapper le mort avec un des membres de la vache ; c’est ainsi que Dieu ressuscite les morts et fait briller à vos yeux ses miracles ; peut-être finirez-vous par comprendre.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/72-73?translations=31",
+              "label": "Muhammad Hamidullah · 2:72–73"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:72-73)",
+          "context": {
+            "before": "65 Prie ton Seigneur de nous expliquer clairement quelle doit être cette vache, car nous trouvons bien des vaches qui se ressemblent, et nous ne serons bien dirigés dans notre choix que si Dieu le veut.\n66 - Dieu vous dit, reprit Moïse, que ce ne soit pas une vache fatiguée par le labourage ou l’arrosement des champs, mais une vache dont le mâle n’aura jamais approché ; qu’elle soit sans aucune tache. — Maintenant, dit le peuple, tu nous as dit la vérité. — Ils immolèrent la vache, et cependant peu s’en fallut qu’ils ne l’eussent point fait.",
+            "after": "69 Vos cœurs se sont endurcis depuis ; ils sont comme des rochers, et plus durs encore, car des rochers coulent des torrents ; les rochers se fendent et font jaillir l’eau ; il y en a qui s’affaissent par la crainte de Dieu, et certes Dieu n’est pas inattentif à vos actions.\n70 Désirez-vous maintenant, Ô musulmans ! Qu’ils (les Israélites de ce temps-ci) deviennent croyants pour vous (pour vous plaire) ? Un certain nombre d’entre eux cependant obéissaient à la parole de Dieu, mais par la suite ils l’altérèrent après l’avoir comprise, et ils le savaient bien."
+          }
+        }
+      ]
+    }
+  }
+}

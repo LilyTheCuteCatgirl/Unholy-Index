@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-furqan-25-11-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes deniers of the final hour chained in a confined place in blazing fire.",
+  "passages": [
+    {
+      "reference": "Al-Furqan (25:11-14)",
+      "book": "Al-Furqan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "11 Nay, but they deny (the coming of) the Hour, and for those who deny (the coming of) the Hour We have prepared a flame\n12 When it seeth them from afar, they hear the crackling and the roar thereof\n13 And when they are flung into a narrow place thereof, chained together, they pray for destruction there\n14 Pray not that day for one destruction, but pray for many destructions",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10 Blessed is He Who, if He will, will assign thee better than (all) that - Gardens underneath which rivers flow - and will assign thee mansions",
+        "after": "15 Say: Is that (doom) better or the Garden of Immortality which is promised unto those who ward off (evil)? It will be their reward and journey's end"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit ceux niant l'heure dernière enchaînés dans un espace clos en flammes.",
+      "passages": [
+        {
+          "reference": "Alforkan ou distinction (25:11-14)",
+          "book": "Alforkan ou distinction",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 25:12-15",
+          "text": "12 Mais ils traitent de mensonge l’arrivée de l’heure. Nous avons préparé un feu ardent pour ceux qui la traitent de mensonge.\n13 Lorsqu’il les verra de loin, ils l’entendront mugir de rage et ronfler.\n14 Et lorsqu’ils seront précipités daris un espace resserré, entassés les uns sur les autres, ils appelleront la mort.\n15 N’en appelez pas une seulement, appelez plusieurs genres de mort, leur dira-t-on.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/25",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/25/11-14?translations=31",
+              "label": "Muhammad Hamidullah · 25:11–14"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Furqan (25:11-14)",
+          "context": {
+            "before": "11 Béni soit celui qui, s’il lui plaît, peut te donner quelque chose de plus précieux que leurs biens, des jardins où coulent des eaux, et des palais.",
+            "after": "16 Dis-leur : Qu’est-ce qui vaut mieux, de ceci ou du jardin de l’éternité, qui a été promis aux hommes pieux, et qui doit leur servir de récompense et de terme de voyage ?"
+          }
+        }
+      ]
+    }
+  }
+}

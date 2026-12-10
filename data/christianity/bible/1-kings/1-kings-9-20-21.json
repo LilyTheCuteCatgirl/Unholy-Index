@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-kings-9-20-21-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Solomon imposes forced labor on surviving non-Israelite populations.",
+  "passages": [
+    {
+      "reference": "1 Kings 9:20-21",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:20 As for all the people who were left of the Amorites, the Hittites, the Perizzites, the Hivites, and the Jebusites, who were not of the children of Israel—\n9:21 their children who were left after them in the land, whom the children of Israel were not able utterly to destroy—of them Solomon raised a levy of bondservants to this day.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1KI09.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:18 Baalath, Tamar in the wilderness,\n9:19 all the storage cities that Solomon had, the cities for his chariots, the cities for his horsemen, and that which Solomon desired to build for his pleasure in Jerusalem, and in Lebanon, and in all the land of his dominion.",
+        "after": "9:22 But of the children of Israel Solomon made no bondservants; but they were the men of war, his servants, his princes, his captains, and rulers of his chariots and of his horsemen.\n9:23 These were the five hundred fifty chief officers who were over Solomon’s work, who ruled over the people who labored in the work."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Salomon impose le travail forcé aux populations non israélites survivantes.",
+      "passages": [
+        {
+          "reference": "1 Rois 9:20-21",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:20 Tout le peuple qui était resté des Amoréens, des Héthiens, des Phéréziens, des Héviens et des Jébusiens, ne faisant point partie des enfants d’Israël,\n9:21 leurs descendants qui étaient restés après eux dans le pays et que les enfants d’Israël n’avaient pu dévouer par interdit, Salomon les leva comme esclaves de corvée, ce qu’ils ont été jusqu’à ce jour.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1KI09.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 9:20-21",
+          "context": {
+            "before": "9:18 Baalath, et Thadmor, au désert dans le pays,\n9:19 toutes les villes servant de magasins et lui appartenant, les villes pour les chars, les villes pour la cavalerie, et tout ce qu’il plut à Salomon de bâtir à Jérusalem, au Liban, et dans tout le pays dont il était le souverain.",
+            "after": "9:22 Mais Salomon n’employa point comme esclaves les enfants d’Israël; car ils étaient des hommes de guerre, ses serviteurs, ses chefs, ses officiers, les commandants de ses chars et de sa cavalerie.\n9:23 Les chefs préposés par Salomon sur les travaux étaient au nombre de cinq cent cinquante, chargés de surveiller les ouvriers."
+          }
+        }
+      ]
+    }
+  }
+}

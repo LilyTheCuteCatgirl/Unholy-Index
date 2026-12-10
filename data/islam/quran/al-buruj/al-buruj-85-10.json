@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-buruj-85-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Threatens hellfire for persecutors of believers who do not repent.",
+  "passages": [
+    {
+      "reference": "Al-Buruj (85:10)",
+      "book": "Al-Buruj",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! they who persecute believing men and believing women and repent not, theirs verily will be the doom of hell, and theirs the doom of burning",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8 They had naught against them save that they believed in Allah, the Mighty, the Owner of Praise\n9 Him unto Whom belongeth the Sovereignty of the heavens and the earth; and Allah is of all things the Witness",
+        "after": "11 Lo! those who believe and do good works, theirs will be Gardens underneath which rivers flow. That is the Great Success\n12 Lo! the punishment of thy Lord is stern"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace de feu infernal les persécuteurs des croyants qui ne se repentent pas.",
+      "passages": [
+        {
+          "reference": "Les signes célestes (85:10)",
+          "book": "Les signes célestes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 85:10",
+          "text": "Ceux qui faisaient subir des tourments aux fidèles des deux sexes, qui n’ont pas fait pénitence, subiront les tourments de la géhenne, les tourments du feu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/85",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/85/10?translations=31",
+              "label": "Muhammad Hamidullah · 85:10"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Buruj (85:10)",
+          "context": {
+            "before": "8 Ils ne les ont tourmentés que parce que ceux-ci croyaient en Dieu puissant et glorieux,\n9 En Dieu à qui appartient l’empire des cieux et de la terre, et qui est témoin de toutes les actions.",
+            "after": "11 Ceux qui auront cru et pratiqué le bien auront pour récompense les jardins baignés de cours d’eau. Ce sera un bonheur immense.\n12 La vengeance de ton Seigneur sera terrible."
+          }
+        }
+      ]
+    }
+  }
+}

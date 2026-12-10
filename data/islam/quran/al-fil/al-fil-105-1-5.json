@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-fil-105-1-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes God destroying the army of the elephant through birds carrying stones.",
+  "passages": [
+    {
+      "reference": "Al-Fil (105:1-5)",
+      "book": "Al-Fil",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 Hast thou not seen how thy Lord dealt with the owners of the Elephant\n2 Did He not bring their stratagem to naught\n3 And send against them swarms of flying creatures\n4 Which pelted them with stones of baked clay\n5 And made them like green crops devoured (by cattle)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Dieu détruisant l'armée de l'éléphant par des oiseaux portant des pierres.",
+      "passages": [
+        {
+          "reference": "L’Éléphant (105:1-5)",
+          "book": "L’Éléphant",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 105:1-5",
+          "text": "1 As-tu vu comment le Seigneur a traité les hommes à L’ÉLÉPHANT ?\n2 N’a-t-il pas dérouté leurs stratagèmes ?\n3 N’a-t-il pas envoyé contre eux les oiseaux ababils,\n4 Qui leur lançaient des pierres portant des marques imprimées au ciel.\n5 Il en a fait comme de la balle dont la grain a été mangé.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/105",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/105/1-5?translations=31",
+              "label": "Muhammad Hamidullah · 105:1–5"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Fil (105:1-5)"
+        }
+      ]
+    }
+  }
+}

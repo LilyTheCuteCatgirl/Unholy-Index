@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-5-147-149-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Denies women independence throughout life and requires male guardianship.",
+  "passages": [
+    {
+      "reference": "Manusmriti 5.147-149",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "5:147 By a girl, by a young woman, or even by an aged one, nothing must be done independently, even in her own house.\n5:148 In childhood a female must be subject to her father, in youth to her husband, when her lord is dead to her sons; a woman must never be independent.\n5:149 She must not seek to separate herself from her father, husband, or sons; by leaving them she would make both (her own and her husband's) families contemptible.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:145 Though he may be (already) pure, let him sip water after sleeping, sneezing, eating, spitting, telling untruths, and drinking water, likewise when he is going to study the Veda.\n5:146 Thus the rules of personal purification for men of all castes, and those for cleaning (inanimate) things, have been fully declared to you: hear now the duties of women.",
+        "after": "5:150 She must always be cheerful, clever in (the management of her) household affairs, careful in cleaning her utensils, and economical in expenditure.\n5:151 Him to whom her father may give her, or her brother with the father's permission, she shall obey as long as he lives, and when he is dead, she must not insult (his memory)."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Refuse aux femmes toute indépendance et les soumet à une tutelle masculine.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 5.147-149",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "5:147 Une petite fille, une jeune femme, une femme mûre, ne doivent jamais rien faire de leur propre autorité, même dans leur maison.\n5:148 Dans l'enfance la femme doit être dépendante de son père, dans la jeunesse, de son époux, (et) si son mari est mort, de ses fils; elle ne doit jamais jouir de l'indépendance.\n5:149 Elle ne doit jamais souhaiter d'être séparée de son père, de son époux et de ses enfants ; car en se séparant d'eux, elle déshonorerait deux familles.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre5.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 5.147-149",
+          "context": {
+            "before": "5:145 Bien que (déjà) pur, on doit se rincer la bouche après avoir dormi, éternué, mangé, craché, dit un mensonge ou bu de l'eau, et aussi quand on va réciter le Véda.\n5:146 On vous a exposé complètement la règle de la purification pour toutes les castes, ainsi que (celle de) la purification des objets ; apprenez maintenant les devoirs des femmes.",
+            "after": "5:150 Qu'elle soit toujours gaie, entendue dans les travaux du ménage, soigneuse de l'entretien du mobilier, modérée dans ses dépenses.\n5:151 Celui auquel elle a été donnée par son père, ou par son frère avec l'autorisation du père, elle doit lui obéir de son vivant, et ne pas l'outrager après sa mort."
+          }
+        }
+      ]
+    }
+  }
+}

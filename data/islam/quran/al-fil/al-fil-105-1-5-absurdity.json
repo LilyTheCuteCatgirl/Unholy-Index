@@ -1,0 +1,51 @@
+{
+  "id": "islam-quran-al-fil-105-1-5-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports flocks of birds pelting the army of the elephant with stones of baked clay.",
+  "explanation": "God sends birds in flocks carrying stones against the army of the elephant. The resulting condition of the army is compared to eaten straw.",
+  "passages": [
+    {
+      "reference": "Al-Fil (105:1-5)",
+      "book": "Al-Fil",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 Hast thou not seen how thy Lord dealt with the owners of the Elephant\n2 Did He not bring their stratagem to naught\n3 And send against them swarms of flying creatures\n4 Which pelted them with stones of baked clay\n5 And made them like green crops devoured (by cattle)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que des volées d'oiseaux lancent des pierres d'argile cuite contre l'armée de l'éléphant.",
+      "explanation": "Dieu envoie des oiseaux en volées lançant des pierres contre l'armée de l'éléphant. L'état qui en résulte est comparé à de la paille mâchée.",
+      "passages": [
+        {
+          "reference": "L’Éléphant (105:1-5)",
+          "book": "L’Éléphant",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 105:1-5",
+          "text": "1 As-tu vu comment le Seigneur a traité les hommes à L’ÉLÉPHANT ?\n2 N’a-t-il pas dérouté leurs stratagèmes ?\n3 N’a-t-il pas envoyé contre eux les oiseaux ababils,\n4 Qui leur lançaient des pierres portant des marques imprimées au ciel.\n5 Il en a fait comme de la balle dont la grain a été mangé.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/105",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/105/1-5?translations=31",
+              "label": "Muhammad Hamidullah · 105:1–5"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Fil (105:1-5)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-waqiah-56-41-56-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the condemned surrounded by scorching wind and boiling water and eating Zaqqum.",
+  "passages": [
+    {
+      "reference": "Al-Waqiah (56:41-56)",
+      "book": "Al-Waqiah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "41 And those on the left hand: What of those on the left hand\n42 In scorching wind and scalding water\n43 And shadow of black smoke\n44 Neither cool nor refreshing\n45 Lo! heretofore they were effete with luxury\n46 And used to persist in the awful sin\n47 And they used to say: When we are dead and have become dust and bones, shall we then, forsooth, be raised again\n48 And also our forefathers\n49 Say (unto them, O Muhammad): Lo! those of old and those of later time\n50 Will all be brought together to the tryst of an appointed day\n51 Then lo! ye, the erring, the deniers\n52 Ye verily will eat of a tree called Zaqqum\n53 And will fill your bellies therewith\n54 And thereon ye will drink of boiling water\n55 Drinking even as the camel drinketh\n56 This will be their welcome on the Day of Judgment",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "40 And a multitude of those of later time",
+        "after": "57 We created you. Will ye then admit the truth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les condamnés entourés de vent brûlant et d'eau bouillante, mangeant du Zaqqoum.",
+      "passages": [
+        {
+          "reference": "L’événement (56:41-56)",
+          "book": "L’événement",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 56:40-56",
+          "text": "40 Et les hommes de la gauche (oh ! les hommes de la gauche !)\n41 Seront au milieu d’un vent pestilentiel et de l’eau bouillante,\n42 Dans l’ombre d’une fumée noire,\n43 Dans l’ombre qui n’est ni fraîche ni agréable.\n44 Autrefois ils menaient une vie pleine d’aisance.\n45 Ils persévéraient dans une haine implacable,\n46 Et disaient :\n47 Quand nous serons morts, quand nous serons devenus poussière.et os, serons-nous ranimés de nouveau,\n48 Ainsi que nos pères les anciens ?\n49 Dis : Les anciens comme les modernes\n50 Seront infailliblement rassemblés au rendez-vous du jour fixé d’avance.\n51 Puis, vous, hommes plongés dans l’erreur, vous qui ne croyez point,\n52 Vous mangerez le fruit d’un arbre, le fruit du Zakkoum.\n53 Vous vous en remplirez le ventre.\n54 Ensuite vous boirez de l’eau bouillante,\n55 Comme boit un chameau altéré de soif.\n56 Tel sera leur festin au jour de la rétribution.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/56",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/56/41-56?translations=31",
+              "label": "Muhammad Hamidullah · 56:41–56"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Waqiah (56:41-56)",
+          "context": {
+            "before": "39 Et un grand nombre parmi les modernes.",
+            "after": "57 Nous vous avons créés ; et pourquoi ne croiriez-vous pas à la résurrection ?"
+          }
+        }
+      ]
+    }
+  }
+}

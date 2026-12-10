@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-leviticus-27-1-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Assigns lower sanctuary vow valuations to females than males in corresponding age groups.",
+  "passages": [
+    {
+      "reference": "Leviticus 27:1-7",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27:1 The LORD spoke to Moses, saying,\n27:2 “Speak to the children of Israel, and say to them, ‘When a man consecrates a person to the LORD in a vow, according to your valuation,\n27:3 your valuation of a male from twenty years old to sixty years old shall be fifty shekels of silver, according to the shekel of the sanctuary.\n27:4 If she is a female, then your valuation shall be thirty shekels.\n27:5 If the person is from five years old to twenty years old, then your valuation shall be for a male twenty shekels, and for a female ten shekels.\n27:6 If the person is from a month old to five years old, then your valuation shall be for a male five shekels of silver, and for a female your valuation shall be three shekels of silver.\n27:7 If the person is from sixty years old and upward; if he is a male, then your valuation shall be fifteen shekels, and for a female ten shekels.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LEV27.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "27:8 But if he is poorer than your valuation, then he shall be set before the priest, and the priest shall assign a value to him. The priest shall assign a value according to his ability to pay."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Fixe une valeur moindre aux femmes qu'aux hommes de même âge pour les vœux au sanctuaire.",
+      "passages": [
+        {
+          "reference": "Lévitique 27:1-7",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27:1 L’Éternel parla à Moïse, et dit:\n27:2 Parle aux enfants d’Israël, et tu leur diras: Lorsqu’on fera des vœux, s’il s’agit de personnes, elles seront à l’Éternel d’après ton estimation.\n27:3 Si tu as à faire l’estimation d’un mâle de vingt à soixante ans, ton estimation sera de cinquante sicles d’argent, selon le sicle du sanctuaire;\n27:4 si c’est une femme, ton estimation sera de trente sicles.\n27:5 De cinq à vingt ans, ton estimation sera de vingt sicles pour un mâle, et de dix sicles pour une fille.\n27:6 D’un mois à cinq ans, ton estimation sera de cinq sicles d’argent pour un mâle, et de trois sicles d’argent pour une fille.\n27:7 De soixante ans et au-dessus, ton estimation sera de quinze sicles pour un mâle, et de dix sicles pour une femme.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LEV27.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 27:1-7",
+          "context": {
+            "after": "27:8 Si celui qui a fait le vœu est trop pauvre pour payer ton estimation, on le présentera au sacrificateur, qui le taxera, et le sacrificateur fera une estimation en rapport avec les ressources de cet homme."
+          }
+        }
+      ]
+    }
+  }
+}

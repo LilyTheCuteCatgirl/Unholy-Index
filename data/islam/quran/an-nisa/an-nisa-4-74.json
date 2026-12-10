@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-74-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Promises a great reward to those who fight in God's cause, whether killed or victorious.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:74)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Let those fight in the way of Allah who sell the life of this world for the other. Whoso fighteth in the way of Allah, be he slain or be he victorious, on him We shall bestow a vast reward",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "72 Lo! among you there is he who loitereth; and if disaster overtook you, he would say: Allah hath been gracious unto me since I was not present with them\n73 And if a bounty from Allah befell you, he would surely cry, as if there had been no love between you and him: Oh, would that I had been with them, then should I have achieved a great success",
+        "after": "75 How should ye not fight for the cause of Allah and of the feeble among men and of the women and the children who are crying: Our Lord! Bring us forth from out this town of which the people are oppressors! Oh, give us from thy presence some protecting friend! Oh, give us from Thy presence some defender\n76 Those who believe do battle for the cause of Allah; and those who disbelieve do battle for the cause of idols. So fight the minions of the devil. Lo! the devil's strategy is ever weak"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Promet une grande récompense à ceux qui combattent pour Dieu, qu'ils meurent ou triomphent.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:74)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:76",
+          "text": "Que ceux qui sacrifient la vie d’ici-bas à la vie future combattent dans la voie de Dieu ; qu’ils succombent ou qu’ils soient vainqueurs, nous leur donnerons une récompense généreuse.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/74?translations=31",
+              "label": "Muhammad Hamidullah · 4:74"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:74)",
+          "context": {
+            "before": "74 Il y aura parmi vous tel qui se traînera lentement à votre suite. Si vous éprouvez des revers, il dira : Dieu m’a témoigné une grâce particulière, en ce que je n’ai point assisté au combat.\n75 S’il vous arrive une faveur de Dieu, qui vous donne la victoire, il dira (comme si aucune amitié n’existait entre vous et lui) : Plût à Dieu que j’eusse combattu avec eux ! J’aurais emporté un riche butin.",
+            "after": "77 Et pourquoi ne combattriez-vous pas dans le sentier du Seigneur, quand les faibles, les. femmes, les enfants, s’écrient : Seigneur, tire-sous de cette ville aux habitants oppresseurs, envoie-nous un défenseur de ta part, donne-nous un protecteur !\n78 Les croyants combattent dans le sentier de Dieu, et les infidèles dans le chemin de Thagout. Combattez donc les suppôts de Satan, et certes les stratagèmes de Satan seront impuissants."
+          }
+        }
+      ]
+    }
+  }
+}

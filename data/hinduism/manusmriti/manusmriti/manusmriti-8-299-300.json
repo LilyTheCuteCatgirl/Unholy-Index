@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-299-300-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["disproportionate-punishment"],
+  "description": "Permits beating wives, sons, slaves, pupils and younger brothers for faults.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.299-300",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "8:299 A wife, a son, a slave, a pupil, and a (younger) brother of the full blood, who have committed faults, may be beaten with a rope or a split bamboo,\n8:300 But on the back part of the body (only), never on a noble part; he who strikes them otherwise will incur the same guilt as a thief.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:297 For injuring small cattle the fine (shall be) two hundred (panas); the fine for beautiful wild quadrupeds and birds shall amount to fifty (panas).\n8:298 For donkeys, sheep, and goats the fine shall be five mashas; but the punishment for killing a dog or a pig shall be one masha.",
+        "after": "8:301 Thus the whole law of assault (and hurt) has been declared completely; I will now explain the rules for the decision (in cases) of theft.\n8:302 Let the king exert himself to the utmost to punish thieves; for, if he punishes thieves, his fame grows and his kingdom prospers."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Autorise les coups envers épouses, fils, esclaves, élèves et frères cadets pour leurs fautes.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.299-300",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "8:299 Une femme, un fils, un esclave, un élève, un (jeune) frère utérin, peuvent être châtiés pour une faute commise, avec une corde ou une canne de bambou,\n8:300 Mais (seulement) sur la partie postérieure du corps, jamais sur la tête; quiconque frappe autrement encourt la même peine qu'un voleur.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.299-300",
+          "context": {
+            "before": "8:297 Pour du menu bétail écrasé, l'amende (est) de deux cents (panas) ; pour de jolis quadrupèdes ou oiseaux sauvages, l'amende sera de cinquante (panas).\n8:298 Pour des ânes, chèvres et brebis, l'amende sera de cinq mâchas; pour la mort d'un chien ou d'un porc, l'amende sera d'un mâcha.",
+            "after": "8:301 Ainsi vous a été exposée complètement la loi concernant les voies de fait; je vais maintenant déclarer la règle pour fixer la peine du vol.\n8:302 Que le roi fasse tous ses efforts pour réprimer les voleurs; car par la répression du vol s'accroissent sa gloire et sa puissance."
+          }
+        }
+      ]
+    }
+  }
+}

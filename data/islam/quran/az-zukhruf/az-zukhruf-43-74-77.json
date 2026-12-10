@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-az-zukhruf-43-74-77-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes criminals abiding in hell without relief, asking for death and being denied it.",
+  "passages": [
+    {
+      "reference": "Az-Zukhruf (43:74-77)",
+      "book": "Az-Zukhruf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "74 Lo! the guilty are immortal in hell's torment\n75 It is not relaxed for them, and they despair therein\n76 We wronged them not, but they it was who did the wrong\n77 And they cry: O master! Let thy Lord make an end of us. He saith: Lo! here ye must remain",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "73 Therein for you is fruit in plenty whence to eat",
+        "after": "78 We verily brought the Truth unto you, but ye were, most of you, averse to the Truth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les criminels demeurant en enfer sans soulagement, réclamant la mort sans l'obtenir.",
+      "passages": [
+        {
+          "reference": "Ornement d’or (43:74-77)",
+          "book": "Ornement d’or",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 43:74-77",
+          "text": "74 Les méchants éprouveront éternellement le supplice de la géhenne.\n75 On ne le leur adoucira pas, ils seront hors de tout espoir du salut.\n76 Ce n’est pas nous qui les avons traités injustement, ils ont été iniques envers eux-mêmes.\n77 Ils crieront : O Malek ! que ton Seigneur mette un terme à nos supplices ! — Non, répondra-t-il, vous y resterez.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/43",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/43/74-77?translations=31",
+              "label": "Muhammad Hamidullah · 43:74–77"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Az-Zukhruf (43:74-77)",
+          "context": {
+            "before": "73 Vous y avez des fruits en abondance : nourrissez-vous-en.",
+            "after": "78 Nous vous apportâmes la vérité ; mais la plupart d’entre vous conçurent de la répugnance pour la vérité."
+          }
+        }
+      ]
+    }
+  }
+}

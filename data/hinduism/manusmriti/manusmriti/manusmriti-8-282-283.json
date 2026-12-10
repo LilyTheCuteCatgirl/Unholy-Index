@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-282-283-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes mutilation for specified insults or physical contact against caste superiors.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.282-283",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "8:282 If out of arrogance he spits (on a superior), the king shall cause both his lips to be cut off; if he urines (on him), the penis; if he breaks wind (against him), the anus.\n8:283 If he lays hold of the hair (of a superior), let the (king) unhesitatingly cut off his hands, likewise (if he takes him) by the feet, the beard, the neck, or the scrotum.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:280 He who raises his hand or a stick, shall have his hand cut off; he who in anger kicks with his foot, shall have his foot cut off.\n8:281 A low-caste man who tries to place himself on the same seat with a man of a high caste, shall be branded on his hip and be banished, or (the king) shall cause his buttock to be gashed.",
+        "after": "8:284 He who breaks the skin (of an equal) or fetches blood (from him) shall be fined one hundred (panas), he who cuts a muscle six nishkas, he who breaks a bone shall be banished.\n8:285 According to the usefulness of the several (kinds of) trees a fine must be inflicted for injuring them; that is the settled rule."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit des mutilations pour certains outrages ou contacts physiques envers des personnes de caste supérieure.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.282-283",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "8:282 Si par insolence il crache (sur un Brahmane), le roi lui fera couper les deux lèvres, s'il pisse (sur lui) le pénis, s'il pète (en sa présence) l'anus.\n8:283 S'il l'empoigne par les cheveux, que (le roi) n'hésite pas à lui faire couper les mains, (et de même, s'il le saisit) par les pieds, la barbe, le cou, ou les testicules.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.282-283",
+          "context": {
+            "before": "8:280 S'il lève la main ou un bâton, il mérite d'avoir la main coupée ; si dans la colère il frappe avec le pied, il mérite d'avoir le pied coupé.\n8:281 Un (homme) de caste inférieure qui s'avise de s'asseoir à côté d'un (homme) de caste élevée, doit être marqué sur la hanche et banni, ou bien (le roi) lui fera couper la fesse.",
+            "after": "8:284 S'il égratigne ou fait saigner (quelqu'un de même caste), il payera une amende de cent (panas) ; s'il entame la chair (il payera) six nichkas, s'il casse un os il sera exilé.\n8:285 Pour dommage causé à toutes (sortes d')arbres, l'amende doit être proportionnée à leur utilité respective : telle est la règle."
+          }
+        }
+      ]
+    }
+  }
+}

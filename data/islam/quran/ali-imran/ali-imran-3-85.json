@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ali-imran-3-85-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Declares that a religion other than Islam will not be accepted in the hereafter.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:85)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And whoso seeketh as religion other than the Surrender (to Allah) it will not be accepted from him, and he will be a loser in the Hereafter",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "83 Seek they other than the religion of Allah, when unto Him submitteth whosoever is in the heavens and the earth, willingly or unwillingly, and unto Him they will be returned\n84 Say (O Muhammad): We believe in Allah and that which is revealed unto us and that which was revealed unto Abraham and Ishmael and Isaac and Jacob and the tribes, and that which was vouchsafed unto Moses and Jesus and the prophets from their Lord. We make no distinction between any of them, and unto Him we have surrendered",
+        "after": "86 How shall Allah guide a people who disbelieved after their belief and (after) they bore witness that the messenger is true and after clear proofs (of Allah's Sovereignty) had come unto them. And Allah guideth not wrongdoing folk\n87 As for such, their guerdon is that on them rests the curse of Allah and of angels and of men combined"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déclare qu'aucune religion autre que l'islam ne sera acceptée dans l'au-delà.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:85)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 3:79",
+          "text": "Quiconque désire un autre culte que la résignation à la volonté de Dieu (islam), ce culte ne sera point reçu de lui, et il sera dans l’autre monde du nombre des malheureux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/3/85?translations=31",
+              "label": "Muhammad Hamidullah · 3:85"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ali 'Imran (3:85)",
+          "context": {
+            "before": "77 Désirent-ils une autre religion que celle de Dieu, pendant que tout ce qui est dans les cieux et sur la terre se soumet à ses ordres de gré ou de force, et que tout doit un jour retourner à lui ?\n78 Dis : Nous croyons en Dieu, à ce qu’il nous a envoyé, à ce qu’il a révélé à Abraham, Ismaël, Jacob, et aux douze tribus ; nous croyons aux livres saints que Moïse, Jésus et les prophètes ont reçus du ciel ; nous ne mettons aucune différence entre eux, nous sommes résignés à la volonté de Dieu (nous sommes musulmans.)",
+            "after": "80 Comment Dieu dirigerait-il dans le sentier droit ceux qui, après avoir cru et rendu témoignage à la vérité de l’apôtre, après avoir été témoins des signes, retournent à l’infidélité ? Dieu ne conduit point les pervers.\n81 Leur récompense sera la malédiction de Dieu, des anges et de tous les hommes."
+          }
+        }
+      ]
+    }
+  }
+}

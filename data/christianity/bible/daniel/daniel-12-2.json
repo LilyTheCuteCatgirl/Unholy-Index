@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-daniel-12-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes resurrection of some to everlasting shame and contempt.",
+  "passages": [
+    {
+      "reference": "Daniel 12:2",
+      "book": "Daniel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Many of those who sleep in the dust of the earth will awake, some to everlasting life, and some to shame and everlasting contempt.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DAN12.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:1 “At that time Michael will stand up, the great prince who stands for the children of your people; and there will be a time of trouble, such as never was since there was a nation even to that same time. At that time your people will be delivered, everyone who is found written in the book.",
+        "after": "12:3 Those who are wise will shine as the brightness of the expanse. Those who turn many to righteousness will shine as the stars forever and ever.\n12:4 But you, Daniel, shut up the words and seal the book, even to the time of the end. Many will run back and forth, and knowledge will be increased.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit la résurrection de certains pour une honte et un mépris éternels.",
+      "passages": [
+        {
+          "reference": "Daniel 12:2",
+          "book": "Daniel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Plusieurs de ceux qui dorment dans la poussière de la terre se réveilleront, les uns pour la vie éternelle, et les autres pour l’opprobre, pour la honte éternelle.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DAN12.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Daniel 12:2",
+          "context": {
+            "before": "12:1 En ce temps-là se lèvera Micaël, le grand chef, le défenseur des enfants de ton peuple; et ce sera une époque de détresse, telle qu’il n’y en a point eu de semblable depuis que les nations existent jusqu’à cette époque. En ce temps-là, ceux de ton peuple qui seront trouvés inscrits dans le livre seront sauvés.",
+            "after": "12:3 Ceux qui auront été intelligents brilleront comme la splendeur du ciel, et ceux qui auront enseigné la justice, à la multitude brilleront comme les étoiles, à toujours et à perpétuité.\n12:4 Toi, Daniel, tiens secrètes ces paroles, et scelle le livre jusqu’au temps de la fin. Plusieurs alors le liront, et la connaissance augmentera."
+          }
+        }
+      ]
+    }
+  }
+}

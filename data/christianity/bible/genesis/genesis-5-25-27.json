@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-genesis-5-25-27-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["scientific-tensions"],
+  "description": "Assigns Methuselah a lifespan of 969 years.",
+  "explanation": "Methuselah's stated lifespan is 969 years, far beyond any verified human lifespan.",
+  "passages": [
+    {
+      "reference": "Genesis 5:25-27",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:25 Methuselah lived one hundred eighty-seven years, then became the father of Lamech.\n5:26 Methuselah lived after he became the father of Lamech seven hundred eighty-two years, and became the father of other sons and daughters.\n5:27 All the days of Methuselah were nine hundred sixty-nine years, then he died.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:23 All the days of Enoch were three hundred sixty-five years.\n5:24 Enoch walked with God, and he was not found, for God took him.",
+        "after": "5:28 Lamech lived one hundred eighty-two years, then became the father of a son.\n5:29 He named him Noah, saying, “This one will comfort us in our work and in the toil of our hands, caused by the ground which the LORD has cursed.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue à Metuschélah une durée de vie de 969 ans.",
+      "explanation": "La durée de vie indiquée de Metuschélah est de 969 ans, bien au-delà de toute durée de vie humaine vérifiée.",
+      "passages": [
+        {
+          "reference": "Genèse 5:25-27",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:25 Metuschélah, âgé de cent quatre-vingt-sept ans, engendra Lémec.\n5:26 Metuschélah vécut, après la naissance de Lémec, sept cent quatre-vingt-deux ans; et il engendra des fils et des filles.\n5:27 Tous les jours de Metuschélah furent de neuf cent soixante-neuf ans; puis il mourut.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 5:25-27",
+          "context": {
+            "before": "5:23 Tous les jours d’Hénoc furent de trois cent soixante-cinq ans.\n5:24 Hénoc marcha avec Dieu; puis il ne fut plus, parce que Dieu le prit.",
+            "after": "5:28 Lémec, âgé de cent quatre-vingt-deux ans, engendra un fils.\n5:29 Il lui donna le nom de Noé, en disant: Celui-ci nous consolera de nos fatigues et du travail pénible de nos mains, provenant de cette terre que l’Éternel a maudite."
+          }
+        }
+      ]
+    }
+  }
+}

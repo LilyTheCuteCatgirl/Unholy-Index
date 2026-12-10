@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-genesis-12-11-20-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Abram presents Sarai as his sister; Pharaoh takes her into his household.",
+  "passages": [
+    {
+      "reference": "Genesis 12:11-20",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:11 When he had come near to enter Egypt, he said to Sarai his wife, “See now, I know that you are a beautiful woman to look at.\n12:12 It will happen that when the Egyptians see you, they will say, ‘This is his wife.’ They will kill me, but they will save you alive.\n12:13 Please say that you are my sister, that it may be well with me for your sake, and that my soul may live because of you.”\n12:14 When Abram had come into Egypt, some Egyptians saw that the woman was very beautiful.\n12:15 The princes of Pharaoh saw her, and praised her to Pharaoh; and the woman was taken into Pharaoh’s house.\n12:16 He dealt well with Abram for her sake. He had sheep, cattle, male donkeys, male servants, female servants, female donkeys, and camels.\n12:17 The LORD afflicted Pharaoh and his house with great plagues because of Sarai, Abram’s wife.\n12:18 Pharaoh called Abram and said, “What is this that you have done to me? Why didn’t you tell me that she was your wife?\n12:19 Why did you say, ‘She is my sister,’ so that I took her to be my wife? Now therefore, see your wife, take her, and go your way.”\n12:20 Pharaoh commanded men concerning him, and they escorted him away with his wife and all that he had.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN12.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:10 There was a famine in the land. Abram went down into Egypt to live as a foreigner there, for the famine was severe in the land."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Abram présente Saraï comme sa sœur ; Pharaon la prend dans sa maison.",
+      "passages": [
+        {
+          "reference": "Genèse 12:11-20",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:11 Comme il était près d’entrer en Égypte, il dit à Saraï, sa femme: Voici, je sais que tu es une femme belle de figure.\n12:12 Quand les Égyptiens te verront, ils diront: C’est sa femme! Et ils me tueront, et te laisseront la vie.\n12:13 Dis, je te prie, que tu es ma sœur, afin que je sois bien traité à cause de toi, et que mon âme vive grâce à toi.\n12:14 Lorsque Abram fut arrivé en Égypte, les Égyptiens virent que la femme était fort belle.\n12:15 Les grands de Pharaon la virent aussi et la vantèrent à Pharaon; et la femme fut emmenée dans la maison de Pharaon.\n12:16 Il traita bien Abram à cause d’elle; et Abram reçut des brebis, des bœufs, des ânes, des serviteurs et des servantes, des ânesses, et des chameaux.\n12:17 Mais l’Éternel frappa de grandes plaies Pharaon et sa maison, au sujet de Saraï, femme d’Abram.\n12:18 Alors Pharaon appela Abram, et dit: Qu’est-ce que tu m’as fait? Pourquoi ne m’as-tu pas déclaré que c’est ta femme?\n12:19 Pourquoi as-tu dit: C’est ma sœur? Aussi l’ai-je prise pour ma femme. Maintenant, voici ta femme, prends-la, et va-t’en!\n12:20 Et Pharaon donna ordre à ses gens de le renvoyer, lui et sa femme, avec tout ce qui lui appartenait.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN12.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 12:11-20",
+          "context": {
+            "before": "12:10 Il y eut une famine dans le pays; et Abram descendit en Égypte pour y séjourner, car la famine était grande dans le pays."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-matthew-5-44--psalms-139-21-22-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contextual-tensions"],
+  "description": "Jesus commands love of enemies; the psalmist expresses hatred of God's enemies.",
+  "explanation": "Matthew commands love and prayer for persecutors. The psalmist declares complete hatred of those who hate God.",
+  "passages": [
+    {
+      "reference": "Matthew 5:44",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "But I tell you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you,",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:42 Give to him who asks you, and don’t turn away him who desires to borrow from you.\n5:43 “You have heard that it was said, ‘You shall love your neighbor and hate your enemy.’",
+        "after": "5:45 that you may be children of your Father who is in heaven. For he makes his sun to rise on the evil and the good, and sends rain on the just and the unjust.\n5:46 For if you love those who love you, what reward do you have? Don’t even the tax collectors do the same?"
+      }
+    },
+    {
+      "reference": "Psalms 139:21-22",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "139:21 LORD, don’t I hate those who hate you? Am I not grieved with those who rise up against you?\n139:22 I hate them with perfect hatred. They have become my enemies.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/PSA139.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "139:19 If only you, God, would kill the wicked. Get away from me, you bloodthirsty men!\n139:20 For they speak against you wickedly. Your enemies take your name in vain.",
+        "after": "139:23 Search me, God, and know my heart. Try me, and know my thoughts.\n139:24 See if there is any wicked way in me, and lead me in the everlasting way."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus commande d'aimer ses ennemis ; le psalmiste exprime sa haine des ennemis de Dieu.",
+      "explanation": "Matthieu commande d'aimer ses ennemis et de prier pour ses persécuteurs. Le psalmiste déclare une haine complète envers ceux qui haïssent Dieu.",
+      "passages": [
+        {
+          "reference": "Matthieu 5:44",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Mais moi, je vous dis: Aimez vos ennemis, bénissez ceux qui vous maudissent, faites du bien à ceux qui vous haïssent, et priez pour ceux qui vous maltraitent et qui vous persécutent,",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 5:44",
+          "context": {
+            "before": "5:42 Donne à celui qui te demande, et ne te détourne pas de celui qui veut emprunter de toi.\n5:43 Vous avez appris qu’il a été dit: Tu aimeras ton prochain, et tu haïras ton ennemi.",
+            "after": "5:45 afin que vous soyez fils de votre Père qui est dans les cieux; car il fait lever son soleil sur les méchants et sur les bons, et il fait pleuvoir sur les justes et sur les injustes.\n5:46 Si vous aimez ceux qui vous aiment, quelle récompense méritez-vous? Les publicains aussi n’agissent-ils pas de même?"
+          }
+        },
+        {
+          "reference": "Psaumes 139:21-22",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "139:21 Éternel, n’aurais-je pas de la haine pour ceux qui te haïssent, Du dégoût pour ceux qui s’élèvent contre toi?\n139:22 Je les hais d’une parfaite haine; Ils sont pour moi des ennemis.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/PSA139.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Psalms 139:21-22",
+          "context": {
+            "before": "139:19 O Dieu, puisses-tu faire mourir le méchant! Hommes de sang, éloignez-vous de moi!\n139:20 Ils parlent de toi d’une manière criminelle, Ils prennent ton nom pour mentir, eux, tes ennemis!",
+            "after": "139:23 Sonde-moi, ô Dieu, et connais mon cœur! Éprouve-moi, et connais mes pensées!\n139:24 Regarde si je suis sur une mauvaise voie, Et conduis-moi sur la voie de l’éternité!"
+          }
+        }
+      ]
+    }
+  }
+}

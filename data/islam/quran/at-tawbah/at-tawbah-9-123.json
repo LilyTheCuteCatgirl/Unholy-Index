@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tawbah-9-123-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Commands fighting nearby disbelievers and showing firmness toward them.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:123)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Fight those of the disbelievers who are near to you, and let them find harshness in you, and know that Allah is with those who keep their duty (unto Him)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "121 Nor spend they any spending, small or great, nor do they cross a valley, but it is recorded for them, that Allah may repay them the best of what they used to do\n122 And the believers should not all go out to fight. Of every troop of them, a party only should go forth, that they (who are left behind) may gain sound knowledge in religion, and that they may warn their folk when they return to them, so that they may beware",
+        "after": "124 And whenever a surah is revealed there are some of them who say: Which one of you hath thus increased in faith? As for those who believe, it hath increased them in faith and they rejoice (therefor)\n125 But as for those in whose hearts is disease, it only addeth wickedness to their wickedness, and they die while they are disbelievers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de combattre les incroyants proches et de leur témoigner de la fermeté.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:123)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 9:124",
+          "text": "O croyants ! Combattez les infidèles qui vous avoisinent ; qu’ils trouvent toujours en vous un rude accueil. Sachez que Dieu est avec ceux qui le craignent.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/9/123?translations=31",
+              "label": "Muhammad Hamidullah · 9:123"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tawbah (9:123)",
+          "context": {
+            "before": "122 Ils ne feront pas une aumône petite ou grande, ils ne franchiront pas un torrent (en allant à la guerre), sans que tout soit inscrit, afin que Dieu leur accorde la plus magnifique récompense de leurs actions.\n123 Il ne faut pas que tous les croyants marchent à la fois à la guerre. Il vaut mieux qu’un certain nombre seulement de chaque tribu parte, et qu’ils s’instruisent dans la religion et enseignent à leurs concitoyens à leur retour, afin que ceux-ci se tiennent sur leurs gardes.",
+            "after": "125 Quand une nouvelle sourate (chapitre du Koran) descend d’en haut, il en est parmi eux qui disent : Cette nouvelle, sourate peut-elle accroître la foi d’aucun de vous ? Oui, elle augmente la foi des croyants, et ils s’en réjouissent.\n126 Mais, pour ceux dont les cœurs sont atteints d’une maladie, elle n’ajoute qu’abomination sur abomination, et ils meurent dans l’infidélité."
+          }
+        }
+      ]
+    }
+  }
+}

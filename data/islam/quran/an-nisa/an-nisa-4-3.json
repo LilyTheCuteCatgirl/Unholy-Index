@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-3-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["sexual-ethics", "slavery", "women-rights"],
+  "description": "Permits a man to marry up to four wives if he can treat them justly. The verse directs him toward one wife or enslaved women if he fears he cannot do so.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:3)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And if ye fear that ye will not deal fairly by the orphans, marry of the women, who seem good to you, two or three or four; and if ye fear that ye cannot do justice (to so many) then one (only) or (the captives) that your right hands possess. Thus it is more likely that ye will not do injustice",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1 O mankind! Be careful of your duty to your Lord Who created you from a single soul and from it created its mate and from them twain hath spread abroad a multitude of men and women. Be careful of your duty toward Allah in Whom ye claim (your rights) of one another, and toward the wombs (that bare you). Lo! Allah hath been a watcher over you\n2 Give unto orphans their wealth. Exchange not the good for the bad (in your management thereof) nor absorb their wealth into your own wealth. Lo! that would be a great sin",
+        "after": "4 And give unto the women (whom ye marry) free gift of their marriage portions; but if they of their own accord remit unto you a part thereof, then ye are welcome to absorb it (in your wealth)\n5 Give not unto the foolish (what is in) your (keeping of their) wealth, which Allah hath given you to maintain; but feed and clothe them from it, and speak kindly unto them"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Permet à un homme d’épouser jusqu’à quatre femmes s’il peut les traiter équitablement. S’il craint d’être injuste, le verset l’oriente vers une seule épouse ou vers des femmes esclaves.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:3)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:3 · verset imprimé cité en entier",
+          "text": "Si vous craignez de n’être pas équitables envers les orphelins, n’épousez, parmi les femmes qui vous plaisent, que deux, trois ou quatre. Si vous craignez encore d’être injustes, n’en épousez qu’une seule ou une esclave. Cette conduite vous aidera à ne pas être injustes. Assignez librement à vos femmes leurs dots, et, s’il leur plaît de vous en abandonner quelque chose de plein gré, jouissez-en commodément et à votre aise.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/3?translations=31",
+              "label": "Muhammad Hamidullah · 4:3"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:3)",
+          "context": {
+            "before": "1 Ô hommes ! craignez votre Seigneur, qui vous a créés tous d’un seul individu ; il créa de lui sa compagne, et puis de ces deux être il fit sortir tant d’hommes et de femmes. Craignez le Seigneur au nom duquel vous vous faites des demandes mutuelles, et respectez les entrailles qui vous ont portés ; certes Dieu vous observe.\n2 Restituez aux orphelins majeurs leurs biens ; ne substituez pas le mauvais (de vos biens) au bon (qui leur appartenait). Ne consumez pas leur héritage en le confondant avec le vôtre ; c’est un crime énorme.",
+            "after": "4 Ne confiez pas aux ineptes les biens que Dieu a confiés à vos soins comme un fonds ; mais, les gérant vous-mêmes, fournissez leur sur ce fonds la nourriture et les vêtements, et tenez-leur toujours un langage doux et honnête.\n5 Éprouvez les facultés intellectuelles des orphelins jusqu’à l’âge où ils pourront se marier, et si vous leur trouvez un jugement sain, alors remettez-leur leur fortune. Gardez-vous de la consumer par la prodigalité, et ne vous hâtez pas de la leur confier."
+          }
+        }
+      ]
+    }
+  }
+}

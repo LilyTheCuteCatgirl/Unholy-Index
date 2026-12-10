@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ahzab-33-32-33-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Gives Muhammad's wives special restrictions on speech, public display and remaining in their homes.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:32-33)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "32 O ye wives of the Prophet! Ye are not like any other women. If ye keep your duty (to Allah), then be not soft of speech, lest he in whose heart is a disease aspire (to you), but utter customary speech\n33 And stay in your houses. Bedizen not yourselves with the bedizenment of the Time of Ignorance. Be regular in prayer, and pay the poor-due, and obey Allah and His messenger. Allah's wish is but to remove uncleanness far from you, O Folk of the Household, and cleanse you with a thorough cleansing",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "30 O ye wives of the Prophet! Whosoever of you committeth manifest lewdness, the punishment for her will be doubled, and that is easy for Allah\n31 And whosoever of you is submissive unto Allah and His messenger and doeth right, We shall give her her reward twice over, and We have prepared for her a rich provision",
+        "after": "34 And bear in mind that which is recited in your houses of the revelations of Allah and wisdom. Lo! Allah is Subtile, Aware\n35 Lo! men who surrender unto Allah, and women who surrender, and men who believe and women who believe, and men who obey and women who obey, and men who speak the truth and women who speak the truth, and men who persevere (in righteousness) and women who persevere, and men who are humble and women who are humble, and men who give alms and women who give alms, and men who fast and women who fast, and men who guard their modesty and women who guard (their modesty), and men who remember Allah much and women who remember - Allah hath prepared for them forgiveness and a vast reward"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Impose aux épouses de Muhammad des restrictions particulières de parole, d'apparence publique et de déplacements hors du foyer.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:32-33)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 33:32-33",
+          "text": "32 O femmes du prophète ! vous n’êtes point comme les autres femmes ; si vous craignez Dieu, ne montrez pas trop de complaisance dans vos paroles, de peur que l’homme dont le cœur est atteint d’une infirmité ne vienne à former sur vous des désirs coupables. Tenez toujours un langage décent.\n33 Restez tranquilles dans vos maisons, n’affectez pas le luxe des temps passés de l’ignorance ; observez les heures de la prière ; faites l’aumône ; obéissez à Dieu et à son apôtre. Dieu ne veut qu’éloigner l’abomination de vous tous, de sa famille, et vous assurer une pureté parfaite.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/33/32-33?translations=31",
+              "label": "Muhammad Hamidullah · 33:32–33"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ahzab (33:32-33)",
+          "context": {
+            "before": "30 O femmes du prophète ! si une d’entre vous se rend coupable de la turpitude qui soit prouvée, Dieu portera sa peine au double ; cela est facile à Dieu.\n31 Celle qui croira fermement en Dieu et en son apôtre, qui fera le bien, à celle-là nous porterons la récompense au double ; nous lui avons préparé une part généreuse.",
+            "after": "34 Repassez dans votre mémoire les versets du Koran que l’on récite dans vos maisons, ainsi que les enseignements de la sagesse. Certes, Dieu est bon, et il est instruis de tout.\n35 Les hommes et les femmes qui s’abandonnent entièrement à Dieu, les hommes et les femmes qui croient, les personnes pieuses des deux sexes, les personnes justes des deux sexes, les personnes des deux sexes qui supportent tout avec patience, les humbles des deux sexes, les hommes et les femmes qui font l’aumône, les personnes des deux sexes qui observent le jeûne, les personnes chastes des deux sexes, les hommes et les femmes qui se souviennent de Dieu à tout moment, tous obtiendront le pardon de Dieu et une récompense généreuse."
+          }
+        }
+      ]
+    }
+  }
+}

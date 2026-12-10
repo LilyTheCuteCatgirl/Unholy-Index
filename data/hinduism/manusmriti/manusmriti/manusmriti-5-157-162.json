@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-5-157-162-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Prescribes lifelong chastity for widows and rejects remarriage for virtuous women.",
+  "passages": [
+    {
+      "reference": "Manusmriti 5.157-162",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "5:157 At her pleasure let her emaciate her body by (living on) pure flowers, roots, and fruit; but she must never even mention the name of another man after her husband has died.\n5:158 Until death let her be patient (of hardships), self-controlled, and chaste, and strive (to fulfil) that most excellent duty which (is prescribed) for wives who have one husband only.\n5:159 Many thousands of Brahmanas who were chaste from their youth, have gone to heaven without continuing their race.\n5:160 A virtuous wife who after the death of her husband constantly remains chaste, reaches heaven, though she have no son, just like those chaste men.\n5:161 But a woman who from a desire to have offspring violates her duty towards her (deceased) husband, brings on herself disgrace in this world, and loses her place with her husband (in heaven).\n5:162 Offspring begotten by another man is here not (considered lawful), nor (does offspring begotten) on another man's wife (belong to the begetter), nor is a second husband anywhere prescribed for virtuous women.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:156 A faithful wife, who desires to dwell (after death) with her husband, must never do anything that might displease him who took her hand, whether he be alive or dead.",
+        "after": "5:163 She who cohabits with a man of higher caste, forsaking her own husband who belongs to a lower one, will become contemptible in this world, and is called a remarried woman (parapurva)."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la chasteté à vie des veuves et rejette le remariage des femmes vertueuses.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 5.157-162",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "5:157 Qu'elle émacie, si elle veut, son corps (en se nourrissant) de fleurs, de racines et de fruits purs ; mais son mari mort, elle ne doit même pas prononcer le nom d'un autre homme.\n5:158 Jusqu'à la mort elle doit être patiente, adonnée à des observances pieuses, chaste, attentive à suivre les excellentes règles de conduite des femmes qui n'ont qu'un époux.\n5:159 Plusieurs milliers de Brahmanes, chastes depuis leur jeunesse, sont allés au ciel sans avoir perpétué leur postérité.\n5:160 Une femme vertueuse qui après la mort de son époux persévère dans la chasteté, va au ciel, même sans avoir d'enfants, tout aussi bien que ces (hommes) chastes.\n5:161 Mais la femme, qui par désir d'avoir des enfants, manque à ses devoirs envers son époux (mort), se déshonore ici-bas et perd (tout espoir d'être un jour) réunie à son mari.\n5:162 Les enfants nés ici-bas d'un autre (que du mari) ne sont pas (légitimes), ni ceux (qu'un homme) a de la femme d'un autre (n'appartiennent au procréateur) ; en aucun cas il n'est permis aux femmes vertueuses de se remarier.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre5.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 5.157-162",
+          "context": {
+            "before": "5:156 Une femme vertueuse qui désire (être réunie) dans un autre monde à son mari, ne doit rien faire qui lui déplaise de son vivant ou après sa mort.",
+            "after": "5:163 Celle qui délaisse un époux de caste inférieure pour cohabiter avec un (homme) d'une caste supérieure, devient méprisable dans ce monde, et on la désigne sous le nom de « celle qui a eu d'abord un autre époux »."
+          }
+        }
+      ]
+    }
+  }
+}

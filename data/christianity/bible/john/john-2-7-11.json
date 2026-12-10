@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-john-2-7-11-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Jesus transforming water into wine at a wedding.",
+  "explanation": "Servants fill jars with water. When their contents are served, the steward tastes wine rather than water.",
+  "passages": [
+    {
+      "reference": "John 2:7-11",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:7 Jesus said to them, “Fill the water pots with water.” So they filled them up to the brim.\n2:8 He said to them, “Now draw some out, and take it to the ruler of the feast.” So they took it.\n2:9 When the ruler of the feast tasted the water now become wine, and didn’t know where it came from (but the servants who had drawn the water knew), the ruler of the feast called the bridegroom\n2:10 and said to him, “Everyone serves the good wine first, and when the guests have drunk freely, then that which is worse. You have kept the good wine until now!”\n2:11 This beginning of his signs Jesus did in Cana of Galilee, and revealed his glory; and his disciples believed in him.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JHN02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:6 Now there were six water pots of stone set there after the Jews’ way of purifying, containing two or three metretes apiece.",
+        "after": "2:12 After this, he went down to Capernaum, he, and his mother, his brothers, and his disciples; and they stayed there a few days."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus transforme de l'eau en vin lors d'un mariage.",
+      "explanation": "Des serviteurs remplissent des jarres d'eau. Lorsque leur contenu est servi, le maître du repas goûte du vin plutôt que de l'eau.",
+      "passages": [
+        {
+          "reference": "Jean 2:7-11",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:7 Jésus leur dit: Remplissez d’eau ces vases. Et ils les remplirent jusqu’au bord.\n2:8 Puisez maintenant, leur dit-il, et portez-en à l’ordonnateur du repas. Et ils en portèrent.\n2:9 Quand l’ordonnateur du repas eut goûté l’eau changée en vin, ne sachant d’où venait ce vin, tandis que les serviteurs, qui avaient puisé l’eau, le savaient bien, il appela l’époux,\n2:10 et lui dit: Tout homme sert d’abord le bon vin, puis le moins bon après qu’on s’est enivré; toi, tu as gardé le bon vin jusqu’à présent.\n2:11 Tel fut, à Cana en Galilée, le premier des miracles que fit Jésus. Il manifesta sa gloire, et ses disciples crurent en lui.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JHN02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 2:7-11",
+          "context": {
+            "before": "2:6 Or, il y avait là six vases de pierre, destinés aux purifications des Juifs, et contenant chacun deux ou trois mesures.",
+            "after": "2:12 Après cela, il descendit à Capernaüm, avec sa mère, ses frères et ses disciples, et ils n’y demeurèrent que peu de jours."
+          }
+        }
+      ]
+    }
+  }
+}

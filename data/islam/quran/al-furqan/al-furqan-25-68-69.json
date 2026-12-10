@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-furqan-25-68-69-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Threatens multiplied and enduring punishment for specified sins, with repentance excepted in the next verse.",
+  "passages": [
+    {
+      "reference": "Al-Furqan (25:68-69)",
+      "book": "Al-Furqan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "68 And those who cry not unto any other god along with Allah, nor take the life which Allah hath forbidden save in (course of) justice, nor commit adultery - and whoso doeth this shall pay the penalty\n69 The doom will be doubled for him on the Day of Resurrection, and he will abide therein disdained for ever",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "66 Lo! it is wretched as abode and station\n67 And those who, when they spend, are neither prodigal nor grudging; and there is ever a firm station between the two",
+        "after": "70 Save him who repenteth and believeth and doth righteous work; as for such, Allah will change their evil deeds to good deeds. Allah is ever Forgiving, Merciful\n71 And whosoever repenteth and doeth good, he verily repenteth toward Allah with true repentance"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace de châtiment multiplié et durable pour certains péchés, sauf repentir au verset suivant.",
+      "passages": [
+        {
+          "reference": "Alforkan ou distinction (25:68-69)",
+          "book": "Alforkan ou distinction",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 25:68-69",
+          "text": "68 Qui n’invoquent point avec Dieu d’autres divinités ; qui ne tuent point une âme vivante, ainsi que Dieu l’a défendu, excepté pour une juste raison, qui ne commettent point d’adultère. Celui qui le fait recevra le prix de l’iniquité.\n69 Au jour de la résurrection, le supplice lui sera doublé ; il le subira éternellement, couvert d’ignominie.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/25",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/25/68-69?translations=31",
+              "label": "Muhammad Hamidullah · 25:68–69"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Furqan (25:68-69)",
+          "context": {
+            "before": "66 Qui disent : Seigneur, éloigne de nous le supplice de la géhenne, car ses tourments sont perpétuels, car c’est un mauvais lieu pour s’y reposer et pour s’y arrêter ;\n67 Qui, dans leurs largesses, ne sont ni prodigues ni avares, mais qui se tiennent entre les deux ;",
+            "after": "70 Mais ceux qui se repentiront, qui auront cru et pratiqué les bonnes œuvres, Dieu changera les mauvaises actions de ceux-là en bonnes ; car Dieu est indulgent et miséricordieux.\n71 Celui qui se repent et qui croit, revient à. Dieu et en est accueilli."
+          }
+        }
+      ]
+    }
+  }
+}

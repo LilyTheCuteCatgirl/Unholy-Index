@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-21-18-21-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["children-rights"],
+  "description": "Orders the stoning of a persistently rebellious son accused of gluttony and drunkenness.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 21:18-21",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:18 If a man has a stubborn and rebellious son who will not obey the voice of his father or the voice of his mother, and though they chasten him, will not listen to them,\n21:19 then his father and his mother shall take hold of him and bring him out to the elders of his city and to the gate of his place.\n21:20 They shall tell the elders of his city, “This our son is stubborn and rebellious. He will not obey our voice. He is a glutton and a drunkard.”\n21:21 All the men of his city shall stone him to death with stones. So you shall remove the evil from among you. All Israel shall hear, and fear.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:17 but he shall acknowledge the firstborn, the son of the hated, by giving him a double portion of all that he has; for he is the beginning of his strength. The right of the firstborn is his.",
+        "after": "21:22 If a man has committed a sin worthy of death, and he is put to death, and you hang him on a tree,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne la lapidation d'un fils obstinément rebelle, accusé de gloutonnerie et d'ivrognerie.",
+      "passages": [
+        {
+          "reference": "Deutéronome 21:18-21",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:18 Si un homme a un fils indocile et rebelle, n’écoutant ni la voix de son père, ni la voix de sa mère, et ne leur obéissant pas même après qu’ils l’ont châtié,\n21:19 le père et la mère le prendront, et le mèneront vers les anciens de sa ville et à la porte du lieu qu’il habite.\n21:20 Ils diront aux anciens de sa ville: Voici notre fils qui est indocile et rebelle, qui n’écoute pas notre voix, et qui se livre à des excès et à l’ivrognerie.\n21:21 Et tous les hommes de sa ville le lapideront, et il mourra. Tu ôteras ainsi le mal du milieu de toi, afin que tout Israël entende et craigne.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 21:18-21",
+          "context": {
+            "before": "21:17 Mais il reconnaîtra pour premier-né le fils de celle qu’il n’aime pas, et lui donnera sur son bien une portion double; car ce fils est les prémices de sa vigueur, le droit d’aînesse lui appartient.",
+            "after": "21:22 Si l’on fait mourir un homme qui a commis un crime digne de mort, et que tu l’aies pendu à un bois,"
+          }
+        }
+      ]
+    }
+  }
+}

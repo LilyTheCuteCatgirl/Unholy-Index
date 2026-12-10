@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-fath-48-6-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Threatens hypocrites and polytheists who think badly of God with curse and hell.",
+  "passages": [
+    {
+      "reference": "Al-Fath (48:6)",
+      "book": "Al-Fath",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And may punish the hypocritical men and the hypocritical women, and the idolatrous men and the idolatrous women, who think an evil thought concerning Allah. For them is the evil turn of fortune, and Allah is wroth against them and hath cursed them, and hath made ready for them hell, a hapless journey's end",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4 He it is Who sent down peace of reassurance into the hearts of the believers that they might add faith unto their faith. Allah's are the hosts of the heavens and the earth, and Allah is ever Knower, Wise\n5 That He may bring the believing men and the believing women into Gardens underneath which rivers flow, wherein they will abide, and may remit from them their evil deeds - That, in the sight of Allah, is the supreme triumph",
+        "after": "7 Allah's are the hosts of the heavens and the earth, and Allah is ever Mighty, Wise\n8 Lo! We have sent thee (O Muhammad) as a witness and a bearer of good tidings and a warner"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace de malédiction et d'enfer les hypocrites et polythéistes pensant du mal de Dieu.",
+      "passages": [
+        {
+          "reference": "La victoire (48:6)",
+          "book": "La victoire",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 48:6",
+          "text": "Il punira les hypocrites, hommes et femmes, les idolâtres, hommes et femmes ; tous ceux qui pensent mal de Dieu. La roue du malheur tourne contre eux. Dieu est courroucé contre eux, et les maudit ; il a préparé pour eux la géhenne ; et quelle affreuse issue !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/48",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/48/6?translations=31",
+              "label": "Muhammad Hamidullah · 48:6"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Fath (48:6)",
+          "context": {
+            "before": "4 C’est lui qui fait descendre la tranquillité dans les cœurs des fidèles, afin qu’ils augmentent sans cesse leur foi (les armées des cieux et de la terre sont à Dieu, plein de savoir et de sagesse) ;\n5 Afin que Dieu à son tour introduise les croyants, hommes et femmes, dans les jardins arrosés par des cours d’eau pour y rester éternellement ; afin qu’il efface leurs mauvaises actions. C’est un honneur immense que Dieu tient en réserve.",
+            "after": "7 Les armées des cieux et de la terre lui appartiennent ; il est puissant et sage.\n8 Nous t’avons envoyé, ô Mohammed ! comme un témoin qui déposera contre eux, comme un apôtre qui annonce et qui avertit,"
+          }
+        }
+      ]
+    }
+  }
+}

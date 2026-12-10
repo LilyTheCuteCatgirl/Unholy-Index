@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-24-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["sexual-ethics", "slavery"],
+  "description": "The verse prohibits relations with married women but makes an exception for female captives held as slaves.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:24)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And all married women (are forbidden unto you) save those (captives) whom your right hands possess. It is a decree of Allah for you. Lawful unto you are all beyond those mentioned, so that ye seek them with your wealth in honest wedlock, not debauchery. And those of whom ye seek content (by marrying them), give unto them their portions as a duty. And there is no sin for you in what ye do by mutual agreement after the duty (hath been done). Lo! Allah is ever Knower, Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22 And marry not those women whom your fathers married, except what hath already happened (of that nature) in the past. Lo! it was ever lewdness and abomination, and an evil way\n23 Forbidden unto you are your mothers, and your daughters, and your sisters, and your father's sisters, and your mother's sisters, and your brother's daughters and your sister's daughters, and your foster-mothers, and your foster-sisters, and your mothers-in-law, and your step-daughters who are under your protection (born) of your women unto whom ye have gone in - but if ye have not gone in unto them, then it is no sin for you (to marry their daughters) - and the wives of your sons who (spring) from your own loins. And (it is forbidden unto you) that ye should have two sisters together, except what hath already happened (of that nature) in the past. Lo! Allah is ever Forgiving, Merciful",
+        "after": "25 And whoso is not able to afford to marry free, believing women, let them marry from the believing maids whom your right hands possess. Allah knoweth best (concerning) your faith. Ye (proceed) one from another; so wed them by permission of their folk, and give unto them their portions in kindness, they being honest, not debauched nor of loose conduct. And if when they are honourably married they commit lewdness they shall incur the half of the punishment (prescribed) for free women (in that case). This is for him among you who feareth to commit sin. But to have patience would be better for you. Allah is Forgiving, Merciful\n26 Allah would explain to you and guide you by the examples of those who were before you, and would turn to you in mercy. Allah is Knower, Wise"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le verset interdit les unions avec des femmes mariées mais prévoit une exception pour les captives détenues en esclavage.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:24)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:28",
+          "text": "Il vous est défendu d’épouser des femmes mariées, excepté celles qui seraient tombées entre vos mains comme esclaves : C’est la loi de Dieu à votre égard. Il vous est permis, du reste, d’aller au-delà si vous désirez y employer vos biens ; mais toujours vivant avec réserve et sans vous livrer à la débauche. Donnez à celle avec laquelle vous avez cohabité la dot promise, ceci est obligatoire. Il n’y a aucun crime de faire des conventions en sus de ce que la loi prescrit. Dieu est savant et sage.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/24?translations=31",
+              "label": "Muhammad Hamidullah · 4:24"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:24)",
+          "context": {
+            "before": "26 N’épousez pas les femmes qui ont été les épouses de vos pères ; c’est une turpitude, c’est une abomination et un mauvais usage : toutefois laissez subsister ce qui est déjà accomplit\n27 Il vous est interdit d’épouser vos mères, vos filles, vos sœurs, vos tantes paternelles et maternelles, vos nièces (filles de vos frères ou de vos sœurs), vos nourrices, vos sœurs de lait, les mères de vos femmes, les filles confiées à votre tutelle et issues de femmes avec lesquelles vous auriez cohabité. Mais, si vous n’avez pas cohabité avec elles, il n’y a aucun crime à les épouser. N’épousez pas non plus les filles de vos fils que vous avez engendrés, ni deux sœurs. Si le fait est accompli, Dieu sera indulgent et miséricordieux.",
+            "after": "29 Celui qui ne sera pas assez riche pour épouser des femmes honnêtes et croyantes, prendra des esclaves croyantes. Dieu connaît votre foi. Vous venez tous les uns des autres (et d’Adam, le père commun). N’épousez les esclaves qu’avec la permission de leurs maîtres. Dotez-les équitablement. Qu’elles soient chastes, qu’elles évitent la débauche, et qu’elles n’aient point d’amants.\n30 Si après le mariage elles commettent l’adultère, qu’on leur inflige la moitié de la peine prononcée contre les femmes libres. Cette loi est établie en faveur de celui qui craint de pécher en restant célibataire. Mais si vous vous absteniez, cela serait plus méritoire. Dieu est indulgent et miséricordieux."
+          }
+        }
+      ]
+    }
+  }
+}

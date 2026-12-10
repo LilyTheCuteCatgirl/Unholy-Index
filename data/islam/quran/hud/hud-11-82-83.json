@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-hud-11-82-83-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "God overturns Lot's town and rains stones upon it.",
+  "passages": [
+    {
+      "reference": "Hud (11:82-83)",
+      "book": "Hud",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "82 So when Our commandment came to pass We overthrew (that township) and rained upon it stones of clay, one after another\n83 Marked with fire in the providence of thy Lord (for the destruction of the wicked). And they are never far from the wrong-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "80 He said: Would that I had strength to resist you or had some strong support (among you)\n81 (The messengers) said: O Lot! Lo! we are messengers of thy Lord; they shall not reach thee. So travel with thy people in a part of the night, and let not one of you turn round - (all) save thy wife. Lo! that which smiteth them will smite her (also). Lo! their tryst is (for) the morning. Is not the morning nigh",
+        "after": "84 And unto Midian (We sent) their brother Shu'eyb. He said: O my people! Serve Allah. Ye have no other Allah save Him! And give not short measure and short weight. Lo! I see you well-to-do, and lo! I fear for you the doom of a besetting Day\n85 O my people! Give full measure and full weight in justice, and wrong not people in respect of their goods. And do not evil in the earth, causing corruption"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu renverse la ville de Lot et y fait pleuvoir des pierres.",
+      "passages": [
+        {
+          "reference": "Houd (11:82-83)",
+          "book": "Houd",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 11:84",
+          "text": "Un ordre émana de nous ; nous renversâmes cette ville de fond en comble ; nous fîmes pleuvoir des briques de terre cuite, tombant continuellement et marquées par Dieu même. Elles ne sont pas loin de tous les méchants !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/11",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/11/82-83?translations=31",
+              "label": "Muhammad Hamidullah · 11:82–83"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Hud (11:82-83)",
+          "context": {
+            "before": "82 — Ah ! Si j’avais assez de force pour vous résister, ou si je pouvais trouver asile auprès de quelque chef puissant !\n83 O Loth ! Lui dirent Les étrangers, nous sommes les envoyés de ton Seigneur ; ils ne te toucheront pas. Sors avec ta famille cette nuit même ; mais que personne d’entre vous ne se tourne pour regarder en arrière. Ta femme seule le fera ; le châtiment qui les surprendra (les coupables) tombera aussi sur elle. Ce dont ils sont menacés s’accomplira avant demain. Demain n’est pas loin.",
+            "after": "85 Nous envoyâmes vers les Madianites leur frère Choaïb. O mon peuple ! Leur dit-il, adorez Dieu ; n’ayez point d’autre dieu que lui ; ne diminuez pas le boisseau et le poids. Je vous vois dans l’aisance ; mais je crains pour vous le châtiment du jour qui vous enveloppera tous.\n86 O mon peuple ! Remplissez la mesure, pesez avec justice, et ne fraudez pas les hommes dans leur avoir ; ne commettez pas des iniquités sur la terre."
+          }
+        }
+      ]
+    }
+  }
+}

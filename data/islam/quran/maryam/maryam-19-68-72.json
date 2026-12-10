@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-maryam-19-68-72-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes gathering people around hell and rescuing the God-fearing while leaving wrongdoers there.",
+  "passages": [
+    {
+      "reference": "Maryam (19:68-72)",
+      "book": "Maryam",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "68 And, by thy Lord, verily We shall assemble them and the devils, then We shall bring them, crouching, around hell\n69 Then We shall pluck out from every sect whichever of them was most stubborn in rebellion to the Beneficent\n70 And surely We are Best Aware of those most worthy to be burned therein\n71 There is not one of you but shall approach it. That is a fixed ordinance of thy Lord\n72 Then We shall rescue those who kept from evil, and leave the evil-doers crouching there",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "67 Doth not man remember that We created him before, when he was naught",
+        "after": "73 And when Our clear revelations are recited unto them, those who disbelieve say unto those who believe: Which of the two parties (yours or ours) is better in position, and more imposing as an army"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les humains rassemblés autour de l'enfer, les pieux sauvés et les injustes laissés sur place.",
+      "passages": [
+        {
+          "reference": "Marie (19:68-72)",
+          "book": "Marie",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 19:69-73",
+          "text": "69 Je le jure par ton Seigneur, nous rassemblerons tous les hommes et les démons, puis nous les placerons autour de la géhenne agenouillés.\n70 Puis nous séparerons de chaque troupe ceux qui ont été les plus rebelles envers le Miséricordieux.\n71 Et c’est nous qui connaissons le mieux ceux qui méritent d’être brûlés.\n72 Il n’y aura aucun d’entre vous qui n’y soit précipité ; c’est un arrêt immuable, décidé chez ton Seigneur.\n73 Puis nous sauverons ceux qui craignent, et nous laisserons les méchants agenouillés.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/19",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/19/68-72?translations=31",
+              "label": "Muhammad Hamidullah · 19:68–72"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Maryam (19:68-72)",
+          "context": {
+            "before": "68 L’homme ne se souvient-il donc pas que nous l’avons créé quand il n’était rien ?",
+            "after": "74 Lorsqu’on récite nos enseignements clairs aux incrédules, ils disent aux croyants : Lequel de nos deux partis occupe une place plus élevée ? lequel forme une plus belle assemblée ?"
+          }
+        }
+      ]
+    }
+  }
+}

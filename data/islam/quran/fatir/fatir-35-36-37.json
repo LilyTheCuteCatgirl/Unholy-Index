@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-fatir-35-36-37-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes disbelievers in fire without death or relief, with pleas to return rejected.",
+  "passages": [
+    {
+      "reference": "Fatir (35:36-37)",
+      "book": "Fatir",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "36 But as for those who disbelieve, for them is fire of hell; it taketh not complete effect upon them so that they can die, nor is its torment lightened for them. Thus We punish every ingrate\n37 And they cry for help there, (saying): Our Lord! Release us; we will do right, not (the wrong) that we used to do. Did not We grant you a life long enough for him who reflected to reflect therein? And the warner came unto you. Now taste (the flavour of your deeds), for evil-doers have no helper",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "34 And they say: Praise be to Allah Who hath put grief away from us. Lo! Our Lord is Forgiving, Bountiful\n35 Who, of His grace, hath installed us in the mansion of eternity, where toil toucheth us not nor can weariness affect us",
+        "after": "38 Lo! Allah is the Knower of the Unseen of the heavens and the earth. Lo! He is Aware of the secret of (men's) breasts\n39 He it is Who hath made you regents in the earth; so he who disbelieveth, his disbelief be on his own head. Their disbelief increaseth for the disbelievers, in their Lord's sight, naught save abhorrence. Their disbelief increaseth for the disbelievers naught save loss"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les incroyants dans le feu sans mort ni soulagement, leurs demandes de retour rejetées.",
+      "passages": [
+        {
+          "reference": "Les anges ou le créateur (35:36-37)",
+          "book": "Les anges ou le créateur",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 35:33-35",
+          "text": "33 A ceux qui n’ont point cru, le feu de la géhenne. L’arrêt qui les fasse mourir et termine leurs tourments ne sera pas porté, ni le supplice de l’enfer adouci. C’est ainsi que nous rétribuerons quiconque ne croit pas.\n34 Ils crieront du fond de l’enfer : Seigneur ! fais-nous sortit d’ici ; nous pratiquerons la vertu autrement que nous ne l’avions fait auparavant. — Ne vous avons-nous pas accordé une vie assez longue pour que celui qui devait réfléchir eût le temps de le faire ? Un apôtre fut envoyé vers vous.\n35 Subissez donc votre peine ; il n’y a point de protecteur pour les méchants.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/35",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/35/36-37?translations=31",
+              "label": "Muhammad Hamidullah · 35:36–37"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Fatir (35:36-37)",
+          "context": {
+            "before": "31 lis diront : Gloire à Dieu, qui a éloigné de nous l’affliction ! Notre Seigneur est indulgent et reconnaissant.\n32 Par un effet de sa grâce, il nous a donné l’hospitalité dans l’habitation éternelle, où la fatigue ne nous atteindra plus, où la langueur ne nous saisira point.",
+            "after": "36 Dieu connaît les secrets des cieux et de la terre, il connaît ce que les cœurs recèlent.\n37 C’est lui qui vous constitue ses lieutenants sur la terre : quiconque ne croit pas portera la charge de son incrédulité ; elle ne fera qu’accroître la haine de Dieu contre les infidèles, elle ne fera que mettre le comble à leur ruine."
+          }
+        }
+      ]
+    }
+  }
+}

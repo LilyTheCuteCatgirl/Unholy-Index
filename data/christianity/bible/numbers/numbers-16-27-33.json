@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-numbers-16-27-33-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "The earth swallows rebels and their households, including children mentioned in the scene.",
+  "passages": [
+    {
+      "reference": "Numbers 16:27-33",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:27 So they went away from the tent of Korah, Dathan, and Abiram, on every side. Dathan and Abiram came out, and stood at the door of their tents with their wives, their sons, and their little ones.\n16:28 Moses said, “Hereby you shall know that the LORD has sent me to do all these works; for they are not from my own mind.\n16:29 If these men die the common death of all men, or if they experience what all men experience, then the LORD hasn’t sent me.\n16:30 But if the LORD makes a new thing, and the ground opens its mouth, and swallows them up with all that belong to them, and they go down alive into Sheol, then you shall understand that these men have despised the LORD.”\n16:31 As he finished speaking all these words, the ground that was under them split apart.\n16:32 The earth opened its mouth and swallowed them up with their households, all of Korah’s men, and all their goods.\n16:33 So they, and all that belonged to them went down alive into Sheol. The earth closed on them, and they perished from among the assembly.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM16.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16:26 He spoke to the congregation, saying, “Depart, please, from the tents of these wicked men, and touch nothing of theirs, lest you be consumed in all their sins!”",
+        "after": "16:34 All Israel that were around them fled at their cry; for they said, “Lest the earth swallow us up!”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La terre engloutit les rebelles et leurs familles, y compris les enfants mentionnés.",
+      "passages": [
+        {
+          "reference": "Nombres 16:27-33",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:27 Ils se retirèrent de toutes parts loin de la demeure de Koré, de Dathan et d’Abiram. Dathan et Abiram sortirent, et se tinrent à l’entrée de leurs tentes, avec leurs femmes, leurs fils et leurs petits-enfants.\n16:28 Moïse dit: A ceci vous connaîtrez que l’Éternel m’a envoyé pour faire toutes ces choses, et que je n’agis pas de moi-même.\n16:29 Si ces gens meurent comme tous les hommes meurent, s’ils subissent le sort commun à tous les hommes, ce n’est pas l’Éternel qui m’a envoyé;\n16:30 mais si l’Éternel fait une chose inouïe, si la terre ouvre sa bouche pour les engloutir avec tout ce qui leur appartient, et qu’ils descendent vivants dans le séjour des morts, vous saurez alors que ces gens ont méprisé l’Éternel.\n16:31 Comme il achevait de prononcer toutes ces paroles, la terre qui était sous eux se fendit.\n16:32 La terre ouvrit sa bouche, et les engloutit, eux et leurs maisons, avec tous les gens de Koré et tous leurs biens.\n16:33 Ils descendirent vivants dans le séjour des morts, eux et tout ce qui leur appartenait; la terre les recouvrit, et ils disparurent au milieu de l’assemblée.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM16.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 16:27-33",
+          "context": {
+            "before": "16:26 Il parla à l’assemblée, et dit: Éloignez-vous des tentes de ces méchants hommes, et ne touchez à rien de ce qui leur appartient, de peur que vous ne périssiez en même temps qu’ils seront punis pour tous leurs péchés.",
+            "after": "16:34 Tout Israël, qui était autour d’eux, s’enfuit à leur cri; car ils disaient: Fuyons, de peur que la terre ne nous engloutisse!"
+          }
+        }
+      ]
+    }
+  }
+}

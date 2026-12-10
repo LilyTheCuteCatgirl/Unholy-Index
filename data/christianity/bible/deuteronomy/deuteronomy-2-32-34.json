@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-2-32-34-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Israel destroys Sihon's towns, including women and children.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 2:32-34",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:32 Then Sihon came out against us, he and all his people, to battle at Jahaz.\n2:33 The LORD our God delivered him up before us; and we struck him, his sons, and all his people.\n2:34 We took all his cities at that time, and utterly destroyed every inhabited city, with the women and the little ones. We left no one remaining.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:30 But Sihon king of Heshbon would not let us pass by him, for the LORD your God hardened his spirit and made his heart obstinate, that he might deliver him into your hand, as it is today.\n2:31 The LORD said to me, “Behold, I have begun to deliver up Sihon and his land before you. Begin to possess, that you may inherit his land.”",
+        "after": "2:35 Only the livestock we took for plunder for ourselves, with the plunder of the cities which we had taken.\n2:36 From Aroer, which is on the edge of the valley of the Arnon, and the city that is in the valley, even to Gilead, there was not a city too high for us. The LORD our God delivered up all before us."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Israël détruit les villes de Sihon, tuant notamment femmes et enfants.",
+      "passages": [
+        {
+          "reference": "Deutéronome 2:32-34",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:32 Sihon sortit à notre rencontre, avec tout son peuple, pour nous combattre à Jahats.\n2:33 L’Éternel, notre Dieu, nous le livra, et nous le battîmes, lui et ses fils, et tout son peuple.\n2:34 Nous prîmes alors toutes ses villes, et nous les dévouâmes par interdit, hommes, femmes et petits enfants, sans en laisser échapper un seul.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 2:32-34",
+          "context": {
+            "before": "2:30 Mais Sihon, roi de Hesbon, ne voulut point nous laisser passer chez lui; car l’Éternel, ton Dieu, rendit son esprit inflexible et endurcit son cœur, afin de le livrer entre tes mains, comme tu le vois aujourd’hui.\n2:31 L’Éternel me dit: Vois, je te livre dès maintenant Sihon et son pays.",
+            "after": "2:35 Seulement, nous pillâmes pour nous le bétail et le butin des villes que nous avions prises.\n2:36 Depuis Aroër sur les bords du torrent de l’Arnon, et la ville qui est dans la vallée, jusqu’à Galaad, il n’y eut pas de ville trop forte pour nous: l’Éternel, notre Dieu, nous livra tout."
+          }
+        }
+      ]
+    }
+  }
+}

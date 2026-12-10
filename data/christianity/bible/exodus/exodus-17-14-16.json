@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-exodus-17-14-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare"],
+  "description": "God promises to erase the memory of Amalek and wage war against it across generations.",
+  "passages": [
+    {
+      "reference": "Exodus 17:14-16",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17:14 The LORD said to Moses, “Write this for a memorial in a book, and rehearse it in the ears of Joshua: that I will utterly blot out the memory of Amalek from under the sky.”\n17:15 Moses built an altar, and called its name “The LORD our Banner”.\n17:16 He said, “The LORD has sworn: ‘The LORD will have war with Amalek from generation to generation.’”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO17.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "17:12 But Moses’ hands were heavy; so they took a stone, and put it under him, and he sat on it. Aaron and Hur held up his hands, the one on the one side, and the other on the other side. His hands were steady until sunset.\n17:13 Joshua defeated Amalek and his people with the edge of the sword."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu promet d'effacer le souvenir d'Amalek et de lui faire la guerre durant des générations.",
+      "passages": [
+        {
+          "reference": "Exode 17:14-16",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17:14 L’Éternel dit à Moïse: Écris cela dans le livre, pour que le souvenir s’en conserve, et déclare à Josué que j’effacerai la mémoire d’Amalek de dessous les cieux.\n17:15 Moïse bâtit un autel, et lui donna pour nom: l’Éternel ma bannière.\n17:16 Il dit: Parce que la main a été levée sur le trône de l’Éternel, il y aura guerre de l’Éternel contre Amalek, de génération en génération.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO17.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 17:14-16",
+          "context": {
+            "before": "17:12 Les mains de Moïse étant fatiguées, ils prirent une pierre qu’ils placèrent sous lui, et il s’assit dessus. Aaron et Hur soutenaient ses mains, l’un d’un côté, l’autre de l’autre; et ses mains restèrent fermes jusqu’au coucher du soleil.\n17:13 Et Josué vainquit Amalek et son peuple, au tranchant de l’épée."
+          }
+        }
+      ]
+    }
+  }
+}

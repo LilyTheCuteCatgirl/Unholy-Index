@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ma-idah-5-57-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Warns against taking those who ridicule the religion as allies.",
+  "passages": [
+    {
+      "reference": "Al-Ma'idah (5:57)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O Ye who believe! Choose not for guardians such of those who received the Scripture before you, and of the disbelievers, as make a jest and sport of your religion. But keep your duty to Allah if ye are true believers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "55 Your guardian can be only Allah; and His messenger and those who believe, who establish worship and pay the poordue, and bow down (in prayer)\n56 And whoso taketh Allah and His messenger and those who believe for guardian (will know that), lo! the party of Allah, they are the victorious",
+        "after": "58 And when ye call to prayer they take it for a jest and sport. That is because they are a folk who understand not\n59 Say: O People of the Scripture! Do ye blame us for aught else than that we believe in Allah and that which is revealed unto us and that which was revealed aforetime, and because most of you are evil-livers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déconseille de prendre comme alliés ceux qui tournent la religion en dérision.",
+      "passages": [
+        {
+          "reference": "La Table (5:57)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 5:62",
+          "text": "Ô croyants ! Ne cherchez point d’appui chez les hommes qui ont reçu l’Écriture, ni chez les infidèles qui font de votre culte l’objet de leurs railleries. Craignez Dieu, si vous êtes fidèles.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/5/57?translations=31",
+              "label": "Muhammad Hamidullah · 5:57"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ma'idah (5:57)",
+          "context": {
+            "before": "60 Vos amis sont Dieu et son apôtre, et ceux qui croient, qui s’acquittent avec exactitude de la prière, qui font l’aumône et s’inclinent devant Dieu.\n61 Ceux qui prennent pour ami Dieu, son apôtre et les croyants, forment le parti de Dieu. Ce sont eux qui seront les plus forts.",
+            "after": "63 N’en cherchez pas non plus auprès de ceux qui, quand ils vous entendent faire l’appel pour la prière, font d’elle un objet de raillerie et de dérision. Ils sont dépourvus de jugement.\n64 Dis a ceux qui ont reçu l’Écriture : Allez-vous nous désavouer parce que nous croyons en Dieu, à ce qui nous a été donné d’en haut, et a ce qui a été envoyé antérieurement, et parce que la plupart d’entre vous sont impies ?"
+          }
+        }
+      ]
+    }
+  }
+}

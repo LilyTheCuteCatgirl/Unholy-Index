@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-9-18-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Excludes women from specified Vedic rites and associates them with impurity.",
+  "passages": [
+    {
+      "reference": "Manusmriti 9.18",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "For women no (sacramental) rite (is performed) with sacred texts, thus the law is settled; women (who are) destitute of strength and destitute of (the knowledge of) Vedic texts, (are as impure as) falsehood (itself), that is a fixed rule.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:16 Knowing their disposition, which the Lord of creatures laid in them at the creation, to be such, (every) man should most strenuously exert himself to guard them.\n9:17 (When creating them) Manu allotted to women (a love of their) bed, (of their) seat and (of) ornament, impure desires, wrath, dishonesty, malice, and bad conduct.",
+        "after": "9:19 And to this effect many sacred texts are sung also in the Vedas, in order to (make) fully known the true disposition (of women); hear (now those texts which refer to) the expiation of their (sins).\n9:20 'If my mother, going astray and unfaithful, conceived illicit desires, may my father keep that seed from me,' that is the scriptural text."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exclut les femmes de certains rites védiques et les associe à l'impureté.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 9.18",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "Pour les femmes, il n'y a point de cérémonies religieuses accompagnées de prières : telle est la loi établie. Les femmes, (êtres) incomplets et exclus des prières, (sont) le mensonge (même) : telle est la règle.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre9.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 9.18",
+          "context": {
+            "before": "9:16 Donc connaissant cette disposition naturelle qu'a mise en elles le Créateur au moment de la création, l'homme doit apporter un soin extrême à les garder.\n9:17 (L'amour de) leur lit, (de) leur siège, (de) la toilette, la luxure, la colère, les penchants vicieux, la malice et la dépravation, (voilà les attributs que) Manou assigna aux femmes.",
+            "after": "9:19 En effet il y a plusieurs passages dans les Védas mêmes destinés à caractériser le naturel (de la femme). Écoutez (maintenant les textes sacrés concernant) l'expiation de leurs (péchés).\n9:20 « Si ma mère dévoyée et infidèle à son époux a péché, puisse mon père éloigner de moi cette semence ! » Telle est la teneur de cette formule d'expiation."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-23-23-24-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "God promises to destroy several peoples occupying the promised land.",
+  "passages": [
+    {
+      "reference": "Exodus 23:23-24",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23:23 For my angel shall go before you, and bring you in to the Amorite, the Hittite, the Perizzite, the Canaanite, the Hivite, and the Jebusite; and I will cut them off.\n23:24 You shall not bow down to their gods, nor serve them, nor follow their practices, but you shall utterly overthrow them and demolish their pillars.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO23.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "23:21 Pay attention to him, and listen to his voice. Don’t provoke him, for he will not pardon your disobedience, for my name is in him.\n23:22 But if you indeed listen to his voice, and do all that I speak, then I will be an enemy to your enemies, and an adversary to your adversaries.",
+        "after": "23:25 You shall serve the LORD your God, and he will bless your bread and your water, and I will take sickness away from among you.\n23:26 No one will miscarry or be barren in your land. I will fulfill the number of your days."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu promet de détruire plusieurs peuples occupant la terre promise.",
+      "passages": [
+        {
+          "reference": "Exode 23:23-24",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23:23 Mon ange marchera devant toi, et te conduira chez les Amoréens, les Héthiens, les Phéréziens, les Cananéens, les Héviens et les Jébusiens, et je les exterminerai.\n23:24 Tu ne te prosterneras point devant leurs dieux, et tu ne les serviras point; tu n’imiteras point ces peuples dans leur conduite, mais tu les détruiras, et tu briseras leurs statues.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO23.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 23:23-24",
+          "context": {
+            "before": "23:21 Tiens-toi sur tes gardes en sa présence, et écoute sa voix; ne lui résiste point, parce qu’il ne pardonnera pas vos péchés, car mon nom est en lui.\n23:22 Mais si tu écoutes sa voix, et si tu fais tout ce que je te dirai, je serai l’ennemi de tes ennemis et l’adversaire de tes adversaires.",
+            "after": "23:25 Vous servirez l’Éternel, votre Dieu, et il bénira votre pain et vos eaux, et j’éloignerai la maladie du milieu de toi.\n23:26 Il n’y aura dans ton pays ni femme qui avorte, ni femme stérile. Je remplirai le nombre de tes jours."
+          }
+        }
+      ]
+    }
+  }
+}

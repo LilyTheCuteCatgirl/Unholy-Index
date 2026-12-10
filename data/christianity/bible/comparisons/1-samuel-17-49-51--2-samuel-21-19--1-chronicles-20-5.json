@@ -1,0 +1,129 @@
+{
+  "id": "christianity-bible-1-samuel-17-49-51--2-samuel-21-19--1-chronicles-20-5-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["conflicting-accounts"],
+  "description": "Different textual accounts credit David or Elhanan with killing Goliath.",
+  "explanation": "David kills Goliath in 1 Samuel; the received Hebrew text of 2 Samuel credits Elhanan. Chronicles identifies Elhanan's victim as Goliath's brother; some translations of Samuel follow that reading. Here the WEB names Goliath’s brother in 2 Samuel, while Segond names Goliath himself.",
+  "passages": [
+    {
+      "reference": "1 Samuel 17:49-51",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17:49 David put his hand in his bag, took a stone and slung it, and struck the Philistine in his forehead. The stone sank into his forehead, and he fell on his face to the earth.\n17:50 So David prevailed over the Philistine with a sling and with a stone, and struck the Philistine and killed him; but there was no sword in David’s hand.\n17:51 Then David ran, stood over the Philistine, took his sword, drew it out of its sheath, killed him, and cut off his head with it. When the Philistines saw that their champion was dead, they fled.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1SA17.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "17:47 and that all this assembly may know that the LORD doesn’t save with sword and spear; for the battle is the LORD’s, and he will give you into our hand.”\n17:48 When the Philistine arose, and walked and came near to meet David, David hurried and ran toward the army to meet the Philistine.",
+        "after": "17:52 The men of Israel and of Judah arose and shouted, and pursued the Philistines as far as Gai and to the gates of Ekron. The wounded of the Philistines fell down by the way to Shaaraim, even to Gath and to Ekron.\n17:53 The children of Israel returned from chasing after the Philistines, and they plundered their camp."
+      }
+    },
+    {
+      "reference": "2 Samuel 21:19",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "There was again war with the Philistines at Gob, and Elhanan the son of Jaare-Oregim the Bethlehemite killed Goliath the Gittite’s brother, the staff of whose spear was like a weaver’s beam.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2SA21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:17 But Abishai the son of Zeruiah helped him, and struck the Philistine and killed him. Then the men of David swore to him, saying, “Don’t go out with us to battle any more, so that you don’t quench the lamp of Israel.”\n21:18 After this, there was again war with the Philistines at Gob. Then Sibbecai the Hushathite killed Saph, who was of the sons of the giant.",
+        "after": "21:20 There was again war at Gath, where there was a man of great stature, who had six fingers on every hand and six toes on every foot, twenty-four in number, and he also was born to the giant.\n21:21 When he defied Israel, Jonathan the son of Shimei, David’s brother, killed him."
+      }
+    },
+    {
+      "reference": "1 Chronicles 20:5",
+      "book": "1 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Again there was war with the Philistines; and Elhanan the son of Jair killed Lahmi the brother of Goliath the Gittite, the staff of whose spear was like a weaver’s beam.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1CH20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:3 He brought out the people who were in it, and had them cut with saws, with iron picks, and with axes. David did so to all the cities of the children of Ammon. Then David and all the people returned to Jerusalem.\n20:4 After this, war arose at Gezer with the Philistines. Then Sibbecai the Hushathite killed Sippai, of the sons of the giant; and they were subdued.",
+        "after": "20:6 There was again war at Gath, where there was a man of great stature, who had twenty-four fingers and toes, six on each hand and six on each foot; and he also was born to the giant.\n20:7 When he defied Israel, Jonathan the son of Shimea, David’s brother, killed him."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Différents récits attribuent la mort de Goliath à David ou à Elchanan.",
+      "explanation": "David tue Goliath dans 1 Samuel ; le texte hébreu reçu de 2 Samuel attribue cet acte à Elchanan. Les Chroniques identifient sa victime comme le frère de Goliath ; certaines traductions de Samuel suivent cette lecture. Ici, en 2 Samuel, la WEB nomme le frère de Goliath, tandis que Segond nomme Goliath lui-même.",
+      "passages": [
+        {
+          "reference": "1 Samuel 17:49-51",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17:49 Il mit la main dans sa gibecière, y prit une pierre, et la lança avec sa fronde; il frappa le Philistin au front, et la pierre s’enfonça dans le front du Philistin, qui tomba le visage contre terre.\n17:50 Ainsi, avec une fronde et une pierre, David fut plus fort que le Philistin; il le terrassa et lui ôta la vie, sans avoir d’épée à la main.\n17:51 Il courut, s’arrêta près du Philistin, se saisit de son épée qu’il tira du fourreau, le tua et lui coupa la tête. Les Philistins, voyant que leur héros était mort, prirent la fuite.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1SA17.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Samuel 17:49-51",
+          "context": {
+            "before": "17:47 Et toute cette multitude saura que ce n’est ni par l’épée ni par la lance que l’Éternel sauve. Car la victoire appartient à l’Éternel. Et il vous livre entre nos mains.\n17:48 Aussitôt que le Philistin se mit en mouvement pour marcher au-devant de David, David courut sur le champ de bataille à la rencontre du Philistin.",
+            "after": "17:52 Et les hommes d’Israël et de Juda poussèrent des cris, et allèrent à la poursuite des Philistins jusque dans la vallée et jusqu’aux portes d’Ékron. Les Philistins blessés à mort tombèrent dans le chemin de Schaaraïm jusqu’à Gath et jusqu’à Ékron.\n17:53 Et les enfants d’Israël revinrent de la poursuite des Philistins, et pillèrent leur camp."
+          }
+        },
+        {
+          "reference": "2 Samuel 21:19",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Il y eut encore une bataille à Gob avec les Philistins. Et Elchanan, fils de Jaaré-Oreguim, de Bethléhem, tua Goliath de Gath, qui avait une lance dont le bois était comme une ensouple de tisserand.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2SA21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 21:19",
+          "context": {
+            "before": "21:17 Abischaï, fils de Tseruja, vint au secours de David, frappa le Philistin et le tua. Alors les gens de David jurèrent, en lui disant: Tu ne sortiras plus avec nous pour combattre, et tu n’éteindras pas la lampe d’Israël.\n21:18 Il y eut encore, après cela, une bataille à Gob avec les Philistins. Alors Sibbecaï, le Huschatite, tua Saph, qui était un des enfants de Rapha.",
+            "after": "21:20 Il y eut encore une bataille à Gath. Il s’y trouva un homme de haute taille, qui avait six doigts à chaque main et à chaque pied, vingt-quatre en tout, et qui était aussi issu de Rapha.\n21:21 Il jeta un défi à Israël; et Jonathan, fils de Schimea, frère de David, le tua."
+          }
+        },
+        {
+          "reference": "1 Chroniques 20:5",
+          "book": "1 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Il y eut encore une bataille avec les Philistins. Et Elchanan, fils de Jaïr, tua le frère de Goliath, Lachmi de Gath, qui avait une lance dont le bois était comme une ensouple de tisserand.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1CH20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Chronicles 20:5",
+          "context": {
+            "before": "20:3 Il fit sortir les habitants, et il les mit en pièces avec des scies, des herses de fer et des haches; il traita de même toutes les villes des fils d’Ammon. David retourna à Jérusalem avec tout le peuple.\n20:4 Après cela, il y eut une bataille à Guézer avec les Philistins. Alors Sibbecaï, le Huschatite, tua Sippaï, l’un des enfants de Rapha. Et les Philistins furent humiliés.",
+            "after": "20:6 Il y eut encore une bataille à Gath. Il s’y trouva un homme de haute taille, qui avait six doigts à chaque main et à chaque pied, vingt-quatre en tout, et qui était aussi issu de Rapha.\n20:7 Il jeta un défi à Israël; et Jonathan, fils de Schimea, frère de David, le tua."
+          }
+        }
+      ]
+    }
+  }
+}

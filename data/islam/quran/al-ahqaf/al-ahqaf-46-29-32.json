@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-ahqaf-46-29-32-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports jinn listening to revelation and returning to warn their own people.",
+  "explanation": "God directs a group of jinn to listen to the Quran. They return to their people as warners, urging them to respond to God's caller.",
+  "passages": [
+    {
+      "reference": "Al-Ahqaf (46:29-32)",
+      "book": "Al-Ahqaf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "29 And when We inclined toward thee (Muhammad) certain of the jinn, who wished to hear the Qur'an and, when they were in its presence, said: Give ear! and, when it was finished, turned back to their people, warning\n30 They said: O our people! Lo! we have heard a scripture which hath been revealed after Moses, confirming that which was before it, guiding unto the truth and a right road\n31 O our people! respond to Allah's summoner and believe in Him. He will forgive you some of your sins and guard you from a painful doom\n32 And whoso respondeth not to Allah's summoner he can nowise escape in the earth, and he hath no protecting friends instead of Him. Such are in error manifest",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "28 Then why did those whom they had chosen for gods as a way of approach (unto Allah) not help them? Nay, but they did fail them utterly. And (all) that was their lie, and what they used to invent",
+        "after": "33 Have they not seen that Allah, Who created the heavens and the earth and was not wearied by their creation, is Able to give life to the dead? Aye, He verily is Able to do all things"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que des djinns écoutent la révélation puis retournent avertir leur peuple.",
+      "explanation": "Dieu dirige un groupe de djinns vers l'écoute du Coran. Ils retournent avertir leur peuple et l'exhortent à répondre à l'appel de Dieu.",
+      "passages": [
+        {
+          "reference": "Alahkaf (46:29-32)",
+          "book": "Alahkaf",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 46:28-31",
+          "text": "28 Un jour nous avons amené une troupe de génies pour leur faire écouter le Koran ; ils se présentèrent, et se dirent les uns aux autres : Écoutez ; et quand la lecture fut terminée, ils retournèrent apôtres au milieu de leur peuple.\n29 O notre peuple ! dirent-ils, nous avons entendu un livre descendu du ciel depuis Moïse, et qui confirme les livres antérieurs ; il conduit à la vérité et dans le sentier droit.\n30 O notre peuple ! écoutez le prédicateur de Dieu, et croyez en lui ; il effacera vos péchés et vous sauvera d’un supplice cruel.\n31 Celui qui ne répondra pas à l’appel du prédicateur de Dieu, le prédicateur de Dieu ne prévaudra pas sur la terre, et ne trouvera pas d’autre protecteur que Dieu. De tels hommes sont dans un égarement évident.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/46",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/46/29-32?translations=31",
+              "label": "Muhammad Hamidullah · 46:29–32"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ahqaf (46:29-32)",
+          "context": {
+            "before": "27 Et pourquoi ceux qu’ils s’étaient choisis à côté de Dieu pour être leurs divinités et l’objet de leur culte, ne les ont-ils pas secourus ? Loin de là, ils ont disparu de leurs yeux. Voilà leurs impostures, voilà ce qu’ils (les infidèles) inventent.",
+            "after": "32 Ne voient-ils pas que c’est Dieu qui a créé les cieux et la terre ? Il n’a point été fatigué de leur création, et il peut ressusciter les morts ; oui, il peut tout."
+          }
+        }
+      ]
+    }
+  }
+}

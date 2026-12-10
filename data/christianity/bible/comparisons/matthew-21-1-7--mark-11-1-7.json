@@ -1,0 +1,88 @@
+{
+  "id": "christianity-bible-matthew-21-1-7--mark-11-1-7-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["conflicting-accounts"],
+  "description": "The accounts of Jesus entering Jerusalem describe different animals being brought.",
+  "explanation": "Matthew reports a donkey and its colt; Mark describes a single colt being brought for Jesus to ride.",
+  "passages": [
+    {
+      "reference": "Matthew 21:1-7",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:1 When they came near to Jerusalem and came to Bethsphage, to the Mount of Olives, then Jesus sent two disciples,\n21:2 saying to them, “Go into the village that is opposite you, and immediately you will find a donkey tied, and a colt with her. Untie them and bring them to me.\n21:3 If anyone says anything to you, you shall say, ‘The Lord needs them,’ and immediately he will send them.”\n21:4 All this was done that it might be fulfilled which was spoken through the prophet, saying,\n21:5 “Tell the daughter of Zion, behold, your King comes to you, humble, and riding on a donkey, on a colt, the foal of a donkey.”\n21:6 The disciples went and did just as Jesus commanded them,\n21:7 and brought the donkey and the colt and laid their clothes on them; and he sat on them.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "21:8 A very great multitude spread their clothes on the road. Others cut branches from the trees and spread them on the road."
+      }
+    },
+    {
+      "reference": "Mark 11:1-7",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11:1 When they came near to Jerusalem, to Bethsphage and Bethany, at the Mount of Olives, he sent two of his disciples\n11:2 and said to them, “Go your way into the village that is opposite you. Immediately as you enter into it, you will find a young donkey tied, on which no one has sat. Untie him and bring him.\n11:3 If anyone asks you, ‘Why are you doing this?’ say, ‘The Lord needs him;’ and immediately he will send him back here.”\n11:4 They went away, and found a young donkey tied at the door outside in the open street, and they untied him.\n11:5 Some of those who stood there asked them, “What are you doing, untying the young donkey?”\n11:6 They said to them just as Jesus had said, and they let them go.\n11:7 They brought the young donkey to Jesus and threw their garments on it, and Jesus sat on it.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MRK11.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "11:8 Many spread their garments on the way, and others were cutting down branches from the trees and spreading them on the road."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les récits de l'entrée de Jésus à Jérusalem décrivent des animaux différents.",
+      "explanation": "Matthieu rapporte qu'une ânesse et son ânon sont amenés ; Marc décrit un seul ânon amené pour Jésus.",
+      "passages": [
+        {
+          "reference": "Matthieu 21:1-7",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:1 Lorsqu’ils approchèrent de Jérusalem, et qu’ils furent arrivés à Bethphagé, vers la montagne des oliviers, Jésus envoya deux disciples,\n21:2 en leur disant: Allez au village qui est devant vous; vous trouverez aussitôt une ânesse attachée, et un ânon avec elle; détachez-les, et amenez-les-moi.\n21:3 Si quelqu’un vous dit quelque chose, vous répondrez: Le Seigneur en a besoin. Et à l’instant il les laissera aller.\n21:4 Or, ceci arriva afin que s’accomplît ce qui avait été annoncé par le prophète:\n21:5 Dites à la fille de Sion: Voici, ton roi vient à toi, Plein de douceur, et monté sur un âne, Sur un ânon, le petit d’une ânesse.\n21:6 Les disciples allèrent, et firent ce que Jésus leur avait ordonné.\n21:7 Ils amenèrent l’ânesse et l’ânon, mirent sur eux leurs vêtements, et le firent asseoir dessus.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 21:1-7",
+          "context": {
+            "after": "21:8 La plupart des gens de la foule étendirent leurs vêtements sur le chemin; d’autres coupèrent des branches d’arbres, et en jonchèrent la route."
+          }
+        },
+        {
+          "reference": "Marc 11:1-7",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11:1 Lorsqu’ils approchèrent de Jérusalem, et qu’ils furent près de Bethphagé et de Béthanie, vers la montagne des oliviers, Jésus envoya deux de ses disciples,\n11:2 en leur disant: Allez au village qui est devant vous; dès que vous y serez entrés, vous trouverez un ânon attaché, sur lequel aucun homme ne s’est encore assis; détachez-le, et amenez-le.\n11:3 Si quelqu’un vous dit: Pourquoi faites-vous cela? Répondez: Le Seigneur en a besoin. Et à l’instant il le laissera venir ici.\n11:4 les disciples, étant allés, trouvèrent l’ânon attaché dehors près d’une porte, au contour du chemin, et ils le détachèrent.\n11:5 Quelques-uns de ceux qui étaient là leur dirent: Que faites-vous? Pourquoi détachez-vous cet ânon?\n11:6 Ils répondirent comme Jésus l’avait dit. Et on les laissa aller.\n11:7 Ils amenèrent à Jésus l’ânon, sur lequel ils jetèrent leurs vêtements, et Jésus s’assit dessus.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MRK11.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 11:1-7",
+          "context": {
+            "after": "11:8 Beaucoup de gens étendirent leurs vêtements sur le chemin, et d’autres des branches qu’ils coupèrent dans les champs."
+          }
+        }
+      ]
+    }
+  }
+}

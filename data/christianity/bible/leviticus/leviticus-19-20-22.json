@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-leviticus-19-20-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Assigns different penalties for intercourse with enslaved betrothed women and free women.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:20-22",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:20 “‘If a man lies carnally with a woman who is a slave girl, pledged to be married to another man, and not ransomed or given her freedom; they shall be punished. They shall not be put to death, because she was not free.\n19:21 He shall bring his trespass offering to the LORD, to the door of the Tent of Meeting, even a ram for a trespass offering.\n19:22 The priest shall make atonement for him with the ram of the trespass offering before the LORD for his sin which he has committed; and the sin which he has committed shall be forgiven him.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LEV19.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:18 “‘You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am the LORD.\n19:19 “‘You shall keep my statutes. “‘You shall not cross-breed different kinds of animals. “‘You shall not sow your field with two kinds of seed; “‘Don’t wear a garment made of two kinds of material.",
+        "after": "19:23 “‘When you come into the land, and have planted all kinds of trees for food, then you shall count their fruit as forbidden. For three years it shall be forbidden to you. It shall not be eaten.\n19:24 But in the fourth year all its fruit shall be holy, for giving praise to the LORD."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prévoit des sanctions différentes pour les rapports avec une esclave fiancée et une femme libre.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:20-22",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:20 Lorsqu’un homme couchera et aura commerce avec une femme, si c’est une esclave fiancée à un autre homme, et qui n’a pas été rachetée ou affranchie, ils seront châtiés, mais non punis de mort, parce qu’elle n’a pas été affranchie.\n19:21 L’homme amènera pour sa faute à l’Éternel, à l’entrée de la tente d’assignation, un bélier en sacrifice de culpabilité.\n19:22 Le sacrificateur fera pour lui l’expiation devant l’Éternel, pour le péché qu’il a commis, avec le bélier offert en sacrifice de culpabilité, et le péché qu’il a commis lui sera pardonné.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LEV19.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 19:20-22",
+          "context": {
+            "before": "19:18 Tu ne te vengeras point, et tu ne garderas point de rancune contre les enfants de ton peuple. Tu aimeras ton prochain comme toi-même. Je suis l’Éternel.\n19:19 Vous observerez mes lois. Tu n’accoupleras point des bestiaux de deux espèces différentes; tu n’ensemenceras point ton champ de deux espèces de semences; et tu ne porteras pas un vêtement tissé de deux espèces de fils.",
+            "after": "19:23 Quand vous serez entrés dans le pays, et que vous y aurez planté toutes sortes d’arbres fruitiers, vous en regarderez les fruits comme incirconcis; pendant trois ans, ils seront pour vous incirconcis; on n’en mangera point.\n19:24 La quatrième année, tous leurs fruits seront consacrés à l’Éternel au milieu des réjouissances."
+          }
+        }
+      ]
+    }
+  }
+}

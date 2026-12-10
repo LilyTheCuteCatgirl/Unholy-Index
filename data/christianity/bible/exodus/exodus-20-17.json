@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-20-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Lists a neighbor's wife alongside household property and servants in the prohibition on coveting.",
+  "passages": [
+    {
+      "reference": "Exodus 20:17",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“You shall not covet your neighbor’s house. You shall not covet your neighbor’s wife, nor his male servant, nor his female servant, nor his ox, nor his donkey, nor anything that is your neighbor’s.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:15 “You shall not steal.\n20:16 “You shall not give false testimony against your neighbor.",
+        "after": "20:18 All the people perceived the thunderings, the lightnings, the sound of the trumpet, and the mountain smoking. When the people saw it, they trembled, and stayed at a distance.\n20:19 They said to Moses, “Speak with us yourself, and we will listen; but don’t let God speak with us, lest we die.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L'interdit de convoiter énumère l'épouse du voisin avec ses biens et ses serviteurs.",
+      "passages": [
+        {
+          "reference": "Exode 20:17",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Tu ne convoiteras point la maison de ton prochain; tu ne convoiteras point la femme de ton prochain, ni son serviteur, ni sa servante, ni son bœuf, ni son âne, ni aucune chose qui appartienne à ton prochain.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 20:17",
+          "context": {
+            "before": "20:15 Tu ne déroberas point.\n20:16 Tu ne porteras point de faux témoignage contre ton prochain.",
+            "after": "20:18 Tout le peuple entendait les tonnerres et le son de la trompette; il voyait les flammes de la montagne fumante. A ce spectacle, le peuple tremblait, et se tenait dans l’éloignement.\n20:19 Ils dirent à Moïse: Parle-nous toi-même, et nous écouterons; mais que Dieu ne nous parle point, de peur que nous ne mourions."
+          }
+        }
+      ]
+    }
+  }
+}

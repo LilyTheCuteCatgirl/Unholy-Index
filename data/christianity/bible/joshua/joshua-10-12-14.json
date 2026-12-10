@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-joshua-10-12-14-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports the sun and moon standing still during a battle.",
+  "explanation": "Joshua commands the sun and moon to stop. The narrative says the sun delays its setting for about a whole day.",
+  "passages": [
+    {
+      "reference": "Joshua 10:12-14",
+      "book": "Joshua",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:12 Then Joshua spoke to the LORD in the day when the LORD delivered up the Amorites before the children of Israel. He said in the sight of Israel, “Sun, stand still on Gibeon! You, moon, stop in the valley of Aijalon!”\n10:13 The sun stood still, and the moon stayed, until the nation had avenged themselves of their enemies. Isn’t this written in the book of Jashar? The sun stayed in the middle of the sky, and didn’t hurry to go down about a whole day.\n10:14 There was no day like that before it or after it, that the LORD listened to the voice of a man; for the LORD fought for Israel.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JOS10.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:10 The LORD confused them before Israel. He killed them with a great slaughter at Gibeon, and chased them by the way of the ascent of Beth Horon, and struck them to Azekah and to Makkedah.\n10:11 As they fled from before Israel, while they were at the descent of Beth Horon, the LORD hurled down great stones from the sky on them to Azekah, and they died. There were more who died from the hailstones than those whom the children of Israel killed with the sword.",
+        "after": "10:15 Joshua returned, and all Israel with him, to the camp to Gilgal.\n10:16 These five kings fled, and hid themselves in the cave at Makkedah."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que le soleil et la lune s'arrêtent pendant une bataille.",
+      "explanation": "Josué ordonne au soleil et à la lune de s'arrêter. Le récit affirme que le soleil retarde son coucher pendant environ un jour entier.",
+      "passages": [
+        {
+          "reference": "Josué 10:12-14",
+          "book": "Josué",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:12 Alors Josué parla à l’Éternel, le jour où l’Éternel livra les Amoréens aux enfants d’Israël, et il dit en présence d’Israël: Soleil, arrête-toi sur Gabaon, Et toi, lune, sur la vallée d’Ajalon!\n10:13 Et le soleil s’arrêta, et la lune suspendit sa course, Jusqu’à ce que la nation eût tiré vengeance de ses ennemis. Cela n’est-il pas écrit dans le livre du Juste? Le soleil s’arrêta au milieu du ciel, et ne se hâta point de se coucher, presque tout un jour.\n10:14 Il n’y a point eu de jour comme celui-là, ni avant ni après, où l’Éternel ait écouté la voix d’un homme; car l’Éternel combattait pour Israël.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JOS10.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Joshua 10:12-14",
+          "context": {
+            "before": "10:10 L’Éternel les mit en déroute devant Israël; et Israël leur fit éprouver une grande défaite près de Gabaon, les poursuivit sur le chemin qui monte à Beth-Horon, et les battit jusqu’à Azéka et à Makkéda.\n10:11 Comme ils fuyaient devant Israël, et qu’ils étaient à la descente de Beth-Horon, l’Éternel fit tomber du ciel sur eux de grosses pierres jusqu’à Azéka, et ils périrent; ceux qui moururent par les pierres de grêle furent plus nombreux que ceux qui furent tués avec l’épée par les enfants d’Israël.",
+            "after": "10:15 Et Josué, et tout Israël avec lui, retourna au camp à Guilgal.\n10:16 Les cinq rois s’enfuirent, et se cachèrent dans une caverne à Makkéda."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "christianity-bible-1-kings-9-28--2-chronicles-8-18-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "Solomon's expedition to Ophir brings back different quantities of gold.",
+  "explanation": "Kings records 420 talents of gold; Chronicles records 450 talents.",
+  "passages": [
+    {
+      "reference": "1 Kings 9:28",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "They came to Ophir, and fetched from there gold, four hundred and twenty talents, and brought it to King Solomon.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1KI09.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:26 King Solomon made a fleet of ships in Ezion Geber, which is beside Eloth, on the shore of the Red Sea, in the land of Edom.\n9:27 Hiram sent in the fleet his servants, sailors who had knowledge of the sea, with the servants of Solomon."
+      }
+    },
+    {
+      "reference": "2 Chronicles 8:18",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Huram sent him ships and servants who had knowledge of the sea by the hands of his servants; and they came with the servants of Solomon to Ophir, and brought from there four hundred fifty talents of gold, and brought them to King Solomon.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2CH08.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:16 Now all the work of Solomon was accomplished from the day of the foundation of the LORD’s house until it was finished. So the LORD’s house was completed.\n8:17 Then Solomon went to Ezion Geber and to Eloth, on the seashore in the land of Edom."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L'expédition de Salomon à Ophir rapporte des quantités d'or différentes.",
+      "explanation": "Les Rois indiquent 420 talents d'or ; les Chroniques en indiquent 450.",
+      "passages": [
+        {
+          "reference": "1 Rois 9:28",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Ils allèrent à Ophir, et ils y prirent de l’or, quatre cent vingt talents, qu’ils apportèrent au roi Salomon.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1KI09.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 9:28",
+          "context": {
+            "before": "9:26 Le roi Salomon construisit des navires à Étsjon-Guéber, près d’Éloth, sur les bords de la mer Rouge, dans le pays d’Édom.\n9:27 Et Hiram envoya sur ces navires, auprès des serviteurs de Salomon, ses propres serviteurs, des matelots connaissant la mer."
+          }
+        },
+        {
+          "reference": "2 Chroniques 8:18",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Et Huram lui envoya par ses serviteurs des navires et des serviteurs connaissant la mer. Ils allèrent avec les serviteurs de Salomon à Ophir, et ils y prirent quatre cent cinquante talents d’or, qu’ils apportèrent au roi Salomon.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2CH08.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 8:18",
+          "context": {
+            "before": "8:16 Ainsi fut dirigée toute l’œuvre de Salomon, jusqu’au jour où la maison de l’Éternel fut fondée et jusqu’à celui où elle fut terminée. La maison de l’Éternel fut donc achevée.\n8:17 Salomon partit alors pour Étsjon-Guéber et pour Éloth, sur les bords de la mer, dans le pays d’Édom."
+          }
+        }
+      ]
+    }
+  }
+}

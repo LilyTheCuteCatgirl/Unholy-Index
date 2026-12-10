@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tawbah-9-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Says polytheists' deeds are void and they will abide in fire.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:17)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "It is not for the idolaters to tend Allah's sanctuaries, bearing witness against themselves of disbelief. As for such, their works are vain and in the Fire they will abide",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15 And He will remove the anger of their hearts. Allah relenteth toward whom He will. Allah is Knower, Wise\n16 Or deemed ye that ye would be left (in peace) when Allah yet knoweth not those of you who strive, choosing for familiar none save Allah and His messenger and the believers? Allah is Informed of what ye do",
+        "after": "18 He only shall tend Allah's sanctuaries who believeth in Allah and the Last Day and observeth proper worship and payeth the poor-due and feareth none save Allah. For such (only) is it possible that they can be of the rightly guided\n19 Count ye the slaking of a pilgrim's thirst and tendance of the Inviolable Place of Worship as (equal to the worth of) him who believeth in Allah and the Last Day, and striveth in the way of Allah? They are not equal in the sight of Allah. Allah guideth not wrongdoing folk"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déclare vaines les œuvres des polythéistes, qui demeureront dans le feu.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:17)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 9:17",
+          "text": "Et pourquoi les infidèles visiteraient-ils les temples de Dieu, lorsqu’ils sont eux-mêmes témoins de leur infidélité ? Leurs œuvres deviendront nulles, et ils demeureront éternellement dans le feu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/9/17?translations=31",
+              "label": "Muhammad Hamidullah · 9:17"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tawbah (9:17)",
+          "context": {
+            "before": "15 Afin qu’il anéantisse la colère dans les cœurs des infidèles. Dieu revient à celui qu’il veut, car il est savant et sage,\n16 Pensez-vous que vous serez abandonnés, comme si Dieu ne connaissait pas ceux d’entre vous qui combattent, et qui ne recherchent d’autre alliance que celle de Dieu, de son apôtre et des croyants ? Dieu est instruit de ce que vous faites.",
+            "after": "18 Que les temples de Dieu ne soient visités que par ceux qui croient en Dieu et au jour dernier, qui observent la prière et font l’aumône, et qui ne craignent que lui ; ceux-ci seront peut-être dirigés dans la droite voie.\n19 Mettrez-vous ceux qui portent de l’eau aux pèlerins et visitent l’oratoire sacré, au même niveau que celui qui croit en Dieu et au jour dernier, qui combat dans le sentier de Dieu ? Non, ils ne seront point égaux devant Dieu. Dieu ne dirige point les méchants."
+          }
+        }
+      ]
+    }
+  }
+}

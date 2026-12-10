@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-acts-5-1-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Ananias and Sapphira die after lying about the proceeds of a property sale.",
+  "passages": [
+    {
+      "reference": "Acts 5:1-11",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:1 But a certain man named Ananias, with Sapphira his wife, sold a possession,\n5:2 and kept back part of the price, his wife also being aware of it, then brought a certain part and laid it at the apostles’ feet.\n5:3 But Peter said, “Ananias, why has Satan filled your heart to lie to the Holy Spirit and to keep back part of the price of the land?\n5:4 While you kept it, didn’t it remain your own? After it was sold, wasn’t it in your power? How is it that you have conceived this thing in your heart? You haven’t lied to men, but to God.”\n5:5 Ananias, hearing these words, fell down and died. Great fear came on all who heard these things.\n5:6 The young men arose and wrapped him up, and they carried him out and buried him.\n5:7 About three hours later, his wife, not knowing what had happened, came in.\n5:8 Peter answered her, “Tell me whether you sold the land for so much.” She said, “Yes, for so much.”\n5:9 But Peter asked her, “How is it that you have agreed together to tempt the Spirit of the Lord? Behold, the feet of those who have buried your husband are at the door, and they will carry you out.”\n5:10 She fell down immediately at his feet and died. The young men came in and found her dead, and they carried her out and buried her by her husband.\n5:11 Great fear came on the whole assembly, and on all who heard these things.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ACT05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "5:12 By the hands of the apostles many signs and wonders were done among the people. They were all with one accord in Solomon’s porch."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ananias et Saphira meurent après avoir menti sur le produit d'une vente.",
+      "passages": [
+        {
+          "reference": "Actes 5:1-11",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:1 Mais un homme nommé Ananias, avec Saphira sa femme, vendit une propriété,\n5:2 et retint une partie du prix, sa femme le sachant; puis il apporta le reste, et le déposa aux pieds des apôtres.\n5:3 Pierre lui dit: Ananias, pourquoi Satan a-t-il rempli ton cœur, au point que tu mentes au Saint-Esprit, et que tu aies retenu une partie du prix du champ?\n5:4 S’il n’eût pas été vendu, ne te restait-il pas? Et, après qu’il a été vendu, le prix n’était-il pas à ta disposition? Comment as-tu pu mettre en ton cœur un pareil dessein? Ce n’est pas à des hommes que tu as menti, mais à Dieu.\n5:5 Ananias, entendant ces paroles, tomba, et expira. Une grande crainte saisit tous les auditeurs.\n5:6 Les jeunes gens, s’étant levés, l’enveloppèrent, l’emportèrent, et l’ensevelirent.\n5:7 Environ trois heures plus tard, sa femme entra, sans savoir ce qui était arrivé.\n5:8 Pierre lui adressa la parole: Dis-moi, est-ce à un tel prix que vous avez vendu le champ? Oui, répondit-elle, c’est à ce prix-là.\n5:9 Alors Pierre lui dit: Comment vous êtes-vous accordés pour tenter l’Esprit du Seigneur? Voici, ceux qui ont enseveli ton mari sont à la porte, et ils t’emporteront.\n5:10 Au même instant, elle tomba aux pieds de l’apôtre, et expira. Les jeunes gens, étant entrés, la trouvèrent morte; ils l’emportèrent, et l’ensevelirent auprès de son mari.\n5:11 Une grande crainte s’empara de toute l’assemblée et de tous ceux qui apprirent ces choses.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ACT05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 5:1-11",
+          "context": {
+            "after": "5:12 Beaucoup de miracles et de prodiges se faisaient au milieu du peuple par les mains des apôtres. Ils se tenaient tous ensemble au portique de Salomon,"
+          }
+        }
+      ]
+    }
+  }
+}

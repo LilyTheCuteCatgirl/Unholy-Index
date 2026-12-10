@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-anfal-8-60-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Commands military preparation to intimidate enemies.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:60)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Make ready for them all thou canst of (armed) force and of horses tethered, that thereby ye may dismay the enemy of Allah and your enemy, and others beside them whom ye know not. Allah knoweth them. Whatsoever ye spend in the way of Allah it will be repaid to you in full, and ye will not be wronged",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "58 And if thou fearest treachery from any folk, then throw back to them (their treaty) fairly. Lo! Allah loveth not the treacherous\n59 And let not those who disbelieve suppose that they can outstrip (Allah's Purpose). Lo! they cannot escape",
+        "after": "61 And if they incline to peace, incline thou also to it, and trust in Allah. Lo! He, even He, is the Hearer, the Knower\n62 And if they would deceive thee, then lo! Allah is Sufficient for thee. He it is Who supporteth thee with His help and with the believers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne une préparation militaire destinée à intimider les ennemis.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:60)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 8:62",
+          "text": "Mettez donc sur pied toutes les forces dont vous disposez et de forts escadrons, pour en intimider les ennemis de Dieu et les vôtres, et d’autres encore que vous ne connaissez pas et que Dieu connaît. Tout ce que vous aurez dépensé dans la voie de Dieu vous sera payé, et vous ne serez point lésés.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/8/60?translations=31",
+              "label": "Muhammad Hamidullah · 8:60"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anfal (8:60)",
+          "context": {
+            "before": "60 Si tu appréhendes quelque trahison de la part d’une peuplade, rends-lui la pareille ; Dieu n’aime point les traîtres.\n61 Ne crois-pas que les infidèles aient le dessus, car ils ne sauraient affaiblir la puissance de Dieu.",
+            "after": "63 S’ils inclinent à la paix, tu t’y prêteras aussi, et tu mettras ta confiance en Dieu, car il entend et sait tout.\n64 S’ils te trahissent, Dieu te suffira : C’est lui qui t’a aidé par son assistance et par celle des fidèles. Il a uni leurs cœurs. Si tu avais dépensé toutes les richesses de la terre, tu n’y serais pas parvenu. Mais Dieu les a unis, car il est puissant et sage."
+          }
+        }
+      ]
+    }
+  }
+}

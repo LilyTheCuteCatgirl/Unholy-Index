@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-anfal-8-41-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Allocates a portion of war spoils to specified religious and social recipients.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:41)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And know that whatever ye take as spoils of war, lo! a fifth thereof is for Allah, and for the messenger and for the kinsman (who hath need) and orphans and the needy and the wayfarer, if ye believe in Allah and that which We revealed unto Our slave on the Day of Discrimination, the day when the two armies met. And Allah is Able to do all things",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "39 And fight them until persecution is no more, and religion is all for Allah. But if they cease, then lo! Allah is Seer of what they do\n40 And if they turn away, then know that Allah is your Befriender - a Transcendent Patron, a Transcendent Helper",
+        "after": "42 When ye were on the near bank (of the valley) and they were on the yonder bank, and the caravan was below you (on the coast plain). And had ye trysted to meet one another ye surely would have failed to keep the tryst, but (it happened, as it did, without the forethought of either of you) that Allah might conclude a thing that must be done; that he who perished (on that day) might perish by a clear proof (of His Sovereignty) and he who survived might survive by a clear proof (of His Sovereignty). Lo! Allah in truth is Hearer, Knower\n43 When Allah showed them unto thee (O Muhammad) in thy dream as few in number, and if He had shown them to thee as many, ye (Muslims) would have faltered and would have quarrelled over the affair. But Allah saved (you). Lo! He knoweth what is in the breasts (of men)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue une part du butin de guerre à des bénéficiaires religieux et sociaux précisés.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:41)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 8:42",
+          "text": "Sachez que, lorsque vous avez fait un butin, la cinquième part en revient à Dieu, au prophète, aux parents, aux orphelins, aux pauvres et aux voyageurs ; si vous croyez en Dieu, à ce que nous révélâmes à notre serviteur dans la journée de la Distinction, dans la journée où les deux armées se rencontrèrent. Dieu est tout-puissant.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/8/41?translations=31",
+              "label": "Muhammad Hamidullah · 8:41"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anfal (8:41)",
+          "context": {
+            "before": "40 Combattez-les jusqu’à ce qu’il n’y ait plus de tentation et qu’il n’y ait plus d’autre culte que celui du Dieu unique ; s’ils mettent un terme à leurs impiétés, certes Dieu voit tout.\n41 S’ils tournent le dos, sachez que Dieu est votre protecteur : Quel protecteur et quel défenseur !",
+            "after": "43 Souvenez-vous de ce jour ou vous étiez campés sur le passage le plus rapproché, vos ennemis sur le passage le plus éloigné de la vallée, et que la caravane était plus bas. Si vous aviez pris des engagements mutuels, vous y auriez manqué, effrayés du nombre de l’ennemi ; mais vous vous y êtes trouvés réunis comme par hasard, afin que Dieu accomplît l’œuvre décrétée dans ses destins ;\n44 Afin que celui qui devait périr, périt par un signe évident du ciel, et que celui qui devait survivre, vécut par le même signe. Dieu sait et entend tout."
+          }
+        }
+      ]
+    }
+  }
+}

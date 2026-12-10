@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-numbers-21-33-35-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Israel kills Og and his people, leaving no survivors.",
+  "passages": [
+    {
+      "reference": "Numbers 21:33-35",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:33 They turned and went up by the way of Bashan. Og the king of Bashan went out against them, he and all his people, to battle at Edrei.\n21:34 The LORD said to Moses, “Don’t fear him, for I have delivered him into your hand, with all his people, and his land. You shall do to him as you did to Sihon king of the Amorites, who lived at Heshbon.”\n21:35 So they struck him, with his sons and all his people, until there were no survivors; and they possessed his land.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:31 Thus Israel lived in the land of the Amorites.\n21:32 Moses sent to spy out Jazer. They took its villages, and drove out the Amorites who were there."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Israël tue Og et son peuple sans laisser de survivants.",
+      "passages": [
+        {
+          "reference": "Nombres 21:33-35",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:33 Ils changèrent ensuite de direction, et montèrent par le chemin de Basan. Og, roi de Basan, sortit à leur rencontre, avec tout son peuple, pour les combattre à Édréï.\n21:34 L’Éternel dit à Moïse: Ne le crains point; car je le livre entre tes mains, lui et tout son peuple, et son pays; tu le traiteras comme tu as traité Sihon, roi des Amoréens, qui habitait à Hesbon.\n21:35 Et ils le battirent, lui et ses fils, et tout son peuple, sans en laisser échapper un seul, et ils s’emparèrent de son pays.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 21:33-35",
+          "context": {
+            "before": "21:31 Israël s’établit dans le pays des Amoréens.\n21:32 Moïse envoya reconnaître Jaezer; et ils prirent les villes de son ressort, et chassèrent les Amoréens qui y étaient."
+          }
+        }
+      ]
+    }
+  }
+}

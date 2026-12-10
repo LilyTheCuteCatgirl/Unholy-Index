@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-ezra-10-10-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "Ezra demands separation from foreign wives as part of a religious reform.",
+  "passages": [
+    {
+      "reference": "Ezra 10:10-11",
+      "book": "Ezra",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:10 Ezra the priest stood up and said to them, “You have trespassed, and have married foreign women, increasing the guilt of Israel.\n10:11 Now therefore make confession to the LORD, the God of your fathers and do his pleasure. Separate yourselves from the peoples of the land and from the foreign women.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EZR10.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:8 and that whoever didn’t come within three days, according to the counsel of the princes and the elders, all his possessions should be forfeited, and he himself separated from the assembly of the captivity.\n10:9 Then all the men of Judah and Benjamin gathered themselves together to Jerusalem within the three days. It was the ninth month, on the twentieth day of the month; and all the people sat in the wide place in front of God’s house, trembling because of this matter, and because of the great rain.",
+        "after": "10:12 Then all the assembly answered with a loud voice, “We must do as you have said concerning us.\n10:13 But the people are many, and it is a time of much rain, and we are not able to stand outside. This is not a work of one day or two, for we have greatly transgressed in this matter."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Esdras exige la séparation des épouses étrangères lors d'une réforme religieuse.",
+      "passages": [
+        {
+          "reference": "Esdras 10:10-11",
+          "book": "Esdras",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:10 Esdras, le sacrificateur, se leva et leur dit: Vous avez péché en vous alliant à des femmes étrangères, et vous avez rendu Israël encore plus coupable.\n10:11 Confessez maintenant votre faute à l’Éternel, le Dieu de vos pères, et faites sa volonté! Séparez-vous des peuples du pays et des femmes étrangères.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EZR10.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezra 10:10-11",
+          "context": {
+            "before": "10:8 et que, d’après l’avis des chefs et des anciens, quiconque ne s’y serait pas rendu dans trois jours aurait tous ses biens confisqués et serait lui-même exclu de l’assemblée des fils de la captivité.\n10:9 Tous les hommes de Juda et de Benjamin se rassemblèrent à Jérusalem dans les trois jours. C’était le vingtième jour du neuvième mois. Tout le peuple se tenait sur la place de la maison de Dieu, tremblant à cause de la circonstance et par suite de la pluie.",
+            "after": "10:12 Toute l’assemblée répondit d’une voix haute: A nous de faire comme tu l’as dit!\n10:13 Mais le peuple est nombreux, le temps est à la pluie, et il n’est pas possible de rester dehors; d’ailleurs, ce n’est pas l’œuvre d’un jour ou deux, car il y en a beaucoup parmi nous qui ont péché dans cette affaire."
+          }
+        }
+      ]
+    }
+  }
+}

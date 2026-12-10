@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ar-rad-13-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes those denying resurrection as having shackles around their necks and abiding in fire.",
+  "passages": [
+    {
+      "reference": "Ar-Rad (13:5)",
+      "book": "Ar-Rad",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And if thou wonderest, then wondrous is their saying: When we are dust, are we then forsooth (to be raised) in a new creation? Such are they who disbelieve in their Lord; such have carcans on their necks; such are rightful owners of the Fire, they will abide therein",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3 And He it is Who spread out the earth and placed therein firm hills and flowing streams, and of all fruits He placed therein two spouses (male and female). He covereth the night with the day. Lo! herein verily are portents for people who take thought\n4 And in the Earth are neighbouring tracts, vineyards and ploughed lands, and date-palms, like and unlike, which are watered with one water. And we have made some of them to excel others in fruit. Lo! herein verily are portents for people who have sense",
+        "after": "6 And they bid thee hasten on the evil rather than the good, when exemplary punishments have indeed occurred before them. But lo! thy Lord is rich in pardon for mankind despite their wrong, and lo! thy Lord is strong in punishment\n7 Those who disbelieve say: If only some portent were sent down upon him from his Lord! Thou art a warner only, and for every folk a guide"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit ceux niant la résurrection portant des carcans au cou et demeurant dans le feu.",
+      "passages": [
+        {
+          "reference": "Le tonnerre (13:5)",
+          "book": "Le tonnerre",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 13:5-6",
+          "text": "5 Si quelque chose doit t’étonner de leur part, étonne-toi quand tu les entends dire : Se peut-il qu’étant changés en poussière, nous devenions ensuite une création nouvelle ?\n6 Ils ne croient point en Dieu ; des chaînes entoureront leurs cous, ils seront voués aux flammes, et y demeureront éternellement.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/13",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/13/5?translations=31",
+              "label": "Muhammad Hamidullah · 13:5"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ar-Rad (13:5)",
+          "context": {
+            "before": "3 C’est lui qui a étendu la terre, qui y a mis les montagnes et les fleuves, qui y a établi des couples dans toutes les productions, qui ordonne à la nuit d’envelopper le jour. Certes, dans tout cela il y a des signes pour ceux qui réfléchissent.\n4 Et sur la terre vous voyez des portions différentes par leur nature, quoique voisines, des jardins de vignes, des blés, des palmiers isolés ou réunis sur un tronc. Ils sont arrosés par la même eau, et c’est nous qui les rendons supérieurs les uns aux autres, quant au goût. Certes, il y a dans ceci des signes pour les hommes doués de sens.",
+            "after": "7 Ils te solliciteront plutôt de hâter le mal que le bien (la colère plutôt que la miséricorde de Dieu). De semblables exemples ont déjà eu lieu avant eux. Certes Dieu est indulgent pour les hommes, malgré leur iniquité ; mais aussi il est terrible dans ses châtiments.\n8 Les incrédules disent : Est-ce que par hasard Dieu ne lui aurait donné aucun pouvoir pour faire des miracles ? Tu n’es donc qu’un avertisseur, et chaque peuple a eu un envoyé chargé de le diriger."
+          }
+        }
+      ]
+    }
+  }
+}

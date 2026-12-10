@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-hajj-22-19-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes garments of fire, boiling water and iron instruments of punishment, with escape attempts thwarted.",
+  "passages": [
+    {
+      "reference": "Al-Hajj (22:19-22)",
+      "book": "Al-Hajj",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "19 These twain (the believers and the disbelievers) are two opponents who contend concerning their Lord. But as for those who disbelieve, garments of fire will be cut out for them; boiling fluid will be poured down on their heads\n20 Whereby that which is in their bellies, and their skins too, will be melted\n21 And for them are hooked rods of iron\n22 Whenever, in their anguish, they would go forth from thence they are driven back therein and (it is said unto them): Taste the doom of burning",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18 Hast thou not seen that unto Allah payeth adoration whosoever is in the heavens and whosoever is in the earth, and the sun, and the moon, and the stars, and the hills, and the trees, and the beasts, and many of mankind, while there are many unto whom the doom is justly due. He whom Allah scorneth, there is none to give him honour. Lo! Allah doeth what He will",
+        "after": "23 Lo! Allah will cause those who believe and do good works to enter Gardens underneath which rivers flow, wherein they will be allowed armlets of gold, and pearls, and their raiment therein will be silk"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit des vêtements de feu, de l'eau bouillante et des instruments de fer, toute fuite étant empêchée.",
+      "passages": [
+        {
+          "reference": "Le pèlerinage de La Mecque (22:19-22)",
+          "book": "Le pèlerinage de La Mecque",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 22:20-22",
+          "text": "20 Les fidèles et les infidèles, ce sont deux adversaires qui disputent au sujet de Dieu : mais les vêtements des infidèles seront taillés de feu, et l’eau bouillante sera versée sur leurs têtes.\n21 Leurs entrailles et leur peau en seront consumées ; ils seront frappés de gourdins de fer.\n22 Toutes les fois que, transis de douleur, ils voudront s’en évader, on les y fera rentrer, et on leur criera : Subissez le supplice du feu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/22",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/22/19-22?translations=31",
+              "label": "Muhammad Hamidullah · 22:19–22"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Hajj (22:19-22)",
+          "context": {
+            "before": "18 Ne vois-tu pas que tout ce qui est dans les cieux et sur fa terre adore le Seigneur, le soleil, la lune, les étoiles, les montagnes, les arbres, les animaux et une grande partie des hommes ? Le supplice est déjà résolu pour une grande partie.\n19 Et celui que Dieu rendra méprisable, qui l’honorera ? Dieu fait ce qu’il lui plaît.",
+            "after": "23 Dieu introduira les croyants qui auront pratiqué le bien dans des jardins arrosés par des cours d’eau ; ils y porteront des bracelets d’or et de perles ; ils s’y vêtiront de soie.\n24 C’est qu’ils ont été conduits pour entendre de belles paroles, et guidés dans le glorieux chemin."
+          }
+        }
+      ]
+    }
+  }
+}

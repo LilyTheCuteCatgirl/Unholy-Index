@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-5-155-156-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Restricts independent female religious observance and requires avoiding displeasing husbands.",
+  "passages": [
+    {
+      "reference": "Manusmriti 5.155-156",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "5:155 No sacrifice, no vow, no fast must be performed by women apart (from their husbands); if a wife obeys her husband, she will for that (reason alone) be exalted in heaven.\n5:156 A faithful wife, who desires to dwell (after death) with her husband, must never do anything that might displease him who took her hand, whether he be alive or dead.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:153 The husband who wedded her with sacred texts, always gives happiness to his wife, both in season and out of season, in this world and in the next.\n5:154 Though destitute of virtue, or seeking pleasure (elsewhere), or devoid of good qualities, (yet) a husband must be constantly worshipped as a god by a faithful wife.",
+        "after": "5:157 At her pleasure let her emaciate her body by (living on) pure flowers, roots, and fruit; but she must never even mention the name of another man after her husband has died.\n5:158 Until death let her be patient (of hardships), self-controlled, and chaste, and strive (to fulfil) that most excellent duty which (is prescribed) for wives who have one husband only."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Restreint les pratiques religieuses indépendantes des femmes et exige de ne pas déplaire au mari.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 5.155-156",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "5:155 Pour les femmes il n'existe ni sacrifice, ni vœux, ni jeûne à part ; une femme qui obéit à son mari sera par ce seul fait exaltée au ciel.\n5:156 Une femme vertueuse qui désire (être réunie) dans un autre monde à son mari, ne doit rien faire qui lui déplaise de son vivant ou après sa mort.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre5.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 5.155-156",
+          "context": {
+            "before": "5:153 L'époux dont l'hymen a été célébré avec les prières d'usage procure toujours à sa femme, en temps opportun ou hors de saison, la félicité en ce monde et dans l'autre.\n5:154 Même indigne, débauché, dépourvu de qualités, un époux doit toujours être révéré comme un dieu par une femme vertueuse.",
+            "after": "5:157 Qu'elle émacie, si elle veut, son corps (en se nourrissant) de fleurs, de racines et de fruits purs ; mais son mari mort, elle ne doit même pas prononcer le nom d'un autre homme.\n5:158 Jusqu'à la mort elle doit être patiente, adonnée à des observances pieuses, chaste, attentive à suivre les excellentes règles de conduite des femmes qui n'ont qu'un époux."
+          }
+        }
+      ]
+    }
+  }
+}

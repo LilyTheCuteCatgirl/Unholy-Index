@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-matthew-8-23-27-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Jesus stopping a storm by rebuking wind and sea.",
+  "explanation": "Jesus rebukes the winds and sea, and a great calm follows. The disciples express astonishment that both obey him.",
+  "passages": [
+    {
+      "reference": "Matthew 8:23-27",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:23 When he got into a boat, his disciples followed him.\n8:24 Behold, a violent storm came up on the sea, so much that the boat was covered with the waves; but he was asleep.\n8:25 The disciples came to him and woke him up, saying, “Save us, Lord! We are dying!”\n8:26 He said to them, “Why are you fearful, O you of little faith?” Then he got up, rebuked the wind and the sea, and there was a great calm.\n8:27 The men marveled, saying, “What kind of man is this, that even the wind and the sea obey him?”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT08.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:22 But Jesus said to him, “Follow me, and leave the dead to bury their own dead.”",
+        "after": "8:28 When he came to the other side, into the country of the Gergesenes, two people possessed by demons met him there, coming out of the tombs, exceedingly fierce, so that nobody could pass that way."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus arrête une tempête en réprimandant le vent et la mer.",
+      "explanation": "Jésus réprimande les vents et la mer, puis un grand calme survient. Les disciples s'étonnent que les deux lui obéissent.",
+      "passages": [
+        {
+          "reference": "Matthieu 8:23-27",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:23 Il monta dans la barque, et ses disciples le suivirent.\n8:24 Et voici, il s’éleva sur la mer une si grande tempête que la barque était couverte par les flots. Et lui, il dormait.\n8:25 Les disciples s’étant approchés le réveillèrent, et dirent: Seigneur, sauve-nous, nous périssons!\n8:26 Il leur dit: Pourquoi avez-vous peur, gens de peu de foi? Alors il se leva, menaça les vents et la mer, et il y eut un grand calme.\n8:27 Ces hommes furent saisis d’étonnement: Quel est celui-ci, disaient-ils, à qui obéissent même les vents et la mer?",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT08.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 8:23-27",
+          "context": {
+            "before": "8:22 Mais Jésus lui répondit: Suis-moi, et laisse les morts ensevelir leurs morts.",
+            "after": "8:28 Lorsqu’il fut à l’autre bord, dans le pays des Gadaréniens, deux démoniaques, sortant des sépulcres, vinrent au-devant de lui. Ils étaient si furieux que personne n’osait passer par là."
+          }
+        }
+      ]
+    }
+  }
+}

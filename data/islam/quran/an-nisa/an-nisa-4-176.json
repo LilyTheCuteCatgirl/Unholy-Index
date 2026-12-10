@@ -1,0 +1,55 @@
+{
+  "id": "islam-quran-an-nisa-4-176-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Assigns a brother twice a sister's share in the specified sibling-inheritance case.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:176)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "They ask thee for a pronouncement. Say: Allah hath pronounced for you concerning distant kindred. If a man die childless and he have a sister, hers is half the heritage, and he would have inherited from her had she died childless. And if there be two sisters, then theirs are two-thirds of the heritage, and if they be brethren, men and women, unto the male is the equivalent of the share of two females. Allah expoundeth unto you, so that ye err not. Allah is Knower of all things",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "174 O mankind! Now hath a proof from your Lord come unto you, and We have sent down unto you a clear light\n175 As for those who believe in Allah, and hold fast unto Him, them He will cause to enter into His mercy and grace, and will guide them unto Him by a straight road"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue au frère deux fois la part de sa sœur dans le cas successoral précisé.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:176)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:175",
+          "text": "Ils te consulteront. Dis-leur : Dieu vous instruit au sujet des parents éloignés. Si un homme meurt sans enfants, et s’il a une sœur, celle-ci aura la moitié de ce qu’il laissera. Lui aussi sera son héritier, si elle n’a aucun enfant. S’il y a deux sœurs, elles auront deux tiers de ce que l’homme aura laissé ; s’il laisse des frères et des sœurs, le fils aura la portion de deux filles. Dieu vous l’explique clairement, de peur que vous ne vous égariez. Dieu sait toutes choses.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/176?translations=31",
+              "label": "Muhammad Hamidullah · 4:176"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:176)",
+          "context": {
+            "before": "173 Ils ne trouveront ni patron ni protecteur contre Dieu.\n174 Ô hommes ! Une preuve vous est venue de votre Seigneur. Nous avons fait descendre pour vous une lumière évidente. Dieu fera entrer dans le giron de sa miséricorde et de sa grâce ceux qui croient en lui et s’attachent fermement à lui ; il les dirigera vers le sentier droit."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ibrahim-14-16-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes a condemned person drinking foul fluid, struggling to swallow it and experiencing suffering without death.",
+  "passages": [
+    {
+      "reference": "Ibrahim (14:16-17)",
+      "book": "Ibrahim",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "16 Hell is before him, and he is made to drink a festering water\n17 Which he sippeth but can hardly swallow, and death cometh unto him from every side while yet he cannot die, and before him is a harsh doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14 And verily We shall make you to dwell in the land after them. This is for him who feareth My Majesty and feareth My threats\n15 And they sought help (from their Lord) and every froward potentate was bought to naught",
+        "after": "18 A similitude of those who disbelieve in their Lord: Their works are as ashes which the wind bloweth hard upon a stormy day. They have no control of aught that they have earned. That is the extreme failure\n19 Hast thou not seen that Allah hath created the heavens and the earth with truth? If He will, He can remove you and bring (in) some new creation"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit un condamné buvant un liquide répugnant, peinant à l'avaler et souffrant sans mourir.",
+      "passages": [
+        {
+          "reference": "Abraham, la paix soit avec lui (14:16-17)",
+          "book": "Abraham, la paix soit avec lui",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 14:19-20",
+          "text": "19 La géhenne est derrière lui, et il sera abreuvé d’une eau infecte.\n20 Il l’avalera à petites gorgées, et elle aura peine à passer. La mort l’assaillira de tous côtés, et il ne mourra pas. A cela succédera un tourment terrible.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/14",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/14/16-17?translations=31",
+              "label": "Muhammad Hamidullah · 14:16–17"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ibrahim (14:16-17)",
+          "context": {
+            "before": "17 Vous habiterez leur pays après eux. C’est la récompense de ceux ; qui me craignent moi et mes menaces ;\n18 Alors les prophètes demandèrent l’assistance de Dieu, et tout homme orgueilleux ; et rebelle fut anéanti.",
+            "after": "21 Les œuvres des incrédule sont semblables aux cendres dont s’empare le vent dans un jour orageux. Ils seront impuissants à cause de leurs œuvres, et certes c’est un égarement bien éloigné de la vraie route.\n22 Ne voyez-vous pas que Dieu a créé en toute vérité les cieux et la terre ? S’il le veut, il peut vous faire disparaître, et faire surgir une création nouvelle."
+          }
+        }
+      ]
+    }
+  }
+}

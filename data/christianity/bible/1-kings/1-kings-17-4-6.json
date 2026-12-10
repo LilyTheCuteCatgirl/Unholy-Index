@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-1-kings-17-4-6-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports ravens delivering bread and meat to Elijah morning and evening.",
+  "explanation": "God instructs Elijah to hide by a stream and appoints ravens to supply food twice daily.",
+  "passages": [
+    {
+      "reference": "1 Kings 17:4-6",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17:4 You shall drink from the brook. I have commanded the ravens to feed you there.”\n17:5 So he went and did according to the LORD’s word, for he went and lived by the brook Cherith that is before the Jordan.\n17:6 The ravens brought him bread and meat in the morning, and bread and meat in the evening; and he drank from the brook.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1KI17.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "17:2 Then the LORD’s word came to him, saying,\n17:3 “Go away from here, turn eastward, and hide yourself by the brook Cherith, that is before the Jordan.",
+        "after": "17:7 After a while, the brook dried up, because there was no rain in the land.\n17:8 The LORD’s word came to him, saying,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que des corbeaux apportent du pain et de la viande à Élie matin et soir.",
+      "explanation": "Dieu ordonne à Élie de se cacher près d'un torrent et charge des corbeaux de lui apporter de la nourriture deux fois par jour.",
+      "passages": [
+        {
+          "reference": "1 Rois 17:4-6",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17:4 Tu boiras de l’eau du torrent, et j’ai ordonné aux corbeaux de te nourrir là.\n17:5 Il partit et fit selon la parole de l’Éternel, et il alla s’établir près du torrent de Kerith, qui est en face du Jourdain.\n17:6 Les corbeaux lui apportaient du pain et de la viande le matin, et du pain et de la viande le soir, et il buvait de l’eau du torrent.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1KI17.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 17:4-6",
+          "context": {
+            "before": "17:2 Et la parole de l’Éternel fut adressée à Élie, en ces mots:\n17:3 Pars d’ici, dirige-toi vers l’orient, et cache-toi près du torrent de Kerith, qui est en face du Jourdain.",
+            "after": "17:7 Mais au bout d’un certain temps le torrent fut à sec, car il n’était point tombé de pluie dans le pays.\n17:8 Alors la parole de l’Éternel lui fut adressée en ces mots:"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-17-8-13-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes death for defying the authoritative ruling of a priest or judge.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 17:8-13",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17:8 If there arises a matter too hard for you in judgment, between blood and blood, between plea and plea, and between stroke and stroke, being matters of controversy within your gates, then you shall arise, and go up to the place which the LORD your God chooses.\n17:9 You shall come to the priests who are Levites and to the judge who shall be in those days. You shall inquire, and they shall give you the verdict.\n17:10 You shall do according to the decisions of the verdict which they shall give you from that place which the LORD chooses. You shall observe to do according to all that they shall teach you.\n17:11 According to the decisions of the law which they shall teach you, and according to the judgment which they shall tell you, you shall do. You shall not turn away from the sentence which they announce to you, to the right hand, nor to the left.\n17:12 The man who does presumptuously in not listening to the priest who stands to minister there before the LORD your God, or to the judge, even that man shall die. You shall put away the evil from Israel.\n17:13 All the people shall hear and fear, and do no more presumptuously.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU17.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "17:7 The hands of the witnesses shall be first on him to put him to death, and afterward the hands of all the people. So you shall remove the evil from among you.",
+        "after": "17:14 When you have come to the land which the LORD your God gives you, and possess it and dwell in it, and say, “I will set a king over me, like all the nations that are around me,”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la mort pour avoir défié le jugement faisant autorité d'un prêtre ou juge.",
+      "passages": [
+        {
+          "reference": "Deutéronome 17:8-13",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17:8 Si une cause relative à un meurtre, à un différend, à une blessure, te paraît trop difficile à juger et fournit matière à contestation dans tes portes, tu te lèveras et tu monteras au lieu que l’Éternel, ton Dieu, choisira.\n17:9 Tu iras vers les sacrificateurs, les Lévites, et vers celui qui remplira alors les fonctions de juge; tu les consulteras, et ils te feront connaître la sentence.\n17:10 Tu te conformeras à ce qu’ils te diront dans le lieu que choisira l’Éternel, et tu auras soin d’agir d’après tout ce qu’ils t’enseigneront.\n17:11 Tu te conformeras à la loi qu’ils t’enseigneront et à la sentence qu’ils auront prononcée; tu ne te détourneras de ce qu’ils te diront ni à droite ni à gauche.\n17:12 L’homme qui, par orgueil, n’écoutera pas le sacrificateur placé là pour servir l’Éternel, ton Dieu, ou qui n’écoutera pas le juge, cet homme sera puni de mort. Tu ôteras ainsi le mal du milieu d’Israël,\n17:13 afin que tout le peuple entende et craigne, et qu’il ne se livre plus à l’orgueil.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU17.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 17:8-13",
+          "context": {
+            "before": "17:7 La main des témoins se lèvera la première sur lui pour le faire mourir, et la main de tout le peuple ensuite. Tu ôteras ainsi le mal du milieu de toi.",
+            "after": "17:14 Lorsque tu seras entré dans le pays que l’Éternel, ton Dieu, te donne, lorsque tu le posséderas, que tu y auras établi ta demeure, et que tu diras: Je veux mettre un roi sur moi, comme toutes les nations qui m’entourent,"
+          }
+        }
+      ]
+    }
+  }
+}

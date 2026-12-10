@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-kings-14-9-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God announces destruction of Jeroboam's household and the death of his sick child.",
+  "passages": [
+    {
+      "reference": "1 Kings 14:9-16",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14:9 but have done evil above all who were before you, and have gone and made for yourself other gods, molten images, to provoke me to anger, and have cast me behind your back,\n14:10 therefore, behold, I will bring evil on the house of Jeroboam, and will cut off from Jeroboam everyone who urinates on a wall, he who is shut up and he who is left at large in Israel, and will utterly sweep away the house of Jeroboam, as a man sweeps away dung until it is all gone.\n14:11 The dogs will eat whoever belongs to Jeroboam who dies in the city; and the birds of the sky will eat whoever dies in the field, for the LORD has spoken it.”’\n14:12 Arise therefore, and go to your house. When your feet enter into the city, the child will die.\n14:13 All Israel will mourn for him and bury him; for he only of Jeroboam will come to the grave, because in him there is found some good thing toward the LORD, the God of Israel, in the house of Jeroboam.\n14:14 Moreover the LORD will raise up a king for himself over Israel who will cut off the house of Jeroboam. This is the day! What? Even now.\n14:15 For the LORD will strike Israel, as a reed is shaken in the water; and he will root up Israel out of this good land which he gave to their fathers, and will scatter them beyond the River, because they have made their Asherah poles, provoking the LORD to anger.\n14:16 He will give Israel up because of the sins of Jeroboam, which he has sinned, and with which he has made Israel to sin.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1KI14.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:8 and tore the kingdom away from David’s house, and gave it to you; and yet you have not been as my servant David, who kept my commandments, and who followed me with all his heart, to do that only which was right in my eyes,",
+        "after": "14:17 Jeroboam’s wife arose and departed, and came to Tirzah. As she came to the threshold of the house, the child died."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu annonce la destruction de la maison de Jéroboam et la mort de son enfant malade.",
+      "passages": [
+        {
+          "reference": "1 Rois 14:9-16",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14:9 Tu as agi plus mal que tous ceux qui ont été avant toi, tu es allé te faire d’autres dieux, et des images de fonte pour m’irriter, et tu m’as rejeté derrière ton dos!\n14:10 Voilà pourquoi je vais faire venir le malheur sur la maison de Jéroboam; j’exterminerai quiconque appartient à Jéroboam, celui qui est esclave et celui qui est libre en Israël, et je balaierai la maison de Jéroboam comme on balaie les ordures, jusqu’à ce qu’elle ait disparu.\n14:11 Celui de la maison de Jéroboam qui mourra dans la ville sera mangé par les chiens, et celui qui mourra dans les champs sera mangé par les oiseaux du ciel. Car l’Éternel a parlé.\n14:12 Et toi, lève-toi, va dans ta maison. Dès que tes pieds entreront dans la ville, l’enfant mourra.\n14:13 Tout Israël le pleurera, et on l’enterrera; car il est le seul de la maison de Jéroboam qui sera mis dans un sépulcre, parce qu’il est le seul de la maison de Jéroboam en qui se soit trouvé quelque chose de bon devant l’Éternel, le Dieu d’Israël.\n14:14 L’Éternel établira sur Israël un roi qui exterminera la maison de Jéroboam ce jour-là. Et n’est-ce pas déjà ce qui arrive?\n14:15 L’Éternel frappera Israël, et il en sera de lui comme du roseau qui est agité dans les eaux; il arrachera Israël de ce bon pays qu’il avait donné à leurs pères, et il les dispersera de l’autre côté du fleuve, parce qu’ils se sont fait des idoles, irritant l’Éternel.\n14:16 Il livrera Israël à cause des péchés que Jéroboam a commis et qu’il a fait commettre à Israël.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1KI14.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 14:9-16",
+          "context": {
+            "before": "14:8 j’ai arraché le royaume de la maison de David et je te l’ai donné. Et tu n’as pas été comme mon serviteur David, qui a observé mes commandements et qui a marché après moi de tout son cœur, ne faisant que ce qui est droit à mes yeux.",
+            "after": "14:17 La femme de Jéroboam se leva, et partit. Elle arriva à Thirtsa; et, comme elle atteignait le seuil de la maison, l’enfant mourut."
+          }
+        }
+      ]
+    }
+  }
+}

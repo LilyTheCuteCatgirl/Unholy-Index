@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-ash-shu-ara-26-63-66-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Moses striking the sea with his staff and the sea splitting into mountain-like masses.",
+  "explanation": "Moses strikes the sea at God's instruction. Its divided portions are compared to great mountains, allowing Moses's companions to escape.",
+  "passages": [
+    {
+      "reference": "Ash-Shu'ara (26:63-66)",
+      "book": "Ash-Shu'ara",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "63 Then We inspired Moses, saying: Smite the sea with thy staff. And it parted, and each part was as a mountain vast\n64 Then brought We near the others to that place\n65 And We saved Moses and those with him, every one\n66 And We drowned the others",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "62 He said: Nay, verily! for lo! my Lord is with me. He will guide me",
+        "after": "67 Lo! herein is indeed a portent, yet most of them are not believers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Moïse frappe la mer de son bâton et qu'elle se divise en masses semblables à des montagnes.",
+      "explanation": "Moïse frappe la mer sur ordre de Dieu. Ses parties séparées sont comparées à de grandes montagnes, permettant aux compagnons de Moïse de s'échapper.",
+      "passages": [
+        {
+          "reference": "Les poètes (26:63-66)",
+          "book": "Les poètes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 26:63-66",
+          "text": "63 Nous révélâmes à Moïse cet ordre : Frappe la mer de ta baguette. La mer se fendit en deux, et chacune de ses parties se dressait comme une grande montagne.\n64 Puis nous fîmes approcher les autres (les Égyptiens).\n65 Nous sauvâmes Moïse et tous ceux qui le suivirent,\n66 Et nous submergeâmes les autres.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/26",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/26/63-66?translations=31",
+              "label": "Muhammad Hamidullah · 26:63–66"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ash-Shu'ara (26:63-66)",
+          "context": {
+            "before": "62 — Point du tout, dit Moïse. Dieu est avec moi, il me guidera.",
+            "after": "67 Certes il y a dans cet événement un signe de la puissance de Dieu ; mais la plupart des hommes ne croient pas."
+          }
+        }
+      ]
+    }
+  }
+}

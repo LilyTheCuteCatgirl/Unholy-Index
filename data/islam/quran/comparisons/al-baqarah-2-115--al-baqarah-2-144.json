@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-al-baqarah-2-115--al-baqarah-2-144-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "God's presence is associated with every direction, while prayer is directed toward a particular sanctuary.",
+  "explanation": "Verse 115 says God's face is wherever one turns. Verse 144 commands turning toward the Sacred Mosque.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:115)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Unto Allah belong the East and the West, and whithersoever ye turn, there is Allah's Countenance. Lo! Allah is All-Embracing, All-Knowing",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "113 And the Jews say the Christians follow nothing (true), and the Christians say the Jews follow nothing (true); yet both are readers of the Scripture. Even thus speak those who know not. Allah will judge between them on the Day of Resurrection concerning that wherein they differ\n114 And who doth greater wrong than he who forbiddeth the approach to the sanctuaries of Allah lest His name should be mentioned therein, and striveth for their ruin. As for such, it was never meant that they should enter them except in fear. Theirs in the world is ignominy and theirs in the Hereafter is an awful doom",
+        "after": "116 And they say: Allah hath taken unto Himself a son. Be He glorified! Nay, but whatsoever is in the heavens and the earth is His. All are subservient unto Him\n117 The Originator of the heavens and the earth! When He decreeth a thing, He saith unto it only: Be! and it is"
+      }
+    },
+    {
+      "reference": "Al-Baqarah (2:144)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "We have seen the turning of thy face to heaven (for guidance, O Muhammad). And now verily We shall make thee turn (in prayer) toward a qiblah which is dear to thee. So turn thy face toward the Inviolable Place of Worship, and ye (O Muslims), wheresoever ye may be, turn your faces (when ye pray) toward it. Lo! Those who have received the Scripture know that (this revelation) is the Truth from their Lord. And Allah is not unaware of what they do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "142 The foolish of the people will say: What hath turned them from the qiblah which they formerly observed? Say: Unto Allah belong the East and the West. He guideth whom He will unto a straight path\n143 Thus We have appointed you a middle nation, that ye may be witnesses against mankind, and that the messenger may be a witness against you. And We appointed the qiblah which ye formerly observed only that We might know him who followeth the messenger, from him who turneth on his heels. In truth it was a hard (test) save for those whom Allah guided. But it was not Allah's purpose that your faith should be in vain, for Allah is Full of Pity, Merciful toward mankind",
+        "after": "145 And even if thou broughtest unto those who have received the Scripture all kinds of portents, they would not follow thy qiblah, nor canst thou be a follower of their qiblah; nor are some of them followers of the qiblah of others. And if thou shouldst follow their desires after the knowledge which hath come unto thee, then surely wert thou of the evil-doers\n146 Those unto whom We gave the Scripture recognise (this revelation) as they recognise their sons. But lo! a party of them knowingly conceal the truth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La présence divine est associée à toutes les directions, tandis que la prière est orientée vers un sanctuaire précis.",
+      "explanation": "Le verset 115 affirme que la face de Dieu se trouve où que l'on se tourne. Le verset 144 ordonne de se tourner vers la Mosquée sacrée.",
+      "passages": [
+        {
+          "reference": "La vache (2:115)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:109",
+          "text": "À Dieu appartiennent le levant et le couchant ; De quelque côté que vous vous tourniez, vous rencontrerez sa face. Dieu est immense et il sait tout.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/115?translations=31",
+              "label": "Muhammad Hamidullah · 2:115"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:115)",
+          "context": {
+            "before": "107 Les juifs disent : Les chrétiens ne s’appuient sur rien ; les chrétiens, de leur côté, disent : Les juifs ne s’appuient sur rien ; et cependant les uns et les autres ils lisent les Écritures ; ceux qui ne connaissent rien tiennent un langage pareil. Au jour de la résurrection, Dieu prononcera entre eux sur l’objet de la dispute.\n108 Qui est plus, injuste que ceux qui empêchent que le nom de Dieu retentisse dans les temples, et qui travaillent à leur ruine ? Ils ne devraient y entrer qu’en tremblant. L’ignominie sera leur partage dans ce monde, et un châtiment cruel leur est préparé dans l’autre.",
+            "after": "110 Ils disent : Dieu a un fils. Par sa gloire, non ; Dites plutôt que : Tout ce qui est dans les cieux et sur la terre lui appartient, et tout lui obéit.\n111 Unique dans les cieux et sur ta terre, dès qu’il a résolu quelque chose, il dit : Sois, et elle est."
+          }
+        },
+        {
+          "reference": "La vache (2:144)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:139",
+          "text": "Nous t’avons vu tourner ton visage de tous les côtés du ciel ; Nous voulons que tu le tournes dorénavant vers une région dans laquelle tu te complairas. Tourne-le donc vers la plage de l’oratoire sacré. En quelque lieu que vous soyez, tournez-vous vers cette plage. Ceux qui ont reçu les Écritures savent que c’est la vérité qui vient du Seigneur, et Dieu n’est point inattentif à leurs actions.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/144?translations=31",
+              "label": "Muhammad Hamidullah · 2:144"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:144)",
+          "context": {
+            "before": "137 C’est ainsi que nous avons fait de vous, Ô Arabes ! Une nation intermédiaire, afin que vous soyez témoins vis-à-vis de tous les hommes, et que l’Apôtre soit témoin par rapport à vous.\n138 Nous n’avons établi la précédente Kebla que pour distinguer celui d’entre vous qui aura suivi le prophète de celui qui s’en détourne. Ce changement est une gêne, mais non pas pour ceux que Dieu dirige. Ce n’est pas Dieu qui laissera le fruit de votre foi, car il est plein de bonté et de miséricorde pour les hommes.",
+            "after": "140 Quand même tu ferais en présence de ceux qui ont reçu les Écritures toutes sortes de miracles, ils n’adopteraient pas ta Kebla (direction dans la prière). Toi, tu n’adopteras pas non plus la leur. Parmi eux-mêmes, les uns ne suivent point la Kebla des autres. Si, après la science que tu as reçue, tu suivais leurs désirs, tu serais du nombre des impies.\n141 Ceux qui ont reçu les Écritures connaissent l’Apôtre comme ils connaissent leurs propres enfants ; Mais la plupart cachent la vérité qu’ils connaissent."
+          }
+        }
+      ]
+    }
+  }
+}

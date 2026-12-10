@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-qasas-28-76-81-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "God causes the earth to swallow Qarun and his home after his arrogance.",
+  "passages": [
+    {
+      "reference": "Al-Qasas (28:76-81)",
+      "book": "Al-Qasas",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "76 Now Korah was of Moses' folk, but he oppressed them; and We gave him so much treasure that the stores thereof would verily have been a burden for a troop of mighty men. When his own folk said unto him: Exult not; lo! Allah loveth not the exultant\n77 But seek the abode of the Hereafter in that which Allah hath given thee and neglect not thy portion of the world, and be thou kind even as Allah hath been kind to thee, and seek not corruption in the earth; lo! Allah loveth not corrupters\n78 He said: I have been given it only on account of knowledge I possess. Knew he not that Allah had destroyed already of the generations before him men who were mightier than him in strength and greater in respect of following? The guilty are not questioned of their sins\n79 Then went he forth before his people in his pomp. Those who were desirous of the life of the world said: Ah, would that we had the like of what hath been given unto Korah! Lo! he is lord of rare good fortune\n80 But those who had been given knowledge said: Woe unto you! The reward of Allah for him who believeth and doeth right is better, and only the steadfast will obtain it\n81 So We caused the earth to swallow him and his dwelling-place. Then he had no host to help him against Allah, nor was he of those who can save themselves",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "75 And We shall take out from every nation a witness and We shall say: Bring your proof. Then they will know that Allah hath the Truth, and all that they invented will have failed them",
+        "after": "82 And morning found those who had coveted his place but yesterday crying: Ah, welladay! Allah enlargeth the provision for whom He will of His slaves and straiteneth it (for whom He will). If Allah had not been gracious unto us He would have caused it to swallow us (also). Ah, welladay! the disbelievers never prosper"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu fait engloutir Qaroun et sa demeure par la terre après son arrogance.",
+      "passages": [
+        {
+          "reference": "L’histoire ou les aventures (28:76-81)",
+          "book": "L’histoire ou les aventures",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 28:76-81",
+          "text": "76 Karoun était du peuple de Moïse ; mais il agissait iniquement envers ses concitoyens. Nous lui avions donné tant de trésors, que leurs clefs auraient pu à peine être portées par une troupe d’hommes robustes. Ses concitoyens lui disaient ; Ne te glorifie pas de tes trésors, car Dieu n’aime point les glorieux.\n77 Cherche à gagner, avec les biens que Dieu t’a donnés, le séjour de l’autre monde ; n’oublie point ta quote-part dans ce monde, et sois bienfaisant envers les autres comme Dieu l’a été envers toi ; garde-toi de commettre des excès sur la terre, car Dieu n’aime point ceux qui commettent des excès.\n78 — Ce que j’ai, je l’ai obtenu par la science que je possède seul. — Ne savait-il pas que Dieu avait déjà détruit avant lui tant de générations d’hommes plus redoutables par leur force et plus considérables par leur nombre ?\n79 Karoun s’avançait vers le peuple avec pompe. Ceux qui n’ambitionnaient que les biens de ce monde disaient : Plût à Dieu que nous eussions des richesses comme Karoun ! Il a une fortune immense.\n80 Mais ceux qui avaient reçu la science leur disaient : Malheureux ! la récompense de Dieu est préférable pour celui qui croit et fait le bien ; mais ceux qui souffriront avec patience l’obtiendront seuls.\n81 Nous ordonnâmes que la terre l’engloutît, lui et son palais. La multitude de ses gens n’a pu le secourir contre Dieu, et il sera privé de tout secours.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/28",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/28/76-81?translations=31",
+              "label": "Muhammad Hamidullah · 28:76–81"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Qasas (28:76-81)",
+          "context": {
+            "before": "75 Nous ferons venir un témoin de chaque nation, et nous dirons : Apportez vos preuves. Et ils sauront que la vérité n’est qu’avec Dieu ; les dieux qu’ils avaient inventés disparaîtront.",
+            "after": "82 Ceux qui, la veille, désiraient être à sa place, disaient le lendemain : Dieu verse à pleines mains ses trésors à qui il veut, ou les départit dans une certaine mesure. Sans la faveur de Dieu, nous aurions été engloutis par la terre."
+          }
+        }
+      ]
+    }
+  }
+}

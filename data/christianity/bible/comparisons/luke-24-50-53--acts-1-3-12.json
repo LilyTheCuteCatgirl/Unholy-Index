@@ -1,0 +1,90 @@
+{
+  "id": "christianity-bible-luke-24-50-53--acts-1-3-12-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["conflicting-accounts"],
+  "description": "Luke and Acts narrate Jesus' ascension with different chronological detail.",
+  "explanation": "Luke places the ascension in the closing resurrection narrative without specifying a forty-day interval. Acts explicitly describes appearances over forty days before the ascension.",
+  "passages": [
+    {
+      "reference": "Luke 24:50-53",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24:50 He led them out as far as Bethany, and he lifted up his hands and blessed them.\n24:51 While he blessed them, he withdrew from them and was carried up into heaven.\n24:52 They worshiped him and returned to Jerusalem with great joy,\n24:53 and were continually in the temple, praising and blessing God. Amen.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LUK24.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24:49 Behold, I send out the promise of my Father on you. But wait in the city of Jerusalem until you are clothed with power from on high.”"
+      }
+    },
+    {
+      "reference": "Acts 1:3-12",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:3 To these he also showed himself alive after he suffered, by many proofs, appearing to them over a period of forty days and speaking about God’s Kingdom.\n1:4 Being assembled together with them, he commanded them, “Don’t depart from Jerusalem, but wait for the promise of the Father, which you heard from me.\n1:5 For John indeed baptized in water, but you will be baptized in the Holy Spirit not many days from now.”\n1:6 Therefore, when they had come together, they asked him, “Lord, are you now restoring the kingdom to Israel?”\n1:7 He said to them, “It isn’t for you to know times or seasons which the Father has set within his own authority.\n1:8 But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”\n1:9 When he had said these things, as they were looking, he was taken up, and a cloud received him out of their sight.\n1:10 While they were looking steadfastly into the sky as he went, behold, two men stood by them in white clothing,\n1:11 who also said, “You men of Galilee, why do you stand looking into the sky? This Jesus, who was received up from you into the sky, will come back in the same way as you saw him going into the sky.”\n1:12 Then they returned to Jerusalem from the mountain called Olivet, which is near Jerusalem, a Sabbath day’s journey away.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ACT01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:2 until the day in which he was received up, after he had given commandment through the Holy Spirit to the apostles whom he had chosen.",
+        "after": "1:13 When they had come in, they went up into the upper room where they were staying, that is Peter, John, James, Andrew, Philip, Thomas, Bartholomew, Matthew, James the son of Alphaeus, Simon the Zealot, and Judas the son of James."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Luc et les Actes relatent l'ascension de Jésus avec des précisions chronologiques différentes.",
+      "explanation": "Luc place l'ascension dans le récit final de la résurrection sans préciser un intervalle de quarante jours. Les Actes décrivent explicitement des apparitions pendant quarante jours avant l'ascension.",
+      "passages": [
+        {
+          "reference": "Luc 24:50-53",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24:50 Il les conduisit jusque vers Béthanie, et, ayant levé les mains, il les bénit.\n24:51 Pendant qu’il les bénissait, il se sépara d’eux, et fut enlevé au ciel.\n24:52 Pour eux, après l’avoir adoré, ils retournèrent à Jérusalem avec une grande joie;\n24:53 et ils étaient continuellement dans le temple, louant et bénissant Dieu.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LUK24.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 24:50-53",
+          "context": {
+            "before": "24:49 Et voici, j’enverrai sur vous ce que mon Père a promis; mais vous, restez dans la ville jusqu’à ce que vous soyez revêtus de la puissance d’en haut."
+          }
+        },
+        {
+          "reference": "Actes 1:3-12",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:3 Après qu’il eut souffert, il leur apparut vivant, et leur en donna plusieurs preuves, se montrant à eux pendant quarante jours, et parlant des choses qui concernent le royaume de Dieu.\n1:4 Comme il se trouvait avec eux, il leur recommanda de ne pas s’éloigner de Jérusalem, mais d’attendre ce que le Père avait promis, ce que je vous ai annoncé, leur dit-il;\n1:5 car Jean a baptisé d’eau, mais vous, dans peu de jours, vous serez baptisés du Saint-Esprit.\n1:6 Alors les apôtres réunis lui demandèrent: Seigneur, est-ce en ce temps que tu rétabliras le royaume d’Israël?\n1:7 Il leur répondit: Ce n’est pas à vous de connaître les temps ou les moments que le Père a fixés de sa propre autorité.\n1:8 Mais vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu’aux extrémités de la terre.\n1:9 Après avoir dit cela, il fut élevé pendant qu’ils le regardaient, et une nuée le déroba à leurs yeux.\n1:10 Et comme ils avaient les regards fixés vers le ciel pendant qu’il s’en allait, voici, deux hommes vêtus de blanc leur apparurent,\n1:11 et dirent: Hommes Galiléens, pourquoi vous arrêtez-vous à regarder au ciel? Ce Jésus, qui a été enlevé au ciel du milieu de vous, reviendra de la même manière que vous l’avez vu allant au ciel.\n1:12 Alors ils retournèrent à Jérusalem, de la montagne appelée des oliviers, qui est près de Jérusalem, à la distance d’un chemin de sabbat.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ACT01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 1:3-12",
+          "context": {
+            "before": "1:2 jusqu’au jour où il fut enlevé au ciel, après avoir donné ses ordres, par le Saint-Esprit, aux apôtres qu’il avait choisis.",
+            "after": "1:13 Quand ils furent arrivés, ils montèrent dans la chambre haute où ils se tenaient d’ordinaire; c’étaient Pierre, Jean, Jacques, André, Philippe, Thomas, Barthélemy, Matthieu, Jacques, fils d’Alphée, Simon le Zélote, et Jude, fils de Jacques."
+          }
+        }
+      ]
+    }
+  }
+}

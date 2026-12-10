@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-128-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Encourages negotiation when wives fear mistreatment or abandonment, without the disciplinary powers in 4:34.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:128)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "If a woman feareth ill treatment from her husband, or desertion, it is no sin for them twain if they make terms of peace between themselves. Peace is better. But greed hath been made present in the minds (of men). If ye do good and keep from evil, lo! Allah is ever Informed of what ye do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "126 Unto Allah belongeth whatsoever is in the heavens and whatsoever is in the earth. Allah ever surroundeth all things\n127 They consult thee concerning women. Say: Allah giveth you decree concerning them, and the Scripture which hath been recited unto you (giveth decree), concerning female orphans and those unto whom ye give not that which is ordained for them though ye desire to marry them, and (concerning) the weak among children, and that ye should deal justly with orphans. Whatever good ye do, lo! Allah is ever Aware of it",
+        "after": "129 Ye will not be able to deal equally between (your) wives, however much ye wish (to do so). But turn not altogether away (from one), leaving her as in suspense. If ye do good and keep from evil, lo! Allah is ever Forgiving, Merciful\n130 But if they separate, Allah will compensate each out of His abundance. Allah is ever All-Embracing, All-Knowing"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Encourage la négociation lorsque l'épouse craint la maltraitance ou l'abandon, sans les pouvoirs disciplinaires de 4:34.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:128)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:127",
+          "text": "Si une femme craint la violence de son mari ou son aversion pour elle, il n’y a pas de mal à s’arranger ? ; la paix est un grand bien. Les âmes des hommes sont livrées à l’avarice ; si vous êtes bienfaisants et si vous craignez Dieu, il sera instruit de vos actions.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/128?translations=31",
+              "label": "Muhammad Hamidullah · 4:128"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:128)",
+          "context": {
+            "before": "125 À Dieu appartient tout ce qui est dans les cieux et sur la terre. Il environne tout.\n126 Ils te consulteront au sujet des femmes. Dis-leur ; Dieu vous a instruits là-dessus ; on vous lit dans le Livre (Le Koran) des préceptes relatifs aux orphelines, à qui vous ne donnez pas ce qu’on vous a prescrit, et que vous refusez d’épouser. Il vous instruit relativement aux enfants faibles ; il vous prescrit d’agir en toute équité avec les orphelins. Vous ne ferez aucune bonne action qui soit inconnue de Dieu.",
+            "after": "128 Vous ne pourrez jamais traiter également toutes vos femmes, quand même vous le désireriez ardemment. Gardez-vous donc de suivre entièrement la pente, et d’en laisser une comme en suspens ; mais si vous êtes généreux et si vous craignez Dieu, il est indulgent et miséricordieux.\n129 Si les deux époux se séparent, Dieu est assez riche pour compenser à l’un et à l’autre leur séparation. Il est immense et sage."
+          }
+        }
+      ]
+    }
+  }
+}

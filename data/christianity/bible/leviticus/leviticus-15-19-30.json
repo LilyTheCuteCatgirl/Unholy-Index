@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-leviticus-15-19-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Classifies menstruation and certain female discharges as ritual impurity.",
+  "passages": [
+    {
+      "reference": "Leviticus 15:19-30",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15:19 “‘If a woman has a discharge, and her discharge in her flesh is blood, she shall be in her impurity seven days. Whoever touches her shall be unclean until the evening.\n15:20 “‘Everything that she lies on in her impurity shall be unclean. Everything also that she sits on shall be unclean.\n15:21 Whoever touches her bed shall wash his clothes, and bathe himself in water, and be unclean until the evening.\n15:22 Whoever touches anything that she sits on shall wash his clothes, and bathe himself in water, and be unclean until the evening.\n15:23 If it is on the bed, or on anything she sits on, when he touches it, he shall be unclean until the evening.\n15:24 “‘If any man lies with her, and her monthly flow is on him, he shall be unclean seven days; and every bed he lies on shall be unclean.\n15:25 “‘If a woman has a discharge of her blood many days not in the time of her period, or if she has a discharge beyond the time of her period, all the days of the discharge of her uncleanness shall be as in the days of her period. She is unclean.\n15:26 Every bed she lies on all the days of her discharge shall be to her as the bed of her period. Everything she sits on shall be unclean, as the uncleanness of her period.\n15:27 Whoever touches these things shall be unclean, and shall wash his clothes and bathe himself in water, and be unclean until the evening.\n15:28 “‘But if she is cleansed of her discharge, then she shall count to herself seven days, and after that she shall be clean.\n15:29 On the eighth day she shall take two turtledoves, or two young pigeons, and bring them to the priest, to the door of the Tent of Meeting.\n15:30 The priest shall offer the one for a sin offering, and the other for a burnt offering; and the priest shall make atonement for her before the LORD for the uncleanness of her discharge.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LEV15.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:18 If a man lies with a woman and there is an emission of semen, they shall both bathe themselves in water, and be unclean until the evening.",
+        "after": "15:31 “‘Thus you shall separate the children of Israel from their uncleanness, so they will not die in their uncleanness when they defile my tabernacle that is among them.’”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Classe les menstruations et certains écoulements féminins comme impuretés rituelles.",
+      "passages": [
+        {
+          "reference": "Lévitique 15:19-30",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15:19 La femme qui aura un flux, un flux de sang en sa chair, restera sept jours dans son impureté. Quiconque la touchera sera impur jusqu’au soir.\n15:20 Tout lit sur lequel elle couchera pendant son impureté sera impur, et tout objet sur lequel elle s’assiéra sera impur.\n15:21 Quiconque touchera son lit lavera ses vêtements, se lavera dans l’eau, et sera impur jusqu’au soir.\n15:22 Quiconque touchera un objet sur lequel elle s’est assise lavera ses vêtements, se lavera dans l’eau, et sera impur jusqu’au soir.\n15:23 S’il y a quelque chose sur le lit ou sur l’objet sur lequel elle s’est assise, celui qui la touchera sera impur jusqu’au soir.\n15:24 Si un homme couche avec elle et que l’impureté de cette femme vienne sur lui, il sera impur pendant sept jours, et tout lit sur lequel il couchera sera impur.\n15:25 La femme qui aura un flux de sang pendant plusieurs jours hors de ses époques régulières, ou dont le flux durera plus qu’à l’ordinaire, sera impure tout le temps de son flux, comme au temps de son indisposition menstruelle.\n15:26 Tout lit sur lequel elle couchera pendant la durée de ce flux sera comme le lit de son flux menstruel, et tout objet sur lequel elle s’assiéra sera impur comme lors de son flux menstruel.\n15:27 Quiconque les touchera sera souillé; il lavera ses vêtements, se lavera dans l’eau, et sera impur jusqu’au soir.\n15:28 Lorsqu’elle sera purifiée de son flux, elle comptera sept jours, après lesquels elle sera pure.\n15:29 Le huitième jour, elle prendra deux tourterelles ou deux jeunes pigeons, et elle les apportera au sacrificateur, à l’entrée de la tente d’assignation.\n15:30 Le sacrificateur offrira l’un en sacrifice d’expiation, et l’autre en holocauste; et le sacrificateur fera pour elle l’expiation devant l’Éternel, à cause du flux qui la rendait impure.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LEV15.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 15:19-30",
+          "context": {
+            "before": "15:18 Si une femme a couché avec un tel homme, ils se laveront l’un et l’autre, et seront impurs jusqu’au soir.",
+            "after": "15:31 Vous éloignerez les enfants d’Israël de leurs impuretés, de peur qu’ils ne meurent à cause de leurs impuretés, s’ils souillent mon tabernacle qui est au milieu d’eux."
+          }
+        }
+      ]
+    }
+  }
+}

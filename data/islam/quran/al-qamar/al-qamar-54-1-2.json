@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-qamar-54-1-2-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Describes the moon splitting and people dismissing a sign as magic.",
+  "explanation": "The passage announces the approach of the Hour and the splitting of the moon, then describes people turning away from a sign and calling it magic.",
+  "passages": [
+    {
+      "reference": "Al-Qamar (54:1-2)",
+      "book": "Al-Qamar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 The hour drew nigh and the moon was rent in twain\n2 And if they behold a portent they turn away and say: Prolonged illusion",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "3 They denied (the Truth) and followed their own lusts. Yet everything will come to a decision\n4 And surely there hath come unto them news whereof the purport should deter"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit la lune se fendant et des personnes rejetant un signe comme de la magie.",
+      "explanation": "Le passage annonce l'approche de l'Heure et la division de la lune, puis décrit des personnes se détournant d'un signe et le qualifiant de magie.",
+      "passages": [
+        {
+          "reference": "La lune (54:1-2)",
+          "book": "La lune",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 54:1-2",
+          "text": "1 L’heure s’approcha, et la LUNE se tendit ;\n2 Mais les infidèles, tout en voyant un miracle, se détournent et disent : C’est une magie continuelle.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/54/1-2?translations=31",
+              "label": "Muhammad Hamidullah · 54:1–2"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Qamar (54:1-2)",
+          "context": {
+            "after": "3 Et ils ont traité ces avertissements de mensonges : ils ont suivi leurs appétits, mais toute chose est fixée invariablement.\n4 On leur a cependant fait entendre des récits on il y avait de quoi les saisir de terreur."
+          }
+        }
+      ]
+    }
+  }
+}

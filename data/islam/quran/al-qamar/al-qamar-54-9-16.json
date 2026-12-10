@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-qamar-54-9-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes the destructive flood against Noah's people as a divine sign.",
+  "passages": [
+    {
+      "reference": "Al-Qamar (54:9-16)",
+      "book": "Al-Qamar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "9 The folk of Noah denied before them, yea, they denied Our slave and said: A madman; and he was repulsed\n10 So he cried unto his Lord, saying: I am vanquished, so give help\n11 Then opened We the gates of heaven with pouring water\n12 And caused the earth to gush forth springs, so that the waters met for a predestined purpose\n13 And We carried him upon a thing of planks and nails\n14 That ran (upon the waters) in Our sight, as a reward for him who was rejected\n15 And verily We left it as a token; but is there any that remembereth\n16 Then see how (dreadful) was My punishment after My warnings",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8 Hastening toward the summoner; the disbelievers say: This is a hard day",
+        "after": "17 And in truth We have made the Qur'an easy to remember; but is there any that remembereth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présente le déluge destructeur contre le peuple de Noé comme un signe divin.",
+      "passages": [
+        {
+          "reference": "La lune (54:9-16)",
+          "book": "La lune",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 54:9-16",
+          "text": "9 Avant eux, le peuple de Noé traita la vérité d’imposture ; il traita notre serviteur (Noé) de menteur. On disait : C’est un possédé, et il fut repoussé.\n10 Il (Noé) cria vers son Seigneur en disant ; Je suis opprimé, viens à mon secours.\n11 Nous ouvrîmes les portes du ciel avec l’eau tombant en torrents.\n12 Nous fendîmes la terre en fontaines, et l’eau du ciel se réunit à l eau des sources, d’après l’arrêt fixé d’avance.\n13 Nous le (Noé) portâmes dans un vaisseau fait de planches et de clous.\n14 Il voguait sous nos yeux. C’était une récompense due à celui envers lequel on s’était montré ingrat (incrédule).\n15 Nous en avons fait un signe d’avertissement. N’y a-t-il personne qui réfléchisse ?\n16 Eh bien ! quels ont été notre châtiment et nos menaces ?",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/54/9-16?translations=31",
+              "label": "Muhammad Hamidullah · 54:9–16"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Qamar (54:9-16)",
+          "context": {
+            "before": "8 Courant à pas précipités auprès de l’ange qui les a appelés Les incrédules diront alors : Voici le jour difficile.",
+            "after": "17 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?"
+          }
+        }
+      ]
+    }
+  }
+}

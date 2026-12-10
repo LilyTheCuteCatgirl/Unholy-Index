@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-matthew-14-25-33-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Jesus and briefly Peter walking on the surface of water.",
+  "explanation": "Jesus walks across the water toward the boat. Peter also walks on it before becoming afraid and beginning to sink.",
+  "passages": [
+    {
+      "reference": "Matthew 14:25-33",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14:25 In the fourth watch of the night, Jesus came to them, walking on the sea.\n14:26 When the disciples saw him walking on the sea, they were troubled, saying, “It’s a ghost!” and they cried out for fear.\n14:27 But immediately Jesus spoke to them, saying, “Cheer up! It is I! Don’t be afraid.”\n14:28 Peter answered him and said, “Lord, if it is you, command me to come to you on the waters.”\n14:29 He said, “Come!” Peter stepped down from the boat and walked on the waters to come to Jesus.\n14:30 But when he saw that the wind was strong, he was afraid, and beginning to sink, he cried out, saying, “Lord, save me!”\n14:31 Immediately Jesus stretched out his hand, took hold of him, and said to him, “You of little faith, why did you doubt?”\n14:32 When they got up into the boat, the wind ceased.\n14:33 Those who were in the boat came and worshiped him, saying, “You are truly the Son of God!”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT14.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:24 But the boat was now in the middle of the sea, distressed by the waves, for the wind was contrary.",
+        "after": "14:34 When they had crossed over, they came to the land of Gennesaret."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus et, brièvement, Pierre marchent à la surface de l'eau.",
+      "explanation": "Jésus marche sur l'eau vers la barque. Pierre marche également sur l'eau avant de prendre peur et de commencer à couler.",
+      "passages": [
+        {
+          "reference": "Matthieu 14:25-33",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14:25 A la quatrième veille de la nuit, Jésus alla vers eux, marchant sur la mer.\n14:26 Quand les disciples le virent marcher sur la mer, ils furent troublés, et dirent: C’est un fantôme! Et, dans leur frayeur, ils poussèrent des cris.\n14:27 Jésus leur dit aussitôt: Rassurez-vous, c’est moi; n’ayez pas peur!\n14:28 Pierre lui répondit: Seigneur, si c’est toi, ordonne que j’aille vers toi sur les eaux.\n14:29 Et il dit: Viens! Pierre sortit de la barque, et marcha sur les eaux, pour aller vers Jésus.\n14:30 Mais, voyant que le vent était fort, il eut peur; et, comme il commençait à enfoncer, il s’écria: Seigneur, sauve-moi!\n14:31 Aussitôt Jésus étendit la main, le saisit, et lui dit: Homme de peu de foi, pourquoi as-tu douté?\n14:32 Et ils montèrent dans la barque, et le vent cessa.\n14:33 Ceux qui étaient dans la barque vinrent se prosterner devant Jésus, et dirent: Tu es véritablement le Fils de Dieu.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT14.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 14:25-33",
+          "context": {
+            "before": "14:24 La barque, déjà au milieu de la mer, était battue par les flots; car le vent était contraire.",
+            "after": "14:34 Après avoir traversé la mer, ils vinrent dans le pays de Génésareth."
+          }
+        }
+      ]
+    }
+  }
+}

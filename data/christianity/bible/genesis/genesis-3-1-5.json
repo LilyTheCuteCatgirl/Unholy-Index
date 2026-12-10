@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-3-1-5-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports a serpent speaking to the woman about God's command.",
+  "explanation": "The serpent questions God's prohibition and disputes the stated consequence of eating the fruit. The woman answers it.",
+  "passages": [
+    {
+      "reference": "Genesis 3:1-5",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:1 Now the serpent was more subtle than any animal of the field which the LORD God had made. He said to the woman, “Has God really said, ‘You shall not eat of any tree of the garden’?”\n3:2 The woman said to the serpent, “We may eat fruit from the trees of the garden,\n3:3 but not the fruit of the tree which is in the middle of the garden. God has said, ‘You shall not eat of it. You shall not touch it, lest you die.’”\n3:4 The serpent said to the woman, “You won’t really die,\n3:5 for God knows that in the day you eat it, your eyes will be opened, and you will be like God, knowing good and evil.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN03.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "3:6 When the woman saw that the tree was good for food, and that it was a delight to the eyes, and that the tree was to be desired to make one wise, she took some of its fruit, and ate. Then she gave some to her husband with her, and he ate it, too."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un serpent parle à la femme au sujet de l'ordre de Dieu.",
+      "explanation": "Le serpent interroge la femme sur l'interdiction divine et conteste la conséquence annoncée de manger le fruit. La femme lui répond.",
+      "passages": [
+        {
+          "reference": "Genèse 3:1-5",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:1 Le serpent était le plus rusé de tous les animaux des champs, que l’Éternel Dieu avait faits. Il dit à la femme: Dieu a-t-il réellement dit: Vous ne mangerez pas de tous les arbres du jardin?\n3:2 La femme répondit au serpent: Nous mangeons du fruit des arbres du jardin.\n3:3 Mais quant au fruit de l’arbre qui est au milieu du jardin, Dieu a dit: Vous n’en mangerez point et vous n’y toucherez point, de peur que vous ne mouriez.\n3:4 Alors le serpent dit à la femme: Vous ne mourrez point;\n3:5 mais Dieu sait que, le jour où vous en mangerez, vos yeux s’ouvriront, et que vous serez comme des dieux, connaissant le bien et le mal.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN03.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 3:1-5",
+          "context": {
+            "after": "3:6 La femme vit que l’arbre était bon à manger et agréable à la vue, et qu’il était précieux pour ouvrir l’intelligence; elle prit de son fruit, et en mangea; elle en donna aussi à son mari, qui était auprès d’elle, et il en mangea."
+          }
+        }
+      ]
+    }
+  }
+}

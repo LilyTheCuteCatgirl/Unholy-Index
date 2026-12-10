@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ash-shu-ara-26-165-173-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["lgbt-discrimination"],
+  "description": "Lot condemns men approaching males instead of their wives; his people are destroyed.",
+  "passages": [
+    {
+      "reference": "Ash-Shu'ara (26:165-173)",
+      "book": "Ash-Shu'ara",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "165 What! Of all creatures do ye come unto the males\n166 And leave the wives your Lord created for you? Nay, but ye are froward folk\n167 They said: If thou cease not, O Lot, thou wilt soon be of the outcast\n168 He said: I am in truth of those who hate your conduct\n169 My Lord! Save me and my household from what they do\n170 So We saved him and his household, every one\n171 Save an old woman among those who stayed behind\n172 Then afterward We destroyed the others\n173 And We rained on them a rain. And dreadful is the rain of those who have been warned",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "164 And I ask of you no wage therefor; my wage is the concern only of the Lord of the Worlds",
+        "after": "174 Lo! herein is indeed a portent, yet most of them are not believers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Lot condamne les hommes recherchant des hommes plutôt que leurs épouses ; son peuple est détruit.",
+      "passages": [
+        {
+          "reference": "Les poètes (26:165-173)",
+          "book": "Les poètes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 26:165-173",
+          "text": "165 Parmi toutes les créatures de l’univers, allez-vous avoir commerce avec des hommes,\n166 Abandonnant les femmes que Dieu a créées pour vous ? En vérité, vous êtes un peuple transgresseur.\n167 Ils lui répondirent : Si tu ne cesses pas tes exhortations, nous te chasserons de la ville.\n168 — J’ai en horreur ce que vous faites.\n169 Seigneur, délivrez-moi et ma famille de ce qu’ils font.\n170 Nous le sauvâmes ainsi que toute sa famille,\n171 Excepté une vieille qui était restée en arrière ;\n172 Puis nous exterminâmes les autres.\n173 Nous fîmes pleuvoir sur eux une pluie ; quelle terrible pluie que celle qui fondit sur ces hommes que nous exhortions !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/26",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/26/165-173?translations=31",
+              "label": "Muhammad Hamidullah · 26:165–173"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ash-Shu'ara (26:165-173)",
+          "context": {
+            "before": "164 Je ne vous en demande aucun salaire ; mon salaire est à la charge de Dieu, souverain de l’univers.",
+            "after": "174 C’était un signe du ciel ; mais la plupart ne croient pas."
+          }
+        }
+      ]
+    }
+  }
+}

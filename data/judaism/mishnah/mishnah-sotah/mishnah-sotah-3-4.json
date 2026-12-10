@@ -1,0 +1,57 @@
+{
+  "id": "judaism-mishnah-mishnah-sotah-3-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "judaism",
+  "categories": ["women-rights"],
+  "description": "Rabbi Eliezer condemns teaching daughters Torah; Ben Azzai argues for teaching them.",
+  "passages": [
+    {
+      "reference": "Mishnah Sotah 3:4",
+      "book": "Mishnah Sotah",
+      "work": "Mishnah",
+      "version": "Sefaria Community Translation - Sefaria (CC0)",
+      "text": "She barely finishes drinking before her face becomes green, her eyes bulge, and she [seems] filled with sinews (or \"veins\"), and they [the priests] say, \"remove her, remove her!\" so she does not defile the courtyard. If she has merit, it [the effects described above] would be suspended for her. There is merit that suspends for one year, there is merit that suspends for two years, there is merit that suspends for three years. From here Ben Azai says: A man is obligated to teach his daughter Torah, for if she drinks [as a suspected-adulteress], she will know that the merit suspends it for her. Rabbi Eli'ezer says: Whoever teaches his daughter Torah is considered as if he taught her foolishness. Rabbi Yehoshua says: A woman desires a kav and foolishness more than nine kavs and abstinence. He would say: A foolish pious man, a cunning evil man, an [excessively] abstinent woman, and the self-flagellations of ascetics, all these destroy the world.",
+      "sources": [
+        {
+          "url": "https://www.sefaria.org/Mishnah_Sotah_3?ven=english%7CSefaria+Community+Translation",
+          "label": "Sefaria Community Translation - Sefaria (CC0)"
+        },
+        {
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "label": "CC0"
+        }
+      ],
+      "license": "CC0",
+      "context": {
+        "before": "3:2 He waved and brought it near, grabbed a handful and burned it, and the remainder was fed to the priests. He gives her to drink and after that sacrificed her meal-offering. R. Shimon said: He sacrificed her meal-offering and after that gave her to drink, as it says, \"and after he shall give the woman the water to drink \" (Numbers 5:26). If he gave her to drink and after that sacrificed her meal-offering, it is valid.\n3:3 If she said, \"I will not drink [it]\" before the scroll was erased, the scroll is archived, and her meal-offering is scattered on the ashes. Additionally, her scroll is not valid to be used with (lit. \"to make drink\") another suspected-adulteress. If the scroll was erased and she [only then] said, \"I am impure,\" the water is spilled, and her meal-offering is scattered on the ashes. [However,] if the scroll was erased and she said, \"I will not drink [it],\" we force her mouth open and make her drink against her will.",
+        "after": "3:5 Rabbi Shimon says: Merit does not suspend [the effects of] the bitter waters. If you were to say merit suspends [the effects of] the cursing waters, you are dulling the [power of] the water before all the women who [are to] drink, and you defame the pure women who drank, since people say, \"They are in fact impure, rather merit suspended for them.\" Rebbi says: Merit does suspend [the effects of] the cursing waters. She does not give birth nor does she improve, rather, she continuously degenerates, and in the end she dies by that very death.\n3:6 [If] her meal-offering became impure before it became sanctified in a vessel, behold it is like all other meal-offerings and is redeemed. But if [it became impure] once it was sanctified in a vessel, behold it is like all other meal-offerings and is burned. These are [the cases] whose meal-offerings are burnt: One who says \"I am impure to you,\" one who witnesses have come [and said] she is impure, one who says \"I will not drink [the bitter-waters,]\" one whose husband does not want to cause her to drink, and one whose husband cohabits with her along the way [to the Temple.] Additionally, all those who are married to priests have their meal-offerings burnt."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rabbi Eliezer condamne l'enseignement de la Torah aux filles ; Ben Azzai le défend.",
+      "passages": [
+        {
+          "reference": "Mishnah Sotah 3:4",
+          "book": "Mishnah Sotah",
+          "work": "Mishnah",
+          "version": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr] - Sefaria (Public Domain)",
+          "text": "A peine la femme a-t-elle fini de boire qu’en cas de culpabilité sa face devient livide, les yeux lui sortent de la tête, ses veines se gonflent (ses nerfs se tendent); les assistants crient de l’emporter, pour qu’elle ne souille pas le parvis (de sa mort, ou par la survenue subite des menstrues). Si la femme a quelque mérite, la punition sera suspendue; tantôt elle l’est pour un an, tantôt pour deux ans, tantôt pour trois ans. A ce propos, Ben Azaï (Simon) dit: l’homme est tenu d’enseigner la Loi à sa fille (comme aux fils); pour que s’il lui arrive d’être soumise à l’eau d’épreuve, elle connaisse les effets du mérite. R. Eleazar dit que c’est pour elle un enseignement inutile. R. Josué dit: une femme préfère avoir un cab (peu) avec un homme ordinaire, qui la satisfait, que neuf cabs avec un pharisien (homme supérieur). Il dit aussi: un homme pieux mais sot, ou un impie rusé, une femme adonnée au pharisaïsme et les plaies des Pharisiens (leurs excès) sont les causes de la ruine du monde.",
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Mishnah_Sotah_3?vside=french%7CLe+Talmud+de+J%C3%A9rusalem%2C+traduit+par+Moise+Schwab%2C+1878-1890+%5Bfr%5D",
+              "label": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr] - Sefaria (Public Domain)"
+            }
+          ],
+          "license": "Public Domain",
+          "originalReference": "Mishnah Sotah 3:4",
+          "context": {
+            "before": "3:2 Aussitôt après l’avoir agitée et approchée de l’autel, il prenait une poignée de farine qu’il faisait fumer sur l’autel, et le reste servait à la consommation des prêtres. Le prêtre faisait boire d’abord l’eau d’épreuve à la femme soupçonnée; puis il faisait brûler son offrande sur l’autel. R. Simon dit au contraire: il faisait d’abord l’offrande, puis il faisait boire l’eau, comme il est dit (Nb 5, 26): et ensuite il fera boire l’eau à la femme. Cependant, si le prêtre a fait boire d’abord, puis a offert le don de farine, la cérémonie reste valable.\n3:3 Si, avant d’effacer le parchemin, la femme a déclaré ne pas vouloir boire, on devra enfouir ce morceau écrit de parchemin, et répandre l’offrande sur les cendres de l’autel; ce parchemin écrit ne pourra pas servir à faire boire une autre femme soupçonnée d’adultère. Si, après l’effacement du rouleau, la femme avoue être impure, on versera à terre l’eau d’épreuve, et son offrande sur les cendres (de l’autel). Si, après l’effacement du rouleau, la femme se refuse à boire, on l’interpelle (pour l’encourager, et on la force de boire (peut-être est-elle pure, et la frayeur l’empêche-t-elle de boire.",
+            "after": "3:5 R. Simon dit: nul mérite n’ajourne l’effet des eaux amères; car, si l’on disait qu’un certain mérite peut avoir cette conséquence d’ajournement, on amoindrirait le prestige de l’eau d’épreuve devant toutes les femmes qui en boivent; de plus, on attirerait une mauvaise renommée sur les femmes pures qui ont bu de cette eau, car on les supposerait impures, en ajoutant que l’effet malfaisant est momentanément suspendu par le mérite de la femme. Rabbi dit: le mérite suspend l’effet des eaux de malédiction; mais désormais (en cas de culpabilité), la femme n’enfantera plus et ne sera plus belle; elle deviendra maladive, et elle dépérira jusqu’à mourir finalement des mêmes causes.\n3:6 Si l’offrande de farine est devenue impure avant d’avoir été consacrée par la remise dans l’ustensile du culte, elle sera semblable à toute autre offrande de farine, et pourra être rachetée (puis utilisée comme profane). Si l’impureté est survenue la farine était déjà dans l’ustensile sacré, il faut aussi la traiter comme toute autre offrande analogue en ce cas et la brûlera (sans les offrir): celles de la femme qui avoue être devenue impure à son mari, ou qui est déclarée impure sur l’attestation de deux témoins, ou pour celle qui se refuse à boire, ou de celle que le mari ne veut pas faire boire (ne veut pas éprouver), ou qui a cohabité avec son mari lorsqu’il la conduisait à Jérusalem pour l’épreuve. Enfin, on brûle l’offrande de toutes les femmes soupçonnées qui sont mariée à des cohanim (même le reliquat après la combustion de la poignée prélevée sur le tout)."
+          }
+        }
+      ]
+    }
+  }
+}

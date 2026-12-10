@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-saba-34-14-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Solomon's death remaining unnoticed by jinn until a creature consumes his staff.",
+  "explanation": "The narrative says Solomon's death becomes apparent when a creature of the earth eats his staff and he falls down. The jinn then recognize their ignorance.",
+  "passages": [
+    {
+      "reference": "Saba (34:14)",
+      "book": "Saba",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when We decreed death for him, nothing showed his death to them save a creeping creature of the earth which gnawed away his staff. And when he fell the jinn saw clearly how, if they had known the Unseen, they would not have continued in despised toil",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12 And unto Solomon (We gave) the wind, whereof the morning course was a month's journey and the evening course a month's journey, and We caused the fount of copper to gush forth for him, and (We gave him) certain of the jinn who worked before him by permission of his Lord. And such of them as deviated from Our command, them We caused to taste the punishment of flaming Fire\n13 They made for him what he willed: synagogues and statues, basins like wells and boilers built into the ground. Give thanks, O House of David! Few of My bondmen are thankful",
+        "after": "15 There was indeed a sign for Sheba in their dwelling-place: Two gardens on the right hand and the left (as who should say): Eat of the provision of your Lord and render thanks to Him. A fair land and an indulgent Lord\n16 But they were froward, so We sent on them the flood of 'Iram, and in exchange for their two gardens gave them two gardens bearing bitter fruit, the tamarisk and here and there a lote-tree"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que la mort de Salomon reste ignorée des djinns jusqu'à ce qu'une créature ronge son bâton.",
+      "explanation": "Le récit affirme que la mort de Salomon devient apparente lorsqu'une créature de la terre ronge son bâton et qu'il tombe. Les djinns reconnaissent alors leur ignorance.",
+      "passages": [
+        {
+          "reference": "Saba (34:14)",
+          "book": "Saba",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 34:13",
+          "text": "Et lorsque nous décrétâmes qu’il mourût, ce fut un reptile de la terre qui l’apprit le premier à tous : il avait rongé son bâton qui soutenait le cadavre ; et quand celui-ci tomba, les génies reconnurent que, s’ils avaient pénétré le mystère, ils ne seraient pas restés aussi longtemps dans cette peine avilissante",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/34",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/34/14?translations=31",
+              "label": "Muhammad Hamidullah · 34:14"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Saba (34:14)",
+          "context": {
+            "before": "11 Nous assujettîmes le vent à Salomon. Il soufflait un mois le matin et un mois le soir. Nous fîmes couler pour lui une fontaine d’airain. Les génies travaillaient sous ses yeux, par la permission du Seigneur, et quiconque s’écartait de nos ordres était livré au supplice du brasier ardent.\n12 Ils exécutaient pour lui tous les travaux qu’il voulait, des palais, des statues, des plateaux larges comme des bassins, des chaudrons solidement étayés. O famille de David ! rendez-nous des actions de grâces. Qu’il y a peu d’hommes reconnaissants parmi mes serviteurs !",
+            "after": "14 Les habitants de SABA avaient, dans le pays qu’ils habitaient, un signe d’avertissement : deux jardins, à droite et à gauche. Nous leur dîmes : Mangez de la nourriture que vous donne votre Seigneur ; rendez-lui des actions de grâces. Vous avez une contrée charmante et un Seigneur indulgent.\n15 Mais ils se détournèrent de la vérité. Nous envoyâmes contre eux l’inondation des digues, et nous échangeâmes leurs deux jardins contre deux autres produisant des fruits amers, des tamarins et quelques fruits du petit lotus."
+          }
+        }
+      ]
+    }
+  }
+}

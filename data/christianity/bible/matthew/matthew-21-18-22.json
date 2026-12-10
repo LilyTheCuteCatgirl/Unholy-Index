@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-matthew-21-18-22-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Jesus causing a fig tree to wither after finding no fruit.",
+  "explanation": "Jesus declares that no fruit will grow on the tree again. Matthew reports that the tree withers immediately.",
+  "passages": [
+    {
+      "reference": "Matthew 21:18-22",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:18 Now in the morning, as he returned to the city, he was hungry.\n21:19 Seeing a fig tree by the road, he came to it and found nothing on it but leaves. He said to it, “Let there be no fruit from you forever!” Immediately the fig tree withered away.\n21:20 When the disciples saw it, they marveled, saying, “How did the fig tree immediately wither away?”\n21:21 Jesus answered them, “Most certainly I tell you, if you have faith and don’t doubt, you will not only do what was done to the fig tree, but even if you told this mountain, ‘Be taken up and cast into the sea,’ it would be done.\n21:22 All things, whatever you ask in prayer, believing, you will receive.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:17 He left them and went out of the city to Bethany, and camped there.",
+        "after": "21:23 When he had come into the temple, the chief priests and the elders of the people came to him as he was teaching, and said, “By what authority do you do these things? Who gave you this authority?”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus fait dépérir un figuier après n'y avoir trouvé aucun fruit.",
+      "explanation": "Jésus déclare que le figuier ne portera plus de fruit. Matthieu rapporte que l'arbre se dessèche immédiatement.",
+      "passages": [
+        {
+          "reference": "Matthieu 21:18-22",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:18 Le matin, en retournant à la ville, il eut faim.\n21:19 Voyant un figuier sur le chemin, il s’en approcha; mais il n’y trouva que des feuilles, et il lui dit: Que jamais fruit ne naisse de toi! Et à l’instant le figuier sécha.\n21:20 Les disciples, qui virent cela, furent étonnés, et dirent: Comment ce figuier est-il devenu sec en un instant?\n21:21 Jésus leur répondit: Je vous le dis en vérité, si vous aviez de la foi et que vous ne doutiez point, non seulement vous feriez ce qui a été fait à ce figuier, mais quand vous diriez à cette montagne: Ote-toi de là et jette-toi dans la mer, cela se ferait.\n21:22 Tout ce que vous demanderez avec foi par la prière, vous le recevrez.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 21:18-22",
+          "context": {
+            "before": "21:17 Et, les ayant laissés, il sortit de la ville pour aller à Béthanie, où il passa la nuit.",
+            "after": "21:23 Jésus se rendit dans le temple, et, pendant qu’il enseignait, les principaux sacrificateurs et les anciens du peuple vinrent lui dire: Par quelle autorité fais-tu ces choses, et qui t’a donné cette autorité?"
+          }
+        }
+      ]
+    }
+  }
+}

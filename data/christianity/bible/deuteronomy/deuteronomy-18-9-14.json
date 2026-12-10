@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-18-9-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "Condemns divination, sorcery and communication with the dead as abominations.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 18:9-14",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18:9 When you have come into the land which the LORD your God gives you, you shall not learn to imitate the abominations of those nations.\n18:10 There shall not be found with you anyone who makes his son or his daughter to pass through the fire, one who uses divination, one who tells fortunes, or an enchanter, or a sorcerer,\n18:11 or a charmer, or someone who consults with a familiar spirit, or a wizard, or a necromancer.\n18:12 For whoever does these things is an abomination to the LORD. Because of these abominations, the LORD your God drives them out from before you.\n18:13 You shall be blameless with the LORD your God.\n18:14 For these nations that you shall dispossess listen to those who practice sorcery and to diviners; but as for you, the LORD your God has not allowed you so to do.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU18.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18:8 They shall have like portions to eat, in addition to that which comes from the sale of his family possessions.",
+        "after": "18:15 The LORD your God will raise up to you a prophet from among you, of your brothers, like me. You shall listen to him."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Condamne la divination, la sorcellerie et la communication avec les morts comme abominations.",
+      "passages": [
+        {
+          "reference": "Deutéronome 18:9-14",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18:9 Lorsque tu seras entré dans le pays que l’Éternel, ton Dieu, te donne, tu n’apprendras point à imiter les abominations de ces nations-là.\n18:10 Qu’on ne trouve chez toi personne qui fasse passer son fils ou sa fille par le feu, personne qui exerce le métier de devin, d’astrologue, d’augure, de magicien,\n18:11 d’enchanteur, personne qui consulte ceux qui évoquent les esprits ou disent la bonne aventure, personne qui interroge les morts.\n18:12 Car quiconque fait ces choses est en abomination à l’Éternel; et c’est à cause de ces abominations que l’Éternel, ton Dieu, va chasser ces nations devant toi.\n18:13 Tu seras entièrement à l’Éternel, ton Dieu.\n18:14 Car ces nations que tu chasseras écoutent les astrologues et les devins; mais à toi, l’Éternel, ton Dieu, ne le permet pas.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU18.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 18:9-14",
+          "context": {
+            "before": "18:8 il recevra pour sa nourriture une portion égale à la leur, et jouira, en outre, des revenus de la vente de son patrimoine.",
+            "after": "18:15 L’Éternel, ton Dieu, te suscitera du milieu de toi, d’entre tes frères, un prophète comme moi: vous l’écouterez!"
+          }
+        }
+      ]
+    }
+  }
+}

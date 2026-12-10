@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-hashr-59-2-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Describes the expulsion of a People of the Book community and authorizes the destruction of certain palm trees.",
+  "passages": [
+    {
+      "reference": "Al-Hashr (59:2-5)",
+      "book": "Al-Hashr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "2 He it is Who hath caused those of the People of the Scripture who disbelieved to go forth from their homes unto the first exile. Ye deemed not that they would go forth, while they deemed that their strongholds would protect them from Allah. But Allah reached them from a place whereof they recked not, and cast terror in their hearts so that they ruined their houses with their own hands and the hands of the believers. So learn a lesson, O ye who have eyes\n3 And if Allah had not decreed migration for them, He verily would have punished them in the world, and theirs in the Hereafter is the punishment of the Fire\n4 That is because they were opposed to Allah and His messenger; and whoso is opposed to Allah, (for him) verily Allah is stern in reprisal\n5 Whatsoever palm-trees ye cut down or left standing on their roots, it was by Allah's leave, in order that He might confound the evil-livers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1 All that is in the heavens and all that is in the earth glorifieth Allah, and He is the Mighty, the Wise",
+        "after": "6 And that which Allah gave as spoil unto His messenger from them, ye urged not any horse or riding-camel for the sake thereof, but Allah giveth His messenger lordship over whom He will. Allah is Able to do all things"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit l'expulsion d'une communauté des gens du Livre et autorise la destruction de certains palmiers.",
+      "passages": [
+        {
+          "reference": "L’émigration (59:2-5)",
+          "book": "L’émigration",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 59:2-5",
+          "text": "2 C’est lui qui a fait sortir de leurs demeures les infidèles parmi les gens des Écritures. C’est le commencement de leur émigration. Vous ne croyiez pas qu’ils en sortissent, et eux ils pensaient que leurs forteresses les protégeraient contre Dieu. Eh bien ! Dieu les attaqua du côté d’où ils ne s’y attendaient pas, il jeta la terreur dans leurs cœurs ; ils démolissaient leurs maisons de leurs propres mains, et avec les mains des croyants. Profitez de cet exemple, hommes doués d’intelligence !\n3 Si Dieu n’avait point écrit d’avance dans ses arrêts leur exil, il les aurait châtiés dans ce monde. Le supplice du feu les attend toujours dans l’autre,\n4 Est-ce, parce qu’ils ont rompu avec Dieu et avec son apôtre. Or, quiconque rompt avec Dieu, qu’il sache que Dieu est terrible dans ses châtiments.\n5 Vous avez coupé quantité de leurs palmiers, et vous en avez laissé un certain nombre debout. Ce fut avec la permission de Dieu, pour apaiser les impies.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/59",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/59/2-5?translations=31",
+              "label": "Muhammad Hamidullah · 59:2–5"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Hashr (59:2-5)",
+          "context": {
+            "before": "1 Tout ce qui est dans les cieux et sur la terre chante les louanges de Dieu. Il est le Puissant, le Sage.",
+            "after": "6 Le butin qu’il a accordé au prophète, vous ne l’avez disputé ni avec vos chameaux ni avec vos chevaux, c’est Dieu qui donne le pouvoir à ses envoyés sur qui il lui plait. Il est tout-puissant."
+          }
+        }
+      ]
+    }
+  }
+}

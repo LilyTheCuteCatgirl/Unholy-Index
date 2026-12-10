@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-al-an-am-6-12--as-sajdah-32-13-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "Divine mercy is affirmed alongside a declared intention to fill Hell.",
+  "explanation": "Al-An'am says God has prescribed mercy for himself. As-Sajdah says God could have guided every soul but declares Hell will be filled with jinn and humans.",
+  "passages": [
+    {
+      "reference": "Al-An'am (6:12)",
+      "book": "Al-An'am",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Say: Unto whom belongeth whatsoever is in the heavens and the earth? Say: Unto Allah. He hath prescribed for Himself mercy, that He may bring you all together to the Day of Resurrection whereof there is no doubt. Those who ruin their souls will not believe",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10 Messengers (of Allah) have been derided before thee, but that whereat they scoffed surrounded such of them as did deride\n11 Say (unto the disbelievers): Travel in the land, and see the nature of the consequence for the rejecters",
+        "after": "13 Unto Him belongeth whatsoever resteth in the night and the day. He is the Hearer, the Knower\n14 Say: Shall I choose for a protecting friend other than Allah, the Originator of the heavens and the earth, Who feedeth and is never fed? Say: I am ordered to be the first to surrender (unto Him). And be not thou (O Muhammad) of the idolaters"
+      }
+    },
+    {
+      "reference": "As-Sajdah (32:13)",
+      "book": "As-Sajdah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And if We had so willed, We could have given every soul its guidance, but the word from Me concerning evildoers took effect: that I will fill hell with the jinn and mankind together",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11 Say: The angel of death, who hath charge concerning you, will gather you, and afterward unto your Lord ye will be returned\n12 Couldst thou but see when the guilty hang their heads before their Lord, (and say): Our Lord! We have now seen and heard, so send us back; we will do right, now we are sure",
+        "after": "14 So taste (the evil of your deeds). Forasmuch as ye forgot the meeting of this your day, lo! We forget you. Taste the doom of immortality because of what ye used to do\n15 Only those believe in Our revelations who, when they are reminded of them, fall down prostrate and hymn the praise of their Lord, and they are not scornful"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La miséricorde divine est affirmée à côté de la volonté déclarée de remplir l'enfer.",
+      "explanation": "Al-An'am affirme que Dieu s'est prescrit la miséricorde. As-Sajdah affirme que Dieu aurait pu guider chaque âme mais déclare que l'enfer sera rempli de djinns et d'humains.",
+      "passages": [
+        {
+          "reference": "Le bétail (6:12)",
+          "book": "Le bétail",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 6:12",
+          "text": "Dis : A qui appartient tout ce qui est dans les cieux et sur la terre ? Dis : C’est à Dieu. Il s’imposa à lui-même la miséricorde comme un devoir ; il vous rassemblera au jour de la résurrection, il n’y a point de doute là-dessus. Ceux qui se perdent eux-mêmes sont ceux qui ne croiront pas.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/6/12?translations=31",
+              "label": "Muhammad Hamidullah · 6:12"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-An'am (6:12)",
+          "context": {
+            "before": "10 Avant toi aussi, des apôtres ont été l’objet des railleries ; le châtiment dont ils se moquaient enveloppa les moqueurs.\n11 Dis leur : Parcourez la terre, et voyez quelle a été la fin de ceux qui traitaient nos apôtres de menteurs.",
+            "after": "13 A lui appartient tout ce qui existe dans la nuit et dans le jour ; il entend et sait tout.\n14 Dis : Prendrais-je pour protecteur un autre que Dieu, le créateur des cieux et de la terre, pendant que c’est lui qui nourrit et qu’il n’est point nourri. Dis : J’ai reçu l’ordre d’être le premier de ceux qui se résignent à la volonté de Dieu. Vous aussi, ne soyez point idolâtres."
+          }
+        },
+        {
+          "reference": "L’adoration (32:13)",
+          "book": "L’adoration",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 32:13",
+          "text": "Si nous avions voulu, nous aurions donné à toute âme la direction de son chemin ; mais ma parole immuable a été celle-ci : Je remplirai la géhenne d’hommes et de génies ensemble.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/32",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/32/13?translations=31",
+              "label": "Muhammad Hamidullah · 32:13"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "As-Sajdah (32:13)",
+          "context": {
+            "before": "11 Dis-leur : L’ange de la mort, qui est chargé de vous, vous recueillera, puis vous retournerez à Dieu..\n12 Si tu pouvais voir comme les coupables baisseront leurs têtes devant leur Seigneur 1 Ils s’écrieront : Seigneur, nous avons vu et nous avons entendu. Laisse-nous retourner sur la terre, nous ferons le bien ; maintenant nous croyons fermement.",
+            "after": "14 Goûtez la récompense de votre oubli de la comparution de ce jour. Nous aussi nous vous avons oubliés. Goûtez le supplice éternel pour prix de vos actions.\n15 Ceux-là croient à nos miracles qui, lorsqu’on en fait mention, se prosternent en signe d’ADORATION et chantent les louanges de leur Seigneur, exempts de tout orgueil ;"
+          }
+        }
+      ]
+    }
+  }
+}

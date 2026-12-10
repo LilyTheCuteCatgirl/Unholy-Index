@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tawbah-9-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Commands killing and capturing specified polytheists after sacred months, with treaty and asylum exceptions.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:5)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Then, when the sacred months have passed, slay the idolaters wherever ye find them, and take them (captive), and besiege them, and prepare for them each ambush. But if they repent and establish worship and pay the poor-due, then leave their way free. Lo! Allah is Forgiving, Merciful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1 Freedom from obligation (is proclaimed) from Allah and His messenger toward those of the idolaters with whom ye made a treaty\n2 Travel freely in the land four months, and know that ye cannot escape Allah and that Allah will confound the disbelievers (in His Guidance)\n3 And a proclamation from Allah and His messenger to all men on the day of the Greater Pilgrimage that Allah is free from obligation to the idolaters, and (so is) His messenger. So, if ye repent, it will be better for you; but if ye are averse, then know that ye cannot escape Allah. Give tidings (O Muhammad) of a painful doom to those who disbelieve\n4 Excepting those of the idolaters with whom ye (Muslims) have a treaty, and who have since abated nothing of your right nor have supported anyone against you. (As for these), fulfil their treaty to them till their term. Lo! Allah loveth those who keep their duty (unto Him)",
+        "after": "6 And if anyone of the idolaters seeketh thy protection (O Muhammad), then protect him so that he may hear the Word of Allah, and afterward convey him to his place of safety. That is because they are a folk who know not\n7 How can there be a treaty with Allah and with His messenger for the idolaters save those with whom ye made a treaty at the Inviolable Place of Worship? So long as they are true to you, be true to them. Lo! Allah loveth those who keep their duty"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de tuer et capturer certains polythéistes après les mois sacrés, avec exceptions de traité et d'asile.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:5)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 9:5",
+          "text": "Les mois sacrés expirés, tuez les idolâtres partout on vous les trouverez, faites-les prisonniers, assiégez-les et guettez-les à toute embuscade ; mais s’ils se convertissent, s’ils observent la prière, s’ils font l’aumône, alors laissez-les tranquilles, car Dieu est indulgent et miséricordieux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/9/5?translations=31",
+              "label": "Muhammad Hamidullah · 9:5"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tawbah (9:5)",
+          "context": {
+            "before": "1 Voici la déclaration d’immunité de la part de Dieu et de son prophète a ceux d’entre les idolâtres avec lesquels vous avez fait alliance.\n2 Donc, nous les fidèles, voyagez dans le pays pendant quatre mois avec sécurité, et sachez que vous ne prévaudrez pas contre Dieu, mais que Dieu couvrira d’opprobre les infidèles.\n3 Voici la proclamation de la part de Dieu et de son prophète adressée aux hommes pour le jour du grand pèlerinage. Dieu est libre de tout engagement envers les idolâtres, ainsi que son apôtre. Si vous vous convertissez, cela vous sera plus avantageux ; si vous tournez le dos, sachez que vous ne prévaudrez pas contre Dieu. Annonce le châtiment douloureux a ceux qui ne croient pas.\n4 Cela toutefois ne concerne pas les idolâtres avec qui vous avez fait la paix, et qui ne l’ont point violée, ni prêté à personne aucun secours contre vous. Gardez fidèlement envers eux les engagements contractés pendant toute la durée de leur traité. Dieu aime ceux qui le craignent.",
+            "after": "6 Si quelque idolâtre te demande un asile, accorde-le-lui, afin qu’il puisse entendre la parole de Dieu, puis fais-le reconduire à un lieu sûr. Ceci t’est prescrit, parce que ce sont des gens qui ne savent rien.\n7 Comment pourrait-il y avoir quelque pacte entre Dieu. Son apôtre et les idolâtres, à moins que ce ne soit avec ceux avec qui vous l’avez contracté auprès de l’oratoire sacre ? Tant qu’ils agissent loyalement avec vous, agissez loyalement avec eux. Dieu aime ceux qui le craignent."
+          }
+        }
+      ]
+    }
+  }
+}

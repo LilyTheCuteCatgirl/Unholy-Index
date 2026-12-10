@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-379-381-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["caste-discrimination"],
+  "description": "Exempts Brahmins from execution, even for grave crimes.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.379-381",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "8:379 Tonsure (of the head) is ordained for a Brahmana (instead of) capital punishment; but (men of) other castes shall suffer capital punishment.\n8:380 Let him never slay a Brahmana, though he have committed all (possible) crimes; let him banish such an (offender), leaving all his property (to him) and (his body) unhurt.\n8:381 No greater crime is known on earth than slaying a Brahmana; a king, therefore, must not even conceive in his mind the thought of killing a Brahmana.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:377 But even these two, if they offend with a Brahmani (not only) guarded (but the wife of an eminent man), shall be punished like a Sudra or be burnt in a fire of dry grass.\n8:378 A Brahmana who carnally knows a guarded Brahmani against her will, shall be fined one thousand (panas); but he shall be made to pay five hundred, if he had connexion with a willing one.",
+        "after": "8:382 If a Vaisya approaches a guarded female of the Kshatriya caste, or a Kshatriya a (guarded) Vaisya woman, they both deserve the same punishment as in the case of an unguarded Brahmana female.\n8:383 A Brahmana shall be compelled to pay a fine of one thousand (panas) if he has intercourse with guarded (females of) those two (castes); for (offending with) a (guarded) Sudra female a fine of one thousand (panas shall be inflicted) on a Kshatriya or a Vaisya."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exempte les brahmanes de la peine de mort, même pour des crimes graves.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.379-381",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "8:379 Pour un Brahmane, la tonsure remplace la peine capitale, (tandis que) les autres castes sont passibles de la peine de mort.\n8:380 Que (le roi) ne fasse jamais périr un Brahmane, eûtil commis tous les crimes ; qu'il le bannisse de son royaume en lui laissant ses biens, et sans lui faire aucun mal.\n8:381 On ne connaît pas dans ce monde de plus grand crime que le meurtre d'un Brahmane; que le roi donc ne conçoive pas, même en pensée, le meurtre d'un Brahmane.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.379-381",
+          "context": {
+            "before": "8:377 Mais l'un et l'autre, (s'ils) ont des relations avec une Brâhmanî gardée, devront être punis comme un Soudra ou brûlés sur un feu d'herbes sèches.\n8:378 Un Brahmane qui use par force d'une Brâhmanî gardée payera une amende de mille (panas) ; il en payera cinq cents (si la femme) avec laquelle il a eu des relations était consentante.",
+            "after": "8:382 Un Vaisya qui a des relations avec une femme Kchatriya gardée ou un Kchatriya avec une femme Vaisya (gardée), méritent tous deux le même châtiment que (s'il s'agissait) d'une Brâhmanî non gardée.\n8:383 Un Brahmane payera une amende de mille (panas) pour adultère avec des femme gardées (appartenant) à ces deux (castes) ; pour un Kchatriya ou un Vaisya (qui ont des relations) avec une femme Soudra (gardée), l'amende sera de mille (panas)."
+          }
+        }
+      ]
+    }
+  }
+}

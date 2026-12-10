@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-371-372-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes public execution of an adulterous wife and burning of the male offender.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.371-372",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "8:371 If a wife, proud of the greatness of her relatives or (her own) excellence, violates the duty which she owes to her lord, the king shall cause her to be devoured by dogs in a place frequented by many.\n8:372 Let him cause the male offender to be burnt on a red-hot iron bed; they shall put logs under it, (until) the sinner is burned (to death).",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:369 A damsel who pollutes (another) damsel must be fined two hundred (panas), pay the double of her (nuptial) fee, and receive ten (lashes with a) rod.\n8:370 But a woman who pollutes a damsel shall instantly have (her head) shaved or two fingers cut off, and be made to ride (through the town) on a donkey.",
+        "after": "8:373 On a man (once) convicted, who is (again) accused within a year, a double fine (must be inflicted); even thus (must the fine be doubled) for (repeated) intercourse with a Vratya and a Kandali.\n8:374 A Sudra who has intercourse with a woman of a twice-born caste (varna), guarded or unguarded, (shall be punished in the following manner): if she was unguarded, he loses the part (offending) and all his property; if she was guarded, everything (even his life)."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit l'exécution publique d'une épouse adultère et la mise à mort par le feu de son partenaire.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.371-372",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "8:371 (Si) une femme fière de sa parenté ou de ses (propres) avantages, outrage son époux (en se donnant à un autre), que le roi la fasse dévorer par des chiens en un lieu très fréquenté.\n8:372 Qu'il fasse brûler le complice de sa faute sur un lit de fer rouge, et qu'on mette au-dessous du bois, (jusqu'à ce que) le coupable soit brûlé.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.371-372",
+          "context": {
+            "before": "8:369 La jeune fille qui en contamine une autre doit être condamnée à deux cents (panas) d'amende, à payer deux fois le. prix nuptial, et à recevoir dix (coups de) verge.\n8:370 Mais la femme (mariée) qui souille une jeune fille mérite d'avoir aussitôt la tête rasée, deux doigts coupés, et d'être promenée (à travers les rues) sur un âne.",
+            "after": "8:373 Pour un coupable (d'adultère) accusé de (récidive dans la même) année, l'amende sera double; il en sera de même pour avoir cohabité (avec récidive) avec une Vrâtyâ ou une femme de caste méprisée.\n8:374 Un Soudra qui a des relations avec une femme d'une des trois premières castes, gardée ou non gardée, perd le membre (coupable) et tous ses (biens) si elle n'était pas gardée, et (il perd) tout (la vie et la fortune) si elle l'était."
+          }
+        }
+      ]
+    }
+  }
+}

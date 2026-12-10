@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ibrahim-14-49-50-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes criminals bound in chains, clothed in pitch and covered by fire.",
+  "passages": [
+    {
+      "reference": "Ibrahim (14:49-50)",
+      "book": "Ibrahim",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "49 Thou wilt see the guilty on that day linked together in chains\n50 Their raiment of pitch, and the Fire covering their faces",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "47 So think not that Allah will fail to keep His promise to His messengers. Lo! Allah is Mighty, Able to Requite (the wrong)\n48 On the day when the earth will be changed to other than the earth, and the heavens (also will be changed) and they will come forth unto Allah, the One, the Almighty",
+        "after": "51 That Allah may repay each soul what it hath earned. Lo! Allah is swift at reckoning\n52 This is a clear message for mankind in order that they may be warned thereby, and that they may know that He is only One Allah, and that men of understanding may take heed"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les criminels enchaînés, vêtus de goudron et couverts de feu.",
+      "passages": [
+        {
+          "reference": "Abraham, la paix soit avec lui (14:49-50)",
+          "book": "Abraham, la paix soit avec lui",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 14:50-51 · verset imprimé cité en entier",
+          "text": "50 Alors tu verras les criminels pieds et poings chargés de chaines.\n51 Leurs tuniques seront de goudron, le feu enveloppera leurs visages, afin que Dieu rétribue chaque âme selon ses œuvres. Il est prompt dans ses comptes.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/14",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/14/49-50?translations=31",
+              "label": "Muhammad Hamidullah · 14:49–50"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ibrahim (14:49-50)",
+          "context": {
+            "before": "48 Ne vous imaginez pas que Dieu manque à la promesse faite à ses apôtres. Il est puissant et vindicatif.\n49 Le jour viendra où la terre et les cieux seront changés ; les hommes comparaîtront devant Dieu, l’Unique, le Victorieux.",
+            "after": "52 Tel est l’avis adresse aux hommes. Qu’ils y puisent leurs enseignements et sachent que Dieu est un, et que les hommes de sens y réfléchissent."
+          }
+        }
+      ]
+    }
+  }
+}

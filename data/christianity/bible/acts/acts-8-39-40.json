@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-8-39-40-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports the Spirit carrying Philip away after a baptism.",
+  "explanation": "After the baptism, the Spirit takes Philip away, and the Ethiopian no longer sees him. Philip is subsequently found at Azotus.",
+  "passages": [
+    {
+      "reference": "Acts 8:39-40",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:39 When they came up out of the water, the Spirit of the Lord caught Philip away, and the eunuch didn’t see him any more, for he went on his way rejoicing.\n8:40 But Philip was found at Azotus. Passing through, he preached the Good News to all the cities until he came to Caesarea.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ACT08.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:38 He commanded the chariot to stand still, and they both went down into the water, both Philip and the eunuch, and he baptized him."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que l'Esprit emporte Philippe après un baptême.",
+      "explanation": "Après le baptême, l'Esprit emporte Philippe, et l'Éthiopien ne le voit plus. Philippe se retrouve ensuite à Azot.",
+      "passages": [
+        {
+          "reference": "Actes 8:39-40",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:39 Quand ils furent sortis de l’eau, l’Esprit du Seigneur enleva Philippe, et l’eunuque ne le vit plus. Tandis que, joyeux, il poursuivait sa route,\n8:40 Philippe se trouva dans Azot, d’où il alla jusqu’à Césarée, en évangélisant toutes les villes par lesquelles il passait.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ACT08.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 8:39-40",
+          "context": {
+            "before": "8:37 Philippe dit: Si tu crois de tout ton cœur, cela est possible. L’eunuque répondit: Je crois que Jésus-Christ est le Fils de Dieu.\n8:38 Il fit arrêter le char; Philippe et l’eunuque descendirent tous deux dans l’eau, et Philippe baptisa l’eunuque."
+          }
+        }
+      ]
+    }
+  }
+}

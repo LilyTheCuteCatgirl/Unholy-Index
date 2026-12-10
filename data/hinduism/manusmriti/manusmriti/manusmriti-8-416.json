@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-416-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Denies independent ownership of earnings to wives, sons and slaves.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.416",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "A wife, a son, and a slave, these three are declared to have no property; the wealth which they earn is (acquired) for him to whom they belong.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:414 A Sudra, though emancipated by his master, is not released from servitude; since that is innate in him, who can set him free from it?\n8:415 There are slaves of seven kinds, (viz.) he who is made a captive under a standard, he who serves for his daily food, he who is born in the house, he who is bought and he who is given, he who is inherited from ancestors, and he who is enslaved by way of punishment.",
+        "after": "8:417 A Brahmana may confidently seize the goods of (his) Sudra (slave); for, as that (slave) can have no property, his master may take his possessions.\n8:418 (The king) should carefully compel Vaisyas and Sudra to perform the work (prescribed) for them; for if these two (castes) swerved from their duties, they would throw this (whole) world into confusion."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Refuse aux épouses, fils et esclaves la propriété indépendante de leurs gains.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.416",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "Une femme, un enfant, un esclave, ces trois (personnes) sont déclarées ne rien posséder ; (le bien) qu'elles acquièrent appartient à celui dont elles dépendent.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.416",
+          "context": {
+            "before": "8:414 Un Soudra même affranchi par son maître n'est pas dégagé de la servitude ; car ce (caractère) étant inné en lui, qui donc pourrait l'effacer ?\n8:415 Il y a sept espèces d'esclaves : celui qui a été fait prisonnier sous les drapeaux, celui qui entre au service pour la nourriture, celui qui est né dans la maison, celui qui est acheté et celui qui est donné, celui qui est transmis de père en fils (par héritage), et celui qui est devenu esclave par suite d'une amende (non payée).",
+            "after": "8:417 Un Brahmane peut en toute sécurité s'approprier les biens d'un Soudra (son esclave) ; car celui-ci n'ayant rien en propre, son maître peut lui prendre son bien.\n8:418 Que le (roi) ait soin d'obliger les Vaisyas et les Soudras à remplir leurs fonctions ; car si ces deux (castes) manquaient à leurs devoirs, le monde serait bouleversé."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-revelation-20-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the devil, beast and false prophet being tormented forever.",
+  "passages": [
+    {
+      "reference": "Revelation 20:10",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The devil who deceived them was thrown into the lake of fire and sulfur, where the beast and the false prophet are also. They will be tormented day and night forever and ever.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/REV20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:8 and he will come out to deceive the nations which are in the four corners of the earth, Gog and Magog, to gather them together to the war, whose number is as the sand of the sea.\n20:9 They went up over the width of the earth and surrounded the camp of the saints and the beloved city. Fire came down out of heaven from God and devoured them.",
+        "after": "20:11 I saw a great white throne and him who sat on it, from whose face the earth and the sky fled away. There was found no place for them.\n20:12 I saw the dead, the great and the small, standing before the throne, and they opened books. Another book was opened, which is the book of life. The dead were judged out of the things which were written in the books, according to their works."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit le diable, la bête et le faux prophète tourmentés éternellement.",
+      "passages": [
+        {
+          "reference": "Apocalypse 20:10",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Et le diable, qui les séduisait, fut jeté dans l’étang de feu et de soufre, où sont la bête et le faux prophète. Et ils seront tourmentés jour et nuit, aux siècles des siècles.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/REV20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 20:10",
+          "context": {
+            "before": "20:8 Et il sortira pour séduire les nations qui sont aux quatre coins de la terre, Gog et Magog, afin de les rassembler pour la guerre; leur nombre est comme le sable de la mer.\n20:9 Et ils montèrent sur la surface de la terre, et ils investirent le camp des saints et la ville bien-aimée. Mais un feu descendit du ciel, et les dévora.",
+            "after": "20:11 Puis je vis un grand trône blanc, et celui qui était assis dessus. La terre et le ciel s’enfuirent devant sa face, et il ne fut plus trouvé de place pour eux.\n20:12 Et je vis les morts, les grands et les petits, qui se tenaient devant le trône. Des livres furent ouverts. Et un autre livre fut ouvert, celui qui est le livre de vie. Et les morts furent jugés selon leurs œuvres, d’après ce qui était écrit dans ces livres."
+          }
+        }
+      ]
+    }
+  }
+}

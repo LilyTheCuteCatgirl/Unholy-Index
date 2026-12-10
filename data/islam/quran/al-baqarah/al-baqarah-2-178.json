@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-178-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["slavery"],
+  "description": "The verse prescribes retaliation for murder and distinguishes free people, enslaved people and women. It also provides for payment when the victim’s family grants forgiveness.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:178)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Retaliation is prescribed for you in the matter of the murdered; the freeman for the freeman, and the slave for the slave, and the female for the female. And for him who is forgiven somewhat by his (injured) brother, prosecution according to usage and payment unto him in kindness. This is an alleviation and a mercy from your Lord. He who transgresseth after this will have a painful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "176 That is because Allah hath revealed the Scripture with the truth. Lo! those who find (a cause of) disagreement in the Scripture are in open schism\n177 It is not righteousness that ye turn your faces to the East and the West; but righteous is he who believeth in Allah and the Last Day and the angels and the Scripture and the prophets; and giveth wealth, for love of Him, to kinsfolk and to orphans and the needy and the wayfarer and to those who ask, and to set slaves free; and observeth proper worship and payeth the poor-due. And those who keep their treaty when they make one, and the patient in tribulation and adversity and time of stress. Such are they who are sincere. Such are the Allah-fearing",
+        "after": "179 And there is life for you in retaliation, O men of understanding, that ye may ward off (evil)\n180 It is prescribed for you, when death approacheth one of you, if he leave wealth, that he bequeath unto parents and near relatives in kindness. (This is) a duty for all those who ward off (evil)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le verset prescrit le talion en cas de meurtre et distingue les personnes libres, les esclaves et les femmes. Il prévoit aussi un paiement lorsque la famille de la victime accorde son pardon.",
+      "passages": [
+        {
+          "reference": "La vache (2:178)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:173-174",
+          "text": "173 Ô croyants ! la peine du talion vous est prescrite pour le meurtre. Un homme libre pour un homme libre, un esclave pour un esclave, et une femme pour une femme. Celui auquel une remise de cette peine (du talion) sera faite par son frère doit être traité avec humanité, et il doit à son tour s’acquitter généreusement envers celui qui lui fait une remise.\n174 C’est un adoucissement de la part de votre Seigneur et une faveur de sa miséricorde ; mais quiconque se rendra coupable encore une fois d’un crime pareil sera livré à un châtiment douloureux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/178?translations=31",
+              "label": "Muhammad Hamidullah · 2:178"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:178)",
+          "context": {
+            "before": "171 Ils y seront condamnés, parce que Dieu a envoyé un livre vrai, et que ceux qui disputent à son sujet forment une scission qui les met bien loin de la vérité.\n172 La piété ne consiste point à tourner vos visages du côté du levant ou du couchant. Pieux est celui qui croit en Dieu et au jour dernier, aux anges et au Livre, aux prophètes, qui, pour l’amour de Dieu donne de son avoir à ses proches, aux orphelins, aux pauvres, aux voyageurs et à ceux qui demandent ; qui rachète les captifs, qui observe la prière, qui fait l’aumône, remplit les engagements qu’il contracte, qui est patient dans l’adversité, dans les temps durs et dans les temps de violences. Ceux-là sont justes et craignent le Seigneur.",
+            "after": "175 Dans la loi du talion est votre vie, Ô hommes doués d’intelligence ! Peut-être finirez-vous par craindre Dieu.\n176 Il vous est prescrit que lorsqu’un d’entre vous est près de mourir, il doit laisser par testament quelque bien à ses père et mère et à ses proches d’une manière généreuse. C’est un devoir pour ceux qui craignent Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

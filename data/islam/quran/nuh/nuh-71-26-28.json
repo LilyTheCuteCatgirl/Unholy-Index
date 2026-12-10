@@ -1,0 +1,55 @@
+{
+  "id": "islam-quran-nuh-71-26-28-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Noah prays that no disbeliever be left on earth, arguing that they will produce wicked disbelieving offspring.",
+  "passages": [
+    {
+      "reference": "Nuh (71:26-28)",
+      "book": "Nuh",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "26 And Noah said: My Lord! Leave not one of the disbelievers in the land\n27 If Thou shouldst leave them, they will mislead Thy slaves and will beget none save lewd ingrates\n28 My Lord! Forgive me and my parents and him who entereth my house believing, and believing men and believing women, and increase not the wrong-doers in aught save ruin",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24 And they have led many astray, and Thou increasest the wrong-doers in naught save error\n25 Because of their sins they were drowned, then made to enter a Fire. And they found they had no helpers in place of Allah"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Noé prie qu'aucun incroyant ne reste sur terre, affirmant qu'ils engendreraient des descendants pervers et incroyants.",
+      "passages": [
+        {
+          "reference": "Noé (71:26-28)",
+          "book": "Noé",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 71:27-29",
+          "text": "27 Noé cria vers Dieu, et dit : Seigneur, ne laisse pas subsister un seul d’entre les infidèles ;\n28 Car, si tu en laissais, ils séduiraient les serviteurs, et n’enfanteraient que des impies et des incrédules.\n29 Seigneur, pardonne-moi, ainsi qu’a mes enfants, aux fidèles qui entreront dans ma maison, aux hommes, aux femmes qui croient, et extermine les méchants.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/71",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/71/26-28?translations=31",
+              "label": "Muhammad Hamidullah · 71:26–28"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Nuh (71:26-28)",
+          "context": {
+            "before": "25 En punition de leurs péchés, ils ont été noyés et puis précipités dans le feu.\n26 Ils ne purent trouver de protecteurs contre Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

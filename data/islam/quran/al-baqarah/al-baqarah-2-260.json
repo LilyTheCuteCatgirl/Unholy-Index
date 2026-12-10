@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-baqarah-2-260-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Abraham receiving a demonstration of resurrection involving four birds.",
+  "explanation": "Abraham is instructed to take four birds, place portions on hills and call them; the text says they will come to him swiftly.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:260)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when Abraham said (unto his Lord): My Lord! Show me how Thou givest life to the dead, He said: Dost thou not believe? Abraham said: Yea, but (I ask) in order that my heart may be at ease. (His Lord) said: Take four of the birds and cause them to incline unto thee, then place a part of them on each hill, then call them, they will come to thee in haste, and know that Allah is Mighty, Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "258 Bethink thee of him who had an argument with Abraham about his Lord, because Allah had given him the kingdom; how, when Abraham said: My Lord is He Who giveth life and causeth death, he answered: I give life and cause death. Abraham said: Lo! Allah causeth the sun to rise in the East, so do thou cause it to come up from the West. Thus was the disbeliever abashed. And Allah guideth not wrongdoing folk\n259 Or (bethink thee of) the like of him who, passing by a township which had fallen into utter ruin, exclaimed: How shall Allah give this township life after its death? And Allah made him die a hundred years, then brought him back to life. He said: How long hast thou tarried? (The man) said: I have tarried a day or part of a day. (He) said: Nay, but thou hast tarried for a hundred years. Just look at thy food and drink which have not rotted! Look at thine ass! And, that We may make thee a token unto mankind, look at the bones, how We adjust them and then cover them with flesh! And when (the matter) became clear unto him, he said: I know now that Allah is Able to do all things",
+        "after": "261 The likeness of those who spend their wealth in Allah's way is as the likeness of a grain which groweth seven ears, in every ear a hundred grains. Allah giveth increase manifold to whom He will. Allah is All-Embracing, All-Knowing\n262 Those who spend their wealth for the cause of Allah and afterward make not reproach and injury to follow that which they have spent; their reward is with their Lord, and there shall no fear come upon them, neither shall they grieve"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'Abraham reçoit une démonstration de résurrection impliquant quatre oiseaux.",
+      "explanation": "Abraham reçoit l'instruction de prendre quatre oiseaux, d'en placer des portions sur des collines et de les appeler ; le texte affirme qu'ils viendront rapidement à lui.",
+      "passages": [
+        {
+          "reference": "La vache (2:260)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:262",
+          "text": "Lorsque Abraham dit à Dieu : Seigneur, fais-moi voir comment tu ressuscites les morts, Dieu lui dit : Ne croîs-tu point encore ? — Je crois, reprit Abraham ; mais je voudrais que non cœur fut parfaitement rassuré. Dieu lut dit alors : Prends quatre oiseaux et coupe-les en morceaux ; disperse leurs membres sur la cime des montagnes, appelle-les ensuite : ils viendront à toi ; et sache que Dieu est puissant et sage ;",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/260?translations=31",
+              "label": "Muhammad Hamidullah · 2:260"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:260)",
+          "context": {
+            "before": "260 N’as tu rien entendu dire de celui qui disputa avec Abraham au sujet du Pieu qui lui donna la royauté ? Abraham avait dit : Mon Seigneur est celui qui donne la vie et la mort. — C’est moi, répondit l’autre, qui donne la vie et la mort. — Puisque Dieu, reprit Abraham, amène le soleil de l’orient ; fais-le venir de l’occident. L’infidèle resta confondu. Dieu ne dirige point les pervers.\n261 Ou bien n’as-tu pas entendu parler de celui qui, passant un jour près d’une ville ruinée et affaissée, s’écria : Comment Dieu fera-t-il revivre cette ville morte ? Dieu fit mourir cet homme, et il resta ainsi pendant cent ans ; puis il le ressuscita, et lui demanda, : Combien de temps as-tu demeuré ici ? — Un jour ou quelques heures seulement, répondit le voyageur. — Non, reprit Dieu, tu es resté ici durant cent ans. Regarde ta nourriture et ta boisson, elles ne sont pas encore gâtées ; et puis regarde ton âne, il n’en reste que les os. Nous avons voulu faire de lui un signe pour les hommes. Vois comment nous redressons les ossements et les couvrons ensuite de chair. À la vue de ce prodige, cet homme s’écria : Je reconnais que Dieu est tout-puissant.",
+            "after": "263 Ceux qui dépensent leurs richesses dans le sentier de Dieu ressemblent à un grain qui produit sept épis et dont chacun donne cent grains. Dieu donnera le double à celui qu’il veut, il est immense et savant.\n264 Ceux qui dépensent leurs richesses dans le sentier de Dieu, et qui ne font point suivre leurs largesses de reproches ni de mauvais procédés, auront une récompense auprès de leur Seigneur ; la crainte ne descendra point sur eux, et ils ne seront point affligés."
+          }
+        }
+      ]
+    }
+  }
+}

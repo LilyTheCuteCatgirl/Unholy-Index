@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-jeremiah-50-21-27-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "A prophecy calls for destruction of Babylon and its inhabitants.",
+  "passages": [
+    {
+      "reference": "Jeremiah 50:21-27",
+      "book": "Jeremiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "50:21 “Go up against the land of Merathaim, even against it, and against the inhabitants of Pekod. Kill and utterly destroy after them,” says the LORD, “and do according to all that I have commanded you.\n50:22 A sound of battle is in the land, and of great destruction.\n50:23 How the hammer of the whole earth is cut apart and broken! How Babylon has become a desolation among the nations!\n50:24 I have laid a snare for you, and you are also taken, Babylon, and you weren’t aware. You are found, and also caught, because you have fought against the LORD.\n50:25 The LORD has opened his armory, and has brought out the weapons of his indignation; for the Lord, GOD of Armies, has a work to do in the land of the Chaldeans.\n50:26 Come against her from the farthest border. Open her storehouses. Cast her up as heaps. Destroy her utterly. Let nothing of her be left.\n50:27 Kill all her bulls. Let them go down to the slaughter. Woe to them! For their day has come, the time of their visitation.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JER50.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "50:20 In those days, and in that time,” says the LORD, “the iniquity of Israel will be sought for, and there will be none, also the sins of Judah, and they won’t be found; for I will pardon them whom I leave as a remnant.",
+        "after": "50:28 Listen to those who flee and escape out of the land of Babylon, to declare in Zion the vengeance of the LORD our God, the vengeance of his temple."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une prophétie appelle à détruire Babylone et ses habitants.",
+      "passages": [
+        {
+          "reference": "Jérémie 50:21-27",
+          "book": "Jérémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "50:21 Monte contre le pays doublement rebelle, Contre ses habitants, et châtie-les! Poursuis, massacre, extermine-les! Dit l’Éternel, Exécute entièrement mes ordres!\n50:22 Des cris de guerre retentissent dans le pays, Et le désastre est grand.\n50:23 Eh quoi! Il est rompu, brisé, le marteau de toute la terre! Babylone est détruite au milieu des nations!\n50:24 Je t’ai tendu un piège, et tu as été prise, Babylone, A l’improviste; Tu as été atteinte, saisie, Parce que tu as lutté contre l’Éternel.\n50:25 L’Éternel a ouvert son arsenal, Et il en a tiré les armes de sa colère; Car c’est là une œuvre du Seigneur, de l’Éternel des armées, Dans le pays des Chaldéens.\n50:26 Pénétrez de toutes parts dans Babylone, ouvrez ses greniers, Faites-y des monceaux comme des tas de gerbes, Et détruisez-la! Qu’il ne reste plus rien d’elle!\n50:27 Tuez tous ses taureaux, qu’on les égorge! Malheur à eux! Car leur jour est arrivé, Le temps de leur châtiment.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JER50.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Jeremiah 50:21-27",
+          "context": {
+            "before": "50:20 En ces jours, en ce temps-là, dit l’Éternel, On cherchera l’iniquité d’Israël, et elle n’existera plus, Le péché de Juda, et il ne se trouvera plus; Car je pardonnerai au reste que j’aurai laissé.",
+            "after": "50:28 Écoutez les cris des fuyards, de ceux qui se sauvent du pays de Babylone Pour annoncer dans Sion la vengeance de l’Éternel, notre Dieu, La vengeance de son temple!"
+          }
+        }
+      ]
+    }
+  }
+}

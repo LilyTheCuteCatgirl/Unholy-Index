@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nur-24-6-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Allows husbands to accuse wives of adultery through oaths; wives can avert punishment with counter-oaths.",
+  "passages": [
+    {
+      "reference": "An-Nur (24:6-9)",
+      "book": "An-Nur",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "6 As for those who accuse their wives but have no witnesses except themselves; let the testimony of one of them be four testimonies, (swearing) by Allah that he is of those who speak the truth\n7 And yet a fifth, invoking the curse of Allah on him if he is of those who lie\n8 And it shall avert the punishment from her if she bear witness before Allah four times that the thing he saith is indeed false\n9 And a fifth (time) that the wrath of Allah be upon her if he speaketh truth",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5 Save those who afterward repent and make amends. (For such) lo! Allah is Forgiving, Merciful",
+        "after": "10 And had it not been for the grace of Allah and His mercy unto you, and that Allah is Clement, Wise, (ye had been undone)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Autorise les maris à accuser leurs épouses d'adultère par serment ; elles peuvent éviter la peine par des contre-serments.",
+      "passages": [
+        {
+          "reference": "La lumière (24:6-9)",
+          "book": "La lumière",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 24:6-9",
+          "text": "6 Ceux qui accuseront leurs femmes et qui n’auront d’autres témoins à produire qu’eux-mêmes, jureront quatre fois devant Dieu qu’ils disent la vérité,\n7 Et la cinquième fois pour invoquer la malédiction de Dieu sur eux, s’ils ont menti.\n8 On n’infligera aucune peine à la femme, si elle jure quatre fois devant Dieu que son mari a menti,\n9 Et la cinquième fois, en invoquant la colère de Dieu sur elle si ce que le mari a avancé est vrai.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/24",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/24/6-9?translations=31",
+              "label": "Muhammad Hamidullah · 24:6–9"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nur (24:6-9)",
+          "context": {
+            "before": "5 A moins qu’ils ne se repentent de leur méfait et ne se conduisent exemplairement ; car Dieu est indulgent et miséricordieux.",
+            "after": "10 N’était la grâce inépuisable de Dieu et sa miséricorde, il vous punirait à l’instant ; mais il aime à pardonner, et il est miséricordieux."
+          }
+        }
+      ]
+    }
+  }
+}

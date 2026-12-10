@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-as-sajdah-32-13-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "God could guide every soul but decrees filling hell with humans and jinn.",
+  "passages": [
+    {
+      "reference": "As-Sajdah (32:13-14)",
+      "book": "As-Sajdah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "13 And if We had so willed, We could have given every soul its guidance, but the word from Me concerning evildoers took effect: that I will fill hell with the jinn and mankind together\n14 So taste (the evil of your deeds). Forasmuch as ye forgot the meeting of this your day, lo! We forget you. Taste the doom of immortality because of what ye used to do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11 Say: The angel of death, who hath charge concerning you, will gather you, and afterward unto your Lord ye will be returned\n12 Couldst thou but see when the guilty hang their heads before their Lord, (and say): Our Lord! We have now seen and heard, so send us back; we will do right, now we are sure",
+        "after": "15 Only those believe in Our revelations who, when they are reminded of them, fall down prostrate and hymn the praise of their Lord, and they are not scornful\n16 Who forsake their beds to cry unto their Lord in fear and hope, and spend of that We have bestowed on them"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu pourrait guider chaque âme mais décrète de remplir l'enfer d'humains et de djinns.",
+      "passages": [
+        {
+          "reference": "L’adoration (32:13-14)",
+          "book": "L’adoration",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 32:13-14",
+          "text": "13 Si nous avions voulu, nous aurions donné à toute âme la direction de son chemin ; mais ma parole immuable a été celle-ci : Je remplirai la géhenne d’hommes et de génies ensemble.\n14 Goûtez la récompense de votre oubli de la comparution de ce jour. Nous aussi nous vous avons oubliés. Goûtez le supplice éternel pour prix de vos actions.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/32",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/32/13-14?translations=31",
+              "label": "Muhammad Hamidullah · 32:13–14"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "As-Sajdah (32:13-14)",
+          "context": {
+            "before": "11 Dis-leur : L’ange de la mort, qui est chargé de vous, vous recueillera, puis vous retournerez à Dieu..\n12 Si tu pouvais voir comme les coupables baisseront leurs têtes devant leur Seigneur 1 Ils s’écrieront : Seigneur, nous avons vu et nous avons entendu. Laisse-nous retourner sur la terre, nous ferons le bien ; maintenant nous croyons fermement.",
+            "after": "15 Ceux-là croient à nos miracles qui, lorsqu’on en fait mention, se prosternent en signe d’ADORATION et chantent les louanges de leur Seigneur, exempts de tout orgueil ;\n16 Dont les flancs se dressent de leurs couches pour invoquer leur Seigneur, par crainte et par désir ; qui distribuent en aumônes les dons que nous leur avons accordés."
+          }
+        }
+      ]
+    }
+  }
+}

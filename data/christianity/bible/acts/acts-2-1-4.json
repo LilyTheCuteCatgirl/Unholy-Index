@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-2-1-4-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports tongues like fire and sudden speech in other languages.",
+  "explanation": "The disciples see tongues resembling fire resting on them and begin speaking in other languages as the Spirit enables them.",
+  "passages": [
+    {
+      "reference": "Acts 2:1-4",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:1 Now when the day of Pentecost had come, they were all with one accord in one place.\n2:2 Suddenly there came from the sky a sound like the rushing of a mighty wind, and it filled all the house where they were sitting.\n2:3 Tongues like fire appeared and were distributed to them, and one sat on each of them.\n2:4 They were all filled with the Holy Spirit and began to speak with other languages, as the Spirit gave them the ability to speak.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ACT02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "2:5 Now there were dwelling in Jerusalem Jews, devout men, from every nation under the sky."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte des langues semblables à du feu et la capacité soudaine de parler d'autres langues.",
+      "explanation": "Les disciples voient des langues semblables à du feu se poser sur eux et commencent à parler d'autres langues grâce à l'Esprit.",
+      "passages": [
+        {
+          "reference": "Actes 2:1-4",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:1 Le jour de la Pentecôte, ils étaient tous ensemble dans le même lieu.\n2:2 Tout à coup il vint du ciel un bruit comme celui d’un vent impétueux, et il remplit toute la maison où ils étaient assis.\n2:3 Des langues, semblables à des langues de feu, leur apparurent, séparées les unes des autres, et se posèrent sur chacun d’eux.\n2:4 Et ils furent tous remplis du Saint-Esprit, et se mirent à parler en d’autres langues, selon que l’Esprit leur donnait de s’exprimer.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ACT02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 2:1-4",
+          "context": {
+            "after": "2:5 Or, il y avait en séjour à Jérusalem des Juifs, hommes pieux, de toutes les nations qui sont sous le ciel."
+          }
+        }
+      ]
+    }
+  }
+}

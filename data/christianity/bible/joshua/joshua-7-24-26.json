@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-joshua-7-24-26-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "Joshua brings Achan, his sons and daughters, his animals and his possessions to the valley of Achor. The account first says Israel stoned Achan, then uses the plural when it describes the burning and stoning.",
+  "passages": [
+    {
+      "reference": "Joshua 7:24-26",
+      "book": "Joshua",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:24 Joshua, and all Israel with him, took Achan the son of Zerah, the silver, the robe, the wedge of gold, his sons, his daughters, his cattle, his donkeys, his sheep, his tent, and all that he had; and they brought them up to the valley of Achor.\n7:25 Joshua said, “Why have you troubled us? The LORD will trouble you today.” All Israel stoned him with stones, and they burned them with fire and stoned them with stones.\n7:26 They raised over him a great heap of stones that remains to this day. The LORD turned from the fierceness of his anger. Therefore the name of that place was called “The valley of Achor” to this day.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JOS07.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:22 So Joshua sent messengers, and they ran to the tent. Behold, it was hidden in his tent, with the silver under it.\n7:23 They took them from the middle of the tent, and brought them to Joshua and to all the children of Israel. They laid them down before the LORD."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Josué emmène Acan, ses fils et ses filles, ses animaux et ses biens dans la vallée d’Acor. Le récit décrit d’abord la lapidation d’Acan, puis emploie le pluriel pour parler de ceux qui sont brûlés et lapidés.",
+      "passages": [
+        {
+          "reference": "Josué 7:24-26",
+          "book": "Josué",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:24 Josué et tout Israël avec lui prirent Acan, fils de Zérach, l’argent, le manteau, le lingot d’or, les fils et les filles d’Acan, ses bœufs, ses ânes, ses brebis, sa tente, et tout ce qui lui appartenait; et ils les firent monter dans la vallée d’Acor.\n7:25 Josué dit: Pourquoi nous as-tu troublés? L’Éternel te troublera aujourd’hui. Et tout Israël le lapida. On les brûla au feu, on les lapida,\n7:26 et l’on éleva sur Acan un grand monceau de pierres, qui subsiste encore aujourd’hui. Et l’Éternel revint de l’ardeur de sa colère. C’est à cause de cet événement qu’on a donné jusqu’à ce jour à ce lieu le nom de vallée d’Acor.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JOS07.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Joshua 7:24-26",
+          "context": {
+            "before": "7:22 Josué envoya des gens, qui coururent à la tente; et voici, les objets étaient cachés dans la tente d’Acan, et l’argent était dessous.\n7:23 Ils les prirent du milieu de la tente, les apportèrent à Josué et à tous les enfants d’Israël, et les déposèrent devant l’Éternel."
+          }
+        }
+      ]
+    }
+  }
+}

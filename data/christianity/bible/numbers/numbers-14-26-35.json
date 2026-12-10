@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-numbers-14-26-35-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God condemns a generation to die in the wilderness and their children to wander for forty years.",
+  "passages": [
+    {
+      "reference": "Numbers 14:26-35",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14:26 The LORD spoke to Moses and to Aaron, saying,\n14:27 “How long shall I bear with this evil congregation that complain against me? I have heard the complaints of the children of Israel, which they complain against me.\n14:28 Tell them, ‘As I live, says the LORD, surely as you have spoken in my ears, so I will do to you.\n14:29 Your dead bodies shall fall in this wilderness; and all who were counted of you, according to your whole number, from twenty years old and upward, who have complained against me,\n14:30 surely you shall not come into the land concerning which I swore that I would make you dwell therein, except Caleb the son of Jephunneh, and Joshua the son of Nun.\n14:31 But I will bring in your little ones that you said should be captured or killed, and they shall know the land which you have rejected.\n14:32 But as for you, your dead bodies shall fall in this wilderness.\n14:33 Your children shall be wanderers in the wilderness forty years, and shall bear your prostitution, until your dead bodies are consumed in the wilderness.\n14:34 After the number of the days in which you spied out the land, even forty days, for every day a year, you will bear your iniquities, even forty years, and you will know my alienation.’\n14:35 I, the LORD, have spoken. I will surely do this to all this evil congregation who are gathered together against me. In this wilderness they shall be consumed, and there they shall die.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM14.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:25 Since the Amalekite and the Canaanite dwell in the valley, tomorrow turn and go into the wilderness by the way to the Red Sea.”",
+        "after": "14:36 The men whom Moses sent to spy out the land, who returned and made all the congregation to murmur against him by bringing up an evil report against the land,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu condamne une génération à mourir au désert et ses enfants à y errer quarante ans.",
+      "passages": [
+        {
+          "reference": "Nombres 14:26-35",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14:26 L’Éternel parla à Moïse et à Aaron, et dit:\n14:27 Jusqu’à quand laisserai-je cette méchante assemblée murmurer contre moi? J’ai entendu les murmures des enfants d’Israël qui murmuraient contre moi.\n14:28 Dis-leur: Je suis vivant! Dit l’Éternel, je vous ferai ainsi que vous avez parlé à mes oreilles.\n14:29 Vos cadavres tomberont dans ce désert. Vous tous, dont on a fait le dénombrement, en vous comptant depuis l’âge de vingt ans et au-dessus, et qui avez murmuré contre moi,\n14:30 vous n’entrerez point dans le pays que j’avais juré de vous faire habiter, excepté Caleb, fils de Jephunné, et Josué, fils de Nun.\n14:31 Et vos petits enfants, dont vous avez dit: Ils deviendront une proie! Je les y ferai entrer, et ils connaîtront le pays que vous avez dédaigné.\n14:32 Vos cadavres, à vous, tomberont dans le désert;\n14:33 et vos enfants paîtront quarante années dans le désert, et porteront la peine de vos infidélités, jusqu’à ce que vos cadavres soient tous tombés dans le désert.\n14:34 De même que vous avez mis quarante jours à explorer le pays, vous porterez la peine de vos iniquités quarante années, une année pour chaque jour; et vous saurez ce que c’est que d’être privé de ma présence.\n14:35 Moi, l’Éternel, j’ai parlé! Et c’est ainsi que je traiterai cette méchante assemblée qui s’est réunie contre moi; ils seront consumés dans ce désert, ils y mourront.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM14.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 14:26-35",
+          "context": {
+            "before": "14:25 Les Amalécites et les Cananéens habitent la vallée: demain, tournez-vous, et partez pour le désert, dans la direction de la mer Rouge.",
+            "after": "14:36 Les hommes que Moïse avait envoyés pour explorer le pays, et qui, à leur retour, avaient fait murmurer contre lui toute l’assemblée, en décriant le pays;"
+          }
+        }
+      ]
+    }
+  }
+}

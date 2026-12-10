@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-yunus-10-88-89-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "God answers Moses' prayer to destroy Pharaoh's people's wealth and harden their hearts until punishment.",
+  "passages": [
+    {
+      "reference": "Yunus (10:88-89)",
+      "book": "Yunus",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "88 And Moses said: Our Lord! Lo! Thou hast given Pharaoh and his chiefs splendour and riches in the life of the world, Our Lord! that they may lead men astray from Thy way. Our Lord! Destroy their riches and harden their hearts so that they believe not till they see the painful doom\n89 He said: Your prayer is heard. Do ye twain keep to the straight path, and follow not the road of those who have no knowledge",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "86 And, of Thy mercy, save us from the folk that disbelieve\n87 And We inspired Moses and his brother, (saying): Appoint houses for your people in Egypt and make your houses oratories, and establish worship. And give good news to the believers",
+        "after": "90 And We brought the Children of Israel across the sea, and Pharaoh with his hosts pursued them in rebellion and transgression, till, when the (fate of) drowning overtook him, he exclaimed: I believe that there is no Allah save Him in Whom the Children of Israel believe, and I am of those who surrender (unto Him)\n91 What! Now! When hitherto thou hast rebelled and been of the wrong-doers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu exauce la prière de Moïse de détruire les richesses du peuple de Pharaon et d'endurcir ses cœurs jusqu'au châtiment.",
+      "passages": [
+        {
+          "reference": "Jonas (10:88-89)",
+          "book": "Jonas",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 10:88-89",
+          "text": "88 Seigneur ! S’écria Moïse, tu as donné à Pharaon et à ses grands les richesses et la splendeur dans ce monde, afin qu’ils s’éloignent de ton chemin ; ô Seigneur ! Détruis leurs richesses et endurcis leurs cœurs ; qu’ils ne croient point jusqu’à ce qu’ils éprouvent le châtiment terrible.\n89 Votre prière est exaucée, répondit Dieu ; marchez dans le sentier droit, et ne suivez point ceux qui ne savent rien.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/10",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/10/88-89?translations=31",
+              "label": "Muhammad Hamidullah · 10:88–89"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Yunus (10:88-89)",
+          "context": {
+            "before": "86 Par ta miséricorde délivre-nous du peuple des infidèles.\n87 Nous fîmes entendre alors a Moïse et a son frère cette révélation : Disposez pour votre peuple des maisons en Égypte, et faites-en des maisons d’adoration. Observez exactement la prière, et faites entendre de joyeuses nouvelles aux croyants.",
+            "after": "90 Nous franchîmes la mer avec les enfants d’Israël. Pharaon et ses armées les poursuivirent avec ardeur et en ennemis, jusqu’au moment où, débordé par les flots, il s’écria : Je crois qu’il n’y a point d’autre dieu que celui en qui croient les enfants d’Israël. Je suis de ceux qui s’abandonnent à lui.\n91 Oui, à l’heure qu’il est ; mais naguère tu t’es montré rebelle, et tu étais du nombre des méchants."
+          }
+        }
+      ]
+    }
+  }
+}

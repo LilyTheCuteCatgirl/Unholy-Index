@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-20-10-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Commands killing the males of resisting distant cities and taking women and children as plunder.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 20:10-15",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:10 When you draw near to a city to fight against it, then proclaim peace to it.\n20:11 It shall be, if it gives you answer of peace and opens to you, then it shall be that all the people who are found therein shall become forced laborers to you, and shall serve you.\n20:12 If it will make no peace with you, but will make war against you, then you shall besiege it.\n20:13 When the LORD your God delivers it into your hand, you shall strike every male of it with the edge of the sword;\n20:14 but the women, the little ones, the livestock, and all that is in the city, even all its plunder, you shall take for plunder for yourself. You may use the plunder of your enemies, which the LORD your God has given you.\n20:15 Thus you shall do to all the cities which are very far off from you, which are not of the cities of these nations.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:9 It shall be, when the officers have finished speaking to the people, that they shall appoint captains of armies at the head of the people.",
+        "after": "20:16 But of the cities of these peoples that the LORD your God gives you for an inheritance, you shall save alive nothing that breathes;"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de tuer les hommes des villes lointaines résistantes et de prendre femmes et enfants comme butin.",
+      "passages": [
+        {
+          "reference": "Deutéronome 20:10-15",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:10 Quand tu t’approcheras d’une ville pour l’attaquer, tu lui offriras la paix.\n20:11 Si elle accepte la paix et t’ouvre ses portes, tout le peuple qui s’y trouvera te sera tributaire et asservi.\n20:12 Si elle n’accepte pas la paix avec toi et qu’elle veuille te faire la guerre, alors tu l’assiégeras.\n20:13 Et après que l’Éternel, ton Dieu, l’aura livrée entre tes mains, tu en feras passer tous les mâles au fil de l’épée.\n20:14 Mais tu prendras pour toi les femmes, les enfants, le bétail, tout ce qui sera dans la ville, tout son butin, et tu mangeras les dépouilles de tes ennemis que l’Éternel, ton Dieu, t’aura livrés.\n20:15 C’est ainsi que tu agiras à l’égard de toutes les villes qui sont très éloignées de toi, et qui ne font point partie des villes de ces nations-ci.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 20:10-15",
+          "context": {
+            "before": "20:9 Quand les officiers auront achevé de parler au peuple, ils placeront les chefs des troupes à la tête du peuple.",
+            "after": "20:16 Mais dans les villes de ces peuples dont l’Éternel, ton Dieu, te donne le pays pour héritage, tu ne laisseras la vie à rien de ce qui respire."
+          }
+        }
+      ]
+    }
+  }
+}

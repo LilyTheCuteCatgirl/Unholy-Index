@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-a-raf-7-91-93-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes an earthquake destroying the people who rejected Shuayb.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:91-93)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "91 So the earthquake seized them and morning found them prostrate in their dwelling-place\n92 Those who denied Shu'eyb became as though they had not dwelt there. Those who denied Shu'eyb, they were the losers\n93 So he turned from them and said: O my people! I delivered my Lord's messages unto you and gave you good advice; then how can I sorrow for a people that rejected (truth)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "89 We should have invented a lie against Allah if we returned to your religion after Allah hath rescued us from it. It is not for us to return to it unless Allah our Lord should (so) will. Our Lord comprehendeth all things in knowledge. In Allah do we put our trust. Our Lord! Decide with truth between us and our folk, for Thou art the best of those who make decision\n90 But the chieftains of his people, who were disbelieving, said: If ye follow Shu'eyb, then truly ye shall be the losers",
+        "after": "94 And We sent no prophet unto any township but We did afflict its folk with tribulation and adversity that haply they might grow humble\n95 Then changed We the evil plight for good till they grew affluent and said: Tribulation and distress did touch our fathers. Then We seized them unawares, when they perceived not"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit un tremblement de terre détruisant le peuple ayant rejeté Chouayb.",
+      "passages": [
+        {
+          "reference": "El-araf (7:91-93)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 7:89-91",
+          "text": "89 Une commotion violente de la terre les surprit, et le lendemain on les trouva gisants, morts et la face contre terre dans leurs demeures.\n90 Ceux qui traitèrent Choaïb d’imposteur disparurent, comme s’ils n’avaient jamais habité ces pays-là ; ceux qui traitèrent Choaïb d’imposteur sont perdus.\n91 Choaïb s’éloigna en disant : O mon peuple ! Je vous prêchais les commandements de Dieu, et je vous donnais des conseils salutaires. Mais pourquoi m’affligerais-je du sort des infidèles ?",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/7/91-93?translations=31",
+              "label": "Muhammad Hamidullah · 7:91–93"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-A'raf (7:91-93)",
+          "context": {
+            "before": "87 Nous serions coupables d’avoir inventé des mensonges au sujet de Dieu, si nous revenions à votre religion après que Dieu nous en a délivrés une fois. Comment pourrions-nous revenir à elle autrement que par la volonté de Dieu, qui embrasse tout dans sa science ? Nous avons mis notre confiance en Dieu. Seigneur, décides entre nous, car tu es le plus habile parmi ceux qui décident.\n88 Les chefs d’entre ceux qui n’ont point cru dirent au peuple : Si vous suivez Choaïb, vous périrez.",
+            "after": "92 Nous n’avons jamais envoyé d’apôtres vers une ville sans frapper ses habitants d’adversité et de calamités, afin qu’ils s’humiliassent.\n93 Ensuite nous changeâmes le mal en bien (les malheurs en prospérité) en sorte qu’effaçant tout dans leur mémoire, ils se mirent à dire : Le bonheur et le malheur arrivaient aussi à nos pères. Puis soudain nous les saisîmes de châtiments au moment où ils n’y songeaient pas."
+          }
+        }
+      ]
+    }
+  }
+}

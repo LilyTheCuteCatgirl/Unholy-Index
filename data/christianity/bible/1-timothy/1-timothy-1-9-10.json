@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-timothy-1-9-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["lgbt-discrimination"],
+  "description": "The letter lists people for whom it says the law is made. At one point in the list the WEB reads “homosexuals,” while Segond uses the less specific word “infâmes.”",
+  "passages": [
+    {
+      "reference": "1 Timothy 1:9-10",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:9 as knowing this, that law is not made for a righteous person, but for the lawless and insubordinate, for the ungodly and sinners, for the unholy and profane, for murderers of fathers and murderers of mothers, for manslayers,\n1:10 for the sexually immoral, for homosexuals, for slave-traders, for liars, for perjurers, and for any other thing contrary to the sound doctrine,",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1TI01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:7 desiring to be teachers of the law, though they understand neither what they say nor about what they strongly affirm.\n1:8 But we know that the law is good if a person uses it lawfully,",
+        "after": "1:11 according to the Good News of the glory of the blessed God, which was committed to my trust.\n1:12 I thank him who enabled me, Christ Jesus our Lord, because he counted me faithful, appointing me to service,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La lettre énumère les personnes pour lesquelles la loi est faite. À un endroit de la liste, la WEB emploie le mot anglais « homosexuals », là où Segond écrit « les infâmes », un terme moins précis.",
+      "passages": [
+        {
+          "reference": "1 Timothée 1:9-10",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:9 sachant bien que la loi n’est pas faite pour le juste, mais pour les méchants et les rebelles, les impies et les pécheurs, les irréligieux et les profanes, les parricides, les meurtriers,\n1:10 les impudiques, les infâmes, les voleurs d’hommes, les menteurs, les parjures, et tout ce qui est contraire à la saine doctrine,",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1TI01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Timothy 1:9-10",
+          "context": {
+            "before": "1:7 ils veulent être docteurs de la loi, et ils ne comprennent ni ce qu’ils disent, ni ce qu’ils affirment.\n1:8 Nous n’ignorons pas que la loi est bonne, pourvu qu’on en fasse un usage légitime,",
+            "after": "1:11 conformément à l’Évangile de la gloire du Dieu bienheureux, Évangile qui m’a été confié.\n1:12 Je rends grâces à celui qui m’a fortifié, à Jésus-Christ notre Seigneur, de ce qu’il m’a jugé fidèle,"
+          }
+        }
+      ]
+    }
+  }
+}

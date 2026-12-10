@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-judges-20-48-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Israelites destroy Benjaminite towns, killing people and animals.",
+  "passages": [
+    {
+      "reference": "Judges 20:48",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The men of Israel turned again on the children of Benjamin, and struck them with the edge of the sword—including the entire city, the livestock, and all that they found. Moreover they set all the cities which they found on fire.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JDG20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:46 So that all who fell that day of Benjamin were twenty-five thousand men who drew the sword. All these were men of valor.\n20:47 But six hundred men turned and fled toward the wilderness to the rock of Rimmon, and stayed in the rock of Rimmon four months."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Israélites détruisent les villes benjaminites et tuent humains et animaux.",
+      "passages": [
+        {
+          "reference": "Juges 20:48",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Les hommes d’Israël revinrent vers les fils de Benjamin, et ils les frappèrent du tranchant de l’épée, depuis les hommes des villes jusqu’au bétail, et tout ce que l’on trouva. Ils mirent aussi le feu à toutes les villes qui existaient.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JDG20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 20:48",
+          "context": {
+            "before": "20:46 Le nombre total des Benjamites qui périrent ce jour-là fut de vingt-cinq mille hommes tirant l’épée, tous vaillants.\n20:47 Six cents hommes, qui avaient tourné le dos et qui s’étaient enfuis vers le désert au rocher de Rimmon, demeurèrent là pendant quatre mois."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "islam-quran-maryam-19-2-9-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Zachariah being promised a son despite his old age and his wife's infertility.",
+  "explanation": "Zachariah describes his weakened bones, old age and barren wife. God promises him a son named Yahya and describes the feat as easy.",
+  "passages": [
+    {
+      "reference": "Maryam (19:2-9)",
+      "book": "Maryam",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "2 A mention of the mercy of thy Lord unto His servant Zachariah\n3 When he cried unto his Lord a cry in secret\n4 Saying: My Lord! Lo! the bones of me wax feeble and my head is shining with grey hair, and I have never been unblest in prayer to Thee, my Lord\n5 Lo! I fear my kinsfolk after me, since my wife is barren. Oh, give me from Thy presence a successor\n6 Who shall inherit of me and inherit (also) of the house of Jacob. And make him, my Lord, acceptable (unto Thee)\n7 (It was said unto him): O Zachariah! Lo! We bring thee tidings of a son whose name is John; we have given the same name to none before (him)\n8 He said: My Lord! How can I have a son when my wife is barren and I have reached infirm old age\n9 He said: So (it will be). Thy Lord saith: It is easy for Me, even as I created thee before, when thou wast naught",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1 Kaf. Ha. Ya. A'in. Sad",
+        "after": "10 He said: My Lord! Appoint for me some token. He said: Thy token is that thou, with no bodily defect, shalt not speak unto mankind three nights"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Zacharie reçoit la promesse d'un fils malgré sa vieillesse et la stérilité de sa femme.",
+      "explanation": "Zacharie décrit ses os affaiblis, sa vieillesse et sa femme stérile. Dieu lui promet un fils nommé Yahya et présente cela comme facile.",
+      "passages": [
+        {
+          "reference": "Marie (19:2-9)",
+          "book": "Marie",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 19:1-10 · verset imprimé cité en entier",
+          "text": "1 Kaf. Ha. Ya. Aïn. Sad.. Voici le récit de la miséricorde de ton Seigneur envers son serviteur Zacharie.\n2 Le jour ou il invoqua son Seigneur d’une invocation secrète,\n3 Et dit : Seigneur, mes os affaiblis se dérobent sous moi, et ma tête s’allume de la flamme de la canitie.\n4 Je n’ai jamais été malheureux dans les vœux que je t’ai adressés.\n5 Je crains les miens qui me succéderont. Ma femme est stérile ; donne-moi un héritier qui vienne de toi,\n6 Qui hérite de moi, qui hérite de la famille de Jacob ; Et fais, Ô Seigneur ! qu’il te soit agréable.\n7 - Ô Zacharie ! Nous t’annonçons un fils. Son nom sera Iahia (Jean).\n8 Avant lui, personne n’a porté ce nom.\n9 Zacharie dit : Seigneur ! Comment aurai-je un fils ? Mon épouse est stérile, et moi je suis arrivé a l’âge de décrépitude.\n10 Dieu a dit : Il en sera ainsi. Ton Seigneur a dit : Ceci m’est facile. Je t’ai créé quand tu n’étais rien.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/19",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/19/2-9?translations=31",
+              "label": "Muhammad Hamidullah · 19:2–9"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Maryam (19:2-9)",
+          "context": {
+            "after": "11 Seigneur, donne-moi un signe pour garant de ta promesse. — Ton signe sera celui-ci : Tu ne parleras pas aux hommes pendant trois nuits, quoique bien portant."
+          }
+        }
+      ]
+    }
+  }
+}

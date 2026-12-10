@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-ankabut-29-14-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["scientific-tensions"],
+  "description": "Describes Noah remaining among his people for 950 years before the flood.",
+  "explanation": "The passage assigns Noah a period of one thousand years minus fifty among his people. This duration alone greatly exceeds verified human longevity.",
+  "passages": [
+    {
+      "reference": "Al-Ankabut (29:14)",
+      "book": "Al-Ankabut",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And verily we sent Noah (as Our messenger) unto his folk, and he continued with them for a thousand years save fifty years; and the flood engulfed them, for they were wrong-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12 Those who disbelieve say unto those who believe: Follow our way (of religion) and we verily will bear your sins (for you). They cannot bear aught of their sins. Lo! they verily are liars\n13 But they verily will bear their own loads and other loads beside their own, and they verily will be questioned on the Day of Resurrection concerning that which they invented",
+        "after": "15 And We rescued him and those with him in the ship, and made of it a portent for the peoples\n16 And Abraham! (Remember) when he said unto his folk: Serve Allah, and keep your duty unto Him; that is better for you if ye did but know"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Noé restant parmi son peuple pendant 950 ans avant le déluge.",
+      "explanation": "Le passage attribue à Noé une durée de mille ans moins cinquante parmi son peuple. Cette durée seule dépasse largement la longévité humaine vérifiée.",
+      "passages": [
+        {
+          "reference": "L’araignée (29:14)",
+          "book": "L’araignée",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 29:13",
+          "text": "Nous envoyâmes Noé vers son peuple, il demeura au milieu d’eux mille ans moins cinquante. Le déluge les surprit plongés dans leurs iniquités.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/29",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/29/14?translations=31",
+              "label": "Muhammad Hamidullah · 29:14"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ankabut (29:14)",
+          "context": {
+            "before": "11 Les incrédules disent aux croyants : Suivez notre chemin, et nous porterons vos péchés. Ils ne sauront supporter quoi que ce soit de leurs péchés, mais ils mentent.\n12 Ils porteront leurs propres fardeaux, et d’autres encore que les leurs. Au jour de la résurrection, on leur demandera compte de leurs inventions mensongères.",
+            "after": "14 Nous le sauvâmes et ceux qui étaient avec lui dans le vaisseau ; nous en avons fait un signe pour les hommes.\n15 Nous envoyâmes ensuite Abraham. Il dit à son peuple-Adorez Dieu et craignez-le. Ceci vous sera plus avantageux, si vous avez quelque intelligence."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-leviticus-25-39-46-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Distinguishes temporary Israelite servitude from foreign slaves who may be owned and inherited permanently.",
+  "passages": [
+    {
+      "reference": "Leviticus 25:39-46",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25:39 “‘If your brother has grown poor among you, and sells himself to you, you shall not make him to serve as a slave.\n25:40 As a hired servant, and as a temporary resident, he shall be with you; he shall serve with you until the Year of Jubilee.\n25:41 Then he shall go out from you, he and his children with him, and shall return to his own family, and to the possession of his fathers.\n25:42 For they are my servants, whom I brought out of the land of Egypt. They shall not be sold as slaves.\n25:43 You shall not rule over him with harshness, but shall fear your God.\n25:44 “‘As for your male and your female slaves, whom you may have from the nations that are around you, from them you may buy male and female slaves.\n25:45 Moreover, of the children of the aliens who live among you, of them you may buy, and of their families who are with you, which they have conceived in your land; and they will be your property.\n25:46 You may make them an inheritance for your children after you, to hold for a possession. Of them you may take your slaves forever, but over your brothers the children of Israel you shall not rule, one over another, with harshness.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LEV25.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25:38 I am the LORD your God, who brought you out of the land of Egypt, to give you the land of Canaan, and to be your God.",
+        "after": "25:47 “‘If an alien or temporary resident with you becomes rich, and your brother beside him has grown poor, and sells himself to the stranger or foreigner living among you, or to a member of the stranger’s family,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Distingue la servitude temporaire des Israélites de l'esclavage héréditaire et permanent des étrangers.",
+      "passages": [
+        {
+          "reference": "Lévitique 25:39-46",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25:39 Si ton frère devient pauvre près de toi, et qu’il se vende à toi, tu ne lui imposeras point le travail d’un esclave.\n25:40 Il sera chez toi comme un mercenaire, comme celui qui y demeure; il sera à ton service jusqu’à l’année du jubilé.\n25:41 Il sortira alors de chez toi, lui et ses enfants avec lui, et il retournera dans sa famille, dans la propriété de ses pères.\n25:42 Car ce sont mes serviteurs, que j’ai fait sortir du pays d’Égypte; ils ne seront point vendus comme on vend des esclaves.\n25:43 Tu ne domineras point sur lui avec dureté, et tu craindras ton Dieu.\n25:44 C’est des nations qui vous entourent que tu prendras ton esclave et ta servante qui t’appartiendront, c’est d’elles que vous achèterez l’esclave et la servante.\n25:45 Vous pourrez aussi en acheter des enfants des étrangers qui demeureront chez toi, et de leurs familles qu’ils engendreront dans votre pays; et ils seront votre propriété.\n25:46 Vous les laisserez en héritage à vos enfants après vous, comme une propriété; vous les garderez comme esclaves à perpétuité. Mais à l’égard de vos frères, les enfants d’Israël, aucun de vous ne dominera avec dureté sur son frère.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LEV25.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 25:39-46",
+          "context": {
+            "before": "25:38 Je suis l’Éternel, ton Dieu, qui vous ai fait sortir du pays d’Égypte, pour vous donner le pays de Canaan, pour être votre Dieu.",
+            "after": "25:47 Si un étranger, si celui qui demeure chez toi devient riche, et que ton frère devienne pauvre près de lui et se vende à l’étranger qui demeure chez toi ou à quelqu’un de la famille de l’étranger,"
+          }
+        }
+      ]
+    }
+  }
+}

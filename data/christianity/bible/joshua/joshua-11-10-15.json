@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-joshua-11-10-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Joshua destroys Hazor and other cities, killing their inhabitants as commanded through Moses.",
+  "passages": [
+    {
+      "reference": "Joshua 11:10-15",
+      "book": "Joshua",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11:10 Joshua turned back at that time, and took Hazor, and struck its king with the sword; for Hazor used to be the head of all those kingdoms.\n11:11 They struck all the souls who were in it with the edge of the sword, utterly destroying them. There was no one left who breathed. He burned Hazor with fire.\n11:12 Joshua captured all the cities of those kings, with their kings, and he struck them with the edge of the sword, and utterly destroyed them, as Moses the servant of the LORD commanded.\n11:13 But as for the cities that stood on their mounds, Israel burned none of them, except Hazor only. Joshua burned that.\n11:14 The children of Israel took all the plunder of these cities, with the livestock, as plunder for themselves; but every man they struck with the edge of the sword, until they had destroyed them. They didn’t leave any who breathed.\n11:15 As the LORD commanded Moses his servant, so Moses commanded Joshua. Joshua did so. He left nothing undone of all that the LORD commanded Moses.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JOS11.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11:9 Joshua did to them as the LORD told him. He hamstrung their horses and burned their chariots with fire.",
+        "after": "11:16 So Joshua captured all that land, the hill country, all the South, all the land of Goshen, the lowland, the Arabah, the hill country of Israel, and the lowland of the same,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Josué détruit Hatsor et d'autres villes, tuant leurs habitants selon les ordres transmis par Moïse.",
+      "passages": [
+        {
+          "reference": "Josué 11:10-15",
+          "book": "Josué",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11:10 A son retour, et dans le même temps, Josué prit Hatsor, et frappa son roi avec l’épée: Hatsor était autrefois la principale ville de tous ces royaumes.\n11:11 On frappa du tranchant de l’épée et l’on dévoua par interdit tous ceux qui s’y trouvaient, il ne resta rien de ce qui respirait, et l’on mit le feu à Hatsor.\n11:12 Josué prit aussi toutes les villes de ces rois et tous leurs rois, et il les frappa du tranchant de l’épée, et il les dévoua par interdit, comme l’avait ordonné Moïse, serviteur de l’Éternel.\n11:13 Mais Israël ne brûla aucune des villes situées sur des collines, à l’exception seulement de Hatsor, qui fut brûlée par Josué.\n11:14 Les enfants d’Israël gardèrent pour eux tout le butin de ces villes et le bétail; mais ils frappèrent du tranchant de l’épée tous les hommes, jusqu’à ce qu’ils les eussent détruits, sans rien laisser de ce qui respirait.\n11:15 Josué exécuta les ordres de l’Éternel à Moïse, son serviteur, et de Moïse à Josué; il ne négligea rien de tout ce que l’Éternel avait ordonné à Moïse.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JOS11.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Joshua 11:10-15",
+          "context": {
+            "before": "11:9 Josué les traita comme l’Éternel lui avait dit; il coupa les jarrets à leurs chevaux, et il brûla leurs chars au feu.",
+            "after": "11:16 C’est ainsi que Josué s’empara de tout ce pays, de la montagne, de tout le midi, de tout le pays de Gosen, de la vallée, de la plaine, de la montagne d’Israël et de ses vallées,"
+          }
+        }
+      ]
+    }
+  }
+}

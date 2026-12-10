@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-jeremiah-19-7-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God threatens a siege in which the inhabitants will eat their children and neighbors.",
+  "passages": [
+    {
+      "reference": "Jeremiah 19:7-9",
+      "book": "Jeremiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:7 “‘“I will make the counsel of Judah and Jerusalem void in this place. I will cause them to fall by the sword before their enemies, and by the hand of those who seek their life. I will give their dead bodies to be food for the birds of the sky and for the animals of the earth.\n19:8 I will make this city an astonishment and a hissing. Everyone who passes by it will be astonished and hiss because of all its plagues.\n19:9 I will cause them to eat the flesh of their sons and the flesh of their daughters. They will each eat the flesh of his friend in the siege and in the distress with which their enemies, and those who seek their life, will distress them.”’",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JER19.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:5 and have built the high places of Baal to burn their children in the fire for burnt offerings to Baal, which I didn’t command, nor speak, which didn’t even enter into my mind.\n19:6 Therefore, behold, the days come,” says the LORD, “that this place will no more be called ‘Topheth’, nor ‘The Valley of the son of Hinnom’, but ‘The valley of Slaughter’.",
+        "after": "19:10 “Then you shall break the container in the sight of the men who go with you,\n19:11 and shall tell them, ‘The LORD of Armies says: “Even so I will break this people and this city as one breaks a potter’s vessel, that can’t be made whole again. They will bury in Topheth until there is no place to bury."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu menace d'un siège où les habitants mangeront leurs enfants et voisins.",
+      "passages": [
+        {
+          "reference": "Jérémie 19:7-9",
+          "book": "Jérémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:7 J’anéantirai dans ce lieu le conseil de Juda et de Jérusalem; Je les ferai tomber par l’épée devant leurs ennemis Et par la main de ceux qui en veulent à leur vie; Je donnerai leurs cadavres en pâture Aux oiseaux du ciel et aux bêtes de la terre.\n19:8 Je ferai de cette ville un objet de désolation et de moquerie; Tous ceux qui passeront près d’elle Seront dans l’étonnement et siffleront sur toutes ses plaies.\n19:9 Je leur ferai manger la chair de leurs fils et la chair de leurs filles, Et les uns mangeront la chair des autres, Au milieu de l’angoisse et de la détresse Où les réduiront leurs ennemis Et ceux qui en veulent à leur vie.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JER19.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Jeremiah 19:7-9",
+          "context": {
+            "before": "19:5 Ils ont bâti des hauts lieux à Baal, Pour brûler leurs enfants au feu en holocaustes à Baal: Ce que je n’avais ni ordonné ni prescrit, Ce qui ne m’était point venu à la pensée.\n19:6 C’est pourquoi voici, les jours viennent, dit l’Éternel, Où ce lieu ne sera plus appelé Topheth et vallée de Ben-Hinnom, Mais où on l’appellera vallée du carnage.",
+            "after": "19:10 Tu briseras ensuite le vase, sous les yeux des hommes qui seront allés avec toi.\n19:11 Et tu leur diras: Ainsi parle l’Éternel des armées: C’est ainsi que je briserai ce peuple et cette ville, Comme on brise un vase de potier, Sans qu’il puisse être rétabli. Et l’on enterrera les morts à Topheth par défaut de place pour enterrer."
+          }
+        }
+      ]
+    }
+  }
+}

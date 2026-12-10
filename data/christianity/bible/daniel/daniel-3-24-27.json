@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-daniel-3-24-27-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports three men surviving a fiery furnace without injury.",
+  "explanation": "The men are seen walking in the furnace with a fourth figure. They emerge unharmed, without even the smell of fire on them.",
+  "passages": [
+    {
+      "reference": "Daniel 3:24-27",
+      "book": "Daniel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:24 Then Nebuchadnezzar the king was astonished and rose up in haste. He spoke and said to his counselors, “Didn’t we cast three men bound into the middle of the fire?” They answered the king, “True, O king.”\n3:25 He answered, “Look, I see four men loose, walking in the middle of the fire, and they are unharmed. The appearance of the fourth is like a son of the gods.”\n3:26 Then Nebuchadnezzar came near to the mouth of the burning fiery furnace. He spoke and said, “Shadrach, Meshach, and Abednego, you servants of the Most High God, come out, and come here!” Then Shadrach, Meshach, and Abednego came out of the middle of the fire.\n3:27 The local governors, the deputies, and the governors, and the king’s counselors, being gathered together, saw these men, that the fire had no power on their bodies. The hair of their head wasn’t singed. Their pants weren’t changed. The smell of fire wasn’t even on them.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DAN03.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:23 These three men, Shadrach, Meshach, and Abednego, fell down bound into the middle of the burning fiery furnace.",
+        "after": "3:28 Nebuchadnezzar spoke and said, “Blessed be the God of Shadrach, Meshach, and Abednego, who has sent his angel and delivered his servants who trusted in him, and have changed the king’s word, and have yielded their bodies, that they might not serve nor worship any god except their own God."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que trois hommes survivent à une fournaise ardente sans blessure.",
+      "explanation": "Les hommes marchent dans la fournaise avec un quatrième personnage. Ils en sortent indemnes, sans même l'odeur du feu sur eux.",
+      "passages": [
+        {
+          "reference": "Daniel 3:24-27",
+          "book": "Daniel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:24 Alors le roi Nebucadnetsar fut effrayé, et se leva précipitamment. Il prit la parole, et dit à ses conseillers: N’avons-nous pas jeté au milieu du feu trois hommes liés? Ils répondirent au roi: Certainement, ô roi!\n3:25 Il reprit et dit: Eh bien, je vois quatre hommes sans liens, qui marchent au milieu du feu, et qui n’ont point de mal; et la figure du quatrième ressemble à celle d’un fils des dieux.\n3:26 Ensuite Nebucadnetsar s’approcha de l’entrée de la fournaise ardente, et prenant la parole, il dit: Schadrac, Méschac et Abed-Nego, serviteurs du Dieu suprême, sortez et venez! Et Schadrac, Méschac et Abed-Nego sortirent du milieu du feu.\n3:27 Les satrapes, les intendants, les gouverneurs, et les conseillers du roi s’assemblèrent; ils virent que le feu n’avait eu aucun pouvoir sur le corps de ces hommes, que les cheveux de leur tête n’avaient pas été brûlés, que leurs caleçons n’étaient point endommagés, et que l’odeur du feu ne les avait pas atteints.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DAN03.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Daniel 3:24-27",
+          "context": {
+            "before": "3:23 Et ces trois hommes, Schadrac, Méschac et Abed-Nego, tombèrent liés au milieu de la fournaise ardente.",
+            "after": "3:28 Nebucadnetsar prit la parole et dit: Béni soit le Dieu de Schadrac, de Méschac et d’Abed-Nego, lequel a envoyé son ange et délivré ses serviteurs qui ont eu confiance en lui, et qui ont violé l’ordre du roi et livré leurs corps plutôt que de servir et d’adorer aucun autre dieu que leur Dieu!"
+          }
+        }
+      ]
+    }
+  }
+}

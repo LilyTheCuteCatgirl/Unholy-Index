@@ -1,0 +1,55 @@
+{
+  "id": "zoroastrianism-vendidad-vendidad-15-1-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "zoroastrianism",
+  "categories": ["religious-intolerance"],
+  "description": "Classifies knowingly leading a Mazda worshipper into another faith as a serious punishable offense.",
+  "passages": [
+    {
+      "reference": "Vendidad 15.1-2",
+      "book": "Vendidad",
+      "work": "Vendidad",
+      "version": "James Darmesteter (1898 American edition)",
+      "text": "1 How many are the sins that men commit and that, being committed and not confessed, nor atoned for, make their committer a Peshotanu?\n2 Ahura Mazda answered: 'There are five such sins, O holy Zarathushtra! It is the first of these sins that men commit when a man teaches one of the faithful another faith, another law, a lower doctrine, and he leads him astray with a full knowledge and conscience of the sin: the man who has done the deed becomes a Peshotanu.",
+      "sources": [
+        {
+          "url": "https://www.avesta.org/vendidad/vd15sbe.htm",
+          "label": "James Darmesteter (1898 American edition)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "3 'It is the second of these sins when a man gives bones too hard or food too hot to a shepherd's dog or to a house-dog;\n4 'If the bones stick in the dog's teeth or stop in his throat; or if the food too hot burn his mouth or his tongue, he may come to grief thereby; if he come to grief thereby, the man who has done the deed becomes a Peshotanu."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Classe le fait d'amener sciemment un mazdéen à une autre foi parmi les fautes graves punissables.",
+      "passages": [
+        {
+          "reference": "Vendidad 15.1-2",
+          "book": "Vendidad",
+          "work": "Vendidad",
+          "version": "James Darmesteter (1892)",
+          "text": "1 Parmi les actions que l’on commet ici-bas, combien y en a-t-il qui, commises sans pénitence et sans expiation, rendent Peshôtanu celui qui les a commises ?\n2 Ahura Mazda répondit : Il y en a cinq, ô saint Zarathushtra. La première de ces actions est celle de l’homme qui fait passer un fidèle à une autre foi, à une autre loi, à une doctrine inférieure, et qui le fait dévier en pleine conscience et pleine intelligence : celui qui a fait la chose en devient Peshôtanu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Page:Annales_du_Mus%C3%A9e_Guimet,_tome_22.djvu/274",
+              "label": "James Darmesteter (1892)"
+            },
+            {
+              "url": "https://fr.wikisource.org/wiki/Page:Annales_du_Mus%C3%A9e_Guimet,_tome_22.djvu/275",
+              "label": "James Darmesteter (1892), suite"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Vendidad 15.1-2",
+          "context": {
+            "after": "3 La seconde de ces actions est celle de l’homme qui donne à un chien gardien de troupeau ou à un chien gardien de maison des os trop durs ou des aliments trop chauds.\n4 Si ces os se prennent dans sa mâchoire ou lui restent dans la gorge ; ou si ces aliments trop chauds lui brûlent la bouche ou la langue, mal peut lui en advenir ; et, si mal lui en advient, celui qui a fait la chose en devient Peshôtanu."
+          }
+        }
+      ]
+    }
+  }
+}

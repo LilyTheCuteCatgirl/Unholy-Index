@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-matthew-10-34-36--luke-2-14-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contextual-tensions"],
+  "description": "Jesus describes bringing division, while the birth announcement proclaims peace.",
+  "explanation": "Matthew records Jesus saying he brings a sword and family divisions rather than peace. Luke's angels proclaim peace on Earth at his birth.",
+  "passages": [
+    {
+      "reference": "Matthew 10:34-36",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:34 “Don’t think that I came to send peace on the earth. I didn’t come to send peace, but a sword.\n10:35 For I came to set a man at odds against his father, and a daughter against her mother, and a daughter-in-law against her mother-in-law.\n10:36 A man’s foes will be those of his own household.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT10.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:32 Everyone therefore who confesses me before men, I will also confess him before my Father who is in heaven.\n10:33 But whoever denies me before men, I will also deny him before my Father who is in heaven.",
+        "after": "10:37 He who loves father or mother more than me is not worthy of me; and he who loves son or daughter more than me isn’t worthy of me.\n10:38 He who doesn’t take his cross and follow after me isn’t worthy of me."
+      }
+    },
+    {
+      "reference": "Luke 2:14",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“Glory to God in the highest, on earth peace, good will toward men.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LUK02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:12 This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.”\n2:13 Suddenly, there was with the angel a multitude of the heavenly army praising God and saying,",
+        "after": "2:15 When the angels went away from them into the sky, the shepherds said to one another, “Let’s go to Bethlehem, now, and see this thing that has happened, which the Lord has made known to us.”\n2:16 They came with haste and found both Mary and Joseph, and the baby was lying in the feeding trough."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus annonce apporter la division, tandis que l'annonce de sa naissance proclame la paix.",
+      "explanation": "Matthieu rapporte que Jésus annonce une épée et des divisions familiales plutôt que la paix. Les anges de Luc proclament la paix sur terre à sa naissance.",
+      "passages": [
+        {
+          "reference": "Matthieu 10:34-36",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:34 Ne croyez pas que je sois venu apporter la paix sur la terre; je ne suis pas venu apporter la paix, mais l’épée.\n10:35 Car je suis venu mettre la division entre l’homme et son père, entre la fille et sa mère, entre la belle-fille et sa belle-mère;\n10:36 et l’homme aura pour ennemis les gens de sa maison.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT10.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 10:34-36",
+          "context": {
+            "before": "10:32 C’est pourquoi, quiconque me confessera devant les hommes, je le confesserai aussi devant mon Père qui est dans les cieux;\n10:33 mais quiconque me reniera devant les hommes, je le renierai aussi devant mon Père qui est dans les cieux.",
+            "after": "10:37 Celui qui aime son père ou sa mère plus que moi n’est pas digne de moi, et celui qui aime son fils ou sa fille plus que moi n’est pas digne de moi;\n10:38 celui qui ne prend pas sa croix, et ne me suit pas, n’est pas digne de moi."
+          }
+        },
+        {
+          "reference": "Luc 2:14",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Gloire à Dieu dans les lieux très hauts, Et paix sur la terre parmi les hommes qu’il agrée!",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LUK02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 2:14",
+          "context": {
+            "before": "2:12 Et voici à quel signe vous le reconnaîtrez: vous trouverez un enfant emmailloté et couché dans une crèche.\n2:13 Et soudain il se joignit à l’ange une multitude de l’armée céleste, louant Dieu et disant:",
+            "after": "2:15 Lorsque les anges les eurent quittés pour retourner au ciel, les bergers se dirent les uns aux autres: Allons jusqu’à Bethléhem, et voyons ce qui est arrivé, ce que le Seigneur nous a fait connaître.\n2:16 Ils y allèrent en hâte, et ils trouvèrent Marie et Joseph, et le petit enfant couché dans la crèche."
+          }
+        }
+      ]
+    }
+  }
+}

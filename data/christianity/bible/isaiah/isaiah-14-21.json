@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-isaiah-14-21-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "Calls for slaughter of the Babylonian king's children for their ancestors' wrongdoing.",
+  "passages": [
+    {
+      "reference": "Isaiah 14:21",
+      "book": "Isaiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Prepare for slaughter of his children because of the iniquity of their fathers, that they not rise up and possess the earth, and fill the surface of the world with cities.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ISA14.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:19 But you are cast away from your tomb like an abominable branch, clothed with the slain who are thrust through with the sword, who go down to the stones of the pit; like a dead body trodden under foot.\n14:20 You will not join them in burial, because you have destroyed your land. You have killed your people. The offspring of evildoers will not be named forever.",
+        "after": "14:22 “I will rise up against them,” says the LORD of Armies, “and cut off from Babylon name and remnant, and son and son’s son,” says the LORD.\n14:23 “I will also make it a possession for the porcupine, and pools of water. I will sweep it with the broom of destruction,” says the LORD of Armies."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Appelle au massacre des enfants du roi de Babylone pour les fautes de leurs ancêtres.",
+      "passages": [
+        {
+          "reference": "Ésaïe 14:21",
+          "book": "Ésaïe",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Préparez le massacre des fils, A cause de l’iniquité de leurs pères! Qu’ils ne se relèvent pas pour conquérir la terre, Et remplir le monde d’ennemis!",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ISA14.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Isaiah 14:21",
+          "context": {
+            "before": "14:19 Mais toi, tu as été jeté loin de ton sépulcre, Comme un rameau qu’on dédaigne, Comme une dépouille de gens tués à coups d’épée, Et précipités sur les pierres d’une fosse, Comme un cadavre foulé aux pieds.\n14:20 Tu n’es pas réuni à eux dans le sépulcre, Car tu as détruit ton pays, tu as fait périr ton peuple: On ne parlera plus jamais de la race des méchants.",
+            "after": "14:22 Je me lèverai contre eux, Dit l’Éternel des armées; J’anéantirai le nom et la trace de Babylone, Ses descendants et sa postérité, dit l’Éternel.\n14:23 J’en ferai le gîte du hérisson et un marécage, Et je la balaierai avec le balai de la destruction, Dit l’Éternel des armées."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nahl-16-75-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["slavery"],
+  "description": "Uses the powerlessness of an owned slave as a contrast with a free person in a parable.",
+  "passages": [
+    {
+      "reference": "An-Nahl (16:75)",
+      "book": "An-Nahl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Allah coineth a similitude: (on the one hand) a (mere) chattel slave, who hath control of nothing, and (on the other hand) one on whom we have bestowed a fair provision from Us, and he spendeth thereof secretly and openly. Are they equal? Praise be to Allah! But most of them know not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "73 And they worship beside Allah that which owneth no provision whatsoever for them from the heavens or the earth, nor have they (whom they worship) any power\n74 So coin not similitudes for Allah. Lo! Allah knoweth; ye know not",
+        "after": "76 And Allah coineth a similitude: Two men, one of them dumb, having control of nothing, and he is a burden on his owner; whithersoever he directeth him to go, he bringeth no good. Is he equal with one who enjoineth justice and followeth a straight path (of conduct)\n77 And unto Allah belongeth the Unseen of the heavens and the earth, and the matter of the Hour (of Doom) is but as a twinkling of the eye, or it is nearer still. Lo! Allah is Able to do all things"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une parabole oppose l'impuissance d'un esclave possédé à la situation d'une personne libre.",
+      "passages": [
+        {
+          "reference": "L’abeille (16:75)",
+          "book": "L’abeille",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 16:77",
+          "text": "Dieu vous propose pour objet. de comparaison un homme esclave qui ne dispose de rien, et un autre homme a qui nous avons accordé une ample subsistance, et qui en distribue une partie en aumônes publiquement et secrètement ; ces deux hommes sont-ils égaux ? Non, grâce à Dieu ; mais la plupart d’entre eux n’entendent rien.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/16",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/16/75?translations=31",
+              "label": "Muhammad Hamidullah · 16:75"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nahl (16:75)",
+          "context": {
+            "before": "75 Adoreront-ils à côté de Dieu des êtres qui ne peuvent leur procurer aucune nourriture du ciel ni de la terre, et qui ne peuvent rien ?\n76 Ne prenez point Dieu pour objet de vos comparaisons. Dieu sait tout, et vous ne savez rien.",
+            "after": "78 Dieu vous propose encore pour objet de comparaison deux hommes, dont l’un est muet de naissance. et qui ne peut rien entendre, et qui est un fardeau pour son maître ; quelque part qu’il l’envoie, celui-ci ne lui rapportera rien de bon : un tel homme peut-il aller de pair avec un homme qui commande selon toute justice et marche dans la droite voie ?\n79 Les secrets des cieux et de la terre appartiennent à Dieu. La venue de l’heure est comme un clin d’œil, ou peut-être plus proche encore, car Dieu est tout-puissant."
+          }
+        }
+      ]
+    }
+  }
+}

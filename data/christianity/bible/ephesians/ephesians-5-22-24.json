@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-ephesians-5-22-24-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Instructs wives to submit to husbands as the church submits to Christ.",
+  "passages": [
+    {
+      "reference": "Ephesians 5:22-24",
+      "book": "Ephesians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:22 Wives, be subject to your own husbands, as to the Lord.\n5:23 For the husband is the head of the wife, as Christ also is the head of the assembly, being himself the savior of the body.\n5:24 But as the assembly is subject to Christ, so let the wives also be to their own husbands in everything.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EPH05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:20 giving thanks always concerning all things in the name of our Lord Jesus Christ to God, even the Father;\n5:21 subjecting yourselves to one another in the fear of Christ.",
+        "after": "5:25 Husbands, love your wives, even as Christ also loved the assembly and gave himself up for her,\n5:26 that he might sanctify her, having cleansed her by the washing of water with the word,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux épouses de se soumettre à leurs maris comme l'Église au Christ.",
+      "passages": [
+        {
+          "reference": "Éphésiens 5:22-24",
+          "book": "Éphésiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:22 Femmes, soyez soumises à vos maris, comme au Seigneur;\n5:23 car le mari est le chef de la femme, comme Christ est le chef de l’Église, qui est son corps, et dont il est le Sauveur.\n5:24 Or, de même que l’Église est soumise à Christ, les femmes aussi doivent l’être à leurs maris en toutes choses.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EPH05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ephesians 5:22-24",
+          "context": {
+            "before": "5:20 rendez continuellement grâces pour toutes choses à Dieu le Père, au nom de notre Seigneur Jésus-Christ,\n5:21 vous soumettant les uns aux autres dans la crainte de Christ.",
+            "after": "5:25 Maris, aimez vos femmes, comme Christ a aimé l’Église, et s’est livré lui-même pour elle,\n5:26 afin de la sanctifier par la parole, après l’avoir purifiée par le baptême d’eau,"
+          }
+        }
+      ]
+    }
+  }
+}

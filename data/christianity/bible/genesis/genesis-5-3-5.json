@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-genesis-5-3-5-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["scientific-tensions"],
+  "description": "Assigns Adam a lifespan of 930 years.",
+  "explanation": "The genealogy says Adam lives 930 years. Verified human longevity does not approach that age.",
+  "passages": [
+    {
+      "reference": "Genesis 5:3-5",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:3 Adam lived one hundred thirty years, and became the father of a son in his own likeness, after his image, and named him Seth.\n5:4 The days of Adam after he became the father of Seth were eight hundred years, and he became the father of other sons and daughters.\n5:5 All the days that Adam lived were nine hundred thirty years, then he died.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:1 This is the book of the generations of Adam. In the day that God created man, he made him in God’s likeness.\n5:2 He created them male and female, and blessed them. On the day they were created, he named them Adam.",
+        "after": "5:6 Seth lived one hundred five years, then became the father of Enosh.\n5:7 Seth lived after he became the father of Enosh eight hundred seven years, and became the father of other sons and daughters."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue à Adam une durée de vie de 930 ans.",
+      "explanation": "La généalogie affirme qu'Adam vit 930 ans. La longévité humaine vérifiée n'approche pas cet âge.",
+      "passages": [
+        {
+          "reference": "Genèse 5:3-5",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:3 Adam, âgé de cent trente ans, engendra un fils à sa ressemblance, selon son image, et il lui donna le nom de Seth.\n5:4 Les jours d’Adam, après la naissance de Seth, furent de huit cents ans; et il engendra des fils et des filles.\n5:5 Tous les jours qu’Adam vécut furent de neuf cent trente ans; puis il mourut.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 5:3-5",
+          "context": {
+            "before": "5:1 Voici le livre de la postérité d’Adam. Lorsque Dieu créa l’homme, il le fit à la ressemblance de Dieu.\n5:2 Il créa l’homme et la femme, il les bénit, et il les appela du nom d’homme, lorsqu’ils furent créés.",
+            "after": "5:6 Seth, âgé de cent cinq ans, engendra Énosch.\n5:7 Seth vécut, après la naissance d’Énosch, huit cent sept ans; et il engendra des fils et des filles."
+          }
+        }
+      ]
+    }
+  }
+}

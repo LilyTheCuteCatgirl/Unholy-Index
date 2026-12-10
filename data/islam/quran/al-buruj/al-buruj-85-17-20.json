@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-buruj-85-17-20-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Invokes Pharaoh and Thamud as examples of judgment against rejecters.",
+  "passages": [
+    {
+      "reference": "Al-Buruj (85:17-20)",
+      "book": "Al-Buruj",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "17 Hath there come unto thee the story of the hosts\n18 Of Pharaoh and (the tribe of) Thamud\n19 Nay, but those who disbelieve live in denial\n20 And Allah, all unseen, surroundeth them",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16 Doer of what He will",
+        "after": "21 Nay, but it is a glorious Qur'an"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Invoque Pharaon et les Thamoud comme exemples de jugement contre ceux rejetant la foi.",
+      "passages": [
+        {
+          "reference": "Les signes célestes (85:17-20)",
+          "book": "Les signes célestes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 85:17-20",
+          "text": "17 N’as-tu jamais entendu l’histoire des armées\n18 De Pharaon et des Thémoudites ?\n19 Mais les infidèles nient tout.\n20 Dieu est derrière eux ; il les cerne.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/85",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/85/17-20?translations=31",
+              "label": "Muhammad Hamidullah · 85:17–20"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Buruj (85:17-20)",
+          "context": {
+            "before": "16 Il fait ce qu’il lui plait.",
+            "after": "21 Ce Koran glorieux"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-9-77-79-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Allows confiscating wives' property for hostility or disrespect, with specified exceptions.",
+  "passages": [
+    {
+      "reference": "Manusmriti 9.77-79",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "9:77 For one year let a husband bear with a wife who hates him; but after (the lapse of) a year let him deprive her of her property and cease to cohabit with her.\n9:78 She who shows disrespect to (a husband) who is addicted to (some evil) passion, is a drunkard, or diseased, shall be deserted for three months (and be) deprived of her ornaments and furniture.\n9:79 But she who shows aversion towards a mad or outcast (husband), a eunuch, one destitute of manly strength, or one afflicted with such diseases as punish crimes, shall neither be cast off nor be deprived of her property.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:75 If (the husband) went on a journey after providing (for her), the wife shall subject herself to restraints in her daily life; but if he departed without providing (for her), she may subsist by blameless manual work.\n9:76 If the husband went abroad for some sacred duty, (she) must wait for him eight years, if (he went) to (acquire) learning or fame six (years), if (he went) for pleasure three years.",
+        "after": "9:80 She who drinks spirituous liquor, is of bad conduct, rebellious, diseased, mischievous, or wasteful, may at any time be superseded (by another wife).\n9:81 A barren wife may be superseded in the eighth year, she whose children (all) die in the tenth, she who bears only daughters in the eleventh, but she who is quarrelsome without delay."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Autorise la confiscation des biens des épouses hostiles ou irrespectueuses, avec certaines exceptions.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 9.77-79",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "9:77 Un mari devra patienter un an avec une épouse qui le hait; mais au bout d'une année, il devra la priver de son douaire et cesser de cohabiter avec elle.\n9:78 Si elle manque (à ses devoirs envers son époux, parce que celui-ci) est adonné (au jeu), buveur, ou frappé d'une maladie, elle doit être abandonnée pendant trois mois, et privée de ses parures et de ses meubles.\n9:79 Mais si son aversion (provient de ce que son mari est) fou, dégradé (de sa caste), châtré, impuissant, ou frappé de maladies affreuses, elle ne peut être ni abandonnée, ni privée de son douaire.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre9.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 9.77-79",
+          "context": {
+            "before": "9:75 Si (l'époux) avant de partir (lui) a assuré des moyens d'existence, elle devra vivre en observant la chasteté; s'il est parti sans rien lui assurer, qu'elle subsiste par un métier honorable.\n9:76 Si l'époux est parti pour accomplir un devoir pieux, elle devra l'attendre huit ans; (s'il est parti) pour (acquérir) la science ou la gloire six ans, et trois (s'il est parti) pour son plaisir.",
+            "after": "9:80 Une (femme) buveuse, de mauvaises mœurs, insoumise, malade, méchante, prodigue, peut toujours être remplacée par une autre.\n9:81 Une (femme) stérile peut être remplacée la huitième année, une (femme) dont tous les enfants sont morts la dixième, une (femme) qui n'enfante que des filles la onzième; mais celle qui est acariâtre (peut être remplacée) immédiatement."
+          }
+        }
+      ]
+    }
+  }
+}

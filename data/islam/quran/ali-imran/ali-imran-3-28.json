@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ali-imran-3-28-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Warns believers against taking disbelievers as allies instead of believers, with an exception for self-protection.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:28)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Let not the believers take disbelievers for their friends in preference to believers. Whoso doeth that hath no connection with Allah unless (it be) that ye but guard yourselves against them, taking (as it were) security. Allah biddeth you beware (only) of Himself. Unto Allah is the journeying",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "26 Say: O Allah! Owner of Sovereignty! Thou givest sovereignty unto whom Thou wilt, and Thou withdrawest sovereignty from whom Thou wilt. Thou exaltest whom Thou wilt, and Thou abasest whom Thou wilt. In Thy hand is the good. Lo! Thou art Able to do all things\n27 Thou causest the night to pass into the day, and Thou causest the day to pass into the night. And Thou bringest forth the living from the dead, and Thou bringest forth the dead from the living. And Thou givest sustenance to whom Thou choosest, without stint",
+        "after": "29 Say, (O Muhammad): Whether ye hide that which is in your breasts or reveal it, Allah knoweth it. He knoweth that which is in the heavens and that which is in the earth, and Allah is Able to do all things\n30 On the Day when every soul will find itself confronted with all that it hath done of good and all that it hath done of evil (every soul) will long that there might be a mighty space of distance between it and that (evil). Allah biddeth you beware of Him. And Allah is Full of Pity for (His) bondmen"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Met en garde contre les alliances avec des incroyants plutôt que des croyants, sauf pour se protéger.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:28)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 3:27 · verset imprimé cité en entier",
+          "text": "Que les croyants ne prennent point pour amis (ou alliés ou patrons) des infidèles plutôt que des croyants. Ceux qui le feraient ne doivent rien espérer de la part de Dieu, à moins que vous n’ayez à craindre quelque chose de leur côté. Dieu vous avertit de le craindre ; car c’est auprès de lui que vous retournerez. Dis-leur : Soit que vous cachiez ce qui est dans vos cœurs, soit que vous le produisiez au grand jour, Dieu le saura. Il connaît ce qui est dans les cieux et sur la terre, il est tout-puissant.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/3/28?translations=31",
+              "label": "Muhammad Hamidullah · 3:28"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ali 'Imran (3:28)",
+          "context": {
+            "before": "25 Dis : Seigneur, le pouvoir est entre tes mains : tu le donnes à qui tu veux, et tu l’ôtes à qui il te plaît ; tu élèves qui tu veux, et tu abaisses qui tu veux. Le bien est entre tes mains, car tu es tout-puissant.\n26 Tu fais entrer la nuit dans le jour et le jour dans la nuit tu fais sortir la vie de la mort et la mort de la vie. Tu accordes la nourriture à qui tu veux sans compte ni mesure.",
+            "after": "28 Le jour où toute âme retrouvera devant elle le bien qu’elle a fait et le mal qu’elle a commis, ce jour-là elle désirera qu’un espace immense la sépare de ses mauvaises actions : Dieu vous avertit qu’il faut le craindre, car il est bienveillant pour ses serviteurs.\n29 Dis-leur : Si vous aimez Dieu, suivez-moi ; Il vous aimera, il vous pardonnera vos péchés ; il est indulgent et miséricordieux. Obéissez à Dieu et au prophète ; Mais si vous tergiversez, sachez que Dieu n’aime point les infidèles."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ahzab-33-51-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["sexual-ethics"],
+  "description": "Allows Muhammad discretion over which wives to postpone or receive.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:51)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Thou canst defer whom thou wilt of them and receive unto thee whom thou wilt, and whomsoever thou desirest of those whom thou hast set aside (temporarily), it is no sin for thee (to receive her again); that is better; that they may be comforted and not grieve, and may all be pleased with what thou givest them. Allah knoweth what is in your hearts (O men), and Allah is ever Forgiving, Clement",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "49 O ye who believe! If ye wed believing women and divorce them before ye have touched them, then there is no period that ye should reckon. But content them and release them handsomely\n50 O Prophet! Lo! We have made lawful unto thee thy wives unto whom thou hast paid their dowries, and those whom thy right hand possesseth of those whom Allah hath given thee as spoils of war, and the daughters of thine uncle on the father's side and the daughters of thine aunts on the father's side, and the daughters of thine uncle on the mother's side and the daughters of thine aunts on the mother's side who emigrated with thee, and a believing woman if she give herself unto the Prophet and the Prophet desire to ask her in marriage - a privilege for thee only, not for the (rest of) believers - We are Aware of that which We enjoined upon them concerning their wives and those whom their right hands possess - that thou mayst be free from blame, for Allah is ever Forgiving, Merciful",
+        "after": "52 It is not allowed thee to take (other) women henceforth, nor that thou shouldst change them for other wives even though their beauty pleased thee, save those whom thy right hand possesseth. And Allah is ever Watcher over all things\n53 O Ye who believe! Enter not the dwellings of the Prophet for a meal without waiting for the proper time, unless permission be granted you. But if ye are invited, enter, and, when your meal is ended, then disperse. Linger not for conversation. Lo! that would cause annoyance to the Prophet, and he would be shy of (asking) you (to go); but Allah is not shy of the truth. And when ye ask of them (the wives of the Prophet) anything, ask it of them from behind a curtain. That is purer for your hearts and for their hearts. And it is not for you to cause annoyance to the messenger of Allah, nor that ye should ever marry his wives after him. Lo! that in Allah's sight would be an enormity"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Permet à Muhammad de choisir quelles épouses remettre à plus tard ou recevoir.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:51)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 33:51",
+          "text": "Tu peux donner de l’espoir à celle que tu voudras, et recevoir dans ta couche celle que tu voudras, et celle que tu désires de nouveau après l’avoir négligée. Tu ne seras pas coupable en agissant ainsi. Il sera ainsi plus facile de les consoler. Qu’elles ne soient jamais affligées, que toutes soient satisfaites de ce que tu leur accordes. Dieu connaît ce qui est dans vos cœurs ; il est savant et humain.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/33/51?translations=31",
+              "label": "Muhammad Hamidullah · 33:51"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ahzab (33:51)",
+          "context": {
+            "before": "49 O prophète ! il t’est permis d’épouser les femmes que tu auras dotées, les captives que Dieu a fait tomber entre tes mains, les filles de tes oncles et de tes tantes maternels et paternels qui ont pris la fuite avec toi, et toute femme fidèle qui aura donné son âme (elle-même) au prophète, si le prophète veut l’épouser. C’est une prérogative que nous t’accordons sur les autres croyants.\n50 Nous savons ce que nous vous avons prescrit au sujet de vos épouses et de vos esclaves, afin qu’il n’y ait là aucun péché de ta part. Dieu est indulgent et miséricordieux.",
+            "after": "52 Il ne t’est pas permis de prendre d’autres femmes dorénavant, ni de les échanger contre d’autres, quand même leur beauté te charmerait, à l’exception des esclaves que tu peux acquérir. Or Dieu observe tout.\n53 O croyants ! n’entrez point sans permission dans les maisons du prophète, excepté lorsqu’on vous permet de prendre un repas avec lui et sans vous y attendre. Mais lorsque vous y êtes invités, entrez-y, et dès que vous avez mangé, séparez-vous et n’engagez pas familièrement des entretiens, car cela lui cause de la peine ; le prophète rougit de vous le dire ; mais Dieu ne rougit point de la vérité. Si vous voulez demander quelque objet à ses femmes, demandez-le à travers un voile ; c’est ainsi que vos cœurs et les leurs se conserveront en pureté. Évitez de faire de la peine à l’envoyé de Dieu. N’épousez jamais les femmes avec qui il aura eu commerce ; ce serait grave aux yeux de Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

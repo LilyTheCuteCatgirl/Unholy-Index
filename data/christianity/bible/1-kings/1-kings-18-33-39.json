@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-1-kings-18-33-39-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports divine fire consuming a sacrifice, wood, stones, dust and water.",
+  "explanation": "Elijah's altar is drenched with water before he prays. Fire consumes the offering and surrounding materials, including the water.",
+  "passages": [
+    {
+      "reference": "1 Kings 18:33-39",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18:33 He put the wood in order, and cut the bull in pieces and laid it on the wood. He said, “Fill four jars with water, and pour it on the burnt offering and on the wood.”\n18:34 He said, “Do it a second time;” and they did it the second time. He said, “Do it a third time;” and they did it the third time.\n18:35 The water ran around the altar; and he also filled the trench with water.\n18:36 At the time of the evening offering, Elijah the prophet came near and said, “LORD, the God of Abraham, of Isaac, and of Israel, let it be known today that you are God in Israel and that I am your servant, and that I have done all these things at your word.\n18:37 Hear me, LORD, hear me, that this people may know that you, LORD, are God, and that you have turned their heart back again.”\n18:38 Then the LORD’s fire fell and consumed the burnt offering, the wood, the stones, and the dust; and it licked up the water that was in the trench.\n18:39 When all the people saw it, they fell on their faces. They said, “The LORD, he is God! The LORD, he is God!”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1KI18.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18:32 With the stones he built an altar in the LORD’s name. He made a trench around the altar large enough to contain two seahs of seed.",
+        "after": "18:40 Elijah said to them, “Seize the prophets of Baal! Don’t let one of them escape!” They seized them; and Elijah brought them down to the brook Kishon, and killed them there."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un feu divin consume un sacrifice, du bois, des pierres, de la poussière et de l'eau.",
+      "explanation": "L'autel d'Élie est arrosé d'eau avant sa prière. Le feu consume l'offrande et les matériaux alentour, y compris l'eau.",
+      "passages": [
+        {
+          "reference": "1 Rois 18:33-39",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18:33 Il arrangea le bois, coupa le taureau par morceaux, et le plaça sur le bois.\n18:34 Puis il dit: Remplissez d’eau quatre cruches, et versez-les sur l’holocauste et sur le bois. Il dit: Faites-le une seconde fois. Et ils le firent une seconde fois. Il dit: Faites-le une troisième fois. Et ils le firent une troisième fois.\n18:35 L’eau coula autour de l’autel, et l’on remplit aussi d’eau le fossé.\n18:36 Au moment de la présentation de l’offrande, Élie, le prophète, s’avança et dit: Éternel, Dieu d’Abraham, d’Isaac et d’Israël! Que l’on sache aujourd’hui que tu es Dieu en Israël, que je suis ton serviteur, et que j’ai fait toutes ces choses par ta parole!\n18:37 Réponds-moi, Éternel, réponds-moi, afin que ce peuple reconnaisse que c’est toi, Éternel, qui es Dieu, et que c’est toi qui ramènes leur cœur!\n18:38 Et le feu de l’Éternel tomba, et il consuma l’holocauste, le bois, les pierres et la terre, et il absorba l’eau qui était dans le fossé.\n18:39 Quand tout le peuple vit cela, ils tombèrent sur leur visage et dirent: C’est l’Éternel qui est Dieu! C’est l’Éternel qui est Dieu!",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1KI18.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 18:33-39",
+          "context": {
+            "before": "18:32 et il bâtit avec ces pierres un autel au nom de l’Éternel. Il fit autour de l’autel un fossé de la capacité de deux mesures de semence.",
+            "after": "18:40 Saisissez les prophètes de Baal, leur dit Élie; qu’aucun d’eux n’échappe! Et ils les saisirent. Élie les fit descendre au torrent de Kison, où il les égorgea."
+          }
+        }
+      ]
+    }
+  }
+}

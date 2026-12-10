@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-190-193-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Commands fighting opponents until persecution or religious strife ends, prohibiting transgression and providing for cessation.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:190-193)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "190 Fight in the way of Allah against those who fight against you, but begin not hostilities. Lo! Allah loveth not aggressors\n191 And slay them wherever ye find them, and drive them out of the places whence they drove you out, for persecution is worse than slaughter. And fight not with them at the Inviolable Place of Worship until they first attack you there, but if they attack you (there) then slay them. Such is the reward of disbelievers\n192 But if they desist, then lo! Allah is Forgiving, Merciful\n193 And fight them until persecution is no more, and religion is for Allah. But if they desist, then let there be no hostility except against wrong-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "189 They ask thee, (O Muhammad), of new moons, say: They are fixed seasons for mankind and for the pilgrimage. It is not righteousness that ye go to houses by the backs thereof (as do the idolaters at certain seasons), but the righteous man is he who wardeth off (evil). So go to houses by the gates thereof, and observe your duty to Allah, that ye may be successful",
+        "after": "194 The forbidden month for the forbidden month, and forbidden things in retaliation. And one who attacketh you, attack him in like manner as he attacked you. Observe your duty to Allah, and know that Allah is with those who ward off (evil)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de combattre jusqu'à la fin de la persécution ou du conflit religieux, sans transgression et avec possibilité de cessation.",
+      "passages": [
+        {
+          "reference": "La vache (2:190-193)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:186-189",
+          "text": "186 Combattez dans la voie de Dieu contre ceux qui vous feront la guerre. Mais ne commettez point d’injustice en les attaquant les premiers, car Dieu n’aime point les injustes\n187 Tuez-les partout où vous les trouverez, et chassez-les d’où ils vous auront chassés. La tentation de l’idolâtrie est pire que le carnage à la guerre. Ne leur livrez point de combat auprès de l’oratoire sacré, à moins qu’ils ne vous y attaquent. S’ils le font, tuez-les. Telle est la récompense des infidèles\n188 S’ils mettent un terme à ce qu’ils font, certes Dieu est indulgent et miséricordieux\n189 Combattez-les jusqu’à ce que vous n’ayez point à craindre la tentation, et que tout culte soit celui du Dieu unique. S’ils mettent un terme à leurs actions, alors plus d’hostilités, si ce n’est contre les méchants",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/190-193?translations=31",
+              "label": "Muhammad Hamidullah · 2:190–193"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:190-193)",
+          "context": {
+            "before": "185 Ils t’interrogeront sur les nouvelles lunes. Dis-leur : Ce sont les époques fixées pour l’utilité de tous les hommes et pour marquer le pèlerinage de la Mecque. Ta piété ne consiste pas en ce que vous rentriez dans vos maisons par une ouverture pratiquée par derrière, elle consiste dans la crainte de Dieu. Entrez donc dans vos maisons par les portes d’entrée, et craignez Dieu. — Vous serez heureux.",
+            "after": "190 Le mois sacré pour le mois sacré, et les lieux sacrés sous la sauvegarde des représailles. Si quelqu’un vous opprime, op primez-le comme il vous a opprimé. Craignez le Seigneur, et apprenez qu’il est avec ceux qui le craignent."
+          }
+        }
+      ]
+    }
+  }
+}

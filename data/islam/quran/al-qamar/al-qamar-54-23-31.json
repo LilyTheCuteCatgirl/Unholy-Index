@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-qamar-54-23-31-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes destruction of Thamud by a single blast.",
+  "passages": [
+    {
+      "reference": "Al-Qamar (54:23-31)",
+      "book": "Al-Qamar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "23 (The tribe of) Thamud rejected warnings\n24 For they said; Is it a mortal man, alone among us, that we are to follow? Then indeed we should fall into error and madness\n25 Hath the remembrance been given unto him alone among us? Nay, but he is a rash liar\n26 (Unto their warner it was said): To-morrow they will know who is the rash liar\n27 Lo! We are sending the she-camel as a test for them; so watch them and have patience\n28 And inform them that the water is to be shared between (her and) them. Every drinking will be witnessed\n29 But they call their comrade and he took and hamstrung (her)\n30 Then see how (dreadful) was My punishment after My warnings\n31 Lo! We sent upon them one Shout, and they became as the dry twigs (rejected by) the builder of a cattle-fold",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22 And in truth We have made the Qur'an easy to remember; but is there any that remembereth",
+        "after": "32 And in truth We have made the Qur'an easy to remember; but is there any that remembereth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit la destruction des Thamoud par un seul souffle.",
+      "passages": [
+        {
+          "reference": "La lune (54:23-31)",
+          "book": "La lune",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 54:23-31",
+          "text": "23 Les Thémoudites ont traité nos menaces de mensonges.\n24 Écouterons-nous un homme comme nous ? disaient-ils, en vérité, nous serions plongés dans l’égarement et dans la folie.\n25 Les avertissements du ciel lui seraient-ils donnés à lui seul d’entre nous ? Non, mais c’est un imposteur insolent.\n26 — Demain ils apprendront qui de nous était l’imposteur insolent.\n27 Nous leur enverrons ans femelle de chameau comme tentation ; nous épierons leurs démarches, et toi, Saleh, prends patience.\n28 Annonce-leur que l’eau de leurs citernes doit être partagée entre eux et la chamelle, et que leurs rations d’eau doivent se suivre alternativement.\n29 Les Thémoudites appelèrent un de leurs concitoyens ; il tira son sabre et tua la chamelle.\n30 Eh bien ! quels ont été notre châtiment et nos menaces ?\n31 Nous envoyâmes contre eux un seul cri de l’ange ; et ils devinrent comme des brin de paille sèche qu’on mêle à la boue.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/54/23-31?translations=31",
+              "label": "Muhammad Hamidullah · 54:23–31"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Qamar (54:23-31)",
+          "context": {
+            "before": "22 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?",
+            "after": "32 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?"
+          }
+        }
+      ]
+    }
+  }
+}

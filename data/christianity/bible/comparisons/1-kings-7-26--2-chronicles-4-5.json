@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-1-kings-7-26--2-chronicles-4-5-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "The bronze basin of Solomon's temple has two reported capacities.",
+  "explanation": "Kings gives 2,000 baths; Chronicles gives 3,000 baths. Both describe the same temple basin.",
+  "passages": [
+    {
+      "reference": "1 Kings 7:26",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "It was a hand width thick. Its brim was worked like the brim of a cup, like the flower of a lily. It held two thousand baths.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1KI07.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:24 Under its brim around there were buds which encircled it for ten cubits, encircling the sea. The buds were in two rows, cast when it was cast.\n7:25 It stood on twelve oxen, three looking toward the north, and three looking toward the west, and three looking toward the south, and three looking toward the east; and the sea was set on them above, and all their hindquarters were inward.",
+        "after": "7:27 He made the ten bases of bronze. The length of one base was four cubits, four cubits its width, and three cubits its height.\n7:28 The work of the bases was like this: they had panels; and there were panels between the ledges;"
+      }
+    },
+    {
+      "reference": "2 Chronicles 4:5",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "It was a handbreadth thick. Its brim was made like the brim of a cup, like the flower of a lily. It received and held three thousand baths.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2CH04.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:3 Under it was the likeness of oxen, which encircled it, for ten cubits, encircling the sea. The oxen were in two rows, cast when it was cast.\n4:4 It stood on twelve oxen, three looking toward the north, three looking toward the west, three looking toward the south, and three looking toward the east; and the sea was set on them above, and all their hindquarters were inward.",
+        "after": "4:6 He also made ten basins, and put five on the right hand and five on the left, to wash in them. The things that belonged to the burnt offering were washed in them, but the sea was for the priests to wash in.\n4:7 He made the ten lamp stands of gold according to the ordinance concerning them; and he set them in the temple, five on the right hand and five on the left."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La capacité du bassin de bronze du temple de Salomon diffère.",
+      "explanation": "Les Rois indiquent 2 000 baths ; les Chroniques en indiquent 3 000. Les deux décrivent le même bassin du temple.",
+      "passages": [
+        {
+          "reference": "1 Rois 7:26",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Son épaisseur était d’un palme; et son bord, semblable au bord d’une coupe, était façonné en fleur de lis. Elle contenait deux mille baths.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1KI07.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 7:26",
+          "context": {
+            "before": "7:24 Des coloquintes l’entouraient au-dessous de son bord, dix par coudée, faisant tout le tour de la mer; les coloquintes, disposées sur deux rangs, étaient fondues avec elle en une seule pièce.\n7:25 Elle était posée sur douze bœufs, dont trois tournés vers le nord, trois tournés vers l’occident, trois tournés vers le midi, et trois tournés vers l’orient; la mer était sur eux, et toute la partie postérieure de leur corps était en dedans.",
+            "after": "7:27 Il fit les dix bases d’airain. Chacune avait quatre coudées de longueur, quatre coudées de largeur, et trois coudées de hauteur.\n7:28 Voici en quoi consistaient ces bases. Elles étaient formées de panneaux, liés aux coins par des montants."
+          }
+        },
+        {
+          "reference": "2 Chroniques 4:5",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Son épaisseur était d’un palme; et son bord, semblable au bord d’une coupe, était façonné en fleur de lis. Elle pouvait contenir trois mille baths.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2CH04.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 4:5",
+          "context": {
+            "before": "4:3 Des figures de bœufs l’entouraient au-dessous de son bord, dix par coudée, faisant tout le tour de la mer; les bœufs, disposés sur deux rangs, étaient fondus avec elle en une seule pièce.\n4:4 Elle était posée sur douze bœufs, dont trois tournés vers le nord, trois tournés vers l’occident, trois tournés vers le midi, et trois tournés vers l’orient; la mer était sur eux, et toute la partie postérieure de leur corps était en dedans.",
+            "after": "4:6 Il fit dix bassins, et il en plaça cinq à droite et cinq à gauche, pour qu’ils servissent aux purifications: on y lavait les diverses parties des holocaustes. La mer était destinée aux ablutions des sacrificateurs.\n4:7 Il fit dix chandeliers d’or, selon l’ordonnance qui les concernait, et il les plaça dans le temple, cinq à droite et cinq à gauche."
+          }
+        }
+      ]
+    }
+  }
+}

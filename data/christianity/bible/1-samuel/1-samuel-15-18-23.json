@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-samuel-15-18-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare"],
+  "description": "Samuel condemns Saul for failing to carry out the commanded destruction fully.",
+  "passages": [
+    {
+      "reference": "1 Samuel 15:18-23",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15:18 and the LORD sent you on a journey, and said, ‘Go, and utterly destroy the sinners the Amalekites, and fight against them until they are consumed.’\n15:19 Why then didn’t you obey the LORD’s voice, but took the plunder, and did that which was evil in the LORD’s sight?”\n15:20 Saul said to Samuel, “But I have obeyed the LORD’s voice, and have gone the way which the LORD sent me, and have brought Agag the king of Amalek, and have utterly destroyed the Amalekites.\n15:21 But the people took of the plunder, sheep and cattle, the best of the devoted things, to sacrifice to the LORD your God in Gilgal.”\n15:22 Samuel said, “Has the LORD as great delight in burnt offerings and sacrifices, as in obeying the LORD’s voice? Behold, to obey is better than sacrifice, and to listen than the fat of rams.\n15:23 For rebellion is as the sin of witchcraft, and stubbornness is as idolatry and teraphim. Because you have rejected the LORD’s word, he has also rejected you from being king.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1SA15.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:17 Samuel said, “Though you were little in your own sight, weren’t you made the head of the tribes of Israel? The LORD anointed you king over Israel;",
+        "after": "15:24 Saul said to Samuel, “I have sinned; for I have transgressed the commandment of the LORD and your words, because I feared the people and obeyed their voice."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Samuel reproche à Saül de ne pas avoir entièrement exécuté l'ordre de destruction.",
+      "passages": [
+        {
+          "reference": "1 Samuel 15:18-23",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15:18 L’Éternel t’avait fait partir, en disant: Va, et dévoue par interdit ces pécheurs, les Amalécites; tu leur feras la guerre jusqu’à ce que tu les aies exterminés.\n15:19 Pourquoi n’as-tu pas écouté la voix de l’Éternel? Pourquoi t’es-tu jeté sur le butin, et as-tu fait ce qui est mal aux yeux de l’Éternel?\n15:20 Saül répondit à Samuel: J’ai bien écouté la voix de l’Éternel, et j’ai suivi le chemin par lequel m’envoyait l’Éternel. J’ai amené Agag, roi d’Amalek, et j’ai dévoué par interdit les Amalécites;\n15:21 mais le peuple a pris sur le butin des brebis et des bœufs, comme prémices de ce qui devait être dévoué, afin de les sacrifier à l’Éternel, ton Dieu, à Guilgal.\n15:22 Samuel dit: L’Éternel trouve-t-il du plaisir dans les holocaustes et les sacrifices, comme dans l’obéissance à la voix de l’Éternel? Voici, l’obéissance vaut mieux que les sacrifices, et l’observation de sa parole vaut mieux que la graisse des béliers.\n15:23 Car la désobéissance est aussi coupable que la divination, et la résistance ne l’est pas moins que l’idolâtrie et les théraphim. Puisque tu as rejeté la parole de l’Éternel, il te rejette aussi comme roi.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1SA15.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Samuel 15:18-23",
+          "context": {
+            "before": "15:17 Samuel dit: Lorsque tu étais petit à tes yeux, n’es-tu pas devenu le chef des tribus d’Israël, et l’Éternel ne t’a-t-il pas oint pour que tu sois roi sur Israël?",
+            "after": "15:24 Alors Saül dit à Samuel: J’ai péché, car j’ai transgressé l’ordre de l’Éternel, et je n’ai pas obéi à tes paroles; je craignais le peuple, et j’ai écouté sa voix."
+          }
+        }
+      ]
+    }
+  }
+}

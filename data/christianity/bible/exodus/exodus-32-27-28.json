@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-32-27-28-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Moses orders the Levites to kill fellow Israelites after the golden calf episode.",
+  "passages": [
+    {
+      "reference": "Exodus 32:27-28",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "32:27 He said to them, “The LORD, the God of Israel, says, ‘Every man put his sword on his thigh, and go back and forth from gate to gate throughout the camp, and every man kill his brother, and every man his companion, and every man his neighbor.’”\n32:28 The sons of Levi did according to the word of Moses. About three thousand men fell of the people that day.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO32.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "32:25 When Moses saw that the people were out of control, (for Aaron had let them lose control, causing derision among their enemies),\n32:26 then Moses stood in the gate of the camp, and said, “Whoever is on the LORD’s side, come to me!” All the sons of Levi gathered themselves together to him.",
+        "after": "32:29 Moses said, “Consecrate yourselves today to the LORD, for every man was against his son and against his brother, that he may give you a blessing today.”\n32:30 On the next day, Moses said to the people, “You have sinned a great sin. Now I will go up to the LORD. Perhaps I shall make atonement for your sin.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Moïse ordonne aux Lévites de tuer leurs compatriotes après l'épisode du veau d'or.",
+      "passages": [
+        {
+          "reference": "Exode 32:27-28",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "32:27 Il leur dit: Ainsi parle l’Éternel, le Dieu d’Israël: Que chacun de vous mette son épée au côté; traversez et parcourez le camp d’une porte à l’autre, et que chacun tue son frère, son parent.\n32:28 Les enfants de Lévi firent ce qu’ordonnait Moïse; et environ trois mille hommes parmi le peuple périrent en cette journée.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO32.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 32:27-28",
+          "context": {
+            "before": "32:25 Moïse vit que le peuple était livré au désordre, et qu’Aaron l’avait laissé dans ce désordre, exposé à l’opprobre parmi ses ennemis.\n32:26 Moïse se plaça à la porte du camp, et dit: A moi ceux qui sont pour l’Éternel! Et tous les enfants de Lévi s’assemblèrent auprès de lui.",
+            "after": "32:29 Moïse dit: Consacrez-vous aujourd’hui à l’Éternel, même en sacrifiant votre fils et votre frère, afin qu’il vous accorde aujourd’hui une bénédiction.\n32:30 Le lendemain, Moïse dit au peuple: Vous avez commis un grand péché. Je vais maintenant monter vers l’Éternel: j’obtiendrai peut-être le pardon de votre péché."
+          }
+        }
+      ]
+    }
+  }
+}

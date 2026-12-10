@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-joshua-9-22-27-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Joshua imposes permanent service on the Gibeonites for deceiving Israel.",
+  "passages": [
+    {
+      "reference": "Joshua 9:22-27",
+      "book": "Joshua",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:22 Joshua called for them, and he spoke to them, saying, “Why have you deceived us, saying, ‘We are very far from you,’ when you live among us?\n9:23 Now therefore you are cursed, and some of you will never fail to be slaves, both wood cutters and drawers of water for the house of my God.”\n9:24 They answered Joshua, and said, “Because your servants were certainly told how the LORD your God commanded his servant Moses to give you all the land, and to destroy all the inhabitants of the land from before you. Therefore we were very afraid for our lives because of you, and have done this thing.\n9:25 Now, behold, we are in your hand. Do to us as it seems good and right to you to do.”\n9:26 He did so to them, and delivered them out of the hand of the children of Israel, so that they didn’t kill them.\n9:27 That day Joshua made them wood cutters and drawers of water for the congregation and for the LORD’s altar to this day, in the place which he should choose.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JOS09.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:21 The princes said to them, “Let them live.” So they became wood cutters and drawers of water for all the congregation, as the princes had spoken to them."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Josué impose une servitude permanente aux Gabaonites pour avoir trompé Israël.",
+      "passages": [
+        {
+          "reference": "Josué 9:22-27",
+          "book": "Josué",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:22 Josué les fit appeler, et leur parla ainsi: Pourquoi nous avez-vous trompés, en disant: Nous sommes très éloignés de vous, tandis que vous habitez au milieu de nous?\n9:23 Maintenant vous êtes maudits, et vous ne cesserez point d’être dans la servitude, de couper le bois et de puiser l’eau pour la maison de mon Dieu.\n9:24 Ils répondirent à Josué, et dirent: On avait rapporté à tes serviteurs les ordres de l’Éternel, ton Dieu, à Moïse, son serviteur, pour vous livrer tout le pays et pour en détruire devant vous tous les habitants, et votre présence nous a inspiré une grande crainte pour notre vie: voilà pourquoi nous avons agi de la sorte.\n9:25 Et maintenant nous voici entre tes mains; traite-nous comme tu trouveras bon et juste de nous traiter.\n9:26 Josué agit à leur égard comme il avait été décidé; il les délivra de la main des enfants d’Israël, qui ne les firent pas mourir;\n9:27 mais il les destina dès ce jour à couper le bois et à puiser l’eau pour l’assemblée, et pour l’autel de l’Éternel dans le lieu que l’Éternel choisirait: ce qu’ils font encore aujourd’hui.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JOS09.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Joshua 9:22-27",
+          "context": {
+            "before": "9:21 Ils vivront, leur dirent les chefs. Mais ils furent employés à couper le bois et à puiser l’eau pour toute l’assemblée, comme les chefs le leur avaient dit."
+          }
+        }
+      ]
+    }
+  }
+}

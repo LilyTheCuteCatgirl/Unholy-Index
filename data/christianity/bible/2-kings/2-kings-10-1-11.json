@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-2-kings-10-1-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Jehu arranges the killing of Ahab's descendants and supporters.",
+  "passages": [
+    {
+      "reference": "2 Kings 10:1-11",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:1 Now Ahab had seventy sons in Samaria. Jehu wrote letters and sent them to Samaria, to the rulers of Jezreel, even the elders, and to those who brought up Ahab’s sons, saying,\n10:2 “Now as soon as this letter comes to you, since your master’s sons are with you, and you have chariots and horses, a fortified city also, and armor,\n10:3 select the best and fittest of your master’s sons, set him on his father’s throne, and fight for your master’s house.”\n10:4 But they were exceedingly afraid, and said, “Behold, the two kings didn’t stand before him! How then shall we stand?”\n10:5 He who was over the household, and he who was over the city, the elders also, and those who raised the children, sent to Jehu, saying, “We are your servants, and will do all that you ask us. We will not make any man king. You do that which is good in your eyes.”\n10:6 Then he wrote a letter the second time to them, saying, “If you are on my side, and if you will listen to my voice, take the heads of the men who are your master’s sons, and come to me to Jezreel by tomorrow this time.” Now the king’s sons, being seventy persons, were with the great men of the city, who brought them up.\n10:7 When the letter came to them, they took the king’s sons and killed them, even seventy people, and put their heads in baskets, and sent them to him to Jezreel.\n10:8 A messenger came and told him, “They have brought the heads of the king’s sons.” He said, “Lay them in two heaps at the entrance of the gate until the morning.”\n10:9 In the morning, he went out and stood, and said to all the people, “You are righteous. Behold, I conspired against my master and killed him, but who killed all these?\n10:10 Know now that nothing will fall to the earth of the LORD’s word, which the LORD spoke concerning Ahab’s house. For the LORD has done that which he spoke by his servant Elijah.”\n10:11 So Jehu struck all that remained of Ahab’s house in Jezreel, with all his great men, his familiar friends, and his priests, until he left him no one remaining.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2KI10.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "10:12 He arose and departed, and went to Samaria. As he was at the shearing house of the shepherds on the way,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jéhu organise le meurtre des descendants et partisans d'Achab.",
+      "passages": [
+        {
+          "reference": "2 Rois 10:1-11",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:1 Il y avait dans Samarie soixante-dix fils d’Achab. Jéhu écrivit des lettres qu’il envoya à Samarie aux chefs de Jizreel, aux anciens, et aux gouverneurs des enfants d’Achab. Il y était dit:\n10:2 Maintenant, quand cette lettre vous sera parvenue, puisque vous avez avec vous les fils de votre maître, avec vous les chars et les chevaux, une ville forte et les armes,\n10:3 voyez lequel des fils de votre maître est le meilleur et convient le mieux, mettez-le sur le trône de son père, et combattez pour la maison de votre maître!\n10:4 Ils eurent une très grande peur, et ils dirent: Voici, deux rois n’ont pu lui résister; comment résisterions-nous?\n10:5 Et le chef de la maison, le chef de la ville, les anciens, et les gouverneurs des enfants, envoyèrent dire à Jéhu: Nous sommes tes serviteurs, et nous ferons tout ce que tu nous diras; nous n’établirons personne roi, fais ce qui te semble bon.\n10:6 Jéhu leur écrivit une seconde lettre où il était dit: Si vous êtes à moi et si vous obéissez à ma voix, prenez les têtes de ces hommes, fils de votre maître, et venez auprès de moi demain à cette heure, à Jizreel. Or les soixante-dix fils du roi étaient chez les grands de la ville, qui les élevaient.\n10:7 Quand la lettre leur fut parvenue, ils prirent les fils du roi, et ils égorgèrent ces soixante-dix hommes; puis ils mirent leurs têtes dans des corbeilles, et les envoyèrent à Jéhu, à Jizreel.\n10:8 Le messager vint l’en informer, en disant: Ils ont apporté les têtes des fils du roi. Et il dit: Mettez-les en deux tas à l’entrée de la porte, jusqu’au matin.\n10:9 Le matin, il sortit; et se présentant à tout le peuple, il dit: Vous êtes justes! Voici, moi, j’ai conspiré contre mon maître et je l’ai tué; mais qui a frappé tous ceux-ci?\n10:10 Sachez donc qu’il ne tombera rien à terre de la parole de l’Éternel, de la parole que l’Éternel a prononcée contre la maison d’Achab; l’Éternel accomplit ce qu’il a déclaré par son serviteur Élie.\n10:11 Et Jéhu frappa tous ceux qui restaient de la maison d’Achab à Jizreel, tous ses grands, ses familiers et ses ministres, sans en laisser échapper un seul.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2KI10.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 10:1-11",
+          "context": {
+            "after": "10:12 Puis il se leva, et partit pour aller à Samarie. Arrivé à une maison de réunion des bergers, sur le chemin,"
+          }
+        }
+      ]
+    }
+  }
+}

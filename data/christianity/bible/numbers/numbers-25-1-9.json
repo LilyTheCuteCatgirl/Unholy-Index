@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-numbers-25-1-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "A plague strikes Israel after sexual relations and worship involving Moabite women.",
+  "passages": [
+    {
+      "reference": "Numbers 25:1-9",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25:1 Israel stayed in Shittim; and the people began to play the prostitute with the daughters of Moab;\n25:2 for they called the people to the sacrifices of their gods. The people ate and bowed down to their gods.\n25:3 Israel joined himself to Baal Peor, and the LORD’s anger burned against Israel.\n25:4 The LORD said to Moses, “Take all the chiefs of the people, and hang them up to the LORD before the sun, that the fierce anger of the LORD may turn away from Israel.”\n25:5 Moses said to the judges of Israel, “Everyone kill his men who have joined themselves to Baal Peor.”\n25:6 Behold, one of the children of Israel came and brought to his brothers a Midianite woman in the sight of Moses, and in the sight of all the congregation of the children of Israel, while they were weeping at the door of the Tent of Meeting.\n25:7 When Phinehas, the son of Eleazar, the son of Aaron the priest, saw it, he rose up from the middle of the congregation, and took a spear in his hand.\n25:8 He went after the man of Israel into the pavilion, and thrust both of them through, the man of Israel, and the woman through her body. So the plague was stopped among the children of Israel.\n25:9 Those who died by the plague were twenty-four thousand.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM25.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "25:10 The LORD spoke to Moses, saying,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une épidémie frappe Israël après des rapports sexuels et des pratiques cultuelles avec des Moabites.",
+      "passages": [
+        {
+          "reference": "Nombres 25:1-9",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25:1 Israël demeurait à Sittim; et le peuple commença à se livrer à la débauche avec les filles de Moab.\n25:2 Elles invitèrent le peuple aux sacrifices de leurs dieux; et le peuple mangea, et se prosterna devant leurs dieux.\n25:3 Israël s’attacha à Baal-Peor, et la colère de l’Éternel s’enflamma contre Israël.\n25:4 L’Éternel dit à Moïse: Assemble tous les chefs du peuple, et fais pendre les coupables devant l’Éternel en face du soleil, afin que la colère ardente de l’Éternel se détourne d’Israël.\n25:5 Moïse dit aux juges d’Israël: Que chacun de vous tue ceux de ses gens qui se sont attachés à Baal-Peor.\n25:6 Et voici, un homme des enfants d’Israël vint et amena vers ses frères une Madianite, sous les yeux de Moïse et sous les yeux de toute l’assemblée des enfants d’Israël, tandis qu’ils pleuraient à l’entrée de la tente d’assignation.\n25:7 A cette vue, Phinées, fils d’Éléazar, fils du sacrificateur Aaron, se leva du milieu de l’assemblée, et prit une lance, dans sa main.\n25:8 Il suivit l’homme d’Israël dans sa tente, et il les perça tous les deux, l’homme d’Israël, puis la femme, par le bas-ventre. Et la plaie s’arrêta parmi les enfants d’Israël.\n25:9 Il y en eut vingt-quatre mille qui moururent de la plaie.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM25.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 25:1-9",
+          "context": {
+            "after": "25:10 L’Éternel parla à Moïse, et dit:"
+          }
+        }
+      ]
+    }
+  }
+}

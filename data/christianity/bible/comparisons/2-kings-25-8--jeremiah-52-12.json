@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-2-kings-25-8--jeremiah-52-12-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "The Babylonian commander's arrival in Jerusalem is dated three days apart.",
+  "explanation": "Kings dates the arrival to the seventh day of the fifth month; Jeremiah gives the tenth day of that month.",
+  "passages": [
+    {
+      "reference": "2 Kings 25:8",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Now in the fifth month, on the seventh day of the month, which was the nineteenth year of King Nebuchadnezzar king of Babylon, Nebuzaradan the captain of the guard, a servant of the king of Babylon, came to Jerusalem.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2KI25.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25:6 Then they captured the king and carried him up to the king of Babylon to Riblah; and they passed judgment on him.\n25:7 They killed Zedekiah’s sons before his eyes, then put out Zedekiah’s eyes, bound him in fetters, and carried him to Babylon.",
+        "after": "25:9 He burned the LORD’s house, the king’s house, and all the houses of Jerusalem. He burned every great house with fire.\n25:10 All the army of the Chaldeans, who were with the captain of the guard, broke down the walls around Jerusalem."
+      }
+    },
+    {
+      "reference": "Jeremiah 52:12",
+      "book": "Jeremiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Now in the fifth month, in the tenth day of the month, which was the nineteenth year of King Nebuchadnezzar, king of Babylon, Nebuzaradan the captain of the guard, who stood before the king of Babylon, came into Jerusalem.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JER52.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "52:10 The king of Babylon killed the sons of Zedekiah before his eyes. He also killed all the princes of Judah in Riblah.\n52:11 He put out the eyes of Zedekiah; and the king of Babylon bound him in fetters, and carried him to Babylon, and put him in prison until the day of his death.",
+        "after": "52:13 He burned the LORD’s house, and the king’s house; and all the houses of Jerusalem, even every great house, he burned with fire.\n52:14 All the army of the Chaldeans, who were with the captain of the guard, broke down all the walls of Jerusalem all around."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L'arrivée du commandant babylonien à Jérusalem est datée à trois jours d'écart.",
+      "explanation": "Les Rois datent son arrivée du septième jour du cinquième mois ; Jérémie indique le dixième jour de ce mois.",
+      "passages": [
+        {
+          "reference": "2 Rois 25:8",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Le septième jour du cinquième mois, c’était la dix-neuvième année du règne de Nebucadnetsar, roi de Babylone, Nebuzaradan, chef des gardes, serviteur du roi de Babylone, entra dans Jérusalem.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2KI25.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 25:8",
+          "context": {
+            "before": "25:6 Ils saisirent le roi, et le firent monter vers le roi de Babylone à Ribla; et l’on prononça contre lui une sentence.\n25:7 Les fils de Sédécias furent égorgés en sa présence; puis on creva les yeux à Sédécias, on le lia avec des chaînes d’airain, et on le mena à Babylone.",
+            "after": "25:9 Il brûla la maison de l’Éternel, la maison du roi, et toutes les maisons de Jérusalem; il livra au feu toutes les maisons de quelque importance.\n25:10 Toute l’armée des Chaldéens, qui était avec le chef des gardes, démolit les murailles formant l’enceinte de Jérusalem."
+          }
+        },
+        {
+          "reference": "Jérémie 52:12",
+          "book": "Jérémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Le dixième jour du cinquième mois, c’était la dix-neuvième année du règne de Nebucadnetsar, roi de Babylone, Nebuzaradan, chef des gardes, au service du roi de Babylone, vint à Jérusalem.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JER52.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Jeremiah 52:12",
+          "context": {
+            "before": "52:10 Le roi de Babylone fit égorger les fils de Sédécias en sa présence; il fit aussi égorger tous les chefs de Juda à Ribla.\n52:11 Puis il fit crever les yeux à Sédécias, et le fit lier avec des chaînes d’airain; le roi de Babylone l’emmena à Babylone, et il le tint en prison jusqu’au jour de sa mort.",
+            "after": "52:13 Il brûla la maison de l’Éternel, la maison du roi, et toutes les maisons de Jérusalem; il livra au feu toutes les maisons de quelque importance.\n52:14 Toute l’armée des Chaldéens, qui était avec le chef des gardes, démolit toutes les murailles formant l’enceinte de Jérusalem."
+          }
+        }
+      ]
+    }
+  }
+}

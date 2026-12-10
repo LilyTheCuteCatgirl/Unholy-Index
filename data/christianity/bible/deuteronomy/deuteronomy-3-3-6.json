@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-3-3-6-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Israel destroys Og's towns, including women and children.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 3:3-6",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:3 So the LORD our God also delivered into our hand Og, the king of Bashan, and all his people. We struck him until no one was left to him remaining.\n3:4 We took all his cities at that time. There was not a city which we didn’t take from them: sixty cities, all the region of Argob, the kingdom of Og in Bashan.\n3:5 All these were cities fortified with high walls, gates, and bars, in addition to a great many villages without walls.\n3:6 We utterly destroyed them, as we did to Sihon king of Heshbon, utterly destroying every inhabited city, with the women and the little ones.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU03.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:2 The LORD said to me, “Don’t fear him; for I have delivered him, with all his people and his land, into your hand. You shall do to him as you did to Sihon king of the Amorites, who lived at Heshbon.”",
+        "after": "3:7 But all the livestock, and the plunder of the cities, we took for plunder for ourselves."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Israël détruit les villes d'Og, tuant notamment femmes et enfants.",
+      "passages": [
+        {
+          "reference": "Deutéronome 3:3-6",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:3 Et l’Éternel, notre Dieu, livra encore entre nos mains Og, roi de Basan, avec tout son peuple; nous le battîmes, sans laisser échapper aucun de ses gens.\n3:4 Nous prîmes alors toutes ses villes, et il n’y en eut pas une qui ne tombât en notre pouvoir: soixante villes, toute la contrée d’Argob, le royaume d’Og en Basan.\n3:5 Toutes ces villes étaient fortifiées, avec de hautes murailles, des portes et des barres; il y avait aussi des villes sans murailles en très grand nombre.\n3:6 Nous les dévouâmes par interdit, comme nous l’avions fait à Sihon, roi de Hesbon; nous dévouâmes toutes les villes par interdit, hommes, femmes et petits enfants.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU03.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 3:3-6",
+          "context": {
+            "before": "3:2 L’Éternel me dit: Ne le crains point; car je le livre entre tes mains, lui et tout son peuple, et son pays; tu le traiteras comme tu as traité Sihon, roi des Amoréens, qui habitait à Hesbon.",
+            "after": "3:7 Mais nous pillâmes pour nous tout le bétail et le butin des villes."
+          }
+        }
+      ]
+    }
+  }
+}

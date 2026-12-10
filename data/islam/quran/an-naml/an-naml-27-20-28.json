@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-an-naml-27-20-28-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports a hoopoe delivering detailed information about the kingdom of Sheba.",
+  "explanation": "The hoopoe reports a queen, her throne and her people's worship of the Sun. Solomon sends the bird back with a letter.",
+  "passages": [
+    {
+      "reference": "An-Naml (27:20-28)",
+      "book": "An-Naml",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "20 And he sought among the birds and said: How is it that I see not the hoopoe, or is he among the absent\n21 I verily will punish him with hard punishment or I verily will slay him, or he verily shall bring me a plain excuse\n22 But he was not long in coming, and he said: I have found out (a thing) that thou apprehendest not, and I come unto thee from Sheba with sure tidings\n23 Lo! I found a woman ruling over them, and she hath been given (abundance) of all things, and hers is a mighty throne\n24 I found her and her people worshipping the sun instead of Allah; and Satan maketh their works fairseeming unto them, and debarreth them from the way (of Truth), so that they go not aright\n25 So that they worship not Allah, Who bringeth forth the hidden in the heavens and the earth, and knoweth what ye hide and what ye proclaim\n26 Allah; there is no Allah save Him, the Lord of the Tremendous Throne\n27 (Solomon) said: We shall see whether thou speakest truth or whether thou art of the liars\n28 Go with this my letter and throw it down unto them; then turn away and see what (answer) they return",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19 And (Solomon) smiled, laughing at her speech, and said: My Lord, arouse me to be thankful for Thy favour wherewith Thou hast favoured me and my parents, and to do good that shall be pleasing unto Thee, and include me in (the number of) Thy righteous slaves",
+        "after": "29 (The Queen of Sheba) said (when she received the letter): O chieftains! Lo! there hath been thrown unto me a noble letter"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'une huppe apporte des renseignements détaillés sur le royaume de Saba.",
+      "explanation": "La huppe décrit une reine, son trône et le culte du Soleil pratiqué par son peuple. Salomon renvoie l'oiseau avec une lettre.",
+      "passages": [
+        {
+          "reference": "La fourmi (27:20-28)",
+          "book": "La fourmi",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 27:20-28",
+          "text": "20 il passa en revue l’armée des oiseaux, et dit : Pourquoi ne vois-je pas ici la huppe ? Est-elle absente ?\n21 En vérité, je lui infligerai un dur châtiment, ou bien je la tuerai, à moins qu’elle ne me donne quelque excuse légitime.\n22 En effet elle ne resta pas longtemps sans venir, et dit à Salomon : J’ai appris ce que tu ne sais pas ; je viens de Saba avec des nouvelles certaines.\n23 J’y ai trouvé une femme régnant sur les hommes ; elle possède toute sorte de choses et elle a un grand trône.\n24 J’ai vu qu’elle et son peuple adoraient le soleil à côté de Dieu : Satan a embelli leurs œuvres à leurs yeux ; il les a détournés de la vraie route, en sorte qu’ils ne sont point dirigés,\n25 Et qu’ils n’adorent point ce Dieu qui produit au grand jour les secrets des cieux et de la terre, qui connaît ce que vous cachez et ce que vous publiez ;\n26 Ce Dieu hors lequel il n’y a point de Dieu, possesseur du grand trône.\n27 — Nous verrons, dit Salomon, si tu as dit vrai ou si tu as menti.\n28 — Va-t’en avec cette lettre de ma part ; remets-la-leur, et place-toi à l’écart ; tu verras quelle sera leur réponse.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/27",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/27/20-28?translations=31",
+              "label": "Muhammad Hamidullah · 27:20–28"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Naml (27:20-28)",
+          "context": {
+            "before": "19 Et Salomon sourit à ces paroles de la fourmi, et dit : Seigneur ! fais que je te sois reconnaissant pour les bienfaits dont tu m’as comblé ainsi que mes pères ; fais que je pratique le bien pour te plaire, et assigne-moi une part dans la miséricorde dont tu environnes tes serviteurs vertueux.",
+            "after": "29 La huppe partit et s’acquitta de sa mission. La reine dit aux grands de son royaume : Seigneurs, une lettre illustre vient de m’être remise."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-fussilat-41-27-28-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Threatens disbelievers with severe punishment and an enduring abode in fire.",
+  "passages": [
+    {
+      "reference": "Fussilat (41:27-28)",
+      "book": "Fussilat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "27 But verily We shall cause those who disbelieve to taste an awful doom, and verily We shall requite them the worst of what they used to do\n28 That is the reward of Allah's enemies: the Fire. Therein is their immortal home, payment forasmuch as they denied Our revelations",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25 And We assigned them comrades (in the world), who made their present and their past fairseeming unto them. And the Word concerning nations of the jinn and humankind who passed away before them hath effect for them. Lo! they were ever losers\n26 Those who disbelieve say: Heed not this Qur'an, and drown the hearing of it; haply ye may conquer",
+        "after": "29 And those who disbelieve will say: Our Lord! Show us those who beguiled us of the jinn and humankind. We will place them underneath our feet that they may be among the nethermost\n30 Lo! those who say: Our Lord is Allah, and afterward are upright, the angels descend upon them, saying: Fear not nor grieve, but hear good tidings of the paradise which ye are promised"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace les incroyants d'un châtiment sévère et d'un séjour durable dans le feu.",
+      "passages": [
+        {
+          "reference": "Les développés (41:27-28)",
+          "book": "Les développés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 41:26-28",
+          "text": "26 Nous ferons subir aux infidèles un châtiment terrible.\n27 Nous les rétribuerons selon les plus mauvaises de leurs actions.\n28 La récompense des ennemis de Dieu, c’est le feu ; il leur servira d’éternelle demeure, parce qu’ils ont nié nos signes.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/41",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/41/27-28?translations=31",
+              "label": "Muhammad Hamidullah · 41:27–28"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Fussilat (41:27-28)",
+          "context": {
+            "before": "24 Nous leur avions attaché des compagnons inséparables qui ont tout embelli à leurs yeux. La sentence accomplie sur des générations qui les ont précédés, hommes et génies, sera aussi accomplie sur eux, et ils seront perdus.\n25 Les infidèles disent : N’écoutez pas la lecture du Koran, ou bien : Parlez haut pour couvrir la voix de ceux qui le lisent.",
+            "after": "29 Ils crieront alors : Seigneur, montre-nous ceux qui nous avaient égarés, hommes ou génies ; nous les jetterons sous nos pieds, afin qu’ils soient abaissés.\n30 Mais ceux qui s’écrient : Notre Seigneur est Dieu, et qui s’acheminent vers lui, reçoivent les visites des anges, qui leur disent : Ne craignez rien et ne vous affligez pas ; réjouissez-vous du paradis qui vous a été promis."
+          }
+        }
+      ]
+    }
+  }
+}

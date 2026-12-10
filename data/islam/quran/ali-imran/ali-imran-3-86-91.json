@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ali-imran-3-86-91-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Describes curses and punishment for those who reject faith after believing, with an exception for repentance.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:86-91)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "86 How shall Allah guide a people who disbelieved after their belief and (after) they bore witness that the messenger is true and after clear proofs (of Allah's Sovereignty) had come unto them. And Allah guideth not wrongdoing folk\n87 As for such, their guerdon is that on them rests the curse of Allah and of angels and of men combined\n88 They will abide therein. Their doom will not be lightened, neither will they be reprieved\n89 Save those who afterward repent and do right. Lo! Allah is Forgiving, Merciful\n90 Lo! those who disbelieve after their (profession of) belief, and afterward grow violent in disbelief: their repentance will not be accepted. And such are those who are astray\n91 Lo! those who disbelieve, and die in disbelief, the (whole) earth full of gold would not be accepted from such an one if it were offered as a ransom (for his soul). Theirs will be a painful doom and they will have no helpers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "85 And whoso seeketh as religion other than the Surrender (to Allah) it will not be accepted from him, and he will be a loser in the Hereafter",
+        "after": "92 Ye will not attain unto piety until ye spend of that which ye love. And whatsoever ye spend, Allah is Aware thereof"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit malédictions et châtiments pour ceux rejetant la foi après avoir cru, sauf repentir.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:86-91)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 3:80-85",
+          "text": "80 Comment Dieu dirigerait-il dans le sentier droit ceux qui, après avoir cru et rendu témoignage à la vérité de l’apôtre, après avoir été témoins des signes, retournent à l’infidélité ? Dieu ne conduit point les pervers.\n81 Leur récompense sera la malédiction de Dieu, des anges et de tous les hommes.\n82 Ils en seront éternellement couverts. Leur supplice ne s’adoucira point, et Dieu ne jettera pas un seul regard sur eux.\n83 Il n’en sera pas de même de ceux qui reviendront au Seigneur par leur repentir et qui feront le bien, car Dieu est indulgent et miséricordieux.\n84 Ceux qui redeviennent infidèles après avoir cru, et qui ne font ensuite qu’accroître leur infidélité, le repentir de ceux-là ne sera point accueilli, et ils resteront dans l’égarement.\n85 Pour ceux qui sont infidèles et meurent infidèles, autant d’or que la terre en peut contenir ne saurait les racheter du châtiment cruel. Ils n’auront point de défenseur.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/3/86-91?translations=31",
+              "label": "Muhammad Hamidullah · 3:86–91"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ali 'Imran (3:86-91)",
+          "context": {
+            "before": "79 Quiconque désire un autre culte que la résignation à la volonté de Dieu (islam), ce culte ne sera point reçu de lui, et il sera dans l’autre monde du nombre des malheureux.",
+            "after": "86 Vous n’atteindrez à la piété parfaite que lorsque vous aurez fait l’aumône de ce que vous chérissez le plus. Tout ce que vous aurez donné, Dieu le saura."
+          }
+        }
+      ]
+    }
+  }
+}

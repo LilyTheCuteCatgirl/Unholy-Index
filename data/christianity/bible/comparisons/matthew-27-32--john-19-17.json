@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-matthew-27-32--john-19-17-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["conflicting-accounts"],
+  "description": "The crucifixion narratives identify different bearers of Jesus' cross.",
+  "explanation": "Matthew describes Simon of Cyrene being compelled to carry the cross; John describes Jesus going out carrying his cross.",
+  "passages": [
+    {
+      "reference": "Matthew 27:32",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "As they came out, they found a man of Cyrene, Simon by name, and they compelled him to go with them, that he might carry his cross.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT27.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "27:30 They spat on him, and took the reed and struck him on the head.\n27:31 When they had mocked him, they took the robe off him, and put his clothes on him, and led him away to crucify him.",
+        "after": "27:33 When they came to a place called “Golgotha”, that is to say, “The place of a skull,”\n27:34 they gave him sour wine to drink mixed with gall. When he had tasted it, he would not drink."
+      }
+    },
+    {
+      "reference": "John 19:17",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "He went out, bearing his cross, to the place called “The Place of a Skull”, which is called in Hebrew, “Golgotha”,",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JHN19.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:15 They cried out, “Away with him! Away with him! Crucify him!” Pilate said to them, “Shall I crucify your King?” The chief priests answered, “We have no king but Caesar!”\n19:16 So then he delivered him to them to be crucified. So they took Jesus and led him away.",
+        "after": "19:18 where they crucified him, and with him two others, on either side one, and Jesus in the middle.\n19:19 Pilate wrote a title also, and put it on the cross. There was written, “JESUS OF NAZARETH, THE KING OF THE JEWS.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les récits de la crucifixion nomment différents porteurs de la croix de Jésus.",
+      "explanation": "Matthieu décrit Simon de Cyrène contraint de porter la croix ; Jean décrit Jésus sortant en portant sa croix.",
+      "passages": [
+        {
+          "reference": "Matthieu 27:32",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Lorsqu’ils sortirent, ils rencontrèrent un homme de Cyrène, appelé Simon, et ils le forcèrent à porter la croix de Jésus.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT27.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 27:32",
+          "context": {
+            "before": "27:30 Et ils crachaient contre lui, prenaient le roseau, et frappaient sur sa tête.\n27:31 Après s’être ainsi moqués de lui, ils lui ôtèrent le manteau, lui remirent ses vêtements, et l’emmenèrent pour le crucifier.",
+            "after": "27:33 Arrivés au lieu nommé Golgotha, ce qui signifie lieu du crâne,\n27:34 ils lui donnèrent à boire du vin mêlé de fiel; mais, quand il l’eut goûté, il ne voulut pas boire."
+          }
+        },
+        {
+          "reference": "Jean 19:17",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Jésus, portant sa croix, arriva au lieu du crâne, qui se nomme en hébreu Golgotha.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JHN19.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 19:17",
+          "context": {
+            "before": "19:15 Mais ils s’écrièrent: Ote, ôte, crucifie-le! Pilate leur dit: Crucifierai-je votre roi? Les principaux sacrificateurs répondirent: Nous n’avons de roi que César.\n19:16 Alors il le leur livra pour être crucifié. Ils prirent donc Jésus, et l’emmenèrent.",
+            "after": "19:18 C’est là qu’il fut crucifié, et deux autres avec lui, un de chaque côté, et Jésus au milieu.\n19:19 Pilate fit une inscription, qu’il plaça sur la croix, et qui était ainsi conçue: Jésus de Nazareth, roi des Juifs."
+          }
+        }
+      ]
+    }
+  }
+}

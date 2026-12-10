@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-7-19-24-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["scientific-tensions"],
+  "description": "Describes floodwaters covering all high mountains and destroying land animals outside the ark.",
+  "explanation": "The account says all high mountains under heaven are covered and land-dwelling creatures outside the ark die. Geological and biological evidence does not support such a global flood in human history.",
+  "passages": [
+    {
+      "reference": "Genesis 7:19-24",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:19 The waters rose very high on the earth. All the high mountains that were under the whole sky were covered.\n7:20 The waters rose fifteen cubits higher, and the mountains were covered.\n7:21 All flesh died that moved on the earth, including birds, livestock, animals, every creeping thing that creeps on the earth, and every man.\n7:22 All on the dry land, in whose nostrils was the breath of the spirit of life, died.\n7:23 Every living thing was destroyed that was on the surface of the ground, including man, livestock, creeping things, and birds of the sky. They were destroyed from the earth. Only Noah was left, and those who were with him in the ship.\n7:24 The waters flooded the earth one hundred fifty days.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN07.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:18 The waters rose, and increased greatly on the earth; and the ship floated on the surface of the waters."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit des eaux couvrant toutes les hautes montagnes et détruisant les animaux terrestres hors de l'arche.",
+      "explanation": "Le récit affirme que toutes les hautes montagnes sous le ciel sont couvertes et que les êtres terrestres hors de l'arche meurent. Les données géologiques et biologiques ne montrent pas un tel déluge mondial durant l'histoire humaine.",
+      "passages": [
+        {
+          "reference": "Genèse 7:19-24",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:19 Les eaux grossirent de plus en plus, et toutes les hautes montagnes qui sont sous le ciel entier furent couvertes.\n7:20 Les eaux s’élevèrent de quinze coudées au-dessus des montagnes, qui furent couvertes.\n7:21 Tout ce qui se mouvait sur la terre périt, tant les oiseaux que le bétail et les animaux, tout ce qui rampait sur la terre, et tous les hommes.\n7:22 Tout ce qui avait respiration, souffle de vie dans ses narines, et qui était sur la terre sèche, mourut.\n7:23 Tous les êtres qui étaient sur la face de la terre furent exterminés, depuis l’homme jusqu’au bétail, aux reptiles et aux oiseaux du ciel: ils furent exterminés de la terre. Il ne resta que Noé, et ce qui était avec lui dans l’arche.\n7:24 Les eaux furent grosses sur la terre pendant cent cinquante jours.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN07.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 7:19-24",
+          "context": {
+            "before": "7:18 Les eaux grossirent et s’accrurent beaucoup sur la terre, et l’arche flotta sur la surface des eaux."
+          }
+        }
+      ]
+    }
+  }
+}

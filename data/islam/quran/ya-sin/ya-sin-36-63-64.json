@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ya-sin-36-63-64-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Commands the condemned to enter hell because of disbelief.",
+  "passages": [
+    {
+      "reference": "Ya-Sin (36:63-64)",
+      "book": "Ya-Sin",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "63 This is hell which ye were promised (if ye followed him)\n64 Burn therein this day for that ye disbelieved",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "61 But that ye worship Me? That was the right path\n62 Yet he hath led astray of you a great multitude. Had ye then no sense",
+        "after": "65 This day We seal up their mouths, and their hands speak out to Us and their feet bear witness as to what they used to earn\n66 And had We willed, We verily could have quenched their eyesight so that they should struggle for the way. Then how could they have seen"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux condamnés d'entrer en enfer pour leur incroyance.",
+      "passages": [
+        {
+          "reference": "Ya. sin. (36:63-64)",
+          "book": "Ya. sin.",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 36:63-64",
+          "text": "63 Voilà la géhenne qu’on vous promettait.\n64 Aujourd’hui chauffez-vous à son feu, pour prix de vos œuvres.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/36",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/36/63-64?translations=31",
+              "label": "Muhammad Hamidullah · 36:63–64"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ya-Sin (36:63-64)",
+          "context": {
+            "before": "61 Adorez-moi, c’est le sentier droit.\n62 Il a séduit une grande partie d’entre vous. Ne l’avez-vous pas compris ?",
+            "after": "65 Aujourd’hui nous apposerons un sceau sur leurs lèvres ; leurs mains nous parleront seules, et leurs pieds témoigneront de leurs actions.\n66 Si nous voulions, nous leur ôterions la vue ; ils s’élanceraient alors précipitamment sur le chemin ; .mais comment le verront-ils ?"
+          }
+        }
+      ]
+    }
+  }
+}

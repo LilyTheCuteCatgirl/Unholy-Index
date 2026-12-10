@@ -1,0 +1,65 @@
+{
+  "id": "islam-quran-at-tariq-86-5-7-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["scientific-tensions"],
+  "description": "The passage asks people to consider their origin and describes a fluid coming from between the loins and the ribs.",
+  "explanation": "Pickthall places the fluid between the loins and ribs. Kazimirski describes a drop emerging from the loins and the bones of the chest. Sperm are produced in the testes, and most seminal fluid comes from the seminal vesicles and prostate.",
+  "sources": [
+    {
+      "url": "https://my.clevelandclinic.org/health/body/semen",
+      "label": "my.clevelandclinic.org"
+    }
+  ],
+  "passages": [
+    {
+      "reference": "At-Tariq (86:5-7)",
+      "book": "At-Tariq",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "5 So let man consider from what he is created\n6 He is created from a gushing fluid\n7 That issued from between the loins and ribs",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3 The piercing Star\n4 No human soul but hath a guardian over it",
+        "after": "8 Lo! He verily is Able to return him (unto life)\n9 On the day when hidden thoughts shall be searched out"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage invite l’être humain à considérer son origine et décrit un liquide sortant d’entre les reins et les os de la poitrine.",
+      "explanation": "Pickthall situe le liquide entre les reins et les côtes. Kazimirski décrit une goutte sortant des reins et des os de la poitrine. Les spermatozoïdes sont produits dans les testicules, et l’essentiel du liquide séminal provient des vésicules séminales et de la prostate.",
+      "passages": [
+        {
+          "reference": "L’étoile nocturne (86:5-7)",
+          "book": "L’étoile nocturne",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 86:5-7",
+          "text": "5 Que l’homme considère de quoi il a été créé :\n6 D’une goutte d’eau répandue,\n7 Sortie des reins et des os de la poitrine.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/86",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/86/5-7?translations=31",
+              "label": "Muhammad Hamidullah · 86:5–7"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tariq (86:5-7)",
+          "context": {
+            "before": "3 C’est l’étoile qui lance des dards.\n4 Toute rame a un gardien qui la surveille.",
+            "after": "8 Certainement Dieu peut le ressusciter,\n9 Le jour ou tout ce qui est caché sera dévoilé,"
+          }
+        }
+      ]
+    }
+  }
+}

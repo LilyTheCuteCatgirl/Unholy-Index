@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-qamar-54-47-48-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes criminals being dragged on their faces into fire.",
+  "passages": [
+    {
+      "reference": "Al-Qamar (54:47-48)",
+      "book": "Al-Qamar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "47 Lo! the guilty are in error and madness\n48 On the day when they are dragged into the Fire upon their faces (it is said unto them): Feel the touch of hell",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "45 The hosts will all be routed and will turn and flee\n46 Nay, but the Hour (of doom) is their appointed tryst, and the Hour will be more wretched and more bitter (than their earthly failure)",
+        "after": "49 Lo! We have created every thing by measure\n50 And Our commandment is but one (commandment), as the twinkling of an eye"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les criminels traînés sur le visage dans le feu.",
+      "passages": [
+        {
+          "reference": "La lune (54:47-48)",
+          "book": "La lune",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 54:47-48",
+          "text": "47 Les coupables sont plongés dans l’égarement et dans la folie.\n48 Le jour où ils seront traîner leurs fronts par terre dans le feu de l’enfer, on leur criera : Éprouvez le contact de l’enfer.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/54/47-48?translations=31",
+              "label": "Muhammad Hamidullah · 54:47–48"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Qamar (54:47-48)",
+          "context": {
+            "before": "45 Bientôt ce grand nombre sera dispersé ; ils tourneront tous le dos.\n46 L’heure du jugement sera leur rendez-vous. Oh ! que l’heure sera douloureuse et amère !",
+            "after": "49 Nous avons créé toutes choses d’après une certaine mesure.\n50 Notre ordre n’était qu’un seul mot, rapide comme un clignement d’œil."
+          }
+        }
+      ]
+    }
+  }
+}

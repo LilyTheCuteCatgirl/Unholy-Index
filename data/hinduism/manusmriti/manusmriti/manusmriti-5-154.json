@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-5-154-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Requires a faithful wife to revere even a morally deficient or unfaithful husband.",
+  "passages": [
+    {
+      "reference": "Manusmriti 5.154",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "Though destitute of virtue, or seeking pleasure (elsewhere), or devoid of good qualities, (yet) a husband must be constantly worshipped as a god by a faithful wife.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:152 For the sake of procuring good fortune to (brides), the recitation of benedictory texts (svastyayana), and the sacrifice to the Lord of creatures (Pragapati) are used at weddings; (but) the betrothal (by the father or guardian) is the cause of (the husband's) dominion (over his wife).\n5:153 The husband who wedded her with sacred texts, always gives happiness to his wife, both in season and out of season, in this world and in the next.",
+        "after": "5:155 No sacrifice, no vow, no fast must be performed by women apart (from their husbands); if a wife obeys her husband, she will for that (reason alone) be exalted in heaven.\n5:156 A faithful wife, who desires to dwell (after death) with her husband, must never do anything that might displease him who took her hand, whether he be alive or dead."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exige qu'une épouse fidèle vénère même un mari immoral ou infidèle.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 5.154",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "Même indigne, débauché, dépourvu de qualités, un époux doit toujours être révéré comme un dieu par une femme vertueuse.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre5.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 5.154",
+          "context": {
+            "before": "5:152 La formule de bénédiction et le sacrifice au Seigneur des créatures sont usités dans les mariages pour appeler sur les (mariées) la prospérité ; mais l'autorité (du mari) repose sur le don (de la femme par son père).\n5:153 L'époux dont l'hymen a été célébré avec les prières d'usage procure toujours à sa femme, en temps opportun ou hors de saison, la félicité en ce monde et dans l'autre.",
+            "after": "5:155 Pour les femmes il n'existe ni sacrifice, ni vœux, ni jeûne à part ; une femme qui obéit à son mari sera par ce seul fait exaltée au ciel.\n5:156 Une femme vertueuse qui désire (être réunie) dans un autre monde à son mari, ne doit rien faire qui lui déplaise de son vivant ou après sa mort."
+          }
+        }
+      ]
+    }
+  }
+}

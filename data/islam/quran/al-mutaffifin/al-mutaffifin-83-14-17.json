@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-mutaffifin-83-14-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes rejecters barred from their Lord and entering hell.",
+  "passages": [
+    {
+      "reference": "Al-Mutaffifin (83:14-17)",
+      "book": "Al-Mutaffifin",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "14 Nay, but that which they have earned is rust upon their hearts\n15 Nay, but surely on that day they will be covered from (the mercy of) their Lord\n16 Then lo! they verily will burn in hell\n17 And it will be said (unto them): This is that which ye used to deny",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13 Who, when thou readest unto him Our revelations, saith: (Mere) fables of the men of old",
+        "after": "18 Nay, but the record of the righteous is in 'Illiyin"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit ceux rejetant la foi privés de leur Seigneur et entrant en enfer.",
+      "passages": [
+        {
+          "reference": "Les fraudeurs (83:14-17)",
+          "book": "Les fraudeurs",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 83:14-17",
+          "text": "14 Non. — Mais leurs mauvaises œuvres ont jeté un voile sur leurs cœurs.\n15 Assurément, ce jour-là ils seront séparés de la vue de leur Seigneur par un voile ;\n16 Ensuite ils seront précipités dans l’enfer.\n17 On leur dira : Voilà le châtiment que vous traitiez de mensonge.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/83",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/83/14-17?translations=31",
+              "label": "Muhammad Hamidullah · 83:14–17"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mutaffifin (83:14-17)",
+          "context": {
+            "before": "13 Eux qui, lorsqu’on leur récite nos versets, disent : Ce sont des contes des anciens.",
+            "after": "18 Assurément, la liste des justes est dans l’Illioun."
+          }
+        }
+      ]
+    }
+  }
+}

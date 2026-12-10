@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-47-19-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Joseph acquires the Egyptians and their land for Pharaoh during famine.",
+  "passages": [
+    {
+      "reference": "Genesis 47:19-23",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "47:19 Why should we die before your eyes, both we and our land? Buy us and our land for bread, and we and our land will be servants to Pharaoh. Give us seed, that we may live, and not die, and that the land won’t be desolate.”\n47:20 So Joseph bought all the land of Egypt for Pharaoh, for every man of the Egyptians sold his field, because the famine was severe on them, and the land became Pharaoh’s.\n47:21 As for the people, he moved them to the cities from one end of the border of Egypt even to the other end of it.\n47:22 Only he didn’t buy the land of the priests, for the priests had a portion from Pharaoh, and ate their portion which Pharaoh gave them. That is why they didn’t sell their land.\n47:23 Then Joseph said to the people, “Behold, I have bought you and your land today for Pharaoh. Behold, here is seed for you, and you shall sow the land.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN47.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "47:18 When that year was ended, they came to him the second year, and said to him, “We will not hide from my lord how our money is all spent, and the herds of livestock are my lord’s. There is nothing left in the sight of my lord, but our bodies, and our lands.",
+        "after": "47:24 It will happen at the harvests, that you shall give a fifth to Pharaoh, and four parts will be your own, for seed of the field, for your food, for them of your households, and for food for your little ones.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Pendant la famine, Joseph acquiert les Égyptiens et leurs terres pour Pharaon.",
+      "passages": [
+        {
+          "reference": "Genèse 47:19-23",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "47:19 Pourquoi mourrions-nous sous tes yeux, nous et nos terres? Achète-nous avec nos terres contre du pain, et nous appartiendrons à mon seigneur, nous et nos terres. Donne-nous de quoi semer, afin que nous vivions et que nous ne mourions pas, et que nos terres ne soient pas désolées.\n47:20 Joseph acheta toutes les terres de l’Égypte pour Pharaon; car les Égyptiens vendirent chacun leur champ, parce que la famine les pressait. Et le pays devint la propriété de Pharaon.\n47:21 Il fit passer le peuple dans les villes, d’un bout à l’autre des frontières de l’Égypte.\n47:22 Seulement, il n’acheta point les terres des prêtres, parce qu’il y avait une loi de Pharaon en faveur des prêtres, qui vivaient du revenu que leur assurait Pharaon: c’est pourquoi ils ne vendirent point leurs terres.\n47:23 Joseph dit au peuple: Je vous ai achetés aujourd’hui avec vos terres, pour Pharaon; voici pour vous de la semence, et vous pourrez ensemencer le sol.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN47.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 47:19-23",
+          "context": {
+            "before": "47:18 Lorsque cette année fut écoulée, ils vinrent à Joseph l’année suivante, et lui dirent: Nous ne cacherons point à mon seigneur que l’argent est épuisé, et que les troupeaux de bétail ont été amenés à mon seigneur; il ne reste devant mon seigneur que nos corps et nos terres.",
+            "after": "47:24 A la récolte, vous donnerez un cinquième à Pharaon, et vous aurez les quatre autres parties, pour ensemencer les champs, et pour vous nourrir avec vos enfants et ceux qui sont dans vos maisons."
+          }
+        }
+      ]
+    }
+  }
+}

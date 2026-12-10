@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-2-kings-13-20-21-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports a dead man reviving after touching Elisha's bones.",
+  "explanation": "A body thrown into Elisha's tomb touches his bones, comes back to life and stands upright.",
+  "passages": [
+    {
+      "reference": "2 Kings 13:20-21",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13:20 Elisha died, and they buried him. Now the bands of the Moabites invaded the land at the coming in of the year.\n13:21 As they were burying a man, behold, they saw a band of raiders; and they threw the man into Elisha’s tomb. As soon as the man touched Elisha’s bones, he revived, and stood up on his feet.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2KI13.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13:18 He said, “Take the arrows;” and he took them. He said to the king of Israel, “Strike the ground;” and he struck three times, and stopped.\n13:19 The man of God was angry with him, and said, “You should have struck five or six times. Then you would have struck Syria until you had consumed it, but now you will strike Syria just three times.”",
+        "after": "13:22 Hazael king of Syria oppressed Israel all the days of Jehoahaz.\n13:23 But the LORD was gracious to them, and had compassion on them, and favored them because of his covenant with Abraham, Isaac, and Jacob, and would not destroy them and he didn’t cast them from his presence as yet."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un mort revient à la vie en touchant les os d'Élisée.",
+      "explanation": "Un corps jeté dans le tombeau d'Élisée touche ses os, revient à la vie et se tient debout.",
+      "passages": [
+        {
+          "reference": "2 Rois 13:20-21",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13:20 Élisée mourut, et on l’enterra. L’année suivante, des troupes de Moabites pénétrèrent dans le pays.\n13:21 Et comme on enterrait un homme, voici, on aperçut une de ces troupes, et l’on jeta l’homme dans le sépulcre d’Élisée. L’homme alla toucher les os d’Élisée, et il reprit vie et se leva sur ses pieds.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2KI13.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 13:20-21",
+          "context": {
+            "before": "13:18 Élisée dit encore: Prends les flèches. Et il les prit. Élisée dit au roi d’Israël: Frappe contre terre. Et il frappa trois fois, et s’arrêta.\n13:19 L’homme de Dieu s’irrita contre lui, et dit: Il fallait frapper cinq ou six fois; alors tu aurais battu les Syriens jusqu’à leur extermination; maintenant tu les battras trois fois.",
+            "after": "13:22 Hazaël, roi de Syrie, avait opprimé Israël pendant toute la vie de Joachaz.\n13:23 Mais l’Éternel leur fit miséricorde et eut compassion d’eux, il tourna sa face vers eux à cause de son alliance avec Abraham, Isaac et Jacob, il ne voulut pas les détruire, et jusqu’à présent il ne les a pas rejetés de sa face."
+          }
+        }
+      ]
+    }
+  }
+}

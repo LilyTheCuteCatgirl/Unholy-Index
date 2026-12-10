@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-yunus-10-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes boiling drink and painful punishment for disbelief.",
+  "passages": [
+    {
+      "reference": "Yunus (10:4)",
+      "book": "Yunus",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Unto Him is the return of all of you; it is a promise of Allah in truth. Lo! He produceth creation, then reproduceth it, that He may reward those who believe and do good works with equity; while, as for those who disbelieve, theirs will be a boiling drink and painful doom because they disbelieved",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2 Is it a wonder for mankind that We have inspired a man among them, saying: Warn mankind and bring unto those who believe the good tidings that they have a sure footing with their Lord? The disbelievers say: Lo! this is a mere wizard\n3 Lo! your Lord is Allah Who created the heavens and the earth in six Days, then He established Himself upon the Throne, directing all things. There is no intercessor (with Him) save after His permission. That is Allah, your Lord, so worship Him. Oh, will ye not remind",
+        "after": "5 He it is Who appointed the sun a splendour and the moon a light, and measured for her stages, that ye might know the number of the years, and the reckoning. Allah created not (all) that save in truth. He detaileth the revelations for people who have knowledge\n6 Lo! in the difference of day and night and all that Allah hath created in the heavens and the earth are portents, verily, for folk who ward off (evil)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit une boisson bouillante et un châtiment douloureux pour l'incroyance.",
+      "passages": [
+        {
+          "reference": "Jonas (10:4)",
+          "book": "Jonas",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 10:4",
+          "text": "Vous retournerez tous à lui. Telle est la promesse véritable de Dieu ; il fait émaner la création, et puis il la fait rentrer, pour récompenser ceux qui croient, qui font le bien avec toute équité. Ceux qui ne croient pas auront pour breuvage l’eau bouillante, et un châtiment douloureux pour prix de leur incrédulité.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/10",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/10/4?translations=31",
+              "label": "Muhammad Hamidullah · 10:4"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Yunus (10:4)",
+          "context": {
+            "before": "2 Les hommes s’étonnent-ils de ce que nous avons accordé la révélation à un homme pris parmi eux, en lui disant : Avertis les hommes, et annonce à ceux qui croient qu’ils ont auprès de Dieu la préséance méritée par leur foi ? Les infidèles disent : Cet homme est un sorcier avéré.\n3 Votre Seigneur est ce Dieu qui créa les cieux et la terre en six jours, et s’assit ensuite sur le trône pour traiter les affaires de l’univers. Il n’y a point d’intercesseur auprès de lui, sauf quand il le permet. C’est Dieu votre Seigneur, adorez-le. N’y réfléchirez-vous pas ?",
+            "after": "5 C’est lui qui a établi le soleil pour répandre la clarté et la lune pour donner la lumière, qui a détermine les phases de celle-ci afin que vous connaissiez le nombre des années et leur comput. Dieu n’a point créé tout cela en vain, mais dans un but sérieux ; il explique ses signes à ceux qui comprennent.\n6 Et certes, dans l’alternative du jour et de la nuit, et dans tout ce que Dieu a créé, il y a des signes d’avertissement pour ceux qui craignent."
+          }
+        }
+      ]
+    }
+  }
+}

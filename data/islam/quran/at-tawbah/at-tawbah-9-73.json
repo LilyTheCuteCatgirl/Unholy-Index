@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tawbah-9-73-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "The verse addresses the Prophet, ordering him to strive against disbelievers and hypocrites and to be harsh with them. It names hell as their destination.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:73)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O Prophet! Strive against the disbelievers and the hypocrites! Be harsh with them. Their ultimate abode is hell, a hapless journey's end",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "71 And the believers, men and women, are protecting friends one of another; they enjoin the right and forbid the wrong, and they establish worship and they pay the poor-due, and they obey Allah and His messenger. As for these, Allah will have mercy on them. Lo! Allah is Mighty, Wise\n72 Allah promiseth to the believers, men and women, Gardens underneath which rivers flow, wherein they will abide - blessed dwellings in Gardens of Eden. And - greater (far)! - acceptance from Allah. That is the supreme triumph",
+        "after": "74 They swear by Allah that they said nothing (wrong), yet they did say the word of disbelief, and did disbelieve after their Surrender (to Allah). And they purposed that which they could not attain, and they sought revenge only that Allah by His messenger should enrich them of His bounty. If they repent it will be better for them; and if they turn away, Allah will afflict them with a painful doom in the world and the Hereafter, and they have no protecting friend nor helper in the earth\n75 And of them is he who made a covenant with Allah (saying): If He give us of His bounty we will give alms and become of the righteous"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le verset s’adresse au Prophète : il lui ordonne de lutter contre les incroyants et les hypocrites, et de les traiter avec dureté. Il leur assigne l’enfer pour demeure.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:73)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 9:74",
+          "text": "O prophète ! Combats les hypocrites et les infidèles, traite-les avec rigueur. La géhenne est leur demeure. Quel détestable séjour !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/9/73?translations=31",
+              "label": "Muhammad Hamidullah · 9:73"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tawbah (9:73)",
+          "context": {
+            "before": "72 Les croyants, hommes et femmes, sont amis les uns des autres ; ils se recommandent mutuellement le bien et s’interdiront mutuellement le mal ; ils observent la prière, font l’aumône, obéissent à Dieu et à son apôtre. Dieu aura pitié d’eux, car Dieu est puissant et sage.\n73 Dieu a promis aux croyants, hommes et femmes, les jardins arrosés par des cours d’eau ; ils y demeureront éternellement, il leur a promis des habitations charmantes dans les jardins d’Eden. La satisfaction de Dieu est quelque chose de plus grand encore ; c’est un bonheur immense.",
+            "after": "75 Ils jurent par le nom de Dieu de n’avoir pas dit telle chose, et cependant ils ont dit la parole de l’incrédulité, ils sont devenus infidèles après avoir embrasse l’islam. Ils ont formé un dessein, mais ne l’ont point accompli, et ils ne l’ont formé que parce que Dieu et son apôtre les ont enrichis par l’effet de leur bonté. S’ils se convertissent, cela leur sera plus avantageux ; mais, s’ils tergiversent, Dieu les châtiera d’un châtiment douloureux dans ce monde et dans l’autre. Sur toute la terre ils ne trouveront ni protection ni aide.\n76 Il en est parmi eux qui avaient pris cet engagement avec Dieu : S’il nous accorde des dons de sa grâce, nous ferons l’aumône et nous serons justes."
+          }
+        }
+      ]
+    }
+  }
+}

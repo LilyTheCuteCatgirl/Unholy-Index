@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-psalms-137-8-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "children-rights"],
+  "description": "A lament blesses those who kill Babylonian infants in revenge.",
+  "passages": [
+    {
+      "reference": "Psalms 137:8-9",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "137:8 Daughter of Babylon, doomed to destruction, he will be happy who repays you, as you have done to us.\n137:9 Happy shall he be, who takes and dashes your little ones against the rock.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/PSA137.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "137:6 Let my tongue stick to the roof of my mouth if I don’t remember you, if I don’t prefer Jerusalem above my chief joy.\n137:7 Remember, LORD, against the children of Edom in the day of Jerusalem, who said, “Raze it! Raze it even to its foundation!”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une lamentation bénit ceux qui tuent les nourrissons babyloniens par vengeance.",
+      "passages": [
+        {
+          "reference": "Psaumes 137:8-9",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "137:8 Fille de Babylone, la dévastée, Heureux qui te rend la pareille, Le mal que tu nous as fait!\n137:9 Heureux qui saisit tes enfants, Et les écrase sur le roc!",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/PSA137.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Psalms 137:8-9",
+          "context": {
+            "before": "137:6 Que ma langue s’attache à mon palais, Si je ne me souviens de toi, Si je ne fais de Jérusalem Le principal sujet de ma joie!\n137:7 Éternel, souviens-toi des enfants d’Édom, Qui, dans la journée de Jérusalem, Disaient: Rasez, rasez Jusqu’à ses fondements!"
+          }
+        }
+      ]
+    }
+  }
+}

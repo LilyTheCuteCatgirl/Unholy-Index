@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-219-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-restrictions"],
+  "description": "Describes intoxicants and gambling as containing greater sin than benefit.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:219)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "They question thee about strong drink and games of chance. Say: In both is great sin, and (some) utility for men; but the sin of them is greater than their usefulness. And they ask thee what they ought to spend. Say: that which is superfluous. Thus Allah maketh plain to you (His) revelations, that haply ye may reflect",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "217 They question thee (O Muhammad) with regard to warfare in the sacred month. Say: Warfare therein is a great (transgression), but to turn (men) from the way of Allah, and to disbelieve in Him and in the Inviolable Place of Worship, and to expel His people thence, is a greater with Allah; for persecution is worse than killing. And they will not cease from fighting against you till they have made you renegades from your religion, if they can. And whoso becometh a renegade and dieth in his disbelief: such are they whose works have fallen both in the world and the Hereafter. Such are rightful owners of the Fire: they will abide therein\n218 Lo! those who believe, and those who emigrate (to escape the persecution) and strive in the way of Allah, these have hope of Allah's mercy. Allah is Forgiving, Merciful",
+        "after": "220 Upon the world and the Hereafter. And they question thee concerning orphans. Say: To improve their lot is best. And if ye mingle your affairs with theirs, then (they are) your brothers. Allah knoweth him who spoileth from him who improveth. Had Allah willed He could have overburdened you. Allah is Mighty, Wise\n221 Wed not idolatresses till they believe; for lo! a believing bondwoman is better than an idolatress though she please you; and give not your daughters in marriage to idolaters till they believe, for lo! a believing slave is better than an idolater though he please you. These invite unto the Fire, and Allah inviteth unto the Garden, and unto forgiveness by His grace, and expoundeth His revelations to mankind that haply they may remember"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les boissons enivrantes et les jeux d'argent comme contenant davantage de péché que de bénéfice.",
+      "passages": [
+        {
+          "reference": "La vache (2:219)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:216-217",
+          "text": "216 Ils t’interrogeront sur le vin et le jeu. Dis-leur : Dans l’un comme dans l’autre il y a du mal et des avantages pour les hommes, mais le mal l’emporte sur les avantages qu’ils procurent. Ils t’interrogeront aussi sur ce qu’ils doivent dépenser en largesses.\n217 Réponds-leur : Donnez votre superflu. C’est ainsi que Dieu vous explique ses signes, afin que vous méditiez",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/219?translations=31",
+              "label": "Muhammad Hamidullah · 2:219"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:219)",
+          "context": {
+            "before": "214 Ils t’interrogeront sur le mois sacré, sur la guerre dans ce mois. Dis-leur : La guerre dans ce mois est un péché grave ; mais se détourner de la voie de Dieu, ne point croire en lui et à l’ora toire sacré, chasser de son enceinte ceux qui l’habitent, est un péché encore plus grave. La tentation de l’idolâtrie est pire que le carnage. Les infidèles ne cesseront point de vous faire la guerre tant qu’ils ne vous auront pas fait renoncer à votre religion, s’ils le peuvent Mais ceux d’entre vous qui renonceront à leur religion et mourront en état d’infidélité, ceux-là sont les hommes dont les œuvres seront en pure perte dans cette vie et dans l’autre : ce sont les hommes voués au feu, et ils y demeureront éternellement.\n215 Ceux qui abandonnent leur pays et combattent dans le sentier de Dieu peuvent espérer sa miséricorde, car il est indulgent et miséricordieux.",
+            "after": "218 Sur ce monde et sur l’autre. Ils t’interrogeront sur les orphelins. Dis-leur : Leur faire du bien est une belle action.\n219 Dès que vous vous mêlez à eux, ils sont vos frères : Dieu sait distinguer celui qui fait le mal de celui qui fait le bien. Il peut vous affliger s’il le veut, car il est puissant et sage."
+          }
+        }
+      ]
+    }
+  }
+}

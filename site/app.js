@@ -472,15 +472,14 @@ function passagePanel(e, original) {
 
   panel.append(verse);
 
-  if (p.license) panel.append(el("div", "muted", `${tr("Translation license")}: ${p.license}`));
-
   if (p.context) {
-    const b = el("button", "", tr("Show surrounding context")),
+    const b = el("button", "", tr("Hide surrounding context")),
       context = el("div", "context-panel");
 
-    context.hidden = true;
+    verse.hidden = true;
+    context.lang = p.lang;
 
-    b.setAttribute("aria-expanded", "false");
+    b.setAttribute("aria-expanded", "true");
 
     for (const [value, selected] of [
       [p.context.before, false],
@@ -499,6 +498,7 @@ function passagePanel(e, original) {
 
     b.onclick = () => {
       context.hidden = !context.hidden;
+      verse.hidden = !context.hidden;
 
       b.setAttribute("aria-expanded", String(!context.hidden));
 
@@ -515,6 +515,8 @@ function passagePanel(e, original) {
 
     panel.append(link);
   }
+
+  if (p.license) panel.append(el("div", "muted", `${tr("Translation license")}: ${p.license}`));
 
   panel.append(sourceList(p.sources, "Sources"), actionBar(e, p));
 

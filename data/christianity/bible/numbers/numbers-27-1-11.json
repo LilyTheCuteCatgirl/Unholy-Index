@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-numbers-27-1-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Allows daughters to inherit when there is no son, establishing male priority.",
+  "passages": [
+    {
+      "reference": "Numbers 27:1-11",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27:1 Then the daughters of Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, of the families of Manasseh the son of Joseph came near. These are the names of his daughters: Mahlah, Noah, Hoglah, Milcah, and Tirzah.\n27:2 They stood before Moses, before Eleazar the priest, and before the princes and all the congregation, at the door of the Tent of Meeting, saying,\n27:3 “Our father died in the wilderness. He was not among the company of those who gathered themselves together against the LORD in the company of Korah, but he died in his own sin. He had no sons.\n27:4 Why should the name of our father be taken away from among his family, because he had no son? Give to us a possession among the brothers of our father.”\n27:5 Moses brought their cause before the LORD.\n27:6 The LORD spoke to Moses, saying,\n27:7 “The daughters of Zelophehad speak right. You shall surely give them a possession of an inheritance among their father’s brothers. You shall cause the inheritance of their father to pass to them.\n27:8 You shall speak to the children of Israel, saying, ‘If a man dies, and has no son, then you shall cause his inheritance to pass to his daughter.\n27:9 If he has no daughter, then you shall give his inheritance to his brothers.\n27:10 If he has no brothers, then you shall give his inheritance to his father’s brothers.\n27:11 If his father has no brothers, then you shall give his inheritance to his kinsman who is next to him of his family, and he shall possess it. This shall be a statute and ordinance for the children of Israel, as the LORD commanded Moses.’”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM27.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "27:12 The LORD said to Moses, “Go up into this mountain of Abarim, and see the land which I have given to the children of Israel."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Autorise les filles à hériter en l'absence de fils, établissant la priorité masculine.",
+      "passages": [
+        {
+          "reference": "Nombres 27:1-11",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27:1 Les filles de Tselophchad, fils de Hépher, fils de Galaad, fils de Makir, fils de Manassé, des familles de Manassé, fils de Joseph, et dont les noms étaient Machla, Noa, Hogla, Milca et Thirtsa,\n27:2 s’approchèrent et se présentèrent devant Moïse, devant le sacrificateur Éléazar, et devant les princes et toute l’assemblée, à l’entrée de la tente d’assignation. Elles dirent:\n27:3 Notre père est mort dans le désert; il n’était pas au milieu de l’assemblée de ceux qui se révoltèrent contre l’Éternel, de l’assemblée de Koré, mais il est mort pour son péché, et il n’avait point de fils.\n27:4 Pourquoi le nom de notre père serait-il retranché du milieu de sa famille, parce qu’il n’avait point eu de fils? Donne-nous une possession parmi les frères de notre père.\n27:5 Moïse porta la cause devant l’Éternel.\n27:6 Et l’Éternel dit à Moïse:\n27:7 Les filles de Tselophchad ont raison. Tu leur donneras en héritage une possession parmi les frères de leur père, et c’est à elles que tu feras passer l’héritage de leur père.\n27:8 Tu parleras aux enfants d’Israël, et tu diras: Lorsqu’un homme mourra sans laisser de fils, vous ferez passer son héritage à sa fille.\n27:9 S’il n’a point de fille, vous donnerez son héritage à ses frères.\n27:10 S’il n’a point de frères, vous donnerez son héritage aux frères de son père.\n27:11 S’il n’y a point de frères de son père, vous donnerez son héritage au plus proche parent dans sa famille, et c’est lui qui le possédera. Ce sera pour les enfants d’Israël une loi et un droit, comme l’Éternel l’a ordonné à Moïse.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM27.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 27:1-11",
+          "context": {
+            "after": "27:12 L’Éternel dit à Moïse: Monte sur cette montagne d’Abarim, et regarde le pays que je donne aux enfants d’Israël."
+          }
+        }
+      ]
+    }
+  }
+}

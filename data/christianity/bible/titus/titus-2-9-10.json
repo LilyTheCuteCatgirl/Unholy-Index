@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-titus-2-9-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Instructs slaves to submit to masters and not contradict them.",
+  "passages": [
+    {
+      "reference": "Titus 2:9-10",
+      "book": "Titus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:9 Exhort servants to be in subjection to their own masters and to be well-pleasing in all things, not contradicting,\n2:10 not stealing, but showing all good fidelity, that they may adorn the doctrine of God, our Savior, in all things.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/TIT02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:7 In all things show yourself an example of good works. In your teaching, show integrity, seriousness, incorruptibility,\n2:8 and soundness of speech that can’t be condemned, that he who opposes you may be ashamed, having no evil thing to say about us.",
+        "after": "2:11 For the grace of God has appeared, bringing salvation to all men,\n2:12 instructing us to the intent that, denying ungodliness and worldly lusts, we would live soberly, righteously, and godly in this present age;"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux esclaves de se soumettre à leurs maîtres sans les contredire.",
+      "passages": [
+        {
+          "reference": "Tite 2:9-10",
+          "book": "Tite",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:9 Exhorte les serviteurs à être soumis à leurs maîtres, à leur plaire en toutes choses, à n’être point contredisants,\n2:10 à ne rien dérober, mais à montrer toujours une parfaite fidélité, afin de faire honorer en tout la doctrine de Dieu notre Sauveur.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/TIT02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Titus 2:9-10",
+          "context": {
+            "before": "2:7 te montrant toi-même à tous égards un modèle de bonnes œuvres, et donnant un enseignement pur, digne,\n2:8 une parole saine, irréprochable, afin que l’adversaire soit confus, n’ayant aucun mal à dire de nous.",
+            "after": "2:11 Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée.\n2:12 Elle nous enseigne à renoncer à l’impiété et aux convoitises mondaines, et à vivre dans le siècle présent selon la sagesse, la justice et la piété,"
+          }
+        }
+      ]
+    }
+  }
+}

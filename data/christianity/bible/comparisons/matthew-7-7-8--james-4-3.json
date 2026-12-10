@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-matthew-7-7-8--james-4-3-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contextual-tensions"],
+  "description": "One passage promises that asking brings receipt; another explains why requests go unanswered.",
+  "explanation": "Matthew states that those who ask receive. James says requests can go unanswered because they are made with wrong motives.",
+  "passages": [
+    {
+      "reference": "Matthew 7:7-8",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:7 “Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you.\n7:8 For everyone who asks receives. He who seeks finds. To him who knocks it will be opened.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT07.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:5 You hypocrite! First remove the beam out of your own eye, and then you can see clearly to remove the speck out of your brother’s eye.\n7:6 “Don’t give that which is holy to the dogs, neither throw your pearls before the pigs, lest perhaps they trample them under their feet, and turn and tear you to pieces.",
+        "after": "7:9 Or who is there among you who, if his son asks him for bread, will give him a stone?\n7:10 Or if he asks for a fish, who will give him a serpent?"
+      }
+    },
+    {
+      "reference": "James 4:3",
+      "book": "James",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "You ask, and don’t receive, because you ask with wrong motives, so that you may spend it on your pleasures.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JAS04.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:1 Where do wars and fightings among you come from? Don’t they come from your pleasures that war in your members?\n4:2 You lust, and don’t have. You murder and covet, and can’t obtain. You fight and make war. You don’t have, because you don’t ask.",
+        "after": "4:4 You adulterers and adulteresses, don’t you know that friendship with the world is hostility toward God? Whoever therefore wants to be a friend of the world makes himself an enemy of God.\n4:5 Or do you think that the Scripture says in vain, “The Spirit who lives in us yearns jealously”?"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un passage promet de recevoir en demandant ; l'autre explique pourquoi des demandes restent sans réponse.",
+      "explanation": "Matthieu affirme que ceux qui demandent reçoivent. Jacques affirme que certaines demandes restent sans réponse en raison de mauvaises intentions.",
+      "passages": [
+        {
+          "reference": "Matthieu 7:7-8",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:7 Demandez, et l’on vous donnera; cherchez, et vous trouverez; frappez, et l’on vous ouvrira.\n7:8 Car quiconque demande reçoit, celui qui cherche trouve, et l’on ouvre à celui qui frappe.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT07.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 7:7-8",
+          "context": {
+            "before": "7:5 Hypocrite, ôte premièrement la poutre de ton œil, et alors tu verras comment ôter la paille de l’œil de ton frère.\n7:6 Ne donnez pas les choses saintes aux chiens, et ne jetez pas vos perles devant les pourceaux, de peur qu’ils ne les foulent aux pieds, ne se retournent et ne vous déchirent.",
+            "after": "7:9 Lequel de vous donnera une pierre à son fils, s’il lui demande du pain?\n7:10 Ou, s’il demande un poisson, lui donnera-t-il un serpent?"
+          }
+        },
+        {
+          "reference": "Jacques 4:3",
+          "book": "Jacques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Vous demandez, et vous ne recevez pas, parce que vous demandez mal, dans le but de satisfaire vos passions.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JAS04.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "James 4:3",
+          "context": {
+            "before": "4:1 D’où viennent les luttes, et d’où viennent les querelles parmi vous? N’est-ce pas de vos passions qui combattent dans vos membres?\n4:2 Vous convoitez, et vous ne possédez pas; vous êtes meurtriers et envieux, et vous ne pouvez pas obtenir; vous avez des querelles et des luttes, et vous ne possédez pas, parce que vous ne demandez pas.",
+            "after": "4:4 Adultères que vous êtes! Ne savez-vous pas que l’amour du monde est inimitié contre Dieu? Celui donc qui veut être ami du monde se rend ennemi de Dieu.\n4:5 Croyez-vous que l’Écriture parle en vain? C’est avec jalousie que Dieu chérit l’esprit qu’il a fait habiter en nous."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ali-imran-3-116-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Assigns enduring fire to disbelievers.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:116)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! the riches and the progeny of those who disbelieve will not avail them aught against Allah; and such are rightful owners of the Fire. They will abide therein",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "114 They believe in Allah and the Last Day, and enjoin right conduct and forbid indecency, and vie one with another in good works. These are of the righteous\n115 And whatever good they do, they will not be denied the meed thereof. Allah is Aware of those who ward off (evil)",
+        "after": "117 The likeness of that which they spend in this life of the world is as the likeness of a biting, icy wind which smiteth the harvest of a people who have wronged themselves, and devastateth it. Allah wronged them not, but they do wrong themselves\n118 O ye who believe! Take not for intimates others than your own folk, who would spare no pains to ruin you; they love to hamper you. Hatred is revealed by (the utterance of) their mouths, but that which their breasts hide is greater. We have made plain for you the revelations if ye will understand"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Destine les incroyants au feu durable.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:116)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 3:112",
+          "text": "Quant aux infidèles, leurs richesses et leurs enfants ne leur serviront nullement comme un équivalent de Dieu ; ils seront livrés au feu et y demeureront éternellement.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/3/116?translations=31",
+              "label": "Muhammad Hamidullah · 3:116"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ali 'Imran (3:116)",
+          "context": {
+            "before": "110 Ils croient en Dieu et au jour dernier ; ils ordonnent le bien et défendent le mal ; ils courent vers les bonnes œuvres à l’envi les uns des autres, et ils sont vertueux.\n111 Quelque bien que vous fassiez, vous ne serez point frustrés de la récompense. Dieu connaît ceux qui le craignent.",
+            "after": "113 Les aumônes qu’ils font dans ce monde seront comme un vent glacial qui souffle sur les campagnes des injustes et les détruit. Ce n’est point Dieu qui les traitera iniquement, ils ont été iniques envers eux-mêmes.\n114 Ô croyants ! ne formez de liaisons intimes qu’entre vous ; les infidèles ne manqueraient pas de vous corrompre t ils désirent votre perte. Leur haine perce dans leurs paroles ; mais ce que leurs cœurs recèlent est pire encore. Nous vous en avons déjà fait voir des preuves évidentes, si toutefois vous savez comprendre."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-20-16-18-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Commands leaving no living inhabitants in specified conquered cities.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 20:16-18",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:16 But of the cities of these peoples that the LORD your God gives you for an inheritance, you shall save alive nothing that breathes;\n20:17 but you shall utterly destroy them: the Hittite, the Amorite, the Canaanite, the Perizzite, the Hivite, and the Jebusite, as the LORD your God has commanded you;\n20:18 that they not teach you to follow all their abominations, which they have done for their gods; so would you sin against the LORD your God.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:14 but the women, the little ones, the livestock, and all that is in the city, even all its plunder, you shall take for plunder for yourself. You may use the plunder of your enemies, which the LORD your God has given you.\n20:15 Thus you shall do to all the cities which are very far off from you, which are not of the cities of these nations.",
+        "after": "20:19 When you shall besiege a city a long time, in making war against it to take it, you shall not destroy its trees by wielding an ax against them; for you may eat of them. You shall not cut them down, for is the tree of the field man, that it should be besieged by you?\n20:20 Only the trees that you know are not trees for food, you shall destroy and cut them down. You shall build bulwarks against the city that makes war with you, until it falls."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de ne laisser aucun habitant vivant dans certaines villes conquises.",
+      "passages": [
+        {
+          "reference": "Deutéronome 20:16-18",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:16 Mais dans les villes de ces peuples dont l’Éternel, ton Dieu, te donne le pays pour héritage, tu ne laisseras la vie à rien de ce qui respire.\n20:17 Car tu dévoueras ces peuples par interdit, les Héthiens, les Amoréens, les Cananéens, les Phéréziens, les Héviens, et les Jébusiens, comme l’Éternel, ton Dieu, te l’a ordonné,\n20:18 afin qu’ils ne vous apprennent pas à imiter toutes les abominations qu’ils font pour leurs dieux, et que vous ne péchiez point contre l’Éternel, votre Dieu.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 20:16-18",
+          "context": {
+            "before": "20:14 Mais tu prendras pour toi les femmes, les enfants, le bétail, tout ce qui sera dans la ville, tout son butin, et tu mangeras les dépouilles de tes ennemis que l’Éternel, ton Dieu, t’aura livrés.\n20:15 C’est ainsi que tu agiras à l’égard de toutes les villes qui sont très éloignées de toi, et qui ne font point partie des villes de ces nations-ci.",
+            "after": "20:19 Si tu fais un long siège pour t’emparer d’une ville avec laquelle tu es en guerre, tu ne détruiras point les arbres en y portant la hache, tu t’en nourriras et tu ne les abattras point; car l’arbre des champs est-il un homme pour être assiégé par toi?\n20:20 Mais tu pourras détruire et abattre les arbres que tu sauras ne pas être des arbres servant à la nourriture, et en construire des retranchements contre la ville qui te fait la guerre, jusqu’à ce qu’elle succombe."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-matthew-1-6-16--luke-3-23-31-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["conflicting-accounts"],
+  "description": "Jesus' genealogies give Joseph different fathers and trace descent through different sons of David.",
+  "explanation": "Matthew names Jacob as Joseph's father and traces the line through Solomon. Luke names Heli and traces the line through Nathan.",
+  "passages": [
+    {
+      "reference": "Matthew 1:6-16",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:6 Jesse became the father of King David. David the king became the father of Solomon by her who had been Uriah’s wife.\n1:7 Solomon became the father of Rehoboam. Rehoboam became the father of Abijah. Abijah became the father of Asa.\n1:8 Asa became the father of Jehoshaphat. Jehoshaphat became the father of Joram. Joram became the father of Uzziah.\n1:9 Uzziah became the father of Jotham. Jotham became the father of Ahaz. Ahaz became the father of Hezekiah.\n1:10 Hezekiah became the father of Manasseh. Manasseh became the father of Amon. Amon became the father of Josiah.\n1:11 Josiah became the father of Jechoniah and his brothers at the time of the exile to Babylon.\n1:12 After the exile to Babylon, Jechoniah became the father of Shealtiel. Shealtiel became the father of Zerubbabel.\n1:13 Zerubbabel became the father of Abiud. Abiud became the father of Eliakim. Eliakim became the father of Azor.\n1:14 Azor became the father of Zadok. Zadok became the father of Achim. Achim became the father of Eliud.\n1:15 Eliud became the father of Eleazar. Eleazar became the father of Matthan. Matthan became the father of Jacob.\n1:16 Jacob became the father of Joseph, the husband of Mary, from whom was born Jesus, who is called Christ.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:5 Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse.",
+        "after": "1:17 So all the generations from Abraham to David are fourteen generations; from David to the exile to Babylon fourteen generations; and from the carrying away to Babylon to the Christ, fourteen generations."
+      }
+    },
+    {
+      "reference": "Luke 3:23-31",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:23 Jesus himself, when he began to teach, was about thirty years old, being the son (as was supposed) of Joseph, the son of Heli,\n3:24 the son of Matthat, the son of Levi, the son of Melchi, the son of Jannai, the son of Joseph,\n3:25 the son of Mattathias, the son of Amos, the son of Nahum, the son of Esli, the son of Naggai,\n3:26 the son of Maath, the son of Mattathias, the son of Semein, the son of Joseph, the son of Judah,\n3:27 the son of Joanan, the son of Rhesa, the son of Zerubbabel, the son of Shealtiel, the son of Neri,\n3:28 the son of Melchi, the son of Addi, the son of Cosam, the son of Elmodam, the son of Er,\n3:29 the son of Jose, the son of Eliezer, the son of Jorim, the son of Matthat, the son of Levi,\n3:30 the son of Simeon, the son of Judah, the son of Joseph, the son of Jonan, the son of Eliakim,\n3:31 the son of Melea, the son of Menan, the son of Mattatha, the son of Nathan, the son of David,",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LUK03.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:22 and the Holy Spirit descended in a bodily form like a dove on him; and a voice came out of the sky, saying “You are my beloved Son. In you I am well pleased.”",
+        "after": "3:32 the son of Jesse, the son of Obed, the son of Boaz, the son of Salmon, the son of Nahshon,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les généalogies de Jésus donnent à Joseph des pères différents et passent par différents fils de David.",
+      "explanation": "Matthieu nomme Jacob comme père de Joseph et fait passer la lignée par Salomon. Luc nomme Héli et fait passer la lignée par Nathan.",
+      "passages": [
+        {
+          "reference": "Matthieu 1:6-16",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:6 Obed engendra Isaï; Isaï engendra David. Le roi David engendra Salomon de la femme d’Urie;\n1:7 Salomon engendra Roboam; Roboam engendra Abia; Abia engendra Asa;\n1:8 Asa engendra Josaphat; Josaphat engendra Joram; Joram engendra Ozias;\n1:9 Ozias engendra Joatham; Joatham engendra Achaz; Achaz engendra Ézéchias;\n1:10 Ézéchias engendra Manassé; Manassé engendra Amon; Amon engendra Josias;\n1:11 Josias engendra Jéchonias et ses frères, au temps de la déportation à Babylone.\n1:12 Après la déportation à Babylone, Jéchonias engendra Salathiel; Salathiel engendra Zorobabel;\n1:13 Zorobabel engendra Abiud; Abiud engendra Éliakim; Éliakim engendra Azor;\n1:14 Azor engendra Sadok; Sadok engendra Achim; Achim engendra Éliud;\n1:15 Éliud engendra Éléazar; Éléazar engendra Matthan; Matthan engendra Jacob;\n1:16 Jacob engendra Joseph, l’époux de Marie, de laquelle est né Jésus, qui est appelé Christ.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 1:6-16",
+          "context": {
+            "before": "1:5 Salmon engendra Boaz de Rahab; Boaz engendra Obed de Ruth;",
+            "after": "1:17 Il y a donc en tout quatorze générations depuis Abraham jusqu’à David, quatorze générations depuis David jusqu’à la déportation à Babylone, et quatorze générations depuis la déportation à Babylone jusqu’au Christ."
+          }
+        },
+        {
+          "reference": "Luc 3:23-31",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:23 Jésus avait environ trente ans lorsqu’il commença son ministère, étant, comme on le croyait, fils de Joseph, fils d’Héli,\n3:24 fils de Matthat, fils de Lévi, fils de Melchi, fils de Jannaï, fils de Joseph,\n3:25 fils de Mattathias, fils d’Amos, fils de Nahum, fils d’Esli, fils de Naggaï,\n3:26 fils de Maath, fils de Mattathias, fils de Sémeï, fils de Josech, fils de Joda,\n3:27 fils de Joanan, fils de Rhésa, fils de Zorobabel, fils de Salathiel, fils de Néri,\n3:28 fils de Melchi, fils d’Addi, fils de Kosam, fils d’Elmadam, fils D’Er,\n3:29 fils de Jésus, fils d’Éliézer, fils de Jorim, fils de Matthat, fils de Lévi,\n3:30 fils de Siméon, fils de Juda, fils de Joseph, fils de Jonam, fils d’Éliakim,\n3:31 fils de Méléa, fils de Menna, fils de Mattatha, fils de Nathan, fils de David,",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LUK03.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 3:23-31",
+          "context": {
+            "before": "3:22 et le Saint-Esprit descendit sur lui sous une forme corporelle, comme une colombe. Et une voix fit entendre du ciel ces paroles: Tu es mon Fils bien-aimé; en toi j’ai mis toute mon affection.",
+            "after": "3:32 fils d’Isaï, fils de Jobed, fils de Booz, fils de Salmon, fils de Naasson,"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-hebrews-12-5-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["children-rights"],
+  "description": "Uses parental corporal discipline as a model for God's discipline.",
+  "passages": [
+    {
+      "reference": "Hebrews 12:5-11",
+      "book": "Hebrews",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:5 You have forgotten the exhortation which reasons with you as with children, “My son, don’t take lightly the chastening of the Lord, nor faint when you are reproved by him;\n12:6 for whom the Lord loves, he disciplines, and chastises every son whom he receives.”\n12:7 It is for discipline that you endure. God deals with you as with children, for what son is there whom his father doesn’t discipline?\n12:8 But if you are without discipline, of which all have been made partakers, then you are illegitimate, and not children.\n12:9 Furthermore, we had the fathers of our flesh to chasten us, and we paid them respect. Shall we not much rather be in subjection to the Father of spirits and live?\n12:10 For they indeed for a few days disciplined us as seemed good to them, but he for our profit, that we may be partakers of his holiness.\n12:11 All chastening seems for the present to be not joyous but grievous; yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/HEB12.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:4 You have not yet resisted to blood, striving against sin.",
+        "after": "12:12 Therefore lift up the hands that hang down and the feeble knees,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Utilise les châtiments corporels parentaux comme modèle de discipline divine.",
+      "passages": [
+        {
+          "reference": "Hébreux 12:5-11",
+          "book": "Hébreux",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:5 Et vous avez oublié l’exhortation qui vous est adressée comme à des fils: Mon fils, ne méprise pas le châtiment du Seigneur, et ne perds pas courage lorsqu’il te reprend;\n12:6 car le Seigneur châtie celui qu’il aime, et il frappe de la verge tous ceux qu’il reconnaît pour ses fils.\n12:7 Supportez le châtiment: c’est comme des fils que Dieu vous traite; car quel est le fils qu’un père ne châtie pas?\n12:8 Mais si vous êtes exempts du châtiment auquel tous ont part, vous êtes donc des enfants illégitimes, et non des fils.\n12:9 D’ailleurs, puisque nos pères selon la chair nous ont châtiés, et que nous les avons respectés, ne devons-nous pas à bien plus forte raison nous soumettre au Père des esprits, pour avoir la vie?\n12:10 Nos pères nous châtiaient pour peu de jours, comme ils le trouvaient bon; mais Dieu nous châtie pour notre bien, afin que nous participions à sa sainteté.\n12:11 Il est vrai que tout châtiment semble d’abord un sujet de tristesse, et non de joie; mais il produit plus tard pour ceux qui ont été ainsi exercés un fruit paisible de justice.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/HEB12.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Hebrews 12:5-11",
+          "context": {
+            "before": "12:4 Vous n’avez pas encore résisté jusqu’au sang, en luttant contre le péché.",
+            "after": "12:12 Fortifiez donc vos mains languissantes et vos genoux affaiblis;"
+          }
+        }
+      ]
+    }
+  }
+}

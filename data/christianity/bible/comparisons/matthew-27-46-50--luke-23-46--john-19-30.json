@@ -1,0 +1,129 @@
+{
+  "id": "christianity-bible-matthew-27-46-50--luke-23-46--john-19-30-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["conflicting-accounts"],
+  "description": "The Gospel accounts record different final utterances of Jesus on the cross.",
+  "explanation": "Matthew records a cry of abandonment followed by another loud cry; Luke records Jesus entrusting his spirit to the Father; John records Jesus declaring completion.",
+  "passages": [
+    {
+      "reference": "Matthew 27:46-50",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27:46 About the ninth hour Jesus cried with a loud voice, saying, “Eli, Eli, lima sabachthani?” That is, “My God, my God, why have you forsaken me?”\n27:47 Some of them who stood there, when they heard it, said, “This man is calling Elijah.”\n27:48 Immediately one of them ran and took a sponge, filled it with vinegar, put it on a reed, and gave him a drink.\n27:49 The rest said, “Let him be. Let’s see whether Elijah comes to save him.”\n27:50 Jesus cried again with a loud voice, and yielded up his spirit.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT27.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "27:45 Now from the sixth hour there was darkness over all the land until the ninth hour.",
+        "after": "27:51 Behold, the veil of the temple was torn in two from the top to the bottom. The earth quaked and the rocks were split."
+      }
+    },
+    {
+      "reference": "Luke 23:46",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Jesus, crying with a loud voice, said, “Father, into your hands I commit my spirit!” Having said this, he breathed his last.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LUK23.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "23:44 It was now about the sixth hour, and darkness came over the whole land until the ninth hour.\n23:45 The sun was darkened, and the veil of the temple was torn in two.",
+        "after": "23:47 When the centurion saw what was done, he glorified God, saying, “Certainly this was a righteous man.”\n23:48 All the multitudes that came together to see this, when they saw the things that were done, returned home beating their chests."
+      }
+    },
+    {
+      "reference": "John 19:30",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "When Jesus therefore had received the vinegar, he said, “It is finished!” Then he bowed his head and gave up his spirit.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JHN19.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:28 After this, Jesus, seeing that all things were now finished, that the Scripture might be fulfilled, said, “I am thirsty!”\n19:29 Now a vessel full of vinegar was set there; so they put a sponge full of the vinegar on hyssop, and held it at his mouth.",
+        "after": "19:31 Therefore the Jews, because it was the Preparation Day, so that the bodies wouldn’t remain on the cross on the Sabbath (for that Sabbath was a special one), asked of Pilate that their legs might be broken and that they might be taken away.\n19:32 Therefore the soldiers came and broke the legs of the first and of the other who was crucified with him;"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Évangiles rapportent différentes dernières paroles de Jésus sur la croix.",
+      "explanation": "Matthieu rapporte un cri d'abandon suivi d'un autre grand cri ; Luc rapporte que Jésus remet son esprit au Père ; Jean rapporte que Jésus annonce l'accomplissement.",
+      "passages": [
+        {
+          "reference": "Matthieu 27:46-50",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27:46 Et vers la neuvième heure, Jésus s’écria d’une voix forte: Éli, Éli, lama sabachthani? c’est-à-dire: Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné?\n27:47 Quelques-uns de ceux qui étaient là, l’ayant entendu, dirent: Il appelle Élie.\n27:48 Et aussitôt l’un d’eux courut prendre une éponge, qu’il remplit de vinaigre, et, l’ayant fixée à un roseau, il lui donna à boire.\n27:49 Mais les autres disaient: Laisse, voyons si Élie viendra le sauver.\n27:50 Jésus poussa de nouveau un grand cri, et rendit l’esprit.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT27.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 27:46-50",
+          "context": {
+            "before": "27:45 Depuis la sixième heure jusqu’à la neuvième, il y eut des ténèbres sur toute la terre.",
+            "after": "27:51 Et voici, le voile du temple se déchira en deux, depuis le haut jusqu’en bas, la terre trembla, les rochers se fendirent,"
+          }
+        },
+        {
+          "reference": "Luc 23:46",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Jésus s’écria d’une voix forte: Père, je remets mon esprit entre tes mains. Et, en disant ces paroles, il expira.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LUK23.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 23:46",
+          "context": {
+            "before": "23:44 Il était déjà environ la sixième heure, et il y eut des ténèbres sur toute la terre, jusqu’à la neuvième heure.\n23:45 Le soleil s’obscurcit, et le voile du temple se déchira par le milieu.",
+            "after": "23:47 Le centenier, voyant ce qui était arrivé, glorifia Dieu, et dit: Certainement, cet homme était juste.\n23:48 Et tous ceux qui assistaient en foule à ce spectacle, après avoir vu ce qui était arrivé, s’en retournèrent, se frappant la poitrine."
+          }
+        },
+        {
+          "reference": "Jean 19:30",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Quand Jésus eut pris le vinaigre, il dit: Tout est accompli. Et, baissant la tête, il rendit l’esprit.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JHN19.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 19:30",
+          "context": {
+            "before": "19:28 Après cela, Jésus, qui savait que tout était déjà consommé, dit, afin que l’Écriture fût accomplie: J’ai soif.\n19:29 Il y avait là un vase plein de vinaigre. Les soldats en remplirent une éponge, et, l’ayant fixée à une branche d’hysope, ils l’approchèrent de sa bouche.",
+            "after": "19:31 Dans la crainte que les corps ne restassent sur la croix pendant le sabbat, car c’était la préparation, et ce jour de sabbat était un grand jour, les Juifs demandèrent à Pilate qu’on rompît les jambes aux crucifiés, et qu’on les enlevât.\n19:32 Les soldats vinrent donc, et ils rompirent les jambes au premier, puis à l’autre qui avait été crucifié avec lui."
+          }
+        }
+      ]
+    }
+  }
+}

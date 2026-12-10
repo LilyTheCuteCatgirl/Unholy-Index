@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-95-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Ranks believers who fight with wealth and lives above those who remain behind, except those with disabilities.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:95)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Those of the believers who sit still, other than those who have a (disabling) hurt, are not on an equality with those who strive in the way of Allah with their wealth and lives. Allah hath conferred on those who strive with their wealth and lives a rank above the sedentary. Unto each Allah hath promised good, but He hath bestowed on those who strive a great reward above the sedentary",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "93 Whoso slayeth a believer of set purpose, his reward is hell for ever. Allah is wroth against him and He hath cursed him and prepared for him an awful doom\n94 O ye who believe! When ye go forth (to fight) in the way of Allah, be careful to discriminate, and say not unto one who offereth you peace: \"Thou art not a believer,\" seeking the chance profits of this life (so that ye may despoil him). With Allah are plenteous spoils. Even thus (as he now is) were ye before; but Allah hath since then been gracious unto you. Therefore take care to discriminate. Allah is ever Informed of what ye do",
+        "after": "96 Degrees of rank from Him, and forgiveness and mercy. Allah is ever Forgiving, Merciful\n97 Lo! as for those whom the angels take (in death) while they wrong themselves, (the angels) will ask: In what were ye engaged? They will say: We were oppressed in the land. (The angels) will say: Was not Allah's earth spacious that ye could have migrated therein? As for such, their habitation will be hell, an evil journey's end"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Place les croyants combattant avec leurs biens et leur vie au-dessus de ceux restant en arrière, sauf handicap.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:95)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:97",
+          "text": "Les fidèles qui resteront dans leurs foyers sans y être contraints par la nécessité ne seront pas traités comme ceux qui combattront dans le sentier de Dieu, avec le sacrifice de leurs biens et de leurs personnes. Dieu a assigné à ceux-ci un rang plus élevé qu’à ceux-là ; il a fait de belles promesses à tous ; mais il a destiné aux combattants une récompense plus grande qu’à ceux qui restent dans leurs foyers ;",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/95?translations=31",
+              "label": "Muhammad Hamidullah · 4:95"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:95)",
+          "context": {
+            "before": "95 Celui qui tuera un croyant volontairement aura l’enfer pour récompense ; il y demeurera éternellement. Dieu, irrité contre lui, le maudira et le condamnera à un supplice terrible.\n96 Ô croyants ! Lorsque vous entrez en campagne pour la guerre sainte, informez-vous avec exactitude ; ne dites pas à celui que vous rencontrerez et qui tous adressera le salut : Tu n’es pas un croyant ; ne le dites pas par convoitise des biens accidentels de ce monde. Dieu possède des richesses infinies. Telle a été votre conduite passée. Le ciel vous l’a pardonnée. Informez-vous donc avec exactitude avant d’agir. Dieu est instruit de toutes vos actions.",
+            "after": "98 Des degrés plus élevés auprès de lui, l’indulgence et la miséricorde. Certes Dieu est indulgent et miséricordieux.\n99 Les anges, en ôtant la vie à ceux qui avaient agi iniquement envers eux-mêmes, leur demandèrent : Qu’avez-vous fait ? Ils répondirent : Nous étions les faibles de la terre. Les anges leur dirent : La terre de Dieu n’est-elle pas assez vaste ? Ne pouviez-vous pas, en abandonnant votre pays, chercher un asile quelque part ? C’est pourquoi l’enfer sera leur demeure.. Quelle détestable route que la leur !"
+          }
+        }
+      ]
+    }
+  }
+}

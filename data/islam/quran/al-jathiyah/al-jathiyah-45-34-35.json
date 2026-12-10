@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-jathiyah-45-34-35-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the condemned left in fire with no helpers or opportunity to make amends.",
+  "passages": [
+    {
+      "reference": "Al-Jathiyah (45:34-35)",
+      "book": "Al-Jathiyah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "34 And it will be said: This day We forget you, even as ye forgot the meeting of this your day; and your habitation is the Fire, and there is none to help you\n35 This, forasmuch as ye made the revelations of Allah a jest, and the life of the world beguiled you. Therefor this day they come not forth from thence, nor can they make amends",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "32 And when it was said: Lo! Allah's promise is the truth, and there is no doubt of the Hour's coming, ye said: We know not what the Hour is. We deem it naught but a conjecture, and we are by no means convinced\n33 And the evils of what they did will appear unto them, and that which they used to deride will befall them",
+        "after": "36 Then praise be to Allah, Lord of the heavens and Lord of the earth, the Lord of the Worlds\n37 And unto Him (alone) belongeth Majesty in the heavens and the earth, and He is the Mighty, the Wise"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les condamnés abandonnés dans le feu, sans aide ni possibilité de réparation.",
+      "passages": [
+        {
+          "reference": "L’agenouillée (45:34-35)",
+          "book": "L’agenouillée",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 45:33-34",
+          "text": "33 Ce jour-là on leur dira : Nous vous oublierons comme vous avez oublié le jour de la comparution devant votre Seigneur ; le feu sera votre demeure, et vous n’aurez point de secours.\n34 Et c’est parce que vous aviez pris les signes de Dieu pour l’objet de vos railleries, et que la vie de ce monde vous a éblouis. Ce jour-là on ne les fera plus revenir sur la terre pour mériter, par une vie exemplaire, la satisfaction de Dieu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Page:Le_Koran_(traduction_de_Kazimirski).djvu/411",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/45/34-35?translations=31",
+              "label": "Muhammad Hamidullah · 45:34–35"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Jathiyah (45:34-35)",
+          "context": {
+            "before": "31 Quand on vous disait : Les promesses de Dieu sont la vérité même ; et l’arrivée de l’heure ne souffre pas de doute, vous disiez : Nous ne savons pas ce que c’est que l’heure ; nous n’en avons qu’une opinion vague, et nous n’en avons aucune certitude.\n32 Alors leurs mauvaises actions se présenteront à leurs yeux, et le châtiment dont ils se riaient les enveloppera de tous côtés.",
+            "after": "35 La gloire appartient toute à Dieu, à Dieu, maître des cieux et de la terre, maître de l’univers.\n36 La grandeur lui appartient aux cieux comme sur la terre ; il est le Puissant, le Sage."
+          }
+        }
+      ]
+    }
+  }
+}

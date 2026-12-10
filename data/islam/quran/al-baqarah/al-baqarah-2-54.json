@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-54-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Moses rebukes his people for worshipping the calf and calls on them to repent. Pickthall renders his command as “kill (the guilty) yourselves.” Kazimirski has “donnez-vous la mort.”",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:54)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when Moses said unto his people: O my people! Ye have wronged yourselves by your choosing of the calf (for worship) so turn in penitence to your Creator, and kill (the guilty) yourselves. That will be best for you with your Creator and He will relent toward you. Lo! He is the Relenting, the Merciful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "52 Then, even after that, We pardoned you in order that ye might give thanks\n53 And when We gave unto Moses the Scripture and the criterion (of right and wrong), that ye might be led aright",
+        "after": "55 And when ye said: O Moses! We will not believe in thee till we see Allah plainly; and even while ye gazed the lightning seized you\n56 Then We revived you after your extinction, that ye might give thanks"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Moïse reproche à son peuple d’avoir adoré le veau et l’appelle à se repentir. Kazimirski lui fait dire « donnez-vous la mort ». Pickthall écrit en anglais « kill (the guilty) yourselves ».",
+      "passages": [
+        {
+          "reference": "La vache (2:54)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:51",
+          "text": "Moïse dit à son peuple : Vous avez agi iniquement envers vous-mêmes en adorant le veau. Revenez à votre créateur, ou bien donnez-vous la mort ; ceci vous servira mieux auprès de lui. Il reviendra à vous (il vous pardonnera), car il aime à revenir vers celui qui se repent ; il est miséricordieux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/54?translations=31",
+              "label": "Muhammad Hamidullah · 2:54"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:54)",
+          "context": {
+            "before": "49 Nous vous pardonnâmes ensuite, afin que vous nous soyez reconnaissants.\n50 Nous donnâmes à Moïse le livre et la distinction, afin que vous soyez dirigés dans la droite voie.",
+            "after": "52 Souvenez-vous du jour où vous dites alors à Moïse : Ô Moïse, nous ne t’accorderons aucune créance avant que nous ayons vu Dieu clairement. Le feu du ciel vous frappa pendant que vous y portiez vos regards.\n53 Nous vous ressuscitâmes après votre mort, afin que vous soyez reconnaissants"
+          }
+        }
+      ]
+    }
+  }
+}

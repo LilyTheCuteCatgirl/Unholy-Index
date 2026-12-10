@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nur-24-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes eighty lashes for accusing chaste women of sexual misconduct without producing four witnesses.",
+  "passages": [
+    {
+      "reference": "An-Nur (24:4)",
+      "book": "An-Nur",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And those who accuse honourable women but bring not four witnesses, scourge them (with) eighty stripes and never (afterward) accept their testimony - They indeed are evil-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2 The adulterer and the adulteress, scourge ye each one of them (with) a hundred stripes. And let not pity for the twain withhold you from obedience to Allah, if ye believe in Allah and the Last Day. And let a party of believers witness their punishment\n3 The adulterer shall not marry save an adulteress or an idolatress, and the adulteress none shall marry save an adulterer or an idolater. All that is forbidden unto believers",
+        "after": "5 Save those who afterward repent and make amends. (For such) lo! Allah is Forgiving, Merciful\n6 As for those who accuse their wives but have no witnesses except themselves; let the testimony of one of them be four testimonies, (swearing) by Allah that he is of those who speak the truth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit quatre-vingts coups de fouet pour accuser des femmes chastes d'inconduite sexuelle sans quatre témoins.",
+      "passages": [
+        {
+          "reference": "La lumière (24:4)",
+          "book": "La lumière",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 24:4",
+          "text": "Ceux qui portent des accusations contre des femmes honnêtes, sans pouvoir produire quatre témoins, seront punis de quatre-vingts coups de fouet ; au surplus, vous n’admettrez jamais leur témoignage en quoi que ce soit, car ce sont des méchants ;",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/24",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/24/4?translations=31",
+              "label": "Muhammad Hamidullah · 24:4"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nur (24:4)",
+          "context": {
+            "before": "2 Vous infligerez à l’homme et à la femme adultères cent coups de fouet à chacun. Que la compassion ne vous entrave pas dans l’accomplissement de ce précepte de Dieu, si vous croyez en Dieu et au jour dernier. Que le supplice ait lieu en présence d’un certain nombre de croyants.\n3 Un homme adultère ne doit épouser qu’une femme adultère ou une idolâtre, et une femme adultère ne doit épouser qu’un homme adultère ou un idolâtre. Ces alliances sont interdites aux croyants.",
+            "after": "5 A moins qu’ils ne se repentent de leur méfait et ne se conduisent exemplairement ; car Dieu est indulgent et miséricordieux.\n6 Ceux qui accuseront leurs femmes et qui n’auront d’autres témoins à produire qu’eux-mêmes, jureront quatre fois devant Dieu qu’ils disent la vérité,"
+          }
+        }
+      ]
+    }
+  }
+}

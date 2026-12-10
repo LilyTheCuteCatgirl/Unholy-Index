@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ta-ha-20-74-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the criminal in hell as neither dying nor living.",
+  "passages": [
+    {
+      "reference": "Ta-Ha (20:74)",
+      "book": "Ta-Ha",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! whoso cometh guilty unto his Lord, verily for him is hell. There he will neither die nor live",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "72 They said: We choose thee not above the clear proofs that have come unto us, and above Him Who created us. So decree what thou wilt decree. Thou wilt end for us only this life of the world\n73 Lo! we believe in our Lord, that He may forgive us our sins and the magic unto which thou didst force us. Allah is better and more lasting",
+        "after": "75 But whoso cometh unto Him a believer, having done good works, for such are the high stations\n76 Gardens of Eden underneath which rivers flow, wherein they will abide for ever. That is the reward of him who groweth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit le criminel en enfer comme ne mourant ni ne vivant.",
+      "passages": [
+        {
+          "reference": "Ta ha (20:74)",
+          "book": "Ta ha",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 20:76",
+          "text": "Celui qui se présentera devant Dieu chargé de crimes aura pour récompense la géhenne. Il n’y mourra pas et n’y vivra pas.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/20",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/20/74?translations=31",
+              "label": "Muhammad Hamidullah · 20:74"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ta-Ha (20:74)",
+          "context": {
+            "before": "74 .— Comment ! dit Pharaon, vous avez cru en lui sans attendre ma permission ? A coup sûr, il est votre chef, et c’est lui qui vous a enseigné la magie. Je vous ferai couper les mains et les pieds alternés, et je vous ferai crucifier aux tiges de palmiers. Je vous apprendrai qui de nous est plus terrible dans ses châtiments, et qui restera plus longtemps, de Dieu de moi.\n75 Les magiciens reprirent ; Nous ne te mettrons pas au-dessus des signes évidents, ni au-dessus de celui qui nous a créés. Accomplis ce que tu as résolu ; tu ne peux décider que des choses de ce monde. Quant à nous, nous avons cru en notre Seigneur, afin qu’il vous pardonne nos péchés et les artifices magiques auxquels tu nous as contraints. Dieu vaut mieux, et il restera plus longtemps que toi.",
+            "after": "77 Mais tous ceux qui se présenteront devant lui ayant la foi et les bonnes œuvres, tous ceux-là occuperont les degrés élevés de la vie future.\n78 Ils habiteront les jardins où coulent des rivières ; ils y resteront éternellement. C’est la récompense de celui qui a été juste."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-an-nisa-4-48--az-zumar-39-53-54-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "Associating partners with God is described as unforgivable, while all sins are promised forgiveness.",
+  "explanation": "An-Nisa excludes association with God from forgiveness while allowing other sins to be forgiven at God's will. Az-Zumar promises forgiveness of all sins and calls people to return to God.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:48)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! Allah forgiveth not that a partner should be ascribed unto Him. He forgiveth (all) save that to whom He will. Whoso ascribeth partners to Allah, he hath indeed invented a tremendous sin",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "46 Some of those who are Jews change words from their context and say: \"We hear and disobey; hear thou as one who heareth not\" and \"Listen to us!\" distorting with their tongues and slandering religion. If they had said: \"We hear and we obey: hear thou, and look at us\" it had been better for them, and more upright. But Allah hath cursed them for their disbelief, so they believe not, save a few\n47 O ye unto whom the Scripture hath been given! Believe in what We have revealed confirming that which ye possess, before We destroy countenances so as to confound them, or curse them as We cursed the Sabbath-breakers (of old time). The commandment of Allah is always executed",
+        "after": "49 Hast thou not seen those who praise themselves for purity? Nay, Allah purifieth whom He will, and they will not be wronged even the hair upon a date-stone\n50 See, how they invent lies about Allah! That of itself is flagrant sin"
+      }
+    },
+    {
+      "reference": "Az-Zumar (39:53-54)",
+      "book": "Az-Zumar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "53 Say: O My slaves who have been prodigal to their own hurt! Despair not of the mercy of Allah, Who forgiveth all sins. Lo! He is the Forgiving, the Merciful\n54 Turn unto your Lord repentant, and surrender unto Him, before there come unto you the doom, when ye cannot be helped",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "51 But the evils that they earned smote them; and such of these as do wrong, the evils that they earn will smite them; they cannot escape\n52 Know they not that Allah enlargeth providence for whom He will, and straiteneth it (for whom He will). Lo! herein verily are portents for people who believe",
+        "after": "55 And follow the better (guidance) of that which is revealed unto you from your Lord, before the doom cometh on you suddenly when ye know not\n56 Lest any soul should say: Alas, my grief that I was unmindful of Allah, and I was indeed among the scoffers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L'association à Dieu est décrite comme impardonnable, tandis que le pardon de tous les péchés est promis.",
+      "explanation": "An-Nisa exclut l'association à Dieu du pardon tout en permettant le pardon des autres péchés selon sa volonté. Az-Zumar promet le pardon de tous les péchés et appelle à revenir à Dieu.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:48)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:51",
+          "text": "Dieu ne pardonnera point qu’on lui associe d’autre » dieux, il pardonnera les autres péchés à qui il voudra, car celui qui associe à Dieu d’autres créatures commet un crime énorme.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/48?translations=31",
+              "label": "Muhammad Hamidullah · 4:48"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:48)",
+          "context": {
+            "before": "49 Que ne disent-ils plutôt : Nous avons entendu et nous obéirons ? Écoute-nous et jette un regard sur nous. Ce langage leur serait bien plus profitable et serait plus loyal. Mais Dieu les a maudits à cause de leur infidélité, et il n’y a parmi eux qu’un petit nombre de croyants.\n50 Vous qui avez reçu des Écritures, croyez à ce que Dieu a fait descendre du ciel pour confirmer vos livres sacrés, avant que nous effacions les traits de nos visages et que nous les tournions du côté opposé. Croyez avant que nous vous maudissions, comme nous avons maudit ceux qui violaient le sabbat ; l’ordre de Dieu fut aussitôt accompli.",
+            "after": "52 Vous les avez vus, ces hommes, comme ils cherchaient à se justifier. Mais Dieu ne justifiera que ceux qu’il voudra, et ils hommes ne seront pas lésés du volume d’un brin.\n53 Ne vois-tu pas comme ils forgent des mensonges à l’égard de Dieu ? Cela suffit pour en faire un crime manifeste."
+          }
+        },
+        {
+          "reference": "Troupes (39:53-54)",
+          "book": "Troupes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 39:54-55",
+          "text": "54 Dis : O mes serviteurs À vous qui avez agi iniquement envers vous-mêmes, ne désespérez point de la miséricorde divine, car Dieu pardonne tous les péchés ; il est l’Indulgent, le Miséricordieux.\n55 Retournez donc à Dieu, et livrez-vous entièrement à lui avant que le châtiment vous atteigne là où vous ne trouverez aucun secours.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/39",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/39/53-54?translations=31",
+              "label": "Muhammad Hamidullah · 39:53–54"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Az-Zumar (39:53-54)",
+          "context": {
+            "before": "52 Les crimes qu’ils avaient commis retombèrent sur eux ; les crimes de ceux-là (les Mecquois) aussi retomberont sur eux ; ils ne sauront prévaloir contre Dieu.\n53 Ne savent-ils pas que Dieu donne à pleines mains la nourriture à qui il veut, ou la départit dans une certaine mesure. Il y a dans ceci des signes pour ceux qui croient.",
+            "after": "56 Suivez ces beaux commandements que Dieu vous a révélés, avant que le châtiment vous saisisse subitement et quand vous ne vous y attendrez pas ;\n57 Et avant que l’âme s’écrie : Malheur à moi, qui me suis rendue coupable envers Dieu, et qui me riais de la vérité !"
+          }
+        }
+      ]
+    }
+  }
+}

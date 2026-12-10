@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-5-151-152-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Requires obedience to a husband chosen by a father or authorized brother.",
+  "passages": [
+    {
+      "reference": "Manusmriti 5.151-152",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "5:151 Him to whom her father may give her, or her brother with the father's permission, she shall obey as long as he lives, and when he is dead, she must not insult (his memory).\n5:152 For the sake of procuring good fortune to (brides), the recitation of benedictory texts (svastyayana), and the sacrifice to the Lord of creatures (Pragapati) are used at weddings; (but) the betrothal (by the father or guardian) is the cause of (the husband's) dominion (over his wife).",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:149 She must not seek to separate herself from her father, husband, or sons; by leaving them she would make both (her own and her husband's) families contemptible.\n5:150 She must always be cheerful, clever in (the management of her) household affairs, careful in cleaning her utensils, and economical in expenditure.",
+        "after": "5:153 The husband who wedded her with sacred texts, always gives happiness to his wife, both in season and out of season, in this world and in the next.\n5:154 Though destitute of virtue, or seeking pleasure (elsewhere), or devoid of good qualities, (yet) a husband must be constantly worshipped as a god by a faithful wife."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exige l'obéissance au mari choisi par le père ou le frère autorisé.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 5.151-152",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "5:151 Celui auquel elle a été donnée par son père, ou par son frère avec l'autorisation du père, elle doit lui obéir de son vivant, et ne pas l'outrager après sa mort.\n5:152 La formule de bénédiction et le sacrifice au Seigneur des créatures sont usités dans les mariages pour appeler sur les (mariées) la prospérité ; mais l'autorité (du mari) repose sur le don (de la femme par son père).",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre5.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 5.151-152",
+          "context": {
+            "before": "5:149 Elle ne doit jamais souhaiter d'être séparée de son père, de son époux et de ses enfants ; car en se séparant d'eux, elle déshonorerait deux familles.\n5:150 Qu'elle soit toujours gaie, entendue dans les travaux du ménage, soigneuse de l'entretien du mobilier, modérée dans ses dépenses.",
+            "after": "5:153 L'époux dont l'hymen a été célébré avec les prières d'usage procure toujours à sa femme, en temps opportun ou hors de saison, la félicité en ce monde et dans l'autre.\n5:154 Même indigne, débauché, dépourvu de qualités, un époux doit toujours être révéré comme un dieu par une femme vertueuse."
+          }
+        }
+      ]
+    }
+  }
+}

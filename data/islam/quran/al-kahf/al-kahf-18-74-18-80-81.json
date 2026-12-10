@@ -1,0 +1,61 @@
+{
+  "id": "islam-quran-al-kahf-18-74-18-80-81-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["children-rights"],
+  "description": "A divinely guided figure kills a boy, citing his future rebellion and disbelief.",
+  "passages": [
+    {
+      "reference": "Al-Kahf (18:74, 18:80-81)",
+      "book": "Al-Kahf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "74 So they twain journeyed on till, when they met a lad, he slew him. (Moses) said: What! Hast thou slain an innocent soul who hath slain no man? Verily thou hast done a horrid thing\n80 And as for the lad, his parents were believers and we feared lest he should oppress them by rebellion and disbelief\n81 And we intended that their Lord should change him for them for one better in purity and nearer to mercy",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "72 He said: Did I not tell thee that thou couldst not bear with me\n73 (Moses) said: Be not wroth with me that I forgot, and be not hard upon me for my fault",
+        "after": "82 And as for the wall, it belonged to two orphan boys in the city, and there was beneath it a treasure belonging to them, and their father had been righteous, and thy Lord intended that they should come to their full strength and should bring forth their treasure as a mercy from their Lord; and I did it not upon my own command. Such is the interpretation of that wherewith thou couldst not bear\n83 They will ask thee of Dhu'l-Qarneyn. Say: I shall recite unto you a remembrance of him"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un personnage guidé par Dieu tue un garçon, invoquant sa future rébellion et son incroyance.",
+      "passages": [
+        {
+          "reference": "La caverne (18:74, 18:80-81)",
+          "book": "La caverne",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 18:73, 18:79-80",
+          "text": "73 Ils partirent, et ils marchèrent jusqu’à ce qu’ils eussent rencontré un jeune homme. L’inconnu le tua. — Eh quoi ! tu viens de tuer un homme innocent qui n’a tué personnel Tu as commis là une action détestable.\n79 Quant au jeune homme, ses parents étaient croyants, et nous avons craint qu’il ne les infectât de sa perversité et de son incrédulité.\n80 Nous avons voulu que Dieu leur donnât en retour un fils plus vertueux et plus digne d’affection.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/18",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/18/74?translations=31",
+              "label": "Muhammad Hamidullah · 18:74"
+            },
+            {
+              "url": "https://quran.com/fr/18/80-81?translations=31",
+              "label": "Muhammad Hamidullah · 18:80–81"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Kahf (18:74, 18:80-81)",
+          "context": {
+            "before": "71 — Ne t’ai-je pas dit que tu n’auras pas assez de patience pour rester avec moi ?\n72 Ne me blâme pas, reprit Moïse, d’avoir oublié tes ordres, et ne m’impose point des obligations trop difficiles.",
+            "after": "81 Le mur était l’héritage de deux garçons, orphelins, de cette ville. Sous ce mur était un trésor qui leur appartenait. Leur père était un homme de bien. Le Seigneur a voulu les laisser atteindre l’âge de puberté pour leur rendre le trésor. Ce n’est point de mon propre chef que j’ai fait tout cela. Voilà les choses dont tu n’as pas eu la patience d’attendre l’explication.\n82 On t’interrogera, ô Mohammed ! au sujet de Dhoul’Karneïn. Réponds : Je vais vous raconter son histoire."
+          }
+        }
+      ]
+    }
+  }
+}

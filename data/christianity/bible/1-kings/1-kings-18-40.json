@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-kings-18-40-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "Elijah orders the killing of the prophets of Baal after a religious contest.",
+  "passages": [
+    {
+      "reference": "1 Kings 18:40",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Elijah said to them, “Seize the prophets of Baal! Don’t let one of them escape!” They seized them; and Elijah brought them down to the brook Kishon, and killed them there.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1KI18.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18:38 Then the LORD’s fire fell and consumed the burnt offering, the wood, the stones, and the dust; and it licked up the water that was in the trench.\n18:39 When all the people saw it, they fell on their faces. They said, “The LORD, he is God! The LORD, he is God!”",
+        "after": "18:41 Elijah said to Ahab, “Get up, eat and drink; for there is the sound of abundance of rain.”\n18:42 So Ahab went up to eat and to drink. Elijah went up to the top of Carmel; and he bowed himself down on the earth, and put his face between his knees."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Élie ordonne de tuer les prophètes de Baal après une épreuve religieuse.",
+      "passages": [
+        {
+          "reference": "1 Rois 18:40",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Saisissez les prophètes de Baal, leur dit Élie; qu’aucun d’eux n’échappe! Et ils les saisirent. Élie les fit descendre au torrent de Kison, où il les égorgea.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1KI18.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 18:40",
+          "context": {
+            "before": "18:38 Et le feu de l’Éternel tomba, et il consuma l’holocauste, le bois, les pierres et la terre, et il absorba l’eau qui était dans le fossé.\n18:39 Quand tout le peuple vit cela, ils tombèrent sur leur visage et dirent: C’est l’Éternel qui est Dieu! C’est l’Éternel qui est Dieu!",
+            "after": "18:41 Et Élie dit à Achab: Monte, mange et bois; car il se fait un bruit qui annonce la pluie.\n18:42 Achab monta pour manger et pour boire. Mais Élie monta au sommet du Carmel; et, se penchant contre terre, il mit son visage entre ses genoux,"
+          }
+        }
+      ]
+    }
+  }
+}

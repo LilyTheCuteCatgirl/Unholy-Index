@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ahzab-33-37-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["sexual-ethics"],
+  "description": "God authorizes Muhammad's marriage to his adopted son's former wife to remove restrictions on such marriages.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:37)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when thou saidst unto him on whom Allah hath conferred favour and thou hast conferred favour: Keep thy wife to thyself, and fear Allah. And thou didst hide in thy mind that which Allah was to bring to light, and thou didst fear mankind whereas Allah hath a better right that thou shouldst fear Him. So when Zeyd had performed that necessary formality (of divorce) from her, We gave her unto thee in marriage, so that (henceforth) there may be no sin for believers in respect of wives of their adopted sons, when the latter have performed the necessary formality (of release) from them. The commandment of Allah must be fulfilled",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "35 Lo! men who surrender unto Allah, and women who surrender, and men who believe and women who believe, and men who obey and women who obey, and men who speak the truth and women who speak the truth, and men who persevere (in righteousness) and women who persevere, and men who are humble and women who are humble, and men who give alms and women who give alms, and men who fast and women who fast, and men who guard their modesty and women who guard (their modesty), and men who remember Allah much and women who remember - Allah hath prepared for them forgiveness and a vast reward\n36 And it becometh not a believing man or a believing woman, when Allah and His messenger have decided an affair (for them), that they should (after that) claim any say in their affair; and whoso is rebellious to Allah and His messenger, he verily goeth astray in error manifest",
+        "after": "38 There is no reproach for the Prophet in that which Allah maketh his due. That was Allah's way with those who passed away of old - and the commandment of Allah is certain destiny\n39 Who delivered the messages of Allah and feared Him, and feared none save Allah. Allah keepeth good account"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu autorise Muhammad à épouser l'ex-femme de son fils adoptif pour supprimer les restrictions sur ces mariages.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:37)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 33:37",
+          "text": "O Mohammed ! tu as dit un jour à cet homme envers lequel Dieu a été plein de bonté, et qu’il a comblé de ses faveurs : Garde ta femme et crains Dieu ; et tu cachais dans ton cœur ce que Dieu devait bientôt mettre au grand jour. Tu as craint les hommes, il était cependant plus juste de craindre Dieu. Mais lorsque Zeïd prit un parti, et résolut de répudier sa femme, nous l’unîmes à toi par le mariage, afin que ce ne soit pas pour les croyants un crime d’épouser les femmes de leurs fils adoptifs, après leur répudiation. Et l’arrêt de Dieu s’accomplit.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/33/37?translations=31",
+              "label": "Muhammad Hamidullah · 33:37"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ahzab (33:37)",
+          "context": {
+            "before": "35 Les hommes et les femmes qui s’abandonnent entièrement à Dieu, les hommes et les femmes qui croient, les personnes pieuses des deux sexes, les personnes justes des deux sexes, les personnes des deux sexes qui supportent tout avec patience, les humbles des deux sexes, les hommes et les femmes qui font l’aumône, les personnes des deux sexes qui observent le jeûne, les personnes chastes des deux sexes, les hommes et les femmes qui se souviennent de Dieu à tout moment, tous obtiendront le pardon de Dieu et une récompense généreuse.\n36 il ne convient pas aux croyants des deux sexes de suivre leur propre choix, si Dieu et son apôtre en ont décidé autrement. Quiconque désobéit à Dieu et à son apôtre est dans un égarement manifeste.",
+            "after": "38 Il n’y a point de crime de la part du prophète d’avoir accepté ce que Dieu lui accordait ; Dieu avait coutume de le faire pour ceux qui ont vécu avant toi. (Les ordres de Dieu sont fixés d’avance.)\n39 Pour ceux qui remplissaient la mission dont Dieu les avait chargés, qui craignaient Dieu et ne craignaient que lui. Dieu suffit pour tous."
+          }
+        }
+      ]
+    }
+  }
+}

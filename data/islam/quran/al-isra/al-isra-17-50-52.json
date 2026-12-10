@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-isra-17-50-52-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Describes resurrection even if people become stones or iron.",
+  "explanation": "Those questioning resurrection are told to become stone, iron or something still harder; God will bring them back and call them forth.",
+  "passages": [
+    {
+      "reference": "Al-Isra (17:50-52)",
+      "book": "Al-Isra",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "50 Say: Be ye stones or iron\n51 Or some created thing that is yet greater in your thoughts! Then they will say: Who shall bring us back (to life). Say: He Who created you at the first. Then will they shake their heads at thee, and say: When will it be? Say: It will perhaps be soon\n52 A day when He will call you and ye will answer with His praise, and ye will think that ye have tarried but a little while",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "48 See what similitudes they coin for thee, and thus are all astray, and cannot find a road\n49 And they say: When we are bones and fragments, shall we forsooth, be raised up as a new creation",
+        "after": "53 Tell My bondmen to speak that which is kindlier. Lo! the devil soweth discord among them. Lo! the devil is for man an open foe\n54 Your Lord is Best Aware of you. If He will, He will have mercy on you, or if He will, He will punish you. We have not sent thee (O Muhammad) as a warden over them"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit la résurrection même si les personnes deviennent des pierres ou du fer.",
+      "explanation": "Ceux qui contestent la résurrection sont invités à devenir pierre, fer ou quelque chose d'encore plus dur ; Dieu les ramènera et les appellera.",
+      "passages": [
+        {
+          "reference": "Le voyage nocturne (17:50-52)",
+          "book": "Le voyage nocturne",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 17:53-54",
+          "text": "53 Dis-leur : Oui, quand même vous seriez pierre ou fer, ou telle autre chose de celles qui paraissent impossibles à votre esprit. Ils répondront : Et qui nous fera revenir à la vie ? Dis : Celui qui vous a créés la première fois. Alors ils secoueront la tête, et te demanderont : Quand cela aura-t-il lieu ? Dis : Il se peut que cela soit prochainement.\n54 Le jour ou Dieu vous appellera de vos tombeaux, vous lui répondrez en le louant ; il vous semblera n’y avoir demeuré que très-peu de temps.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/17",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/17/50-52?translations=31",
+              "label": "Muhammad Hamidullah · 17:50–52"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Isra (17:50-52)",
+          "context": {
+            "before": "51 Vois à quoi ils te comparent ; mais ils sont dans l’égarement, et ne sauront retrouver le sentier.\n52 Ils disent : Est-ce que, lorsque nous serons devenus os et cendres, nous serons relevés sous une forme nouvelle ?",
+            "after": "55 Dis à mes serviteurs de ne parler qu’avec douceur, car Satan pourrait semer la discorde entre eux. Satan est l’ennemi déclaré de l’homme.\n56 Votre Seigneur vous connaît ; s’il le veut, il vous fera gouter sa miséricorde, s’il le veut, il vous punira. Nous ne t’avons pas envoyé, ô Mohammed ! pour être leur patron."
+          }
+        }
+      ]
+    }
+  }
+}

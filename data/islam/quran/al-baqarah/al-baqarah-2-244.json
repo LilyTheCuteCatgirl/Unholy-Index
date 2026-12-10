@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-244-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Commands fighting in God's cause.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:244)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Fight in the way of Allah, and know that Allah is Hearer, Knower",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "242 Thus Allah expoundeth unto you His revelations so that ye may understand\n243 Bethink thee (O Muhammad) of those of old, who went forth from their habitations in their thousands, fearing death, and Allah said unto them: Die; and then He brought them back to life. Lo! Allah is a Lord of Kindness to mankind, but most of mankind give not thanks",
+        "after": "245 Who is it that will lend unto Allah a goodly loan, so that He may give it increase manifold? Allah straiteneth and enlargeth. Unto Him ye will return\n246 Bethink thee of the leaders of the Children of Israel after Moses, how they said unto a prophet whom they had: Set up for us a king and we will fight in Allah's way. He said: Would ye then refrain from fighting if fighting were prescribed for you? They said: Why should we not fight in Allah's way when we have been driven from our dwellings with our children? Yet, when fighting was prescribed for them, they turned away, all save a few of them. Allah is aware of evil-doers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de combattre dans la voie de Dieu.",
+      "passages": [
+        {
+          "reference": "La vache (2:244)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:245",
+          "text": "Combattez dans le sentier de Dieu, et sachez que Dieu entend et sait tout.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/244?translations=31",
+              "label": "Muhammad Hamidullah · 2:244"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:244)",
+          "context": {
+            "before": "243 C’est ainsi que Dieu vous explique ses signes, afin que vous réfléchissiez.\n244 N’as-tu pas remarqué ceux qui, au nombre de plusieurs mille, sortirent de leur pays par crainte de la mort ? Dieu leur a dit : Mourez. Puis il les a rendus à la vie, car Dieu est plein de bonté pour les hommes ; mais la plupart ne le remercient point de ses bienfaits.",
+            "after": "246 Qui veut faire un prêt magnifique à Dieu ? Dieu le multipliera à l’infini, car Dieu restreint ou étend ses faveurs à son gré, et vous retournerez tous à lui.\n247 Rappelle-toi l’assemblée des enfants d’Israël après la mort de Moïse, lorsqu’ils dirent à un de leurs prophètes : Créez-nous un roi, et nous combattrons dans le sentier de Dieu. — Et lorsqu’on vous le commandera, leur répondit-il, ne vous y refuserez-vous pas ? — Et pourquoi ne combattrions-nous pas dans le sentier de Dieu, dirent-ils, nous qui avons été chassés de notre pays et séparés de nos enfants ? Cependant, lorsqu’on leur ordonna de marcher, ils changèrent d’avis, un petit nombre excepté. Mais Dieu connaît les méchants."
+          }
+        }
+      ]
+    }
+  }
+}

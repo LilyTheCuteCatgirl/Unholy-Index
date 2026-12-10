@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-12-29-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty", "mass-killing"],
+  "description": "God kills Egypt's firstborn, including the firstborn of prisoners and livestock.",
+  "passages": [
+    {
+      "reference": "Exodus 12:29-30",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:29 At midnight, the LORD struck all the firstborn in the land of Egypt, from the firstborn of Pharaoh who sat on his throne to the firstborn of the captive who was in the dungeon, and all the firstborn of livestock.\n12:30 Pharaoh rose up in the night, he, and all his servants, and all the Egyptians; and there was a great cry in Egypt, for there was not a house where there was not one dead.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO12.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:27 that you shall say, ‘It is the sacrifice of the LORD’s Passover, who passed over the houses of the children of Israel in Egypt, when he struck the Egyptians, and spared our houses.’” The people bowed their heads and worshiped.\n12:28 The children of Israel went and did so; as the LORD had commanded Moses and Aaron, so they did.",
+        "after": "12:31 He called for Moses and Aaron by night, and said, “Rise up, get out from among my people, both you and the children of Israel; and go, serve the LORD, as you have said!\n12:32 Take both your flocks and your herds, as you have said, and be gone; and bless me also!”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu tue les premiers-nés d'Égypte, y compris ceux des prisonniers et du bétail.",
+      "passages": [
+        {
+          "reference": "Exode 12:29-30",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:29 Au milieu de la nuit, l’Éternel frappa tous les premiers-nés dans le pays d’Égypte, depuis le premier-né de Pharaon assis sur son trône, jusqu’au premier-né du captif dans sa prison, et jusqu’à tous les premiers-nés des animaux.\n12:30 Pharaon se leva de nuit, lui et tous ses serviteurs, et tous les Égyptiens; et il y eut de grands cris en Égypte, car il n’y avait point de maison où il n’y eût un mort.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO12.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 12:29-30",
+          "context": {
+            "before": "12:27 vous répondrez: C’est le sacrifice de Pâque en l’honneur de l’Éternel, qui a passé par-dessus les maisons des enfants d’Israël en Égypte, lorsqu’il frappa l’Égypte et qu’il sauva nos maisons. Le peuple s’inclina et se prosterna.\n12:28 Et les enfants d’Israël s’en allèrent, et firent ce que l’Éternel avait ordonné à Moïse et à Aaron; ils firent ainsi.",
+            "after": "12:31 Dans la nuit même, Pharaon appela Moïse et Aaron, et leur dit: Levez-vous, sortez du milieu de mon peuple, vous et les enfants d’Israël. Allez, servez l’Éternel, comme vous l’avez dit.\n12:32 Prenez vos brebis et vos bœufs, comme vous l’avez dit; allez, et bénissez-moi."
+          }
+        }
+      ]
+    }
+  }
+}

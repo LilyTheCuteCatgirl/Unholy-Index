@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-qaf-50-24-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Orders casting specified disbelievers into hell, which asks whether there are more.",
+  "passages": [
+    {
+      "reference": "Qaf (50:24-30)",
+      "book": "Qaf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "24 (And it is said): Do ye twain hurl to hell each rebel ingrate\n25 Hinderer of good, transgressor, doubter\n26 Who setteth up another god along with Allah. Do ye twain hurl him to the dreadful doom\n27 His comrade saith: Our Lord! I did not cause him to rebel, but he was (himself) far gone in error\n28 He saith: Contend not in My presence, when I had already proffered unto you the warning\n29 The sentence that cometh from Me cannot be changed, and I am in no wise a tyrant unto the slaves\n30 On the day when We say unto hell: Art thou filled? and it saith: Can there be more to come",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "23 And (unto the evil-doer) his comrade saith: This is that which I have ready (as testimony)",
+        "after": "31 And the Garden is brought nigh for those who kept from evil, no longer distant"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de jeter certains incroyants en enfer, qui demande s'il y en a davantage.",
+      "passages": [
+        {
+          "reference": "Kaf (50:24-30)",
+          "book": "Kaf",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 50:23-29",
+          "text": "23 Jetez dans l’enfer tout infidèle endurci,\n24 Qui s’opposait au bien, violait les lois et doutait ;\n25 Qui plaçait à côté de Dieu d’autres dieux. Précipitez-le dans le tourment affreux.\n26 Celui qui l’accompagne dira à Dieu : Seigneur, ce n’est pas moi qui l’ai séduit ; cet homme était dans une fausse route, bien éloignée de la vraie.\n27 — Ne disputez pas devant moi, dira Dieu : Je vous avais bien menacés avant ce jour-ci.\n28 Ma parole ne change pas, et je ne suis point l’oppresseur des hommes.\n29 Alors nous crierons à l’enfer : Es-tu rempli ? et il répondra : En avez-vous encore ?",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/50",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/50/24-30?translations=31",
+              "label": "Muhammad Hamidullah · 50:24–30"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Qaf (50:24-30)",
+          "context": {
+            "before": "22 Celui qui l’accompagne lui dira : Voilà ce que j’ai préparé contre toi.",
+            "after": "30 Non loin de là est préparé pour les justes le jardin des délices."
+          }
+        }
+      ]
+    }
+  }
+}

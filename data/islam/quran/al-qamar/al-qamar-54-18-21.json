@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-qamar-54-18-21-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes a violent wind destroying the people of Ad.",
+  "passages": [
+    {
+      "reference": "Al-Qamar (54:18-21)",
+      "book": "Al-Qamar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "18 (The tribe of) A'ad rejected warnings. Then how (dreadful) was My punishment after My warnings\n19 Lo! We let loose on them a raging wind on a day of constant calamity\n20 Sweeping men away as though they were uprooted trunks of palm-trees\n21 Then see how (dreadful) was My punishment after My warnings",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "17 And in truth We have made the Qur'an easy to remember; but is there any that remembereth",
+        "after": "22 And in truth We have made the Qur'an easy to remember; but is there any that remembereth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit un vent violent détruisant le peuple des Ad.",
+      "passages": [
+        {
+          "reference": "La lune (54:18-21)",
+          "book": "La lune",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 54:18-21",
+          "text": "18 Ad a traité la vérité d’imposture. Eh bien ! quels ont été notre châtiment et nos menaces ?\n19 Nous envoyâmes contre eux (les Adites) un vent impétueux dans un jour néfaste, soufflant sans relâche.\n20 Il enlevait les hommes comme des chicots de palmier arrachés avec violence.\n21 Eh bien ! quels ont été notre châtiment et nos menaces ?",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/54/18-21?translations=31",
+              "label": "Muhammad Hamidullah · 54:18–21"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Qamar (54:18-21)",
+          "context": {
+            "before": "17 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?",
+            "after": "22 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?"
+          }
+        }
+      ]
+    }
+  }
+}

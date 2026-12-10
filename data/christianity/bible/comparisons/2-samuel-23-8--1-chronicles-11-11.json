@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-2-samuel-23-8--1-chronicles-11-11-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "Parallel descriptions credit David's chief warrior with different numbers of defeated opponents.",
+  "explanation": "Samuel gives 800 in a single encounter; Chronicles gives 300. Names and titles also differ across editions.",
+  "passages": [
+    {
+      "reference": "2 Samuel 23:8",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "These are the names of the mighty men whom David had: Josheb Basshebeth, a Tahchemonite, chief of the captains; he was called Adino the Eznite, who killed eight hundred at one time.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2SA23.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "23:6 But all the ungodly will be as thorns to be thrust away, because they can’t be taken with the hand.\n23:7 The man who touches them must be armed with iron and the staff of a spear. They will be utterly burned with fire in their place.”",
+        "after": "23:9 After him was Eleazar the son of Dodai the son of an Ahohite, one of the three mighty men with David when they defied the Philistines who were there gathered together to battle, and the men of Israel had gone away.\n23:10 He arose and struck the Philistines until his hand was weary, and his hand froze to the sword; and the LORD worked a great victory that day; and the people returned after him only to take plunder."
+      }
+    },
+    {
+      "reference": "1 Chronicles 11:11",
+      "book": "1 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "This is the number of the mighty men whom David had: Jashobeam, the son of a Hachmonite, the chief of the thirty; he lifted up his spear against three hundred and killed them at one time.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1CH11.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11:9 David grew greater and greater, for the LORD of Armies was with him.\n11:10 Now these are the chief of the mighty men whom David had, who showed themselves strong with him in his kingdom, together with all Israel, to make him king, according to the LORD’s word concerning Israel.",
+        "after": "11:12 After him was Eleazar the son of Dodo, the Ahohite, who was one of the three mighty men.\n11:13 He was with David at Pasdammim, and there the Philistines were gathered together to battle, where there was a plot of ground full of barley; and the people fled from before the Philistines."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les descriptions parallèles attribuent au chef des guerriers de David des nombres différents d'adversaires vaincus.",
+      "explanation": "Samuel indique 800 lors d'un seul combat ; les Chroniques en indiquent 300. Les noms et titres varient aussi selon les éditions.",
+      "passages": [
+        {
+          "reference": "2 Samuel 23:8",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Voici les noms des vaillants hommes qui étaient au service de David. Joscheb-Basschébeth, le Tachkemonite, l’un des principaux officiers. Il brandit sa lance sur huit cents hommes, qu’il fit périr en une seule fois.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2SA23.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 23:8",
+          "context": {
+            "before": "23:6 Mais les méchants sont tous comme des épines que l’on rejette, Et que l’on ne prend pas avec la main;\n23:7 Celui qui les touche s’arme d’un fer ou du bois d’une lance, Et on les brûle au feu sur place.",
+            "after": "23:9 Après lui, Éléazar, fils de Dodo, fils d’Achochi. Il était l’un des trois guerriers qui affrontèrent avec David les Philistins rassemblés pour combattre, tandis que les hommes d’Israël se retiraient sur les hauteurs.\n23:10 Il se leva, et frappa les Philistins jusqu’à ce que sa main fût lasse et qu’elle restât attachée à son épée. L’Éternel opéra une grande délivrance ce jour-là. Le peuple revint après Éléazar, seulement pour prendre les dépouilles."
+          }
+        },
+        {
+          "reference": "1 Chroniques 11:11",
+          "book": "1 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Voici, d’après leur nombre, les vaillants hommes qui étaient au service de David. Jaschobeam, fils de Hacmoni, l’un des principaux officiers. Il brandit sa lance sur trois cents hommes, qu’il fit périr en une seule fois.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1CH11.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Chronicles 11:11",
+          "context": {
+            "before": "11:9 David devenait de plus en plus grand, et l’Éternel des armées était avec lui.\n11:10 Voici les chefs des vaillants hommes qui étaient au service de David, et qui l’aidèrent avec tout Israël à assurer sa domination, afin de l’établir roi, selon la parole de l’Éternel au sujet d’Israël.",
+            "after": "11:12 Après lui, Éléazar, fils de Dodo, l’Achochite, l’un des trois guerriers.\n11:13 Il était avec David à Pas-Dammim, où les Philistins s’étaient rassemblés pour combattre. Il y avait là une pièce de terre remplie d’orge; et le peuple fuyait devant les Philistins."
+          }
+        }
+      ]
+    }
+  }
+}

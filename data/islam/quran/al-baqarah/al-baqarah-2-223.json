@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-223-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Describes wives through a farming metaphor and grants husbands sexual access within the verse's stated framework.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:223)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Your women are a tilth for you (to cultivate) so go to your tilth as ye will, and send (good deeds) before you for your souls, and fear Allah, and know that ye will (one day) meet Him. Give glad tidings to believers, (O Muhammad)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "221 Wed not idolatresses till they believe; for lo! a believing bondwoman is better than an idolatress though she please you; and give not your daughters in marriage to idolaters till they believe, for lo! a believing slave is better than an idolater though he please you. These invite unto the Fire, and Allah inviteth unto the Garden, and unto forgiveness by His grace, and expoundeth His revelations to mankind that haply they may remember\n222 They question thee (O Muhammad) concerning menstruation. Say: It is an illness, so let women alone at such times and go not in unto them till they are cleansed. And when they have purified themselves, then go in unto them as Allah hath enjoined upon you. Truly Allah loveth those who turn unto Him, and loveth those who have a care for cleanness",
+        "after": "224 And make not Allah, by your oaths, a hindrance to your being righteous and observing your duty unto Him and making peace among mankind. Allah is Hearer, Knower\n225 Allah will not take you to task for that which is unintentional in your oaths. But He will take you to task for that which your hearts have garnered. Allah is Forgiving, Clement"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Compare les épouses à un champ et accorde aux maris un accès sexuel dans le cadre précisé.",
+      "passages": [
+        {
+          "reference": "La vache (2:223)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:223",
+          "text": "Vos femmes sont votre champ. Allez à votre champ comme vous voudrez, mais faites auparavant quelque chose en faveur de vos âmes. Craignez Dieu, et sachez qu’un jour vous serez en sa présence. Et toi, Ô Mohammed ! annonce aux croyants d’heureuses nouvelles.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/223?translations=31",
+              "label": "Muhammad Hamidullah · 2:223"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:223)",
+          "context": {
+            "before": "221 Les infidèles vous appellent au feu, et Dieu vous invite au paradis et au pardon s’il le veut ; il explique ses enseignements aux hommes, afin qu’ils les méditent.\n222 Ils t’interrogeront sur les règles des femmes. Dis-leur : C’est un inconvénient. Séparez-vous de vos épouses pendant ce temps, et n’en approchez que lorsqu’elles seront purifiées. Lorsqu’elles seront purifiées, voyez-les comme Dieu vous l’a ordonné. Il aime ceux qui se repentent, il aime ceux qui cherchent à se conserver purs.",
+            "after": "224 Ne prenez pas Dieu pour point de mire quand vous jurez d’être vertueux, de craindre Dieu, et d’établir la concorde parmi les hommes. Il sait et entend tout.\n225 Dieu ne vous punira point pour une méprise dans vos serments ; il vous punira pour les œuvres de vos cœurs. Il est clément et miséricordieux."
+          }
+        }
+      ]
+    }
+  }
+}

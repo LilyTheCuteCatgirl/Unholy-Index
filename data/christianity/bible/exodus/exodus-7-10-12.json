@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-exodus-7-10-12-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports staffs transforming into serpents, with Aaron's staff swallowing the others.",
+  "explanation": "Aaron and the Egyptian magicians throw down their staffs, which become serpents. Aaron's staff swallows the others.",
+  "passages": [
+    {
+      "reference": "Exodus 7:10-12",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:10 Moses and Aaron went in to Pharaoh, and they did so, as the LORD had commanded. Aaron cast down his rod before Pharaoh and before his servants, and it became a serpent.\n7:11 Then Pharaoh also called for the wise men and the sorcerers. They also, the magicians of Egypt, did the same thing with their enchantments.\n7:12 For they each cast down their rods, and they became serpents; but Aaron’s rod swallowed up their rods.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO07.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:8 The LORD spoke to Moses and to Aaron, saying,\n7:9 “When Pharaoh speaks to you, saying, ‘Perform a miracle!’ then you shall tell Aaron, ‘Take your rod, and cast it down before Pharaoh, and it will become a serpent.’”",
+        "after": "7:13 Pharaoh’s heart was hardened, and he didn’t listen to them, as the LORD had spoken.\n7:14 The LORD said to Moses, “Pharaoh’s heart is stubborn. He refuses to let the people go."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que des bâtons deviennent des serpents et que celui d'Aaron avale les autres.",
+      "explanation": "Aaron et les magiciens égyptiens jettent leurs bâtons, qui deviennent des serpents. Le bâton d'Aaron avale les autres.",
+      "passages": [
+        {
+          "reference": "Exode 7:10-12",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:10 Moïse et Aaron allèrent auprès de Pharaon, et ils firent ce que l’Éternel avait ordonné. Aaron jeta sa verge devant Pharaon et devant ses serviteurs; et elle devint un serpent.\n7:11 Mais Pharaon appela des sages et des enchanteurs; et les magiciens d’Égypte, eux aussi, en firent autant par leurs enchantements.\n7:12 Ils jetèrent tous leurs verges, et elles devinrent des serpents. Et la verge d’Aaron engloutit leurs verges.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO07.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 7:10-12",
+          "context": {
+            "before": "7:8 L’Éternel dit à Moïse et à Aaron:\n7:9 Si Pharaon vous parle, et vous dit: Faites un miracle! Tu diras à Aaron: Prends ta verge, et jette-la devant Pharaon. Elle deviendra un serpent.",
+            "after": "7:13 Le cœur de Pharaon s’endurcit, et il n’écouta point Moïse et Aaron selon ce que l’Éternel avait dit.\n7:14 L’Éternel dit à Moïse: Pharaon a le cœur endurci; il refuse de laisser aller le peuple."
+          }
+        }
+      ]
+    }
+  }
+}

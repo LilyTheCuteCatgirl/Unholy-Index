@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-ezekiel-5-8-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God threatens Jerusalem with famine, violence and cannibalism as judgment.",
+  "passages": [
+    {
+      "reference": "Ezekiel 5:8-17",
+      "book": "Ezekiel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:8 therefore the Lord GOD says: ‘Behold, I, even I, am against you; and I will execute judgments among you in the sight of the nations.\n5:9 I will do in you that which I have not done, and which I will not do anything like it any more, because of all your abominations.\n5:10 Therefore the fathers will eat the sons within you, and the sons will eat their fathers. I will execute judgments on you; and I will scatter the whole remnant of you to all the winds.\n5:11 Therefore as I live,’ says the Lord GOD, ‘surely, because you have defiled my sanctuary with all your detestable things, and with all your abominations, therefore I will also diminish you. My eye won’t spare, and I will have no pity.\n5:12 A third part of you will die with the pestilence, and they will be consumed with famine within you. A third part will fall by the sword around you. A third part I will scatter to all the winds, and will draw out a sword after them.\n5:13 “‘Thus my anger will be accomplished, and I will cause my wrath toward them to rest, and I will be comforted. They will know that I, the LORD, have spoken in my zeal, when I have accomplished my wrath on them.\n5:14 “‘Moreover I will make you a desolation and a reproach among the nations that are around you, in the sight of all that pass by.\n5:15 So it will be a reproach and a taunt, an instruction and an astonishment, to the nations that are around you, when I execute judgments on you in anger and in wrath, and in wrathful rebukes—I, the LORD, have spoken it—\n5:16 when I send on them the evil arrows of famine that are for destruction, which I will send to destroy you. I will increase the famine on you and will break your staff of bread.\n5:17 I will send on you famine and evil animals, and they will bereave you. Pestilence and blood will pass through you. I will bring the sword on you. I, the LORD, have spoken it.’”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EZK05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:7 “Therefore the Lord GOD says: ‘Because you are more turbulent than the nations that are around you, and have not walked in my statutes, neither have kept my ordinances, neither have followed the ordinances of the nations that are around you;’"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu menace Jérusalem de famine, de violence et de cannibalisme comme châtiment.",
+      "passages": [
+        {
+          "reference": "Ézékiel 5:8-17",
+          "book": "Ézékiel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:8 à cause de cela, ainsi parle le Seigneur, l’Éternel: Voici, j’en veux à toi, et j’exécuterai au milieu de toi mes jugements sous les yeux des nations.\n5:9 A cause de toutes tes abominations, je te ferai ce que je n’ai point encore fait, ce que je ne ferai jamais.\n5:10 C’est pourquoi des pères mangeront leurs enfants au milieu de toi, et des enfants mangeront leurs pères; j’exercerai mes jugements contre toi, et je disperserai à tous les vents tout ce qui restera de toi.\n5:11 C’est pourquoi, je suis vivant! Dit le Seigneur, l’Éternel, parce que tu as souillé mon sanctuaire par toutes tes idoles et toutes tes abominations, moi aussi je retirerai mon œil, et mon œil sera sans pitié, moi aussi je n’aurai point de miséricorde.\n5:12 Un tiers de tes habitants mourra de la peste et sera consumé par la famine au milieu de toi; un tiers tombera par l’épée autour de toi; et j’en disperserai un tiers à tous les vents, et je tirerai l’épée derrière eux.\n5:13 J’assouvirai ainsi ma colère, je ferai reposer ma fureur sur eux, je me donnerai satisfaction; et ils sauront que moi, l’Éternel, j’ai parlé dans ma colère, en répandant sur eux ma fureur.\n5:14 Je ferai de toi un désert, un sujet d’opprobre parmi les nations qui t’entourent, aux yeux de tous les passants.\n5:15 Tu seras un sujet d’opprobre et de honte, un exemple et un objet d’effroi pour les nations qui t’entourent, quand j’exécuterai contre toi mes jugements, avec colère, avec fureur, et par des châtiments rigoureux, c’est moi, l’Éternel, qui parle,\n5:16 quand je lancerai sur eux les flèches pernicieuses de la famine, qui donnent la mort, et que j’enverrai pour vous détruire; car j’ajouterai la famine à vos maux, je briserai pour vous le bâton du pain.\n5:17 J’enverrai contre vous la famine et les bêtes féroces, qui te priveront d’enfants; la peste et le sang passeront au milieu de toi; je ferai venir l’épée sur toi. C’est moi, l’Éternel, qui parle.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EZK05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezekiel 5:8-17",
+          "context": {
+            "before": "5:7 C’est pourquoi ainsi parle le Seigneur, l’Éternel: Parce que vous avez été plus rebelles que les nations qui vous entourent, parce que vous n’avez pas suivi mes ordonnances et pratiqué mes lois, et que vous n’avez pas agi selon les lois des nations qui vous entourent;"
+          }
+        }
+      ]
+    }
+  }
+}

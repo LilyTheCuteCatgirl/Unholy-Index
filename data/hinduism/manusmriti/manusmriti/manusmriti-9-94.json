@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-9-94-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["children-rights"],
+  "description": "Recommends marriage between men aged 30 and girls aged 12, or 24 and 8.",
+  "passages": [
+    {
+      "reference": "Manusmriti 9.94",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "A man, aged thirty years, shall marry a maiden of twelve who pleases him, or a man of twenty-four a girl eight years of age; if (the performance of) his duties would (otherwise) be impeded, (he must marry) sooner.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:92 A maiden who choses for herself, shall not take with her any ornaments, given by her father or her mother, or her brothers; if she carries them away, it will be theft.\n9:93 But he who takes (to wife) a marriageable damsel, shall not pay any nuptial fee to her father; for the (latter) will lose his dominion over her in consequence of his preventing (the legitimate result of the appearance of) her enemies.",
+        "after": "9:95 The husband receives his wife from the gods, (he does not wed her) according to his own will; doing what is agreeable to the gods, he must always support her (while she is) faithful.\n9:96 To be mothers were women created, and to be fathers men; religious rites, therefore, are ordained in the Veda to be performed (by the husband) together with the wife."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Recommande des mariages entre hommes de 30 ans et filles de 12 ans, ou 24 et 8 ans.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 9.94",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "Un (homme) de trente ans peut épouser une jeune fille de douze ans qu'il aime, ou un (homme) de vingt-quatre ans une (jeune fille) de huit ans ; si (l'accomplissement de) ses devoirs devait souffrir d'un retard, (qu'il se marie) au plus tôt.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre9.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 9.94",
+          "context": {
+            "before": "9:92 Une fille qui se choisit elle-même (un mari), ne doit emporter avec elle aucune parure (venant) de son père, de sa mère ou de ses frères ; si elle en emportait, ce serait un vol.\n9:93 Celui qui prend une jeune fille déjà nubile ne doit pas au père le prix nuptial, car ce dernier perd tous ses droits (sur sa fille) en empêchant (les effets de) sa nubilité.",
+            "after": "9:95 L'époux qui prend une femme donnée par les Dieux, sans avoir pour elle d'amour, doit (pourtant) toujours l'entretenir, (si elle est) vertueuse, afin d'être agréable aux Dieux.\n9:96 Les femmes ont été créées pour (mettre au monde) des enfants, les hommes pour (perpétuer) l'espèce; c'est pourquoi l'accomplissement en commun de devoirs religieux (par l'époux) avec l'épouse est prescrit dans le Véda."
+          }
+        }
+      ]
+    }
+  }
+}

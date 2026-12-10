@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tahrim-66-6-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Warns believers to protect their families from a fire fueled by people and stones, guarded by stern angels.",
+  "passages": [
+    {
+      "reference": "At-Tahrim (66:6)",
+      "book": "At-Tahrim",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Ward off from yourselves and your families a Fire whereof the fuel is men and stones, over which are set angels strong, severe, who resist not Allah in that which He commandeth them, but do that which they are commanded",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4 If ye twain turn unto Allah repentant, (ye have cause to do so) for your hearts desired (the ban); and if ye aid one another against him (Muhammad) then lo! Allah, even He, is his Protecting Friend, and Gabriel and the righteous among the believers; and furthermore the angels are his helpers\n5 It may happen that his Lord, if he divorce you, will give him in your stead wives better than you, submissive (to Allah), believing, pious, penitent, devout, inclined to fasting, widows and maids",
+        "after": "7 (Then it will be said): O ye who disbelieve! Make no excuses for yourselves this day. Ye are only being paid for what ye used to do\n8 O ye who believe! Turn unto Allah in sincere repentance! It may be that your Lord will remit from you your evil deeds and bring you into Gardens underneath which rivers flow, on the day when Allah will not abase the Prophet and those who believe with him. Their light will run before them and on their right hands; they will say: Our Lord! Perfect our light for us, and forgive us! Lo! Thou art Able to do all things"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux croyants de protéger leur famille d'un feu alimenté d'humains et de pierres, gardé par des anges sévères.",
+      "passages": [
+        {
+          "reference": "La défense (66:6)",
+          "book": "La défense",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 66:6",
+          "text": "O vous qui croyez ! sauvez vos familles et vous-mêmes du feu, dont l’aliment sera les hommes et les pierres. Au-dessus planeront des anges durs et terribles qui ne sont point rebelles aux ordres de Dieu, qui exécutent ce qu’il leur ordonne.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/66",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/66/6?translations=31",
+              "label": "Muhammad Hamidullah · 66:6"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tahrim (66:6)",
+          "context": {
+            "before": "4 Si vous revenez à Dieu (si vous vous repentez), car vos cœurs (à vous, Hafsa et Aïcha), ont gauchi, Dieu nous pardonnera ; mais, si vous vous joignez toutes deux contre le prophète, sachez que Dieu est son patron, que Gabriel, que tout homme juste parmi les croyants et les anges, lui prêteront assistance.\n5 S’il vous répudie, Dieu peut lui donner des épouses meilleures que vous ; des femmes musulmanes et croyantes, pieuses, aimant à se repentir, soumises, observant le jeûne, tant femmes mariées précédemment à d’autres que vierges ;",
+            "after": "7 O infidèles ! n’ayez point aujourd’hui recours à de vaines excuses. Vous serez récompensés selon vos œuvres.\n8 O croyants ! repentez-vous d’un repentir sincère ; peut-être Dieu effacera-t-il vos péchés et vous introduira-t-il dans les jardins arrosés de cours d’eau, au jour où il ne couvrira pas de honte le prophète et ceux qui l’ont suivi. Leur lumière courra devant eux et à leur droite. Ils diront : Seigneur, rends parfaite cette lumière, et pardonne-nous nos péchés, car tu es tout-puissant."
+          }
+        }
+      ]
+    }
+  }
+}

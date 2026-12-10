@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-judges-5-28-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["sexual-ethics"],
+  "description": "A victory song imagines enemy soldiers dividing captive women as spoils.",
+  "passages": [
+    {
+      "reference": "Judges 5:28-30",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:28 “Through the window she looked out, and cried: Sisera’s mother looked through the lattice. ‘Why is his chariot so long in coming? Why do the wheels of his chariots wait?’\n5:29 Her wise ladies answered her, Yes, she returned answer to herself,\n5:30 ‘Have they not found, have they not divided the plunder? A lady, two ladies to every man; to Sisera a plunder of dyed garments, a plunder of dyed garments embroidered, of dyed garments embroidered on both sides, on the necks of the plunder?’",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JDG05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:26 She put her hand to the tent peg, and her right hand to the workmen’s hammer. With the hammer she struck Sisera. She struck through his head. Yes, she pierced and struck through his temples.\n5:27 At her feet he bowed, he fell, he lay. At her feet he bowed, he fell. Where he bowed, there he fell down dead.",
+        "after": "5:31 “So let all your enemies perish, LORD, but let those who love him be as the sun when it rises in its strength.” Then the land had rest forty years."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un chant de victoire imagine des soldats ennemis se partageant des femmes captives comme butin.",
+      "passages": [
+        {
+          "reference": "Juges 5:28-30",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:28 Par la fenêtre, à travers le treillis, La mère de Sisera regarde, et s’écrie: Pourquoi son char tarde-t-il à venir? Pourquoi ses chars vont-ils si lentement?\n5:29 Les plus sages d’entre ses femmes lui répondent, Et elle se répond à elle-même:\n5:30 Ne trouvent-ils pas du butin? Ne le partagent-ils pas? Une jeune fille, deux jeunes filles par homme, Du butin en vêtements de couleur pour Sisera, Du butin en vêtements de couleur, brodés, Un vêtement de couleur, deux vêtements brodés, Pour le cou du vainqueur.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JDG05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 5:28-30",
+          "context": {
+            "before": "5:26 D’une main elle a saisi le pieu, Et de sa droite le marteau des travailleurs; Elle a frappé Sisera, lui a fendu la tête, Fracassé et transpercé la tempe.\n5:27 Aux pieds de Jaël il s’est affaissé, il est tombé, il s’est couché; A ses pieds il s’est affaissé, il est tombé; Là où il s’est affaissé, là il est tombé sans vie.",
+            "after": "5:31 Périssent ainsi tous tes ennemis, ô Éternel! Ceux qui l’aiment sont comme le soleil, Quand il paraît dans sa force. Le pays fut en repos pendant quarante ans."
+          }
+        }
+      ]
+    }
+  }
+}

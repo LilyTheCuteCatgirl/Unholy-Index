@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-mujadilah-58-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Assigns enduring fire to the condemned despite their wealth and children.",
+  "passages": [
+    {
+      "reference": "Al-Mujadilah (58:17)",
+      "book": "Al-Mujadilah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Their wealth and their children will avail them naught against Allah. Such are rightful owners of the Fire; they will abide therein",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15 Allah hath prepared for them a dreadful doom. Evil indeed is that which they are wont to do\n16 They make a shelter of their oaths and turn (men) from the way of Allah; so theirs will be a shameful doom",
+        "after": "18 On the day when Allah will raise them all together, then will they swear unto Him as they (now) swear unto you, and they will fancy that they have some standing. Lo! is it not they who are the liars\n19 The devil hath engrossed them and so hath caused them to forget remembrance of Allah. They are the devil's party. Lo! is it not the devil's party who will be the losers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Destine les condamnés au feu durable malgré leurs richesses et leurs enfants.",
+      "passages": [
+        {
+          "reference": "La plaideuse (58:17)",
+          "book": "La plaideuse",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 58:18",
+          "text": "Ni leurs richesses ni leurs enfants ne leur serviront de rien auprès de Dieu ; ils seront les victimes d’un feu éternel.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/58",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/58/17?translations=31",
+              "label": "Muhammad Hamidullah · 58:17"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mujadilah (58:17)",
+          "context": {
+            "before": "16 Dieu leur a préparé un châtiment terrible, car leurs œuvres sont détestables.\n17 Ils se couvrent du manteau de leur prétendue foi, et éloignent les autres du sentier de Dieu ; mais un châtiment ignominieux les attend.",
+            "after": "19 Le jour où Dieu les ressuscitera tous, ils jureront, comme ils jurent devant vous, qu’ils croyaient ; ils s’imagineront que cela leur servira d’appui. Oh ! qu’ils sont menteurs !\n20 Satan s’est emparé d’eux et leur a fait perdre le souvenir de Dieu. Ils forment le parti de Satan ; c’est le parti de Satan qui est perdu."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-baqarah-2-65-66-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Sabbath transgressors being commanded to become despised apes.",
+  "explanation": "God addresses the Sabbath violators with a command to become apes and describes the punishment as a warning.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:65-66)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "65 And ye know of those of you who broke the Sabbath, how We said unto them: Be ye apes, despised and hated\n66 And We made it an example to their own and to succeeding generations, and an admonition to the Allah-fearing",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "63 And (remember, O Children of Israel) when We made a covenant with you and caused the mount to tower above you, (saying): Hold fast that which We have given you, and remember that which is therein, that ye may ward off (evil)\n64 Then, even after that, ye turned away, and if it had not been for the grace of Allah and His mercy ye had been among the losers",
+        "after": "67 And when Moses said unto his people: Lo! Allah commandeth you that ye sacrifice a cow, they said: Dost thou make game of us? He answered: Allah forbid that I should be among the foolish\n68 They said: Pray for us unto thy Lord that He make clear to us what (cow) she is. (Moses) answered: Lo! He saith, Verily she is a cow neither with calf nor immature; (she is) between the two conditions; so do that which ye are commanded"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que des transgresseurs du sabbat reçoivent l'ordre de devenir des singes méprisés.",
+      "explanation": "Dieu ordonne aux transgresseurs du sabbat de devenir des singes et présente le châtiment comme un avertissement.",
+      "passages": [
+        {
+          "reference": "La vache (2:65-66)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:61-62 · verset imprimé cité en entier",
+          "text": "61 Mais vous vous en êtes éloignés dans la suite, et, n’était la grâce de Dieu et sa miséricorde, vous auriez été du nombre des malheureux. Vous avez déjà su qui étaient ceux qui avaient violé le sabbat et à qui nous dîmes : Soyez changés en singes refoulés vers le rivage de la mer.\n62 Et nous les fîmes servir d’exemple terrible à leurs contemporains, à leurs descendants, et d’avertissement à tous ceux qui craignent.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/65-66?translations=31",
+              "label": "Muhammad Hamidullah · 2:65–66"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:65-66)",
+          "context": {
+            "before": "59 Certes, ceux qui croient, et ceux qui suivent la religion juive, et les chrétiens, et les sabéens, en un mot quiconque croit en Dieu et au jour dernier et qui aura fait le bien : tous ceux-là recevront une récompense de leur Seigneur ; la crainte ne descendra point sur eux, et ils ne seront point affligés.\n60 Souvenez-vous du jour où nous acceptâmes votre alliance et où nous élevâmes au-dessus de vos têtes le mont Sinaï, nous dîmes alors : Recevez avec fermeté les lois que nous vous donnons, et souvenez-vous de ce qu’elles contiennent. Peut-être craindrez-vous Dieu.",
+            "after": "63 Souvenez-vous du jour où Moïse dit à son peuple : Dieu vous ordonne d’immoler une vache ; les Israélites s’écrièrent : Est-ce que tu te moques de nous - Que Dieu me préserve, dit-il, d’être du nombre des insensés ! — Prie ton Seigneur, répondirent les Israélites, de nous expliquer clairement quelle doit être cette vache. — Dieu veut, dit-il, que ce ne soit ni une vache vieille ni une génisse, mais qu’elle soit d’un âge moyen. Faites donc ce qui vous est ordonné.\n64 Les Israélites ajoutèrent : Prie ton Seigneur de nous expliquer clairement quelle doit être sa couleur - Dieu veut, leur dit Moïse, qu’elle soit d’un jaune très prononcé, d’une couleur qui réjouisse l’œil de quiconque la verra."
+          }
+        }
+      ]
+    }
+  }
+}

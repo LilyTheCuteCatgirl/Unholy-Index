@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-9-13-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Portrays women as naturally unfaithful and deceitful, requiring close supervision.",
+  "passages": [
+    {
+      "reference": "Manusmriti 9.13-17",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "9:13 Drinking (spirituous liquor), associating with wicked people, separation from the husband, rambling abroad, sleeping (at unseasonable hours), and dwelling in other men's houses, are the six causes of the ruin of women.\n9:14 Women do not care for beauty, nor is their attention fixed on age; (thinking), '(It is enough that) he is a man,' they give themselves to the handsome and to the ugly.\n9:15 Through their passion for men, through their mutable temper, through their natural heartlessness, they become disloyal towards their husbands, however carefully they may be guarded in this (world).\n9:16 Knowing their disposition, which the Lord of creatures laid in them at the creation, to be such, (every) man should most strenuously exert himself to guard them.\n9:17 (When creating them) Manu allotted to women (a love of their) bed, (of their) seat and (of) ornament, impure desires, wrath, dishonesty, malice, and bad conduct.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:12 Women, confined in the house under trustworthy and obedient servants, are not (well) guarded; but those who of their own accord keep guard over themselves, are well guarded.",
+        "after": "9:18 For women no (sacramental) rite (is performed) with sacred texts, thus the law is settled; women (who are) destitute of strength and destitute of (the knowledge of) Vedic texts, (are as impure as) falsehood (itself), that is a fixed rule."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présente les femmes comme naturellement infidèles et trompeuses, nécessitant une surveillance étroite.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 9.13-17",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "9:13 La boisson, les mauvaises fréquentations, l'absence de l'époux, le vagabondage, le sommeil (à des heures indues) et le séjour dans une maison étrangère, telles sont les six (sources de) déshonneur pour une femme.\n9:14 Les femmes ne regardent pas à la beauté, et ne tiennent aucun compte de l'âge ; beau ou laid (elles se disent) : « C'est un homme », et se donnent à lui.\n9:15 Par passion pour l'homme, par mobilité d'esprit, par manque naturel d'affection, elles trahissent ici-bas leurs époux, quelque soigneusement qu'on les garde.\n9:16 Donc connaissant cette disposition naturelle qu'a mise en elles le Créateur au moment de la création, l'homme doit apporter un soin extrême à les garder.\n9:17 (L'amour de) leur lit, (de) leur siège, (de) la toilette, la luxure, la colère, les penchants vicieux, la malice et la dépravation, (voilà les attributs que) Manou assigna aux femmes.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre9.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 9.13-17",
+          "context": {
+            "before": "9:12 Les femmes enfermées à la maison (même sous la surveillance) d'hommes de confiance ne sont pas gardées ; celleslà (seules) sont bien gardées qui se gardent elles-mêmes.",
+            "after": "9:18 Pour les femmes, il n'y a point de cérémonies religieuses accompagnées de prières : telle est la loi établie. Les femmes, (êtres) incomplets et exclus des prières, (sont) le mensonge (même) : telle est la règle."
+          }
+        }
+      ]
+    }
+  }
+}

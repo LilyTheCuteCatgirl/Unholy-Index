@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-415-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["slavery"],
+  "description": "Recognizes seven forms of enslavement, including capture, purchase, inheritance and punishment.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.415",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "There are slaves of seven kinds, (viz.) he who is made a captive under a standard, he who serves for his daily food, he who is born in the house, he who is bought and he who is given, he who is inherited from ancestors, and he who is enslaved by way of punishment.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:413 But a Sudra, whether bought or unbought, he may compel to do servile work; for he was created by the Self-existent (Svayambhu) to be the slave of a Brahmana.\n8:414 A Sudra, though emancipated by his master, is not released from servitude; since that is innate in him, who can set him free from it?",
+        "after": "8:416 A wife, a son, and a slave, these three are declared to have no property; the wealth which they earn is (acquired) for him to whom they belong.\n8:417 A Brahmana may confidently seize the goods of (his) Sudra (slave); for, as that (slave) can have no property, his master may take his possessions."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Reconnaît sept formes d'esclavage, notamment la capture, l'achat, l'héritage et la punition.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.415",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "Il y a sept espèces d'esclaves : celui qui a été fait prisonnier sous les drapeaux, celui qui entre au service pour la nourriture, celui qui est né dans la maison, celui qui est acheté et celui qui est donné, celui qui est transmis de père en fils (par héritage), et celui qui est devenu esclave par suite d'une amende (non payée).",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.415",
+          "context": {
+            "before": "8:413 Quant au Soudra, acheté ou non, qu'il l'oblige à faire œuvre servile, car il a été créé par l'Être existant de lui-même pour le service des Brahmanes.\n8:414 Un Soudra même affranchi par son maître n'est pas dégagé de la servitude ; car ce (caractère) étant inné en lui, qui donc pourrait l'effacer ?",
+            "after": "8:416 Une femme, un enfant, un esclave, ces trois (personnes) sont déclarées ne rien posséder ; (le bien) qu'elles acquièrent appartient à celui dont elles dépendent.\n8:417 Un Brahmane peut en toute sécurité s'approprier les biens d'un Soudra (son esclave) ; car celui-ci n'ayant rien en propre, son maître peut lui prendre son bien."
+          }
+        }
+      ]
+    }
+  }
+}

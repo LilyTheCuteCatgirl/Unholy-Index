@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-revelation-21-8-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Assigns the lake of fire to a list including unbelievers, murderers and liars.",
+  "passages": [
+    {
+      "reference": "Revelation 21:8",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "But for the cowardly, unbelieving, sinners, abominable, murderers, sexually immoral, sorcerers, idolaters, and all liars, their part is in the lake that burns with fire and sulfur, which is the second death.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/REV21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:6 He said to me, “I am the Alpha and the Omega, the Beginning and the End. I will give freely to him who is thirsty from the spring of the water of life.\n21:7 He who overcomes, I will give him these things. I will be his God, and he will be my son.",
+        "after": "21:9 One of the seven angels who had the seven bowls which were loaded with the seven last plagues came, and he spoke with me, saying, “Come here. I will show you the bride, the Lamb’s wife.”\n21:10 He carried me away in the Spirit to a great and high mountain, and showed me the holy city, Jerusalem, coming down out of heaven from God,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Destine à l'étang de feu une liste comprenant les incroyants, meurtriers et menteurs.",
+      "passages": [
+        {
+          "reference": "Apocalypse 21:8",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Mais pour les lâches, les incrédules, les abominables, les meurtriers, les impudiques, les enchanteurs, les idolâtres, et tous les menteurs, leur part sera dans l’étang ardent de feu et de soufre, ce qui est la seconde mort.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/REV21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 21:8",
+          "context": {
+            "before": "21:6 Et il me dit: C’est fait! Je suis l’alpha et l’oméga, le commencement et la fin. A celui qui a soif je donnerai de la source de l’eau de la vie, gratuitement.\n21:7 Celui qui vaincra héritera ces choses; je serai son Dieu, et il sera mon fils.",
+            "after": "21:9 Puis un des sept anges qui tenaient les sept coupes remplies des sept derniers fléaux vint, et il m’adressa la parole, en disant: Viens, je te montrerai l’épouse, la femme de l’agneau.\n21:10 Et il me transporta en esprit sur une grande et haute montagne. Et il me montra la ville sainte, Jérusalem, qui descendait du ciel d’auprès de Dieu, ayant la gloire de Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

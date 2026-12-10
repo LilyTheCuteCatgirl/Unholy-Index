@@ -1,0 +1,90 @@
+{
+  "id": "christianity-bible-1-samuel-15-11--1-samuel-15-29-15-35-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contextual-tensions"],
+  "description": "The same chapter attributes regret to God and denies that he repents.",
+  "explanation": "God regrets making Saul king in verses 11 and 35, while Samuel says in verse 29 that Israel's Glory does not repent like a human.",
+  "passages": [
+    {
+      "reference": "1 Samuel 15:11",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“It grieves me that I have set up Saul to be king, for he has turned back from following me, and has not performed my commandments.” Samuel was angry; and he cried to the LORD all night.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1SA15.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:9 But Saul and the people spared Agag and the best of the sheep, of the cattle, of the fat calves, of the lambs, and all that was good, and were not willing to utterly destroy them; but everything that was vile and refuse, that they destroyed utterly.\n15:10 Then the LORD’s word came to Samuel, saying,",
+        "after": "15:12 Samuel rose early to meet Saul in the morning; and Samuel was told, saying, “Saul came to Carmel, and behold, he set up a monument for himself, turned, passed on, and went down to Gilgal.”\n15:13 Samuel came to Saul; and Saul said to him, “You are blessed by the LORD! I have performed the commandment of the LORD.”"
+      }
+    },
+    {
+      "reference": "1 Samuel 15:29, 15:35",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15:29 Also the Strength of Israel will not lie nor repent; for he is not a man, that he should repent.”\n15:35 Samuel came no more to see Saul until the day of his death, but Samuel mourned for Saul. The LORD grieved that he had made Saul king over Israel.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1SA15.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:27 As Samuel turned around to go away, Saul grabbed the skirt of his robe, and it tore.\n15:28 Samuel said to him, “The LORD has torn the kingdom of Israel from you today, and has given it to a neighbor of yours who is better than you."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le même chapitre attribue le regret à Dieu et nie qu'il se repente.",
+      "explanation": "Dieu regrette d'avoir établi Saül comme roi aux versets 11 et 35, tandis que Samuel affirme au verset 29 que la Gloire d'Israël ne se repent pas comme un humain.",
+      "passages": [
+        {
+          "reference": "1 Samuel 15:11",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Je me repens d’avoir établi Saül pour roi, car il se détourne de moi et il n’observe point mes paroles. Samuel fut irrité, et il cria à l’Éternel toute la nuit.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1SA15.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Samuel 15:11",
+          "context": {
+            "before": "15:9 Mais Saül et le peuple épargnèrent Agag, et les meilleures brebis, les meilleurs bœufs, les meilleures bêtes de la seconde portée, les agneaux gras, et tout ce qu’il y avait de bon; ils ne voulurent pas le dévouer par interdit, et ils dévouèrent seulement tout ce qui était méprisable et chétif.\n15:10 L’Éternel adressa la parole à Samuel, et lui dit:",
+            "after": "15:12 Il se leva de bon matin, pour aller au-devant de Saül. Et on vint lui dire: Saül est allé à Carmel, et voici, il s’est érigé un monument; puis il s’en est retourné, et, passant plus loin, il est descendu à Guilgal.\n15:13 Samuel se rendit auprès de Saül, et Saül lui dit: Sois béni de l’Éternel! J’ai observé la parole de l’Éternel."
+          }
+        },
+        {
+          "reference": "1 Samuel 15:29, 15:35",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15:29 Celui qui est la force d’Israël ne ment point et ne se repent point, car il n’est pas un homme pour se repentir.\n15:35 Samuel n’alla plus voir Saül jusqu’au jour de sa mort; car Samuel pleurait sur Saül, parce que l’Éternel se repentait d’avoir établi Saül roi d’Israël.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1SA15.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Samuel 15:29, 15:35",
+          "context": {
+            "before": "15:27 Et comme Samuel se tournait pour s’en aller, Saül le saisit par le pan de son manteau, qui se déchira.\n15:28 Samuel lui dit: L’Éternel déchire aujourd’hui de dessus toi la royauté d’Israël, et il la donne à un autre, qui est meilleur que toi."
+          }
+        }
+      ]
+    }
+  }
+}

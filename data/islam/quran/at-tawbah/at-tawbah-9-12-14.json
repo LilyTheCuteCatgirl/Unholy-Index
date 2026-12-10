@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tawbah-9-12-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Commands fighting leaders who break oaths and attack the religion, promising punishment through believers' hands.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:12-14)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "12 And if they break their pledges after their treaty (hath been made with you) and assail your religion, then fight the heads of disbelief - Lo! they have no binding oaths - in order that they may desist\n13 Will ye not fight a folk who broke their solemn pledges, and purposed to drive out the messenger and did attack you first? What! Fear ye them? Now Allah hath more right that ye should fear Him, if ye are believers\n14 Fight them! Allah will chastise them at your hands, and He will lay them low and give you victory over them, and He will heal the breasts of folk who are believers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10 And they observe toward a believer neither pact nor honour. These are they who are transgressors\n11 But if they repent and establish worship and pay the poor-due, then are they your brethren in religion. We detail Our revelations for a people who have knowledge",
+        "after": "15 And He will remove the anger of their hearts. Allah relenteth toward whom He will. Allah is Knower, Wise\n16 Or deemed ye that ye would be left (in peace) when Allah yet knoweth not those of you who strive, choosing for familiar none save Allah and His messenger and the believers? Allah is Informed of what ye do"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de combattre les chefs rompant leurs serments et attaquant la religion, promettant leur châtiment par les croyants.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:12-14)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 9:12-14",
+          "text": "12 S’ils violent leurs serments après avoir contracté l’alliance et s’ils attaquent votre croyance, attaquez les chefs des infidèles (parce qu’il n’y a point de serments sacrés pour eux), afin qu’ils cessent leurs méfaits.\n13 Ne combattrez-vous pas contre un peuple qui a violé ses serments, qui s’efforce de chasser votre prophète ? Ce sont eux qui ont été les agresseurs. Les craindrez-vous ? Dieu mérite bien plus que vous le craigniez, si vous êtes croyants.\n14 Combattez-les, afin que Dieu les châtie par vos mains et les couvre d’opprobre, afin qu’il vous donne la victoire sur eux et guérisse les cœurs des fidèles ;",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/9/12-14?translations=31",
+              "label": "Muhammad Hamidullah · 9:12–14"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tawbah (9:12-14)",
+          "context": {
+            "before": "10 Ils n’auront aucun égard aux liens du sang ni à la foi jurée dans leurs rapports avec les croyants, parce qu’ils sont injustes,\n11 Mais s’ils se convertissent, s’ils s’acquittent de la prière, s’ils font l’aumône, ils sont vos frères en religion. Nous expliquons distinctement nos enseignements à ceux qui comprennent.",
+            "after": "15 Afin qu’il anéantisse la colère dans les cœurs des infidèles. Dieu revient à celui qu’il veut, car il est savant et sage,\n16 Pensez-vous que vous serez abandonnés, comme si Dieu ne connaissait pas ceux d’entre vous qui combattent, et qui ne recherchent d’autre alliance que celle de Dieu, de son apôtre et des croyants ? Dieu est instruit de ce que vous faites."
+          }
+        }
+      ]
+    }
+  }
+}

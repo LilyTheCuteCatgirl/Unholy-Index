@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-matthew-1-18-25-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Mary's pregnancy occurring before sexual relations with Joseph through the Holy Spirit.",
+  "explanation": "Mary is found pregnant before the couple come together. An angel attributes the conception to the Holy Spirit, and Joseph does not have relations with her before the birth.",
+  "passages": [
+    {
+      "reference": "Matthew 1:18-25",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:18 Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit.\n1:19 Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly.\n1:20 But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, don’t be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit.\n1:21 She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.”\n1:22 Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying,\n1:23 “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.”\n1:24 Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself;\n1:25 and didn’t know her sexually until she had given birth to her firstborn son. He named him Jesus.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:17 So all the generations from Abraham to David are fourteen generations; from David to the exile to Babylon fourteen generations; and from the carrying away to Babylon to the Christ, fourteen generations."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte la grossesse de Marie avant ses relations sexuelles avec Joseph, par le Saint-Esprit.",
+      "explanation": "Marie est enceinte avant que le couple s'unisse. Un ange attribue la conception au Saint-Esprit, et Joseph n'a pas de relations avec elle avant la naissance.",
+      "passages": [
+        {
+          "reference": "Matthieu 1:18-25",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:18 Voici de quelle manière arriva la naissance de Jésus-Christ. Marie, sa mère, ayant été fiancée à Joseph, se trouva enceinte, par la vertu du Saint-Esprit, avant qu’ils eussent habité ensemble.\n1:19 Joseph, son époux, qui était un homme de bien et qui ne voulait pas la diffamer, se proposa de rompre secrètement avec elle.\n1:20 Comme il y pensait, voici, un ange du Seigneur lui apparut en songe, et dit: Joseph, fils de David, ne crains pas de prendre avec toi Marie, ta femme, car l’enfant qu’elle a conçu vient du Saint-Esprit;\n1:21 elle enfantera un fils, et tu lui donneras le nom de Jésus; c’est lui qui sauvera son peuple de ses péchés.\n1:22 Tout cela arriva afin que s’accomplît ce que le Seigneur avait annoncé par le prophète:\n1:23 Voici, la vierge sera enceinte, elle enfantera un fils, Et on lui donnera le nom d’Emmanuel, ce qui signifie Dieu avec nous.\n1:24 Joseph s’étant réveillé fit ce que l’ange du Seigneur lui avait ordonné, et il prit sa femme avec lui.\n1:25 Mais il ne la connut point jusqu’à ce qu’elle eût enfanté un fils, auquel il donna le nom de Jésus.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 1:18-25",
+          "context": {
+            "before": "1:17 Il y a donc en tout quatorze générations depuis Abraham jusqu’à David, quatorze générations depuis David jusqu’à la déportation à Babylone, et quatorze générations depuis la déportation à Babylone jusqu’au Christ."
+          }
+        }
+      ]
+    }
+  }
+}

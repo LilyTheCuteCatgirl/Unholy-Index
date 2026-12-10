@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-matthew-5-17-19--ephesians-2-14-15-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contextual-tensions"],
+  "description": "Jesus affirms the law's continuing force; Ephesians describes Christ abolishing commandments in ordinances.",
+  "explanation": "Matthew says not the smallest part of the law passes away until all is accomplished. Ephesians describes Christ abolishing the law of commandments in ordinances.",
+  "passages": [
+    {
+      "reference": "Matthew 5:17-19",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:17 “Don’t think that I came to destroy the law or the prophets. I didn’t come to destroy, but to fulfill.\n5:18 For most certainly, I tell you, until heaven and earth pass away, not even one smallest letter or one tiny pen stroke shall in any way pass away from the law, until all things are accomplished.\n5:19 Therefore, whoever shall break one of these least commandments and teach others to do so, shall be called least in the Kingdom of Heaven; but whoever shall do and teach them shall be called great in the Kingdom of Heaven.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:15 Neither do you light a lamp and put it under a measuring basket, but on a stand; and it shines to all who are in the house.\n5:16 Even so, let your light shine before men, that they may see your good works and glorify your Father who is in heaven.",
+        "after": "5:20 For I tell you that unless your righteousness exceeds that of the scribes and Pharisees, there is no way you will enter into the Kingdom of Heaven.\n5:21 “You have heard that it was said to the ancient ones, ‘You shall not murder;’ and ‘Whoever murders will be in danger of the judgment.’"
+      }
+    },
+    {
+      "reference": "Ephesians 2:14-15",
+      "book": "Ephesians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:14 For he is our peace, who made both one, and broke down the middle wall of separation,\n2:15 having abolished in his flesh the hostility, the law of commandments contained in ordinances, that he might create in himself one new man of the two, making peace,",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EPH02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:12 that you were at that time separate from Christ, alienated from the commonwealth of Israel, and strangers from the covenants of the promise, having no hope and without God in the world.\n2:13 But now in Christ Jesus you who once were far off are made near in the blood of Christ.",
+        "after": "2:16 and might reconcile them both in one body to God through the cross, having killed the hostility through it.\n2:17 He came and preached peace to you who were far off and to those who were near."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus affirme la permanence de la loi ; Éphésiens décrit le Christ abolissant des commandements réglementaires.",
+      "explanation": "Matthieu affirme qu'aucune partie de la loi ne disparaît avant que tout soit accompli. Éphésiens décrit le Christ abolissant la loi des commandements exprimés en ordonnances.",
+      "passages": [
+        {
+          "reference": "Matthieu 5:17-19",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:17 Ne croyez pas que je sois venu pour abolir la loi ou les prophètes; je suis venu non pour abolir, mais pour accomplir.\n5:18 Car, je vous le dis en vérité, tant que le ciel et la terre ne passeront point, il ne disparaîtra pas de la loi un seul iota ou un seul trait de lettre, jusqu’à ce que tout soit arrivé.\n5:19 Celui donc qui supprimera l’un de ces plus petits commandements, et qui enseignera aux hommes à faire de même, sera appelé le plus petit dans le royaume des cieux; mais celui qui les observera, et qui enseignera à les observer, celui-là sera appelé grand dans le royaume des cieux.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 5:17-19",
+          "context": {
+            "before": "5:15 et on n’allume pas une lampe pour la mettre sous le boisseau, mais on la met sur le chandelier, et elle éclaire tous ceux qui sont dans la maison.\n5:16 Que votre lumière luise ainsi devant les hommes, afin qu’ils voient vos bonnes œuvres, et qu’ils glorifient votre Père qui est dans les cieux.",
+            "after": "5:20 Car, je vous le dis, si votre justice ne surpasse celle des scribes et des pharisiens, vous n’entrerez point dans le royaume des cieux.\n5:21 Vous avez entendu qu’il a été dit aux anciens: Tu ne tueras point; celui qui tuera mérite d’être puni par les juges."
+          }
+        },
+        {
+          "reference": "Éphésiens 2:14-15",
+          "book": "Éphésiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:14 Car il est notre paix, lui qui des deux n’en a fait qu’un, et qui a renversé le mur de séparation, l’inimitié,\n2:15 ayant anéanti par sa chair la loi des ordonnances dans ses prescriptions, afin de créer en lui-même avec les deux un seul homme nouveau, en établissant la paix,",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EPH02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ephesians 2:14-15",
+          "context": {
+            "before": "2:12 souvenez-vous que vous étiez en ce temps-là sans Christ, privés du droit de cité en Israël, étrangers aux alliances de la promesse, sans espérance et sans Dieu dans le monde.\n2:13 Mais maintenant, en Jésus-Christ, vous qui étiez jadis éloignés, vous avez été rapprochés par le sang de Christ.",
+            "after": "2:16 et de les réconcilier, l’un et l’autre en un seul corps, avec Dieu par la croix, en détruisant par elle l’inimitié.\n2:17 Il est venu annoncer la paix à vous qui étiez loin, et la paix à ceux qui étaient près;"
+          }
+        }
+      ]
+    }
+  }
+}

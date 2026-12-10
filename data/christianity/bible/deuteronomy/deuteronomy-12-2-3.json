@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-12-2-3-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "Commands destruction of other nations' places and objects of worship.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 12:2-3",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:2 You shall surely destroy all the places in which the nations that you shall dispossess served their gods: on the high mountains, and on the hills, and under every green tree.\n12:3 You shall break down their altars, dash their pillars in pieces, and burn their Asherah poles with fire. You shall cut down the engraved images of their gods. You shall destroy their name out of that place.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU12.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:1 These are the statutes and the ordinances which you shall observe to do in the land which the LORD, the God of your fathers, has given you to possess all the days that you live on the earth.",
+        "after": "12:4 You shall not do so to the LORD your God.\n12:5 But to the place which the LORD your God shall choose out of all your tribes, to put his name there, you shall seek his habitation, and you shall come there."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de détruire les lieux et objets de culte d'autres nations.",
+      "passages": [
+        {
+          "reference": "Deutéronome 12:2-3",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:2 Vous détruirez tous les lieux où les nations que vous allez chasser servent leurs dieux, sur les hautes montagnes, sur les collines, et sous tout arbre vert.\n12:3 Vous renverserez leurs autels, vous briserez leurs statues, vous brûlerez au feu leurs idoles, vous abattrez les images taillées de leurs dieux, et vous ferez disparaître leurs noms de ces lieux-là.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU12.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 12:2-3",
+          "context": {
+            "before": "12:1 Voici les lois et les ordonnances que vous observerez et que vous mettrez en pratique, aussi longtemps que vous y vivrez, dans le pays dont l’Éternel, le Dieu de vos pères, vous donne la possession.",
+            "after": "12:4 Vous n’agirez pas ainsi à l’égard de l’Éternel, votre Dieu.\n12:5 Mais vous le chercherez à sa demeure, et vous irez au lieu que l’Éternel, votre Dieu, choisira parmi toutes vos tribus pour y placer son nom."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-15-12-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Regulates permanent servitude for a servant who chooses to remain with a master.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 15:12-17",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15:12 If your brother, a Hebrew man, or a Hebrew woman, is sold to you and serves you six years, then in the seventh year you shall let him go free from you.\n15:13 When you let him go free from you, you shall not let him go empty.\n15:14 You shall furnish him liberally out of your flock, out of your threshing floor, and out of your wine press. As the LORD your God has blessed you, you shall give to him.\n15:15 You shall remember that you were a slave in the land of Egypt, and the LORD your God redeemed you. Therefore I command you this thing today.\n15:16 It shall be, if he tells you, “I will not go out from you,” because he loves you and your house, because he is well with you,\n15:17 then you shall take an awl, and thrust it through his ear to the door, and he shall be your servant forever. Also to your female servant you shall do likewise.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU15.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:11 For the poor will never cease out of the land. Therefore I command you to surely open your hand to your brother, to your needy, and to your poor, in your land.",
+        "after": "15:18 It shall not seem hard to you when you let him go free from you, for he has been double the value of a hired hand as he served you six years. The LORD your God will bless you in all that you do."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Réglemente la servitude permanente d'un serviteur choisissant de rester auprès de son maître.",
+      "passages": [
+        {
+          "reference": "Deutéronome 15:12-17",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15:12 Si l’un de tes frères hébreux, homme ou femme, se vend à toi, il te servira six années; mais la septième année, tu le renverras libre de chez toi.\n15:13 Et lorsque tu le renverras libre de chez toi, tu ne le renverras point à vide;\n15:14 tu lui feras des présents de ton menu bétail, de ton aire, de ton pressoir, de ce que tu auras par la bénédiction de l’Éternel, ton Dieu.\n15:15 Tu te souviendras que tu as été esclave au pays d’Égypte, et que l’Éternel, ton Dieu, t’a racheté; c’est pourquoi je te donne aujourd’hui ce commandement.\n15:16 Si ton esclave te dit: Je ne veux pas sortir de chez toi, parce qu’il t’aime, toi et ta maison, et qu’il se trouve bien chez toi,\n15:17 alors tu prendras un poinçon et tu lui perceras l’oreille contre la porte, et il sera pour toujours ton esclave. Tu feras de même pour ta servante.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU15.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 15:12-17",
+          "context": {
+            "before": "15:11 Il y aura toujours des indigents dans le pays; c’est pourquoi je te donne ce commandement: Tu ouvriras ta main à ton frère, au pauvre et à l’indigent dans ton pays.",
+            "after": "15:18 Tu ne trouveras point dur de le renvoyer libre de chez toi, car il t’a servi six ans, ce qui vaut le double du salaire d’un mercenaire; et l’Éternel, ton Dieu, te bénira dans tout ce que tu feras."
+          }
+        }
+      ]
+    }
+  }
+}

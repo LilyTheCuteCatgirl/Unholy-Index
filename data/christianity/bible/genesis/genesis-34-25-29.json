@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-34-25-29-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Jacob's sons kill Shechem's men and seize women and children; Jacob later condemns their violence.",
+  "passages": [
+    {
+      "reference": "Genesis 34:25-29",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "34:25 On the third day, when they were sore, two of Jacob’s sons, Simeon and Levi, Dinah’s brothers, each took his sword, came upon the unsuspecting city, and killed all the males.\n34:26 They killed Hamor and Shechem, his son, with the edge of the sword, and took Dinah out of Shechem’s house, and went away.\n34:27 Jacob’s sons came on the dead, and plundered the city, because they had defiled their sister.\n34:28 They took their flocks, their herds, their donkeys, that which was in the city, that which was in the field,\n34:29 and all their wealth. They took captive all their little ones and their wives, and took as plunder everything that was in the house.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN34.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "34:24 All who went out of the gate of his city listened to Hamor, and to Shechem his son; and every male was circumcised, all who went out of the gate of his city.",
+        "after": "34:30 Jacob said to Simeon and Levi, “You have troubled me, to make me odious to the inhabitants of the land, among the Canaanites and the Perizzites. I am few in number. They will gather themselves together against me and strike me, and I will be destroyed, I and my house.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les fils de Jacob massacrent les hommes de Sichem et capturent femmes et enfants ; Jacob condamne ensuite leur violence.",
+      "passages": [
+        {
+          "reference": "Genèse 34:25-29",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "34:25 Le troisième jour, pendant qu’ils étaient souffrants, les deux fils de Jacob, Siméon et Lévi, frères de Dina, prirent chacun leur épée, tombèrent sur la ville qui se croyait en sécurité, et tuèrent tous les mâles.\n34:26 Ils passèrent aussi au fil de l’épée Hamor et Sichem, son fils; ils enlevèrent Dina de la maison de Sichem, et sortirent.\n34:27 Les fils de Jacob se jetèrent sur les morts, et pillèrent la ville, parce qu’on avait déshonoré leur sœur.\n34:28 Ils prirent leurs troupeaux, leurs bœufs et leurs ânes, ce qui était dans la ville et ce qui était dans les champs;\n34:29 ils emmenèrent comme butin toutes leurs richesses, leurs enfants et leurs femmes, et tout ce qui se trouvait dans les maisons.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN34.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 34:25-29",
+          "context": {
+            "before": "34:24 Tous ceux qui étaient venus à la porte de la ville écoutèrent Hamor et Sichem, son fils; et tous les mâles se firent circoncire, tous ceux qui étaient venus à la porte de la ville.",
+            "after": "34:30 Alors Jacob dit à Siméon et à Lévi: Vous me troublez, en me rendant odieux aux habitants du pays, aux Cananéens et aux Phérésiens. Je n’ai qu’un petit nombre d’hommes; et ils se rassembleront contre moi, ils me frapperont, et je serai détruit, moi et ma maison."
+          }
+        }
+      ]
+    }
+  }
+}

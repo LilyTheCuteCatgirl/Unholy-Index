@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ma-arij-70-29-31-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["sexual-ethics"],
+  "description": "Exempts spouses and those whom one's right hand possesses from its prohibition of sexual relations.",
+  "passages": [
+    {
+      "reference": "Al-Ma'arij (70:29-31)",
+      "book": "Al-Ma'arij",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "29 And those who preserve their chastity\n30 Save with their wives and those whom their right hands possess, for thus they are not blameworthy\n31 But whoso seeketh more than that, those are they who are transgressors",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "27 And those who are fearful of their Lord's doom\n28 Lo! the doom of their Lord is that before which none can feel secure",
+        "after": "32 And those who keep their pledges and their covenant\n33 And those who stand by their testimony"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exempte les épouses et les personnes possédées de l'interdiction des rapports sexuels.",
+      "passages": [
+        {
+          "reference": "Les degrés (70:29-31)",
+          "book": "Les degrés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 70:29-31",
+          "text": "29 Ceux qui vivent avec continence,\n30 Et n’ont de commerce qu’avec leurs femmes et les esclaves qu’ils ont acquises, car alors ils n’encourent aucun blâme ;\n31 Et quiconque porte ses désirs au delà est transgresseur.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/70",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/70/29-31?translations=31",
+              "label": "Muhammad Hamidullah · 70:29–31"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ma'arij (70:29-31)",
+          "context": {
+            "before": "27 Que la pensée du châtiment de Dieu saisit d’effroi\n28 (Car nul n’est a l’abri du châtiment de Dieu) ;",
+            "after": "32 Ceux qui gardent fidèlement les dépôts qui leur sont confiés et remplissent leurs engagements,\n33 Qui sont inébranlables dans leurs témoignages,"
+          }
+        }
+      ]
+    }
+  }
+}

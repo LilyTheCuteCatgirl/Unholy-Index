@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tur-52-11-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes deniers being driven into hell and told that patience will not change their punishment.",
+  "passages": [
+    {
+      "reference": "At-Tur (52:11-16)",
+      "book": "At-Tur",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "11 Then woe that day unto the deniers\n12 Who play in talk of grave matters\n13 The day when they are thrust with a (disdainful) thrust, into the fire of hell\n14 (And it is said unto them): This is the Fire which ye were wont to deny\n15 Is this magic, or do ye not see\n16 Endure the heat thereof, and whether ye are patient of it or impatient of it is all one for you. Ye are only being paid for what ye used to do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10 And the mountains move away with (awful) movement",
+        "after": "17 Lo! those who kept their duty dwell in gardens and delight"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les négateurs conduits en enfer, où leur patience ne changera pas leur châtiment.",
+      "passages": [
+        {
+          "reference": "Le mont Sinaï (52:11-16)",
+          "book": "Le mont Sinaï",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 52:11-16",
+          "text": "11 Ce jour-là, malheur à ceux qui accusent les apôtres d’imposture.\n12 Qui sont plongés dans les choses vaines.\n13 Ce jour-là ils seront précipités dans le feu de la géhenne.\n14 C’est le feu que vous avez traité de mensonge, leur dira-t-on.\n15 Est-ce un enchantement ou bien ne voyez-vous rien ?\n16 Chauffez-vous à ce feu. Supportez-le patiemment ou ne le supportez pas, l’effet en sera égal pour vous. Vous êtes rétribués de ce que vous avez fait.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/52",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/52/11-16?translations=31",
+              "label": "Muhammad Hamidullah · 52:11–16"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tur (52:11-16)",
+          "context": {
+            "before": "10 Les montagnes marcheront d’une marche réelle,",
+            "after": "17 Ceux qui craignaient Dieu seront dans les jardins et dans les délices,"
+          }
+        }
+      ]
+    }
+  }
+}

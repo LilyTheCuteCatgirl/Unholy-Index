@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-mujadilah-58-2-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Regulates a husband's repudiation of his wife through the pre-Islamic zihar formula and prescribes expiation before resuming relations.",
+  "passages": [
+    {
+      "reference": "Al-Mujadilah (58:2-4)",
+      "book": "Al-Mujadilah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "2 Such of you as put away your wives (by saying they are as their mothers) - They are not their mothers; none are their mothers except those who gave them birth - they indeed utter an ill word and a lie. And lo! Allah is Forgiving, Merciful\n3 Those who put away their wives (by saying they are as their mothers) and afterward would go back on that which they have said, (the penalty) in that case (is) the freeing of a slave before they touch one another. Unto this ye are exhorted; and Allah is Informed of what ye do\n4 And he who findeth not (the wherewithal), let him fast for two successive months before they touch one another; and for him who is unable to do so (the penance is) the feeding of sixty needy ones. This, that ye may put trust in Allah and His messenger. Such are the limits (imposed by Allah); and for disbelievers is a painful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1 Allah hath heard the saying of her that disputeth with thee (Muhammad) concerning her husband, and complaineth unto Allah. And Allah heareth your colloquy. Lo! Allah is Hearer, Knower",
+        "after": "5 Lo! those who oppose Allah and His messenger will be abased even as those before them were abased; and We have sent down clear tokens, and for disbelievers is a shameful doom\n6 On the day when Allah will raise them all together and inform them of what they did. Allah hath kept account of it while they forgot it. And Allah is Witness over all things"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Réglemente la répudiation par la formule préislamique du zihar et impose une expiation avant la reprise des rapports.",
+      "passages": [
+        {
+          "reference": "La plaideuse (58:2-4)",
+          "book": "La plaideuse",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 58:2-5",
+          "text": "2 Ceux d’entre vous qui répudient leurs femmes en disant qu’ils les regarderont comme leurs mères (elles ne sont pas leurs mères ; leurs mères sont celles qui les ont enfantés), profèrent une parole blâmable et une fausseté.\n3 Certes, Dieu est porté au pardon et à l’indulgence,\n4 Ceux qui répudient leurs femmes avec la formule de séparation perpétuelle et reviennent ensuite sur leur parole, affranchiront un esclave avant qu’il y ait une nouvelle cohabitation entre les deux époux divorcés. C’est ainsi qu’on vous le prescrit, et Dieu est Instruit de ce que vous faites.\n5 Celui qui ne trouvera point de captif à racheter, jeûnera deux mois de suite avant qu’il y ait cohabitation entre les deux époux divorcés, et s’il ne peut supporter ce jeûne, il nourrira soixante pauvres. On vous le commande, afin que vous croyiez en Dieu et à son envoyé. Ce sont les commandements de Dieu. Un supplice douloureux est réservé aux infidèles.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/58",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/58/2-4?translations=31",
+              "label": "Muhammad Hamidullah · 58:2–4"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mujadilah (58:2-4)",
+          "context": {
+            "before": "1 Dieu a entendu les paroles de celle QUI A PLAIDÉ chez toi contre son mari et qui a élevé des plaintes vers Dieu. Il a entendu vos entretiens, car Dieu entend et voit tout.",
+            "after": "6 Ceux qui luttent contre Dieu et contre son envoyé seront culbutés comme ont été culbutés ceux qui les ont précédé. Or, nous avons déjà fait descendre des signes évidents de notre pouvoir et le supplice ignominieux est seul réservé aux infidèles,"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-mumtahanah-60-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Presents Abraham's rejection of his people's worship and enmity until they believe as exemplary.",
+  "passages": [
+    {
+      "reference": "Al-Mumtahanah (60:4)",
+      "book": "Al-Mumtahanah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "There is a goodly pattern for you in Abraham and those with him, when they told their folk: Lo! we are guiltless of you and all that ye worship beside Allah. We have done with you. And there hath arisen between us and you hostility and hate for ever until ye believe in Allah only - save that which Abraham promised his father (when he said): I will ask forgiveness for thee, though I own nothing for thee from Allah - Our Lord! In Thee we put our trust, and unto Thee we turn repentant, and unto Thee is the journeying",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2 If they have the upper hand of you, they will be your foes, and will stretch out their hands and their tongues toward you with evil (intent), and they long for you to disbelieve\n3 Your ties of kindred and your children will avail you naught upon the Day of Resurrection. He will part you. Allah is Seer of what ye do",
+        "after": "5 Our Lord! Make us not a prey for those who disbelieve, and forgive us, our Lord! Lo! Thou, only Thou, are the Mighty, the Wise\n6 Verily ye have in them a goodly pattern for everyone who looketh to Allah and the Last Day. And whosoever may turn away, lo! still Allah, He is the Absolute, the Owner of Praise"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présente comme exemplaires le rejet du culte de son peuple par Abraham et son inimitié jusqu'à leur conversion.",
+      "passages": [
+        {
+          "reference": "Mise à l’épreuve (60:4)",
+          "book": "Mise à l’épreuve",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 60:4",
+          "text": "Vous avez un bel exemple dans Abraham et dans ceux qui le suivaient, lorsqu’ils dirent à leurs concitoyens : Nous n’avons rien de commun avec vous, nous sommes innocents du culte des divinités que vous adorez à côté de Dieu. Nous vous renions, et l’inimitié et la haine s’élèvent entre nous pour toujours, à moins que vous ne croyiez au Dieu unique : sauf que nous n’imiterez pas le langage d’Abraham quand il dit à son père : J’implorerai le pardon de Dieu en ta faveur, mais je ne saurais rien obtenir de lui pour toi. Seigneur, nous mettons notre confiance en toi, nous revenons à toi ; le terme de tout est dans toi.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/60",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/60/4?translations=31",
+              "label": "Muhammad Hamidullah · 60:4"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mumtahanah (60:4)",
+          "context": {
+            "before": "2 S’ils vous rencontraient seulement quelque part, ils feraient voir combien ils vous sont hostiles, ils étendraient sur vous leurs bras et leurs langues pour vous nuire ; ils désireraient vous rendre de nouveau infidèles.\n3 Au jour de la résurrection, vos parents ni vos enfants ne vous serviront de rien. Dieu vous séparera les uns des autres ; il voit vos actions.",
+            "after": "5 Seigneur, ne nous induis pas en tentation de ceux qui ne croient pas ; pardonne-nous, tu es puissant et sage. .\n6 Vous avez un bel exemple dans ceux-là (dans Abraham et dans les siens) ; c’est un bel exemple pour ceux qui espèrent en Dieu et croient au jour dernier. Mais quiconque tourne le dos, Dieu peut se passer de lui. Il est le Riche, le Glorieux."
+          }
+        }
+      ]
+    }
+  }
+}

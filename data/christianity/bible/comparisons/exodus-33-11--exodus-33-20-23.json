@@ -1,0 +1,90 @@
+{
+  "id": "christianity-bible-exodus-33-11--exodus-33-20-23-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contextual-tensions"],
+  "description": "Moses speaks with God face to face, yet cannot see God's face and live.",
+  "explanation": "The first passage describes direct conversation face to face. The second says that no human can see God's face and survive, permitting Moses to see only his back.",
+  "passages": [
+    {
+      "reference": "Exodus 33:11",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The LORD spoke to Moses face to face, as a man speaks to his friend. He turned again into the camp, but his servant Joshua, the son of Nun, a young man, didn’t depart from the Tent.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO33.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "33:9 When Moses entered into the Tent, the pillar of cloud descended, stood at the door of the Tent, and the LORD spoke with Moses.\n33:10 All the people saw the pillar of cloud stand at the door of the Tent, and all the people rose up and worshiped, everyone at their tent door.",
+        "after": "33:12 Moses said to the LORD, “Behold, you tell me, ‘Bring up this people;’ and you haven’t let me know whom you will send with me. Yet you have said, ‘I know you by name, and you have also found favor in my sight.’\n33:13 Now therefore, if I have found favor in your sight, please show me your way, now, that I may know you, so that I may find favor in your sight; and consider that this nation is your people.”"
+      }
+    },
+    {
+      "reference": "Exodus 33:20-23",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "33:20 He said, “You cannot see my face, for man may not see me and live.”\n33:21 The LORD also said, “Behold, there is a place by me, and you shall stand on the rock.\n33:22 It will happen, while my glory passes by, that I will put you in a cleft of the rock, and will cover you with my hand until I have passed by;\n33:23 then I will take away my hand, and you will see my back; but my face shall not be seen.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO33.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "33:19 He said, “I will make all my goodness pass before you, and will proclaim the LORD’s name before you. I will be gracious to whom I will be gracious, and will show mercy on whom I will show mercy.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Moïse parle avec Dieu face à face, mais ne peut voir sa face et vivre.",
+      "explanation": "Le premier passage décrit une conversation face à face. Le second affirme qu'aucun humain ne peut voir la face de Dieu et survivre, ne permettant à Moïse de voir que son dos.",
+      "passages": [
+        {
+          "reference": "Exode 33:11",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "L’Éternel parlait avec Moïse face à face, comme un homme parle à son ami. Puis Moïse retournait au camp; mais son jeune serviteur, Josué, fils de Nun, ne sortait pas du milieu de la tente.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO33.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 33:11",
+          "context": {
+            "before": "33:9 Et lorsque Moïse était entré dans la tente, la colonne de nuée descendait et s’arrêtait à l’entrée de la tente, et l’Éternel parlait avec Moïse.\n33:10 Tout le peuple voyait la colonne de nuée qui s’arrêtait à l’entrée de la tente, tout le peuple se levait et se prosternait à l’entrée de sa tente.",
+            "after": "33:12 Moïse dit à l’Éternel: Voici, tu me dis: Fais monter ce peuple! Et tu ne me fais pas connaître qui tu enverras avec moi. Cependant, tu as dit: Je te connais par ton nom, et tu as trouvé grâce à mes yeux.\n33:13 Maintenant, si j’ai trouvé grâce à tes yeux, fais-moi connaître tes voies; alors je te connaîtrai, et je trouverai encore grâce à tes yeux. Considère que cette nation est ton peuple."
+          }
+        },
+        {
+          "reference": "Exode 33:20-23",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "33:20 L’Éternel dit: Tu ne pourras pas voir ma face, car l’homme ne peut me voir et vivre.\n33:21 L’Éternel dit: Voici un lieu près de moi; tu te tiendras sur le rocher.\n33:22 Quand ma gloire passera, je te mettrai dans un creux du rocher, et je te couvrirai de ma main jusqu’à ce que j’aie passé.\n33:23 Et lorsque je retournerai ma main, tu me verras par derrière, mais ma face ne pourra pas être vue.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO33.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 33:20-23",
+          "context": {
+            "before": "33:19 L’Éternel répondit: Je ferai passer devant toi toute ma bonté, et je proclamerai devant toi le nom de l’Éternel; je fais grâce à qui je fais grâce, et miséricorde à qui je fais miséricorde."
+          }
+        }
+      ]
+    }
+  }
+}

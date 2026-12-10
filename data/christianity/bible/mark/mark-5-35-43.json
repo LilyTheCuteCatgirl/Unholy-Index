@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-mark-5-35-43-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Jesus raising Jairus's daughter after news of her death.",
+  "explanation": "The household receives news that the girl is dead. Jesus takes her hand, commands her to rise, and she gets up and walks.",
+  "passages": [
+    {
+      "reference": "Mark 5:35-43",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:35 While he was still speaking, people came from the synagogue ruler’s house, saying, “Your daughter is dead. Why bother the Teacher any more?”\n5:36 But Jesus, when he heard the message spoken, immediately said to the ruler of the synagogue, “Don’t be afraid, only believe.”\n5:37 He allowed no one to follow him except Peter, James, and John the brother of James.\n5:38 He came to the synagogue ruler’s house, and he saw an uproar, weeping, and great wailing.\n5:39 When he had entered in, he said to them, “Why do you make an uproar and weep? The child is not dead, but is asleep.”\n5:40 They ridiculed him. But he, having put them all out, took the father of the child, her mother, and those who were with him, and went in where the child was lying.\n5:41 Taking the child by the hand, he said to her, “Talitha cumi!” which means, being interpreted, “Girl, I tell you, get up!”\n5:42 Immediately the girl rose up and walked, for she was twelve years old. They were amazed with great amazement.\n5:43 He strictly ordered them that no one should know this, and commanded that something should be given to her to eat.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MRK05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:34 He said to her, “Daughter, your faith has made you well. Go in peace, and be cured of your disease.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus relève la fille de Jaïrus après l'annonce de sa mort.",
+      "explanation": "La maisonnée apprend que la fille est morte. Jésus lui prend la main, lui ordonne de se lever, et elle se lève et marche.",
+      "passages": [
+        {
+          "reference": "Marc 5:35-43",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:35 Comme il parlait encore, survinrent de chez le chef de la synagogue des gens qui dirent: Ta fille est morte; pourquoi importuner davantage le maître?\n5:36 Mais Jésus, sans tenir compte de ces paroles, dit au chef de la synagogue: Ne crains pas, crois seulement.\n5:37 Et il ne permit à personne de l’accompagner, si ce n’est à Pierre, à Jacques, et à Jean, frère de Jacques.\n5:38 Ils arrivèrent à la maison du chef de la synagogue, où Jésus vit une foule bruyante et des gens qui pleuraient et poussaient de grands cris.\n5:39 Il entra, et leur dit: Pourquoi faites-vous du bruit, et pourquoi pleurez-vous? L’enfant n’est pas morte, mais elle dort.\n5:40 Et ils se moquaient de lui. Alors, ayant fait sortir tout le monde, il prit avec lui le père et la mère de l’enfant, et ceux qui l’avaient accompagné, et il entra là où était l’enfant.\n5:41 Il la saisit par la main, et lui dit: Talitha koumi, ce qui signifie: Jeune fille, lève-toi, je te le dis.\n5:42 Aussitôt la jeune fille se leva, et se mit à marcher; car elle avait douze ans. Et ils furent dans un grand étonnement.\n5:43 Jésus leur adressa de fortes recommandations, pour que personne ne sût la chose; et il dit qu’on donnât à manger à la jeune fille.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MRK05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 5:35-43",
+          "context": {
+            "before": "5:34 Mais Jésus lui dit: Ma fille, ta foi t’a sauvée; va en paix, et sois guérie de ton mal."
+          }
+        }
+      ]
+    }
+  }
+}

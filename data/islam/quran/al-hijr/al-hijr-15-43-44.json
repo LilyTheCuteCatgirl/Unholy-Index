@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-hijr-15-43-44-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Assigns followers of Satan to hell, described as having seven gates.",
+  "passages": [
+    {
+      "reference": "Al-Hijr (15:43-44)",
+      "book": "Al-Hijr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "43 And lo! for all such, hell will be the promised place\n44 It hath seven gates, and each gate hath an appointed portion",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "41 He said: This is a right course incumbent upon Me\n42 Lo! as for My slaves, thou hast no power over any of them save such of the froward as follow thee",
+        "after": "45 Lo! those who ward off (evil) are among gardens and watersprings\n46 (And it is said unto them): Enter them in peace, secure"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Destine les partisans de Satan à l'enfer, décrit comme ayant sept portes.",
+      "passages": [
+        {
+          "reference": "Hedjr (15:43-44)",
+          "book": "Hedjr",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 15:43-44",
+          "text": "43 La géhenne est le séjour qui leur est promis à tous.\n44 Elle a sept portes ; à chacune se tiendra une troupe séparée.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/15",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/15/43-44?translations=31",
+              "label": "Muhammad Hamidullah · 15:43–44"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Hijr (15:43-44)",
+          "context": {
+            "before": "41 Dieu répondit : C’est précisément le chemin droit ;\n42 Car tu n’as aucun pouvoir sur mes serviteurs ; tu n’en auras que sur ceux qui te suivront et qui s’égareront.",
+            "after": "45 Quant à ceux qui craignent Dieu, ils seront au milieu de jardins et de sources d’eau.\n46 On leur dira : Entrez en paix, et à l’abri de toute crainte."
+          }
+        }
+      ]
+    }
+  }
+}

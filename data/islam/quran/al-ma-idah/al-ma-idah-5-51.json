@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ma-idah-5-51-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "The verse tells believers not to take Jews and Christians as friends and says that anyone who does so is one of them. Both editions quoted here use the word for friends.",
+  "passages": [
+    {
+      "reference": "Al-Ma'idah (5:51)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Take not the Jews and the Christians for friends. They are friends one to another. He among you who taketh them for friends is (one) of them. Lo! Allah guideth not wrongdoing folk",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "49 So judge between them by that which Allah hath revealed, and follow not their desires, but beware of them lest they seduce thee from some part of that which Allah hath revealed unto thee. And if they turn away, then know that Allah's Will is to smite them for some sin of theirs. Lo! many of mankind are evil-livers\n50 Is it a judgment of the time of (pagan) ignorance that they are seeking? Who is better than Allah for judgment to a people who have certainty (in their belief)",
+        "after": "52 And thou seest those in whose heart is a disease race toward them, saying: We fear lest a change of fortune befall us. And it may happen that Allah will vouchsafe (unto thee) the victory, or a commandment from His presence. Then will they repent them of their secret thoughts\n53 Then will the believers say (unto the people of the Scripture): are these they who swore by Allah their most binding oaths that they were surely with you? Their works have failed, and they have become the losers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le verset demande aux croyants de ne pas prendre pour amis les juifs et les chrétiens. Pickthall dit que celui qui les prend pour amis est l’un des leurs. Kazimirski écrit qu’il « finira par leur ressembler ».",
+      "passages": [
+        {
+          "reference": "La Table (5:51)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 5:56",
+          "text": "Ô croyants ! Ne prenez point pour amis les juifs et les chrétiens ; ils sont amis les uns des autres. Celui qui les prendra pour amis finira par leur ressembler, et Dieu ne sera point le guide des pervers.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/5/51?translations=31",
+              "label": "Muhammad Hamidullah · 5:51"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ma'idah (5:51)",
+          "context": {
+            "before": "54 Prononce entre eux selon les commandements descendus d’en haut, n’écoute pas leurs vœux, et tiens-toi sur tes gardes, de peur qu’ils ne t’éloignent de certains commandements qui te furent donnés d’en haut. S’ils s’éloignent, sache que c’est pour quelques péchés que Dieu veut les punir ; et certes le nombre des pervers est considérable.\n55 Est-ce le jugement de l’ignorance qu’ils désirent ? Cependant, quel meilleur juge que Dieu peuvent trouver ceux qui croient fermement ?",
+            "after": "57 Tu verras ceux dont le cœur est atteint d’une infirmité courir à qui mieux-mieux auprès des infidèles, et leur dire : Nous craignons que les vicissitudes du sort ne nous atteignent. – Qu’en savent-ils ? Peut-être que Dieu viendra avec la victoire ou fera éclater quelque événement, et il se peut qu’alors ces hommes se repentent de leurs pensées secrètes.\n58 Les fidèles diront alors : Sont-ce là ceux qui juraient, par des serments solennels, qu’ils étaient de notre parti ? Leurs efforts n’auront abouti à rien, et ils périront."
+          }
+        }
+      ]
+    }
+  }
+}

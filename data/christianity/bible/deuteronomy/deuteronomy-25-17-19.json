@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-deuteronomy-25-17-19-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare"],
+  "description": "Commands Israel to erase the memory of Amalek.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 25:17-19",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25:17 Remember what Amalek did to you by the way as you came out of Egypt,\n25:18 how he met you by the way, and struck the rearmost of you, all who were feeble behind you, when you were faint and weary; and he didn’t fear God.\n25:19 Therefore it shall be, when the LORD your God has given you rest from all your enemies all around, in the land which the LORD your God gives you for an inheritance to possess it, that you shall blot out the memory of Amalek from under the sky. You shall not forget.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU25.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25:15 You shall have a perfect and just weight. You shall have a perfect and just measure, that your days may be long in the land which the LORD your God gives you.\n25:16 For all who do such things, all who do unrighteously, are an abomination to the LORD your God."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne à Israël d'effacer le souvenir d'Amalek.",
+      "passages": [
+        {
+          "reference": "Deutéronome 25:17-19",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25:17 Souviens-toi de ce que te fit Amalek pendant la route, lors de votre sortie d’Égypte,\n25:18 comment il te rencontra dans le chemin, et, sans aucune crainte de Dieu, tomba sur toi par derrière, sur tous ceux qui se traînaient les derniers, pendant que tu étais las et épuisé toi-même.\n25:19 Lorsque l’Éternel, ton Dieu, après t’avoir délivré de tous les ennemis qui t’entourent, t’accordera du repos dans le pays que l’Éternel, ton Dieu, te donne en héritage et en propriété, tu effaceras la mémoire d’Amalek de dessous les cieux: ne l’oublie point.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU25.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 25:17-19",
+          "context": {
+            "before": "25:15 Tu auras un poids exact et juste, tu auras un épha exact et juste, afin que tes jours se prolongent dans le pays que l’Éternel, ton Dieu, te donne.\n25:16 Car quiconque fait ces choses, quiconque commet une iniquité, est en abomination à l’Éternel, ton Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

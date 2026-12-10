@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ahzab-33-53-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights", "sexual-ethics"],
+  "description": "Requires visitors to ask Muhammad's wives for items from behind a screen and prohibits marrying his widows. Imposes special household restrictions on visitors to Muhammad and prohibits marriage to his widows.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:53)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O Ye who believe! Enter not the dwellings of the Prophet for a meal without waiting for the proper time, unless permission be granted you. But if ye are invited, enter, and, when your meal is ended, then disperse. Linger not for conversation. Lo! that would cause annoyance to the Prophet, and he would be shy of (asking) you (to go); but Allah is not shy of the truth. And when ye ask of them (the wives of the Prophet) anything, ask it of them from behind a curtain. That is purer for your hearts and for their hearts. And it is not for you to cause annoyance to the messenger of Allah, nor that ye should ever marry his wives after him. Lo! that in Allah's sight would be an enormity",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "51 Thou canst defer whom thou wilt of them and receive unto thee whom thou wilt, and whomsoever thou desirest of those whom thou hast set aside (temporarily), it is no sin for thee (to receive her again); that is better; that they may be comforted and not grieve, and may all be pleased with what thou givest them. Allah knoweth what is in your hearts (O men), and Allah is ever Forgiving, Clement\n52 It is not allowed thee to take (other) women henceforth, nor that thou shouldst change them for other wives even though their beauty pleased thee, save those whom thy right hand possesseth. And Allah is ever Watcher over all things",
+        "after": "54 Whether ye divulge a thing or keep it hidden, lo! Allah is ever Knower of all things\n55 It is no sin for them (thy wives) to converse freely) with their fathers, or their sons, or their brothers, or their brothers' sons, or the sons of their sisters or of their own women, or their slaves. O women! Keep your duty to Allah. Lo! Allah is ever Witness over all things"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exige que les visiteurs demandent des objets aux épouses de Muhammad derrière un écran et interdit d'épouser ses veuves. Impose des restrictions particulières aux visiteurs de Muhammad et interdit d'épouser ses veuves.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:53)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 33:53",
+          "text": "O croyants ! n’entrez point sans permission dans les maisons du prophète, excepté lorsqu’on vous permet de prendre un repas avec lui et sans vous y attendre. Mais lorsque vous y êtes invités, entrez-y, et dès que vous avez mangé, séparez-vous et n’engagez pas familièrement des entretiens, car cela lui cause de la peine ; le prophète rougit de vous le dire ; mais Dieu ne rougit point de la vérité. Si vous voulez demander quelque objet à ses femmes, demandez-le à travers un voile ; c’est ainsi que vos cœurs et les leurs se conserveront en pureté. Évitez de faire de la peine à l’envoyé de Dieu. N’épousez jamais les femmes avec qui il aura eu commerce ; ce serait grave aux yeux de Dieu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/33/53?translations=31",
+              "label": "Muhammad Hamidullah · 33:53"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ahzab (33:53)",
+          "context": {
+            "before": "51 Tu peux donner de l’espoir à celle que tu voudras, et recevoir dans ta couche celle que tu voudras, et celle que tu désires de nouveau après l’avoir négligée. Tu ne seras pas coupable en agissant ainsi. Il sera ainsi plus facile de les consoler. Qu’elles ne soient jamais affligées, que toutes soient satisfaites de ce que tu leur accordes. Dieu connaît ce qui est dans vos cœurs ; il est savant et humain.\n52 Il ne t’est pas permis de prendre d’autres femmes dorénavant, ni de les échanger contre d’autres, quand même leur beauté te charmerait, à l’exception des esclaves que tu peux acquérir. Or Dieu observe tout.",
+            "after": "54 Soit que vous produisiez une chose au grand jour, soit que vous la cachiez, Dieu connaît tout.\n55 Vos épouses peuvent se découvrir devant leurs pères, leurs enfants, leurs neveux et leurs femmes, et devant leurs esclaves. Craignez le Seigneur, il est témoin de toutes vos actions."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-saba-34-12-13-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports wind transporting Solomon and jinn constructing objects under his authority.",
+  "explanation": "The wind covers a month's journey in the morning and another in the evening. Jinn work for Solomon, making structures, statues and vessels.",
+  "passages": [
+    {
+      "reference": "Saba (34:12-13)",
+      "book": "Saba",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "12 And unto Solomon (We gave) the wind, whereof the morning course was a month's journey and the evening course a month's journey, and We caused the fount of copper to gush forth for him, and (We gave him) certain of the jinn who worked before him by permission of his Lord. And such of them as deviated from Our command, them We caused to taste the punishment of flaming Fire\n13 They made for him what he willed: synagogues and statues, basins like wells and boilers built into the ground. Give thanks, O House of David! Few of My bondmen are thankful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10 And assuredly We gave David grace from Us, (saying): O ye hills and birds, echo his psalms of praise! And We made the iron supple unto him\n11 Saying: Make thou long coats of mail and measure the links (thereof). And do ye right. Lo! I am Seer of what ye do",
+        "after": "14 And when We decreed death for him, nothing showed his death to them save a creeping creature of the earth which gnawed away his staff. And when he fell the jinn saw clearly how, if they had known the Unseen, they would not have continued in despised toil\n15 There was indeed a sign for Sheba in their dwelling-place: Two gardens on the right hand and the left (as who should say): Eat of the provision of your Lord and render thanks to Him. A fair land and an indulgent Lord"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que le vent transporte Salomon et que des djinns fabriquent des objets sous son autorité.",
+      "explanation": "Le vent parcourt un mois de trajet le matin et un autre le soir. Des djinns travaillent pour Salomon, fabriquant des constructions, des statues et des récipients.",
+      "passages": [
+        {
+          "reference": "Saba (34:12-13)",
+          "book": "Saba",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 34:11-12",
+          "text": "11 Nous assujettîmes le vent à Salomon. Il soufflait un mois le matin et un mois le soir. Nous fîmes couler pour lui une fontaine d’airain. Les génies travaillaient sous ses yeux, par la permission du Seigneur, et quiconque s’écartait de nos ordres était livré au supplice du brasier ardent.\n12 Ils exécutaient pour lui tous les travaux qu’il voulait, des palais, des statues, des plateaux larges comme des bassins, des chaudrons solidement étayés. O famille de David ! rendez-nous des actions de grâces. Qu’il y a peu d’hommes reconnaissants parmi mes serviteurs !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/34",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/34/12-13?translations=31",
+              "label": "Muhammad Hamidullah · 34:12–13"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Saba (34:12-13)",
+          "context": {
+            "before": "9 Ne voient-ils pas ce qui est devant eux et derrière eux ? le ciel et la terre ? Si nous voulions, nous pourrions les faire engloutir par la terre entr’ouverte, ou faire tomber sur leurs têtes un fragment du ciel. Dans ceci il y a un signe pour tout serviteur de Dieu capable de se convertir.\n10 Nous avons accordé à David un don qui venait de nous (le talent de chanter). Nous dîmes : O montagnes et oiseaux ! alternez avec lui dans ses chants. Nous avons amolli le fer entre ses mains, et lui dîmes : Fais-en des cottes de mailles complètes, et observe bien la proportion des mailles. Faites le bien, car je vois vos actions.",
+            "after": "13 Et lorsque nous décrétâmes qu’il mourût, ce fut un reptile de la terre qui l’apprit le premier à tous : il avait rongé son bâton qui soutenait le cadavre ; et quand celui-ci tomba, les génies reconnurent que, s’ils avaient pénétré le mystère, ils ne seraient pas restés aussi longtemps dans cette peine avilissante\n14 Les habitants de SABA avaient, dans le pays qu’ils habitaient, un signe d’avertissement : deux jardins, à droite et à gauche. Nous leur dîmes : Mangez de la nourriture que vous donne votre Seigneur ; rendez-lui des actions de grâces. Vous avez une contrée charmante et un Seigneur indulgent."
+          }
+        }
+      ]
+    }
+  }
+}

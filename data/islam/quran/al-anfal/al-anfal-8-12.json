@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-anfal-8-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Describes God instructing angels to strike the enemy during battle.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:12)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "When thy Lord inspired the angels, (saying): I am with you. So make those who believe stand firm. I will throw fear into the hearts of those who disbelieve. Then smite the necks and smite of them each finger",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10 Allah appointed it only as good tidings, and that your hearts thereby might be at rest. Victory cometh only by the help of Allah. Lo! Allah is Mighty, Wise\n11 When He made the slumber fall upon you as a reassurance from him and sent down water from the sky upon you, that thereby He might purify you, and remove from you the fear of Satan, and make strong your hearts and firm (your) feet thereby",
+        "after": "13 That is because they opposed Allah and His messenger. Whoso opposeth Allah and His messenger, (for him) lo! Allah is severe in punishment\n14 That (is the award), so taste it, and (know) that for disbelievers is the torment of the Fire"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Dieu ordonnant aux anges de frapper l'ennemi pendant la bataille.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:12)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 8:12",
+          "text": "Il dit alors aux anges : le serai avec vous. Allez affermir les croyants. Moi, je jetterai la terreur dans le cœur des infidèles. Et vous, frappez-les sur les nuques et sur les extrémités des doigt.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/8/12?translations=31",
+              "label": "Muhammad Hamidullah · 8:12"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anfal (8:12)",
+          "context": {
+            "before": "10 Il vous fit cette promesse afin de porter dans vos cœurs la joie et la confiance. Tout Secours vient de Dieu, car il est puissant et sage.\n11 Souvenez vous de ce moment où, en signe de sécurité de sa part, il vous enveloppa dans le sommeil, ou il fit descendre l’eau du ciel pour vous purifier, pour éloigner de vous l’abomination de Satan, pour lier vos cœurs par la foi et affermir vos pas.",
+            "after": "13 Ils se sont séparés de Dieu et de son envoyé. Quiconque se séparera de Dieu et de son apôtre, Dieu lui fera éprouver combien il est terrible dans ses châtiments.\n14 Telle est votre rétribution, souffrez-la ; le feu est préparé pour les infidèles."
+          }
+        }
+      ]
+    }
+  }
+}

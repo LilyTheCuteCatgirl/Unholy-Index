@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-genesis-16-1-6-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Sarai gives her enslaved servant Hagar to Abram to bear a child and later mistreats her.",
+  "passages": [
+    {
+      "reference": "Genesis 16:1-6",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:1 Now Sarai, Abram’s wife, bore him no children. She had a servant, an Egyptian, whose name was Hagar.\n16:2 Sarai said to Abram, “See now, the LORD has restrained me from bearing. Please go in to my servant. It may be that I will obtain children by her.” Abram listened to the voice of Sarai.\n16:3 Sarai, Abram’s wife, took Hagar the Egyptian, her servant, after Abram had lived ten years in the land of Canaan, and gave her to Abram her husband to be his wife.\n16:4 He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress was despised in her eyes.\n16:5 Sarai said to Abram, “This wrong is your fault. I gave my servant into your bosom, and when she saw that she had conceived, she despised me. May the LORD judge between me and you.”\n16:6 But Abram said to Sarai, “Behold, your maid is in your hand. Do to her whatever is good in your eyes.” Sarai dealt harshly with her, and she fled from her face.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN16.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "16:7 The LORD’s angel found her by a fountain of water in the wilderness, by the fountain on the way to Shur."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Saraï donne son esclave Agar à Abram pour avoir un enfant, puis la maltraite.",
+      "passages": [
+        {
+          "reference": "Genèse 16:1-6",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:1 Saraï, femme d’Abram, ne lui avait point donné d’enfants. Elle avait une servante égyptienne, nommée Agar.\n16:2 Et Saraï dit à Abram: Voici, l’Éternel m’a rendue stérile; viens, je te prie, vers ma servante; peut-être aurai-je par elle des enfants. Abram écouta la voix de Saraï.\n16:3 Alors Saraï, femme d’Abram, prit Agar, l’Égyptienne, sa servante, et la donna pour femme à Abram, son mari, après qu’Abram eut habité dix années dans le pays de Canaan.\n16:4 Il alla vers Agar, et elle devint enceinte. Quand elle se vit enceinte, elle regarda sa maîtresse avec mépris.\n16:5 Et Saraï dit à Abram: L’outrage qui m’est fait retombe sur toi. J’ai mis ma servante dans ton sein; et, quand elle a vu qu’elle était enceinte, elle m’a regardée avec mépris. Que l’Éternel soit juge entre moi et toi!\n16:6 Abram répondit à Saraï: Voici, ta servante est en ton pouvoir, agis à son égard comme tu le trouveras bon. Alors Saraï la maltraita; et Agar s’enfuit loin d’elle.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN16.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 16:1-6",
+          "context": {
+            "after": "16:7 L’ange de l’Éternel la trouva près d’une source d’eau dans le désert, près de la source qui est sur le chemin de Schur."
+          }
+        }
+      ]
+    }
+  }
+}

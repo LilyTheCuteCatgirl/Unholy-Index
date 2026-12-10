@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-numbers-36-6-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Restricts heiresses' marriages to preserve tribal land ownership.",
+  "passages": [
+    {
+      "reference": "Numbers 36:6-9",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "36:6 This is the thing which the LORD commands concerning the daughters of Zelophehad, saying, ‘Let them be married to whom they think best, only they shall marry into the family of the tribe of their father.\n36:7 So shall no inheritance of the children of Israel move from tribe to tribe; for the children of Israel shall all keep the inheritance of the tribe of his fathers.\n36:8 Every daughter who possesses an inheritance in any tribe of the children of Israel shall be wife to one of the family of the tribe of her father, that the children of Israel may each possess the inheritance of his fathers.\n36:9 So shall no inheritance move from one tribe to another tribe; for the tribes of the children of Israel shall each keep his own inheritance.’”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM36.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "36:5 Moses commanded the children of Israel according to the LORD’s word, saying, “The tribe of the sons of Joseph speak what is right.",
+        "after": "36:10 The daughters of Zelophehad did as the LORD commanded Moses:"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Restreint le mariage des héritières pour préserver le patrimoine foncier tribal.",
+      "passages": [
+        {
+          "reference": "Nombres 36:6-9",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "36:6 Voici ce que l’Éternel ordonne au sujet des filles de Tselophchad: elles se marieront à qui elles voudront, pourvu qu’elles se marient dans une famille de la tribu de leurs pères.\n36:7 Aucun héritage parmi les enfants d’Israël ne passera d’une tribu à une autre tribu, mais les enfants d’Israël s’attacheront chacun à l’héritage de la tribu de ses pères.\n36:8 Et toute fille, possédant un héritage dans les tribus des enfants d’Israël, se mariera à quelqu’un d’une famille de la tribu de son père, afin que les enfants d’Israël possèdent chacun l’héritage de leurs pères.\n36:9 Aucun héritage ne passera d’une tribu à une autre tribu, mais les tribus des enfants d’Israël s’attacheront chacune à son héritage.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM36.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 36:6-9",
+          "context": {
+            "before": "36:5 Moïse transmit aux enfants d’Israël les ordres de l’Éternel. Il dit: La tribu des fils de Joseph a raison.",
+            "after": "36:10 Les filles de Tselophchad se conformèrent à l’ordre que l’Éternel avait donné à Moïse."
+          }
+        }
+      ]
+    }
+  }
+}

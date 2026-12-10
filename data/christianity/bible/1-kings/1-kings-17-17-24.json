@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-kings-17-17-24-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Elijah reviving a widow's deceased son.",
+  "explanation": "Elijah prays and stretches himself over the child three times. The child's life returns, and Elijah brings him back to his mother.",
+  "passages": [
+    {
+      "reference": "1 Kings 17:17-24",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17:17 After these things, the son of the woman, the mistress of the house, became sick; and his sickness was so severe that there was no breath left in him.\n17:18 She said to Elijah, “What have I to do with you, you man of God? You have come to me to bring my sin to memory, and to kill my son!”\n17:19 He said to her, “Give me your son.” He took him out of her bosom, and carried him up into the room where he stayed, and laid him on his own bed.\n17:20 He cried to the LORD and said, “LORD my God, have you also brought evil on the widow with whom I am staying, by killing her son?”\n17:21 He stretched himself on the child three times, and cried to the LORD and said, “LORD my God, please let this child’s soul come into him again.”\n17:22 The LORD listened to the voice of Elijah; and the soul of the child came into him again, and he revived.\n17:23 Elijah took the child and brought him down out of the room into the house, and delivered him to his mother; and Elijah said, “Behold, your son lives.”\n17:24 The woman said to Elijah, “Now I know that you are a man of God, and that the LORD’s word in your mouth is truth.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1KI17.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "17:16 The jar of meal didn’t run out and the jar of oil didn’t fail, according to the LORD’s word, which he spoke by Elijah."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'Élie ramène à la vie le fils décédé d'une veuve.",
+      "explanation": "Élie prie et s'étend trois fois sur l'enfant. La vie de l'enfant revient, et Élie le ramène à sa mère.",
+      "passages": [
+        {
+          "reference": "1 Rois 17:17-24",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17:17 Après ces choses, le fils de la femme, maîtresse de la maison, devint malade, et sa maladie fut si violente qu’il ne resta plus en lui de respiration.\n17:18 Cette femme dit alors à Élie: Qu’y a-t-il entre moi et toi, homme de Dieu? Es-tu venu chez moi pour rappeler le souvenir de mon iniquité, et pour faire mourir mon fils?\n17:19 Il lui répondit: Donne-moi ton fils. Et il le prit du sein de la femme, le monta dans la chambre haute où il demeurait, et le coucha sur son lit.\n17:20 Puis il invoqua l’Éternel, et dit: Éternel, mon Dieu, est-ce que tu affligerais, au point de faire mourir son fils, même cette veuve chez qui j’ai été reçu comme un hôte?\n17:21 Et il s’étendit trois fois sur l’enfant, invoqua l’Éternel, et dit: Éternel, mon Dieu, je t’en prie, que l’âme de cet enfant revienne au-dedans de lui!\n17:22 L’Éternel écouta la voix d’Élie, et l’âme de l’enfant revint au-dedans de lui, et il fut rendu à la vie.\n17:23 Élie prit l’enfant, le descendit de la chambre haute dans la maison, et le donna à sa mère. Et Élie dit: Vois, ton fils est vivant.\n17:24 Et la femme dit à Élie: Je reconnais maintenant que tu es un homme de Dieu, et que la parole de l’Éternel dans ta bouche est vérité.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1KI17.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 17:17-24",
+          "context": {
+            "before": "17:16 La farine qui était dans le pot ne manqua point, et l’huile qui était dans la cruche ne diminua point, selon la parole que l’Éternel avait prononcée par Élie."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-al-anfal-8-65--al-anfal-8-66-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "The stated ratio of victorious believers to opponents changes from one-to-ten to one-to-two.",
+  "explanation": "Verse 65 promises victory to twenty steadfast believers over two hundred; verse 66 gives one hundred over two hundred and explicitly says God has lightened the burden.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:65)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O Prophet! Exhort the believers to fight. If there be of you twenty steadfast they shall overcome two hundred, and if there be of you a hundred (steadfast) they shall overcome a thousand of those who disbelieve, because they (the disbelievers) are a folk without intelligence",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "63 And (as for the believers) hath attuned their hearts. If thou hadst spent all that is in the earth thou couldst not have attuned their hearts, but Allah hath attuned them. Lo! He is Mighty, Wise\n64 O Prophet! Allah is Sufficient for thee and those who follow thee of the believers",
+        "after": "66 Now hath Allah lightened your burden, for He knoweth that there is weakness in you. So if there be of you a steadfast hundred they shall overcome two hundred, and if there be of you a thousand (steadfast) they shall overcome two thousand by permission of Allah. Allah is with the steadfast\n67 It is not for any prophet to have captives until he hath made slaughter in the land. Ye desire the lure of this world and Allah desireth (for you) the Hereafter, and Allah is Mighty, Wise"
+      }
+    },
+    {
+      "reference": "Al-Anfal (8:66)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Now hath Allah lightened your burden, for He knoweth that there is weakness in you. So if there be of you a steadfast hundred they shall overcome two hundred, and if there be of you a thousand (steadfast) they shall overcome two thousand by permission of Allah. Allah is with the steadfast",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "64 O Prophet! Allah is Sufficient for thee and those who follow thee of the believers\n65 O Prophet! Exhort the believers to fight. If there be of you twenty steadfast they shall overcome two hundred, and if there be of you a hundred (steadfast) they shall overcome a thousand of those who disbelieve, because they (the disbelievers) are a folk without intelligence",
+        "after": "67 It is not for any prophet to have captives until he hath made slaughter in the land. Ye desire the lure of this world and Allah desireth (for you) the Hereafter, and Allah is Mighty, Wise\n68 Had it not been for an ordinance of Allah which had gone before, an awful doom had come upon you on account of what ye took"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le rapport annoncé entre croyants victorieux et adversaires passe de un contre dix à un contre deux.",
+      "explanation": "Le verset 65 promet la victoire à vingt croyants endurants contre deux cents ; le verset 66 indique cent contre deux cents et précise que Dieu a allégé la charge.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:65)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 8:66",
+          "text": "O prophète ! Excite les croyants au combat. Vingt hommes fermes d’entre eux terrasseront deux cents infidèles. Cent en mettront mille en fuite, parce que les infidèles ne comprennent rien.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/8/65?translations=31",
+              "label": "Muhammad Hamidullah · 8:65"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anfal (8:65)",
+          "context": {
+            "before": "64 S’ils te trahissent, Dieu te suffira : C’est lui qui t’a aidé par son assistance et par celle des fidèles. Il a uni leurs cœurs. Si tu avais dépensé toutes les richesses de la terre, tu n’y serais pas parvenu. Mais Dieu les a unis, car il est puissant et sage.\n65 O prophète ! Dieu et ceux des croyants qui te suivent te suffisent.",
+            "after": "67 Voilà que Dieu vous allège votre tache ; il sait combien vous êtes faibles. Cent hommes fermes d’entre vous vaincront deux cents ennemis, et mille triompheront de deux mille par la permission de Dieu, qui est avec les hommes fermes.\n68 Il n’a jamais été donné à un prophète de faire des prisonniers sans commettre de grands massacres sur la terre. Vous désirez le bien de ce monde, et Dieu veut vous donner ceux de l’autre. Il est puissant et sage."
+          }
+        },
+        {
+          "reference": "Le Butin (8:66)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 8:67",
+          "text": "Voilà que Dieu vous allège votre tache ; il sait combien vous êtes faibles. Cent hommes fermes d’entre vous vaincront deux cents ennemis, et mille triompheront de deux mille par la permission de Dieu, qui est avec les hommes fermes.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/8/66?translations=31",
+              "label": "Muhammad Hamidullah · 8:66"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anfal (8:66)",
+          "context": {
+            "before": "65 O prophète ! Dieu et ceux des croyants qui te suivent te suffisent.\n66 O prophète ! Excite les croyants au combat. Vingt hommes fermes d’entre eux terrasseront deux cents infidèles. Cent en mettront mille en fuite, parce que les infidèles ne comprennent rien.",
+            "after": "68 Il n’a jamais été donné à un prophète de faire des prisonniers sans commettre de grands massacres sur la terre. Vous désirez le bien de ce monde, et Dieu veut vous donner ceux de l’autre. Il est puissant et sage.\n69 Si une permission de Dieu n’avait pas eu lieu précédemment, vous auriez expié ce que vous avez pris par un châtiment douloureux."
+          }
+        }
+      ]
+    }
+  }
+}

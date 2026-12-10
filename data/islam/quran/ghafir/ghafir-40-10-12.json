@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ghafir-40-10-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes condemned disbelievers' pleas for escape being rejected because of their rejection of monotheism.",
+  "passages": [
+    {
+      "reference": "Ghafir (40:10-12)",
+      "book": "Ghafir",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "10 Lo! (on that day) those who disbelieve are informed by proclamation: Verily Allah's abhorrence is more terrible than your abhorrence one of another, when ye were called unto the faith but did refuse\n11 They say: Our Lord! Twice hast Thou made us die, and twice hast Thou made us live. Now we confess our sins. Is there any way to go out\n12 (It is said unto them): This is (your plight) because, when Allah only was invoked, ye disbelieved, but when some partner was ascribed to Him ye were believing. But the command belongeth only to Allah, the Sublime, the Majestic",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8 Our Lord! And make them enter the Gardens of Eden which thou hast promised them, with such of their fathers and their wives and their descendants as do right. Lo! Thou, only Thou, art the Mighty, the Wise\n9 And ward off from them ill-deeds; and he from whom Thou wardest off ill-deeds that day, him verily hast Thou taken into mercy. That is the supreme triumph",
+        "after": "13 He it is Who showeth you His portents, and sendeth down for you provision from the sky. None payeth heed save him who turneth (unto Him) repentant\n14 Therefor (O believers) pray unto Allah, making religion pure for Him (only), however much the disbelievers be averse"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les demandes de sortie des incroyants rejetées pour leur refus du monothéisme.",
+      "passages": [
+        {
+          "reference": "Le croyant (40:10-12)",
+          "book": "Le croyant",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 40:10-12",
+          "text": "10 Les infidèles entendront dans ce jour une voix qui leur criera : La haine de Dieu contre vous est plus grande que n’a été votre haine contre vous-mêmes, quand, invités à la foi, vous n’avez point cru.\n11 Seigneur, répondront-ils, tu nous as fait mourir deux fois et tu nous as ranimés deux fois. Nous confessons nos péchés. Eh bien ! n’y a-t-il pas quelque moyen de sortir d’ici ?\n12 Voilà ce que vous aurez, vous qui n’avez point cru quand on vous prêchait le Dieu unique, et qui vous montriez croyants toutes les fois qu’on lui donnait des compagnons. Mais la décision suprême appartient à Dieu, le Haut, le Grand.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/40",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/40/10-12?translations=31",
+              "label": "Muhammad Hamidullah · 40:10–12"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ghafir (40:10-12)",
+          "context": {
+            "before": "8 Seigneur, introduis-les dans les jardins d’Éden, que tu leur as promis, ainsi que leurs parents, leurs épouses et leurs enfants qui auront bien vécu. Tu es le Puissant, le Sage.\n9 Préserve-les des mauvaises actions. Or celui qui se garantira contre les mauvaises actions, tu auras pitié de lui, et c’est un bonheur immense.",
+            "after": "13 C’est lui qui vous fait voir ses miracles, qui vous envoie la nourriture du ciel ; mais celui-là seul profite de l’avertissement, qui se tourne vers Dieu.\n14 Priez donc Dieu en lui offrant un culte pur et sincère, dussent les infidèles en concevoir du dépit."
+          }
+        }
+      ]
+    }
+  }
+}

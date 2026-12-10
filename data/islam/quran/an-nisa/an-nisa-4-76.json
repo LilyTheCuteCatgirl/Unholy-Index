@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-76-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Commands believers to fight the allies of Satan in the passage's conflict context.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:76)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Those who believe do battle for the cause of Allah; and those who disbelieve do battle for the cause of idols. So fight the minions of the devil. Lo! the devil's strategy is ever weak",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "74 Let those fight in the way of Allah who sell the life of this world for the other. Whoso fighteth in the way of Allah, be he slain or be he victorious, on him We shall bestow a vast reward\n75 How should ye not fight for the cause of Allah and of the feeble among men and of the women and the children who are crying: Our Lord! Bring us forth from out this town of which the people are oppressors! Oh, give us from thy presence some protecting friend! Oh, give us from Thy presence some defender",
+        "after": "77 Hast thou not seen those unto whom it was said: Withhold your hands, establish worship and pay the poordue, but when fighting was prescribed for them behold! a party of them fear mankind even as their fear of Allah or with greater fear, and say: Our Lord! Why hast Thou ordained fighting for us? If only Thou wouldst give us respite yet a while! Say (unto them, O Muhammad): The comfort of this world is scant; the Hereafter will be better for him who wardeth off (evil); and ye will not be wronged the down upon a date-stone\n78 Wheresoever ye may be, death will overtake you, even though ye were in lofty towers. Yet if a happy thing befalleth them they say: This is from Allah; and if an evil thing befalleth them they say: This is of thy doing (O Muhammad). Say (unto them): All is from Allah. What is amiss with these people that they come not nigh to understand a happening"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de combattre les alliés de Satan dans le contexte du conflit décrit.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:76)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:78",
+          "text": "Les croyants combattent dans le sentier de Dieu, et les infidèles dans le chemin de Thagout. Combattez donc les suppôts de Satan, et certes les stratagèmes de Satan seront impuissants.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/76?translations=31",
+              "label": "Muhammad Hamidullah · 4:76"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:76)",
+          "context": {
+            "before": "76 Que ceux qui sacrifient la vie d’ici-bas à la vie future combattent dans la voie de Dieu ; qu’ils succombent ou qu’ils soient vainqueurs, nous leur donnerons une récompense généreuse.\n77 Et pourquoi ne combattriez-vous pas dans le sentier du Seigneur, quand les faibles, les. femmes, les enfants, s’écrient : Seigneur, tire-sous de cette ville aux habitants oppresseurs, envoie-nous un défenseur de ta part, donne-nous un protecteur !",
+            "after": "79 Vous avez remarqué ceux à qui on a dit : Reposez-vous des combats pendant quelque temps, vaquez à la prière et faites l’aumône ; lorsque ensuite on leur eut ordonné de combattre, la plupart d’entre eux, craignant les hommes autant ou plus que Dieu même, se sont écriés : Seigneur, pourquoi nous ordonnes-tu la guerre ? Pourquoi ne nous donnes-tu pas quelque répit jusqu’à un temps prochain ? Réponds-leur : La jouissance de la vie d’ici-bas est peu de chose ; la vie future est le vrai bien pour ceux qui craignent Dieu. Là on ne vous trompera pas d’un seul brin.\n80 En quelque lieu que vous soyez, la mort vous atteindra ; elle vous atteindrait dans des tours élevées. S’il leur arrive quelque bonheur, ils disent : Cela vient de Dieu. Essuient-ils quelque disgrâce, ils s’écrient : Cela vient de toi, ô Mohammed ! Dis-leur : Tout vient de Dieu. Qu’a-t-il donc, ce peuple, qu’il est si loin de comprendre ?"
+          }
+        }
+      ]
+    }
+  }
+}

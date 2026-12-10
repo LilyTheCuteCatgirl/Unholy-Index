@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-haqqah-69-25-37-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes a condemned person bound in a lengthy chain, cast into hell and fed foul matter.",
+  "passages": [
+    {
+      "reference": "Al-Haqqah (69:25-37)",
+      "book": "Al-Haqqah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "25 But as for him who is given his record in his left hand, he will say: Oh, would that I had not been given my book\n26 And knew not what my reckoning\n27 Oh, would that it had been death\n28 My wealth hath not availed me\n29 My power hath gone from me\n30 (It will be said): Take him and fetter him\n31 And then expose him to hell-fire\n32 And then insert him in a chain whereof the length is seventy cubits\n33 Lo! He used not to believe in Allah the Tremendous\n34 And urged not on the feeding of the wretched\n35 Therefor hath he no lover here this day\n36 Nor any food save filth\n37 Which none but sinners eat",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24 (And it will be said unto those therein): Eat and drink at ease for that which ye sent on before you in past days",
+        "after": "38 But nay! I swear by all that ye see"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit un condamné lié par une longue chaîne, jeté en enfer et nourri de matières répugnantes.",
+      "passages": [
+        {
+          "reference": "Al-Haqqah (69:25-37)",
+          "book": "Al-Haqqah",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 69:25-37",
+          "text": "25 Celui à qui son livre sera donné dans la main gauche s’écriera : Plût à Dieu qu’on ne m’eût pas présenté mon livre,\n26 Et que je n’eusse jamais connu ce compte !\n27 Plût à Dieu que la mort eût terminé ma vie !\n28 A quoi me servent mes richesses ? .\n29 Ma puissance s’est évanouie.\n30 Dieu dira alors aux gardiens de l’enfer : Saisissez-le et liez-le,\n31 Puis chauffez-le au feu de l’enfer.\n32 Charger-le ensuite de chaînes de soixante-dix coudées,\n33 Car il n’a pas cru en Dieu le Très-Haut.\n34 Il 11’a pas été jaloux de nourrir le pauvre.\n35 Aussi aujourd’hui il n’a pas ici de protecteur,\n36 Ni d’autre nourriture que le pus,\n37 Les coupables seuls s’en nourriront.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/69",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/69/25-37?translations=31",
+              "label": "Muhammad Hamidullah · 69:25–37"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Haqqah (69:25-37)",
+          "context": {
+            "before": "24 Mangez et buvez, grand bien vous fasse, leur dira-t-on, pour prix de vos actions dans les jours écoulés.",
+            "after": "38 Je ne jurerai pas par ce que vous voyez,"
+          }
+        }
+      ]
+    }
+  }
+}

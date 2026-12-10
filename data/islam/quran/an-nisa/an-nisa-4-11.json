@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Assigns a son twice the inheritance share of a daughter when both inherit in the specified circumstances.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:11)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Allah chargeth you concerning (the provision for) your children: to the male the equivalent of the portion of two females, and if there be women more than two, then theirs is two-thirds of the inheritance, and if there be one (only) then the half. And to each of his parents a sixth of the inheritance, if he have a son; and if he have no son and his parents are his heirs, then to his mother appertaineth the third; and if he have brethren, then to his mother appertaineth the sixth, after any legacy he may have bequeathed, or debt (hath been paid). Your parents and your children: Ye know not which of them is nearer unto you in usefulness. It is an injunction from Allah. Lo! Allah is Knower, Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9 And let those fear (in their behaviour toward orphans) who if they left behind them weak offspring would be afraid for them. So let them mind their duty to Allah, and speak justly\n10 Lo! Those who devour the wealth of orphans wrongfully, they do but swallow fire into their bellies, and they will be exposed to burning flame",
+        "after": "12 And unto you belongeth a half of that which your wives leave, if they have no child; but if they have a child then unto you the fourth of that which they leave, after any legacy they may have bequeathed, or debt (they may have contracted, hath been paid). And unto them belongeth the fourth of that which ye leave if ye have no child, but if ye have a child then the eighth of that which ye leave, after any legacy ye may have bequeathed, or debt (ye may have contracted, hath been paid). And if a man or a woman have a distant heir (having left neither parent nor child), and he (or she) have a brother or a sister (only on the mother's side) then to each of them twain (the brother and the sister) the sixth, and if they be more than two, then they shall be sharers in the third, after any legacy that may have been bequeathed or debt (contracted) not injuring (the heirs by willing away more than a third of the heritage) hath been paid. A commandment from Allah. Allah is Knower, Indulgent\n13 These are the limits (imposed by) Allah. Whoso obeyeth Allah and His messenger, He will make him enter Gardens underneath which rivers flow, where such will dwell for ever. That will be the great success"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue au fils deux fois la part d'héritage d'une fille lorsqu'ils héritent ensemble dans les circonstances précisées.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:11)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:12",
+          "text": "Dieu vous commande, dans le partage de vos biens entre vos enfants, de donner au garçon la portion de deux filles ; s’il n’y a que des filles, et qu’elles soient plus de deux, elles auront les deux tiers de ce que le père laisse ; s’il n’y en a qu’une seule, elle recevra la moitié. Les père et mère du défunt auront chacun le sixième de ce que l’homme laisse, s’il a laissé un enfant ; s’il n’en laisse aucun et que ses ascendants lui succèdent, la mère aura un tiers ; s’il laisse des frères, la mère aura un sixième, après que les legs et les dettes du testateur auront été acquittés. Vous ne savez pas qui de vos parents ou de vos enfants vous sont plus utiles. Telle est la loi de Dieu. Il est savant et sage.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/11?translations=31",
+              "label": "Muhammad Hamidullah · 4:11"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:11)",
+          "context": {
+            "before": "10 Que ceux qui craignent de laisser après eux des enfants faibles par leur bas-âge songent à ce qu’ils font eux-mêmes ; qu’ils craignent Dieu et aient une parole droite.\n11 Ceux qui dévorent iniquement l’héritage des orphelins introduisent le feu dans leurs entrailles, et seront un jour consumés par les flammes ardentes.",
+            "after": "13 À vous hommes la moitié de ce que laissent vos épouses, si elles n’ont pas d’enfants ; et si elles en laissent, vous aurez le quart, après les legs qu’elles auront faits et les dettes payées.\n14 Elles (les femmes vos épouses), auront le quart de ce que vous (leurs maris) laissez, après les legs que vous aurez faits et les dettes payées, si vous n’avez pas d’enfants ; et si vous avez des enfants, elles auront le huitième de la succession après les legs que vous aurez faits et les dettes payées."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ali-imran-3-110-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Calls the believing community the best community and describes most People of the Book as defiantly disobedient.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:110)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Ye are the best community that hath been raised up for mankind. Ye enjoin right conduct and forbid indecency; and ye believe in Allah. And if the People of the Scripture had believed it had been better for them. Some of them are believers; but most of them are evil-livers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "108 These are revelations of Allah. We recite them unto thee in truth. Allah willeth no injustice to (His) creatures\n109 Unto Allah belongeth whatsoever is in the heavens and whatsoever is in the earth; and unto Allah all things are returned",
+        "after": "111 They will not harm you save a trifling hurt, and if they fight against you they will turn and flee. And afterward they will not be helped\n112 Ignominy shall be their portion wheresoever they are found save (where they grasp) a rope from Allah and a rope from men. They have incurred anger from their Lord, and wretchedness is laid upon them. That is because they used to disbelieve the revelations of Allah, and slew the prophets wrongfully. That is because they were rebellious and used to transgress"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Qualifie la communauté croyante de meilleure communauté et la plupart des gens du Livre de désobéissants.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:110)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 3:106",
+          "text": "Vous êtes le peuple le plus excellent qui ait jamais surgi parmi les hommes ; vous ordonnez ce qui est bon et défendez ce qui est mauvais, et vous croyez en Dieu. Si les hommes qui ont reçu les Écritures voulaient croire, cela ne tournerait qu’à leur avantage ; mais quelques-uns d’entre eux croient, tandis que la plupart sont pervers.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/3/110?translations=31",
+              "label": "Muhammad Hamidullah · 3:110"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ali 'Imran (3:110)",
+          "context": {
+            "before": "104 Voilà les signes de Dieu que nous te récitons en toute Vérité, car Dieu ne veut pas le mal des humains.\n105 À lui appartient tout ce qui est dans les cieux et sur la terre, et tout retournera à lui.",
+            "after": "107 Ils ne sauraient vous causer que des dommages insignifiants. S’ils s’avisent de vous faire la guerre, ils tourneront bientôt le dos et ne seront point secourus.\n108 Partout où ils s’arrêteront, l’opprobre s’étendra comme une tente au-dessus de leurs têtes, s’ils ne cherchent pas une alliance avec Dieu ou avec les hommes. Ils s’attireront la colère de Dieu, et la misère s’étendra encore comme une tente au-dessus de leurs têtes. Cela aura lieu parce qu’ils ont refusé de croire aux signes de Dieu, qu’ils tuaient injustement les prophètes : ce sera le prix de leur rébellion et de leurs iniquités,"
+          }
+        }
+      ]
+    }
+  }
+}

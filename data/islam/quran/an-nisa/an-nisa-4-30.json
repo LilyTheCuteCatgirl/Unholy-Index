@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Threatens fire for the aggression and injustice prohibited in the preceding verse.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:30)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Whoso doeth that through aggression and injustice, we shall cast him into Fire, and that is ever easy for Allah",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "28 Allah would make the burden light for you, for man was created weak\n29 O ye who believe! Squander not your wealth among yourselves in vanity, except it be a trade by mutual consent, and kill not one another. Lo! Allah is ever Merciful unto you",
+        "after": "31 If ye avoid the great (things) which ye are forbidden, We will remit from you your evil deeds and make you enter at a noble gate\n32 And covet not the thing in which Allah hath made some of you excel others. Unto men a fortune from that which they have earned, and unto women a fortune from that which they have earned. (Envy not one another) but ask Allah of His bounty. Lo! Allah is ever Knower of all things"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace du feu pour l'agression et l'injustice interdites au verset précédent.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:30)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:34",
+          "text": "Quiconque agira ainsi par iniquité et méchanceté, nous le ferons consumer par le feu. Certes, cela sera facile à Dieu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/30?translations=31",
+              "label": "Muhammad Hamidullah · 4:30"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:30)",
+          "context": {
+            "before": "32 Dieu veut agréer votre repentir ; mais ceux qui suivent leurs passions veulent vous entraîner dans une pente rapide. Dieu veut vous rendre son joug léger, car l’homme a été créé faible.\n33 Ô croyants ! Ne consumez pas vos biens entre vous en choses vaines, à moins que ce ne soit un marché conclu à l’amiable ; ne vous tuez pas entre vous. Dieu certes est miséricordieux envers vous.",
+            "after": "35 Si vous savez éviter les grands péchés qu’on vous a défendu de commettre, nous effacerons vos fautes, et nous vous procurerons une entrée honorable (dans le paradis).\n36 Ne convoitez pas les biens par lesquels Dieu vous a élevés les uns au-dessus des autres. Les hommes auront chacun la portion qu’ils auront gagnée, et les femmes la portion qu’elles auront gagnée. C’est à Dieu que vous demanderez ses dons. Il a la connaissance de toutes choses."
+          }
+        }
+      ]
+    }
+  }
+}

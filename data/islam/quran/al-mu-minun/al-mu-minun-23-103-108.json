@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-mu-minun-23-103-108-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the condemned abiding in hell with burned faces, their pleas for release rejected.",
+  "passages": [
+    {
+      "reference": "Al-Mu'minun (23:103-108)",
+      "book": "Al-Mu'minun",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "103 And those whose scales are light are those who lose their souls, in hell abiding\n104 The fire burneth their faces, and they are glum therein\n105 (It will be said): Were not My revelations recited unto you, and then ye used to deny them\n106 They will say: Our Lord! Our evil fortune conquered us, and we were erring folk\n107 Our Lord! Oh, bring us forth from hence! If we return (to evil) then indeed we shall be wrong-doers\n108 He saith: Begone therein, and speak not unto Me",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "102 Then those whose scales are heavy, they are the successful",
+        "after": "109 Lo! there was a party of My slaves who said: Our Lord! We believe, therefor forgive us and have mercy on us for Thou art Best of all who show mercy"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les condamnés demeurant en enfer, le visage brûlé, leurs demandes de libération rejetées.",
+      "passages": [
+        {
+          "reference": "Les croyants (23:103-108)",
+          "book": "Les croyants",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 23:105-110",
+          "text": "105 Ceux pour qui la balance sera légère seront les hommes qui se sont perdus eux-mêmes, condamnés à rester éternellement dans la géhenne.\n106 Le feu consumera leurs visages, et ils feront des contorsions avec leurs lèvres.\n107 Ne vous a-t-on pas récité mes enseignements (les versets du Koran) : vous les avez traités de mensonges.\n108 Ils diront : Seigneur, notre mauvaise fortune a prévalu contre nous, et nous étions dans l’égarement.\n109 Seigneur ! retire-nous d’ici ; si nous retombons dans nos crimes, nous serons les plus impies.\n110 Soyez précipités dedans, leur criera Dieu ; et ne m’adressez pas la parole.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/23",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/23/103-108?translations=31",
+              "label": "Muhammad Hamidullah · 23:103–108"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mu'minun (23:103-108)",
+          "context": {
+            "before": "104 Ceux dont la balance penchera jouiront de la félicité.",
+            "after": "111 Quand une partie de nos serviteurs s’écriaient : Seigneur ! nous croyons, efface nos péchés, aie pitié de nous, tu es le plus miséricordieux,"
+          }
+        }
+      ]
+    }
+  }
+}

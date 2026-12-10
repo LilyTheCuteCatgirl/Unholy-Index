@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-leviticus-24-10-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "Prescribes stoning for blaspheming God's name.",
+  "passages": [
+    {
+      "reference": "Leviticus 24:10-16",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24:10 The son of an Israelite woman, whose father was an Egyptian, went out among the children of Israel; and the son of the Israelite woman and a man of Israel strove together in the camp.\n24:11 The son of the Israelite woman blasphemed the Name, and cursed; and they brought him to Moses. His mother’s name was Shelomith, the daughter of Dibri, of the tribe of Dan.\n24:12 They put him in custody until the LORD’s will should be declared to them.\n24:13 The LORD spoke to Moses, saying,\n24:14 “Bring him who cursed out of the camp; and let all who heard him lay their hands on his head, and let all the congregation stone him.\n24:15 You shall speak to the children of Israel, saying, ‘Whoever curses his God shall bear his sin.\n24:16 He who blasphemes the LORD’s name, he shall surely be put to death. All the congregation shall certainly stone him. The foreigner as well as the native-born shall be put to death when he blasphemes the Name.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LEV24.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24:9 It shall be for Aaron and his sons. They shall eat it in a holy place; for it is most holy to him of the offerings of the LORD made by fire by a perpetual statute.”",
+        "after": "24:17 “‘He who strikes any man mortally shall surely be put to death."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la lapidation pour blasphème contre le nom de Dieu.",
+      "passages": [
+        {
+          "reference": "Lévitique 24:10-16",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24:10 Le fils d’une femme israélite et d’un homme égyptien, étant venu au milieu des enfants d’Israël, se querella dans le camp avec un homme israélite.\n24:11 Le fils de la femme israélite blasphéma et maudit le nom de Dieu. On l’amena à Moïse. Sa mère s’appelait Schelomith, fille de Dibri, de la tribu de Dan.\n24:12 On le mit en prison, jusqu’à ce que Moïse eût déclaré ce que l’Éternel ordonnerait.\n24:13 L’Éternel parla à Moïse, et dit:\n24:14 Fais sortir du camp le blasphémateur; tous ceux qui l’ont entendu poseront leurs mains sur sa tête, et toute l’assemblée le lapidera.\n24:15 Tu parleras aux enfants d’Israël, et tu diras: Quiconque maudira son Dieu portera la peine de son péché.\n24:16 Celui qui blasphémera le nom de l’Éternel sera puni de mort: toute l’assemblée le lapidera. Qu’il soit étranger ou indigène, il mourra, pour avoir blasphémé le nom de Dieu.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LEV24.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 24:10-16",
+          "context": {
+            "before": "24:9 Ils appartiendront à Aaron et à ses fils, et ils les mangeront dans un lieu saint; car ce sera pour eux une chose très sainte, une part des offrandes consumées par le feu devant l’Éternel. C’est une loi perpétuelle.",
+            "after": "24:17 Celui qui frappera un homme mortellement sera puni de mort."
+          }
+        }
+      ]
+    }
+  }
+}

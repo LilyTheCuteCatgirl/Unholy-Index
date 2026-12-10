@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-genesis-20-1-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Abraham again presents Sarah as his sister, and Abimelech takes her before divine intervention.",
+  "passages": [
+    {
+      "reference": "Genesis 20:1-7",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:1 Abraham traveled from there toward the land of the South, and lived between Kadesh and Shur. He lived as a foreigner in Gerar.\n20:2 Abraham said about Sarah his wife, “She is my sister.” Abimelech king of Gerar sent, and took Sarah.\n20:3 But God came to Abimelech in a dream of the night, and said to him, “Behold, you are a dead man, because of the woman whom you have taken; for she is a man’s wife.”\n20:4 Now Abimelech had not come near her. He said, “Lord, will you kill even a righteous nation?\n20:5 Didn’t he tell me, ‘She is my sister’? She, even she herself, said, ‘He is my brother.’ I have done this in the integrity of my heart and the innocence of my hands.”\n20:6 God said to him in the dream, “Yes, I know that in the integrity of your heart you have done this, and I also withheld you from sinning against me. Therefore I didn’t allow you to touch her.\n20:7 Now therefore, restore the man’s wife. For he is a prophet, and he will pray for you, and you will live. If you don’t restore her, know for sure that you will die, you, and all who are yours.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "20:8 Abimelech rose early in the morning, and called all his servants, and told all these things in their ear. The men were very scared."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Abraham présente Sarah comme sa sœur ; Abimélec la prend avant une intervention divine.",
+      "passages": [
+        {
+          "reference": "Genèse 20:1-7",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:1 Abraham partit de là pour la contrée du midi; il s’établit entre Kadès et Schur, et fit un séjour à Guérar.\n20:2 Abraham disait de Sara, sa femme: C’est ma sœur. Abimélec, roi de Guérar, fit enlever Sara.\n20:3 Alors Dieu apparut en songe à Abimélec pendant la nuit, et lui dit: Voici, tu vas mourir à cause de la femme que tu as enlevée, car elle a un mari.\n20:4 Abimélec, qui ne s’était point approché d’elle, répondit: Seigneur, ferais-tu périr même une nation juste?\n20:5 Ne m’a-t-il pas dit: C’est ma sœur? Et elle-même n’a-t-elle pas dit: C’est mon frère? J’ai agi avec un cœur pur et avec des mains innocentes.\n20:6 Dieu lui dit en songe: Je sais que tu as agi avec un cœur pur; aussi t’ai-je empêché de pécher contre moi. C’est pourquoi je n’ai pas permis que tu la touchasses.\n20:7 Maintenant, rends la femme de cet homme; car il est prophète, il priera pour toi, et tu vivras. Mais, si tu ne la rends pas, sache que tu mourras, toi et tout ce qui t’appartient.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 20:1-7",
+          "context": {
+            "after": "20:8 Abimélec se leva de bon matin, il appela tous ses serviteurs, et leur rapporta toutes ces choses; et ces gens furent saisis d’une grande frayeur."
+          }
+        }
+      ]
+    }
+  }
+}

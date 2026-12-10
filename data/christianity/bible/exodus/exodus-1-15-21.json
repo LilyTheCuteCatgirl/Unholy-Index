@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-1-15-21-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["deception"],
+  "description": "Pharaoh orders the Hebrew midwives to kill newborn boys. They let the boys live and tell Pharaoh that the women give birth before the midwives arrive. The narrator says God dealt well with the midwives.",
+  "passages": [
+    {
+      "reference": "Exodus 1:15-21",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:15 The king of Egypt spoke to the Hebrew midwives, of whom the name of the one was Shiphrah, and the name of the other Puah,\n1:16 and he said, “When you perform the duty of a midwife to the Hebrew women, and see them on the birth stool, if it is a son, then you shall kill him; but if it is a daughter, then she shall live.”\n1:17 But the midwives feared God, and didn’t do what the king of Egypt commanded them, but saved the baby boys alive.\n1:18 The king of Egypt called for the midwives, and said to them, “Why have you done this thing and saved the boys alive?”\n1:19 The midwives said to Pharaoh, “Because the Hebrew women aren’t like the Egyptian women; for they are vigorous and give birth before the midwife comes to them.”\n1:20 God dealt well with the midwives, and the people multiplied, and grew very mighty.\n1:21 Because the midwives feared God, he gave them families.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:14 and they made their lives bitter with hard service in mortar and in brick, and in all kinds of service in the field, all their service, in which they ruthlessly made them serve.",
+        "after": "1:22 Pharaoh commanded all his people, saying, “You shall cast every son who is born into the river, and every daughter you shall save alive.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Pharaon ordonne aux sages-femmes des Hébreux de tuer les garçons à la naissance. Elles les laissent vivre et disent à Pharaon que les femmes accouchent avant leur arrivée. Le récit dit que Dieu fit du bien aux sages-femmes.",
+      "passages": [
+        {
+          "reference": "Exode 1:15-21",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:15 Le roi d’Égypte parla aussi aux sages-femmes des Hébreux, nommées l’une Schiphra, et l’autre Pua.\n1:16 Il leur dit: Quand vous accoucherez les femmes des Hébreux et que vous les verrez sur les sièges, si c’est un garçon, faites-le mourir; si c’est une fille, laissez-la vivre.\n1:17 Mais les sages-femmes craignirent Dieu, et ne firent point ce que leur avait dit le roi d’Égypte; elles laissèrent vivre les enfants.\n1:18 Le roi d’Égypte appela les sages-femmes, et leur dit: Pourquoi avez-vous agi ainsi, et avez-vous laissé vivre les enfants?\n1:19 Les sages-femmes répondirent à Pharaon: C’est que les femmes des Hébreux ne sont pas comme les Égyptiennes; elles sont vigoureuses et elles accouchent avant l’arrivée de la sage-femme.\n1:20 Dieu fit du bien aux sages-femmes; et le peuple multiplia et devint très nombreux.\n1:21 Parce que les sages-femmes avaient eu la crainte de Dieu, Dieu fit prospérer leurs maisons.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 1:15-21",
+          "context": {
+            "before": "1:14 Ils leur rendirent la vie amère par de rudes travaux en argile et en briques, et par tous les ouvrages des champs: et c’était avec cruauté qu’ils leur imposaient toutes ces charges.",
+            "after": "1:22 Alors Pharaon donna cet ordre à tout son peuple: Vous jetterez dans le fleuve tout garçon qui naîtra, et vous laisserez vivre toutes les filles."
+          }
+        }
+      ]
+    }
+  }
+}

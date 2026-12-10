@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-proverbs-26-4--proverbs-26-5-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contextual-tensions"],
+  "description": "Adjacent proverbs prescribe opposite responses to a fool's folly.",
+  "explanation": "One warns against answering a fool lest the reader become like him; the next urges answering him lest he consider himself wise.",
+  "passages": [
+    {
+      "reference": "Proverbs 26:4",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Don’t answer a fool according to his folly, lest you also be like him.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/PRO26.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "26:2 Like a fluttering sparrow, like a darting swallow, so the undeserved curse doesn’t come to rest.\n26:3 A whip is for the horse, a bridle for the donkey, and a rod for the back of fools!",
+        "after": "26:5 Answer a fool according to his folly, lest he be wise in his own eyes.\n26:6 One who sends a message by the hand of a fool is cutting off feet and drinking violence."
+      }
+    },
+    {
+      "reference": "Proverbs 26:5",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Answer a fool according to his folly, lest he be wise in his own eyes.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/PRO26.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "26:3 A whip is for the horse, a bridle for the donkey, and a rod for the back of fools!\n26:4 Don’t answer a fool according to his folly, lest you also be like him.",
+        "after": "26:6 One who sends a message by the hand of a fool is cutting off feet and drinking violence.\n26:7 Like the legs of the lame that hang loose, so is a parable in the mouth of fools."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Deux proverbes voisins prescrivent des réponses opposées à la folie d'un insensé.",
+      "explanation": "L'un déconseille de répondre à l'insensé pour ne pas lui ressembler ; l'autre recommande de lui répondre pour qu'il ne se croie pas sage.",
+      "passages": [
+        {
+          "reference": "Proverbes 26:4",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Ne réponds pas à l’insensé selon sa folie, De peur que tu ne lui ressembles toi-même.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/PRO26.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Proverbs 26:4",
+          "context": {
+            "before": "26:2 Comme l’oiseau s’échappe, comme l’hirondelle s’envole, Ainsi la malédiction sans cause n’a point d’effet.\n26:3 Le fouet est pour le cheval, le mors pour l’âne, Et la verge pour le dos des insensés.",
+            "after": "26:5 Réponds à l’insensé selon sa folie, Afin qu’il ne se regarde pas comme sage.\n26:6 Il se coupe les pieds, il boit l’injustice, Celui qui donne des messages à un insensé."
+          }
+        },
+        {
+          "reference": "Proverbes 26:5",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Réponds à l’insensé selon sa folie, Afin qu’il ne se regarde pas comme sage.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/PRO26.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Proverbs 26:5",
+          "context": {
+            "before": "26:3 Le fouet est pour le cheval, le mors pour l’âne, Et la verge pour le dos des insensés.\n26:4 Ne réponds pas à l’insensé selon sa folie, De peur que tu ne lui ressembles toi-même.",
+            "after": "26:6 Il se coupe les pieds, il boit l’injustice, Celui qui donne des messages à un insensé.\n26:7 Comme les jambes du boiteux sont faibles, Ainsi est une sentence dans la bouche des insensés."
+          }
+        }
+      ]
+    }
+  }
+}

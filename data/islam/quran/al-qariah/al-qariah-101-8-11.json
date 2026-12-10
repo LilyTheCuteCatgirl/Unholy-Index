@@ -1,0 +1,55 @@
+{
+  "id": "islam-quran-al-qariah-101-8-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes those with light scales of deeds falling into a blazing abyss.",
+  "passages": [
+    {
+      "reference": "Al-Qariah (101:8-11)",
+      "book": "Al-Qariah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "8 But as for him whose scales are light\n9 A bereft and Hungry One will be his mother\n10 Ah, what will convey unto thee what she is\n11 Raging Fire",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7 He will live a pleasant life"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit ceux dont la balance des œuvres est légère tombant dans un abîme ardent.",
+      "passages": [
+        {
+          "reference": "Le coup (101:8-11)",
+          "book": "Le coup",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 101:6-8",
+          "text": "6 Celui dont les œuvres seront légères aura pour demeure la fosse (El-hawiye).\n7 Qui est-ce qui peut t’apprendre ce que c’est que cette fosse ?\n8 C’est le feu ardent.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/101",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/101/8-11?translations=31",
+              "label": "Muhammad Hamidullah · 101:8–11"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Qariah (101:8-11)",
+          "context": {
+            "before": "4 Où les montagnes voleront comme des flocons de laine teinte,\n5 Celui dont les œuvres pèseront lourdement dans la balance aura une vie agréable."
+          }
+        }
+      ]
+    }
+  }
+}

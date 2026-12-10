@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-matthew-18-8-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Uses cutting off limbs or removing an eye as an image of avoiding eternal fire.",
+  "passages": [
+    {
+      "reference": "Matthew 18:8-9",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18:8 If your hand or your foot causes you to stumble, cut it off and cast it from you. It is better for you to enter into life maimed or crippled, rather than having two hands or two feet to be cast into the eternal fire.\n18:9 If your eye causes you to stumble, pluck it out and cast it from you. It is better for you to enter into life with one eye, rather than having two eyes to be cast into the Gehenna of fire.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT18.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18:6 but whoever causes one of these little ones who believe in me to stumble, it would be better for him if a huge millstone were hung around his neck and that he were sunk in the depths of the sea.\n18:7 “Woe to the world because of occasions of stumbling! For it must be that the occasions come, but woe to that person through whom the occasion comes!",
+        "after": "18:10 See that you don’t despise one of these little ones, for I tell you that in heaven their angels always see the face of my Father who is in heaven.\n18:11 For the Son of Man came to save that which was lost."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Utilise l'image de membres coupés ou d'un œil arraché pour éviter le feu éternel.",
+      "passages": [
+        {
+          "reference": "Matthieu 18:8-9",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18:8 Si ta main ou ton pied est pour toi une occasion de chute, coupe-les et jette-les loin de toi; mieux vaut pour toi entrer dans la vie boiteux ou manchot, que d’avoir deux pieds ou deux mains et d’être jeté dans le feu éternel.\n18:9 Et si ton œil est pour toi une occasion de chute, arrache-le et jette-le loin de toi; mieux vaut pour toi entrer dans la vie, n’ayant qu’un œil, que d’avoir deux yeux et d’être jeté dans le feu de la géhenne.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT18.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 18:8-9",
+          "context": {
+            "before": "18:6 Mais, si quelqu’un scandalisait un de ces petits qui croient en moi, il vaudrait mieux pour lui qu’on suspendît à son cou une meule de moulin, et qu’on le jetât au fond de la mer.\n18:7 Malheur au monde à cause des scandales! Car il est nécessaire qu’il arrive des scandales; mais malheur à l’homme par qui le scandale arrive!",
+            "after": "18:10 Gardez-vous de mépriser un seul de ces petits; car je vous dis que leurs anges dans les cieux voient continuellement la face de mon Père qui est dans les cieux.\n18:11 Car le Fils de l’homme est venu sauver ce qui était perdu."
+          }
+        }
+      ]
+    }
+  }
+}

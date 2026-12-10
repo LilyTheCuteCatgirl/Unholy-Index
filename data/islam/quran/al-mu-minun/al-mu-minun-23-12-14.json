@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-mu-minun-23-12-14-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["scientific-tensions"],
+  "description": "Describes embryonic formation as a succession including bones followed by flesh covering them.",
+  "explanation": "The sequence describes a drop, a clinging substance, a lump, bones and then flesh covering bones. In human embryology, muscle and skeletal tissues develop in overlapping stages.",
+  "passages": [
+    {
+      "reference": "Al-Mu'minun (23:12-14)",
+      "book": "Al-Mu'minun",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "12 Verily We created man from a product of wet earth\n13 Then placed him as a drop (of seed) in a safe lodging\n14 Then fashioned We the drop a clot, then fashioned We the clot a little lump, then fashioned We the little lump bones, then clothed the bones with flesh, and then produced it as another creation. So blessed be Allah, the Best of creators",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10 These are the heirs\n11 Who will inherit paradise. There they will abide",
+        "after": "15 Then lo! after that ye surely die\n16 Then lo! on the Day of Resurrection ye are raised (again)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit la formation embryonnaire comme une succession comprenant des os ensuite recouverts de chair.",
+      "explanation": "La séquence décrit une goutte, une substance adhérente, une masse, des os puis de la chair couvrant les os. En embryologie humaine, les tissus musculaires et squelettiques se développent lors de phases qui se chevauchent.",
+      "passages": [
+        {
+          "reference": "Les croyants (23:12-14)",
+          "book": "Les croyants",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 23:12-14",
+          "text": "12 Nous avons créé l’homme de l’argile fine ;\n13 Ensuite nous l’avons fait une goutte de sperme fixée dans un réceptacle solide ;\n14 Ensuite nous avons fait de la goutte de sperme un grumeau de sang, puis du grumeau de sang un morceau de chair ; puis nous avons fait ce morceau de chair os, et les os nous les avons revêtus de chair, ensuite nous, l’avons produit au grand jour comme une autre création. Béni soit Dieu, le plus habile des créateurs !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/23",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/23/12-14?translations=31",
+              "label": "Muhammad Hamidullah · 23:12–14"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mu'minun (23:12-14)",
+          "context": {
+            "before": "10 Ceux-là seront de véritables héritiers,\n11 Qui hériteront du paradis pour y demeurer éternellement.",
+            "after": "15 Après avoir été créés, vous mourrez ;\n16 Et ensuite vous serez ressuscités le jour de la résurrection."
+          }
+        }
+      ]
+    }
+  }
+}

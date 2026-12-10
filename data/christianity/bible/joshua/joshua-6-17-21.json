@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-joshua-6-17-21-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Israel kills Jericho's inhabitants, including young and old, except Rahab and those with her.",
+  "passages": [
+    {
+      "reference": "Joshua 6:17-21",
+      "book": "Joshua",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:17 The city shall be devoted, even it and all that is in it, to the LORD. Only Rahab the prostitute shall live, she and all who are with her in the house, because she hid the messengers that we sent.\n6:18 But as for you, only keep yourselves from what is devoted to destruction, lest when you have devoted it, you take of the devoted thing; so you would make the camp of Israel accursed and trouble it.\n6:19 But all the silver, gold, and vessels of bronze and iron are holy to the LORD. They shall come into the LORD’s treasury.”\n6:20 So the people shouted and the priests blew the trumpets. When the people heard the sound of the trumpet, the people shouted with a great shout, and the wall fell down flat, so that the people went up into the city, every man straight in front of him, and they took the city.\n6:21 They utterly destroyed all that was in the city, both man and woman, both young and old, and ox, sheep, and donkey, with the edge of the sword.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JOS06.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:16 At the seventh time, when the priests blew the trumpets, Joshua said to the people, “Shout, for the LORD has given you the city!",
+        "after": "6:22 Joshua said to the two men who had spied out the land, “Go into the prostitute’s house, and bring the woman and all that she has out from there, as you swore to her.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Israël tue les habitants de Jéricho, jeunes et vieux, sauf Rahab et les siens.",
+      "passages": [
+        {
+          "reference": "Josué 6:17-21",
+          "book": "Josué",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:17 La ville sera dévouée à l’Éternel par interdit, elle et tout ce qui s’y trouve; mais on laissera la vie à Rahab la prostituée et à tous ceux qui seront avec elle dans la maison, parce qu’elle a caché les messagers que nous avions envoyés.\n6:18 Gardez-vous seulement de ce qui sera dévoué par interdit; car si vous preniez de ce que vous aurez dévoué par interdit, vous mettriez le camp d’Israël en interdit et vous y jetteriez le trouble.\n6:19 Tout l’argent et tout l’or, tous les objets d’airain et de fer, seront consacrés à l’Éternel, et entreront dans le trésor de l’Éternel.\n6:20 Le peuple poussa des cris, et les sacrificateurs sonnèrent des trompettes. Lorsque le peuple entendit le son de la trompette, il poussa de grands cris, et la muraille s’écroula; le peuple monta dans la ville, chacun devant soi. Ils s’emparèrent de la ville,\n6:21 et ils dévouèrent par interdit, au fil de l’épée, tout ce qui était dans la ville, hommes et femmes, enfants et vieillards, jusqu’aux bœufs, aux brebis et aux ânes.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JOS06.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Joshua 6:17-21",
+          "context": {
+            "before": "6:16 A la septième fois, comme les sacrificateurs sonnaient des trompettes, Josué dit au peuple: Poussez des cris, car l’Éternel vous a livré la ville!",
+            "after": "6:22 Josué dit aux deux hommes qui avaient exploré le pays: Entrez dans la maison de la femme prostituée, et faites-en sortir cette femme et tous ceux qui lui appartiennent, comme vous le lui avez juré."
+          }
+        }
+      ]
+    }
+  }
+}

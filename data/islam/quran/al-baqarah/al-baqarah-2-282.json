@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-282-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Requires two female witnesses to replace one male witness in specified debt contracts.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:282)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! When ye contract a debt for a fixed term, record it in writing. Let a scribe record it in writing between you in (terms of) equity. No scribe should refuse to write as Allah hath taught him, so let him write, and let him who incurreth the debt dictate, and let him observe his duty to Allah his Lord, and diminish naught thereof. But if he who oweth the debt is of low understanding, or weak, or unable himself to dictate, then let the guardian of his interests dictate in (terms of) equity. And call to witness, from among your men, two witnesses. And if two men be not (at hand) then a man and two women, of such as ye approve as witnesses, so that if the one erreth (through forgetfulness) the other will remember. And the witnesses must not refuse when they are summoned. Be not averse to writing down (the contract) whether it be small or great, with (record of) the term thereof. That is more equitable in the sight of Allah and more sure for testimony, and the best way of avoiding doubt between you; save only in the case when it is actual merchandise which ye transfer among yourselves from hand to hand. In that case it is no sin for you if ye write it not. And have witnesses when ye sell one to another, and let no harm be done to scribe or witness. If ye do (harm to them) lo! it is a sin in you. Observe your duty to Allah. Allah is teaching you. And Allah is knower of all things",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "280 And if the debtor is in straitened circumstances, then (let there be) postponement to (the time of) ease; and that ye remit the debt as almsgiving would be better for you if ye did but know\n281 And guard yourselves against a day in which ye will be brought back to Allah. Then every soul will be paid in full that which it hath earned, and they will not be wronged",
+        "after": "283 If ye be on a journey and cannot find a scribe, then a pledge in hand (shall suffice). And if one of you entrusteth to another let him who is trusted deliver up that which is entrusted to him (according to the pact between them) and let him observe his duty to Allah his Lord. Hide not testimony. He who hideth it, verily his heart is sinful. Allah is Aware of what ye do\n284 Unto Allah (belongeth) whatsoever is in the heavens and whatsoever is in the earth; and whether ye make known what is in your minds or hide it, Allah will bring you to account for it. He will forgive whom He will and He will punish whom He will. Allah is Able to do all things"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exige deux témoins féminins à la place d'un témoin masculin pour certains contrats de dette.",
+      "passages": [
+        {
+          "reference": "La vache (2:282)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:282",
+          "text": "Ô vous qui croyez ! Lorsque vous contractez une dette payable à une époque fixée, mettez-le par écrit. Qu’un écrivain la mette fidèlement par écrit. Que l’écrivain ne refuse point d’écrire selon la science que Dieu lui a enseignée ; qu’il écrive, et que le débiteur dicte ; qu’il craigne son Seigneur, et n’en ôte pas la moindre chose. Si le débiteur ne jouit pas de ses facultés, s’il est des faibles de ce monde, ou s’il n’est pas en état de dicter lui-même, que son patron (ou son ami) dicte fidèlement pour lui. Appelez deux témoins choisis parmi vous ; si vous ne trouvez pas deux hommes, appelez en un seul et deux femmes parmi les personnes habiles à témoigner, afin que, si l’une oublie, l’autre puisse rappeler le fait. Les témoins ne doivent pas refuser de faire leurs dépositions toutes les fois qu’ils en seront requis. Ne dédaignez point de mettre par écrit une dette, qu’elle soit petite ou grande, en indiquant le terme du payement. Ce procédé est plus juste devant Dieu, mieux accommodé au témoignage, et plus propre à ôter toute espèce de doute, à moins que la marchandise ne soit là devant vous, et que vous vous la passiez de main en main : alors il ne saurait y avoir de péché si vous ne mettez pas la transaction par écrit. Appelez des témoins dans vos transactions, et ne faites violence ni à l’écrivain ni au témoin ; si vous le faites, vous commettez un crime. Craignez Dieu : c’est lui qui vous instruit, et il est instruit de toutes choses.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/282?translations=31",
+              "label": "Muhammad Hamidullah · 2:282"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:282)",
+          "context": {
+            "before": "280 Si votre débiteur éprouve de la gêne, attendez qu’il soit plus à son aise. Si vous lui remettez sa dette, ce sera plus méritoire pour vous, si vous le savez.\n281 Craignez le jour où vous retournerez à Dieu, où toute âme sera rétribuée selon ses œuvres ; nul n’y sera lésé.",
+            "after": "283 Si vous êtes en voyage, et que vous ne trouviez pas d’écrivain, il y a lieu à un nantissement. Mais si l’un confie à l’autre un objet, que celui à qui le gage est confié le restitue intact ; qu’il craigne Dieu, son Seigneur. Ne refusez point de rendre témoignage ; quiconque le refuse a le cœur corrompu. Mais Dieu connaît vos actions.\n284 Tout ce qui est dans les cieux et sur la terre appartient à Dieu ; que vous produisiez vos actions au grand jour ou que vous les cachiez, il vous en demandera compte ; il pardonnera a qui il voudra, et punira celui qu’il voudra. Dieu est tout-puissant."
+          }
+        }
+      ]
+    }
+  }
+}

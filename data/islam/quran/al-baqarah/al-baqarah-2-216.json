@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-216-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Prescribes fighting even though believers dislike it.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:216)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Warfare is ordained for you, though it is hateful unto you; but it may happen that ye hate a thing which is good for you, and it may happen that ye love a thing which is bad for you. Allah knoweth, ye know not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "214 Or think ye that ye will enter paradise while yet there hath not come unto you the like of (that which came to) those who passed away before you? Affliction and adversity befell them, they were shaken as with earthquake, till the messenger (of Allah) and those who believed along with him said: When cometh Allah's help? Now surely Allah's help is nigh\n215 They ask thee, (O Muhammad), what they shall spend. Say: that which ye spend for good (must go) to parents and near kindred and orphans and the needy and the wayfarer. And whatsoever good ye do, lo! Allah is Aware of it",
+        "after": "217 They question thee (O Muhammad) with regard to warfare in the sacred month. Say: Warfare therein is a great (transgression), but to turn (men) from the way of Allah, and to disbelieve in Him and in the Inviolable Place of Worship, and to expel His people thence, is a greater with Allah; for persecution is worse than killing. And they will not cease from fighting against you till they have made you renegades from your religion, if they can. And whoso becometh a renegade and dieth in his disbelief: such are they whose works have fallen both in the world and the Hereafter. Such are rightful owners of the Fire: they will abide therein\n218 Lo! those who believe, and those who emigrate (to escape the persecution) and strive in the way of Allah, these have hope of Allah's mercy. Allah is Forgiving, Merciful"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit le combat malgré la répugnance des croyants.",
+      "passages": [
+        {
+          "reference": "La vache (2:216)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:212-213",
+          "text": "212 On vous a prescrit la guerre, et vous l’avez prise en aversion.\n213 Il se peut que vous ayez de l’aversion pour ce qui vous est avantageux, et que vous aimiez ce qui vous est nuisible. Dieu le sait ; mais vous, vous ne le savez pas.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/216?translations=31",
+              "label": "Muhammad Hamidullah · 2:216"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:216)",
+          "context": {
+            "before": "210 Croyez-vous entrer dans le paradis sans avoir éprouvé les maux qu’ont éprouvés ceux qui vous ont précédés ? Les malheurs et les calamités les atteignirent ; ils furent ballottés par l’adversité au point que le prophète et ceux qui croyaient avec lut s’écrièrent : Quand donc arrivera le secours de Dieu ? — Le secours du Seigneur n’est-il pas proche ?\n211 Ils t’interrogeront comment il faut faire l’aumône. Dis-leur : Il faut secourir les parents, les proches, les orphelins, les pauvres, les voyageurs. Le bien que vous ferez sera connu de Dieu.",
+            "after": "214 Ils t’interrogeront sur le mois sacré, sur la guerre dans ce mois. Dis-leur : La guerre dans ce mois est un péché grave ; mais se détourner de la voie de Dieu, ne point croire en lui et à l’ora toire sacré, chasser de son enceinte ceux qui l’habitent, est un péché encore plus grave. La tentation de l’idolâtrie est pire que le carnage. Les infidèles ne cesseront point de vous faire la guerre tant qu’ils ne vous auront pas fait renoncer à votre religion, s’ils le peuvent Mais ceux d’entre vous qui renonceront à leur religion et mourront en état d’infidélité, ceux-là sont les hommes dont les œuvres seront en pure perte dans cette vie et dans l’autre : ce sont les hommes voués au feu, et ils y demeureront éternellement.\n215 Ceux qui abandonnent leur pays et combattent dans le sentier de Dieu peuvent espérer sa miséricorde, car il est indulgent et miséricordieux."
+          }
+        }
+      ]
+    }
+  }
+}

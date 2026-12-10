@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ankabut-29-28-35-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["lgbt-discrimination"],
+  "description": "Condemns Lot's people for approaching men, obstructing roads and public wrongdoing, followed by their destruction.",
+  "passages": [
+    {
+      "reference": "Al-Ankabut (29:28-35)",
+      "book": "Al-Ankabut",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "28 And Lot! (Remember) when he said unto his folk: Lo! ye commit lewdness such as no creature did before you\n29 For come ye not in unto males, and cut ye not the road (for travellers), and commit ye not abomination in your meetings? But the answer of his folk was only that they said: Bring Allah's doom upon us if thou art a truthteller\n30 He said: My Lord! Give me victory over folk who work corruption\n31 And when Our messengers brought Abraham the good news, they said: Lo! we are about to destroy the people of that township, for its people are wrong-doers\n32 He said: Lo! Lot is there. They said: We are best aware of who is there. We are to deliver him and his household, all save his wife, who is of those who stay behind\n33 And when Our messengers came unto Lot, he was troubled upon their account, for he could not protect them; but they said: Fear not, nor grieve! Lo! we are to deliver thee and thy household, (all) save thy wife, who is of those who stay behind\n34 Lo! We are about to bring down upon the folk of this township a fury from the sky because they are evil-livers\n35 And verily of that We have left a clear sign for people who have sense",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "27 And We bestowed on him Isaac and Jacob, and We established the prophethood and the Scripture among his seed, and We gave him his reward in the world, and lo! in the Hereafter he verily is among the righteous",
+        "after": "36 And unto Midian We sent Shu'eyb, their brother. He said: O my people! Serve Allah, and look forward to the Last Day, and do not evil, making mischief, in the earth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Condamne le peuple de Lot pour ses rapports entre hommes, ses entraves aux chemins et ses méfaits publics, puis le détruit.",
+      "passages": [
+        {
+          "reference": "L’araignée (29:28-35)",
+          "book": "L’araignée",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 29:27-34",
+          "text": "27 Nous envoyâmes aussi Loth. Il dit à son peuple : Vous commettez une turpitude qu’aucun peuple du monde ne commettait avant vous.\n28 Aurez-vous commerce avec les hommes ? les attaquerez-vous sur les grands chemins ? commettrez-vous des iniquités dans vos assemblées ? Et quelle a été la réponse de ce peuple ? Ils disaient : Si tu es véridique, attire sur nous le châtiment de Dieu.\n29 — Seigneur, s’écria Loth, viens à mon secours contre le peuple méchant.\n30 Lorsque nos envoyés, porteurs d’une heureuse nouvelle, vinrent trouver Abraham, ils dirent : Nous allons anéantir les habitants de cette ville ; car les habitants de cette ville sont des impies.\n31 — Loth est parmi eux, dit Abraham. — Nous savons, reprirent-ils, qui est parmi eux. Nous le sauverons ainsi que sa famille, à l’exception toutefois de sa femme, qui restera en arrière.\n32 Lorsque nos envoyés vinrent chez Loth, il fut affligé à cause d’eux, et son bras fut impuissant pour les protéger. Ils lui dirent : Ne crains rien, et ne t’afflige pas. Nous te sauverons ainsi que ta famille, à l’exception de ta femme, qui restera en arrière.\n33 Nous ferons descendre du ciel un châtiment sur les habitants de cette ville pour prix de leurs crimes.\n34 Nous n’en avons laissé que ce qui servira de signe évident (d’exemple frappant) pour les hommes doués d’intelligence.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/29",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/29/28-35?translations=31",
+              "label": "Muhammad Hamidullah · 29:28–35"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ankabut (29:28-35)",
+          "context": {
+            "before": "26 Nous donnâmes à Abraham Isaac et Jacob ; nous établîmes dans sa postérité la prophétie et le Livre ; nous lui accordâmes une récompense dans ce monde, et il est du nombre des justes dans l’autre.",
+            "after": "35 Nous envoyâmes vers les Madianites leur frère Choaïb, qui leur dit : O mon peuple ! adorez Dieu et attendez-vous à l’arrivée du jour dernier, et ne marchez point sur la terre pour y commettre des excès."
+          }
+        }
+      ]
+    }
+  }
+}

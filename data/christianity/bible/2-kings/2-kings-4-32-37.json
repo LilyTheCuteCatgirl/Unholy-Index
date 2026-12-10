@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-2-kings-4-32-37-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Elisha restoring a deceased child to life.",
+  "explanation": "Elisha prays and lies over the child's body. The child warms, sneezes seven times and opens his eyes.",
+  "passages": [
+    {
+      "reference": "2 Kings 4:32-37",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:32 When Elisha had come into the house, behold, the child was dead, and lying on his bed.\n4:33 He went in therefore, and shut the door on them both, and prayed to the LORD.\n4:34 He went up and lay on the child, and put his mouth on his mouth, and his eyes on his eyes, and his hands on his hands. He stretched himself on him; and the child’s flesh grew warm.\n4:35 Then he returned, and walked in the house once back and forth, then went up and stretched himself out on him. Then the child sneezed seven times, and the child opened his eyes.\n4:36 He called Gehazi, and said, “Call this Shunammite!” So he called her. When she had come in to him, he said, “Take up your son.”\n4:37 Then she went in, fell at his feet, and bowed herself to the ground; then she picked up her son, and went out.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2KI04.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:31 Gehazi went ahead of them, and laid the staff on the child’s face; but there was no voice and no hearing. Therefore he returned to meet him, and told him, “The child has not awakened.”",
+        "after": "4:38 Elisha came again to Gilgal. There was a famine in the land; and the sons of the prophets were sitting before him; and he said to his servant, “Get the large pot, and boil stew for the sons of the prophets.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'Élisée ramène un enfant décédé à la vie.",
+      "explanation": "Élisée prie et s'allonge sur le corps de l'enfant. Celui-ci se réchauffe, éternue sept fois et ouvre les yeux.",
+      "passages": [
+        {
+          "reference": "2 Rois 4:32-37",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:32 Lorsque Élisée arriva dans la maison, voici, l’enfant était mort, couché sur son lit.\n4:33 Élisée entra et ferma la porte sur eux deux, et il pria l’Éternel.\n4:34 Il monta, et se coucha sur l’enfant; il mit sa bouche sur sa bouche, ses yeux sur ses yeux, ses mains sur ses mains, et il s’étendit sur lui. Et la chair de l’enfant se réchauffa.\n4:35 Élisée s’éloigna, alla çà et là par la maison, puis remonta et s’étendit sur l’enfant. Et l’enfant éternua sept fois, et il ouvrit les yeux.\n4:36 Élisée appela Guéhazi, et dit: Appelle cette Sunamite. Guéhazi l’appela, et elle vint vers Élisée, qui dit: Prends ton fils!\n4:37 Elle alla se jeter à ses pieds, et se prosterna contre terre. Et elle prit son fils, et sortit.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2KI04.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 4:32-37",
+          "context": {
+            "before": "4:31 Guéhazi les avait devancés, et il avait mis le bâton sur le visage de l’enfant; mais il n’y eut ni voix ni signe d’attention. Il s’en retourna à la rencontre d’Élisée, et lui rapporta la chose, en disant: L’enfant ne s’est pas réveillé.",
+            "after": "4:38 Élisée revint à Guilgal, et il y avait une famine dans le pays. Comme les fils des prophètes étaient assis devant lui, il dit à son serviteur: Mets le grand pot, et fais cuire un potage pour les fils des prophètes."
+          }
+        }
+      ]
+    }
+  }
+}

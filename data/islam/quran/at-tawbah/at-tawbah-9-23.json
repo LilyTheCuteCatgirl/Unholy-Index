@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tawbah-9-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Warns against taking fathers and brothers as allies if they prefer disbelief to faith.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:23)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Choose not your fathers nor your brethren for friends if they take pleasure in disbelief rather than faith. Whoso of you taketh them for friends, such are wrong-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21 Their Lord giveth them good tidings of mercy from Him, and acceptance, and Gardens where enduring pleasure will be theirs\n22 There they will abide for ever. Lo! with Allah there is immense reward",
+        "after": "24 Say: If your fathers, and your sons, and your brethren, and your wives, and your tribe, and the wealth ye have acquired, and merchandise for which ye fear that there will no sale, and dwellings ye desire are dearer to you than Allah and His messenger and striving in His way: then wait till Allah bringeth His command to pass. Allah guideth not wrongdoing folk\n25 Allah hath given you victory on many fields and on the day of Huneyn, when ye exulted in your multitude but it availed you naught, and the earth, vast as it is, was straitened for you; then ye turned back in flight"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déconseille de prendre pères et frères comme alliés s'ils préfèrent l'incroyance à la foi.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:23)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 9:23",
+          "text": "O croyants ! N’ayez point pour amis vos pères et vos frères s’ils préfèrent l’infidélité à la foi. Ceux qui y désobéiraient seraient méchants.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/9/23?translations=31",
+              "label": "Muhammad Hamidullah · 9:23"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tawbah (9:23)",
+          "context": {
+            "before": "21 Leur Seigneur leur annonce sa miséricorde, sa satisfaction, et les jardins ou ils goûteront des délices constantes.\n22 Ils y demeureront éternellement, à jamais ; car Dieu dispose d’immenses récompenses.",
+            "after": "24 Si vos pères et vos enfants, vos frères et vos femmes, vos parents, et les biens que vous avez acquis, et le commerce dont vous craignez la ruine et les habitations dans lesquelles vous vous complaisez, vous sont plus chers que Dieu, son apôtre et la guerre sainte, attendez-vous à voir Dieu venir accomplir lui-même son œuvre. Dieu ne dirige point les méchants.\n25 Dieu vous a secourus dans maintes occasions, à la journée de Honeïn où vous vous êtes complu dans votre grand nombre qui ne vous servit de rien : Quelque vaste qu’elle soit, la terre fut alors étroite pour vous, vous avez tourné le dos et pris la fuite."
+          }
+        }
+      ]
+    }
+  }
+}

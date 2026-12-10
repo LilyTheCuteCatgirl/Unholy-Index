@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ibrahim-14-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Says God leads astray whom he wills and guides whom he wills.",
+  "passages": [
+    {
+      "reference": "Ibrahim (14:4)",
+      "book": "Ibrahim",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And We never sent a messenger save with the language of his folk, that he might make (the message) clear for them. Then Allah sendeth whom He will astray, and guideth whom He will. He is the Mighty, the Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2 Allah, unto Whom belongeth whatsoever is in the heavens and whatsoever is in the earth. and woe unto the disbelievers from an awful doom\n3 Those who love the life of the world more than the Hereafter, and debar (men) from the way of Allah and would have it crooked: such are far astray",
+        "after": "5 We verily sent Moses with Our revelations, saying: Bring thy people forth from darkness unto light. And remind them of the days of Allah. Lo! therein are revelations for each steadfast, thankful (heart)\n6 And (remind them) how Moses said unto his people: Remember Allah's favour unto you when He delivered you from Pharaoh's folk who were afflicting you with dreadful torment, and were slaying your sons and sparing your women; that was a tremendous trial from your Lord"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déclare que Dieu égare et guide qui il veut.",
+      "passages": [
+        {
+          "reference": "Abraham, la paix soit avec lui (14:4)",
+          "book": "Abraham, la paix soit avec lui",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 14:4",
+          "text": "Nous n’avons envoyé aucun apôtre qui n’ait parlé dans la langue de son peuple pour lui parler clairement. Dieu ensuite égare celui qu’il veut, et dirige celui qu’il veut. Il est le Puissant, le Sage.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/14",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/14/4?translations=31",
+              "label": "Muhammad Hamidullah · 14:4"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ibrahim (14:4)",
+          "context": {
+            "before": "2 De Dieu à qui appartient tout ce qui est dans les cieux et sur la terre ; et malheur aux infidèles, à cause du châtiment terrible qui les attend.\n3 Ceux qui préfèrent la vie d’ici-bas à la vie future, qui éloignent les hommes de la voie de Dieu et cherchent à la rendre tortueuse, sont dans un égarement bien éloigné de la vérité.",
+            "after": "5 Nous envoyâmes Moïse, accompagné de nos miracles. Nous lui dîmes : Fais sortir ton peuple des ténèbres à la lumière. Rappelle-lui les journées du Seigneur. Certes il y a dans ceci des signes d’avertissement pour tout homme qui sait souffrir et faire des actions de grâces.\n6 Moise dit à son peuple : Souvenez-vous des bienfaits de Dieu, lorsqu’il vous a délivrés du joug de la famille de Pharaon, qui vous opprimait par des châtiments cruels, immolait vos enfants et n’épargnait que vos filles. C’était une dure épreuve de la part de votre Seigneur."
+          }
+        }
+      ]
+    }
+  }
+}

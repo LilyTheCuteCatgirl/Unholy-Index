@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-isra-17-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "God describes giving an order to the affluent people of a town he intends to destroy. They disobey, and he destroys the town.",
+  "passages": [
+    {
+      "reference": "Al-Isra (17:16)",
+      "book": "Al-Isra",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when We would destroy a township We send commandment to its folk who live at ease, and afterward they commit abomination therein, and so the Word (of doom) hath effect for it, and we annihilate it with complete annihilation",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14 (And it will be said unto him): Read thy Book. Thy soul sufficeth as reckoner against thee this day\n15 Whosoever goeth right, it is only for (the good of) his own soul that he goeth right, and whosoever erreth, erreth only to its hurt. No laden soul can bear another's load, We never punish until we have sent a messenger",
+        "after": "17 How many generations have We destroyed since Noah! And Allah sufficeth as Knower and Beholder of the sins of His slaves\n18 Whoso desireth that (life) which hasteneth away, We hasten for him therein what We will for whom We please. And afterward We have appointed for him hell; he will endure the heat thereof, condemned, rejected"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu décrit l’ordre donné aux habitants aisés d’une cité qu’il entend détruire. Ils désobéissent, et il détruit la cité.",
+      "passages": [
+        {
+          "reference": "Le voyage nocturne (17:16)",
+          "book": "Le voyage nocturne",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 17:17",
+          "text": "Lorsque nous voulûmes détruire une cité, nous adressâmes d’abord nos ordres à ses citoyens opulents ; mais ils se montrèrent criminels. L’arrêt fut prononcé, et nous l’avons exterminée.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/17",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/17/16?translations=31",
+              "label": "Muhammad Hamidullah · 17:16"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Isra (17:16)",
+          "context": {
+            "before": "15 Lis dans ton livre, lui dirons-nous alors ; il suffit que tu fasses toi-même ton compte aujourd’hui.\n16 Quiconque suit le chemin droit, le suit pour lui-même ; quiconque s’égare, s’égare à son propre détriment. Toute âme chargée d’un fardeau ne portera pas celui d’aucune autre. Nous n’avons jamais puni sans avoir auparavant envoyé un prophète auprès d’un peuple.",
+            "after": "18 Depuis Noé, que de nations nous avons exterminées ! Il suffit que ton Seigneur voie et connaisse les péchés de ses serviteurs.\n19 Quiconque a désiré ce monde si prompt à passer, à celui-là nous avons promptement accordé dans ce monde ce que nous avons voulu ; ensuite nous lui avons préparé la géhenne ; il y sera brûlé, couvert de honte et privé de toute ressource."
+          }
+        }
+      ]
+    }
+  }
+}

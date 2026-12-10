@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-mulk-67-6-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes disbelievers thrown into a roaring hell whose inhabitants acknowledge rejecting warnings.",
+  "passages": [
+    {
+      "reference": "Al-Mulk (67:6-11)",
+      "book": "Al-Mulk",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "6 And for those who disbelieve in their Lord there is the doom of hell, a hapless journey's end\n7 When they are flung therein they hear its roaring as it boileth up\n8 As it would burst with rage. Whenever a (fresh) host is flung therein the wardens thereof ask them: Came there unto you no warner\n9 They say: Yea, verily, a warner came unto us; but we denied and said: Allah hath naught revealed; ye are in naught but a great error\n10 And they say: Had we been wont to listen or have sense, we had not been among the dwellers in the flames\n11 So they acknowledge their sins; but far removed (from mercy) are the dwellers in the flames",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5 And verily We have beautified the world's heaven with lamps, and We have made them missiles for the devils, and for them We have prepared the doom of flame",
+        "after": "12 Lo! those who fear their Lord in secret, theirs will be forgiveness and a great reward"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les incroyants jetés dans un enfer rugissant, dont les habitants reconnaissent avoir rejeté les avertissements.",
+      "passages": [
+        {
+          "reference": "L’Empire (67:6-11)",
+          "book": "L’Empire",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 67:6-11",
+          "text": "6 Ceux qui ne croient pas en Dieu recevront le châtiment de la géhenne. Quel affreux séjour !\n7 Lorsqu’ils y seront précipites, ils l’entendront rugir, et le feu brûlera avec force.\n8 Peu s’en faut que l’enfer ne crève de fureur : toutes les fois qu’on y précipitera une foule d’infidèles, les gardiens de l’enfer leur crieront : Aucun apôtre n’était-il allé vous prêcher ?\n9 — Oui, répondront-ils, un apôtre parut au milieu de nous ; mais nous l’avons traité d’imposteur, nous lui avons dit : Dieu ne t’a rien révélé. Vous êtes dans une erreur grossière.\n10 Ils diront : Si nous avions écouté, si nous avions réfléchi, nous ne serions pas jetés dans ce brasier.\n11 Ils feront l’aveu de leurs crimes. Loin d’ici, ô vous, habitants de l’enfer !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/67",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/67/6-11?translations=31",
+              "label": "Muhammad Hamidullah · 67:6–11"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mulk (67:6-11)",
+          "context": {
+            "before": "5 Nous avons orné le ciel le plus proche de ce monde de flambeaux ; nous les y avons placés afin de repousser les démons, pour lesquels nous avons préparé les brasiers de l’enfer.",
+            "after": "12 Ceux qui craignent leur Seigneur au fond de leur cœur obtiendront le pardon de leurs péchés et une récompense généreuse."
+          }
+        }
+      ]
+    }
+  }
+}

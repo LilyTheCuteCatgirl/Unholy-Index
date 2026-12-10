@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-fath-48-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Threatens punishment for those who refuse a future summons to fight a powerful people.",
+  "passages": [
+    {
+      "reference": "Al-Fath (48:16)",
+      "book": "Al-Fath",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Say unto those of the wandering Arabs who were left behind: Ye will be called against a folk of mighty prowess, to fight them until they surrender; and if ye obey, Allah will give you a fair reward; but if ye turn away as ye did turn away before, He will punish you with a painful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14 And Allah's is the Sovereignty of the heavens and the earth. He forgiveth whom He will, and punisheth whom He will. And Allah is ever Forgiving, Merciful\n15 Those who were left behind will say, when ye set forth to capture booty: Let us go with you. They fain would change the verdict of Allah. Say (unto them, O Muhammad): Ye shall not go with us. Thus hath Allah said beforehand. Then they will say: Ye are envious of us. Nay, but they understand not, save a little",
+        "after": "17 There is no blame for the blind, nor is there blame for the lame, nor is there blame for the sick (that they go not forth to war). And whoso obeyeth Allah and His messenger, He will make him enter Gardens underneath which rivers flow; and whoso turneth back, him will He punish with a painful doom\n18 Allah was well pleased with the believers when they swore allegiance unto thee beneath the tree, and He knew what was in their hearts, and He sent down peace of reassurance on them, and hath rewarded them with a near victory"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace de châtiment ceux refusant un futur appel au combat contre un peuple puissant.",
+      "passages": [
+        {
+          "reference": "La victoire (48:16)",
+          "book": "La victoire",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 48:16",
+          "text": "Dis encore aux Arabes du désert qui sont restés chez eux : Nous vous appellerons à marcher contre un peuple doué d’une puissance terrible, vous combattrez ces gens jusqu’à ce qu’ils se fassent musulmans. Si vous obéissez, Dieu vous accordera une belle récompense ; mais, si vous tergiversez comme vous l’avez déjà fait une fois, il vous infligera un châtiment douloureux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/48",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/48/16?translations=31",
+              "label": "Muhammad Hamidullah · 48:16"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Fath (48:16)",
+          "context": {
+            "before": "14 Le royaume des cieux et de la terre appartient à Dieu ; il pardonne à qui il veut, et inflige le châtiment à qui il veut. il est indulgent et miséricordieux.\n15 Allez-vous enlever un butin sûr, oh ! alors, les Arabes qui sont restés dans leurs maisons vous diront : Laissez-nous marcher avec vous. Ils veulent changer la parole de Dieu. Dis-leur : Vous ne marcherez point avec nous. Dieu l’a ainsi décidé d’avance. Ils te diront que vous le faites par jalousie : point du tout, mais peu d’entre eux ont de l’intelligence.",
+            "after": "17 Si l’aveugle, le boiteux, l’infirme ne vont point à la guerre, on ne le leur imputera pas à crime. Quiconque obéit à Dieu et à son apôtre sera introduit dans les jardins arrosés de cours d’eau ; mais Dieu infligera un châtiment douloureux à ceux qui auront tourné le dos à ses commandements.\n18 Dieu a été satisfait de ces croyants qui t’ont donné la main en signe de fidélité sous l’arbre ; il connaissait les pensées de leurs cœurs ; il y a versé la tranquillité, et les a récompensés par une victoire immédiate,"
+          }
+        }
+      ]
+    }
+  }
+}

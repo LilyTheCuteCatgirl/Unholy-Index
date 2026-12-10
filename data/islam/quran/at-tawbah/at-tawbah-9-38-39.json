@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tawbah-9-38-39-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Threatens painful punishment for refusing the summons to fight.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:38-39)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "38 O ye who believe! What aileth you that when it is said unto you: Go forth in the way of Allah, ye are bowed down to the ground with heaviness. Take ye pleasure in the life of the world rather than in the Hereafter? The comfort of the life of the world is but little in the Hereafter\n39 If ye go not forth He will afflict you with a painful doom, and will choose instead of you a folk other than you. Ye cannot harm Him at all. Allah is Able to do all things",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "36 Lo! the number of the months with Allah is twelve months by Allah's ordinance in the day that He created the heavens and the earth. Four of them are sacred: that is the right religion. So wrong not yourselves in them. And wage war on all of the idolaters as they are waging war on all of you. And know that Allah is with those who keep their duty (unto Him)\n37 Postponement (of a sacred month) is only an excess of disbelief whereby those who disbelieve are misled; they allow it one year and forbid it (another) year, that they may make up the number of the months which Allah hath hallowed, so that they allow that which Allah hath forbidden. The evil of their deeds is made fairseeming unto them. Allah guideth not the disbelieving folk",
+        "after": "40 If ye help him not, still Allah helped him when those who disbelieve drove him forth, the second of two; when they two were in the cave, when he said unto his comrade: Grieve not. Lo! Allah is with us. Then Allah caused His peace of reassurance to descend upon him and supported him with hosts ye cannot see, and made the word of those who disbelieved the nethermost, while Allah's Word it was that became the uppermost. Allah is Mighty, Wise\n41 Go forth, light-armed and heavy-armed, and strive with your wealth and your lives in the way of Allah! That is best for you if ye but knew"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace d'un châtiment douloureux ceux refusant l'appel au combat.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:38-39)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 9:38-39",
+          "text": "38 O croyants ! Qu’avez-vous donc, lorsqu’au moment où l’on vous a dit : Allez combattre dans le sentier de Dieu, vous vous êtes montrés lourds et comme attachés à la terre ? Vous avez préféré la vie de ce monde à la vie future ; les jouissances d’ici-bas sont bien peu de chose, comparées à la vie future.\n39 Si vous ne marchez pas au combat, Dieu vous châtiera d’un châtiment douloureux ; il vous remplacera par un autre peuple, et vous ne saurez lui nuire (à Dieu) en aucune manière. Dieu est tout-puissant.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/9/38-39?translations=31",
+              "label": "Muhammad Hamidullah · 9:38–39"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tawbah (9:38-39)",
+          "context": {
+            "before": "36 Le nombre des mois est de douze devant Dieu, tel il est dans le livre de Dieu, depuis le jour ou il créa les cieux et la terre. Quatre de ces mois sont sacrés ; c’est la croyance constante. Pendant ces mois, n’agissez point avec iniquité envers vous-mêmes, mais combattez les idolâtres dans tous les mois, de même qu’ils vous combattent dans tous les temps, et sachez que Dieu est avec ceux qui le craignent.\n37 Transporter à un autre temps les mois sacrés est un surcroît d’infidélité, c’est rendre licite ce qui ne l’est pas, et vice versa. Les infidèles sont dans l’égarement. Ils le permettent pour une année, et le défendent pour une autre, afin d’accomplir le nombre des mois déclarés sacrés par Dieu, de façon qu’ils rendent licite ce que Dieu à interdit. Leurs mauvaises actions ont été exprès préparées pour eux par Satan, car Dieu ne dirige point les infidèles.",
+            "after": "40 Si vous ne secourez pas votre prophète, Dieu le secourra, comme il l’a déjà secouru lorsque les infidèles l’ont chassé quand il n’avait qu’un seul homme avec lui. Ils étaient tous deux dans une caverne ; il dit alors à son compagnon : Ne t’afflige point, car Dieu est avec nous. Il a fait descendre d’en haut sa protection, il l’a soutenue par des armées invisibles, et il a abaissé la parole des infidèles. La parole de Dieu est bien la plus élevée. Dieu est le Puissant, le Sage.\n41 Chargés ou légers, marchez et combattez dans le sentier de Dieu, avec vos biens et vos personnes. Cela vous sera plus avantageux, si vous le comprenez."
+          }
+        }
+      ]
+    }
+  }
+}

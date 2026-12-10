@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-job-2-3-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God permits Satan to inflict painful disease on Job despite his integrity.",
+  "passages": [
+    {
+      "reference": "Job 2:3-7",
+      "book": "Job",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:3 The LORD said to Satan, “Have you considered my servant Job? For there is no one like him on the earth, a blameless and an upright man, one who fears God, and turns away from evil. He still maintains his integrity, although you incited me against him, to ruin him without cause.”\n2:4 Satan answered the LORD, and said, “Skin for skin. Yes, all that a man has he will give for his life.\n2:5 But stretch out your hand now, and touch his bone and his flesh, and he will renounce you to your face.”\n2:6 The LORD said to Satan, “Behold, he is in your hand. Only spare his life.”\n2:7 So Satan went out from the presence of the LORD, and struck Job with painful sores from the sole of his foot to his head.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JOB02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:2 The LORD said to Satan, “Where have you come from?” Satan answered the LORD, and said, “From going back and forth on the earth, and from walking up and down in it.”",
+        "after": "2:8 He took for himself a potsherd to scrape himself with, and he sat among the ashes."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu autorise Satan à infliger une maladie douloureuse à Job malgré son intégrité.",
+      "passages": [
+        {
+          "reference": "Job 2:3-7",
+          "book": "Job",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:3 L’Éternel dit à Satan: As-tu remarqué mon serviteur Job? Il n’y a personne comme lui sur la terre; c’est un homme intègre et droit, craignant Dieu, et se détournant du mal. Il demeure ferme dans son intégrité, et tu m’excites à le perdre sans motif.\n2:4 Et Satan répondit à l’Éternel: Peau pour peau! Tout ce que possède un homme, il le donne pour sa vie.\n2:5 Mais étends ta main, touche à ses os et à sa chair, et je suis sûr qu’il te maudit en face.\n2:6 L’Éternel dit à Satan: Voici, je te le livre: seulement, épargne sa vie.\n2:7 Et Satan se retira de devant la face de l’Éternel. Puis il frappa Job d’un ulcère malin, depuis la plante du pied jusqu’au sommet de la tête.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JOB02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Job 2:3-7",
+          "context": {
+            "before": "2:2 L’Éternel dit à Satan: D’où viens-tu? Et Satan répondit à l’Éternel: De parcourir la terre et de m’y promener.",
+            "after": "2:8 Et Job prit un tesson pour se gratter et s’assit sur la cendre."
+          }
+        }
+      ]
+    }
+  }
+}

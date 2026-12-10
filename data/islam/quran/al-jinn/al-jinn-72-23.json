@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-jinn-72-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Threatens everlasting hellfire for disobeying God and his messenger.",
+  "passages": [
+    {
+      "reference": "Al-Jinn (72:23)",
+      "book": "Al-Jinn",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "(Mine is) but conveyance (of the Truth) from Allah, and His messages; and whoso disobeyeth Allah and His messenger, lo! his is fire of hell, wherein such dwell for ever",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21 Say: Lo! I control not hurt nor benefit for you\n22 Say: Lo! none can protect me from Allah, nor can I find any refuge beside Him",
+        "after": "24 Till (the day) when they shall behold that which they are promised (they may doubt); but then they will know (for certain) who is weaker in allies and less in multitude\n25 Say (O Muhammad, unto the disbelievers): I know not whether that which ye are promised is nigh, or if my Lord hath set a distant term for it"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace d'un feu infernal éternel pour désobéissance à Dieu et à son messager.",
+      "passages": [
+        {
+          "reference": "Les génies (72:23)",
+          "book": "Les génies",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 72:24",
+          "text": "Je n’ai point d’autre pouvoir que celui de vous prêcher ce qui vient de Dieu, et de vous porter ses messages. Quiconque est rebelle à Dieu et à son envoyé aura le feu de la géhenne pour récompense, et y restera éternellement.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/72",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/72/23?translations=31",
+              "label": "Muhammad Hamidullah · 72:23"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Jinn (72:23)",
+          "context": {
+            "before": "22 Dis-leur : Personne ne saurait me protéger contre Dieu.\n23 En dehors de Dieu je ne trouverai point de refuge.",
+            "after": "25 Ils seront pervers jusqu’à ce qu’ils aient vu de leurs yeux ce dont on les menaçait. Ils apprendront alors qui de nous est plus faible en appui et plus petit en nombre.\n26 Dis-leur : J’ignore si les peines dont vous êtes menacés sont proches, ou bien si Dieu leur a assigné un terme éloigné. Dieu seul connait les choses cachées et il ne les dévoile à personne,"
+          }
+        }
+      ]
+    }
+  }
+}

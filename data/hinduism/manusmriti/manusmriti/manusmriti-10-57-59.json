@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-10-57-59-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["caste-discrimination"],
+  "description": "Attributes allegedly impure ancestry to inherent negative character traits.",
+  "passages": [
+    {
+      "reference": "Manusmriti 10.57-59",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "10:57 A man of impure origin, who belongs not to any caste, (varna, but whose character is) not known, who, (though) not an Aryan, has the appearance of an Aryan, one may discover by his acts.\n10:58 Behaviour unworthy of an Aryan, harshness, cruelty, and habitual neglect of the prescribed duties betray in this world a man of impure origin.\n10:59 A base-born man either resembles in character his father, or his mother, or both; he can never conceal his real nature.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:55 By day they may go about for the purpose of their work, distinguished by marks at the king's command, and they shall carry out the corpses (of persons) who have no relatives; that is a settled rule.\n10:56 By the king's order they shall always execute the criminals, in accordance with the law, and they shall take for themselves the clothes, the beds, and the ornaments of (such) criminals.",
+        "after": "10:60 Even if a man, born in a great family, sprang from criminal intercourse, he will certainly possess the faults of his (father), be they small or great.\n10:61 But that kingdom in which such bastards, sullying (the purity of) the castes, are born, perishes quickly together with its inhabitants."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue des traits de caractère négatifs innés à une ascendance jugée impure.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 10.57-59",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "10:57 C'est à ses actes qu'on peut reconnaître un homme exclu de sa caste, inconnu, d'origine impure, qui, quoique méprisable, a l'air d'un homme d'honneur.\n10:58 La bassesse, la grossièreté, la cruauté, la négligence des devoirs religieux trahissent en ce bas monde un homme d'origine impure.\n10:59 Un homme de basse extraction tient son caractère de son père ou de sa mère, ou de tous les deux ; en aucun cas, il ne peut dissimuler son naturel.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre10.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 10.57-59",
+          "context": {
+            "before": "10:55 Le jour ils doivent vaquer à leurs occupations, reconnaissables à des insignes (déterminés) par le roi ; ils doivent emporter les cadavres (de ceux qui meurent) sans parents : telle est la règle.\n10:56 Sur l'ordre du roi, qu'ils exécutent toujours les condamnés conformément à la loi, et qu'ils prennent (pour eux) les vêtements, la literie et les parures des suppliciés.",
+            "after": "10:60 Un homme même né dans une grande famille, (mais qui est issu) d'un mélange de castes, possède plus ou moins un caractère (en rapport avec) cette (origine).\n10:61 Le royaume où se produisent de ces naissances irrégulières, destructives (de la pureté) des castes, périt rapidement avec ses habitants."
+          }
+        }
+      ]
+    }
+  }
+}

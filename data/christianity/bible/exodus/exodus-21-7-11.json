@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-21-7-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery", "sexual-ethics"],
+  "description": "The law allows a father to sell his daughter as a slave. It sets separate rules for her release and specifies what she is owed if her master takes another wife.",
+  "passages": [
+    {
+      "reference": "Exodus 21:7-11",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:7 “If a man sells his daughter to be a female servant, she shall not go out as the male servants do.\n21:8 If she doesn’t please her master, who has married her to himself, then he shall let her be redeemed. He shall have no right to sell her to a foreign people, since he has dealt deceitfully with her.\n21:9 If he marries her to his son, he shall deal with her as a daughter.\n21:10 If he takes another wife to himself, he shall not diminish her food, her clothing, and her marital rights.\n21:11 If he doesn’t do these three things for her, she may go free without paying any money.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:6 then his master shall bring him to God, and shall bring him to the door or to the doorpost, and his master shall bore his ear through with an awl, and he shall serve him forever.",
+        "after": "21:12 “One who strikes a man so that he dies shall surely be put to death,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La loi permet à un père de vendre sa fille comme esclave. Elle fixe pour elle des conditions de libération distinctes et précise ce qui lui est dû si son maître prend une autre épouse.",
+      "passages": [
+        {
+          "reference": "Exode 21:7-11",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:7 Si un homme vend sa fille pour être esclave, elle ne sortira point comme sortent les esclaves.\n21:8 Si elle déplaît à son maître, qui s’était proposé de la prendre pour femme, il facilitera son rachat; mais il n’aura pas le pouvoir de la vendre à des étrangers, après lui avoir été infidèle.\n21:9 S’il la destine à son fils, il agira envers elle selon le droit des filles.\n21:10 S’il prend une autre femme, il ne retranchera rien pour la première à la nourriture, au vêtement, et au droit conjugal.\n21:11 Et s’il ne fait pas pour elle ces trois choses, elle pourra sortir sans rien payer, sans donner de l’argent.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 21:7-11",
+          "context": {
+            "before": "21:6 alors son maître le conduira devant Dieu, et le fera approcher de la porte ou du poteau, et son maître lui percera l’oreille avec un poinçon, et l’esclave sera pour toujours à son service.",
+            "after": "21:12 Celui qui frappera un homme mortellement sera puni de mort."
+          }
+        }
+      ]
+    }
+  }
+}

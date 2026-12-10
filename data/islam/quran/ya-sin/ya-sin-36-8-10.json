@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ya-sin-36-8-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes barriers placed before and behind certain people so that warnings do not lead them to believe.",
+  "passages": [
+    {
+      "reference": "Ya-Sin (36:8-10)",
+      "book": "Ya-Sin",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "8 Lo! We have put on their necks carcans reaching unto the chins, so that they are made stiff-necked\n9 And We have set a bar before them and a bar behind them, and (thus) have covered them so that they see not\n10 Whether thou warn them or thou warn them not, it is alike for them, for they believe not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6 That thou mayst warn a folk whose fathers were not warned, so they are heedless\n7 Already hath the judgment, (for their infidelity) proved true of most of them, for they believe not",
+        "after": "11 Thou warnest only him who followeth the Reminder and feareth the Beneficent in secret. To him bear tidings of forgiveness and a rich reward\n12 Lo! We it is Who bring the dead to life. We record that which they send before (them, and their footprints. And all things We have kept in a clear Register)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit des barrières empêchant certaines personnes de croire malgré les avertissements.",
+      "passages": [
+        {
+          "reference": "Ya. sin. (36:8-10)",
+          "book": "Ya. sin.",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 36:7-9",
+          "text": "7 Nous avons chargé leurs cous de chaines qui leur serrent le menton ; ils ne peuvent plus redresser leurs têtes.\n8 Nous leur avons attaché une barre par devant et une barre par derrière. Nous avons couvert leurs yeux d’un voile, et ils ne voient rien.\n9 C’est tout un pour eux ; que tu les avertisses ou non, ils ne croiront pas.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/36",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/36/8-10?translations=31",
+              "label": "Muhammad Hamidullah · 36:8–10"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ya-Sin (36:8-10)",
+          "context": {
+            "before": "5 Ann que tu avertisses ceux dont les pères n’ont pas été avertis, et qui vivent dans l’insouciance.\n6 Notre parole s’est vérifiée à l’égard de la plupart d’ entre eux, et ils ne croiront pas.",
+            "after": "10 Prêche plutôt ceux qui suivent le Koran et redoutent Dieu dans le secret de leurs cœurs ; annonce-leur le pardon et une récompense magnifique.\n11 Nous ressuscitons les morts, et nous inscrivons leurs œuvres et leurs traces. Nous avons compté tout dans le prototype évident."
+          }
+        }
+      ]
+    }
+  }
+}

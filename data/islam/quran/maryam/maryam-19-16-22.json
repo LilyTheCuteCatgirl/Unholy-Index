@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-maryam-19-16-22-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Mary conceiving a child despite saying no man has touched her.",
+  "explanation": "A messenger announces a son to Mary. She asks how she can have a child without a man having touched her; she subsequently conceives.",
+  "passages": [
+    {
+      "reference": "Maryam (19:16-22)",
+      "book": "Maryam",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "16 And make mention of Mary in the Scripture, when she had withdrawn from her people to a chamber looking East\n17 And had chosen seclusion from them. Then We sent unto her Our Spirit and it assumed for her the likeness of a perfect man\n18 She said: Lo! I seek refuge in the Beneficent One from thee, if thou art Allah-fearing\n19 He said: I am only a messenger of thy Lord, that I may bestow on thee a faultless son\n20 She said: How can I have a son when no mortal hath touched me, neither have I been unchaste\n21 He said: So (it will be). Thy Lord saith: It is easy for Me. And (it will be) that We may make of him a revelation for mankind and a mercy from Us, and it is a thing ordained\n22 And she conceived him, and she withdrew with him to a far place",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15 Peace on him the day he was born, and the day he dieth and the day he shall be raised alive",
+        "after": "23 And the pangs of childbirth drove her unto the trunk of the palm-tree. She said: Oh, would that I had died ere this and had become a thing of naught, forgotten"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Marie conçoit un enfant bien qu'elle affirme qu'aucun homme ne l'a touchée.",
+      "explanation": "Un messager annonce un fils à Marie. Elle demande comment elle peut avoir un enfant sans qu'un homme l'ait touchée ; elle conçoit ensuite.",
+      "passages": [
+        {
+          "reference": "Marie (19:16-22)",
+          "book": "Marie",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 19:16-22",
+          "text": "16 Ô Mohammed ! parle dans le Koran de Marie (Mariam), comme elle se retira de chez sa famille et alla du côté de l’est.\n17 Elle se couvrit d’un voile qui la déroba à leurs regards. Nous envoyâmes vers elle notre esprit. Il prit devant elle la forme d’un homme d’une figure parfaite.\n18 Elle lui dit : Je cherche auprès du Miséricordieux un refuge contre toi. Si tu le crains…\n19 Il répondit : Je suis l’envoyé de ton Seigneur, chargé de te donner un fils saint.\n20 — Comment, répondit-elle, aurais-je un fils ? Aucun homme n’a jamais approché de moi, et je ne suis point une femme dissolue.\n21 Il répondit : Il en sera ainsi ; ton Seigneur a dit : Ceci est facile pour moi. Il sera notre signe devant les hommes, et la preuve de notre miséricorde. L’arrêt est prononcé.\n22 Elle devint grosse de l’enfant, et se retira dans un endroit éloigné.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/19",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/19/16-22?translations=31",
+              "label": "Muhammad Hamidullah · 19:16–22"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Maryam (19:16-22)",
+          "context": {
+            "before": "15 Que la paix soit sur lui au jour où il naquit, et au jour où il mourra, et au jour où il sera ressuscité !",
+            "after": "23 Les douleurs de l’enfantement la surprirent auprès d’un tronc de palmier. Plût à Dieu, s’écria-t-elle, que je fusse morte avant, et que je fusse oubliée d’un oubli éternel !"
+          }
+        }
+      ]
+    }
+  }
+}

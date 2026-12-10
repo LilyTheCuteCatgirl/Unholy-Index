@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-joshua-11-20-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Attributes the enemies' refusal to make peace to God hardening their hearts so they would be destroyed.",
+  "passages": [
+    {
+      "reference": "Joshua 11:20",
+      "book": "Joshua",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "For it was of the LORD to harden their hearts, to come against Israel in battle, that he might utterly destroy them, that they might have no favor, but that he might destroy them, as the LORD commanded Moses.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JOS11.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11:18 Joshua made war a long time with all those kings.\n11:19 There was not a city that made peace with the children of Israel, except the Hivites, the inhabitants of Gibeon. They took all in battle.",
+        "after": "11:21 Joshua came at that time, and cut off the Anakim from the hill country, from Hebron, from Debir, from Anab, and from all the hill country of Judah, and from all the hill country of Israel. Joshua utterly destroyed them with their cities.\n11:22 There were none of the Anakim left in the land of the children of Israel. Only in Gaza, in Gath, and in Ashdod, did some remain."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu endurcit le cœur des ennemis pour qu'ils refusent la paix et soient détruits.",
+      "passages": [
+        {
+          "reference": "Josué 11:20",
+          "book": "Josué",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Car l’Éternel permit que ces peuples s’obstinassent à faire la guerre contre Israël, afin qu’Israël les dévouât par interdit, sans qu’il y eût pour eux de miséricorde, et qu’il les détruisît, comme l’Éternel l’avait ordonné à Moïse.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JOS11.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Joshua 11:20",
+          "context": {
+            "before": "11:18 La guerre que soutint Josué contre tous ces rois fut de longue durée.\n11:19 Il n’y eut aucune ville qui fît la paix avec les enfants d’Israël, excepté Gabaon, habitée par les Héviens; ils les prirent toutes en combattant.",
+            "after": "11:21 Dans le même temps, Josué se mit en marche, et il extermina les Anakim de la montagne d’Hébron, de Debir, d’Anab, de toute la montagne de Juda et de toute la montagne d’Israël; Josué les dévoua par interdit, avec leurs villes.\n11:22 Il ne resta point d’Anakim dans le pays des enfants d’Israël; il n’en resta qu’à Gaza, à Gath et à Asdod."
+          }
+        }
+      ]
+    }
+  }
+}

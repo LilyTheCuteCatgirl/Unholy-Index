@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-hud-11-77-83-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["lgbt-discrimination"],
+  "description": "Describes the hostile crowd approaching Lot's guests and the subsequent destruction of his people.",
+  "passages": [
+    {
+      "reference": "Hud (11:77-83)",
+      "book": "Hud",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "77 And when Our messengers came unto Lot, he was distressed and knew not how to protect them. He said: This is a distressful day\n78 And his people came unto him, running towards him - and before then they used to commit abominations - He said: O my people! Here are my daughters! They are purer for you. Beware of Allah, and degrade me not in (the person of) my guests. Is there not among you any upright man\n79 They said: Well thou knowest that we have no right to thy daughters, and well thou knowest what we want\n80 He said: Would that I had strength to resist you or had some strong support (among you)\n81 (The messengers) said: O Lot! Lo! we are messengers of thy Lord; they shall not reach thee. So travel with thy people in a part of the night, and let not one of you turn round - (all) save thy wife. Lo! that which smiteth them will smite her (also). Lo! their tryst is (for) the morning. Is not the morning nigh\n82 So when Our commandment came to pass We overthrew (that township) and rained upon it stones of clay, one after another\n83 Marked with fire in the providence of thy Lord (for the destruction of the wicked). And they are never far from the wrong-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "76 (It was said) O Abraham! Forsake this! Lo! thy Lord's commandment hath gone forth, and lo! there cometh unto them a doom which cannot be repelled",
+        "after": "84 And unto Midian (We sent) their brother Shu'eyb. He said: O my people! Serve Allah. Ye have no other Allah save Him! And give not short measure and short weight. Lo! I see you well-to-do, and lo! I fear for you the doom of a besetting Day"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit une foule hostile approchant les invités de Lot, puis la destruction de son peuple.",
+      "passages": [
+        {
+          "reference": "Houd (11:77-83)",
+          "book": "Houd",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 11:79-84",
+          "text": "79 Nos envoyés allèrent vers Loth ; il s’affligea à cause d’eux et il était trop faible. — C’est un jour difficile, dit-il.\n80 Des hommes de son peuple se portèrent en foule chez lui, ils commettaient des turpitudes. Il leur dit : Voici mes filles ; il serait moins impur d’abuser d’elles. Ne me déshonorez pas dans mes hôtes. N’y a-t-il pas un homme droit parmi vous ?\n81 — Tu sais, lui dirent-ils, que nous n’avons pas besoin de tes filles ; tu sais ce que nous voulons.\n82 — Ah ! Si j’avais assez de force pour vous résister, ou si je pouvais trouver asile auprès de quelque chef puissant !\n83 O Loth ! Lui dirent Les étrangers, nous sommes les envoyés de ton Seigneur ; ils ne te toucheront pas. Sors avec ta famille cette nuit même ; mais que personne d’entre vous ne se tourne pour regarder en arrière. Ta femme seule le fera ; le châtiment qui les surprendra (les coupables) tombera aussi sur elle. Ce dont ils sont menacés s’accomplira avant demain. Demain n’est pas loin.\n84 Un ordre émana de nous ; nous renversâmes cette ville de fond en comble ; nous fîmes pleuvoir des briques de terre cuite, tombant continuellement et marquées par Dieu même. Elles ne sont pas loin de tous les méchants !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/11",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/11/77-83?translations=31",
+              "label": "Muhammad Hamidullah · 11:77–83"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Hud (11:77-83)",
+          "context": {
+            "before": "78 — O Abraham ! Car l’ordre de ton Seigneur a déjà été manifesté ; le châtiment les atteindra ; il est irrévocable.",
+            "after": "85 Nous envoyâmes vers les Madianites leur frère Choaïb. O mon peuple ! Leur dit-il, adorez Dieu ; n’ayez point d’autre dieu que lui ; ne diminuez pas le boisseau et le poids. Je vous vois dans l’aisance ; mais je crains pour vous le châtiment du jour qui vous enveloppera tous."
+          }
+        }
+      ]
+    }
+  }
+}

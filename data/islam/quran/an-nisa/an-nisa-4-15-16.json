@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-15-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes confinement or punishment for specified sexual misconduct, with repentance or further rulings affecting the penalties.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:15-16)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "15 As for those of your women who are guilty of lewdness, call to witness four of you against them. And if they testify (to the truth of the allegation) then confine them to the houses until death take them or (until) Allah appoint for them a way (through new legislation)\n16 And as for the two of you who are guilty thereof, punish them both. And if they repent and improve, then let them be. Lo! Allah is ever relenting, Merciful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13 These are the limits (imposed by) Allah. Whoso obeyeth Allah and His messenger, He will make him enter Gardens underneath which rivers flow, where such will dwell for ever. That will be the great success\n14 And whoso disobeyeth Allah and His messenger and transgresseth His limits, He will make him enter Fire, where he will dwell for ever; his will be a shameful doom",
+        "after": "17 Forgiveness is only incumbent on Allah toward those who do evil in ignorance (and) then turn quickly (in repentance) to Allah. These are they toward whom Allah relenteth. Allah is ever Knower, Wise\n18 The forgiveness is not for those who do ill-deeds until, when death attendeth upon one of them, he saith: Lo! I repent now; nor yet for those who die while they are disbelievers. For such We have prepared a painful doom"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit enfermement ou châtiment pour certaines fautes sexuelles, le repentir ou des décisions ultérieures modifiant les peines.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:15-16)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:19-20",
+          "text": "19 Si vos femmes commettent l’action infâme, appelez quatre témoins. Si leurs témoignages se réunissent contre elles » enfermez-les dans des maisons jusqu’à ce que la mort les enlève ou que Dieu leur procure quelque moyen de salut.\n20 Si deux individus parmi vous commettent une action infâme, faites-leur du mal à tous deux ; mais s’ils se repentent et se corrigent, laissez-les tranquilles, car Dieu aime à pardonner » il est miséricordieux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/15-16?translations=31",
+              "label": "Muhammad Hamidullah · 4:15–16"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:15-16)",
+          "context": {
+            "before": "17 Tels sont les commandements de Dieu. Ceux qui écouteront Dieu et son envoyé seront introduits dans les jardins arrosés par des courants d’eau ; ils y demeureront éternellement. C’est un bonheur immense.\n18 Celui qui désobéira à Dieu et à son envoyé » et qui transgressera les commandements de Dieu, sera précipité dans le feu, où il restera éternellement, livré à un châtiment ignominieux.",
+            "after": "21 Dieu lui-même se charge de revenir (de pardonner) à ceux qui ont péché par ignorance, et qui se repentent aussitôt » Dieu leur pardonne » car il est savant et sage.\n22 Le repentir n’est d’aucune utilité à celui qui commet constamment les mauvaises actions, et qui s’écrie, à rapproche de la mort : Je me repens. Il n’est d’aucune utilité à ceux qui meurent infidèles. Nous avons préparé pour ceux-ci un châtiment douloureux."
+          }
+        }
+      ]
+    }
+  }
+}

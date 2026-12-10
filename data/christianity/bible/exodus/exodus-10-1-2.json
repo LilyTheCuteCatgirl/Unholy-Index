@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-exodus-10-1-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God says he has hardened Pharaoh's heart to display his signs.",
+  "passages": [
+    {
+      "reference": "Exodus 10:1-2",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:1 The LORD said to Moses, “Go in to Pharaoh, for I have hardened his heart and the heart of his servants, that I may show these my signs among them;\n10:2 and that you may tell in the hearing of your son, and of your son’s son, what things I have done to Egypt, and my signs which I have done among them; that you may know that I am the LORD.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO10.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "10:3 Moses and Aaron went in to Pharaoh, and said to him, “This is what the LORD, the God of the Hebrews, says: ‘How long will you refuse to humble yourself before me? Let my people go, that they may serve me.\n10:4 Or else, if you refuse to let my people go, behold, tomorrow I will bring locusts into your country,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu affirme avoir endurci le cœur de Pharaon pour manifester ses signes.",
+      "passages": [
+        {
+          "reference": "Exode 10:1-2",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:1 L’Éternel dit à Moïse: Va vers Pharaon, car j’ai endurci son cœur et le cœur de ses serviteurs, pour faire éclater mes signes au milieu d’eux.\n10:2 C’est aussi pour que tu racontes à ton fils et au fils de ton fils comment j’ai traité les Égyptiens, et quels signes j’ai fait éclater au milieu d’eux. Et vous saurez que je suis l’Éternel.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO10.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 10:1-2",
+          "context": {
+            "after": "10:3 Moïse et Aaron allèrent vers Pharaon, et lui dirent: Ainsi parle l’Éternel, le Dieu des Hébreux: Jusqu’à quand refuseras-tu de t’humilier devant moi? Laisse aller mon peuple, afin qu’il me serve.\n10:4 Si tu refuses de laisser aller mon peuple, voici, je ferai venir demain des sauterelles dans toute l’étendue de ton pays."
+          }
+        }
+      ]
+    }
+  }
+}

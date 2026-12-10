@@ -1,0 +1,55 @@
+{
+  "id": "islam-quran-an-nisa-4-34-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "The verse puts men in charge of women. It tells husbands who fear rebellion from their wives to admonish them, sleep apart from them, and strike them. If the wives obey, the husbands are told to take no further action against them.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:34)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Men are in charge of women, because Allah hath made the one of them to excel the other, and because they spend of their property (for the support of women). So good women are the obedient, guarding in secret that which Allah hath guarded. As for those from whom ye fear rebellion, admonish them and banish them to beds apart, and scourge them. Then if they obey you, seek not a way against them. Lo! Allah is ever High, Exalted, Great",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "35 And if ye fear a breach between them twain (the man and wife), appoint an arbiter from his folk and an arbiter from her folk. If they desire amendment Allah will make them of one mind. Lo! Allah is ever Knower, Aware"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le verset donne aux hommes autorité sur les femmes. Il ordonne aux maris qui craignent la désobéissance de leurs épouses de les réprimander, de faire lit à part, puis de les frapper. Si elles obéissent, les maris doivent cesser de s’en prendre à elles.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:34)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:38",
+          "text": "Les hommes sont supérieurs aux femmes à cause des qualités par lesquelles Dieu a élevé ceux-là au-dessus de celles-ci, et parce que les hommes emploient leurs biens pour doter les femmes. Les femmes vertueuses sont obéissantes et soumises : elles conservent soigneusement pendant l’absence de leurs maris ce que Dieu a ordonné de conserver intact. Vous réprimanderez celles dont vous aurez à craindre la désobéissance ; vous les reléguerez dans des lits à part, vous les battrez ; mais, dès qu’elles vous obéissent, ne leur cherchez point querelle. Dieu est élevé et grand.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/34?translations=31",
+              "label": "Muhammad Hamidullah · 4:34"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:34)",
+          "context": {
+            "after": "39 Si vous craignez une scission entre les deux époux, appelez un arbitre de la famille du mari et un autre choisi dans celle de la femme. Si les deux époux désirent la réconciliation, Dieu les fera vivre en bonne intelligence, car il est savant et instruit de tout."
+          }
+        }
+      ]
+    }
+  }
+}

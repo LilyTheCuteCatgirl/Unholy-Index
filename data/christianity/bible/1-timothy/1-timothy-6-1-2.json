@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-1-timothy-6-1-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Instructs slaves to honor masters and serve believing masters especially well.",
+  "passages": [
+    {
+      "reference": "1 Timothy 6:1-2",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:1 Let as many as are bondservants under the yoke count their own masters worthy of all honor, that the name of God and the doctrine not be blasphemed.\n6:2 Those who have believing masters, let them not despise them because they are brothers, but rather let them serve them, because those who partake of the benefit are believing and beloved. Teach and exhort these things.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1TI06.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "6:3 If anyone teaches a different doctrine and doesn’t consent to sound words, the words of our Lord Jesus Christ, and to the doctrine which is according to godliness,\n6:4 he is conceited, knowing nothing, but obsessed with arguments, disputes, and word battles, from which come envy, strife, insulting, evil suspicions,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux esclaves d'honorer leurs maîtres et de servir particulièrement bien les maîtres croyants.",
+      "passages": [
+        {
+          "reference": "1 Timothée 6:1-2",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:1 Que tous ceux qui sont sous le joug de la servitude regardent leurs maîtres comme dignes de tout honneur, afin que le nom de Dieu et la doctrine ne soient pas blasphémés.\n6:2 Et que ceux qui ont des fidèles pour maîtres ne les méprisent pas, sous prétexte qu’ils sont frères; mais qu’ils les servent d’autant mieux que ce sont des fidèles et des bien-aimés qui s’attachent à leur faire du bien. Enseigne ces choses et recommande-les.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1TI06.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Timothy 6:1-2",
+          "context": {
+            "after": "6:3 Si quelqu’un enseigne de fausses doctrines, et ne s’attache pas aux saines paroles de notre Seigneur Jésus-Christ et à la doctrine qui est selon la piété,\n6:4 il est enflé d’orgueil, il ne sait rien, et il a la maladie des questions oiseuses et des disputes de mots, d’où naissent l’envie, les querelles, les calomnies, les mauvais soupçons,"
+          }
+        }
+      ]
+    }
+  }
+}

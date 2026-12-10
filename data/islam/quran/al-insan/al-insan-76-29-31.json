@@ -1,0 +1,55 @@
+{
+  "id": "islam-quran-al-insan-76-29-31-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "States that human willing depends on God's will and that he has prepared painful punishment for wrongdoers.",
+  "passages": [
+    {
+      "reference": "Al-Insan (76:29-31)",
+      "book": "Al-Insan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "29 Lo! this is an Admonishment, that whosoever will may choose a way unto his Lord\n30 Yet ye will not, unless Allah willeth. Lo! Allah is Knower, Wise\n31 He maketh whom He will to enter His mercy, and for evil-doers hath prepared a painful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "27 Lo! these love fleeting life, and put behind them (the remembrance of) a grievous day\n28 We, even We, created them, and strengthened their frame. And when We will, We can replace them, bringing others like them in their stead"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Affirme que la volonté humaine dépend de celle de Dieu, qui prépare un châtiment douloureux aux injustes.",
+      "passages": [
+        {
+          "reference": "L’homme (76:29-31)",
+          "book": "L’homme",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 76:29-31",
+          "text": "29 Voilà l’avertissement ; que celui donc qui veut, prenne la route qui mène vers son Seigneur.\n30 Mais ils ne peuvent vouloir que ce que Dieu voudra ; car il est savant et sage.\n31 Il embrassera de sa miséricorde ceux qu’il voudra ; il a préparé aux méchants un supplice douloureux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/76",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/76/29-31?translations=31",
+              "label": "Muhammad Hamidullah · 76:29–31"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Insan (76:29-31)",
+          "context": {
+            "before": "27 Ces hommes-ci aiment le présent, qui s’écoule promptement, et négligent la journée difficile de l’autre monde.\n28 Nous les avons créés, et nous leur avons donné de la force ; si nous voulions, nous pourrions les remplacer par d’autres hommes."
+          }
+        }
+      ]
+    }
+  }
+}

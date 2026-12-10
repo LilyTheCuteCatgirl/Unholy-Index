@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-deuteronomy-25-1-3-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Authorizes up to forty lashes for an offender.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 25:1-3",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25:1 If there is a controversy between men, and they come to judgment and the judges judge them, then they shall justify the righteous and condemn the wicked.\n25:2 It shall be, if the wicked man is worthy to be beaten, that the judge shall cause him to lie down and to be beaten before his face, according to his wickedness, by number.\n25:3 He may sentence him to no more than forty stripes. He shall not give more, lest if he should give more and beat him more than that many stripes, then your brother will be degraded in your sight.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU25.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "25:4 You shall not muzzle the ox when he treads out the grain.\n25:5 If brothers dwell together, and one of them dies and has no son, the wife of the dead shall not be married outside to a stranger. Her husband’s brother shall go in to her, and take her as his wife, and perform the duty of a husband’s brother to her."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Autorise jusqu'à quarante coups de fouet pour un coupable.",
+      "passages": [
+        {
+          "reference": "Deutéronome 25:1-3",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25:1 Lorsque des hommes, ayant entre eux une querelle, se présenteront en justice pour être jugés, on absoudra l’innocent, et l’on condamnera le coupable.\n25:2 Si le coupable mérite d’être battu, le juge le fera étendre par terre et frapper en sa présence d’un nombre de coups proportionné à la gravité de sa faute.\n25:3 Il ne lui fera pas donner plus de quarante coups, de peur que, si l’on continuait à le frapper en allant beaucoup au-delà, ton frère ne fût avili à tes yeux.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU25.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 25:1-3",
+          "context": {
+            "after": "25:4 Tu n’emmuselleras point le bœuf, quand il foulera le grain.\n25:5 Lorsque des frères demeureront ensemble, et que l’un d’eux mourra sans laisser de fils, la femme du défunt ne se mariera point au-dehors avec un étranger, mais son beau-frère ira vers elle, la prendra pour femme, et l’épousera comme beau-frère."
+          }
+        }
+      ]
+    }
+  }
+}

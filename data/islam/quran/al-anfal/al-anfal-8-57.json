@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-anfal-8-57-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Commands using the defeat of treaty-breaking enemies in war to deter those behind them.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:57)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "If thou comest on them in the war, deal with them so as to strike fear in those who are behind them, that haply they may remember",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "55 Lo! the worst of beasts in Allah's sight are the ungrateful who will not believe\n56 Those of them with whom thou madest a treaty, and then at every opportunity they break their treaty, and they keep not duty (to Allah)",
+        "after": "58 And if thou fearest treachery from any folk, then throw back to them (their treaty) fairly. Lo! Allah loveth not the treacherous\n59 And let not those who disbelieve suppose that they can outstrip (Allah's Purpose). Lo! they cannot escape"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne d'utiliser la défaite des ennemis ayant rompu leurs traités pour dissuader ceux qui les suivent.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:57)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 8:59",
+          "text": "Si tu parviens à les saisir pendant la guerre, disperse par le spectacle de leur supplice ceux qui les suivront, afin qu’ils y réfléchissent.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/8/57?translations=31",
+              "label": "Muhammad Hamidullah · 8:57"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anfal (8:57)",
+          "context": {
+            "before": "57 Les plus mauvaises des bêtes de la terre auprès de Dieu, ce sont ceux qui sont ingrats, qui ne croient pas ;\n58 Ceux avec lesquels tu as fait un pacte et qui le rompent à tout moment, et qui ne craignent point Dieu.",
+            "after": "60 Si tu appréhendes quelque trahison de la part d’une peuplade, rends-lui la pareille ; Dieu n’aime point les traîtres.\n61 Ne crois-pas que les infidèles aient le dessus, car ils ne sauraient affaiblir la puissance de Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

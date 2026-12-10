@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tawbah-9-113-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Forbids seeking forgiveness for polytheists once their fate in hell is considered clear, even if they are relatives.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:113)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "It is not for the Prophet, and those who believe, to pray for the forgiveness of idolaters even though they may be near of kin (to them) after it hath become clear that they are people of hell-fire",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "111 Lo! Allah hath bought from the believers their lives and their wealth because the Garden will be theirs: they shall fight in the way of Allah and shall slay and be slain. It is a promise which is binding on Him in the Torah and the Gospel and the Qur'an. Who fulfilleth His covenant better than Allah? Rejoice then in your bargain that ye have made, for that is the supreme triumph\n112 (Triumphant) are those who turn repentant (to Allah), those who serve (Him), those who praise (Him), those who fast, those who bow down, those who fall prostrate (in worship), those who enjoin the right and who forbid the wrong and those who keep the limits (ordained) of Allah - And give glad tidings to believers",
+        "after": "114 The prayer of Abraham for the forgiveness of his father was only because of a promise he had promised him, but when it had become clear unto him that he (his father) was an enemy to Allah he (Abraham) disowned him. Lo! Abraham was soft of heart, long-suffering\n115 It was never Allah's (part) that He should send a folk astray after He had guided them until He had made clear unto them what they should avoid. Lo! Allah is Aware of all things"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Interdit de demander pardon pour les polythéistes lorsque leur sort infernal paraît certain, même s'ils sont proches.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:113)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 9:114",
+          "text": "Il ne sied point au prophète ni aux croyants d’implorer le pardon de Dieu pour les idolâtres, fussent-ils leurs parents, lorsqu’il est devenu évident qu’ils seront livrés au feu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/9/113?translations=31",
+              "label": "Muhammad Hamidullah · 9:113"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tawbah (9:113)",
+          "context": {
+            "before": "112 Dieu a acheté aux croyants leurs biens et leurs personnes pour leur donner le paradis en retour ; ils combattront dans le sentier de Dieu, ils tueront et seront tués. La promesse de Dieu est vraie : il l’a faite dans le Pentateuque, dans l’Évangile, dans le Koran ; et qui est plus fidèle à son alliance que Dieu ? Réjouissez-vous du pacte que vous avez contracté ; c’est un bonheur immense.\n113 Ceux qui reviennent à Dieu, qui adorent Dieu, qui le louent, qui le célèbrent, qui font des génuflexions et des prostrations, qui recommandent le bien et défendent le mal, qui respectent les limites de Dieu, seront récompensés. Annonce cette bonne nouvelle aux croyants.",
+            "after": "115 Abraham n’implora le pardon de Dieu pour son père que parce qu’il le lui avait promis ; mais quand il lui fut démontré que son père était l’ennemi de Dieu, il ne voulut plus s’en mêler, et pourtant Abraham était compatissant et humain.\n116 Dieu n’égare un peuple, après l’avoir conduit dans le chemin droit, que lorsqu’il lui a déclaré ce qu’il devrait craindre. Dieu sait tout."
+          }
+        }
+      ]
+    }
+  }
+}

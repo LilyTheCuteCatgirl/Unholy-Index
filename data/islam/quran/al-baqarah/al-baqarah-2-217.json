@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-217-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "The verse says that those who abandon their religion and die as disbelievers lose the value of their deeds in this life and the next and remain in the fire forever.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:217)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "They question thee (O Muhammad) with regard to warfare in the sacred month. Say: Warfare therein is a great (transgression), but to turn (men) from the way of Allah, and to disbelieve in Him and in the Inviolable Place of Worship, and to expel His people thence, is a greater with Allah; for persecution is worse than killing. And they will not cease from fighting against you till they have made you renegades from your religion, if they can. And whoso becometh a renegade and dieth in his disbelief: such are they whose works have fallen both in the world and the Hereafter. Such are rightful owners of the Fire: they will abide therein",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "215 They ask thee, (O Muhammad), what they shall spend. Say: that which ye spend for good (must go) to parents and near kindred and orphans and the needy and the wayfarer. And whatsoever good ye do, lo! Allah is Aware of it\n216 Warfare is ordained for you, though it is hateful unto you; but it may happen that ye hate a thing which is good for you, and it may happen that ye love a thing which is bad for you. Allah knoweth, ye know not",
+        "after": "218 Lo! those who believe, and those who emigrate (to escape the persecution) and strive in the way of Allah, these have hope of Allah's mercy. Allah is Forgiving, Merciful\n219 They question thee about strong drink and games of chance. Say: In both is great sin, and (some) utility for men; but the sin of them is greater than their usefulness. And they ask thee what they ought to spend. Say: that which is superfluous. Thus Allah maketh plain to you (His) revelations, that haply ye may reflect"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le verset dit que ceux qui abandonnent leur religion et meurent incroyants perdent le bénéfice de leurs œuvres ici-bas et dans l’au-delà et demeurent éternellement dans le feu.",
+      "passages": [
+        {
+          "reference": "La vache (2:217)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:214",
+          "text": "Ils t’interrogeront sur le mois sacré, sur la guerre dans ce mois. Dis-leur : La guerre dans ce mois est un péché grave ; mais se détourner de la voie de Dieu, ne point croire en lui et à l’ora toire sacré, chasser de son enceinte ceux qui l’habitent, est un péché encore plus grave. La tentation de l’idolâtrie est pire que le carnage. Les infidèles ne cesseront point de vous faire la guerre tant qu’ils ne vous auront pas fait renoncer à votre religion, s’ils le peuvent Mais ceux d’entre vous qui renonceront à leur religion et mourront en état d’infidélité, ceux-là sont les hommes dont les œuvres seront en pure perte dans cette vie et dans l’autre : ce sont les hommes voués au feu, et ils y demeureront éternellement.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/217?translations=31",
+              "label": "Muhammad Hamidullah · 2:217"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:217)",
+          "context": {
+            "before": "212 On vous a prescrit la guerre, et vous l’avez prise en aversion.\n213 Il se peut que vous ayez de l’aversion pour ce qui vous est avantageux, et que vous aimiez ce qui vous est nuisible. Dieu le sait ; mais vous, vous ne le savez pas.",
+            "after": "215 Ceux qui abandonnent leur pays et combattent dans le sentier de Dieu peuvent espérer sa miséricorde, car il est indulgent et miséricordieux.\n216 Ils t’interrogeront sur le vin et le jeu. Dis-leur : Dans l’un comme dans l’autre il y a du mal et des avantages pour les hommes, mais le mal l’emporte sur les avantages qu’ils procurent. Ils t’interrogeront aussi sur ce qu’ils doivent dépenser en largesses."
+          }
+        }
+      ]
+    }
+  }
+}

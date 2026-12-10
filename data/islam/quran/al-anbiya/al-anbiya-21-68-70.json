@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-anbiya-21-68-70-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports a fire becoming cool and safe for Abraham at God's command.",
+  "explanation": "Abraham's opponents call for him to be burned. God commands the fire to become cool and safe for him.",
+  "passages": [
+    {
+      "reference": "Al-Anbiya (21:68-70)",
+      "book": "Al-Anbiya",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "68 They cried: Burn him and stand by your gods, if ye will be doing\n69 We said: O fire, be coolness and peace for Abraham\n70 And they wished to set a snare for him, but We made them the greater losers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "66 He said: Worship ye then instead of Allah that which cannot profit you at all, nor harm you\n67 Fie on you and all that ye worship instead of Allah! Have ye then no sense",
+        "after": "71 And We rescued him and Lot (and brought them) to the land which We have blessed for (all) peoples\n72 And We bestowed upon him Isaac, and Jacob as a grandson. Each of them We made righteous"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un feu devient frais et sûr pour Abraham sur ordre de Dieu.",
+      "explanation": "Les adversaires d'Abraham demandent qu'il soit brûlé. Dieu ordonne au feu de devenir frais et sûr pour lui.",
+      "passages": [
+        {
+          "reference": "Les prophètes (21:68-70)",
+          "book": "Les prophètes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 21:68-70",
+          "text": "68 — Brûlez-le ! s’écrièrent-ils, et venez au secours de nos dieux, si vous voulez faire quelque chose.\n69 Et nous, nous avons dit : O feu ! sois-lui frais ! que la paix soit sur Abraham !\n70 Ils ont voulu lui tendre des pièges ; mais nous leur avons fait perdre la partie.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/21",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/21/68-70?translations=31",
+              "label": "Muhammad Hamidullah · 21:68–70"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anbiya (21:68-70)",
+          "context": {
+            "before": "66 Et puis ils revinrent à leurs anciennes erreurs, et dirent à Abraham : Tu sais bien que les idoles ne parlent pas.\n67 Adorerez-vous, à côté de Dieu, ce qui ne peut ni vous être utile à rien, ni vous nuire ? Honte sur vous et sur ce que vous adorez à côté de Dieu ! Ne le comprendrez-vous pas ?",
+            "after": "71 Nous le sauvâmes, ainsi que Loth, et nous le transportâmes dans un pays dont nous avions béni tous les hommes.\n72 Nous lui donnâmes Isaac et Jacob comme une faveur surérogatoire, et nous en fîmes des hommes justes."
+          }
+        }
+      ]
+    }
+  }
+}

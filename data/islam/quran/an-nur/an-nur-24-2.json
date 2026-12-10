@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nur-24-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes one hundred lashes for unlawful sexual intercourse and instructs that a group of believers witness the punishment.",
+  "passages": [
+    {
+      "reference": "An-Nur (24:2)",
+      "book": "An-Nur",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "The adulterer and the adulteress, scourge ye each one of them (with) a hundred stripes. And let not pity for the twain withhold you from obedience to Allah, if ye believe in Allah and the Last Day. And let a party of believers witness their punishment",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1 (Here is) a surah which We have revealed and enjoined, and wherein We have revealed plain tokens, that haply ye may take heed",
+        "after": "3 The adulterer shall not marry save an adulteress or an idolatress, and the adulteress none shall marry save an adulterer or an idolater. All that is forbidden unto believers\n4 And those who accuse honourable women but bring not four witnesses, scourge them (with) eighty stripes and never (afterward) accept their testimony - They indeed are evil-doers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit cent coups de fouet pour rapports sexuels illicites devant un groupe de croyants.",
+      "passages": [
+        {
+          "reference": "La lumière (24:2)",
+          "book": "La lumière",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 24:2",
+          "text": "Vous infligerez à l’homme et à la femme adultères cent coups de fouet à chacun. Que la compassion ne vous entrave pas dans l’accomplissement de ce précepte de Dieu, si vous croyez en Dieu et au jour dernier. Que le supplice ait lieu en présence d’un certain nombre de croyants.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/24",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/24/2?translations=31",
+              "label": "Muhammad Hamidullah · 24:2"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nur (24:2)",
+          "context": {
+            "before": "1 Voici une sourate que nous avons fait descendre, et nous l’avons rendue obligatoire ; dans cette sourate nous avons fait descendre des signes évidents (versets clairs), afin que vous réfléchissiez.",
+            "after": "3 Un homme adultère ne doit épouser qu’une femme adultère ou une idolâtre, et une femme adultère ne doit épouser qu’un homme adultère ou un idolâtre. Ces alliances sont interdites aux croyants.\n4 Ceux qui portent des accusations contre des femmes honnêtes, sans pouvoir produire quatre témoins, seront punis de quatre-vingts coups de fouet ; au surplus, vous n’admettrez jamais leur témoignage en quoi que ce soit, car ce sont des méchants ;"
+          }
+        }
+      ]
+    }
+  }
+}

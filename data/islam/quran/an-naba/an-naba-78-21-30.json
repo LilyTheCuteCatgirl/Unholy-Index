@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-naba-78-21-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes hell as an ambush where transgressors receive boiling and foul liquids and increasing punishment.",
+  "passages": [
+    {
+      "reference": "An-Naba (78:21-30)",
+      "book": "An-Naba",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "21 Lo! hell lurketh in ambush\n22 A home for the rebellious\n23 They will abide therein for ages\n24 Therein taste they neither coolness nor (any) drink\n25 Save boiling water and a paralysing cold\n26 Reward proportioned (to their evil deeds)\n27 For lo! they looked not for a reckoning\n28 They called Our revelations false with strong denial\n29 Everything have We recorded in a Book\n30 So taste (of that which ye have earned). No increase do We give you save of torment",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20 And the hills are set in motion and become as a mirage",
+        "after": "31 Lo! for the duteous is achievement"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit l'enfer comme une embuscade où les transgresseurs reçoivent des liquides bouillants et répugnants et un châtiment croissant.",
+      "passages": [
+        {
+          "reference": "La grande nouvelle (78:21-30)",
+          "book": "La grande nouvelle",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 78:21-30",
+          "text": "21 La géhenne sera toute formée d’embûches,\n22 Retraite des méchants,\n23 Pour y demeurer des siècles.\n24 Ils n’y gouteront ni la fraicheur d’aucune boisson,\n25 Si ce n’est l’eau bouillante et le pus,\n26 Comme récompense conforme à leurs œuvres ;\n27 Car ils n’ont jamais pensé qu’il faudra régler le compte,\n28 Et ils niaient nos signes, les traitant de mensonges.\n29 Mais nous avons compté et inscrit tout.\n30 Goutez-en donc la récompense, nous n’augmenterons que vos supplices.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/78",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/78/21-30?translations=31",
+              "label": "Muhammad Hamidullah · 78:21–30"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Naba (78:21-30)",
+          "context": {
+            "before": "20 Les montagnes seront mises en mouvement et paraîtront comme un mirage.",
+            "after": "31 Un séjour de bonheur est réservé à ceux qui craignent Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

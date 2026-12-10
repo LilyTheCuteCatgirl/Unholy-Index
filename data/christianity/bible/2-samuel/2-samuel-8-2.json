@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-samuel-8-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "David executes two out of every three groups of captured Moabites.",
+  "passages": [
+    {
+      "reference": "2 Samuel 8:2",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "He defeated Moab, and measured them with the line, making them to lie down on the ground; and he measured two lines to put to death, and one full line to keep alive. The Moabites became servants to David, and brought tribute.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2SA08.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:1 After this, David struck the Philistines and subdued them; and David took the bridle of the mother city out of the hand of the Philistines.",
+        "after": "8:3 David also struck Hadadezer the son of Rehob, king of Zobah, as he went to recover his dominion at the River.\n8:4 David took from him one thousand seven hundred horsemen and twenty thousand footmen. David hamstrung the chariot horses, but reserved enough of them for one hundred chariots."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "David exécute deux groupes sur trois parmi les Moabites capturés.",
+      "passages": [
+        {
+          "reference": "2 Samuel 8:2",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Il battit les Moabites, et il les mesura avec un cordeau, en les faisant coucher par terre; il en mesura deux cordeaux pour les livrer à la mort, et un plein cordeau pour leur laisser la vie. Et les Moabites furent assujettis à David, et lui payèrent un tribut.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2SA08.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 8:2",
+          "context": {
+            "before": "8:1 Après cela, David battit les Philistins et les humilia, et il enleva de la main des Philistins les rênes de leur capitale.",
+            "after": "8:3 David battit Hadadézer, fils de Rehob, roi de Tsoba, lorsqu’il alla rétablir sa domination sur le fleuve de l’Euphrate.\n8:4 David lui prit mille sept cents cavaliers et vingt mille hommes de pied; il coupa les jarrets à tous les chevaux de trait, et ne conserva que cent attelages."
+          }
+        }
+      ]
+    }
+  }
+}

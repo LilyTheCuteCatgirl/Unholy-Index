@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-yunus-10-52-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes enduring punishment for wrongdoers.",
+  "passages": [
+    {
+      "reference": "Yunus (10:52)",
+      "book": "Yunus",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Then will it be said unto those who dealt unjustly Taste the torment of eternity. Are ye requited aught save what ye used to earn",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "50 Say: Have ye thought: When His doom cometh unto you as a raid by night, or in the (busy) day; what is there of it that the guilty ones desire to hasten\n51 Is it (only) then, when it hath befallen you, that ye will believe? What! (Believe) now, when (until now) ye have been hastening it on (through disbelief)",
+        "after": "53 And they ask thee to inform them (saying): Is it true? Say: Yea, by my Lord, verily it is true, and ye cannot escape\n54 And if each soul that doeth wrong had all that is in the earth it would seek to ransom itself therewith; and they will feel remorse within them, when they see the doom. But it hath been judged between them fairly and they are not wronged"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit un châtiment durable pour les injustes.",
+      "passages": [
+        {
+          "reference": "Jonas (10:52)",
+          "book": "Jonas",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 10:53",
+          "text": "On dira alors aux injustes : Goûtez le châtiment éternel ; seriez-vous rétribués autrement que selon vos mérites ?",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/10",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/10/52?translations=31",
+              "label": "Muhammad Hamidullah · 10:52"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Yunus (10:52)",
+          "context": {
+            "before": "51 Dis-leur : Si le châtiment de Dieu doit les surprendre pendant la nuit ou pendant le jour, pourquoi les coupables voudraient-ils le hâter ?\n52 Y croirez-vous au moment où le châtiment viendra vous surprendre ? — Oui, vous y croirez alors ; mais pourquoi l’avez-vous hâté ?",
+            "after": "54 Ils viendront s’informer chez toi s’il en sera véritablement ainsi. Dis-leur : Oui, j’en jure par mon Seigneur, c’est la vérité ; et vous ne pouvez pas affaiblir la puissance de Dieu.\n55 Certes, toute âme qui a commis des iniquités désirerait alors se racheter au prix de toutes les richesses de la terre. Ils (les humains) cacheront leur regret lorsqu’ils verront le châtiment qui les attend. Leur cause sera décidée bientôt, et ils ne seront pas lésés."
+          }
+        }
+      ]
+    }
+  }
+}

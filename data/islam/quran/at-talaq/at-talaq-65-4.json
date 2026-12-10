@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-talaq-65-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["children-rights"],
+  "description": "The divorce rule sets a three-month waiting period for women past menstruation and for those who have not menstruated. For a pregnant woman the period lasts until she gives birth.",
+  "passages": [
+    {
+      "reference": "At-Talaq (65:4)",
+      "book": "At-Talaq",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And for such of your women as despair of menstruation, if ye doubt, their period (of waiting) shall be three months, along with those who have it not. And for those with child, their period shall be till they bring forth their burden. And whosoever keepeth his duty to Allah, He maketh his course easy for him",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2 Then, when they have reached their term, take them back in kindness or part from them in kindness, and call to witness two just men among you, and keep your testimony upright for Allah. Whoso believeth in Allah and the Last Day is exhorted to act thus. And whosoever keepeth his duty to Allah, Allah will appoint a way out for him\n3 And will provide for him from (a quarter) whence he hath no expectation. And whosoever putteth his trust in Allah, He will suffice him. Lo! Allah bringeth His command to pass. Allah hath set a measure for all things",
+        "after": "5 That is the commandment of Allah which He revealeth unto you. And whoso keepeth his duty to Allah, He will remit from him his evil deeds and magnify reward for him\n6 Lodge them where ye dwell, according to your wealth, and harass them not so as to straiten life for them. And if they are with child, then spend for them till they bring forth their burden. Then, if they give suck for you, give them their due payment and consult together in kindness; but if ye make difficulties for one another, then let some other woman give suck for him (the father of the child)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La règle du divorce fixe un délai de trois mois pour les femmes qui n’ont plus leurs règles et pour celles qui ne les ont pas encore eues. Pour une femme enceinte, le délai prend fin à l’accouchement.",
+      "passages": [
+        {
+          "reference": "Le divorce (65:4)",
+          "book": "Le divorce",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 65:4",
+          "text": "Quant aux femmes qui n’espèrent plus (à cause de leur âge) d’avoir leurs règles, quoique vous n’en soyez pas sûrs, le terme est également de trois mois ; le même est prescrit pour celles qui n’ont point encore eu leurs mois ; pour les femmes grosses, attendez qu’elles aient accouché. Dieu aplanira ces difficultés à celui qui le craint.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/65",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/65/4?translations=31",
+              "label": "Muhammad Hamidullah · 65:4"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Talaq (65:4)",
+          "context": {
+            "before": "2 Lorsqu’elles auront attendu le terme prescrit, vous pouvez, les retenir avec bienveillance ou vous en séparer avec bienveillance. Appelez des témoins équitables, choisis parmi vous ; que le témoignage soit fait devant Dieu. Voilà ce qui est prescrit à ceux qui croient en lui ainsi qu’au jour du jugement. Dieu procurera à celui qui le craint une issue favorable, et le nourrira de dons qu’il ne s’imaginait pas.\n3 Dieu suffira à celui qui met sa confiance en lui. Dieu mène ses arrêts à bonne fin. Dieu a assigné un terme à toutes choses.",
+            "after": "5 Tel est l’ordre de Dieu qu’il vous a envoyé. Dieu effacera les péchés de ceux qui le craignent, et il augmentera leur récompense.\n6 Logez les femmes que vous avez répudiées là où vous logez vous-mêmes et selon les moyens que vous possédez ; ne leur causez pas de peine en les mettant trop à l’étroit. Ayez soin de celles qui sont enceintes, tâchez de pourvoir à leurs besoins jusqu’à ce qu’elles aient accouché ; si elles allaitent vos enfants, donnez-leur une récompense ; consultez-vous là-dessus, et agissez généreusement. S’il se trouve des obstacles, qu’une autre femme allaite l’enfant."
+          }
+        }
+      ]
+    }
+  }
+}

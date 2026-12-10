@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-mursalat-77-29-33-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes deniers sent toward a smoke column that offers no protection from fire.",
+  "passages": [
+    {
+      "reference": "Al-Mursalat (77:29-33)",
+      "book": "Al-Mursalat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "29 (It will be said unto them:) Depart unto that (doom) which ye used to deny\n30 Depart unto the shadow falling threefold\n31 (Which yet is) no relief nor shelter from the flame\n32 Lo! it throweth up sparks like the castles\n33 (Or) as it might be camels of bright yellow hue",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "28 Woe unto the repudiators on that day",
+        "after": "34 Woe unto the repudiators on that day"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les négateurs envoyés vers une colonne de fumée ne protégeant pas du feu.",
+      "passages": [
+        {
+          "reference": "Les envoyés (77:29-33)",
+          "book": "Les envoyés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 77:29-33",
+          "text": "29 Allez au supplice que vous avez traité de mensonge.\n30 Allez sous l’ombre qui fourche en trois colonnes,\n31 Qui n’ombrage pas ; elle ne vous servira nullement pour vous garantir des flammes ;\n32 Elle lancera des étincelles comme des tours,\n33 Semblables à des chameaux roux,",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/77",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/77/29-33?translations=31",
+              "label": "Muhammad Hamidullah · 77:29–33"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mursalat (77:29-33)",
+          "context": {
+            "before": "28 Malheur dans ce jour aux incrédules !",
+            "after": "34 Malheur dans ce jour aux incrédules !"
+          }
+        }
+      ]
+    }
+  }
+}

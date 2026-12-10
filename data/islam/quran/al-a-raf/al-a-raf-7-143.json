@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-a-raf-7-143-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports God manifesting himself to a mountain, causing it to crumble and Moses to faint.",
+  "explanation": "Moses asks to see God. When God manifests himself to the mountain, the mountain crumbles and Moses falls unconscious.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:143)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when Moses came to Our appointed tryst and his Lord had spoken unto him, he said: My Lord! Show me (Thy Self), that I may gaze upon Thee. He said: Thou wilt not see Me, but gaze upon the mountain! If it stand still in its place, then thou wilt see Me. And when his Lord revealed (His) glory to the mountain He sent it crashing down. And Moses fell down senseless. And when he woke he said: Glory unto Thee! I turn unto Thee repentant, and I am the first of (true) believers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "141 And (remember) when We did deliver you from Pharaoh's folk who were afflicting you with dreadful torment, slaughtering your sons and sparing your women. That was a tremendous trial from your Lord\n142 And when We did appoint for Moses thirty nights (of solitude), and added to them ten, and he completed the whole time appointed by his Lord of forty nights; and Moses said unto his brother, Aaron: Take my place among the people. Do right, and follow not the way of mischief-makers",
+        "after": "144 He said: O Moses! I have preferred thee above mankind by My messages and by My speaking (unto thee). So hold that which I have given thee, and be among the thankful\n145 And We wrote for him, upon the tablets, the lesson to be drawn from all things and the explanation of all things, then (bade him): Hold it fast; and command thy people (saying): Take the better (course made clear) therein. I shall show thee the abode of evil-livers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Dieu se manifeste à une montagne, qui s'effondre, et que Moïse s'évanouit.",
+      "explanation": "Moïse demande à voir Dieu. Lorsque Dieu se manifeste à la montagne, celle-ci s'effondre et Moïse perd connaissance.",
+      "passages": [
+        {
+          "reference": "El-araf (7:143)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 7:139-140",
+          "text": "139 Lorsque Moïse arriva à l’heure convenue et que Dieu lui eut parlé, il dit à Dieu : Seigneur, montre-toi à moi, afin que je te contemple. — Tu ne me verras pas, reprit Dieu : regarde plutôt la montagne ; si elle reste immobile à sa place, tu me verras. Et lorsque Dieu se manifesta sur la montagne, il la réduisit en poussière. Moïse tomba évanoui la face contre terre.\n140 Revenu à lui, il s’écria : Gloire à toi ! Je retourne à toi pénétré de repentir, et je suis le premier des croyants.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/7/143?translations=31",
+              "label": "Muhammad Hamidullah · 7:143"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-A'raf (7:143)",
+          "context": {
+            "before": "137 Souvenez-vous que nous vous avons délivrés des gens de Pharaon, qui vous accablaient de maux ; qui tuaient vos enfants mâles et n’épargnaient que vos filles. C’était une dure épreuve de la part de votre Seigneur.\n138 Nous donnâmes à Moïse un rendez-vous pour trente nuits, et nous les complétâmes par dix autres nuits, en sorte que le temps de son entretien avec Dieu fut de quarante nuits. Moïse dit alors à son frère Aaron : Remplace-moi auprès de mon peuple, agis avec justice, et ne suis point le sentier des méchants.",
+            "after": "141 O Moïse ! Dit le Seigneur, je t’ai choisi de préférence à tous les hommes pour porter mes messages et ma parole. Prends ce que je te donne, et sois reconnaissant.\n142 Nous avons tracé pour lui, sur des tables, des commandements sur toutes les matières et des explications détaillées de toutes choses. Reçois-les avec fermeté, et commande à ton peuple de les observer de son mieux. Je vous montrerai le séjour des criminels."
+          }
+        }
+      ]
+    }
+  }
+}

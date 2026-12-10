@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-an-nahl-16-93--al-muddaththir-74-38-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "God determines guidance and misguidance, while each soul is held accountable for its deeds.",
+  "explanation": "An-Nahl states that God leads astray and guides whom he wills, and that people will be questioned about their deeds. Al-Muddaththir holds each soul in pledge for what it earned.",
+  "passages": [
+    {
+      "reference": "An-Nahl (16:93)",
+      "book": "An-Nahl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Had Allah willed He could have made you (all) one nation, but He sendeth whom He will astray and guideth whom He will, and ye will indeed be asked of what ye used to do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "91 Fulfil the covenant of Allah when ye have covenanted, and break not your oaths after the asseveration of them, and after ye have made Allah surety over you. Lo! Allah knoweth what ye do\n92 And be not like unto her who unravelleth the thread, after she hath made it strong, to thin filaments, making your oaths a deceit between you because of a nation being more numerous than (another) nation. Allah only trieth you thereby, and He verily will explain to you on the Day of Resurrection that wherein ye differed",
+        "after": "94 Make not your oaths a deceit between you, lest a foot should slip after being firmly planted and ye should taste evil forasmuch as ye debarred (men) from the way of Allah, and yours should be an awful doom\n95 And purchase not a small gain at the price of Allah's covenant. Lo! that which Allah hath is better for you, if ye did but know"
+      }
+    },
+    {
+      "reference": "Al-Muddaththir (74:38)",
+      "book": "Al-Muddaththir",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Every soul is a pledge for its own deeds",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "36 As a warning unto men\n37 Unto him of you who will advance or hang back",
+        "after": "39 Save those who will stand on the right hand\n40 In gardens they will ask one another"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu détermine la guidée et l'égarement, tandis que chaque âme répond de ses actes.",
+      "explanation": "An-Nahl affirme que Dieu égare et guide qui il veut et que les humains seront interrogés sur leurs actes. Al-Muddaththir rend chaque âme responsable de ce qu'elle a acquis.",
+      "passages": [
+        {
+          "reference": "L’abeille (16:93)",
+          "book": "L’abeille",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 16:95",
+          "text": "Si Dieu avait voulu, il aurait fait de vous un seul peuple ; mais il égare celui qu’il veut, et dirige celui qu’il veut : un jour on vous demandera compte de vos actions.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/16",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/16/93?translations=31",
+              "label": "Muhammad Hamidullah · 16:93"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nahl (16:93)",
+          "context": {
+            "before": "93 Soyez fidèles au pacte de Dieu, vous qui l’avez conclu ; ne violez point les serments que vous avez faits solennellement. Vous avez pris Dieu pour caution, et il sait ce`que vous faites.\n94 Ne ressemblez point a cette femme qui a défait le fil qu’elle avait tordu solidement, ne faites point entre vous de serments perfides, parce que vous voyez qu’une troupe d’entre vous se trouve être plus nombreuse qu’une autre. Dieu cherche à vous éprouver à cet égard ; mais, au jour de la résurrection, il vous rappellera l’objet de vos différends.",
+            "after": "96 Ne vous servez point de vos serments comme d’un moyen de fraude, de peur que vos pieds, fermement posés, ne viennent à glisser, et que vous n’éprouviez le châtiment pour avoir détourné les autres du sentier de Dieu. Un supplice terrible vous serait réservé.\n97 N’allez point acheter avec le pacte de Dieu un objet d’infime valeur. Ce que Dieu tient en réserve vous sera plus avantageux, si vous avez de l’intelligence."
+          }
+        },
+        {
+          "reference": "Couvert de son manteau (74:38)",
+          "book": "Couvert de son manteau",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 74:41 · verset imprimé cité en entier",
+          "text": "Toute âme répond de ses œuvres ; mais les hommes de la droite",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/74",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/74/38?translations=31",
+              "label": "Muhammad Hamidullah · 74:38"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Muddaththir (74:38)",
+          "context": {
+            "before": "39 Que c’est un avertissement pour les hommes,\n40 Pour ceux d’entre vous qui marchent en avant, comme pour ceux qui restent en arrière.",
+            "after": "42 Entreront dans les jardins et s’interrogeront au sujet des coupables. Ils les interrogeront aussi eux-mêmes, en disant :\n43 Qui vous a conduits dans le sakar (l’enfer) ?"
+          }
+        }
+      ]
+    }
+  }
+}

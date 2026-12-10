@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-21-23-25-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes bodily retaliation according to the injury inflicted.",
+  "passages": [
+    {
+      "reference": "Exodus 21:23-25",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:23 But if any harm follows, then you must take life for life,\n21:24 eye for eye, tooth for tooth, hand for hand, foot for foot,\n21:25 burning for burning, wound for wound, and bruise for bruise.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:21 Notwithstanding, if his servant gets up after a day or two, he shall not be punished, for the servant is his property.\n21:22 “If men fight and hurt a pregnant woman so that she gives birth prematurely, and yet no harm follows, he shall be surely fined as much as the woman’s husband demands and the judges allow.",
+        "after": "21:26 “If a man strikes his servant’s eye, or his maid’s eye, and destroys it, he shall let him go free for his eye’s sake.\n21:27 If he strikes out his male servant’s tooth, or his female servant’s tooth, he shall let the servant go free for his tooth’s sake."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit des représailles corporelles proportionnelles aux blessures infligées.",
+      "passages": [
+        {
+          "reference": "Exode 21:23-25",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:23 Mais s’il y a un accident, tu donneras vie pour vie,\n21:24 œil pour œil, dent pour dent, main pour main, pied pour pied,\n21:25 brûlure pour brûlure, blessure pour blessure, meurtrissure pour meurtrissure.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 21:23-25",
+          "context": {
+            "before": "21:21 Mais s’il survit un jour ou deux, le maître ne sera point puni; car c’est son argent.\n21:22 Si des hommes se querellent, et qu’ils heurtent une femme enceinte, et la fassent accoucher, sans autre accident, ils seront punis d’une amende imposée par le mari de la femme, et qu’ils paieront devant les juges.",
+            "after": "21:26 Si un homme frappe l’œil de son esclave, homme ou femme, et qu’il lui fasse perdre l’œil, il le mettra en liberté, pour prix de son œil.\n21:27 Et s’il fait tomber une dent à son esclave, homme ou femme, il le mettra en liberté, pour prix de sa dent."
+          }
+        }
+      ]
+    }
+  }
+}

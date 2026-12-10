@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-7-3-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God announces that he will harden Pharaoh's heart and multiply judgments against Egypt.",
+  "passages": [
+    {
+      "reference": "Exodus 7:3-5",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:3 I will harden Pharaoh’s heart, and multiply my signs and my wonders in the land of Egypt.\n7:4 But Pharaoh will not listen to you, so I will lay my hand on Egypt, and bring out my armies, my people the children of Israel, out of the land of Egypt by great judgments.\n7:5 The Egyptians shall know that I am the LORD when I stretch out my hand on Egypt, and bring the children of Israel out from among them.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO07.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:1 The LORD said to Moses, “Behold, I have made you as God to Pharaoh; and Aaron your brother shall be your prophet.\n7:2 You shall speak all that I command you; and Aaron your brother shall speak to Pharaoh, that he let the children of Israel go out of his land.",
+        "after": "7:6 Moses and Aaron did so. As the LORD commanded them, so they did.\n7:7 Moses was eighty years old, and Aaron eighty-three years old, when they spoke to Pharaoh."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu annonce qu'il endurcira le cœur de Pharaon et multipliera les châtiments contre l'Égypte.",
+      "passages": [
+        {
+          "reference": "Exode 7:3-5",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:3 Et moi, j’endurcirai le cœur de Pharaon, et je multiplierai mes signes et mes miracles dans le pays d’Égypte.\n7:4 Pharaon ne vous écoutera point. Je mettrai ma main sur l’Égypte, et je ferai sortir du pays d’Égypte mes armées, mon peuple, les enfants d’Israël, par de grands jugements.\n7:5 Les Égyptiens connaîtront que je suis l’Éternel, lorsque j’étendrai ma main sur l’Égypte, et que je ferai sortir du milieu d’eux les enfants d’Israël.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO07.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 7:3-5",
+          "context": {
+            "before": "7:1 L’Éternel dit à Moïse: Vois, je te fais Dieu pour Pharaon: et Aaron, ton frère, sera ton prophète.\n7:2 Toi, tu diras tout ce que je t’ordonnerai; et Aaron, ton frère, parlera à Pharaon, pour qu’il laisse aller les enfants d’Israël hors de son pays.",
+            "after": "7:6 Moïse et Aaron firent ce que l’Éternel leur avait ordonné; ils firent ainsi.\n7:7 Moïse était âgé de quatre-vingts ans, et Aaron de quatre-vingt-trois ans, lorsqu’ils parlèrent à Pharaon."
+          }
+        }
+      ]
+    }
+  }
+}

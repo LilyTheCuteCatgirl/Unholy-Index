@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-1-kings-4-26--2-chronicles-9-25-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "Solomon's horse stalls number 40,000 or 4,000 in the received Hebrew text.",
+  "explanation": "The Hebrew text of Kings counts 40,000 stalls; Chronicles counts 4,000. Some translations of Kings give 4,000.",
+  "passages": [
+    {
+      "reference": "1 Kings 4:26",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Solomon had forty thousand stalls of horses for his chariots, and twelve thousand horsemen.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1KI04.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:24 For he had dominion over all on this side of the River, from Tiphsah even to Gaza, over all the kings on this side of the River; and he had peace on all sides around him.\n4:25 Judah and Israel lived safely, every man under his vine and under his fig tree, from Dan even to Beersheba, all the days of Solomon.",
+        "after": "4:27 Those officers provided food for King Solomon, and for all who came to King Solomon’s table, every man in his month. They let nothing be lacking.\n4:28 They also brought barley and straw for the horses and swift steeds to the place where the officers were, each man according to his duty."
+      }
+    },
+    {
+      "reference": "2 Chronicles 9:25",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Solomon had four thousand stalls for horses and chariots, and twelve thousand horsemen that he stationed in the chariot cities and with the king at Jerusalem.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2CH09.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:23 All the kings of the earth sought the presence of Solomon to hear his wisdom, which God had put in his heart.\n9:24 They each brought tribute: vessels of silver, vessels of gold, clothing, armor, spices, horses, and mules every year.",
+        "after": "9:26 He ruled over all the kings from the River even to the land of the Philistines, and to the border of Egypt.\n9:27 The king made silver as common in Jerusalem as stones, and he made cedars to be as abundant as the sycamore trees that are in the lowland."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le nombre de stalles de Salomon est de 40 000 ou 4 000 dans le texte hébreu reçu.",
+      "explanation": "Le texte hébreu des Rois compte 40 000 stalles ; les Chroniques en comptent 4 000. Certaines traductions des Rois indiquent 4 000.",
+      "passages": [
+        {
+          "reference": "1 Rois 4:26",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Salomon avait quarante mille crèches pour les chevaux destinés à ses chars, et douze mille cavaliers.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1KI04.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 4:26",
+          "context": {
+            "before": "4:24 Il dominait sur tout le pays de l’autre côté du fleuve, depuis Thiphsach jusqu’à Gaza, sur tous les rois de l’autre côté du fleuve. Et il avait la paix de tous les côtés alentour.\n4:25 Juda et Israël, depuis Dan jusqu’à Beer-Schéba, habitèrent en sécurité, chacun sous sa vigne et sous son figuier, tout le temps de Salomon.",
+            "after": "4:27 Les intendants pourvoyaient à l’entretien du roi Salomon et de tous ceux qui s’approchaient de sa table, chacun pendant son mois; ils ne laissaient manquer de rien.\n4:28 Ils faisaient aussi venir de l’orge et de la paille pour les chevaux et les coursiers dans le lieu où se trouvait le roi, chacun selon les ordres qu’il avait reçus."
+          }
+        },
+        {
+          "reference": "2 Chroniques 9:25",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Salomon avait quatre mille crèches pour les chevaux destinés à ses chars, et douze mille cavaliers qu’il plaça dans les villes où il tenait ses chars et à Jérusalem près du roi.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2CH09.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 9:25",
+          "context": {
+            "before": "9:23 Tous les rois de la terre cherchaient à voir Salomon, pour entendre la sagesse que Dieu avait mise dans son cœur.\n9:24 Et chacun d’eux apportait son présent, des objets d’argent et des objets d’or, des vêtements, des armes, des aromates, des chevaux et des mulets; et il en était ainsi chaque année.",
+            "after": "9:26 Il dominait sur tous les rois, depuis le fleuve jusqu’au pays des Philistins et jusqu’à la frontière d’Égypte.\n9:27 Le roi rendit l’argent aussi commun à Jérusalem que les pierres, et les cèdres aussi nombreux que les sycomores qui croissent dans la plaine."
+          }
+        }
+      ]
+    }
+  }
+}

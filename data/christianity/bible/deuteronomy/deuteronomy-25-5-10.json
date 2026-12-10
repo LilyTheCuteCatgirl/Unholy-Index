@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-25-5-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Requires levirate marriage under specified circumstances, with a refusal procedure for the deceased husband's brother.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 25:5-10",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25:5 If brothers dwell together, and one of them dies and has no son, the wife of the dead shall not be married outside to a stranger. Her husband’s brother shall go in to her, and take her as his wife, and perform the duty of a husband’s brother to her.\n25:6 It shall be that the firstborn whom she bears shall succeed in the name of his brother who is dead, that his name not be blotted out of Israel.\n25:7 If the man doesn’t want to take his brother’s wife, then his brother’s wife shall go up to the gate to the elders, and say, “My husband’s brother refuses to raise up to his brother a name in Israel. He will not perform the duty of a husband’s brother to me.”\n25:8 Then the elders of his city shall call him, and speak to him. If he stands and says, “I don’t want to take her,”\n25:9 then his brother’s wife shall come to him in the presence of the elders, and loose his sandal from off his foot, and spit in his face. She shall answer and say, “So shall it be done to the man who does not build up his brother’s house.”\n25:10 His name shall be called in Israel, “The house of him who had his sandal removed.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU25.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25:4 You shall not muzzle the ox when he treads out the grain.",
+        "after": "25:11 When men strive against each other, and the wife of one draws near to deliver her husband out of the hand of him who strikes him, and puts out her hand, and grabs him by his private parts,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Impose le lévirat dans certaines circonstances, avec procédure de refus pour le frère du défunt.",
+      "passages": [
+        {
+          "reference": "Deutéronome 25:5-10",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25:5 Lorsque des frères demeureront ensemble, et que l’un d’eux mourra sans laisser de fils, la femme du défunt ne se mariera point au-dehors avec un étranger, mais son beau-frère ira vers elle, la prendra pour femme, et l’épousera comme beau-frère.\n25:6 Le premier-né qu’elle enfantera succédera au frère mort et portera son nom, afin que ce nom ne soit pas effacé d’Israël.\n25:7 Si cet homme ne veut pas prendre sa belle-sœur, elle montera à la porte vers les anciens, et dira: Mon beau-frère refuse de relever en Israël le nom de son frère, il ne veut pas m’épouser par droit de beau-frère.\n25:8 Les anciens de la ville l’appelleront, et lui parleront. S’il persiste, et dit: Je ne veux pas la prendre,\n25:9 alors sa belle-sœur s’approchera de lui en présence des anciens, lui ôtera son soulier du pied, et lui crachera au visage. Et prenant la parole, elle dira: Ainsi sera fait à l’homme qui ne relève pas la maison de son frère.\n25:10 Et sa maison sera appelée en Israël la maison du déchaussé.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU25.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 25:5-10",
+          "context": {
+            "before": "25:4 Tu n’emmuselleras point le bœuf, quand il foulera le grain.",
+            "after": "25:11 Lorsque des hommes se querelleront ensemble, l’un avec l’autre, si la femme de l’un s’approche pour délivrer son mari de la main de celui qui le frappe, si elle avance la main et saisit ce dernier par les parties honteuses,"
+          }
+        }
+      ]
+    }
+  }
+}

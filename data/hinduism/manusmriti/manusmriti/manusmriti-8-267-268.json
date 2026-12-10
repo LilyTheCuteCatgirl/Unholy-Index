@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-267-268-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["caste-discrimination"],
+  "description": "Sets unequal defamation penalties according to caste.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.267-268",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "8:267 A Kshatriya, having defamed a Brahmana, shall be fined one hundred (panas); a Vaisya one hundred and fifty or two hundred; a Sudra shall suffer corporal punishment.\n8:268 A Brahmana shall be fined fifty (panas) for defaming a Kshatriya; in (the case of) a Vaisya the fine shall be twenty-five (panas); in (the case of) a Sudra twelve.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:265 If the boundary cannot be ascertained (by any evidence), let a righteous king with (the intention of) benefiting them (all), himself assign (his) land (to each); that is the settled rule.\n8:266 Thus the law for deciding boundary (disputes) has been fully declared, I will next propound the (manner of) deciding (cases of) defamation.",
+        "after": "8:269 For offences of twice-born men against those of equal caste (varna, the fine shall be) also twelve (panas); for speeches which ought not to be uttered, that (and every fine shall be) double.\n8:270 A once-born man (a Sudra), who insults a twice-born man with gross invective, shall have his tongue cut out; for he is of low origin."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Fixe des sanctions inégales pour diffamation selon la caste.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.267-268",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "8:267 Pour outrage à un Brahmane un Kchatriya payera cent (panas) d'amende ; un Vaisya cent cinquante ou deux cents ; un Soudra sera passible d'une peine corporelle.\n8:268 Pour outrage à un Kchatriya un Brahmane payera cinquante (panas) ; pour outrage à un Vaisya il payera la moitié de cinquante (panas) ; pour outrage à un Soudra (il payera) douze (panas).",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.267-268",
+          "context": {
+            "before": "8:265 Quand la limite ne peut être déterminée (par des marques ou des témoignages), un roi équitable, dans l'intérêt des (deux parties) fixera lui-même (la portion de) terre (qui revient à chacune) ; telle est la règle.\n8:266 Ainsi a été déclarée en entier la loi relative à la délimitation des bornes; je vais maintenant exposer les décisions relatives aux outrages.",
+            "after": "8:269 En cas d'offense d'un Dvidja envers quelqu'un de même caste (l'amende sera) aussi de douze (panas) ; pour des propos malséants elle sera doublée.\n8:270 Un homme de la dernière caste qui adresse des insultes grossières à des Dvidjas mérite qu'on lui coupe la langue ; car son extraction est vile."
+          }
+        }
+      ]
+    }
+  }
+}

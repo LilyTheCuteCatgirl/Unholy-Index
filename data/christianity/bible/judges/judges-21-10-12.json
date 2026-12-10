@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-judges-21-10-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "Israelites kill the inhabitants of Jabesh-gilead except virgin girls, who are taken as wives for Benjaminites.",
+  "passages": [
+    {
+      "reference": "Judges 21:10-12",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:10 The congregation sent twelve thousand of the most valiant men there, and commanded them, saying, “Go and strike the inhabitants of Jabesh Gilead with the edge of the sword, with the women and the little ones.\n21:11 This is the thing that you shall do: you shall utterly destroy every male, and every woman who has lain with a man.”\n21:12 They found among the inhabitants of Jabesh Gilead four hundred young virgins who had not known man by lying with him; and they brought them to the camp to Shiloh, which is in the land of Canaan.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JDG21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:8 They said, “What one is there of the tribes of Israel who didn’t come up to the LORD to Mizpah?” Behold, no one came from Jabesh Gilead to the camp to the assembly.\n21:9 For when the people were counted, behold, there were none of the inhabitants of Jabesh Gilead there.",
+        "after": "21:13 The whole congregation sent and spoke to the children of Benjamin who were in the rock of Rimmon, and proclaimed peace to them.\n21:14 Benjamin returned at that time; and they gave them the women whom they had saved alive of the women of Jabesh Gilead. There still weren’t enough for them."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Israélites massacrent Jabès en Galaad, sauf les filles vierges données comme épouses aux Benjaminites.",
+      "passages": [
+        {
+          "reference": "Juges 21:10-12",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:10 Alors l’assemblée envoya contre eux douze mille soldats, en leur donnant cet ordre: Allez, et frappez du tranchant de l’épée les habitants de Jabès en Galaad, avec les femmes et les enfants.\n21:11 Voici ce que vous ferez: vous dévouerez par interdit tout mâle et toute femme qui a connu la couche d’un homme.\n21:12 Ils trouvèrent parmi les habitants de Jabès en Galaad quatre cents jeunes filles vierges qui n’avaient point connu d’homme en couchant avec lui, et ils les amenèrent dans le camp à Silo, qui est au pays de Canaan.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JDG21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 21:10-12",
+          "context": {
+            "before": "21:8 Ils dirent donc: Y a-t-il quelqu’un d’entre les tribus d’Israël qui ne soit pas monté vers l’Éternel à Mitspa? Et voici, personne de Jabès en Galaad n’était venu au camp, à l’assemblée.\n21:9 On fit le dénombrement du peuple, et il n’y avait là aucun des habitants de Jabès en Galaad.",
+            "after": "21:13 Toute l’assemblée envoya des messagers pour parler aux fils de Benjamin qui étaient au rocher de Rimmon, et pour leur annoncer la paix.\n21:14 En ce temps-là, les Benjamites revinrent, et on leur donna les femmes à qui l’on avait laissé la vie parmi les femmes de Jabès en Galaad. Mais il n’y en avait pas assez pour eux."
+          }
+        }
+      ]
+    }
+  }
+}

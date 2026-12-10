@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-samuel-12-11-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["sexual-ethics"],
+  "description": "God announces that David's wives will be sexually taken by another man as punishment for David.",
+  "passages": [
+    {
+      "reference": "2 Samuel 12:11-12",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:11 “This is what the LORD says: ‘Behold, I will raise up evil against you out of your own house; and I will take your wives before your eyes and give them to your neighbor, and he will lie with your wives in the sight of this sun.\n12:12 For you did this secretly, but I will do this thing before all Israel, and before the sun.’”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2SA12.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:9 Why have you despised the LORD’s word, to do that which is evil in his sight? You have struck Uriah the Hittite with the sword, have taken his wife to be your wife, and have slain him with the sword of the children of Ammon.\n12:10 Now therefore the sword will never depart from your house, because you have despised me and have taken Uriah the Hittite’s wife to be your wife.’",
+        "after": "12:13 David said to Nathan, “I have sinned against the LORD.” Nathan said to David, “The LORD also has put away your sin. You will not die.\n12:14 However, because by this deed you have given great occasion to the LORD’s enemies to blaspheme, the child also who is born to you will surely die.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu annonce que les femmes de David seront prises sexuellement par un autre homme pour punir David.",
+      "passages": [
+        {
+          "reference": "2 Samuel 12:11-12",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:11 Ainsi parle l’Éternel: Voici, je vais faire sortir de ta maison le malheur contre toi, et je vais prendre sous tes yeux tes propres femmes pour les donner à un autre, qui couchera avec elles à la vue de ce soleil.\n12:12 Car tu as agi en secret; et moi, je ferai cela en présence de tout Israël et à la face du soleil.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2SA12.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 12:11-12",
+          "context": {
+            "before": "12:9 Pourquoi donc as-tu méprisé la parole de l’Éternel, en faisant ce qui est mal à ses yeux? Tu as frappé de l’épée Urie, le Héthien; tu as pris sa femme pour en faire ta femme, et lui, tu l’as tué par l’épée des fils d’Ammon.\n12:10 Maintenant, l’épée ne s’éloignera jamais de ta maison, parce que tu m’as méprisé, et parce que tu as pris la femme d’Urie, le Héthien, pour en faire ta femme.",
+            "after": "12:13 David dit à Nathan: J’ai péché contre l’Éternel! Et Nathan dit à David: L’Éternel pardonne ton péché, tu ne mourras point.\n12:14 Mais, parce que tu as fait blasphémer les ennemis de l’Éternel, en commettant cette action, le fils qui t’est né mourra."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-mu-minun-23-5-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["sexual-ethics", "slavery"],
+  "description": "The passage praises sexual restraint and exempts relations with spouses and enslaved women. Kazimirski explicitly calls the latter “esclaves.”",
+  "passages": [
+    {
+      "reference": "Al-Mu'minun (23:5-7)",
+      "book": "Al-Mu'minun",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "5 And who guard their modesty\n6 Save from their wives or the (slaves) that their right hands possess, for then they are not blameworthy\n7 But whoso craveth beyond that, such are transgressors",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3 And who shun vain conversation\n4 And who are payers of the poor-due",
+        "after": "8 And who are shepherds of their pledge and their covenant\n9 And who pay heed to their prayers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage loue la retenue sexuelle et en excepte les rapports avec les épouses et les femmes détenues en esclavage. Kazimirski emploie expressément le mot « esclaves ».",
+      "passages": [
+        {
+          "reference": "Les croyants (23:5-7)",
+          "book": "Les croyants",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 23:5-7",
+          "text": "5 Qui savent commander à leurs appétits charnels,\n6 Et qui bornent leurs jouissances à leurs femmes et aux esclaves que leur a procurées leur main droite ; dans ce cas ils ne sont point à blâmer.\n7 Mais celui qui porte ses désirs au delà est transgresseur.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/23",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/23/5-7?translations=31",
+              "label": "Muhammad Hamidullah · 23:5–7"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mu'minun (23:5-7)",
+          "context": {
+            "before": "3 Qui évitent toute parole déshonnête,\n4 Qui font l’aumône,",
+            "after": "8 Ceux qui gardent les dépôts confiés à leurs soins et les engagements,\n9 Qui observent les heures de la prière,"
+          }
+        }
+      ]
+    }
+  }
+}

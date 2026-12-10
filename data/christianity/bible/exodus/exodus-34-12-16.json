@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-34-12-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "Orders destruction of other peoples' religious objects and warns against religious intermarriage.",
+  "passages": [
+    {
+      "reference": "Exodus 34:12-16",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "34:12 Be careful, lest you make a covenant with the inhabitants of the land where you are going, lest it be for a snare among you;\n34:13 but you shall break down their altars, and dash in pieces their pillars, and you shall cut down their Asherah poles;\n34:14 for you shall worship no other god; for the LORD, whose name is Jealous, is a jealous God.\n34:15 “Don’t make a covenant with the inhabitants of the land, lest they play the prostitute after their gods, and sacrifice to their gods, and one call you and you eat of his sacrifice;\n34:16 and you take of their daughters to your sons, and their daughters play the prostitute after their gods, and make your sons play the prostitute after their gods.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO34.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "34:11 Observe that which I command you today. Behold, I will drive out before you the Amorite, the Canaanite, the Hittite, the Perizzite, the Hivite, and the Jebusite.",
+        "after": "34:17 “You shall make no cast idols for yourselves."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de détruire les objets religieux d'autres peuples et met en garde contre les mariages interreligieux.",
+      "passages": [
+        {
+          "reference": "Exode 34:12-16",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "34:12 Garde-toi de faire alliance avec les habitants du pays où tu dois entrer, de peur qu’ils ne soient un piège pour toi.\n34:13 Au contraire, vous renverserez leurs autels, vous briserez leurs statues, et vous abattrez leurs idoles.\n34:14 Tu ne te prosterneras point devant un autre dieu; car l’Éternel porte le nom de jaloux, il est un Dieu jaloux.\n34:15 Garde-toi de faire alliance avec les habitants du pays, de peur que, se prostituant à leurs dieux et leur offrant des sacrifices, ils ne t’invitent, et que tu ne manges de leurs victimes;\n34:16 de peur que tu ne prennes de leurs filles pour tes fils, et que leurs filles, se prostituant à leurs dieux, n’entraînent tes fils à se prostituer à leurs dieux.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO34.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 34:12-16",
+          "context": {
+            "before": "34:11 Prends garde à ce que je t’ordonne aujourd’hui. Voici, je chasserai devant toi les Amoréens, les Cananéens, les Héthiens, les Phéréziens, les Héviens et les Jébusiens.",
+            "after": "34:17 Tu ne te feras point de dieu en fonte."
+          }
+        }
+      ]
+    }
+  }
+}

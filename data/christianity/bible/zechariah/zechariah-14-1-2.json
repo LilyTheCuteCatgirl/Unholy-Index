@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-zechariah-14-1-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["sexual-ethics"],
+  "description": "God gathers nations against Jerusalem in a prophecy that includes sexual violence against women.",
+  "passages": [
+    {
+      "reference": "Zechariah 14:1-2",
+      "book": "Zechariah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14:1 Behold, a day of the LORD comes, when your plunder will be divided within you.\n14:2 For I will gather all nations against Jerusalem to battle; and the city will be taken, the houses rifled, and the women ravished. Half of the city will go out into captivity, and the rest of the people will not be cut off from the city.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ZEC14.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "14:3 Then the LORD will go out and fight against those nations, as when he fought in the day of battle.\n14:4 His feet will stand in that day on the Mount of Olives, which is before Jerusalem on the east; and the Mount of Olives will be split in two from east to west, making a very great valley. Half of the mountain will move toward the north, and half of it toward the south."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu rassemble les nations contre Jérusalem dans une prophétie comprenant des violences sexuelles contre les femmes.",
+      "passages": [
+        {
+          "reference": "Zacharie 14:1-2",
+          "book": "Zacharie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14:1 Voici, le jour de l’Éternel arrive, Et tes dépouilles seront partagées au milieu de toi.\n14:2 Je rassemblerai toutes les nations pour qu’elles attaquent Jérusalem; La ville sera prise, les maisons seront pillées, et les femmes violées; La moitié de la ville ira en captivité, Mais le reste du peuple ne sera pas exterminé de la ville.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ZEC14.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Zechariah 14:1-2",
+          "context": {
+            "after": "14:3 L’Éternel paraîtra, et il combattra ces nations, Comme il combat au jour de la bataille.\n14:4 Ses pieds se poseront en ce jour sur la montagne des oliviers, Qui est vis-à-vis de Jérusalem, du côté de l’orient; La montagne des oliviers se fendra par le milieu, à l’orient et à l’occident, Et il se formera une très grande vallée: Une moitié de la montagne reculera vers le septentrion, Et une moitié vers le midi."
+          }
+        }
+      ]
+    }
+  }
+}

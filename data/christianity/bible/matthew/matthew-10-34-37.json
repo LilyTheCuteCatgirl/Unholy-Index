@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-matthew-10-34-37-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "Jesus describes his mission as bringing family division and demands loyalty above family ties.",
+  "passages": [
+    {
+      "reference": "Matthew 10:34-37",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:34 “Don’t think that I came to send peace on the earth. I didn’t come to send peace, but a sword.\n10:35 For I came to set a man at odds against his father, and a daughter against her mother, and a daughter-in-law against her mother-in-law.\n10:36 A man’s foes will be those of his own household.\n10:37 He who loves father or mother more than me is not worthy of me; and he who loves son or daughter more than me isn’t worthy of me.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT10.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:33 But whoever denies me before men, I will also deny him before my Father who is in heaven.",
+        "after": "10:38 He who doesn’t take his cross and follow after me isn’t worthy of me."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus décrit une mission divisant les familles et exige une loyauté supérieure aux liens familiaux.",
+      "passages": [
+        {
+          "reference": "Matthieu 10:34-37",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:34 Ne croyez pas que je sois venu apporter la paix sur la terre; je ne suis pas venu apporter la paix, mais l’épée.\n10:35 Car je suis venu mettre la division entre l’homme et son père, entre la fille et sa mère, entre la belle-fille et sa belle-mère;\n10:36 et l’homme aura pour ennemis les gens de sa maison.\n10:37 Celui qui aime son père ou sa mère plus que moi n’est pas digne de moi, et celui qui aime son fils ou sa fille plus que moi n’est pas digne de moi;",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT10.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 10:34-37",
+          "context": {
+            "before": "10:33 mais quiconque me reniera devant les hommes, je le renierai aussi devant mon Père qui est dans les cieux.",
+            "after": "10:38 celui qui ne prend pas sa croix, et ne me suit pas, n’est pas digne de moi."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-89-91-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Orders fighting and killing certain hostile defectors, while exempting those who withdraw from fighting or have treaty protection.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:89-91)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "89 They long that ye should disbelieve even as they disbelieve, that ye may be upon a level (with them). So choose not friends from them till they forsake their homes in the way of Allah; if they turn back (to enmity) then take them and kill them wherever ye find them, and choose no friend nor helper from among them\n90 Except those who seek refuge with a people between whom and you there is a covenant, or (those who) come unto you because their hearts forbid them to make war on you or make war on their own folk. Had Allah willed He could have given them power over you so that assuredly they would have fought you. So, if they hold aloof from you and wage not war against you and offer you peace, Allah alloweth you no way against them\n91 Ye will find others who desire that they should have security from you, and security from their own folk. So often as they are returned to hostility they are plunged therein. If they keep not aloof from you nor offer you peace nor hold their hands, then take them and kill them wherever ye find them. Against such We have given you clear warrant",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "87 Allah! There is no Allah save Him. He gathereth you all unto a Day of Resurrection whereof there is no doubt. Who is more true in statement than Allah\n88 What aileth you that ye are become two parties regarding the hypocrites, when Allah cast them back (to disbelief) because of what they earned? Seek ye to guide him whom Allah hath sent astray? He whom Allah sendeth astray, for him thou (O MUhammad) canst not find a road",
+        "after": "92 It is not for a believer to kill a believer unless (it be) by mistake. He who hath killed a believer by mistake must set free a believing slave, and pay the blood-money to the family of the slain, unless they remit it as a charity. If he (the victim) be of a people hostile unto you, and he is a believer, then (the penance is) to set free a believing slave. And if he cometh of a folk between whom and you there is a covenant, then the blood-money must be paid unto his folk and (also) a believing slave must be set free. And whoso hath not the wherewithal must fast two consecutive months. A penance from Allah. Allah is Knower, Wise\n93 Whoso slayeth a believer of set purpose, his reward is hell for ever. Allah is wroth against him and He hath cursed him and prepared for him an awful doom"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de combattre et tuer certains déserteurs hostiles, sauf ceux cessant le combat ou protégés par un traité.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:89-91)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:91-93",
+          "text": "91 Ils ont voulu vous rendre infidèles comme eux, afin que vous soyez tous égaux. Ne formez point de liaisons avec eux jusqu’à ce qu’ils aient quitté leur pays pour la cause du Seigneur. S’ils retournent réellement et d’une manière avouée à l’infidélité, saisissez-les et mettez-les à mort partout où vous les trouverez. Ne cherchez parmi eux ni protecteur ni ami ;\n92 Excepté ceux qui chercheraient un asile chez vos alliés, et ceux qui sont forcés de vous faire la guerre ou de la faire à leur propre tribu. Si Dieu avait voulu, il leur aurait donné l’avantage sur vous, et ils vous combattraient sans cesse. S’ils cessent de porter les armes contre vous, et s’ils vous offrent la paix, Dieu vous défend de les attaquer.\n93 Vous en trouverez d’autres qui chercheront à gagner également votre confiance et celle de leur nation. Chaque fois qu’ils retourneront au désordre, ils seront défaits. S’ils ne se mettent pas à l’écart, s’ils ne vous offrent pas la paix et ne s’abstiennent pas de vous combattre, saisissez-les et mettez-les à mort partout où vous les trouverez. Nous vous donnons sur eux un pouvoir absolu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/89-91?translations=31",
+              "label": "Muhammad Hamidullah · 4:89–91"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:89-91)",
+          "context": {
+            "before": "89 Dieu est le seul Dieu. Il vous rassemblera au jour de la résurrection. Il n’y a point de doute là-dessus. Et qui est plus vrai dans ses paroles que Dieu ?\n90 Pourquoi êtes-vous divisés en deux partis au sujet des hypocrites ? Dieu les a refoulés parmi les infidèles pour prix de leur action. Voulez-vous conduire ceux que Dieu a égarés Tu ne trouveras point de sentier pour celui que Dieu égare.",
+            "after": "94 Pourquoi un croyant tuerait-il un autre croyant, sauf si c’est involontairement ? Celui qui en tuera un involontairement sera tenu d’affranchir un esclave croyant et de payer à la famille du mort le prix du sang fixé par la loi, à moins que la famille ne fasse convertir cette somme en aumône. Pour la mort d’un croyant d’une nation ennemie, on donnera la liberté à un esclave croyant. Pour la mort d’un individu d’une nation alliée, on affranchira un esclave croyant, et on payera à la famille du mort la somme prescrite. Celui qui ne trouvera pas d’esclave à racheter jeûnera deux mois de suite. Voilà les expiations établies par Dieu le savant, le sage.\n95 Celui qui tuera un croyant volontairement aura l’enfer pour récompense ; il y demeurera éternellement. Dieu, irrité contre lui, le maudira et le condamnera à un supplice terrible."
+          }
+        }
+      ]
+    }
+  }
+}

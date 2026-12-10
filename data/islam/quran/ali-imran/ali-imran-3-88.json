@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ali-imran-3-88-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Says punishment will not be lightened or postponed for the condemned described in the preceding verses.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:88)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "They will abide therein. Their doom will not be lightened, neither will they be reprieved",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "86 How shall Allah guide a people who disbelieved after their belief and (after) they bore witness that the messenger is true and after clear proofs (of Allah's Sovereignty) had come unto them. And Allah guideth not wrongdoing folk\n87 As for such, their guerdon is that on them rests the curse of Allah and of angels and of men combined",
+        "after": "89 Save those who afterward repent and do right. Lo! Allah is Forgiving, Merciful\n90 Lo! those who disbelieve after their (profession of) belief, and afterward grow violent in disbelief: their repentance will not be accepted. And such are those who are astray"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déclare que le châtiment des condamnés des versets précédents ne sera ni allégé ni reporté.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:88)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 3:82",
+          "text": "Ils en seront éternellement couverts. Leur supplice ne s’adoucira point, et Dieu ne jettera pas un seul regard sur eux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/3/88?translations=31",
+              "label": "Muhammad Hamidullah · 3:88"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ali 'Imran (3:88)",
+          "context": {
+            "before": "80 Comment Dieu dirigerait-il dans le sentier droit ceux qui, après avoir cru et rendu témoignage à la vérité de l’apôtre, après avoir été témoins des signes, retournent à l’infidélité ? Dieu ne conduit point les pervers.\n81 Leur récompense sera la malédiction de Dieu, des anges et de tous les hommes.",
+            "after": "83 Il n’en sera pas de même de ceux qui reviendront au Seigneur par leur repentir et qui feront le bien, car Dieu est indulgent et miséricordieux.\n84 Ceux qui redeviennent infidèles après avoir cru, et qui ne font ensuite qu’accroître leur infidélité, le repentir de ceux-là ne sera point accueilli, et ils resteront dans l’égarement."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-kings-22-19-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["deception"],
+  "description": "A vision depicts God authorizing a lying spirit to deceive Ahab through his prophets.",
+  "passages": [
+    {
+      "reference": "1 Kings 22:19-23",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:19 Micaiah said, “Therefore hear the LORD’s word. I saw the LORD sitting on his throne, and all the army of heaven standing by him on his right hand and on his left.\n22:20 The LORD said, ‘Who will entice Ahab, that he may go up and fall at Ramoth Gilead?’ One said one thing, and another said another.\n22:21 A spirit came out and stood before the LORD, and said, ‘I will entice him.’\n22:22 The LORD said to him, ‘How?’ He said, ‘I will go out and will be a lying spirit in the mouth of all his prophets.’ He said, ‘You will entice him, and will also prevail. Go out and do so.’\n22:23 Now therefore, behold, the LORD has put a lying spirit in the mouth of all these your prophets; and the LORD has spoken evil concerning you.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1KI22.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22:18 The king of Israel said to Jehoshaphat, “Didn’t I tell you that he would not prophesy good concerning me, but evil?”",
+        "after": "22:24 Then Zedekiah the son of Chenaanah came near and struck Micaiah on the cheek, and said, “Which way did the LORD’s Spirit go from me to speak to you?”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une vision représente Dieu autorisant un esprit de mensonge à tromper Achab par ses prophètes.",
+      "passages": [
+        {
+          "reference": "1 Rois 22:19-23",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:19 Et Michée dit: Écoute donc la parole de l’Éternel! J’ai vu l’Éternel assis sur son trône, et toute l’armée des cieux se tenant auprès de lui, à sa droite et à sa gauche.\n22:20 Et l’Éternel dit: Qui séduira Achab, pour qu’il monte à Ramoth en Galaad et qu’il y périsse? Ils répondirent l’un d’une manière, l’autre d’une autre.\n22:21 Et un esprit vint se présenter devant l’Éternel, et dit: Moi, je le séduirai. L’Éternel lui dit: Comment?\n22:22 Je sortirai, répondit-il, et je serai un esprit de mensonge dans la bouche de tous ses prophètes. L’Éternel dit: Tu le séduiras, et tu en viendras à bout; sors, et fais ainsi!\n22:23 Et maintenant, voici, l’Éternel a mis un esprit de mensonge dans la bouche de tous tes prophètes qui sont là. Et l’Éternel a prononcé du mal contre toi.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1KI22.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 22:19-23",
+          "context": {
+            "before": "22:18 Le roi d’Israël dit à Josaphat: Ne te l’ai-je pas dit? Il ne prophétise sur moi rien de bon, il ne prophétise que du mal.",
+            "after": "22:24 Alors Sédécias, fils de Kenaana, s’étant approché, frappa Michée sur la joue, et dit: Par où l’esprit de l’Éternel est-il sorti de moi pour te parler?"
+          }
+        }
+      ]
+    }
+  }
+}

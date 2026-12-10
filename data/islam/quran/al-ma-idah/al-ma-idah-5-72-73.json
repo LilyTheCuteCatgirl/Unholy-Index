@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ma-idah-5-72-73-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Condemns beliefs in Christ's divinity and formulations of divine plurality, threatening punishment.",
+  "passages": [
+    {
+      "reference": "Al-Ma'idah (5:72-73)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "72 They surely disbelieve who say: Lo! Allah is the Messiah, son of Mary. The Messiah (himself) said: O Children of Israel, worship Allah, my Lord and your Lord. Lo! whoso ascribeth partners unto Allah, for him Allah hath forbidden paradise. His abode is the Fire. For evil-doers there will be no helpers\n73 They surely disbelieve who say: Lo! Allah is the third of three; when there is no Allah save the One Allah. If they desist not from so saying a painful doom will fall on those of them who disbelieve",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "70 We made a covenant of old with the Children of Israel and We sent unto them messengers. As often as a messenger came unto them with that which their souls desired not (they became rebellious). Some (of them) they denied and some they slew\n71 They thought no harm would come of it, so they were wilfully blind and deaf. And afterward Allah turned (in mercy) toward them. Now (even after that) are many of them wilfully blind and deaf. Allah is Seer of what they do",
+        "after": "74 Will they not rather turn unto Allah and seek forgiveness of Him? For Allah is Forgiving, Merciful\n75 The Messiah, son of Mary, was no other than a messenger, messengers (the like of whom) had passed away before him. And his mother was a saintly woman. And they both used to eat (earthly) food. See how We make the revelations clear for them, and see how they are turned away"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Condamne la divinité du Christ et les formulations de pluralité divine, menaçant de châtiment.",
+      "passages": [
+        {
+          "reference": "La Table (5:72-73)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 5:76-77",
+          "text": "76 Infidèle est celui qui dit : Dieu, c’est le Messie, fils de Marie. Le Messie n’a-t-il pas dit lui-même : Ô enfants d’Israël, adorez Dieu qui est mon Seigneur et le vôtre ? Quiconque associe à Dieu d’autres dieux, Dieu lui interdira l’entrée du Jardin, et sa demeure sera le feu. Les pervers n’auront plus de secours à attendre.\n77 Infidèle est celui qui dit : Dieu est un troisième de la trinité, pendant qu’il n’y a point de Dieu si ce n’est le Dieu unique. S’ils ne cessent pas… certes, un châtiment douloureux atteindra les infidèles.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/5/72-73?translations=31",
+              "label": "Muhammad Hamidullah · 5:72–73"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ma'idah (5:72-73)",
+          "context": {
+            "before": "74 Nous avons accepté l’alliance des enfants d’Israël, et nous leur avons envoyé des prophètes ; toutes les fois que les prophètes leur annonçaient les vérités que rejetaient leurs penchants, ils accusaient les uns d’imposture et assassinaient les autres.\n75 Ils ont pensé qu’il n’en surgira aucun mal ; Ils sont donc devenus aveugles et sourds. Le Seigneur leur a pardonné ; un grand nombre d’entre eux devinrent sourds et aveugles de nouveau ; Mais Dieu voit bien ce qu’ils font.",
+            "after": "78 Ne retourneront-ils pas au Seigneur, n’imploreront-ils pas son pardon ? Il est indulgent et miséricordieux.\n79 Le Messie, fils de Marie, n’est qu’un apôtre ; d’autres apôtres l’ont précédé. Sa mère était juste. Ils se nourrissaient de mets. Vous voyez comme nous leur expliquons ces signes de Dieu, et vous voyez aussi comme ils s’en détournent."
+          }
+        }
+      ]
+    }
+  }
+}

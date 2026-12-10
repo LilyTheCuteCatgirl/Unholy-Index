@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-374-378-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["caste-discrimination"],
+  "description": "Sets caste-dependent penalties for intercourse, including death, mutilation or fines.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.374-378",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "8:374 A Sudra who has intercourse with a woman of a twice-born caste (varna), guarded or unguarded, (shall be punished in the following manner): if she was unguarded, he loses the part (offending) and all his property; if she was guarded, everything (even his life).\n8:375 (For intercourse with a guarded Brahmana a Vaisya shall forfeit all his property after imprisonment for a year; a Kshatriya shall be fined one thousand (panas) and be shaved with the urine (of an ass).\n8:376 If a Vaisya or a Kshatriya has connexion with an unguarded Brahmana, let him fine the Vaisya five hundred (panas) and the Kshatriya one thousand.\n8:377 But even these two, if they offend with a Brahmani (not only) guarded (but the wife of an eminent man), shall be punished like a Sudra or be burnt in a fire of dry grass.\n8:378 A Brahmana who carnally knows a guarded Brahmani against her will, shall be fined one thousand (panas); but he shall be made to pay five hundred, if he had connexion with a willing one.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:373 On a man (once) convicted, who is (again) accused within a year, a double fine (must be inflicted); even thus (must the fine be doubled) for (repeated) intercourse with a Vratya and a Kandali.",
+        "after": "8:379 Tonsure (of the head) is ordained for a Brahmana (instead of) capital punishment; but (men of) other castes shall suffer capital punishment."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Fixe selon la caste des sanctions pour les rapports sexuels, dont la mort, la mutilation ou des amendes.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.374-378",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "8:374 Un Soudra qui a des relations avec une femme d'une des trois premières castes, gardée ou non gardée, perd le membre (coupable) et tous ses (biens) si elle n'était pas gardée, et (il perd) tout (la vie et la fortune) si elle l'était.\n8:375 (Pour adultère avec une Brâhmanî gardée), un Vaisya sera condamné à (perdre) tous ses (biens) après (avoir subi) un emprisonnement d'un an, un Kchatriya payera une amende de mille (panas) et aura la tête rasée avec de l'urine (d'âne).\n8:376 Si un Vaisya ou un Kchatriya a des relations avec une Brâhmanî non gardée, que (le roi) fasse payer cinq cents (panas) au Vaisya et mille au Kchatriya.\n8:377 Mais l'un et l'autre, (s'ils) ont des relations avec une Brâhmanî gardée, devront être punis comme un Soudra ou brûlés sur un feu d'herbes sèches.\n8:378 Un Brahmane qui use par force d'une Brâhmanî gardée payera une amende de mille (panas) ; il en payera cinq cents (si la femme) avec laquelle il a eu des relations était consentante.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.374-378",
+          "context": {
+            "before": "8:373 Pour un coupable (d'adultère) accusé de (récidive dans la même) année, l'amende sera double; il en sera de même pour avoir cohabité (avec récidive) avec une Vrâtyâ ou une femme de caste méprisée.",
+            "after": "8:379 Pour un Brahmane, la tonsure remplace la peine capitale, (tandis que) les autres castes sont passibles de la peine de mort."
+          }
+        }
+      ]
+    }
+  }
+}

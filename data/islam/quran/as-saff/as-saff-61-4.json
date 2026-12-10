@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-as-saff-61-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Praises those who fight in God's cause in organized ranks.",
+  "passages": [
+    {
+      "reference": "As-Saff (61:4)",
+      "book": "As-Saff",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! Allah loveth them who battle for His cause in ranks, as if they were a solid structure",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2 O ye who believe! Why say ye that which ye do not\n3 It is most hateful in the sight of Allah that ye say that which ye do not",
+        "after": "5 And (remember) when Moses said unto his people: O my people! Why persecute ye me, when ye well know that I am Allah's messenger unto you? So when they went astray Allah sent their hearts astray. And Allah guideth not the evil-living folk\n6 And when Jesus son of Mary said: O Children of Israel! Lo! I am the messenger of Allah unto you, confirming that which was (revealed) before me in the Torah, and bringing good tidings of a messenger who cometh after me, whose name is the Praised One. Yet when he hath come unto them with clear proofs, they say: This is mere magic"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Loue ceux qui combattent pour Dieu en rangs organisés.",
+      "passages": [
+        {
+          "reference": "Ordre de bataille (61:4)",
+          "book": "Ordre de bataille",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 61:4",
+          "text": "Il aime ceux qui combattent en ORDRE dans son sentier, et qui sont fermes comme un édifice solide.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/61",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/61/4?translations=31",
+              "label": "Muhammad Hamidullah · 61:4"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "As-Saff (61:4)",
+          "context": {
+            "before": "2 O croyants ! pourquoi dites-vous ce que vous ne faites pas ?\n3 Grande est la haine de Dieu contre ceux qui disent ce qu’ils ne font pas.",
+            "after": "5 Moïse disait à son peuple : O mon peuple ! pourquoi me causez-vous de la peine ? Je suis l’apôtre de Dieu envoyé vers vous, vous le savez bien. Mais, lorsqu’ils dévièrent de la droite voie, Dieu fit dévier leurs cœurs, car Dieu ne dirige pas les transgresseurs.\n6 Jésus, fils de Marie, disait à son peuple : O enfants d’Israël je suis l’apôtre de Dieu envoyé vers vous, pour confirmer le Pentateuque qui vous a été donné avant moi, et pour vous annoncer la venue d’un apôtre après moi, dont le nom sera Ahmed. Et lorsqu’il (Jésus) leur fit voir des signes évidents, ils disaient : c’est de la magie manifeste."
+          }
+        }
+      ]
+    }
+  }
+}

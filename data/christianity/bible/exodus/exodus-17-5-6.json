@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-exodus-17-5-6-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports water flowing from a rock struck by Moses.",
+  "explanation": "God tells Moses to strike a rock at Horeb with his staff; water comes out for the people to drink.",
+  "passages": [
+    {
+      "reference": "Exodus 17:5-6",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17:5 The LORD said to Moses, “Walk on before the people, and take the elders of Israel with you, and take the rod in your hand with which you struck the Nile, and go.\n17:6 Behold, I will stand before you there on the rock in Horeb. You shall strike the rock, and water will come out of it, that the people may drink.” Moses did so in the sight of the elders of Israel.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO17.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "17:3 The people were thirsty for water there; so the people murmured against Moses, and said, “Why have you brought us up out of Egypt, to kill us, our children, and our livestock with thirst?”\n17:4 Moses cried to the LORD, saying, “What shall I do with these people? They are almost ready to stone me.”",
+        "after": "17:7 He called the name of the place Massah, and Meribah, because the children of Israel quarreled, and because they tested the LORD, saying, “Is the LORD among us, or not?”\n17:8 Then Amalek came and fought with Israel in Rephidim."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que de l'eau jaillit d'un rocher frappé par Moïse.",
+      "explanation": "Dieu demande à Moïse de frapper un rocher à Horeb avec son bâton ; de l'eau en sort pour que le peuple boive.",
+      "passages": [
+        {
+          "reference": "Exode 17:5-6",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17:5 L’Éternel dit à Moïse: Passe devant le peuple, et prends avec toi des anciens d’Israël; prends aussi dans ta main ta verge avec laquelle tu as frappé le fleuve, et marche!\n17:6 Voici, je me tiendrai devant toi sur le rocher d’Horeb; tu frapperas le rocher, et il en sortira de l’eau, et le peuple boira. Et Moïse fit ainsi, aux yeux des anciens d’Israël.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO17.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 17:5-6",
+          "context": {
+            "before": "17:3 Le peuple était là, pressé par la soif, et murmurait contre Moïse. Il disait: Pourquoi nous as-tu fait monter hors d’Égypte, pour me faire mourir de soif avec mes enfants et mes troupeaux?\n17:4 Moïse cria à l’Éternel, en disant: Que ferai-je à ce peuple? Encore un peu, et ils me lapideront.",
+            "after": "17:7 Il donna à ce lieu le nom de Massa et Meriba, parce que les enfants d’Israël avaient contesté, et parce qu’ils avaient tenté l’Éternel, en disant: L’Éternel est-il au milieu de nous, ou n’y est-il pas?\n17:8 Amalek vint combattre Israël à Rephidim."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-muddaththir-74-31-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Says God leads astray whom he wills and guides whom he wills.",
+  "passages": [
+    {
+      "reference": "Al-Muddaththir (74:31)",
+      "book": "Al-Muddaththir",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "We have appointed only angels to be wardens of the Fire, and their number have We made to be a stumbling-block for those who disbelieve; that those to whom the Scripture hath been given may have certainty, and that believers may increase in faith; and that those to whom the Scripture hath been given and believers may not doubt; and that those in whose hearts there is disease, and disbelievers, may say: What meaneth Allah by this similitude? Thus Allah sendeth astray whom He will, and whom He will He guideth. None knoweth the hosts of thy Lord save Him. This is naught else than a Reminder unto mortals",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "29 It shrivelleth the man\n30 Above it are nineteen",
+        "after": "32 Nay, by the Moon\n33 And the night when it withdraweth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déclare que Dieu égare et guide qui il veut.",
+      "passages": [
+        {
+          "reference": "Couvert de son manteau (74:31)",
+          "book": "Couvert de son manteau",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 74:31-34",
+          "text": "31 Nous n’avons établi pour gardiens du feu que les anges ; nous n’avons énoncé leur nombre que pour en faire un sujet de tentation (d’épreuve) pour les infidèles ; un sujet de tentation (pour les mettre à l’épreuve), pour que les hommes des Écritures croient à la vérité du Koran, et que la foi des croyants en soit accrue,\n32 Et que les hommes des Écritures et les croyants n’en doutent pas ;\n33 Afin que ceux dont le cœur est atteint d’une maladie, et les infidèles, disent : Que veut dire Dieu par cette parabole ?\n34 Il en est ainsi. Dieu égare ceux qu’il veut, et dirige ceux qu’il veut. Nul autre que lui ne connaît le nombre de ses armées. Ce n’est qu’un avertissement pour les hommes.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/74",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/74/31?translations=31",
+              "label": "Muhammad Hamidullah · 74:31"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Muddaththir (74:31)",
+          "context": {
+            "before": "30 Au-dessus se tiennent dix-neuf anges.",
+            "after": "35 Oui, et j’en jure par la lune,"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-isaiah-13-15-18-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare"],
+  "description": "A prophecy against Babylon describes children being killed and women sexually assaulted.",
+  "passages": [
+    {
+      "reference": "Isaiah 13:15-18",
+      "book": "Isaiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13:15 Everyone who is found will be thrust through. Everyone who is captured will fall by the sword.\n13:16 Their infants also will be dashed in pieces before their eyes. Their houses will be ransacked, and their wives raped.\n13:17 Behold, I will stir up the Medes against them, who will not value silver, and as for gold, they will not delight in it.\n13:18 Their bows will dash the young men in pieces; and they shall have no pity on the fruit of the womb. Their eyes will not spare children.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ISA13.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13:14 It will happen that like a hunted gazelle and like sheep that no one gathers, they will each turn to their own people, and will each flee to their own land.",
+        "after": "13:19 Babylon, the glory of kingdoms, the beauty of the Chaldeans’ pride, will be like when God overthrew Sodom and Gomorrah."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une prophétie contre Babylone décrit le massacre d'enfants et des violences sexuelles contre les femmes.",
+      "passages": [
+        {
+          "reference": "Ésaïe 13:15-18",
+          "book": "Ésaïe",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13:15 Tous ceux qu’on trouvera seront percés, Et tous ceux qu’on saisira tomberont par l’épée.\n13:16 Leurs enfants seront écrasés sous leurs yeux, Leurs maisons seront pillées, et leurs femmes violées.\n13:17 Voici, j’excite contre eux les Mèdes, Qui ne font point cas de l’argent, Et qui ne convoitent point l’or.\n13:18 De leurs arcs ils abattront les jeunes gens, Et ils seront sans pitié pour le fruit des entrailles: Leur œil n’épargnera point les enfants.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ISA13.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Isaiah 13:15-18",
+          "context": {
+            "before": "13:14 Alors, comme une gazelle effarouchée, Comme un troupeau sans berger, Chacun se tournera vers son peuple, Chacun fuira vers son pays;",
+            "after": "13:19 Et Babylone, l’ornement des royaumes, La fière parure des Chaldéens, Sera comme Sodome et Gomorrhe, que Dieu détruisit."
+          }
+        }
+      ]
+    }
+  }
+}

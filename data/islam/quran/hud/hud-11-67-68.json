@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-hud-11-67-68-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "A destructive blast kills those who wronged among Thamud.",
+  "passages": [
+    {
+      "reference": "Hud (11:67-68)",
+      "book": "Hud",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "67 And the (awful) Cry overtook those who did wrong, so that morning found them prostrate in their dwellings\n68 As though they had not dwelt there. Lo! Thamud disbelieved in their Lord. A far removal for Thamud",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "65 But they hamstrung her, and then he said: Enjoy life in your dwelling-place three days! This is a threat that will not be belied\n66 So, when Our commandment came to pass, We saved Salih, and those who believed with him, by a mercy from Us, from the ignominy of that day. Lo, thy Lord! He is the Strong, the Mighty",
+        "after": "69 And Our messengers cam unto Abraham with good news. They said: Peace! He answered: Peace! and delayed not to bring a roasted calf\n70 And when he saw their hands reached not to it, he mistrusted them and conceived a fear of them. They said: Fear not! Lo! we are sent unto the folk of Lot"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un souffle destructeur tue les fautifs parmi les Thamoud.",
+      "passages": [
+        {
+          "reference": "Houd (11:67-68)",
+          "book": "Houd",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 11:70-71",
+          "text": "70 Une tempête violente surprit les méchants ; le lendemain ils furent trouves gisants morts la face contre terre, dans leurs habitations,\n71 Comme s’ils n’y avaient jamais habité. Thémoud a été incrédule envers son Seigneur. Loin d’ici, Thémoud !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/11",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/11/67-68?translations=31",
+              "label": "Muhammad Hamidullah · 11:67–68"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Hud (11:67-68)",
+          "context": {
+            "before": "68 Ils tuèrent la chamelle. Saleh leur dit alors : Attendez trois jours dans vos maisons. C’est une promesse qui ne sera point démentie.\n69 Et des que notre arrêt fut prononcé, nous sauvâmes, par l’effet de notre miséricorde, Saleh et ceux qui avaient cru avec lui, de l’opprobre de ce jour-là. Ton Seigneur est le Fort, le Puissant.",
+            "after": "72 Nos envoyés allèrent vers Abraham, porteurs d’une heureuse nouvelle. Ils lui dirent : Paix ! — Paix ! Répondit-il ; Et il ne fut pas longtemps à apporter un veau rôti.\n73 Et lorsqu’il vit que leurs mains ne touchaient pas même le mets préparé, cela lui déplut, et il conçut de la frayeur. — N’aie pas peur, lui dirent-ils ; nous sommes envoyés vers le peuple de Loth."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-10-51-56-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["caste-discrimination"],
+  "description": "Requires segregation, restricted movement and stigmatized occupations for Chandalas and Svapakas.",
+  "passages": [
+    {
+      "reference": "Manusmriti 10.51-56",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "10:51 But the dwellings of Kandalas and Svapakas shall be outside the village, they must be made Apapatras, and their wealth (shall be) dogs and donkeys.\n10:52 Their dress (shall be) the garments of the dead, (they shall eat) their food from broken dishes, black iron (shall be) their ornaments, and they must always wander from place to place.\n10:53 A man who fulfils a religious duty, shall not seek intercourse with them; their transactions (shall be) among themselves, and their marriages with their equals.\n10:54 Their food shall be given to them by others (than an Aryan giver) in a broken dish; at night they shall not walk about in villages and in towns.\n10:55 By day they may go about for the purpose of their work, distinguished by marks at the king's command, and they shall carry out the corpses (of persons) who have no relatives; that is a settled rule.\n10:56 By the king's order they shall always execute the criminals, in accordance with the law, and they shall take for themselves the clothes, the beds, and the ornaments of (such) criminals.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:50 Near well-known trees and burial-grounds, on mountains and in groves, let these (tribes) dwell, known (by certain marks), and subsisting by their peculiar occupations.",
+        "after": "10:57 A man of impure origin, who belongs not to any caste, (varna, but whose character is) not known, who, (though) not an Aryan, has the appearance of an Aryan, one may discover by his acts."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Impose la ségrégation, des déplacements restreints et des métiers stigmatisés aux Chandalas et Svapakas.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 10.51-56",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "10:51 La demeure des Tchândâlas et des Svapatchas (doit être) en dehors du village ; ils ne doivent point posséder de vaisselle, (et n'ont pour toute) propriété (que) des chiens et des ânes.\n10:52 Pour vêtements qu'ils aient les habits des morts, (qu'ils prennent) leur nourriture dans des plats cassés ; (que) leurs parures (soient) en fer et (qu'ils mènent) sans cesse une vie errante.\n10:53 Un homme observateur de la loi ne doit point rechercher leur commerce ; (ils ne doivent avoir) affaire qu'entre eux et ne se marier qu'avec (des femmes) de la même (caste).\n10:54 La nourriture que leur donnent les autres doit leur être servie dans des plats cassés ; la nuit il leur est défendu de circuler dans les villages et les villes.\n10:55 Le jour ils doivent vaquer à leurs occupations, reconnaissables à des insignes (déterminés) par le roi ; ils doivent emporter les cadavres (de ceux qui meurent) sans parents : telle est la règle.\n10:56 Sur l'ordre du roi, qu'ils exécutent toujours les condamnés conformément à la loi, et qu'ils prennent (pour eux) les vêtements, la literie et les parures des suppliciés.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre10.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 10.51-56",
+          "context": {
+            "before": "10:50 Ces (races) doivent habiter près des arbres consacrés,, dans les cimetières, sur les montagnes et dans les bois, être reconnaissables (à certains insignes) et vivre de leurs occupations propres.",
+            "after": "10:57 C'est à ses actes qu'on peut reconnaître un homme exclu de sa caste, inconnu, d'origine impure, qui, quoique méprisable, a l'air d'un homme d'honneur."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-isaiah-66-24-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes corpses of rebels exposed to unquenchable fire and undying worms.",
+  "passages": [
+    {
+      "reference": "Isaiah 66:24",
+      "book": "Isaiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“They will go out, and look at the dead bodies of the men who have transgressed against me; for their worm will not die, nor will their fire be quenched, and they will be loathsome to all mankind.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ISA66.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "66:22 “For as the new heavens and the new earth, which I will make, shall remain before me,” says the LORD, “so your offspring and your name shall remain.\n66:23 It shall happen that from one new moon to another, and from one Sabbath to another, all flesh will come to worship before me,” says the LORD."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les cadavres des rebelles exposés à un feu inextinguible et à des vers immortels.",
+      "passages": [
+        {
+          "reference": "Ésaïe 66:24",
+          "book": "Ésaïe",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Et quand on sortira, on verra Les cadavres des hommes qui se sont rebellés contre moi; Car leur ver ne mourra point, et leur feu ne s’éteindra point; Et ils seront pour toute chair un objet d’horreur.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ISA66.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Isaiah 66:24",
+          "context": {
+            "before": "66:22 Car, comme les nouveaux cieux Et la nouvelle terre que je vais créer Subsisteront devant moi, dit l’Éternel, Ainsi subsisteront votre postérité et votre nom.\n66:23 A chaque nouvelle lune et à chaque sabbat, Toute chair viendra se prosterner devant moi, dit l’Éternel."
+          }
+        }
+      ]
+    }
+  }
+}

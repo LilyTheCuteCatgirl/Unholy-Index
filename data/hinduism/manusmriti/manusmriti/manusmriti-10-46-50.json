@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-10-46-50-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["caste-discrimination"],
+  "description": "Assigns stigmatized occupations and separate living areas to communities classified by ancestry.",
+  "passages": [
+    {
+      "reference": "Manusmriti 10.46-50",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "10:46 Those who have been mentioned as the base-born (offspring, apasada) of Aryans, or as produced in consequence of a violation (of the law, apadhvamsaga), shall subsist by occupations reprehended by the twice-born.\n10:47 To Sutas (belongs) the management of horses and of chariots; to Ambashthas, the art of healing; to Vaidehakas, the service of women; to Magadhas, trade;\n10:48 Killing fish to Nishadas; carpenters' work to the Ayogava; to Medas, Andhras, Kunkus, and Madgus, the slaughter of wild animals;\n10:49 To Kshattris, Ugras, and Pukkasas, catching and killing (animals) living in holes; to Dhigvanas, working in leather; to Venas, playing drums.\n10:50 Near well-known trees and burial-grounds, on mountains and in groves, let these (tribes) dwell, known (by certain marks), and subsisting by their peculiar occupations.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:45 All those tribes in this world, which are excluded from (the community of) those born from the mouth, the arms, the thighs, and the feet (of Brahman), are called Dasyus, whether they speak the language of the Mlekkhas (barbarians) or that of the Aryans.",
+        "after": "10:51 But the dwellings of Kandalas and Svapakas shall be outside the village, they must be made Apapatras, and their wealth (shall be) dogs and donkeys."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Assigne des métiers stigmatisés et des lieux de résidence séparés à des communautés définies par leur ascendance.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 10.46-50",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "10:46 Ceux qui ont été mentionnés comme (fils) repoussés des Dvidjas, ou comme nés par un renversement de l'ordre des castes, doivent vivre (en exerçant) des métiers dédaignés par les Dvidjas.\n10:47 Aux Soûtas le soin des chevaux et la conduite des voitures, aux Ambachthas la médecine, aux Vaidéhas la garde des femmes, aux Mâgadhas le commerce.\n10:48 Aux Nichâdas la destruction du poisson, aux Âyogavas le métier de charpentier, aux Médas, aux Andhras, aux Tchountchous et aux Madgous la destruction des animaux de forêts.\n10:49 Aux Kchattars, aux Ougras, aux Poulkasas le soin de tuer ou de prendre (les bêtes) qui vivent dans des trous, aux Dhigvanas le-travail du cuir, aux Venas la musique instrumentale.\n10:50 Ces (races) doivent habiter près des arbres consacrés,, dans les cimetières, sur les montagnes et dans les bois, être reconnaissables (à certains insignes) et vivre de leurs occupations propres.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre10.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 10.46-50",
+          "context": {
+            "before": "10:45 Toutes les races en ce monde qui sont en dehors de celles qui naquirent de la bouche, des bras, des cuisses, des pieds (de Brahmâ), qu'elles parlent la langue des Barbares ou celle des Âryas, sont appelées Dasyous.",
+            "after": "10:51 La demeure des Tchândâlas et des Svapatchas (doit être) en dehors du village ; ils ne doivent point posséder de vaisselle, (et n'ont pour toute) propriété (que) des chiens et des ânes."
+          }
+        }
+      ]
+    }
+  }
+}

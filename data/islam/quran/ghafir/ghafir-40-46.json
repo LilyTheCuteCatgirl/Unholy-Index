@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ghafir-40-46-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes Pharaoh's people exposed to fire morning and evening before final punishment.",
+  "passages": [
+    {
+      "reference": "Ghafir (40:46)",
+      "book": "Ghafir",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "The Fire; they are exposed to it morning and evening; and on the day when the Hour upriseth (it is said): Cause Pharaoh's folk to enter the most awful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "44 And ye will remember what I say unto you. I confide my cause unto Allah. Lo! Allah is Seer of (His) slaves\n45 So Allah warded off from him the evils which they plotted, while a dreadful doom encompassed Pharaoh's folk",
+        "after": "47 And when they wrangle in the Fire, the weak say unto those who were proud: Lo! we were a following unto you; will ye therefor rid us of a portion of the Fire\n48 Those who were proud say: Lo! we are all (together) herein. Lo! Allah hath judged between (His) slaves"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit le peuple de Pharaon exposé au feu matin et soir avant le châtiment final.",
+      "passages": [
+        {
+          "reference": "Le croyant (40:46)",
+          "book": "Le croyant",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 40:49",
+          "text": "C’est le feu où on la mène le matin et le soir, et le jour où surgira l’heure, on lui criera : Famille de Pharaon, allez au plus terrible des châtiments.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/40",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/40/46?translations=31",
+              "label": "Muhammad Hamidullah · 40:46"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ghafir (40:46)",
+          "context": {
+            "before": "47 Vous vous souviendrez alors de mes paroles ; quant à moi, je me confie tout entier en Dieu, qui voit les hommes\n48 Dieu préserva cet homme des mauvais desseins qu’ils avaient imaginés contre lui, et la famille de Pharaon fut enveloppée des peines du châtiment.",
+            "after": "50 Lorsque, au milieu du feu, les impies disputeront entre eux, les faibles de ce monde diront aux orgueilleux (aux grands ) : Nous vous avions suivis sur la terre, pouvez-vous nous servir à quelque chose dans ce feu qui nous est échu en partage.\n51 Et les orgueilleux répondront : Nous y voilà tous. Dieu vient de prononcer son arrêt sur les hommes."
+          }
+        }
+      ]
+    }
+  }
+}

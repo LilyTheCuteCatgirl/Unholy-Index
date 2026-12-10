@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-56-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes replacing disbelievers' burned skin with fresh skin so they continue experiencing punishment.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:56)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! Those who disbelieve Our revelations, We shall expose them to the Fire. As often as their skins are consumed We shall exchange them for fresh skins that they may taste the torment. Lo! Allah is ever Mighty, Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "54 Or are they jealous of mankind because of that which Allah of His bounty hath bestowed upon them? For We bestowed upon the house of Abraham (of old) the Scripture and wisdom, and We bestowed on them a mighty kingdom\n55 And of them were (some) who believed therein and of them were (some) who turned away from it. Hell is sufficient for (their) burning",
+        "after": "57 And as for those who believe and do good works, We shall make them enter Gardens underneath which rivers flow - to dwell therein for ever; there for them are pure companions - and We shall make them enter plenteous shade\n58 Lo! Allah commandeth you that ye restore deposits to their owners, and, if ye judge between mankind, that ye judge justly. Lo! comely is this which Allah admonisheth you. Lo! Allah is ever Hearer, Seer"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit le remplacement de la peau brûlée des incroyants pour qu'ils continuent à ressentir le châtiment.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:56)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:59",
+          "text": "Ceux qui refuseront de croire à nos signes, nous les approcherons du feu ardent. Aussitôt que leur peau sera consumée par le feu, nous les revêtirons d’une autre, pour leur faire goûter le supplice. Dieu est puissant et sage.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/56?translations=31",
+              "label": "Muhammad Hamidullah · 4:56"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:56)",
+          "context": {
+            "before": "57 Envieront-ils les bienfaits que Dieu a accordés à d’autres ? Nous avons cependant donné à la lignée d’Abraham les Écritures, la sagesse et un grand royaume.\n58 Parmi eux, les uns croient au prophète, les autres s’en éloignent. Mais le feu de la géhenne suffit à leur châtiment.",
+            "after": "60 Ceux qui croiront et feront le bien seront introduits, dans les jardins arrosés de courants d’eau ; ils y demeureront éternellement ; ils y trouveront des femmes exemptes de toute souillure, et des ombrages délicieux.\n61 Dieu vous commande de rendre le dépôt à qui il appartient, et de juger vos semblables avec équité. C’est une belle action que celle que Dieu vous recommande. Il entend et voit tout."
+          }
+        }
+      ]
+    }
+  }
+}

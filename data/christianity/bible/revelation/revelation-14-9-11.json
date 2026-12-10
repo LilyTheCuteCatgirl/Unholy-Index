@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-revelation-14-9-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes worshippers of the beast being tormented with fire and having no rest day or night.",
+  "passages": [
+    {
+      "reference": "Revelation 14:9-11",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14:9 Another angel, a third, followed them, saying with a great voice, “If anyone worships the beast and his image, and receives a mark on his forehead or on his hand,\n14:10 he also will drink of the wine of the wrath of God, which is prepared unmixed in the cup of his anger. He will be tormented with fire and sulfur in the presence of the holy angels and in the presence of the Lamb.\n14:11 The smoke of their torment goes up forever and ever. They have no rest day and night, those who worship the beast and his image, and whoever receives the mark of his name.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/REV14.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:7 He said with a loud voice, “Fear the Lord, and give him glory, for the hour of his judgment has come. Worship him who made the heaven, the earth, the sea, and the springs of waters!”\n14:8 Another, a second angel, followed, saying, “Babylon the great has fallen, which has made all the nations to drink of the wine of the wrath of her sexual immorality.”",
+        "after": "14:12 Here is the perseverance of the saints, those who keep the commandments of God and the faith of Jesus.”\n14:13 I heard a voice from heaven saying, “Write, ‘Blessed are the dead who die in the Lord from now on.’” “Yes,” says the Spirit, “that they may rest from their labors, for their works follow with them.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les adorateurs de la bête tourmentés par le feu sans repos, jour et nuit.",
+      "passages": [
+        {
+          "reference": "Apocalypse 14:9-11",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14:9 Et un autre, un troisième ange les suivit, en disant d’une voix forte: Si quelqu’un adore la bête et son image, et reçoit une marque sur son front ou sur sa main,\n14:10 il boira, lui aussi, du vin de la fureur de Dieu, versé sans mélange dans la coupe de sa colère, et il sera tourmenté dans le feu et le soufre, devant les saints anges et devant l’agneau.\n14:11 Et la fumée de leur tourment monte aux siècles des siècles; et ils n’ont de repos ni jour ni nuit, ceux qui adorent la bête et son image, et quiconque reçoit la marque de son nom.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/REV14.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 14:9-11",
+          "context": {
+            "before": "14:7 Il disait d’une voix forte: Craignez Dieu, et donnez-lui gloire, car l’heure de son jugement est venue; et adorez celui qui a fait le ciel, et la terre, et la mer, et les sources d’eaux.\n14:8 Et un autre, un second ange suivit, en disant: Elle est tombée, elle est tombée, Babylone la grande, qui a abreuvé toutes les nations du vin de la fureur de son impudicité!",
+            "after": "14:12 C’est ici la persévérance des saints, qui gardent les commandements de Dieu et la foi de Jésus.\n14:13 Et j’entendis du ciel une voix qui disait: Écris: Heureux dès à présent les morts qui meurent dans le Seigneur! Oui, dit l’Esprit, afin qu’ils se reposent de leurs travaux, car leurs œuvres les suivent."
+          }
+        }
+      ]
+    }
+  }
+}

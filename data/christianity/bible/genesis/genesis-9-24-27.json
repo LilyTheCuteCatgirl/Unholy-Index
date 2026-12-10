@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-9-24-27-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Noah curses Canaan to servitude because of Ham's conduct.",
+  "passages": [
+    {
+      "reference": "Genesis 9:24-27",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:24 Noah awoke from his wine, and knew what his youngest son had done to him.\n9:25 He said, “Canaan is cursed. He will be a servant of servants to his brothers.”\n9:26 He said, “Blessed be the LORD, the God of Shem. Let Canaan be his servant.\n9:27 May God enlarge Japheth. Let him dwell in the tents of Shem. Let Canaan be his servant.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN09.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:23 Shem and Japheth took a garment, and laid it on both their shoulders, went in backwards, and covered the nakedness of their father. Their faces were backwards, and they didn’t see their father’s nakedness.",
+        "after": "9:28 Noah lived three hundred fifty years after the flood."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Noé condamne Canaan à la servitude à cause du comportement de Cham.",
+      "passages": [
+        {
+          "reference": "Genèse 9:24-27",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:24 Lorsque Noé se réveilla de son vin, il apprit ce que lui avait fait son fils cadet.\n9:25 Et il dit: Maudit soit Canaan! Qu’il soit l’esclave des esclaves de ses frères!\n9:26 Il dit encore: Béni soit l’Éternel, Dieu de Sem, et que Canaan soit leur esclave!\n9:27 Que Dieu étende les possessions de Japhet, qu’il habite dans les tentes de Sem, et que Canaan soit leur esclave!",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN09.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 9:24-27",
+          "context": {
+            "before": "9:23 Alors Sem et Japhet prirent le manteau, le mirent sur leurs épaules, marchèrent à reculons, et couvrirent la nudité de leur père; comme leur visage était détourné, ils ne virent point la nudité de leur père.",
+            "after": "9:28 Noé vécut, après le déluge, trois cent cinquante ans."
+          }
+        }
+      ]
+    }
+  }
+}

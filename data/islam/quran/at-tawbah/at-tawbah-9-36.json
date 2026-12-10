@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tawbah-9-36-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Commands fighting polytheists collectively as they fight believers collectively.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:36)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! the number of the months with Allah is twelve months by Allah's ordinance in the day that He created the heavens and the earth. Four of them are sacred: that is the right religion. So wrong not yourselves in them. And wage war on all of the idolaters as they are waging war on all of you. And know that Allah is with those who keep their duty (unto Him)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "34 O ye who believe! Lo! many of the (Jewish) rabbis and the (Christian) monks devour the wealth of mankind wantonly and debar (men) from the way of Allah. They who hoard up gold and silver and spend it not in the way of Allah, unto them give tidings (O Muhammad) of a painful doom\n35 On the day when it will (all) be heated in the fire of hell, and their foreheads and their flanks and their backs will be branded therewith (and it will be said unto them): Here is that which ye hoarded for yourselves. Now taste of what ye used to hoard",
+        "after": "37 Postponement (of a sacred month) is only an excess of disbelief whereby those who disbelieve are misled; they allow it one year and forbid it (another) year, that they may make up the number of the months which Allah hath hallowed, so that they allow that which Allah hath forbidden. The evil of their deeds is made fairseeming unto them. Allah guideth not the disbelieving folk\n38 O ye who believe! What aileth you that when it is said unto you: Go forth in the way of Allah, ye are bowed down to the ground with heaviness. Take ye pleasure in the life of the world rather than in the Hereafter? The comfort of the life of the world is but little in the Hereafter"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de combattre collectivement les polythéistes comme ils combattent collectivement les croyants.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:36)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 9:36",
+          "text": "Le nombre des mois est de douze devant Dieu, tel il est dans le livre de Dieu, depuis le jour ou il créa les cieux et la terre. Quatre de ces mois sont sacrés ; c’est la croyance constante. Pendant ces mois, n’agissez point avec iniquité envers vous-mêmes, mais combattez les idolâtres dans tous les mois, de même qu’ils vous combattent dans tous les temps, et sachez que Dieu est avec ceux qui le craignent.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/9/36?translations=31",
+              "label": "Muhammad Hamidullah · 9:36"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tawbah (9:36)",
+          "context": {
+            "before": "34 O croyants ! Un grand nombre de docteurs et de moines consument les biens des autres en choses vaines, et détournent les hommes du sentier de Dieu. Annonce un châtiment douloureux à ceux qui amassent l’or et l’argent, et ne le dépensent point dans le Sentier de Dieu.\n35 Le jour où le feu de la géhenne sera allumé sur leurs têtes, des marques brulantes seront imprimées avec cet or et cet argent, sur leurs fronts, sur leurs flancs et sur leurs reins, et on leur lira : Voilà ce que vous avez vous-mêmes amassé pour vous. Goûtez ce que vous avez amassé.",
+            "after": "37 Transporter à un autre temps les mois sacrés est un surcroît d’infidélité, c’est rendre licite ce qui ne l’est pas, et vice versa. Les infidèles sont dans l’égarement. Ils le permettent pour une année, et le défendent pour une autre, afin d’accomplir le nombre des mois déclarés sacrés par Dieu, de façon qu’ils rendent licite ce que Dieu à interdit. Leurs mauvaises actions ont été exprès préparées pour eux par Satan, car Dieu ne dirige point les infidèles.\n38 O croyants ! Qu’avez-vous donc, lorsqu’au moment où l’on vous a dit : Allez combattre dans le sentier de Dieu, vous vous êtes montrés lourds et comme attachés à la terre ? Vous avez préféré la vie de ce monde à la vie future ; les jouissances d’ici-bas sont bien peu de chose, comparées à la vie future."
+          }
+        }
+      ]
+    }
+  }
+}

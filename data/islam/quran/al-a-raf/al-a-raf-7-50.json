@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-a-raf-7-50-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Paradise inhabitants refuse water and food to hell's disbelievers because God forbids it.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:50)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And the dwellers of the Fire cry out unto the dwellers of the Garden: Pour on us some water or some wherewith Allah hath provided you. They say: Lo! Allah hath forbidden both to disbelievers (in His guidance)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "48 And the dwellers on the Heights call unto men whom they know by their marks, (saying): What did your multitude and that in which ye took your pride avail you\n49 Are these they of whom ye swore that Allah would not show them mercy? (Unto them it hath been said): Enter the Garden. No fear shall come upon you nor is it ye who will grieve",
+        "after": "51 Who took their religion for a sport and pastime, and whom the life of the world beguiled. So this day We have forgotten them even as they forgot the meeting of this their Day and as they used to deny Our tokens\n52 Verily We have brought them a Scripture which We expounded with knowledge, a guidance and a mercy for a people who believe"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les habitants du paradis refusent eau et nourriture aux incroyants de l'enfer, sur interdiction divine.",
+      "passages": [
+        {
+          "reference": "El-araf (7:50)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 7:48",
+          "text": "Les habitants du feu crieront aux habitants du jardin : Répandez sur nous un peu d’eau ou un peu de ces délices que Dieu vous a accordées. — Dieu, répondront ceux-là, a interdit l’un et l’autre aux infidèles",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/7/50?translations=31",
+              "label": "Muhammad Hamidullah · 7:50"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-A'raf (7:50)",
+          "context": {
+            "before": "46 Ceux qui se tiendront sur l’Elaraf crieront aux hommes qu’ils reconnaîtront à leurs marques distinctives comme des réprouvées : A quoi vous ont servi vos richesses amassées et votre orgueil ?\n47 Sont-ce là les hommes au sujet desquels vous aviez juré qu’ils n’obtiendront jamais la miséricorde de Dieu ? Entrez dans le jardin, vous serez à l’abri de toute crainte et vous ne serez point attristés.",
+            "after": "49 Qui ont fait de la religion leur jouet et l’objet de leurs railleries, pendant que la vie de monde les a rendus aveugles. Nous les oublions aujourd’hui comme ils ont oublié ce jour de leur comparution, et parce qu’ils ont nié la vérité de nos signes.\n50 Nous leur avions cependant apporté un livre, et nous l’avions expliqué avec science, afin qu’il servît de direction et fût une faveur de Dieu pour ceux qui croient."
+          }
+        }
+      ]
+    }
+  }
+}

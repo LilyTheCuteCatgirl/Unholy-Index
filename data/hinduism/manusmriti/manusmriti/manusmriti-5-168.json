@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-5-168-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Allows widowers to remarry, unlike the prescribed ideal for widows.",
+  "passages": [
+    {
+      "reference": "Manusmriti 5.168",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "Having thus, at the funeral, given the sacred fires to his wife who dies before him, he may marry again, and again kindle (the fires).",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:166 In reward of such conduct, a female who controls her thoughts, speech, and actions, gains in this (life) highest renown, and in the next (world) a place near her husband.\n5:167 A twice-born man, versed in the sacred law, shall burn a wife of equal caste who conducts herself thus and dies before him, with (the sacred fires used for) the Agnihotra, and with the sacrificial implements.",
+        "after": "5:169 (Living) according to the (preceding) rules, he must never neglect the five (great) sacrifices, and, having taken a wife, he must dwell in (his own) house during the second period of his life."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Autorise le remariage des veufs, contrairement à l'idéal prescrit aux veuves.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 5.168",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "Après avoir ainsi employé les feux consacrés pour les funérailles de sa femme morte avant lui, il peut contracter un nouvel hymen, et de nouveau allumer (les feux).",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre5.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 5.168",
+          "context": {
+            "before": "5:166 Par une telle conduite une femme, chaste dans ses pensées, ses paroles et son corps acquiert ici-bas une excellente renommée, et dans l'autre monde (est réunie) à son époux.\n5:167 Un Dvidja instruit de la Loi, lorsque sa femme de même caste, s'étant conduite de la sorte, meurt avant lui, doit la brûler avec le feu consacré et les vases du sacrifice selon la règle.",
+            "after": "5:169 Fidèle à ces règles, qu'il ne néglige jamais les cinq sacrifices, et marié, qu'il habite dans sa maison pendant la seconde période de son existence."
+          }
+        }
+      ]
+    }
+  }
+}

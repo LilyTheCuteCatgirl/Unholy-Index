@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-1-kings-21-29-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God postpones disaster on Ahab's household until his son's days.",
+  "passages": [
+    {
+      "reference": "1 Kings 21:29",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“See how Ahab humbles himself before me? Because he humbles himself before me, I will not bring the evil in his days; but I will bring the evil on his house in his son’s day.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1KI21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:27 When Ahab heard those words, he tore his clothes, put sackcloth on his body, fasted, lay in sackcloth, and went about despondently.\n21:28 The LORD’s word came to Elijah the Tishbite, saying,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu reporte le malheur de la maison d'Achab au règne de son fils.",
+      "passages": [
+        {
+          "reference": "1 Rois 21:29",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "As-tu vu comment Achab s’est humilié devant moi? Parce qu’il s’est humilié devant moi, je ne ferai pas venir le malheur pendant sa vie; ce sera pendant la vie de son fils que je ferai venir le malheur sur sa maison.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1KI21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 21:29",
+          "context": {
+            "before": "21:27 Après avoir entendu les paroles d’Élie, Achab déchira ses vêtements, il mit un sac sur son corps, et il jeûna; il couchait avec ce sac, et il marchait lentement.\n21:28 Et la parole de l’Éternel fut adressée à Élie, le Thischbite, en ces mots:"
+          }
+        }
+      ]
+    }
+  }
+}

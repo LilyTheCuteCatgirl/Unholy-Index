@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-matthew-13-49-50-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the wicked being thrown into a fiery furnace with weeping and gnashing of teeth.",
+  "passages": [
+    {
+      "reference": "Matthew 13:49-50",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13:49 So it will be in the end of the world. The angels will come and separate the wicked from among the righteous,\n13:50 and will cast them into the furnace of fire. There will be weeping and gnashing of teeth.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT13.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13:47 “Again, the Kingdom of Heaven is like a dragnet that was cast into the sea and gathered some fish of every kind,\n13:48 which, when it was filled, fishermen drew up on the beach. They sat down and gathered the good into containers, but the bad they threw away.",
+        "after": "13:51 Jesus said to them, “Have you understood all these things?” They answered him, “Yes, Lord.”\n13:52 He said to them, “Therefore every scribe who has been made a disciple in the Kingdom of Heaven is like a man who is a householder, who brings out of his treasure new and old things.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les méchants jetés dans une fournaise avec pleurs et grincements de dents.",
+      "passages": [
+        {
+          "reference": "Matthieu 13:49-50",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13:49 Il en sera de même à la fin du monde. Les anges viendront séparer les méchants d’avec les justes,\n13:50 et ils les jetteront dans la fournaise ardente, où il y aura des pleurs et des grincements de dents.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT13.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 13:49-50",
+          "context": {
+            "before": "13:47 Le royaume des cieux est encore semblable à un filet jeté dans la mer et ramassant des poissons de toute espèce.\n13:48 Quand il est rempli, les pêcheurs le tirent; et, après s’être assis sur le rivage, ils mettent dans des vases ce qui est bon, et ils jettent ce qui est mauvais.",
+            "after": "13:51 Avez-vous compris toutes ces choses? Oui, répondirent-ils.\n13:52 Et il leur dit: C’est pourquoi, tout scribe instruit de ce qui regarde le royaume des cieux est semblable à un maître de maison qui tire de son trésor des choses nouvelles et des choses anciennes."
+          }
+        }
+      ]
+    }
+  }
+}

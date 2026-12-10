@@ -1,0 +1,141 @@
+{
+  "id": "islam-quran-al-baqarah-2-219--an-nisa-4-43--al-ma-idah-5-90-91-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "Alcohol is treated through three different prescriptions.",
+  "explanation": "Al-Baqarah acknowledges benefits but says the sin is greater. An-Nisa prohibits approaching prayer while intoxicated. Al-Ma'idah orders avoidance of intoxicants.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:219)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "They question thee about strong drink and games of chance. Say: In both is great sin, and (some) utility for men; but the sin of them is greater than their usefulness. And they ask thee what they ought to spend. Say: that which is superfluous. Thus Allah maketh plain to you (His) revelations, that haply ye may reflect",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "217 They question thee (O Muhammad) with regard to warfare in the sacred month. Say: Warfare therein is a great (transgression), but to turn (men) from the way of Allah, and to disbelieve in Him and in the Inviolable Place of Worship, and to expel His people thence, is a greater with Allah; for persecution is worse than killing. And they will not cease from fighting against you till they have made you renegades from your religion, if they can. And whoso becometh a renegade and dieth in his disbelief: such are they whose works have fallen both in the world and the Hereafter. Such are rightful owners of the Fire: they will abide therein\n218 Lo! those who believe, and those who emigrate (to escape the persecution) and strive in the way of Allah, these have hope of Allah's mercy. Allah is Forgiving, Merciful",
+        "after": "220 Upon the world and the Hereafter. And they question thee concerning orphans. Say: To improve their lot is best. And if ye mingle your affairs with theirs, then (they are) your brothers. Allah knoweth him who spoileth from him who improveth. Had Allah willed He could have overburdened you. Allah is Mighty, Wise\n221 Wed not idolatresses till they believe; for lo! a believing bondwoman is better than an idolatress though she please you; and give not your daughters in marriage to idolaters till they believe, for lo! a believing slave is better than an idolater though he please you. These invite unto the Fire, and Allah inviteth unto the Garden, and unto forgiveness by His grace, and expoundeth His revelations to mankind that haply they may remember"
+      }
+    },
+    {
+      "reference": "An-Nisa (4:43)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Draw not near unto prayer when ye are drunken, till ye know that which ye utter, nor when ye are polluted, save when journeying upon the road, till ye have bathed. And if ye be ill, or on a journey, or one of you cometh from the closet, or ye have touched women, and ye find not water, then go to high clean soil and rub your faces and your hands (therewith). Lo! Allah is Benign, Forgiving",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "41 But how (will it be with them) when We bring of every people a witness, and We bring thee (O Muhammad) a witness against these\n42 On that day those who disbelieved and disobeyed the messenger will wish that they were level with the ground, and they can hide no fact from Allah",
+        "after": "44 Seest thou not those unto whom a portion of the Scripture hath been given, how they purchase error, and seek to make you (Muslims) err from the right way\n45 Allah knoweth best (who are) your enemies. Allah is sufficient as a Guardian, and Allah is sufficient as a Supporter"
+      }
+    },
+    {
+      "reference": "Al-Ma'idah (5:90-91)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "90 O ye who believe! Strong drink and games of chance and idols and divining arrows are only an infamy of Satan's handiwork. Leave it aside in order that ye may succeed\n91 Satan seeketh only to cast among you enmity and hatred by means of strong drink and games of chance, and to turn you from remembrance of Allah and from (His) worship. Will ye then have done",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "88 Eat of that which Allah hath bestowed on you as food lawful and good, and keep your duty to Allah in Whom ye are believers\n89 Allah will not take you to task for that which is unintentional in your oaths, but He will take you to task for the oaths which ye swear in earnest. The expiation thereof is the feeding of ten of the needy with the average of that wherewith ye feed your own folk, or the clothing of them, or the liberation of a slave, and for him who findeth not (the wherewithal to do so) then a three days' fast. This is the expiation of your oaths when ye have sworn; and keep your oaths. Thus Allah expoundeth unto you His revelations in order that ye may give thanks",
+        "after": "92 Obey Allah and obey the messenger, and beware! But if ye turn away, then know that the duty of Our messenger is only plain conveyance (of the message)\n93 There shall be no sin (imputed) unto those who believe and do good works for what they may have eaten (in the past). So be mindful of your duty (to Allah), and believe, and do good works; and again: be mindful of your duty, and believe; and once again: be mindful of your duty, and do right. Allah loveth the good"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L'alcool fait l'objet de trois prescriptions différentes.",
+      "explanation": "Al-Baqarah reconnaît des avantages mais affirme que le péché est plus grand. An-Nisa interdit d'approcher la prière en état d'ivresse. Al-Ma'idah ordonne d'éviter les boissons enivrantes.",
+      "passages": [
+        {
+          "reference": "La vache (2:219)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:216-217",
+          "text": "216 Ils t’interrogeront sur le vin et le jeu. Dis-leur : Dans l’un comme dans l’autre il y a du mal et des avantages pour les hommes, mais le mal l’emporte sur les avantages qu’ils procurent. Ils t’interrogeront aussi sur ce qu’ils doivent dépenser en largesses.\n217 Réponds-leur : Donnez votre superflu. C’est ainsi que Dieu vous explique ses signes, afin que vous méditiez",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/219?translations=31",
+              "label": "Muhammad Hamidullah · 2:219"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:219)",
+          "context": {
+            "before": "214 Ils t’interrogeront sur le mois sacré, sur la guerre dans ce mois. Dis-leur : La guerre dans ce mois est un péché grave ; mais se détourner de la voie de Dieu, ne point croire en lui et à l’ora toire sacré, chasser de son enceinte ceux qui l’habitent, est un péché encore plus grave. La tentation de l’idolâtrie est pire que le carnage. Les infidèles ne cesseront point de vous faire la guerre tant qu’ils ne vous auront pas fait renoncer à votre religion, s’ils le peuvent Mais ceux d’entre vous qui renonceront à leur religion et mourront en état d’infidélité, ceux-là sont les hommes dont les œuvres seront en pure perte dans cette vie et dans l’autre : ce sont les hommes voués au feu, et ils y demeureront éternellement.\n215 Ceux qui abandonnent leur pays et combattent dans le sentier de Dieu peuvent espérer sa miséricorde, car il est indulgent et miséricordieux.",
+            "after": "218 Sur ce monde et sur l’autre. Ils t’interrogeront sur les orphelins. Dis-leur : Leur faire du bien est une belle action.\n219 Dès que vous vous mêlez à eux, ils sont vos frères : Dieu sait distinguer celui qui fait le mal de celui qui fait le bien. Il peut vous affliger s’il le veut, car il est puissant et sage."
+          }
+        },
+        {
+          "reference": "Les femmes (4:43)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:46",
+          "text": "Ô croyants ! Ne priez point lorsque vous êtes ivres : Attendez que vous puissiez comprendre les paroles que vous prononcez. Ne priez point quand vous êtes souillés : attendez que vous ayez fait vos ablutions, à moins que vous ne soyez en voyage. Si vous êtes malades ou en voyage, si vous venez de satisfaire vos besoins naturels, ou si vous avez eu commerce avec une femme, frottez-vous le visage et les mains avec de la menue poussière à défaut d’eau. Dieu est indulgent et miséricordieux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/43?translations=31",
+              "label": "Muhammad Hamidullah · 4:43"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:43)",
+          "context": {
+            "before": "44 Dieu ne fera tort à qui que ce soit, pas même du poids d’un atome ; Une bonne action, il la payera double, et accordera une récompense généreuse.\n45 Que feront les méchants, lorsque nous rassemblerons contre eux les témoins de toutes les nations, lorsque nous invoquerons contre eux ton propre témoignage, Ô Mohammed ! Dans ce jour terrible, les infidèles et ceux qui ont été rebelles au prophète aimeraient mieux que la terre fût à leur niveau et les dérobât à la vue de tous. Mais ils ne sauront cacher la chose à Dieu.",
+            "after": "47 N’avez-vous pas remarqué ceux qui ont reçu une portion des Écritures ? Ils vendent l’erreur et voudraient vous faire quitter le droit chemin ; mais le Seigneur connaît vos ennemis. Il vous suffit d’avoir Dieu pour patron, il vous suffit d’avoir Dieu pour aide.\n48 Parmi les juifs, il y en a qui déplacent les paroles de leurs Écritures, et qui disent : Nous avons entendu, mais nous ne voulons pas obéir. Écoute ce que tu n’as jamais entendu jusqu’ici, et examine nous (ra’ina). Ils embrouillent leurs paroles avec leurs langues, et calomnient la vraie religion."
+          }
+        },
+        {
+          "reference": "La Table (5:90-91)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 5:92-93 · verset imprimé cité en entier",
+          "text": "92 Ô croyants ! le vin, les jeux de hasard, les statues et le sort des flèches sont une abomination inventée par Satan ; abstenez-vous-en, et vous serez heureux.\n93 Satan désire exciter la haine et l’inimitié entre vous par le vin et le jeu, et vous éloigner du souvenir de Dieu et de la prière. Ne vous en abstiendrez-vous donc pas ? Obéissez à Dieu, obéissez au prophète, et tenez-vous sur vos gardes ; car, si vous vous détournez, sachez que l’apôtre n’est obligé qu’à la prédication.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/5/90-91?translations=31",
+              "label": "Muhammad Hamidullah · 5:90–91"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ma'idah (5:90-91)",
+          "context": {
+            "before": "90 Nourrissez-vous des aliments que Dieu vous accorde, des aliments licites et bons, et craignez ce même Dieu qui est l’objet de votre croyance.\n91 Il ne vous châtiera pas pour une méprise dans vos serments, Mais il vous châtiera à cause de vos engagements sérieux que vous violeriez ; Et l’expiation d’une telle violation sera la nourriture de dix pauvres, nourriture de qualité moyenne et telle que vous la donnez à vos familles, ou bien leur vêtement, ou bien l’affranchissement d’un esclave. Celui qui sera hors d’état de satisfaire à cette peine jeûnera trois jours. Telle sera l’expiation de vos serments violés, quand vous aurez juré. Observez donc vos serments. C’est ainsi que Dieu vous manifeste ses signes, afin que vous soyez reconnaissants.",
+            "after": "94 Ceux qui croiront et qui auront fait le bien ne seront pas regardés comme coupables à cause de ce qu’ils mangent, s’ils ont cru et s’ils sont pénétrés de la crainte de Dieu, s’ils font le bien et craignent Dieu, s’ils croient et craignent encore et font le bien ; et certes Dieu aime ceux qui font le bien.\n95 Ô vous qui croyez ! Dieu cherchera à vous éprouver, quand il vous offrira durant vos pèlerinages à la Mecque quelque gibier que peuvent vous procurer vos bras et vos lances. Il fait cela pour savoir qui est celui qui le craint au fond de son cœur. Dorénavant quiconque transgressera ses lois sera livré au châtiment douloureux."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-numbers-30-3-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Allows fathers and husbands to invalidate certain vows made by daughters and wives.",
+  "passages": [
+    {
+      "reference": "Numbers 30:3-16",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "30:3 “Also, when a woman vows a vow to the LORD and binds herself by a pledge, being in her father’s house, in her youth,\n30:4 and her father hears her vow and her pledge with which she has bound her soul, and her father says nothing to her, then all her vows shall stand, and every pledge with which she has bound her soul shall stand.\n30:5 But if her father forbids her in the day that he hears, none of her vows or of her pledges with which she has bound her soul, shall stand. The LORD will forgive her, because her father has forbidden her.\n30:6 “If she has a husband, while her vows are on her, or the rash utterance of her lips with which she has bound her soul,\n30:7 and her husband hears it, and says nothing to her in the day that he hears it; then her vows shall stand, and her pledges with which she has bound her soul shall stand.\n30:8 But if her husband forbids her in the day that he hears it, then he makes void her vow which is on her and the rash utterance of her lips, with which she has bound her soul. The LORD will forgive her.\n30:9 “But the vow of a widow, or of her who is divorced, everything with which she has bound her soul shall stand against her.\n30:10 “If she vowed in her husband’s house or bound her soul by a bond with an oath,\n30:11 and her husband heard it, and held his peace at her and didn’t disallow her, then all her vows shall stand, and every pledge with which she bound her soul shall stand.\n30:12 But if her husband made them null and void in the day that he heard them, then whatever proceeded out of her lips concerning her vows, or concerning the bond of her soul, shall not stand. Her husband has made them void. The LORD will forgive her.\n30:13 Every vow, and every binding oath to afflict the soul, her husband may establish it, or her husband may make it void.\n30:14 But if her husband says nothing to her from day to day, then he establishes all her vows or all her pledges which are on her. He has established them, because he said nothing to her in the day that he heard them.\n30:15 But if he makes them null and void after he has heard them, then he shall bear her iniquity.”\n30:16 These are the statutes which the LORD commanded Moses, between a man and his wife, between a father and his daughter, being in her youth, in her father’s house.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM30.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "30:2 When a man vows a vow to the LORD, or swears an oath to bind his soul with a bond, he shall not break his word. He shall do according to all that proceeds out of his mouth."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Autorise les pères et maris à annuler certains vœux de leurs filles et épouses.",
+      "passages": [
+        {
+          "reference": "Nombres 30:4-17",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "30:4 Lorsqu’une femme, dans sa jeunesse et à la maison de son père, fera un vœu à l’Éternel et se liera par un engagement,\n30:5 et que son père aura connaissance du vœu qu’elle a fait et de l’engagement par lequel elle s’est liée, si son père garde le silence envers elle, tout vœu qu’elle aura fait sera valable, et tout engagement par lequel elle se sera liée sera valable;\n30:6 mais si son père la désapprouve le jour où il en a connaissance, tous ses vœux et tous les engagements par lesquels elle se sera liée n’auront aucune valeur; et l’Éternel lui pardonnera, parce qu’elle a été désapprouvée de son père.\n30:7 Lorsqu’elle sera mariée, après avoir fait des vœux, ou s’être liée par une parole échappée de ses lèvres,\n30:8 et que son mari en aura connaissance, s’il garde le silence envers elle le jour où il en a connaissance, ses vœux seront valables, et les engagements par lesquels elle se sera liée seront valables;\n30:9 mais si son mari la désapprouve le jour où il en a connaissance, il annulera le vœu qu’elle a fait et la parole échappée de ses lèvres, par laquelle elle s’est liée; et l’Éternel lui pardonnera.\n30:10 Le vœu d’une femme veuve ou répudiée, l’engagement quelconque par lequel elle se sera liée, sera valable pour elle.\n30:11 Lorsqu’une femme, dans la maison de son mari, fera des vœux ou se liera par un serment,\n30:12 et que son mari en aura connaissance, s’il garde le silence envers elle et ne la désapprouve pas, tous ses vœux seront valables, et tous les engagements par lesquels elle se sera liée seront valables;\n30:13 mais si son mari les annule le jour où il en a connaissance, tout vœu et tout engagement sortis de ses lèvres n’auront aucune valeur, son mari les a annulés; et l’Éternel lui pardonnera.\n30:14 Son mari peut ratifier et son mari peut annuler tout vœu, tout serment par lequel elle s’engage à mortifier sa personne.\n30:15 S’il garde de jour en jour le silence envers elle, il ratifie ainsi tous les vœux ou tous les engagements par lesquels elle s’est liée; il les ratifie, parce qu’il a gardé le silence envers elle le jour où il en a eu connaissance.\n30:16 Mais s’il les annule après le jour où il en a eu connaissance, il sera coupable du péché de sa femme.\n30:17 Telles sont les lois que l’Éternel prescrivit à Moïse, entre un mari et sa femme, entre un père et sa fille, lorsqu’elle est dans sa jeunesse et à la maison de son père.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM30.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 30:3-16",
+          "context": {
+            "before": "30:3 Lorsqu’un homme fera un vœu à l’Éternel, ou un serment pour se lier par un engagement, il ne violera point sa parole, il agira selon tout ce qui est sorti de sa bouche."
+          }
+        }
+      ]
+    }
+  }
+}

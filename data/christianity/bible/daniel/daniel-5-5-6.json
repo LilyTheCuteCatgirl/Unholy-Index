@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-daniel-5-5-6-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports humanlike fingers appearing and writing on a palace wall.",
+  "explanation": "During the feast, fingers of a human hand appear and write on the wall. The king sees them and becomes terrified.",
+  "passages": [
+    {
+      "reference": "Daniel 5:5-6",
+      "book": "Daniel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:5 In the same hour, the fingers of a man’s hand came out and wrote near the lamp stand on the plaster of the wall of the king’s palace. The king saw the part of the hand that wrote.\n5:6 Then the king’s face was changed in him, and his thoughts troubled him; and the joints of his thighs were loosened, and his knees struck one against another.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DAN05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:3 Then they brought the golden vessels that were taken out of the temple of God’s house which was at Jerusalem; and the king and his lords, his wives and his concubines, drank from them.\n5:4 They drank wine, and praised the gods of gold, and of silver, of bronze, of iron, of wood, and of stone.",
+        "after": "5:7 The king cried aloud to bring in the enchanters, the Chaldeans, and the soothsayers. The king spoke and said to the wise men of Babylon, “Whoever reads this writing and shows me its interpretation shall be clothed with purple, and have a chain of gold about his neck, and shall be the third ruler in the kingdom.”\n5:8 Then all the king’s wise men came in; but they could not read the writing, and couldn’t make known to the king the interpretation."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte l'apparition de doigts humains écrivant sur le mur d'un palais.",
+      "explanation": "Pendant le festin, des doigts de main humaine apparaissent et écrivent sur le mur. Le roi les voit et est terrifié.",
+      "passages": [
+        {
+          "reference": "Daniel 5:5-6",
+          "book": "Daniel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:5 En ce moment, apparurent les doigts d’une main d’homme, et ils écrivirent, en face du chandelier, sur la chaux de la muraille du palais royal. Le roi vit cette extrémité de main qui écrivait.\n5:6 Alors le roi changea de couleur, et ses pensées le troublèrent; les jointures de ses reins se relâchèrent, et ses genoux se heurtèrent l’un contre l’autre.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DAN05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Daniel 5:5-6",
+          "context": {
+            "before": "5:3 Alors on apporta les vases d’or qui avaient été enlevés du temple, de la maison de Dieu à Jérusalem; et le roi et ses grands, ses femmes et ses concubines, s’en servirent pour boire.\n5:4 Ils burent du vin, et ils louèrent les dieux d’or, d’argent, d’airain, de fer, de bois et de pierre.",
+            "after": "5:7 Le roi cria avec force qu’on fît venir les astrologues, les Chaldéens et les devins; et le roi prit la parole et dit aux sages de Babylone: Quiconque lira cette écriture et m’en donnera l’explication sera revêtu de pourpre, portera un collier d’or à son cou, et aura la troisième place dans le gouvernement du royaume.\n5:8 Tous les sages du roi entrèrent; mais ils ne purent pas lire l’écriture et en donner au roi l’explication."
+          }
+        }
+      ]
+    }
+  }
+}

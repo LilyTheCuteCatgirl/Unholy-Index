@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-peter-2-18-20-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Instructs slaves to submit even to harsh masters and endure unjust suffering.",
+  "passages": [
+    {
+      "reference": "1 Peter 2:18-20",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:18 Servants, be in subjection to your masters with all respect, not only to the good and gentle, but also to the wicked.\n2:19 For it is commendable if someone endures pain, suffering unjustly, because of conscience toward God.\n2:20 For what glory is it if, when you sin, you patiently endure beating? But if when you do well, you patiently endure suffering, this is commendable with God.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1PE02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:16 Live as free people, yet not using your freedom for a cloak of wickedness, but as bondservants of God.\n2:17 Honor all men. Love the brotherhood. Fear God. Honor the king.",
+        "after": "2:21 For you were called to this, because Christ also suffered for us, leaving you an example, that you should follow his steps,\n2:22 who didn’t sin, “neither was deceit found in his mouth.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux esclaves de se soumettre même aux maîtres cruels et d'endurer l'injustice.",
+      "passages": [
+        {
+          "reference": "1 Pierre 2:18-20",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:18 Serviteurs, soyez soumis en toute crainte à vos maîtres, non seulement à ceux qui sont bons et doux, mais aussi à ceux qui sont d’un caractère difficile.\n2:19 Car c’est une grâce que de supporter des afflictions par motif de conscience envers Dieu, quand on souffre injustement.\n2:20 En effet, quelle gloire y a-t-il à supporter de mauvais traitements pour avoir commis des fautes? Mais si vous supportez la souffrance lorsque vous faites ce qui est bien, c’est une grâce devant Dieu.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1PE02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Peter 2:18-20",
+          "context": {
+            "before": "2:16 étant libres, sans faire de la liberté un voile qui couvre la méchanceté, mais agissant comme des serviteurs de Dieu.\n2:17 Honorez tout le monde; aimez les frères; craignez Dieu; honorez le roi.",
+            "after": "2:21 Et c’est à cela que vous avez été appelés, parce que Christ aussi a souffert pour vous, vous laissant un exemple, afin que vous suiviez ses traces,\n2:22 Lui qui n’a point commis de péché, et dans la bouche duquel il ne s’est point trouvé de fraude;"
+          }
+        }
+      ]
+    }
+  }
+}

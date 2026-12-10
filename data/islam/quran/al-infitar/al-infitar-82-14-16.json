@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-infitar-82-14-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the wicked entering hell and not being absent from it.",
+  "passages": [
+    {
+      "reference": "Al-Infitar (82:14-16)",
+      "book": "Al-Infitar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "14 And lo! the wicked verily will be in hell\n15 They will burn therein on the Day of Judgment\n16 And will not be absent thence",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12 Who know (all) that ye do\n13 Lo! the righteous verily will be in delight",
+        "after": "17 Ah, what will convey unto thee what the Day of Judgment is\n18 Again, what will convey unto thee what the Day of Judgment is"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les méchants entrant en enfer et n'en étant jamais absents.",
+      "passages": [
+        {
+          "reference": "Le ciel qui se fend (82:14-16)",
+          "book": "Le ciel qui se fend",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 82:14-16",
+          "text": "14 Et certes, les libertins seront dans l’enfer.\n15 Au jour de la rétribution, ils seront brûlés au feu.\n16 Ils ne pourront s’y soustraire.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/82",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/82/14-16?translations=31",
+              "label": "Muhammad Hamidullah · 82:14–16"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Infitar (82:14-16)",
+          "context": {
+            "before": "12 Ils savent ce que vous faites.\n13 Certes, les justes seront dans le séjour des délices,",
+            "after": "17 Qu’est-ce qui te fera connaître ce que c’est que le jour de la rétribution ?\n18 Encore une fois, qu’est-ce qui te fera connaitre ce que c’est que le jour de la rétribution ?"
+          }
+        }
+      ]
+    }
+  }
+}

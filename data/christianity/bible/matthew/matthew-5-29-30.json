@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-matthew-5-29-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Uses removal of an eye or hand as an image of avoiding hell.",
+  "passages": [
+    {
+      "reference": "Matthew 5:29-30",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:29 If your right eye causes you to stumble, pluck it out and throw it away from you. For it is more profitable for you that one of your members should perish than for your whole body to be cast into Gehenna.\n5:30 If your right hand causes you to stumble, cut it off, and throw it away from you. For it is more profitable for you that one of your members should perish, than for your whole body to be cast into Gehenna.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:27 “You have heard that it was said, ‘You shall not commit adultery;’\n5:28 but I tell you that everyone who gazes at a woman to lust after her has committed adultery with her already in his heart.",
+        "after": "5:31 “It was also said, ‘Whoever shall put away his wife, let him give her a writing of divorce,’\n5:32 but I tell you that whoever puts away his wife, except for the cause of sexual immorality, makes her an adulteress; and whoever marries her when she is put away commits adultery."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Utilise l'image de l'ablation d'un œil ou d'une main pour éviter l'enfer.",
+      "passages": [
+        {
+          "reference": "Matthieu 5:29-30",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:29 Si ton œil droit est pour toi une occasion de chute, arrache-le et jette-le loin de toi; car il est avantageux pour toi qu’un seul de tes membres périsse, et que ton corps entier ne soit pas jeté dans la géhenne.\n5:30 Et si ta main droite est pour toi une occasion de chute, coupe-la et jette-la loin de toi; car il est avantageux pour toi qu’un seul de tes membres périsse, et que ton corps entier n’aille pas dans la géhenne.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 5:29-30",
+          "context": {
+            "before": "5:27 Vous avez appris qu’il a été dit: Tu ne commettras point d’adultère.\n5:28 Mais moi, je vous dis que quiconque regarde une femme pour la convoiter a déjà commis un adultère avec elle dans son cœur.",
+            "after": "5:31 Il a été dit: Que celui qui répudie sa femme lui donne une lettre de divorce.\n5:32 Mais moi, je vous dis que celui qui répudie sa femme, sauf pour cause d’infidélité, l’expose à devenir adultère, et que celui qui épouse une femme répudiée commet un adultère."
+          }
+        }
+      ]
+    }
+  }
+}

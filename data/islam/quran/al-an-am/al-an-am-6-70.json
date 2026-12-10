@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-an-am-6-70-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance", "disproportionate-punishment"],
+  "description": "Instructs leaving those who treat religion as amusement and describes punishment for disbelief. Describes boiling drink and painful punishment for disbelief.",
+  "passages": [
+    {
+      "reference": "Al-An'am (6:70)",
+      "book": "Al-An'am",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And forsake those who take their religion for a pastime and a jest, and whom the life of the world beguileth. Remind (mankind) hereby lest a soul be destroyed by what it earneth. It hath beside Allah no protecting ally nor intercessor, and though it offer every compensation it will not be accepted from it. Those are they who perish by their own deserts. For them is drink of boiling water and a painful doom, because they disbelieved",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "68 And when thou seest those who meddle with Our revelations, withdraw from them until they meddle with another topic. And if the devil cause thee to forget, sit not, after the remembrance, with the congregation of wrong-doers\n69 Those who ward off (evil) are not accountable for them in aught, but the Reminder (must be given them) that haply they (too) may ward off (evil)",
+        "after": "71 Say: Shall we cry, instead of unto Allah, unto that which neither profiteth us nor hurteth us, and shall we turn back after Allah hath guided us, like one bewildered whom the devils have infatuated in the earth, who hath companions who invite him to the guidance (saying): Come unto us? Say: Lo! the guidance of Allah is Guidance, and we are ordered to surrender to the Lord of the Worlds\n72 And to establish worship and be dutiful to Him, and He it is unto Whom ye will be gathered"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de délaisser ceux traitant la religion comme un divertissement et décrit le châtiment de l'incroyance. Décrit une boisson bouillante et un châtiment douloureux pour l'incroyance.",
+      "passages": [
+        {
+          "reference": "Le bétail (6:70)",
+          "book": "Le bétail",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 6:69",
+          "text": "Éloigne-toi de ceux qui regardent leur religion comme un jeu et un passe-temps. La vie de ce monde les a aveuglés. Avertis-les que toute âme sera perdue par ses œuvres. Il n’y aura pour elle aucun autre protecteur ni intercesseur, hormis Dieu. Quand même elle offrirait toute sorte de compensation, elle sera refusée. Ceux qui seront voués à la perte éternelle en rétribution de leurs œuvres auront pour boisson l’eau bouillante, et un supplice cruel sera le prix de leur infidélité.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/6/70?translations=31",
+              "label": "Muhammad Hamidullah · 6:70"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-An'am (6:70)",
+          "context": {
+            "before": "67 Lorsque tu vois les infidèles entamer la conversation sur nos signes, éloigne-toi d’eux jusqu’à ce qu’ils entament une autre matière. Satan peut te faire oublier ce précepte. Aussitôt que tu t’en ressouviendras, ne reste pas avec les méchants.\n68 On n’en demandera pas compte à ceux qui craignent Dieu ; mais ils doivent se le rappeler afin qu’ils craignent Dieu.",
+            "after": "70 Dis : Invoquerons-nous, à côté de Dieu, ceux qui ne peuvent ni nous être utiles ni nous nuire ? Retournerons-nous sur nos pas après que Dieu nous a dirigés dans le chemin droit, pareils à celui que les démons égarent dans le désert, pendant que ses compagnons l’appellent a la route droite, et lui crient : Viens à nous ? Dis : La direction de Dieu, voilà la direction ! Nous avons reçu l’ordre de nous résigner à la volonté de Dieu, maître de l’univers.\n71 Accomplissez exactement la prière, et craignez Dieu ; c’est devant lui que vous serez rassemblés."
+          }
+        }
+      ]
+    }
+  }
+}

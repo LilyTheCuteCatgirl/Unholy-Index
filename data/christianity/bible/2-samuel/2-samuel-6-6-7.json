@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-samuel-6-6-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "God kills Uzzah after he reaches out to steady the ark.",
+  "passages": [
+    {
+      "reference": "2 Samuel 6:6-7",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:6 When they came to the threshing floor of Nacon, Uzzah reached for God’s ark and took hold of it, for the cattle stumbled.\n6:7 The LORD’s anger burned against Uzzah, and God struck him there for his error; and he died there by God’s ark.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2SA06.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:4 They brought it out of Abinadab’s house which was in the hill, with God’s ark; and Ahio went before the ark.\n6:5 David and all the house of Israel played before the LORD with all kinds of instruments made of cypress wood, with harps, with stringed instruments, with tambourines, with castanets, and with cymbals.",
+        "after": "6:8 David was displeased because the LORD had broken out against Uzzah; and he called that place Perez Uzzah to this day.\n6:9 David was afraid of the LORD that day; and he said, “How could the LORD’s ark come to me?”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu tue Uzza après qu'il tend la main pour stabiliser l'arche.",
+      "passages": [
+        {
+          "reference": "2 Samuel 6:6-7",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:6 Lorsqu’ils furent arrivés à l’aire de Nacon, Uzza étendit la main vers l’arche de Dieu et la saisit, parce que les bœufs la faisaient pencher.\n6:7 La colère de l’Éternel s’enflamma contre Uzza, et Dieu le frappa sur place à cause de sa faute. Uzza mourut là, près de l’arche de Dieu.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2SA06.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 6:6-7",
+          "context": {
+            "before": "6:4 Ils l’emportèrent donc de la maison d’Abinadab sur la colline; Uzza marchait à côté de l’arche de Dieu, et Achjo allait devant l’arche.\n6:5 David et toute la maison d’Israël jouaient devant l’Éternel de toutes sortes d’instruments de bois de cyprès, des harpes, des luths, des tambourins, des sistres et des cymbales.",
+            "after": "6:8 David fut irrité de ce que l’Éternel avait frappé Uzza d’un tel châtiment. Et ce lieu a été appelé jusqu’à ce jour Pérets-Uzza.\n6:9 David eut peur de l’Éternel en ce jour-là, et il dit: Comment l’arche de l’Éternel entrerait-elle chez moi?"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-369-370-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["lgbt-discrimination"],
+  "description": "Prescribes fines, whipping or mutilation for sexual acts between females, depending on age.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.369-370",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "8:369 A damsel who pollutes (another) damsel must be fined two hundred (panas), pay the double of her (nuptial) fee, and receive ten (lashes with a) rod.\n8:370 But a woman who pollutes a damsel shall instantly have (her head) shaved or two fingers cut off, and be made to ride (through the town) on a donkey.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:367 But if any man through insolence forcibly contaminates a maiden, two of his fingers shall be instantly cut off, and he shall pay a fine of six hundred (panas).\n8:368 A man (of) equal (caste) who defiles a willing maiden shall not suffer the amputation of his fingers, but shall pay a fine of two hundred (panas) in order to deter him from a repetition (of the offence).",
+        "after": "8:371 If a wife, proud of the greatness of her relatives or (her own) excellence, violates the duty which she owes to her lord, the king shall cause her to be devoured by dogs in a place frequented by many.\n8:372 Let him cause the male offender to be burnt on a red-hot iron bed; they shall put logs under it, (until) the sinner is burned (to death)."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit amendes, coups ou mutilations pour des actes sexuels entre femmes, selon leur âge.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.369-370",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "8:369 La jeune fille qui en contamine une autre doit être condamnée à deux cents (panas) d'amende, à payer deux fois le. prix nuptial, et à recevoir dix (coups de) verge.\n8:370 Mais la femme (mariée) qui souille une jeune fille mérite d'avoir aussitôt la tête rasée, deux doigts coupés, et d'être promenée (à travers les rues) sur un âne.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.369-370",
+          "context": {
+            "before": "8:367 L'homme qui, dans son dérèglement, souille une jeune fille, doit avoir aussitôt les deux doigts coupés et payer une amende de six cents (panas).\n8:368 Un (homme) de même (caste) qui déshonore une jeune fille consentante, ne doit point subir l'amputation des doigts, mais on lui infligera une amende de deux cents (panas) pour prévenir le (retour d'un pareil) fait.",
+            "after": "8:371 (Si) une femme fière de sa parenté ou de ses (propres) avantages, outrage son époux (en se donnant à un autre), que le roi la fasse dévorer par des chiens en un lieu très fréquenté.\n8:372 Qu'il fasse brûler le complice de sa faute sur un lit de fer rouge, et qu'on mette au-dessous du bois, (jusqu'à ce que) le coupable soit brûlé."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-naml-27-54-58-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["lgbt-discrimination"],
+  "description": "Lot condemns men approaching men with desire instead of women; his people receive a destructive rain.",
+  "passages": [
+    {
+      "reference": "An-Naml (27:54-58)",
+      "book": "An-Naml",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "54 And Lot! when he said unto his folk: Will ye commit abomination knowingly\n55 Must ye needs lust after men instead of women? Nay, but ye are folk who act senselessly\n56 But the answer of his folk was naught save that they said: Expel the household of Lot from your township, for they (forsooth) are folk who would keep clean\n57 Then We saved him and his household save his wife; We destined her to be of those who stayed behind\n58 And We rained a rain upon them. Dreadful is the rain of those who have been warned",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "53 And we saved those who believed and used to ward off (evil)",
+        "after": "59 Say (O Muhammad): Praise be to Allah, and peace be on His slaves whom He hath chosen! Is Allah best, or (all) that ye ascribe as partners (unto Him)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Lot condamne le désir entre hommes plutôt qu'envers les femmes ; son peuple subit une pluie destructrice.",
+      "passages": [
+        {
+          "reference": "La fourmi (27:54-58)",
+          "book": "La fourmi",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 27:55-59",
+          "text": "55 Nous envoyâmes Loth, qui disait à son peuple : commettrez-vous une turpitude ? Vous le savez cependant.\n56 Aurez-vous par concupiscence charnelle commerce avec des hommes plutôt qu’avec des femmes ? Vous êtes dans l’égarement.\n57 Et quelle a été là réponse de son peuple ? Ils se dirent entre eux : Chassons la famille de Loth de notre ville ; ce sont des hommes qui veulent faire les chastes.\n58 Nous sauvâmes ta famille de Loth, à l’exception de la femme, que nous avions destinée à être parmi ceux qui restaient en arrière.\n59 Nous avons fait pleuvoir une pluie de pierres ; Quelle, fut terrible, la pluie qui tomba sur ces hommes, qu’on avertissait en vain !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/27",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/27/54-58?translations=31",
+              "label": "Muhammad Hamidullah · 27:54–58"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Naml (27:54-58)",
+          "context": {
+            "before": "54 Nous sauvâmes ceux qui avaient cru et qui craignent Dieu.",
+            "after": "60 Dis : Louange à Dieu, et paix a ceux d’entre ses serviteurs qu’il a élus ! Qui, de Dieu ou des idoles qu’ils lui associent, mérite la préférence ?"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-exodus-20-5--ezekiel-18-20-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contextual-tensions"],
+  "description": "Descendants face punishment for ancestral wrongdoing, while Ezekiel rejects inherited guilt.",
+  "explanation": "Exodus describes punishment for fathers' iniquity reaching the third and fourth generations of those who hate God. Ezekiel says children do not bear their parents' guilt.",
+  "passages": [
+    {
+      "reference": "Exodus 20:5",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "you shall not bow yourself down to them, nor serve them, for I, the LORD your God, am a jealous God, visiting the iniquity of the fathers on the children, on the third and on the fourth generation of those who hate me,",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:3 “You shall have no other gods before me.\n20:4 “You shall not make for yourselves an idol, nor any image of anything that is in the heavens above, or that is on the earth beneath, or that is in the water under the earth:",
+        "after": "20:6 and showing loving kindness to thousands of those who love me and keep my commandments.\n20:7 “You shall not misuse the name of the LORD your God, for the LORD will not hold him guiltless who misuses his name."
+      }
+    },
+    {
+      "reference": "Ezekiel 18:20",
+      "book": "Ezekiel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The soul who sins, he shall die. The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son. The righteousness of the righteous shall be on him, and the wickedness of the wicked shall be on him.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EZK18.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18:18 As for his father, because he cruelly oppressed, robbed his brother, and did that which is not good among his people, behold, he will die in his iniquity.\n18:19 “Yet you say, ‘Why doesn’t the son bear the iniquity of the father?’ When the son has done that which is lawful and right, and has kept all my statutes, and has done them, he will surely live.",
+        "after": "18:21 “But if the wicked turns from all his sins that he has committed, and keeps all my statutes, and does that which is lawful and right, he shall surely live. He shall not die.\n18:22 None of his transgressions that he has committed will be remembered against him. In his righteousness that he has done, he shall live."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les descendants subissent le châtiment des fautes ancestrales, tandis qu'Ézéchiel rejette la culpabilité héritée.",
+      "explanation": "L'Exode décrit le châtiment des fautes des pères jusqu'aux troisième et quatrième générations de ceux qui haïssent Dieu. Ézéchiel affirme que les enfants ne portent pas la culpabilité de leurs parents.",
+      "passages": [
+        {
+          "reference": "Exode 20:5",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Tu ne te prosterneras point devant elles, et tu ne les serviras point; car moi, l’Éternel, ton Dieu, je suis un Dieu jaloux, qui punis l’iniquité des pères sur les enfants jusqu’à la troisième et la quatrième génération de ceux qui me haïssent,",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 20:5",
+          "context": {
+            "before": "20:3 Tu n’auras pas d’autres dieux devant ma face.\n20:4 Tu ne te feras point d’image taillée, ni de représentation quelconque des choses qui sont en haut dans les cieux, qui sont en bas sur la terre, et qui sont dans les eaux plus bas que la terre.",
+            "after": "20:6 et qui fais miséricorde jusqu’en mille générations à ceux qui m’aiment et qui gardent mes commandements.\n20:7 Tu ne prendras point le nom de l’Éternel, ton Dieu, en vain; car l’Éternel ne laissera point impuni celui qui prendra son nom en vain."
+          }
+        },
+        {
+          "reference": "Ézékiel 18:20",
+          "book": "Ézékiel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "L’âme qui pèche, c’est celle qui mourra. Le fils ne portera pas l’iniquité de son père, et le père ne portera pas l’iniquité de son fils. La justice du juste sera sur lui, et la méchanceté du méchant sera sur lui.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EZK18.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezekiel 18:20",
+          "context": {
+            "before": "18:18 C’est son père, qui a été un oppresseur, qui a commis des rapines envers les autres, qui a fait au milieu de son peuple ce qui n’est pas bien, c’est lui qui mourra pour son iniquité.\n18:19 Vous dites: Pourquoi le fils ne porte-t-il pas l’iniquité de son père? C’est que le fils a agi selon la droiture et la justice, c’est qu’il a observé et mis en pratique toutes mes lois; il vivra.",
+            "after": "18:21 Si le méchant revient de tous les péchés qu’il a commis, s’il observe toutes mes lois et pratique la droiture et la justice, il vivra, il ne mourra pas.\n18:22 Toutes les transgressions qu’il a commises seront oubliées; il vivra, à cause de la justice qu’il a pratiquée."
+          }
+        }
+      ]
+    }
+  }
+}

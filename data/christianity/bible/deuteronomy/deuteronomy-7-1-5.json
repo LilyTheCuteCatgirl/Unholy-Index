@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-deuteronomy-7-1-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing"],
+  "description": "God commands the destruction of seven nations, forbidding treaties and mercy toward them.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 7:1-5",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:1 When the LORD your God brings you into the land where you go to possess it, and casts out many nations before you—the Hittite, the Girgashite, the Amorite, the Canaanite, the Perizzite, the Hivite, and the Jebusite—seven nations greater and mightier than you;\n7:2 and when the LORD your God delivers them up before you, and you strike them, then you shall utterly destroy them. You shall make no covenant with them, nor show mercy to them.\n7:3 You shall not make marriages with them. You shall not give your daughter to his son, nor shall you take his daughter for your son.\n7:4 For that would turn away your sons from following me, that they may serve other gods. So the LORD’s anger would be kindled against you, and he would destroy you quickly.\n7:5 But you shall deal with them like this: you shall break down their altars, dash their pillars in pieces, cut down their Asherah poles, and burn their engraved images with fire.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU07.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "7:6 For you are a holy people to the LORD your God. The LORD your God has chosen you to be a people for his own possession, above all peoples who are on the face of the earth."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu ordonne de détruire sept nations sans conclure d'alliance ni leur témoigner de pitié.",
+      "passages": [
+        {
+          "reference": "Deutéronome 7:1-5",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:1 Lorsque l’Éternel, ton Dieu, t’aura fait entrer dans le pays dont tu vas prendre possession, et qu’il chassera devant toi beaucoup de nations, les Héthiens, les Guirgasiens, les Amoréens, les Cananéens, les Phéréziens, les Héviens et les Jébusiens, sept nations plus nombreuses et plus puissantes que toi;\n7:2 lorsque l’Éternel, ton Dieu, te les aura livrées et que tu les auras battues, tu les dévoueras par interdit, tu ne traiteras point d’alliance avec elles, et tu ne leur feras point grâce.\n7:3 Tu ne contracteras point de mariage avec ces peuples, tu ne donneras point tes filles à leurs fils, et tu ne prendras point leurs filles pour tes fils;\n7:4 car ils détourneraient de moi tes fils, qui serviraient d’autres dieux, et la colère de l’Éternel s’enflammerait contre vous: il te détruirait promptement.\n7:5 Voici, au contraire, comment vous agirez à leur égard: vous renverserez leurs autels, vous briserez leurs statues, vous abattrez leurs idoles, et vous brûlerez au feu leurs images taillées.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU07.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 7:1-5",
+          "context": {
+            "after": "7:6 Car tu es un peuple saint pour l’Éternel, ton Dieu; l’Éternel, ton Dieu, t’a choisi, pour que tu fusses un peuple qui lui appartînt entre tous les peuples qui sont sur la face de la terre."
+          }
+        }
+      ]
+    }
+  }
+}

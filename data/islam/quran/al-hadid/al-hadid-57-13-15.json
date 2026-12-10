@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-hadid-57-13-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes hypocrites separated from believers by a wall and told no ransom will be accepted.",
+  "passages": [
+    {
+      "reference": "Al-Hadid (57:13-15)",
+      "book": "Al-Hadid",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "13 On the day when the hypocritical men and the hypocritical women will say unto those who believe: Look on us that we may borrow from your light! it will be said: Go back and seek for light! Then there will separate them a wall wherein is a gate, the inner side whereof containeth mercy, while the outer side thereof is toward the doom\n14 They will cry unto them (saying): Were we not with you? They will say: Yea, verily; but ye tempted one another, and hesitated, and doubted, and vain desires beguiled you till the ordinance of Allah came to pass; and the deceiver deceived you concerning Allah\n15 So this day no ransom can be taken from you nor from those who disbelieved. Your home is the Fire; that is your patron, and a hapless journey's end",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11 Who is he that will lend unto Allah a goodly loan, that He may double it for him and his may be a rich reward\n12 On the day when thou (Muhammad) wilt see the believers, men and women, their light shining forth before them and on their right hands, (and wilt hear it said unto them): Glad news for you this day: Gardens underneath which rivers flow, wherein ye are immortal. That is the supreme triumph",
+        "after": "16 Is not the time ripe for the hearts of those who believe to submit to Allah's reminder and to the truth which is revealed, that they become not as those who received the scripture of old but the term was prolonged for them and so their hearts were hardened, and many of them are evil-livers\n17 Know that Allah quickeneth the earth after its death. We have made clear Our revelations for you, that haply ye may understand"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les hypocrites séparés des croyants par un mur, aucune rançon n'étant acceptée.",
+      "passages": [
+        {
+          "reference": "Le fer (57:13-15)",
+          "book": "Le fer",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 57:13-14",
+          "text": "13 Ce jour-là les hypocrites, hommes et femmes, diront aux croyants : Regardez-nous ; attendez un instant que nous vous empruntions quelques parcelles de votre lumière ; mais on leur dira : Retournez sur la terre et demandez-en là. Entre eux s’élèvera une muraille qui aura une porte, en dedans de laquelle siégera la Miséricorde, en dehors et en face le Supplice. Les hypocrites crieront aux croyants : N’avons-nous pas été avec vous ? — Oui, répondront ceux-ci, mais vous vous laissiez aller à la tentation en attendant le moment propice ; vous vous êtes jetés dans le doute, et les vanités du monde vous ont aveuglés, jusqu’à ce que l’arrêt de Dieu vint s’accomplir. Le Séducteur vous a aveuglés sur Dieu.\n14 Aujourd’hui on ne recevra plus de rançon ni de vous ni des infidèles. Le feu sera votre demeure : voilà ce que vous avez gagné. Quelle affreuse fin !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/57",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/57/13-15?translations=31",
+              "label": "Muhammad Hamidullah · 57:13–15"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Hadid (57:13-15)",
+          "context": {
+            "before": "11 Qui est-ce qui fera à Dieu un prêt généreux, pour que Dieu le lui porte au double, et lui donne en sus une récompense généreuse ?\n12 Un jour tu verras les croyants, hommes et femmes ; leur lumière courra devant eux, et à leur droite. Aujourd’hui, leur dira-t-on, nous vous annonçons une heureuse nouvelle, celle des jardins baignés de cours d’eau, et où vous resterez éternellement. C’est un bonheur immense.",
+            "after": "15 Le temps n’est-il pas déjà venu pour les croyants d’humilier leurs cœurs devant l’avertissement de Dieu et devant le Livre de la vérité qu’il a envoyé ? Qu’ils ne ressemblent pas à ceux qui avaient précédemment reçu le Livre, dont les cœurs s’endurcissent avec le temps, et parmi lesquels une grande partie sont des pervers.\n16 Sache que Dieu rend la vie à la terre morte. Nous vous avons déjà expliqué ces miracles, afin que vous les compreniez."
+          }
+        }
+      ]
+    }
+  }
+}

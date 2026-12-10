@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-hijr-15-67-77-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["lgbt-discrimination"],
+  "description": "Recounts Lot's confrontation with a crowd and the destruction of the town.",
+  "passages": [
+    {
+      "reference": "Al-Hijr (15:67-77)",
+      "book": "Al-Hijr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "67 And the people of the city came, rejoicing at the news (of new arrivals)\n68 He said: Lo! they are my guests. Affront me not\n69 And keep your duty to Allah, and shame me not\n70 They said; Have we not forbidden you from (entertaining) anyone\n71 He said: Here are my daughters, if ye must be doing (so)\n72 By thy life (O Muhammad) they moved blindly in the frenzy of approaching death\n73 Then the (Awful) Cry overtook them at the sunrise\n74 And We utterly confounded them, and We rained upon them stones of heated clay\n75 Lo! therein verily are portents for those who read the signs\n76 And lo! it is upon a road still uneffaced\n77 Lo! therein is indeed a portent for believers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "66 And We made plain the case to him, that the root of them (who did wrong) was to be cut at early morn",
+        "after": "78 And the dwellers in the wood indeed were evil-doers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Raconte la confrontation de Lot avec une foule et la destruction de la ville.",
+      "passages": [
+        {
+          "reference": "Hedjr (15:67-77)",
+          "book": "Hedjr",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 15:67-77",
+          "text": "67 Des habitants de la ville vinrent tout joyeux chez Loth.\n68 Il leur dit ; Ce sont mes hôtes, ne me déshonorez pas.\n69 Craignez Dieu, et ne me couvrez pas d’opprobre.\n70 Ils répondirent : Ne t’avons-nous pas défendu de donner asile à qui que ce soit au monde ?\n71 — Voici mes filles, dit Loth, si vous voulez commettre quelque turpitude.\n72 Par ta vie, ô Mohammed ! ils étaient comme étourdis dans leur ivresse.\n73 Au lever du soleil une tempête les surprit.\n74 Nous avons renversé ces villes de fond en comble, et nous avons fait pleuvoir sur eux des briques cuites.\n75 Il y a dans ceci des signes pour les hommes qui les examinent avec attention.\n76 Ces villes étaient sur le chemin qui est là.\n77 Il y a dans ceci des signes pour les croyants.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/15",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/15/67-77?translations=31",
+              "label": "Muhammad Hamidullah · 15:67–77"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Hijr (15:67-77)",
+          "context": {
+            "before": "66 Nous lui signifiâmes cet ordre parce que ce peuple devait être anéanti jusqu’au dernier, avant le lendemain.",
+            "after": "78 Et somme les habitants de la forêt (de Madian) étaient aussi des méchants,"
+          }
+        }
+      ]
+    }
+  }
+}

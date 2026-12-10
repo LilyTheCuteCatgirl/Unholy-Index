@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-mulk-67-5-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["scientific-tensions"],
+  "description": "Describes heavenly lamps and their use as missiles against devils.",
+  "explanation": "The verse describes lamps adorning the nearest heaven and being made into missiles against devils. Stars and meteors are distinct astronomical phenomena: meteors arise from material entering Earth's atmosphere.",
+  "passages": [
+    {
+      "reference": "Al-Mulk (67:5)",
+      "book": "Al-Mulk",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And verily We have beautified the world's heaven with lamps, and We have made them missiles for the devils, and for them We have prepared the doom of flame",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3 Who hath created seven heavens in harmony. Thou (Muhammad) canst see no fault in the Beneficent One's creation; then look again: Canst thou see any rifts\n4 Then look again and yet again, thy sight will return unto thee weakened and made dim",
+        "after": "6 And for those who disbelieve in their Lord there is the doom of hell, a hapless journey's end\n7 When they are flung therein they hear its roaring as it boileth up"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit des luminaires célestes utilisés comme projectiles contre les démons.",
+      "explanation": "Le verset décrit des luminaires ornant le ciel le plus proche et utilisés comme projectiles contre les démons. Les étoiles et les météores sont des phénomènes astronomiques distincts : les météores proviennent de matière entrant dans l'atmosphère terrestre.",
+      "passages": [
+        {
+          "reference": "L’Empire (67:5)",
+          "book": "L’Empire",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 67:5",
+          "text": "Nous avons orné le ciel le plus proche de ce monde de flambeaux ; nous les y avons placés afin de repousser les démons, pour lesquels nous avons préparé les brasiers de l’enfer.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/67",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/67/5?translations=31",
+              "label": "Muhammad Hamidullah · 67:5"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mulk (67:5)",
+          "context": {
+            "before": "3 Il a formé les sept cieux poses les uns au-dessus des autres. Tu ne trouveras aucune imperfection dans la création du Miséricordieux. Lève les yeux vers le firmament ; y vois-tu une seule fissure ?\n4 Lève-les encore deux fois, et tes regards retourneront à toi frustrés et fatigués.",
+            "after": "6 Ceux qui ne croient pas en Dieu recevront le châtiment de la géhenne. Quel affreux séjour !\n7 Lorsqu’ils y seront précipites, ils l’entendront rugir, et le feu brûlera avec force."
+          }
+        }
+      ]
+    }
+  }
+}

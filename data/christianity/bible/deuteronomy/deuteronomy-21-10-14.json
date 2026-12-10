@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-21-10-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["sexual-ethics", "forced-marriage"],
+  "description": "Permits taking a female war captive as a wife after a mourning period, without specifying her consent.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 21:10-14",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:10 When you go out to battle against your enemies, and the LORD your God delivers them into your hands and you carry them away captive,\n21:11 and see among the captives a beautiful woman, and you are attracted to her, and desire to take her as your wife,\n21:12 then you shall bring her home to your house. She shall shave her head and trim her nails.\n21:13 She shall take off the clothing of her captivity, and shall remain in your house, and bewail her father and her mother a full month. After that you shall go in to her and be her husband, and she shall be your wife.\n21:14 It shall be, if you have no delight in her, then you shall let her go where she desires; but you shall not sell her at all for money. You shall not deal with her as a slave, because you have humbled her.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:9 So you shall put away the innocent blood from among you, when you shall do that which is right in the LORD’s eyes.",
+        "after": "21:15 If a man has two wives, the one beloved and the other hated, and they have borne him children, both the beloved and the hated, and if the firstborn son is hers who was hated,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Autorise à épouser une captive de guerre après un mois de deuil, sans préciser son consentement.",
+      "passages": [
+        {
+          "reference": "Deutéronome 21:10-14",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:10 Lorsque tu iras à la guerre contre tes ennemis, si l’Éternel les livre entre tes mains, et que tu leur fasses des prisonniers,\n21:11 peut-être verras-tu parmi les captives une femme belle de figure, et auras-tu le désir de la prendre pour femme.\n21:12 Alors tu l’amèneras dans l’intérieur de ta maison. Elle se rasera la tête et se fera les ongles,\n21:13 elle quittera les vêtements qu’elle portait quand elle a été prise, elle demeurera dans ta maison, et elle pleurera son père et sa mère pendant un mois. Après cela, tu iras vers elle, tu l’auras en ta possession, et elle sera ta femme.\n21:14 Si elle cesse de te plaire, tu la laisseras aller où elle voudra, tu ne pourras pas la vendre pour de l’argent ni la traiter comme esclave, parce que tu l’auras humiliée.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 21:10-14",
+          "context": {
+            "before": "21:9 Ainsi, tu dois faire disparaître du milieu de toi le sang innocent, en faisant ce qui est droit aux yeux de l’Éternel.",
+            "after": "21:15 Si un homme, qui a deux femmes, aime l’une et n’aime pas l’autre, et s’il en a des fils dont le premier-né soit de la femme qu’il n’aime pas,"
+          }
+        }
+      ]
+    }
+  }
+}

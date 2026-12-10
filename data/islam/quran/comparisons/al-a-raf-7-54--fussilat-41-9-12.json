@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-al-a-raf-7-54--fussilat-41-9-12-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["numerical-discrepancies"],
+  "description": "Creation is described in six days and in periods of two, four and two days.",
+  "explanation": "Al-A'raf gives six days. Fussilat gives two days for Earth, four for its provisions and two for the heavens. The numbers add to eight if the four days are additional; the passage does not explicitly say they are additional.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:54)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! your Lord is Allah Who created the heavens and the earth in six Days, then mounted He the Throne. He covereth the night with the day, which is in haste to follow it, and hath made the sun and the moon and the stars subservient by His command. His verily is all creation and commandment. Blessed be Allah, the Lord of the Worlds",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "52 Verily We have brought them a Scripture which We expounded with knowledge, a guidance and a mercy for a people who believe\n53 Await they aught save the fulfilment thereof? On the day when the fulfilment thereof cometh, those who were before forgetful thereof will say: The messengers of our Lord did bring the Truth! Have we any intercessors, that they may intercede for us? Or can we be returned (to life on earth), that we may act otherwise than we used to act? They have lost their souls, and that which they devised hath failed them",
+        "after": "55 (O mankind!) Call upon your Lord humbly and in secret. Lo! He loveth not aggressors\n56 Work not confusion in the earth after the fair ordering (thereof). and call on Him in fear and hope. Lo! the mercy of Allah is nigh unto the good"
+      }
+    },
+    {
+      "reference": "Fussilat (41:9-12)",
+      "book": "Fussilat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "9 Say (O Muhammad, unto the idolaters): Disbelieve ye verily in Him Who created the earth in two Days, and ascribe ye unto Him rivals? He (and none else) is the Lord of the Worlds\n10 He placed therein firm hills rising above it, and blessed it and measured therein its sustenance in four Days, alike for (all) who ask\n11 Then turned He to the heaven when it was smoke, and said unto it and unto the earth: Come both of you, willingly or loth. They said: We come, obedient\n12 Then He ordained them seven heavens in two Days and inspired in each heaven its mandate; and We decked the nether heaven with lamps, and rendered it inviolable. That is the measuring of the Mighty, the Knower",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8 Lo! as for those who believe and do good works, for them is a reward enduring",
+        "after": "13 But if they turn away, then say: I warn you of a thunderbolt like the thunderbolt (which fell of old upon the tribes) of A'ad and Thamud"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La création est décrite en six jours et en périodes de deux, quatre et deux jours.",
+      "explanation": "Al-A'raf indique six jours. Fussilat indique deux jours pour la terre, quatre pour ses ressources et deux pour les cieux. La somme donne huit si les quatre jours sont supplémentaires ; le passage ne précise pas qu'ils le sont.",
+      "passages": [
+        {
+          "reference": "El-araf (7:54)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 7:52",
+          "text": "Votre Seigneur est ce Dieu qui créa les cieux et la terre en six jours, et se porte avec fermeté vers le trône ; Il enveloppe le jour avec la nuit, et le jour la poursuit rapidement ; Il créa le soleil et la lune et les étoiles, soumis par son ordre à certaines lois. La création et le gouvernement de toutes choses ne lui appartiennent-ils pas ? Béni soit Dieu, maître de l’univers.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/7/54?translations=31",
+              "label": "Muhammad Hamidullah · 7:54"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-A'raf (7:54)",
+          "context": {
+            "before": "50 Nous leur avions cependant apporté un livre, et nous l’avions expliqué avec science, afin qu’il servît de direction et fût une faveur de Dieu pour ceux qui croient.\n51 Attendent-ils encore son interprétation ? Le jour où son interprétation sera arrivée, ceux qui l’auront négligé dans le monde s’écrieront : Les apôtres de Dieu nous avaient bien apporté la vérité. Ne trouverons-nous pas quelque intercesseur qui intercède pour nous, ou bien ne pourrons-nous pas retourner sur la terre ? Oh ! Nous agirions autrement que nous ne l’avons fait ? Mais alors ils se seront déjà perdus sans retour, et les divinités qu’ils avaient inventées auront disparu.",
+            "after": "53 Invoquez Dieu avec humilité et en secret. Il n’aime point les transgresseurs.\n54 Ne commettez pas des désordres sur la terre, lorsque tout y a été disposé pour le mieux ; invoquez Dieu par crainte et par désir, car la miséricorde de Dieu est proche de ceux qui font le bien."
+          }
+        },
+        {
+          "reference": "Les développés (41:9-12)",
+          "book": "Les développés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 41:8-11",
+          "text": "8 Dis-leur : Ne croirez-vous pas à celui qui a créé la terre dans l’espace de deux jours ? lui donnerez-vous des égaux ; ? C’est lui qui est le maître de l’univers.\n9 il a établi les montagnes sur sa surface, il l’a bénie, il y a distribué dans l’espace de quatre jours dans de certaines proportions des aliments qu’elle fournit également pour tous ceux qui demandent.\n10 Puis il est allé s’établir au ciel, qui était alors un amas de fumée, et il a crié au ciel et à la terre : Venez à moi, obéissants et malgré vous. — Nous venons à vous en toute obéissance, répondirent les cieux et la terre.\n11 Alors il arrangea le ciel en sept cieux dans l’espace de deux jours : à chaque ciel il révéla ses fonctions. Nous ornâmes de flambeaux le ciel le plus voisin de la terre, et nous le pourvûmes de gardiens. Tel était le décret du Puissent, du Savant.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/41",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/41/9-12?translations=31",
+              "label": "Muhammad Hamidullah · 41:9–12"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Fussilat (41:9-12)",
+          "context": {
+            "before": "7 Ceux qui auront cru et pratiqué la vertu recevront une récompense éternelle.",
+            "after": "12 S’ils s’éloignent pour ne pas entendre, dis-leur : Je vous annonce une tempête pareille à la tempête d’Ad et de Thémoud."
+          }
+        }
+      ]
+    }
+  }
+}

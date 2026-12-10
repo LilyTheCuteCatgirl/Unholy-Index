@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-hosea-13-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "children-rights"],
+  "description": "The prophecy says Samaria will fall by the sword for rebelling against God. It says infants will be dashed to pieces and pregnant women ripped open.",
+  "passages": [
+    {
+      "reference": "Hosea 13:16",
+      "book": "Hosea",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Samaria will bear her guilt, for she has rebelled against her God. They will fall by the sword. Their infants will be dashed in pieces, and their pregnant women will be ripped open.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/HOS13.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13:14 I will ransom them from the power of Sheol. I will redeem them from death! Death, where are your plagues? Sheol, where is your destruction? “Compassion will be hidden from my eyes.\n13:15 Though he is fruitful among his brothers, an east wind will come, the breath of the LORD coming up from the wilderness; and his spring will become dry, and his fountain will be dried up. He will plunder the storehouse of treasure."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La prophétie annonce que Samarie tombera sous l’épée pour s’être révoltée contre Dieu. Elle dit que les petits enfants seront écrasés et que les femmes enceintes seront éventrées.",
+      "passages": [
+        {
+          "reference": "Osée 13:16",
+          "book": "Osée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Samarie sera punie, parce qu’elle s’est révoltée contre son Dieu. Ils tomberont par l’épée; Leurs petits enfants seront écrasés, Et l’on fendra le ventre de leurs femmes enceintes.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/HOS13.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Hosea 13:16",
+          "context": {
+            "before": "13:14 Je les rachèterai de la puissance du séjour des morts, Je les délivrerai de la mort. O mort, où est ta peste? Séjour des morts, où est ta destruction? Mais le repentir se dérobe à mes regards!\n13:15 Éphraïm a beau être fertile au milieu de ses frères, Le vent d’orient viendra, le vent de l’Éternel s’élèvera du désert, Desséchera ses sources, tarira ses fontaines. On pillera le trésor de tous les objets précieux."
+          }
+        }
+      ]
+    }
+  }
+}

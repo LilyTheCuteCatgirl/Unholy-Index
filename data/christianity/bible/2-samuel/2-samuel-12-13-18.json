@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-samuel-12-13-18-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["children-rights"],
+  "description": "God strikes David's infant with illness, and the child dies after David's wrongdoing.",
+  "passages": [
+    {
+      "reference": "2 Samuel 12:13-18",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:13 David said to Nathan, “I have sinned against the LORD.” Nathan said to David, “The LORD also has put away your sin. You will not die.\n12:14 However, because by this deed you have given great occasion to the LORD’s enemies to blaspheme, the child also who is born to you will surely die.”\n12:15 Then Nathan departed to his house. The LORD struck the child that Uriah’s wife bore to David, and he was very sick.\n12:16 David therefore begged God for the child; and David fasted, and went in and lay all night on the ground.\n12:17 The elders of his house arose beside him, to raise him up from the earth; but he would not, and he didn’t eat bread with them.\n12:18 On the seventh day, the child died. David’s servants were afraid to tell him that the child was dead, for they said, “Behold, while the child was yet alive, we spoke to him and he didn’t listen to our voice. How will he then harm himself if we tell him that the child is dead?”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2SA12.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:12 For you did this secretly, but I will do this thing before all Israel, and before the sun.’”",
+        "after": "12:19 But when David saw that his servants were whispering together, David perceived that the child was dead; and David said to his servants, “Is the child dead?” They said, “He is dead.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu frappe le nourrisson de David d'une maladie mortelle après la faute de David.",
+      "passages": [
+        {
+          "reference": "2 Samuel 12:13-18",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:13 David dit à Nathan: J’ai péché contre l’Éternel! Et Nathan dit à David: L’Éternel pardonne ton péché, tu ne mourras point.\n12:14 Mais, parce que tu as fait blasphémer les ennemis de l’Éternel, en commettant cette action, le fils qui t’est né mourra.\n12:15 Et Nathan s’en alla dans sa maison. L’Éternel frappa l’enfant que la femme d’Urie avait enfanté à David, et il fut dangereusement malade.\n12:16 David pria Dieu pour l’enfant, et jeûna; et quand il rentra, il passa la nuit couché par terre.\n12:17 Les anciens de sa maison insistèrent auprès de lui pour le faire lever de terre; mais il ne voulut point, et il ne mangea rien avec eux.\n12:18 Le septième jour, l’enfant mourut. Les serviteurs de David craignaient de lui annoncer que l’enfant était mort. Car ils disaient: Voici, lorsque l’enfant vivait encore, nous lui avons parlé, et il ne nous a pas écoutés; comment oserons-nous lui dire: L’enfant est mort? Il s’affligera bien davantage.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2SA12.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 12:13-18",
+          "context": {
+            "before": "12:12 Car tu as agi en secret; et moi, je ferai cela en présence de tout Israël et à la face du soleil.",
+            "after": "12:19 David aperçut que ses serviteurs parlaient tout bas entre eux, et il comprit que l’enfant était mort. Il dit à ses serviteurs: L’enfant est-il mort? Et ils répondirent: Il est mort."
+          }
+        }
+      ]
+    }
+  }
+}

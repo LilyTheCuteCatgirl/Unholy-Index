@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ar-rahman-55-41-44-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes criminals seized and moving between hell and intensely boiling water.",
+  "passages": [
+    {
+      "reference": "Ar-Rahman (55:41-44)",
+      "book": "Ar-Rahman",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "41 The guilty will be known by their marks, and will be taken by the forelocks and the feet\n42 Which is it, of the favours of your Lord, that ye deny\n43 This is hell which the guilty deny\n44 They go circling round between it and fierce, boiling water",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "40 Which is it, of the favours of your Lord, that ye deny",
+        "after": "45 Which is it, of the favours of your Lord, that ye deny"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les criminels saisis et passant de l'enfer à une eau intensément bouillante.",
+      "passages": [
+        {
+          "reference": "Le miséricordieux (55:41-44)",
+          "book": "Le miséricordieux",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 55:41-44",
+          "text": "41 Les criminels seront reconnus à leurs marques ; on les saisira par les chevelures et par les pieds.\n42 Lequel, etc.\n43 Voilà la géhenne que les criminels traitaient de fable.\n44 Ils tourneront autour des flammes et de l’eau bouillante.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/55",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/55/41-44?translations=31",
+              "label": "Muhammad Hamidullah · 55:41–44"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ar-Rahman (55:41-44)",
+          "context": {
+            "before": "40 Lequel, etc.",
+            "after": "45 Lequel, etc."
+          }
+        }
+      ]
+    }
+  }
+}

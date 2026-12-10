@@ -1,0 +1,55 @@
+{
+  "id": "zoroastrianism-vendidad-vendidad-4-11-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "zoroastrianism",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes hundreds of lashes for breaking contracts, increasing with their value.",
+  "passages": [
+    {
+      "reference": "Vendidad 4.11-16",
+      "book": "Vendidad",
+      "work": "Vendidad",
+      "version": "James Darmesteter (1898 American edition)",
+      "text": "11 O Maker of the material world, thou Holy One! If a man break the word-contract, what is the penalty that he shall pay? Ahura Mazda answered: 'Three hundred stripes with the Aspahe-ashtra, three hundred stripes with the Sraosho-charana.'\n12 O Maker of the material world, thou Holy One! If a man break the hand-contract, what is the penalty that he shall pay? Ahura Mazda answered: 'Six hundred stripes with the Aspahe-ashtra, six hundred stripes with the Sraosho-charana.'\n13 O Maker of the material world, thou Holy One! If a man break the sheep-contract, what is the penalty that he shall pay? Ahura Mazda answered: 'Seven hundred stripes with the Aspahe-ashtra, seven hundred stripes with the Sraosho-charana.'\n14 O Maker of the material world, thou Holy One! If a man break the ox-contract, what is the penalty that he shall pay? Ahura Mazda answered: 'Eight hundred stripes with the Aspahe-ashtra, eight hundred stripes with the Sraosho-charana.'\n15 O Maker of the material world, thou Holy One! If a man break the man-contract, what is the penalty that he shall pay? Ahura Mazda answered: 'Nine hundred stripes with the Aspahe-ashtra, Nine hundred stripes with the Sraosho-charana.'\n16 O Maker of the material world, thou Holy One! If a man break the field-contract, what is the penalty that he shall pay? Ahura Mazda answered: 'A thousand stripes with the Aspahe-ashtra, a thousand stripes with the Sraosho-charana.'",
+      "sources": [
+        {
+          "url": "https://www.avesta.org/vendidad/vd4sbe.htm",
+          "label": "James Darmesteter (1898 American edition)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10 O Maker of the material world, thou Holy One! If a man break the field-contract, how many are involved in his sin? Ahura Mazda answered: 'His sin makes his Nabanazdishtas answerable for a thousand (years).'"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit des centaines de coups de fouet pour rupture de contrat, selon sa valeur.",
+      "passages": [
+        {
+          "reference": "Vendidad 4.11-16",
+          "book": "Vendidad",
+          "work": "Vendidad",
+          "version": "James Darmesteter (1892)",
+          "text": "11 Créateur du monde des corps, saint ! Si un homme viole le contrat de parole, quelle sera la peine ? Ahura Mazda répondit : Trois cents coups d’Aspahê-ashtra, trois cents coups de Sraoshô-carana.\n12 Créateur du monde des corps, saint ! Si un homme viole le contrat de main, quelle sera la peine ? Ahura Mazda répondit : Six cents coups d’Aspahê-ashtra, six cents coups de Sraoshô-carana.\n13 Créateur du monde des corps, saint ! Si un homme viole le contrat pour valeur de mouton, quelle sera la peine ? Ahura Mazda répondit : Sept cents coups d’Aspahê-ashtra, sept cents coups de Sraoshô-carana.\n14 Créateur du monde des corps, saint ! Si un homme viole le contrat pour valeur de bœuf, quelle sera la peine ? Ahura Mazda répondit : Huit cents coups d’Aspahê-ashtra, huit cents coups de Sraoshô-carana.\n15 Créateur du monde des corps, saint ! Si un homme viole le contrat pour valeur d’homme, quelle sera la peine ? Ahura Mazda répondit : Neuf cents coups d’Aspahê-ashtra, neuf cents coups de Sraoshô-carana.\n16 Créateur du monde des corps, saint ! Si un homme viole le contrat pour valeur de terre, quelle sera la peine ? Ahura Mazda répondit : Mille coups d’Aspahê-ashtra, mille coups de Sraoshô-carana.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Page:Annales_du_Mus%C3%A9e_Guimet,_tome_22.djvu/98",
+              "label": "James Darmesteter (1892)"
+            },
+            {
+              "url": "https://fr.wikisource.org/wiki/Page:Annales_du_Mus%C3%A9e_Guimet,_tome_22.djvu/99",
+              "label": "James Darmesteter (1892), suite"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Vendidad 4.11-16",
+          "context": {
+            "before": "10 Créateur du monde des corps, saint ! Si un homme viole le contrat pour valeur de terre, combien sont enveloppés dans sa faute ? Ahura Mazda répondit : Il emporte dans la solidarité de sa peine ses plus proches parents durant mille [ans]."
+          }
+        }
+      ]
+    }
+  }
+}

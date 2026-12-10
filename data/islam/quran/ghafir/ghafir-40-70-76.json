@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ghafir-40-70-76-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes deniers dragged with shackles and chains through boiling water and burned in fire.",
+  "passages": [
+    {
+      "reference": "Ghafir (40:70-76)",
+      "book": "Ghafir",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "70 Those who deny the Scripture and that wherewith We send Our messengers. But they will come to know\n71 When carcans are about their necks and chains. They are dragged\n72 Through boiling waters; then they are thrust into the Fire\n73 Then it is said unto them: Where are (all) that ye used to make partners (in the Sovereignty)\n74 Beside Allah? They say: They have failed us; but we used not to pray to anything before. Thus doth Allah send astray the disbelievers (in His guidance)\n75 (And it is said unto them): This is because ye exulted in the earth without right, and because ye were petulant\n76 Enter ye the gates of hell, to dwell therein. Evil is the habitation of the scornful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "69 Hast thou not seen those who wrangle concerning the revelations of Allah, how they are turned away",
+        "after": "77 Then have patience (O Muhammad). Lo! the promise of Allah is true. And whether we let thee see a part of that which We promise them, or (whether) We cause thee to die, still unto Us they will be brought back"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les négateurs traînés enchaînés dans l'eau bouillante puis brûlés dans le feu.",
+      "passages": [
+        {
+          "reference": "Le croyant (40:70-76)",
+          "book": "Le croyant",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 40:72-76",
+          "text": "72 Ceux qui traitent d’imposture le Livre et les autres révélations que nous avions confiées à nos envoyés connaîtront la vérité un jour.\n73 Alors les colliers aux cous et enchaînés, ils seront traînés dans l’enfer, puis livrés en pâture au feu.\n74 On leur criera alors : Et où sont ceux que vous associiez à Dieu ? Ils répondront : ils se sont égarés quelque part ; du reste, nous n’avons jamais rien invoqué. C’est ainsi que Dieu égare les infidèles.\n75 Voici la rétribution de votre injuste insolence sur la terre et de vos joies immodérées.\n76 Entrez dans les portes de la géhenne pour y rester éternellement. Quelle affreuse demeure que celle des orgueilleux !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/40",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/40/70-76?translations=31",
+              "label": "Muhammad Hamidullah · 40:70–76"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ghafir (40:70-76)",
+          "context": {
+            "before": "71 As-tu vu ceux qui disputaient au sujet des signes de Dieu ? que sont-ils devenus ?",
+            "after": "77 Prends patience, ô Mohammed ! Les promesses de Dieu sont la vérité même, et, soit que nous te fassions voir quelques-unes de ces peines dont nous les menaçons, soit que nous te recueillions chez nous avant ce terme, ils retourneront auprès de nous."
+          }
+        }
+      ]
+    }
+  }
+}

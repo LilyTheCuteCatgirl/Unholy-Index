@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-layl-92-14-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Warns of blazing fire for those who deny the message and turn away.",
+  "passages": [
+    {
+      "reference": "Al-Layl (92:14-16)",
+      "book": "Al-Layl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "14 Therefor have I warned you of the flaming Fire\n15 Which only the most wretched must endure\n16 He who denieth and turneth away",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12 Lo! Ours it is (to give) the guidance\n13 And lo! unto Us belong the latter portion and the former",
+        "after": "17 Far removed from it will be the righteous\n18 Who giveth his wealth that he may grow (in goodness)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace de feu ardent ceux niant le message et s'en détournant.",
+      "passages": [
+        {
+          "reference": "La nuit (92:14-16)",
+          "book": "La nuit",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 92:14-16",
+          "text": "14 Je vous ai déjà avertis du feu qui flamboie.\n15 Il n’y sera jeté que le misérable\n16 Qui traite de mensonge ta révélation et tourne le dos.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/92",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/92/14-16?translations=31",
+              "label": "Muhammad Hamidullah · 92:14–16"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Layl (92:14-16)",
+          "context": {
+            "before": "12 C’est nous qui nous chargeons de diriger les hommes\n13 À nous appartiennent la vie future et la vie d’ici-bas.",
+            "after": "17 L’homme pieux y échappera,\n18 Celui qui dépense ses richesses pour se rendre plus pur,"
+          }
+        }
+      ]
+    }
+  }
+}

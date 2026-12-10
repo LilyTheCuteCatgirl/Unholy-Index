@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-an-naml-27-38-40-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports the Queen of Sheba's throne being brought to Solomon before his glance returns.",
+  "explanation": "A person possessing knowledge of the Book offers to bring the throne before Solomon's glance returns. Solomon then sees the throne placed before him.",
+  "passages": [
+    {
+      "reference": "An-Naml (27:38-40)",
+      "book": "An-Naml",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "38 He said: O chiefs! Which of you will bring me her throne before they come unto me, surrendering\n39 A stalwart of the jinn said: I will bring it thee before thou canst rise from thy place. Lo! I verily am strong and trusty for such work\n40 One with whom was knowledge of the Scripture said: I will bring it thee before thy gaze returneth unto thee. And when he saw it set in his presence, (Solomon) said: This is of the bounty of my Lord, that He may try me whether I give thanks or am ungrateful. Whosoever giveth thanks he only giveth thanks for (the good of) his own soul; and whosoever is ungrateful (is ungrateful only to his own soul's hurt). For lo! my Lord is Absolute in independence, Bountiful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "36 So when (the envoy) came unto Solomon, (the King) said: What! Would ye help me with wealth? But that which Allah hath given me is better than that which He hath given you. Nay it is ye (and not I) who exult in your gift\n37 Return unto them. We verily shall come unto them with hosts that they cannot resist, and we shall drive them out from thence with shame, and they will be abased",
+        "after": "41 He said: Disguise her throne for her that we may see whether she will go aright or be of those not rightly guided\n42 So, when she came, it was said (unto her): Is thy throne like this? She said: (It is) as though it were the very one. And (Solomon said): We were given the knowledge before her and we had surrendered (to Allah)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que le trône de la reine de Saba est apporté à Salomon avant le retour de son regard.",
+      "explanation": "Une personne possédant une connaissance du Livre propose d'apporter le trône avant le retour du regard de Salomon. Celui-ci voit ensuite le trône placé devant lui.",
+      "passages": [
+        {
+          "reference": "La fourmi (27:38-40)",
+          "book": "La fourmi",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 27:38-40",
+          "text": "38 Salomon dit aux siens : O seigneurs ! qui d’entre vous m’apportera le trône de la reine avant qu’ils viennent eux-mêmes s abandonnant à la volonté de Dieu ?\n39 Ce sera moi, répondit Ifrit, un des génies ; je te l’apporterai avant que tu te sois levé de ta place. Je suis assez fort pour cela, et fidèle.\n40 Un autre génie, celui qui avait la science du Livre, dit à Salomon : Je te l’apporterai avant que tu aies cligné de l’œil. Et lorsque Salomon vit le trône placé devant lui, il dit : C’est une marque de la faveur de Dieu ; il m’éprouve pour savoir si je serai reconnaissant ou ingrat. Quiconque est reconnaissant l’est à son avantage ; quiconque est ingrat, Dieu peut s’en passer, car il est riche et généreux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/27",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/27/38-40?translations=31",
+              "label": "Muhammad Hamidullah · 27:38–40"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Naml (27:38-40)",
+          "context": {
+            "before": "36 Lorsque l’envoyé de la reine se présenta devant Salomon, celui-ci lui dit : Vous voulez donc m’assister de vos trésors ? Ce que Dieu m’a donné vaut mieux que ce qu’il vous a donné à vous. Mais vous tirez vanité de vos dons !\n37 Retourne vers le peuple qui t’envoie. Nous irons l’attaquer avec une armée à laquelle il ne saurait résister. Nous les chasserons de leur pays, avilis et humiliés.",
+            "after": "41 Rendez-lui méconnaissable ce trône, dit Salomon aux génies. Nous verrons si elle est sur la droite voie, ou bien du nombre de ceux qui ne sauraient être dirigés.\n42 Et lorsqu’elle (la reine) se présenta devant Salomon, on lui demanda : Est-ce là votre trône ? elle répondit : On dirait que c’est lui-même. Or, nous avions reçu la science avant elle, et nous étions résignés à la volonté de Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

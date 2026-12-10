@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-matthew-17-24-27-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Jesus predicting a coin in a fish's mouth to pay the temple tax.",
+  "explanation": "Jesus directs Peter to catch a fish and says he will find a coin in its mouth sufficient for their tax. The passage records the instruction, not Peter's subsequent catch.",
+  "passages": [
+    {
+      "reference": "Matthew 17:24-27",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17:24 When they had come to Capernaum, those who collected the didrachma coins came to Peter, and said, “Doesn’t your teacher pay the didrachma?”\n17:25 He said, “Yes.” When he came into the house, Jesus anticipated him, saying, “What do you think, Simon? From whom do the kings of the earth receive toll or tribute? From their children, or from strangers?”\n17:26 Peter said to him, “From strangers.” Jesus said to him, “Therefore the children are exempt.\n17:27 But, lest we cause them to stumble, go to the sea, cast a hook, and take up the first fish that comes up. When you have opened its mouth, you will find a stater coin. Take that, and give it to them for me and you.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT17.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "17:23 and they will kill him, and the third day he will be raised up.” They were exceedingly sorry."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus annonce une pièce dans la bouche d'un poisson pour payer l'impôt du temple.",
+      "explanation": "Jésus demande à Pierre de pêcher un poisson et affirme qu'il trouvera dans sa bouche une pièce suffisante pour leur impôt. Le passage rapporte l'instruction, pas la prise ultérieure de Pierre.",
+      "passages": [
+        {
+          "reference": "Matthieu 17:24-27",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17:24 Lorsqu’ils arrivèrent à Capernaüm, ceux qui percevaient les deux drachmes s’adressèrent à Pierre, et lui dirent: Votre maître ne paie-t-il pas les deux drachmes?\n17:25 Oui, dit-il. Et quand il fut entré dans la maison, Jésus le prévint, et dit: Que t’en semble, Simon? Les rois de la terre, de qui perçoivent-ils des tributs ou des impôts? De leurs fils, ou des étrangers?\n17:26 Il lui dit: Des étrangers. Et Jésus lui répondit: Les fils en sont donc exempts.\n17:27 Mais, pour ne pas les scandaliser, va à la mer, jette l’hameçon, et tire le premier poisson qui viendra; ouvre-lui la bouche, et tu trouveras un statère. Prends-le, et donne-le-leur pour moi et pour toi.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT17.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 17:24-27",
+          "context": {
+            "before": "17:23 ils le feront mourir, et le troisième jour il ressuscitera. Ils furent profondément attristés."
+          }
+        }
+      ]
+    }
+  }
+}

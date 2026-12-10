@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-corinthians-11-3-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Establishes male headship and gender-specific rules for head coverings in worship.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 11:3-10",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11:3 But I would have you know that the head of every man is Christ, and the head of the woman is man, and the head of Christ is God.\n11:4 Every man praying or prophesying, having his head covered, dishonors his head.\n11:5 But every woman praying or prophesying with her head uncovered dishonors her head. For it is one and the same thing as if she were shaved.\n11:6 For if a woman is not covered, let her hair also be cut off. But if it is shameful for a woman to have her hair cut off or be shaved, let her be covered.\n11:7 For a man indeed ought not to have his head covered, because he is the image and glory of God, but the woman is the glory of the man.\n11:8 For man is not from woman, but woman from man;\n11:9 for man wasn’t created for the woman, but woman for the man.\n11:10 For this cause the woman ought to have authority over her own head, because of the angels.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1CO11.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11:2 Now I praise you, brothers, that you remember me in all things, and hold firm the traditions, even as I delivered them to you.",
+        "after": "11:11 Nevertheless, neither is the woman independent of the man, nor the man independent of the woman, in the Lord."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Établit l'autorité masculine et des règles distinctes de couvre-chef pendant le culte.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 11:3-10",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11:3 Je veux cependant que vous sachiez que Christ est le chef de tout homme, que l’homme est le chef de la femme, et que Dieu est le chef de Christ.\n11:4 Tout homme qui prie ou qui prophétise, la tête couverte, déshonore son chef.\n11:5 Toute femme, au contraire, qui prie ou qui prophétise, la tête non voilée, déshonore son chef: c’est comme si elle était rasée.\n11:6 Car si une femme n’est pas voilée, qu’elle se coupe aussi les cheveux. Or, s’il est honteux pour une femme d’avoir les cheveux coupés ou d’être rasée, qu’elle se voile.\n11:7 L’homme ne doit pas se couvrir la tête, puisqu’il est l’image et la gloire de Dieu, tandis que la femme est la gloire de l’homme.\n11:8 En effet, l’homme n’a pas été tiré de la femme, mais la femme a été tirée de l’homme;\n11:9 et l’homme n’a pas été créé à cause de la femme, mais la femme a été créée à cause de l’homme.\n11:10 C’est pourquoi la femme, à cause des anges, doit avoir sur la tête une marque de l’autorité dont elle dépend.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1CO11.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Corinthians 11:3-10",
+          "context": {
+            "before": "11:2 Je vous loue de ce que vous vous souvenez de moi à tous égards, et de ce que vous retenez mes instructions telles que je vous les ai données.",
+            "after": "11:11 Toutefois, dans le Seigneur, la femme n’est point sans l’homme, ni l’homme sans la femme."
+          }
+        }
+      ]
+    }
+  }
+}

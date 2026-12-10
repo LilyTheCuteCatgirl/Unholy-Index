@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-deuteronomy-19-16-21-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Requires a false witness to receive the punishment intended for the accused, including bodily retaliation.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 19:16-21",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:16 If an unrighteous witness rises up against any man to testify against him of wrongdoing,\n19:17 then both the men, between whom the controversy is, shall stand before the LORD, before the priests and the judges who shall be in those days;\n19:18 and the judges shall make diligent inquisition; and behold, if the witness is a false witness, and has testified falsely against his brother,\n19:19 then you shall do to him as he had thought to do to his brother. So you shall remove the evil from among you.\n19:20 Those who remain shall hear, and fear, and will never again commit any such evil among you.\n19:21 Your eyes shall not pity: life for life, eye for eye, tooth for tooth, hand for hand, foot for foot.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU19.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:15 One witness shall not rise up against a man for any iniquity, or for any sin that he sins. At the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be established."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Impose au faux témoin la peine destinée à l'accusé, y compris les représailles corporelles.",
+      "passages": [
+        {
+          "reference": "Deutéronome 19:16-21",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:16 Lorsqu’un faux témoin s’élèvera contre quelqu’un pour l’accuser d’un crime,\n19:17 les deux hommes en contestation comparaîtront devant l’Éternel, devant les sacrificateurs et les juges alors en fonction.\n19:18 Les juges feront avec soin des recherches. Le témoin est-il un faux témoin, a-t-il fait contre son frère une fausse déposition,\n19:19 alors vous le traiterez comme il avait dessein de traiter son frère. Tu ôteras ainsi le mal du milieu de toi.\n19:20 Les autres entendront et craindront, et l’on ne commettra plus un acte aussi criminel au milieu de toi.\n19:21 Tu ne jetteras aucun regard de pitié: œil pour œil, dent pour dent, main pour main, pied pour pied.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU19.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 19:16-21",
+          "context": {
+            "before": "19:15 Un seul témoin ne suffira pas contre un homme pour constater un crime ou un péché, quel qu’il soit; un fait ne pourra s’établir que sur la déposition de deux ou de trois témoins."
+          }
+        }
+      ]
+    }
+  }
+}

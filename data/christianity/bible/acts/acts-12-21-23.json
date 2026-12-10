@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-12-21-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "An angel strikes Herod because he does not give glory to God.",
+  "passages": [
+    {
+      "reference": "Acts 12:21-23",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:21 On an appointed day, Herod dressed himself in royal clothing, sat on the throne, and gave a speech to them.\n12:22 The people shouted, “The voice of a god, and not of a man!”\n12:23 Immediately an angel of the Lord struck him, because he didn’t give God the glory. Then he was eaten by worms and died.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ACT12.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:19 When Herod had sought for him and didn’t find him, he examined the guards, then commanded that they should be put to death. He went down from Judea to Caesarea, and stayed there.\n12:20 Now Herod was very angry with the people of Tyre and Sidon. They came with one accord to him and, having made Blastus, the king’s personal aide, their friend, they asked for peace, because their country depended on the king’s country for food.",
+        "after": "12:24 But the word of God grew and multiplied.\n12:25 Barnabas and Saul returned to Jerusalem when they had fulfilled their service, also taking with them John who was called Mark."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un ange frappe Hérode pour ne pas avoir rendu gloire à Dieu.",
+      "passages": [
+        {
+          "reference": "Actes 12:21-23",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:21 A un jour fixé, Hérode, revêtu de ses habits royaux, et assis sur son trône, les harangua publiquement.\n12:22 Le peuple s’écria: Voix d’un dieu, et non d’un homme!\n12:23 Au même instant, un ange du Seigneur le frappa, parce qu’il n’avait pas donné gloire à Dieu. Et il expira, rongé des vers.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ACT12.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 12:21-23",
+          "context": {
+            "before": "12:19 Hérode, s’étant mis à sa recherche et ne l’ayant pas trouvé, interrogea les gardes, et donna l’ordre de les mener au supplice. Ensuite il descendit de la Judée à Césarée, pour y séjourner.\n12:20 Hérode avait des dispositions hostiles à l’égard des Tyriens et des Sidoniens. Mais ils vinrent le trouver d’un commun accord; et, après avoir gagné Blaste, son chambellan, ils sollicitèrent la paix, parce que leur pays tirait sa subsistance de celui du roi.",
+            "after": "12:24 Cependant la parole de Dieu se répandait de plus en plus, et le nombre des disciples augmentait.\n12:25 Barnabas et Saul, après s’être acquittés de leur message, s’en retournèrent de Jérusalem, emmenant avec eux Jean, surnommé Marc."
+          }
+        }
+      ]
+    }
+  }
+}

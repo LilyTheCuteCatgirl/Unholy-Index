@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-10-126-128-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["caste-discrimination"],
+  "description": "Restricts Shudras' access to sacraments and Vedic recitation.",
+  "passages": [
+    {
+      "reference": "Manusmriti 10.126-128",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "10:126 A Sudra cannot commit an offence, causing loss of caste (pataka), and he is not worthy to receive the sacraments; he has no right to (fulfil) the sacred law (of the Aryans, yet) there is no prohibition against (his fulfilling certain portions of) the law.\n10:127 (Sudras) who are desirous to gain merit, and know (their) duty, commit no sin, but gain praise, if they imitate the practice of virtuous men without reciting sacred texts.\n10:128 The more a (Sudra), keeping himself free from envy, imitates the behaviour of the virtuous, the more he gains, without being censured, (exaltation in) this world and the next.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:124 They must allot to him out of their own family (-property) a suitable maintenance, after considering his ability, his industry, and the number of those whom he is bound to support.\n10:125 The remnants of their food must be given to him, as well as their old clothes, the refuse of their grain, and their old household furniture.",
+        "after": "10:129 No collection of wealth must be made by a Sudra, even though he be able (to do it); for a Sudra who has acquired wealth, gives pain to Brahmanas.\n10:130 The duties of the four castes (varna) in times of distress have thus been declared, and if they perform them well, they will reach the most blessed state."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Restreint l'accès des Shudras aux sacrements et à la récitation védique.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 10.126-128",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "10:126 Pour un Soudra il n'y a point (de péché entraînant) la déchéance, et il n'est point apte à recevoir l'initiation ; il n'est point qualifié pour (l'accomplissement) des devoirs religieux, (mais) il ne lui est pas défendu (d'accomplir certains) devoirs (tels que le pâkayadjna et autres).\n10:127 (Les Soudras) désireux (d'acquérir) des mérites spirituels, et connaissant (leurs) devoirs, (qui) imitent la conduite des gens vertueux, tout en évitant (de réciter) les textes sacrés, ne pèchent pas et obtiennent des éloges.\n10:128 Plus un (Soudra) imite, sans murmurer, la conduite des gens vertueux, plus il gagne (de bénédictions) en ce monde et dans l'autre, sans s'exposer au blâme.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre10.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 10.126-128",
+          "context": {
+            "before": "10:124 Ceux-ci doivent lui assigner sur leur train de maison des moyens d'existence en rapport avec ses mérites, après avoir examiné ses capacités, son adresse et ses charges de famille.\n10:125 Ils doivent (lui) donner les restes de (leurs) aliments, (leurs) vieux vêtements, le rebut des grains et les vieux meubles.",
+            "after": "10:129 Un Soudra, même s'il le peut, ne doit pas amasser de richesses, car un Soudra qui s'enrichit fait tort aux Brahmanes.\n10:130 Ainsi ont été exposés les devoirs des quatre castes, en temps de détresse ; ceux qui les observent exactement, arrivent au chemin (de la félicité) suprême."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-leviticus-21-16-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["discrimination"],
+  "description": "Excludes male descendants of Aaron with specified physical disabilities from offering sacrifices at the altar.",
+  "passages": [
+    {
+      "reference": "Leviticus 21:16-23",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:16 The LORD spoke to Moses, saying,\n21:17 “Say to Aaron, ‘None of your offspring throughout their generations who has a defect may approach to offer the bread of his God.\n21:18 For whatever man he is that has a defect, he shall not draw near: a blind man, or a lame, or he who has a flat nose, or any deformity,\n21:19 or a man who has an injured foot, or an injured hand,\n21:20 or hunchbacked, or a dwarf, or one who has a defect in his eye, or an itching disease, or scabs, or who has damaged testicles.\n21:21 No man of the offspring of Aaron the priest who has a defect shall come near to offer the offerings of the LORD made by fire. Since he has a defect, he shall not come near to offer the bread of his God.\n21:22 He shall eat the bread of his God, both of the most holy, and of the holy.\n21:23 He shall not come near to the veil, nor come near to the altar, because he has a defect; that he may not profane my sanctuaries, for I am the LORD who sanctifies them.’”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LEV21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:15 He shall not profane his offspring among his people, for I am the LORD who sanctifies him.’”",
+        "after": "21:24 So Moses spoke to Aaron, and to his sons, and to all the children of Israel."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exclut les descendants masculins d'Aaron présentant certains handicaps physiques des sacrifices à l'autel.",
+      "passages": [
+        {
+          "reference": "Lévitique 21:16-23",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:16 L’Éternel parla à Moïse, et dit:\n21:17 Parle à Aaron, et dis: Tout homme de ta race et parmi tes descendants, qui aura un défaut corporel, ne s’approchera point pour offrir l’aliment de son Dieu.\n21:18 Tout homme qui aura un défaut corporel ne pourra s’approcher: un homme aveugle, boiteux, ayant le nez camus ou un membre allongé;\n21:19 un homme ayant une fracture au pied ou à la main;\n21:20 un homme bossu ou grêle, ayant une tache à l’œil, la gale, une dartre, ou les testicules écrasés.\n21:21 Tout homme de la race du sacrificateur Aaron, qui aura un défaut corporel, ne s’approchera point pour offrir à l’Éternel les sacrifices consumés par le feu; il a un défaut corporel: il ne s’approchera point pour offrir l’aliment de son Dieu.\n21:22 Il pourra manger l’aliment de son Dieu, des choses très saintes et des choses saintes.\n21:23 Mais il n’ira point vers le voile, et il ne s’approchera point de l’autel, car il a un défaut corporel; il ne profanera point mes sanctuaires, car je suis l’Éternel, qui les sanctifie.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LEV21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 21:16-23",
+          "context": {
+            "before": "21:15 Il ne déshonorera point sa postérité parmi son peuple; car je suis l’Éternel, qui le sanctifie.",
+            "after": "21:24 C’est ainsi que parla Moïse à Aaron et à ses fils, et à tous les enfants d’Israël."
+          }
+        }
+      ]
+    }
+  }
+}

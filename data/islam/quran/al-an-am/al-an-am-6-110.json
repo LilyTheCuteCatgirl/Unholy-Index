@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-an-am-6-110-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes God turning away people's hearts and eyes because they did not believe initially.",
+  "passages": [
+    {
+      "reference": "Al-An'am (6:110)",
+      "book": "Al-An'am",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "We confound their hearts and their eyes. As they believed not therein at the first, We let them wander blindly on in their contumacy",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "108 Revile not those unto whom they pray beside Allah lest they wrongfully revile Allah through ignorance. Thus unto every nation have We made their deed seem fair. Then unto their Lord is their return, and He will tell them what they used to do\n109 And they swear a solemn oath by Allah that if there come unto them a portent they will believe therein. Say; Portents are with Allah and (so is) that which telleth you that if such came unto them they would not believe",
+        "after": "111 And though We should send down the angels unto them, and the dead should speak unto them, and We should gather against them all things in array, they would not believe unless Allah so willed. Howbeit, most of them are ignorant\n112 Thus have We appointed unto every prophet an adversary - devils of humankind and jinn who inspire in one another plausible discourse through guile. If thy Lord willed, they would not do so; so leave them alone with their devising"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Dieu détournant les cœurs et les regards de ceux qui n'ont pas cru initialement.",
+      "passages": [
+        {
+          "reference": "Le bétail (6:110)",
+          "book": "Le bétail",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 6:110",
+          "text": "Nous détournerons leurs cœurs et leurs yeux de la vérité, puisqu’ils n’ont point cru la première fois, et nous les laisserons errer confus dans leur égarement.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/6/110?translations=31",
+              "label": "Muhammad Hamidullah · 6:110"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-An'am (6:110)",
+          "context": {
+            "before": "108 N’injurie point les divinités qu’ils invoquent à côté de Dieu ; ils pourraient à leur tour dans leur extravagance injurier Dieu. C’est ainsi que nous avons tracé à chaque peuple ses actions. Plus tard ils retourneront à leur Seigneur, qui leur redira ce qu’ils faisaient.\n109 Ils ont juré devant Dieu, par le serment le plus solennel, que s’il leur fait voir un miracle, ils y croiront. Dis : Les miracles sont au pouvoir de Dieu, et qu’est-ce qui pourrait vous faire comprendre que lorsque le miracle éclatera ils n’y croiront pas ?",
+            "after": "111 Quand même nous ferions descendre les anges, quand même les morts leur parleraient, quand même nous rassemblerions devant leurs yeux tout ce qui existe, ils ne croiraient pas sans la volonté de Dieu ; mais la plupart d’entre eux ignorent cette vérité.\n112 C’est ainsi que nous avons suscité un ennemi à chaque prophète, des tentateurs parmi les génies et parmi les hommes, suggérant dans leur aveuglement les uns aux autres le clinquant des discours. Si Dieu avait voulu, ils ne l’auraient pas fait. Éloigne-toi d’eux et de ce qu’ils inventent."
+          }
+        }
+      ]
+    }
+  }
+}

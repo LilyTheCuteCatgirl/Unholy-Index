@@ -1,0 +1,57 @@
+{
+  "id": "judaism-mishnah-mishnah-kiddushin-1-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "judaism",
+  "categories": ["slavery"],
+  "description": "Regulates acquiring Hebrew slaves and their release, including extended service by ear piercing.",
+  "passages": [
+    {
+      "reference": "Mishnah Kiddushin 1:2",
+      "book": "Mishnah Kiddushin",
+      "work": "Mishnah",
+      "version": "Mishnah Yomit by Dr. Joshua Kulp - Sefaria (CC-BY)",
+      "text": "A Hebrew slave is acquired by money and by document; And acquires himself by years, by Jubilee, and by deduction from the purchase price. A Hebrew maidservant is greater in that she acquires herself by ‘signs [of physical maturity]’. He whose ear is bored is acquired by boring, and acquires himself by Jubilee or his master's death.",
+      "sources": [
+        {
+          "url": "https://www.sefaria.org/Mishnah_Kiddushin_1?ven=english%7CMishnah+Yomit+by+Dr.+Joshua+Kulp",
+          "label": "Mishnah Yomit by Dr. Joshua Kulp - Sefaria (CC-BY)"
+        },
+        {
+          "url": "https://www.sefaria.org/api/v3/texts/Mishnah%20Kiddushin%201?version=all",
+          "label": "Sefaria edition and license metadata"
+        }
+      ],
+      "license": "CC-BY",
+      "context": {
+        "before": "1:1 A woman is acquired in three ways and acquires herself in two: She is acquired by money, by document, or by intercourse. “By money”: Bet Shammai says: a denar or the equivalent of a denar; Bet Hillel says: a perutah or the equivalent of a perutah. And how much is a perutah? An eighth of an Italian issar. And she acquires herself by divorce or by her husband's death. A yevamah is acquired by intercourse. And she acquires herself by halitzah or by the yavam’s death.",
+        "after": "1:3 A Canaanite slave is acquired by money, deed, or by possession, And acquires himself by money through the agency of others, and by document through his own agency, the words of Rabbi Meir. The Sages say: by money, through his own agency, and by document, through the agency of others, providing that the money comes from others.\n1:4 Large animals are acquired by being handed over and small animals by lifting, the words of Rabbi Meir and Rabbi Eliezer. The sages say: small animals are acquired by being led."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Réglemente l'acquisition et la libération des esclaves hébreux, notamment le service prolongé par perçage de l'oreille.",
+      "passages": [
+        {
+          "reference": "Mishnah Kiddushin 1:2",
+          "book": "Mishnah Kiddushin",
+          "work": "Mishnah",
+          "version": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr] - Sefaria (Public Domain)",
+          "text": "On acquiert un esclave hébreu par de l’argent, ou par un acte écrit. Il devient libre après un nombre d’années (au bout de six ans de service), ou par l’arrivée du Jubilé, ou en se rachetant par déduction de valeur pour les années écoulées de service. La servante juive a cet avantage sur lui (un moyen en plus) que sa libération s’effectue aussi lorsqu’elle a les signes de la puberté. L’esclave qui se laisse percer l’oreille est acquis au maître par cette opération, et n’est libre qu’au jubilé, ou à la mort de son maître.",
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Mishnah_Kiddushin_1?vside=french%7CLe+Talmud+de+J%C3%A9rusalem%2C+traduit+par+Moise+Schwab%2C+1878-1890+%5Bfr%5D",
+              "label": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr] - Sefaria (Public Domain)"
+            }
+          ],
+          "license": "Public Domain",
+          "originalReference": "Mishnah Kiddushin 1:2",
+          "context": {
+            "before": "1:1 Le mariage est validé par un des trois moyens suivants: par l’argent donné à la femme pour l’épouser, par l’acte de mariage, ou par la cohabitation. La femme redevient libre de 2 façons: par la lettre de divorce, ou par la mort du mari. Pour la veuve qui incombe au beau-frère par lévirat, le mariage est validé par la cohabitation, et elle devient libre par le déchaussement (Dt 25, 9), ou par la mort du beau-frère. Quant à l’argent, selon l’école de Shammaï, ce sera un dinar ou la valeur d’un dinar; selon l’école de Hillel, ce sera une Prouta, ou la valeur d’une prouta, dont le montant vaut 1/8 d’Assarion italien (de la Grande Grèce).",
+            "after": "1:3 On acquiert un esclave païen, par l’argent, ou par un acte écrit, ou par la hazaqah. L’esclave peut acquérir la liberté par l’argent, ou par un acte d’affranchissement: il peut l’acquérir par l’argent, quand même ce serait payé par les mains d’autres personnes, ou par un acte d’affranchissement que le maître remet dans sa main à lui; c’est l’opinion de R. Meir. Les autres docteurs disent: il peut acquérir la liberté par l’argent qu’il donne de ses propres mains au maître, ou par un acte que d’autres personnes reçoivent pour lui. S’il se rachète par de l’argent, il faut que ce soit par celui des autres.\n1:4 On acquiert du gros bétail en l’attirant à soi, et du petit bétail en le soulevant; c’est l’opinion de R. Meir et de R. Eliézer. Les autres docteurs disent que l’on fait l’acquisition du petit bétail en le traînant."
+          }
+        }
+      ]
+    }
+  }
+}

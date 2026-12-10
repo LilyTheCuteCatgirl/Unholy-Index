@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-hud-11-106-107-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the condemned groaning in fire as long as heaven and earth endure, except as God wills.",
+  "passages": [
+    {
+      "reference": "Hud (11:106-107)",
+      "book": "Hud",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "106 As for those who will be wretched (on that day) they will be in the Fire; sighing and wailing will be their portion therein\n107 Abiding there so long as the heavens and the earth endure save for that which thy Lord willeth. Lo! thy Lord is Doer of what He will",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "104 And We defer it only to a term already reckoned\n105 On the day when it cometh no soul will speak except by His permission; some among them will be wretched, (others) glad",
+        "after": "108 And as for those who will be glad (that day) they will be in the Garden, abiding there so long as the heavens and the earth endure save for that which thy Lord willeth: a gift unfailing\n109 So be not thou in doubt concerning that which these (folk) worship. They worship only as their fathers worshipped aforetime. Lo! we shall pay them their whole due unabated"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les condamnés gémissant dans le feu tant que durent ciel et terre, sauf volonté contraire de Dieu.",
+      "passages": [
+        {
+          "reference": "Houd (11:106-107)",
+          "book": "Houd",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 11:108-109",
+          "text": "108 Les reprouvés seront précipitée dans le feu ; ils y pousseront des soupirs et des sanglots.\n109 Ils y demeureront tant que dureront les cieux et la terre, à moins que Dieu ne le veuille autrement. Ton Seigneur fait bien ce qu’il veut.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/11",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/11/106-107?translations=31",
+              "label": "Muhammad Hamidullah · 11:106–107"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Hud (11:106-107)",
+          "context": {
+            "before": "106 Nous ne le différons qu’à un terme fixé d’avance.\n107 Ce jour-là, aucune âme n’élèvera la parole qu’avec la permission de Dieu. Parmi les hommes, tel sera reprouvé, tel autre bienheureux.",
+            "after": "110 Les bienheureux seront dans le paradis ; ils y séjourneront tant que dureront les cieux et la terre, sauf si ton Seigneur ne veut ajouter quelque bienfait qui ne saurait discontinuer.\n111 Ne sois point dans le doute sur ce qu’ils (les infidèles) adorent. Ces hommes adorent ce qu’adoraient avant eux leurs pères. Nous leur payerons leur part sans diminution aucune."
+          }
+        }
+      ]
+    }
+  }
+}

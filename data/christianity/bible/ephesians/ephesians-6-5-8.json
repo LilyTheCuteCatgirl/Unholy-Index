@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-ephesians-6-5-8-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Instructs slaves to obey earthly masters as they obey Christ.",
+  "passages": [
+    {
+      "reference": "Ephesians 6:5-8",
+      "book": "Ephesians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:5 Servants, be obedient to those who according to the flesh are your masters, with fear and trembling, in singleness of your heart, as to Christ,\n6:6 not in the way of service only when eyes are on you, as men pleasers, but as servants of Christ, doing the will of God from the heart,\n6:7 with good will doing service as to the Lord and not to men,\n6:8 knowing that whatever good thing each one does, he will receive the same good again from the Lord, whether he is bound or free.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EPH06.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:4 You fathers, don’t provoke your children to wrath, but nurture them in the discipline and instruction of the Lord.",
+        "after": "6:9 You masters, do the same things to them, and give up threatening, knowing that he who is both their Master and yours is in heaven, and there is no partiality with him."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux esclaves d'obéir à leurs maîtres terrestres comme au Christ.",
+      "passages": [
+        {
+          "reference": "Éphésiens 6:5-8",
+          "book": "Éphésiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:5 Serviteurs, obéissez à vos maîtres selon la chair, avec crainte et tremblement, dans la simplicité de votre cœur, comme à Christ,\n6:6 non pas seulement sous leurs yeux, comme pour plaire aux hommes, mais comme des serviteurs de Christ, qui font de bon cœur la volonté de Dieu.\n6:7 Servez-les avec empressement, comme servant le Seigneur et non des hommes,\n6:8 sachant que chacun, soit esclave, soit libre, recevra du Seigneur selon ce qu’il aura fait de bien.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EPH06.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ephesians 6:5-8",
+          "context": {
+            "before": "6:4 Et vous, pères, n’irritez pas vos enfants, mais élevez-les en les corrigeant et en les instruisant selon le Seigneur.",
+            "after": "6:9 Et vous, maîtres, agissez de même à leur égard, et abstenez-vous de menaces, sachant que leur maître et le vôtre est dans les cieux, et que devant lui il n’y a point d’acception de personnes."
+          }
+        }
+      ]
+    }
+  }
+}

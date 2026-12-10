@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-judges-14-5-6-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Samson tearing apart a lion with his bare hands after receiving divine strength.",
+  "explanation": "The spirit of God comes upon Samson and he tears the attacking lion apart without a weapon.",
+  "passages": [
+    {
+      "reference": "Judges 14:5-6",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14:5 Then Samson went down to Timnah with his father and his mother, and came to the vineyards of Timnah; and behold, a young lion roared at him.\n14:6 The LORD’s Spirit came mightily on him, and he tore him as he would have torn a young goat with his bare hands, but he didn’t tell his father or his mother what he had done.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JDG14.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:3 Then his father and his mother said to him, “Isn’t there a woman among your brothers’ daughters, or among all my people, that you go to take a wife of the uncircumcised Philistines?” Samson said to his father, “Get her for me, for she pleases me well.”\n14:4 But his father and his mother didn’t know that it was of the LORD; for he sought an occasion against the Philistines. Now at that time the Philistines ruled over Israel.",
+        "after": "14:7 He went down and talked with the woman, and she pleased Samson well.\n14:8 After a while he returned to take her, and he went over to see the carcass of the lion; and behold, there was a swarm of bees in the body of the lion, and honey."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Samson déchire un lion à mains nues après avoir reçu une force divine.",
+      "explanation": "L'esprit de Dieu vient sur Samson, qui déchire le lion attaquant sans arme.",
+      "passages": [
+        {
+          "reference": "Juges 14:5-6",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14:5 Samson descendit avec son père et sa mère à Thimna. Lorsqu’ils arrivèrent aux vignes de Thimna, voici, un jeune lion rugissant vint à sa rencontre.\n14:6 L’esprit de l’Éternel saisit Samson; et, sans avoir rien à la main, Samson déchira le lion comme on déchire un chevreau. Il ne dit point à son père et à sa mère ce qu’il avait fait.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JDG14.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 14:5-6",
+          "context": {
+            "before": "14:3 Son père et sa mère lui dirent: N’y a-t-il point de femme parmi les filles de tes frères et dans tout notre peuple, que tu ailles prendre une femme chez les Philistins, qui sont incirconcis? Et Samson dit à son père: Prends-la pour moi, car elle me plaît.\n14:4 Son père et sa mère ne savaient pas que cela venait de l’Éternel: car Samson cherchait une occasion de dispute de la part des Philistins. En ce temps-là, les Philistins dominaient sur Israël.",
+            "after": "14:7 Il descendit et parla à la femme, et elle lui plut.\n14:8 Quelque temps après, il se rendit de nouveau à Thimna pour la prendre, et se détourna pour voir le cadavre du lion. Et voici, il y avait un essaim d’abeilles et du miel dans le corps du lion."
+          }
+        }
+      ]
+    }
+  }
+}

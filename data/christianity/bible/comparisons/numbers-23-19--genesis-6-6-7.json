@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-numbers-23-19--genesis-6-6-7-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contextual-tensions"],
+  "description": "God is described as not repenting, yet regrets making humanity.",
+  "explanation": "Numbers distinguishes God from humans who change their minds; Genesis attributes regret over humanity's creation to God.",
+  "passages": [
+    {
+      "reference": "Numbers 23:19",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "God is not a man, that he should lie, nor a son of man, that he should repent. Has he said, and he won’t do it? Or has he spoken, and he won’t make it good?",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM23.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "23:17 He came to him, and behold, he was standing by his burnt offering, and the princes of Moab with him. Balak said to him, “What has the LORD spoken?”\n23:18 He took up his parable, and said, “Rise up, Balak, and hear! Listen to me, you son of Zippor.",
+        "after": "23:20 Behold, I have received a command to bless. He has blessed, and I can’t reverse it.\n23:21 He has not seen iniquity in Jacob. Neither has he seen perverseness in Israel. The LORD his God is with him. The shout of a king is among them."
+      }
+    },
+    {
+      "reference": "Genesis 6:6-7",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:6 The LORD was sorry that he had made man on the earth, and it grieved him in his heart.\n6:7 The LORD said, “I will destroy man whom I have created from the surface of the ground—man, along with animals, creeping things, and birds of the sky—for I am sorry that I have made them.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN06.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:4 The Nephilim were on the earth in those days, and also after that, when God’s sons came in to men’s daughters and had children with them. Those were the mighty men who were of old, men of renown.\n6:5 The LORD saw that the wickedness of man was great on the earth, and that every imagination of the thoughts of man’s heart was continually only evil.",
+        "after": "6:8 But Noah found favor in the LORD’s eyes.\n6:9 This is the history of the generations of Noah: Noah was a righteous man, blameless among the people of his time. Noah walked with God."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu est décrit comme ne se repentant pas, mais regrette d'avoir créé l'humanité.",
+      "explanation": "Les Nombres distinguent Dieu des humains qui changent d'avis ; la Genèse attribue à Dieu le regret d'avoir créé l'humanité.",
+      "passages": [
+        {
+          "reference": "Nombres 23:19",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Dieu n’est point un homme pour mentir, Ni fils d’un homme pour se repentir. Ce qu’il a dit, ne le fera-t-il pas? Ce qu’il a déclaré, ne l’exécutera-t-il pas?",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM23.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 23:19",
+          "context": {
+            "before": "23:17 Il retourna vers lui; et voici, Balak se tenait près de son holocauste, avec les chefs de Moab. Balak lui dit: Qu’est-ce que l’Éternel a dit?\n23:18 Balaam prononça son oracle, et dit: Lève-toi, Balak, écoute! Prête-moi l’oreille, fils de Tsippor!",
+            "after": "23:20 Voici, j’ai reçu l’ordre de bénir: Il a béni, je ne le révoquerai point.\n23:21 Il n’aperçoit point d’iniquité en Jacob, Il ne voit point d’injustice en Israël; L’Éternel, son Dieu, est avec lui, Il est son roi, l’objet de son allégresse."
+          }
+        },
+        {
+          "reference": "Genèse 6:6-7",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:6 L’Éternel se repentit d’avoir fait l’homme sur la terre, et il fut affligé en son cœur.\n6:7 Et l’Éternel dit: J’exterminerai de la face de la terre l’homme que j’ai créé, depuis l’homme jusqu’au bétail, aux reptiles, et aux oiseaux du ciel; car je me repens de les avoir faits.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN06.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 6:6-7",
+          "context": {
+            "before": "6:4 Les géants étaient sur la terre en ces temps-là, après que les fils de Dieu furent venus vers les filles des hommes, et qu’elles leur eurent donné des enfants: ce sont ces héros qui furent fameux dans l’antiquité.\n6:5 L’Éternel vit que la méchanceté des hommes était grande sur la terre, et que toutes les pensées de leur cœur se portaient chaque jour uniquement vers le mal.",
+            "after": "6:8 Mais Noé trouva grâce aux yeux de l’Éternel.\n6:9 Voici la postérité de Noé. Noé était un homme juste et intègre dans son temps; Noé marchait avec Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

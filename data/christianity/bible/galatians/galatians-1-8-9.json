@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-galatians-1-8-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "Pronounces a curse on anyone preaching a different gospel.",
+  "passages": [
+    {
+      "reference": "Galatians 1:8-9",
+      "book": "Galatians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:8 But even though we, or an angel from heaven, should preach to you any “good news” other than that which we preached to you, let him be cursed.\n1:9 As we have said before, so I now say again: if any man preaches to you any “good news” other than that which you received, let him be cursed.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GAL01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:6 I marvel that you are so quickly deserting him who called you in the grace of Christ to a different “good news”,\n1:7 but there isn’t another “good news.” Only there are some who trouble you and want to pervert the Good News of Christ.",
+        "after": "1:10 For am I now seeking the favor of men, or of God? Or am I striving to please men? For if I were still pleasing men, I wouldn’t be a servant of Christ.\n1:11 But I make known to you, brothers, concerning the Good News which was preached by me, that it is not according to man."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Maudit quiconque prêche un autre évangile.",
+      "passages": [
+        {
+          "reference": "Galates 1:8-9",
+          "book": "Galates",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:8 Mais, quand nous-mêmes, quand un ange du ciel annoncerait un autre Évangile que celui que nous vous avons prêché, qu’il soit anathème!\n1:9 Nous l’avons dit précédemment, et je le répète à cette heure: si quelqu’un vous annonce un autre Évangile que celui que vous avez reçu, qu’il soit anathème!",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GAL01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Galatians 1:8-9",
+          "context": {
+            "before": "1:6 Je m’étonne que vous vous détourniez si promptement de celui qui vous a appelés par la grâce de Christ, pour passer à un autre Évangile.\n1:7 Non pas qu’il y ait un autre Évangile, mais il y a des gens qui vous troublent, et qui veulent renverser l’Évangile de Christ.",
+            "after": "1:10 Et maintenant, est-ce la faveur des hommes que je désire, ou celle de Dieu? Est-ce que je cherche à plaire aux hommes? Si je plaisais encore aux hommes, je ne serais pas serviteur de Christ.\n1:11 Je vous déclare, frères, que l’Évangile qui a été annoncé par moi n’est pas de l’homme;"
+          }
+        }
+      ]
+    }
+  }
+}

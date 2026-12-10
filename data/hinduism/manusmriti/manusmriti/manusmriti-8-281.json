@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-281-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes branding and banishment or mutilation for sharing a higher-caste person's seat.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.281",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "A low-caste man who tries to place himself on the same seat with a man of a high caste, shall be branded on his hip and be banished, or (the king) shall cause his buttock to be gashed.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:279 With whatever limb a man of a low caste does hurt to (a man of the three) highest (castes), even that limb shall be cut off; that is the teaching of Manu.\n8:280 He who raises his hand or a stick, shall have his hand cut off; he who in anger kicks with his foot, shall have his foot cut off.",
+        "after": "8:282 If out of arrogance he spits (on a superior), the king shall cause both his lips to be cut off; if he urines (on him), the penis; if he breaks wind (against him), the anus.\n8:283 If he lays hold of the hair (of a superior), let the (king) unhesitatingly cut off his hands, likewise (if he takes him) by the feet, the beard, the neck, or the scrotum."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit le marquage et le bannissement, ou la mutilation, pour avoir partagé le siège d'une caste supérieure.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.281",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "Un (homme) de caste inférieure qui s'avise de s'asseoir à côté d'un (homme) de caste élevée, doit être marqué sur la hanche et banni, ou bien (le roi) lui fera couper la fesse.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.281",
+          "context": {
+            "before": "8:279 Quel que soit le membre dont un (homme) de basse caste (se sert pour) blesser un supérieur, ce (membre) doit être coupé : tel est l'ordre de Manou.\n8:280 S'il lève la main ou un bâton, il mérite d'avoir la main coupée ; si dans la colère il frappe avec le pied, il mérite d'avoir le pied coupé.",
+            "after": "8:282 Si par insolence il crache (sur un Brahmane), le roi lui fera couper les deux lèvres, s'il pisse (sur lui) le pénis, s'il pète (en sa présence) l'anus.\n8:283 S'il l'empoigne par les cheveux, que (le roi) n'hésite pas à lui faire couper les mains, (et de même, s'il le saisit) par les pieds, la barbe, le cou, ou les testicules."
+          }
+        }
+      ]
+    }
+  }
+}

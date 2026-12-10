@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-leviticus-10-1-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "God kills Aaron's sons for offering unauthorized fire.",
+  "passages": [
+    {
+      "reference": "Leviticus 10:1-2",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:1 Nadab and Abihu, the sons of Aaron, each took his censer, and put fire in it, and laid incense on it, and offered strange fire before the LORD, which he had not commanded them.\n10:2 Fire came out from before the LORD, and devoured them, and they died before the LORD.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LEV10.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "10:3 Then Moses said to Aaron, “This is what the LORD spoke of, saying, ‘I will show myself holy to those who come near me, and before all the people I will be glorified.’” Aaron held his peace.\n10:4 Moses called Mishael and Elzaphan, the sons of Uzziel the uncle of Aaron, and said to them, “Draw near, carry your brothers from before the sanctuary out of the camp.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu tue les fils d'Aaron pour avoir offert un feu non autorisé.",
+      "passages": [
+        {
+          "reference": "Lévitique 10:1-2",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:1 Les fils d’Aaron, Nadab et Abihu, prirent chacun un brasier, y mirent du feu, et posèrent du parfum dessus; ils apportèrent devant l’Éternel du feu étranger, ce qu’il ne leur avait point ordonné.\n10:2 Alors le feu sortit de devant l’Éternel, et les consuma: ils moururent devant l’Éternel.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LEV10.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 10:1-2",
+          "context": {
+            "after": "10:3 Moïse dit à Aaron: C’est ce que l’Éternel a déclaré, lorsqu’il a dit: Je serai sanctifié par ceux qui s’approchent de moi, et je serai glorifié en présence de tout le peuple. Aaron garda le silence.\n10:4 Et Moïse appela Mischaël et Eltsaphan, fils d’Uziel, oncle d’Aaron, et il leur dit: Approchez-vous, emportez vos frères loin du sanctuaire, hors du camp."
+          }
+        }
+      ]
+    }
+  }
+}

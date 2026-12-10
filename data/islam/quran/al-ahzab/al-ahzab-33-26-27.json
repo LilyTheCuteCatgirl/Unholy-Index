@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ahzab-33-26-27-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Describes killing and capturing People of the Book who supported enemy forces.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:26-27)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "26 And He brought those of the People of the Scripture who supported them down from their strongholds, and cast panic into their hearts. Some ye slew, and ye made captive some\n27 And He caused you to inherit their land and their houses and their wealth, and land ye have not trodden. Allah is ever Able to do all things",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24 That Allah may reward the true men for their truth, and punish the hypocrites if He will, or relent toward them (if He will). Lo! Allah is Forgiving, Merciful\n25 And Allah repulsed the disbelievers in their wrath; they gained no good. Allah averted their attack from the believers. Allah is ever Strong, Mighty",
+        "after": "28 O Prophet! Say unto thy wives: If ye desire the world's life and its adornment, come! I will content you and will release you with a fair release\n29 But if ye desire Allah and His messenger and the abode of the Hereafter, then lo! Allah hath prepared for the good among you an immense reward"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit le meurtre et la capture de gens du Livre ayant soutenu les forces ennemies.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:26-27)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 33:26-27",
+          "text": "26 Il a fait sortir de leurs forts ceux des gens des Écritures qui aidaient les confédérés ; il a jeté dans leurs cœurs la terreur et le désespoir ; vous en avez tué une partie, vous en avez réduit en captivité une autre.\n27 Dieu vous a rendus héritiers de leur pays, de leurs maisons et de leurs richesses, du pays que vous n’aviez jamais foulé jusqu’alors de vos pieds. Dieu est tout-puissant.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/33/26-27?translations=31",
+              "label": "Muhammad Hamidullah · 33:26–27"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ahzab (33:26-27)",
+          "context": {
+            "before": "24 Dieu récompensera de leur loyauté les hommes loyaux ; il punira les hypocrites s’il le veut, ou bien il leur pardonnera, car Dieu est enclin à pardonner et à avoir pitié.\n25 Dieu repoussa les infidèles avec leur colère. ils n’ont retiré aucun avantage dans cette guerre. Dieu suffit aux croyants dans les combats, car Dieu est fort et puissant.",
+            "after": "28 O prophète ! dis à tes femmes : Si vous recherchez la vie d’ici-bas avec sa pompe, venez, je vous accorderai une belle part et un congé honnête.\n29 Mais si vous recherchez Dieu et son apôtre, et le séjour de la vie future, Dieu a préparé des récompenses magnifiques à celles qui pratiquent la vertu."
+          }
+        }
+      ]
+    }
+  }
+}

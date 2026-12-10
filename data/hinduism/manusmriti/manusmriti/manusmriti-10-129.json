@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-10-129-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["caste-discrimination"],
+  "description": "Forbids Shudras from accumulating wealth, even when able to do so.",
+  "passages": [
+    {
+      "reference": "Manusmriti 10.129",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "No collection of wealth must be made by a Sudra, even though he be able (to do it); for a Sudra who has acquired wealth, gives pain to Brahmanas.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:127 (Sudras) who are desirous to gain merit, and know (their) duty, commit no sin, but gain praise, if they imitate the practice of virtuous men without reciting sacred texts.\n10:128 The more a (Sudra), keeping himself free from envy, imitates the behaviour of the virtuous, the more he gains, without being censured, (exaltation in) this world and the next.",
+        "after": "10:130 The duties of the four castes (varna) in times of distress have thus been declared, and if they perform them well, they will reach the most blessed state.\n10:131 Thus all the legal rules for the four castes have been proclaimed; I next will promulgate the auspicious rules for penances."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Interdit aux Shudras d'accumuler des richesses, même lorsqu'ils en ont les moyens.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 10.129",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "Un Soudra, même s'il le peut, ne doit pas amasser de richesses, car un Soudra qui s'enrichit fait tort aux Brahmanes.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre10.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 10.129",
+          "context": {
+            "before": "10:127 (Les Soudras) désireux (d'acquérir) des mérites spirituels, et connaissant (leurs) devoirs, (qui) imitent la conduite des gens vertueux, tout en évitant (de réciter) les textes sacrés, ne pèchent pas et obtiennent des éloges.\n10:128 Plus un (Soudra) imite, sans murmurer, la conduite des gens vertueux, plus il gagne (de bénédictions) en ce monde et dans l'autre, sans s'exposer au blâme.",
+            "after": "10:130 Ainsi ont été exposés les devoirs des quatre castes, en temps de détresse ; ceux qui les observent exactement, arrivent au chemin (de la félicité) suprême.\n10:131 Voilà, exposée en entier, la règle du devoir des quatre castes. Je vais maintenant déclarer la règle pure concernant les expiations."
+          }
+        }
+      ]
+    }
+  }
+}

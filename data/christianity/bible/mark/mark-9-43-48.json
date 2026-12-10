@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-mark-9-43-48-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Warns of hell with unquenchable fire and undying worms.",
+  "passages": [
+    {
+      "reference": "Mark 9:43-48",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:43 If your hand causes you to stumble, cut it off. It is better for you to enter into life maimed, rather than having your two hands to go into Gehenna, into the unquenchable fire,\n9:44 ‘where their worm doesn’t die, and the fire is not quenched.’\n9:45 If your foot causes you to stumble, cut it off. It is better for you to enter into life lame, rather than having your two feet to be cast into Gehenna, into the fire that will never be quenched—\n9:46 ‘where their worm doesn’t die, and the fire is not quenched.’\n9:47 If your eye causes you to stumble, throw it out. It is better for you to enter into God’s Kingdom with one eye, rather than having two eyes to be cast into the Gehenna of fire,\n9:48 ‘where their worm doesn’t die, and the fire is not quenched.’",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MRK09.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:42 “Whoever will cause one of these little ones who believe in me to stumble, it would be better for him if he were thrown into the sea with a millstone hung around his neck.",
+        "after": "9:49 For everyone will be salted with fire, and every sacrifice will be seasoned with salt."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace de l'enfer au feu inextinguible et aux vers immortels.",
+      "passages": [
+        {
+          "reference": "Marc 9:43-48",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:43 Si ta main est pour toi une occasion de chute, coupe-la; mieux vaut pour toi entrer manchot dans la vie,\n9:44 que d’avoir les deux mains et d’aller dans la géhenne, dans le feu qui ne s’éteint point.\n9:45 Si ton pied est pour toi une occasion de chute, coupe-le; mieux vaut pour toi entrer boiteux dans la vie,\n9:46 que d’avoir les deux pieds et d’être jeté dans la géhenne, dans le feu qui ne s’éteint point.\n9:47 Et si ton œil est pour toi une occasion de chute, arrache-le; mieux vaut pour toi entrer dans le royaume de Dieu n’ayant qu’un œil, que d’avoir deux yeux et d’être jeté dans la géhenne,\n9:48 où leur ver ne meurt point, et où le feu ne s’éteint point.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MRK09.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 9:43-48",
+          "context": {
+            "before": "9:42 Mais, si quelqu’un scandalisait un de ces petits qui croient, il vaudrait mieux pour lui qu’on lui mît au cou une grosse meule de moulin, et qu’on le jetât dans la mer.",
+            "after": "9:49 Car tout homme sera salé de feu."
+          }
+        }
+      ]
+    }
+  }
+}

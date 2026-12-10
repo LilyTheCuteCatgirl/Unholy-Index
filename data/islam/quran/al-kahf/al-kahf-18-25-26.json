@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-kahf-18-25-26-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Associates the sleepers in the cave with a stay of 300 years plus nine.",
+  "explanation": "The passage gives a duration of 300 years plus nine and says God knows best how long they stayed. This is much longer than a verified human lifespan.",
+  "passages": [
+    {
+      "reference": "Al-Kahf (18:25-26)",
+      "book": "Al-Kahf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "25 And (it is said) they tarried in their Cave three hundred years and add nine\n26 Say: Allah is Best Aware how long they tarried. His is the Invisible of the heavens and the earth. How clear of sight is He and keen of hearing! They have no protecting friend beside Him, and He maketh none to share in His government",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "23 And say not of anything: Lo! I shall do that tomorrow\n24 Except if Allah will. And remember thy Lord when thou forgettest, and say: It may be that my Lord guideth me unto a nearer way of truth than this",
+        "after": "27 And recite that which hath been revealed unto thee of the Scripture of thy Lord. There is none who can change His words, and thou wilt find no refuge beside Him\n28 Restrain thyself along with those who cry unto their Lord at morn and evening, seeking His Countenance; and let not thine eyes overlook them, desiring the pomp of the life of the world; and obey not him whose heart We have made heedless of Our remembrance, who followeth his own lust and whose case hath been abandoned"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Associe les dormeurs de la caverne à un séjour de 300 ans plus neuf.",
+      "explanation": "Le passage donne une durée de 300 ans plus neuf et affirme que Dieu sait mieux combien de temps ils sont restés. Cette durée dépasse largement toute durée de vie humaine vérifiée.",
+      "passages": [
+        {
+          "reference": "La caverne (18:25-26)",
+          "book": "La caverne",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 18:24-25",
+          "text": "24 Ces jeunes gens demeurèrent dans leur caverne trois cents ans, plus neuf.\n25 Dis : Dieu sait mieux que personne combien de temps ils y demeurèrent : les secrets des cieux et de la terre lui appartiennent : oh ! qu’il voit bien ! oh ! qu’il entend bien ! Les hommes n’ont point d’autre patron que lui ; Dieu ne s’associe personne dans ses arrêts.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/18",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/18/25-26?translations=31",
+              "label": "Muhammad Hamidullah · 18:25–26"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Kahf (18:25-26)",
+          "context": {
+            "before": "22 Aussi ne dispute point à ce sujet, si ce n’est pour la forme, et ne demande point (à aucun chrétien) des avis à cet égard.\n23 Ne dis jamais : Je ferai telle chose demain, sans ajouter : Si c’est la volonté de Dieu. Souviens-toi de Dieu, si tu viens à l’oublier, et dis : Peut-être Dieu me dirigera-t-il vers la vraie connaissance de cette aventure.",
+            "after": "26 Révèle ce qui t’a été révélé du Livre de Dieu ; il n’est personne qui soit capable de changer ses paroles ; en dehors de lui tu ne trouverais aucun refuge.\n27 Sois indulgent à l’égard de ceux qui invoquent le Seigneur le matin et le soir, par désir de voir la face de leur Seigneur. Ne détourne point tes yeux d’eux par désir du brillant de ce monde, et n’obéis point à celui dont nous avons rendu le cœur insouciant de notre souvenir, à celui qui suit ses penchants, et dont toutes les actions sont un dérèglement."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-al-insan-76-29-30--al-kahf-18-29-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "Human choice in belief is affirmed alongside dependence on God's will.",
+  "explanation": "Al-Kahf invites whoever wills to believe or disbelieve. Al-Insan says people cannot will unless God wills.",
+  "passages": [
+    {
+      "reference": "Al-Insan (76:29-30)",
+      "book": "Al-Insan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "29 Lo! this is an Admonishment, that whosoever will may choose a way unto his Lord\n30 Yet ye will not, unless Allah willeth. Lo! Allah is Knower, Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "27 Lo! these love fleeting life, and put behind them (the remembrance of) a grievous day\n28 We, even We, created them, and strengthened their frame. And when We will, We can replace them, bringing others like them in their stead",
+        "after": "31 He maketh whom He will to enter His mercy, and for evil-doers hath prepared a painful doom"
+      }
+    },
+    {
+      "reference": "Al-Kahf (18:29)",
+      "book": "Al-Kahf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Say: (It is) the truth from the Lord of you (all). Then whosoever will, let him believe, and whosoever will, let him disbelieve. Lo! We have prepared for disbelievers Fire. Its tent encloseth them. If they ask for showers, they will be showered with water like to molten lead which burneth the faces. Calamitous the drink and ill the resting-place",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "27 And recite that which hath been revealed unto thee of the Scripture of thy Lord. There is none who can change His words, and thou wilt find no refuge beside Him\n28 Restrain thyself along with those who cry unto their Lord at morn and evening, seeking His Countenance; and let not thine eyes overlook them, desiring the pomp of the life of the world; and obey not him whose heart We have made heedless of Our remembrance, who followeth his own lust and whose case hath been abandoned",
+        "after": "30 Lo! as for those who believe and do good works - Lo! We suffer not the reward of one whose work is goodly to be lost\n31 As for such, theirs will be Gardens of Eden, wherein rivers flow beneath them; therein they will be given armlets of gold and will wear green robes of finest silk and gold embroidery, reclining upon throne therein. Blest the reward, and fair the resting-place"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le choix humain de croire est affirmé à côté de sa dépendance à la volonté divine.",
+      "explanation": "Al-Kahf invite qui le veut à croire ou à ne pas croire. Al-Insan affirme que les humains ne peuvent vouloir que si Dieu le veut.",
+      "passages": [
+        {
+          "reference": "L’homme (76:29-30)",
+          "book": "L’homme",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 76:29-30",
+          "text": "29 Voilà l’avertissement ; que celui donc qui veut, prenne la route qui mène vers son Seigneur.\n30 Mais ils ne peuvent vouloir que ce que Dieu voudra ; car il est savant et sage.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/76",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/76/29-30?translations=31",
+              "label": "Muhammad Hamidullah · 76:29–30"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Insan (76:29-30)",
+          "context": {
+            "before": "27 Ces hommes-ci aiment le présent, qui s’écoule promptement, et négligent la journée difficile de l’autre monde.\n28 Nous les avons créés, et nous leur avons donné de la force ; si nous voulions, nous pourrions les remplacer par d’autres hommes.",
+            "after": "31 Il embrassera de sa miséricorde ceux qu’il voudra ; il a préparé aux méchants un supplice douloureux."
+          }
+        },
+        {
+          "reference": "La caverne (18:29)",
+          "book": "La caverne",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 18:28",
+          "text": "Dis : La vérité vient de Dieu ; que celui qui veut croire, croie, et que celui qui veut être infidèle, le soit. Quant à nous, nous avons préparé pour les impies le feu, qui les entourera de ses parois. Quand ils imploreront du secours, on leur donnera de l’eau ardente comme le métal fondu, qui leur brûlera le visage. Quel détestable breuvage ! quel détestable lieu de repos !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/18",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/18/29?translations=31",
+              "label": "Muhammad Hamidullah · 18:29"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Kahf (18:29)",
+          "context": {
+            "before": "26 Révèle ce qui t’a été révélé du Livre de Dieu ; il n’est personne qui soit capable de changer ses paroles ; en dehors de lui tu ne trouverais aucun refuge.\n27 Sois indulgent à l’égard de ceux qui invoquent le Seigneur le matin et le soir, par désir de voir la face de leur Seigneur. Ne détourne point tes yeux d’eux par désir du brillant de ce monde, et n’obéis point à celui dont nous avons rendu le cœur insouciant de notre souvenir, à celui qui suit ses penchants, et dont toutes les actions sont un dérèglement.",
+            "after": "29 Ceux qui auront cru et pratiqué le bien… certes nous ne ferons pas périr la récompense de celui qui a agi le mieux.\n30 A ceux-ci les jardins d’Éden ; sous leurs pieds couleront des eaux ; ils s’y pareront de bracelets d’or, se vêtiront de robes vertes de soie forte et de satin, accoudés sur des sièges. Quelle belle récompense ! quel admirable lieu de repos !"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-acts-12-6-10-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports an angel freeing Peter from chains and a prison with a gate opening by itself.",
+  "explanation": "An angel wakes Peter, his chains fall off, and the iron gate leading to the city opens of its own accord.",
+  "passages": [
+    {
+      "reference": "Acts 12:6-10",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:6 The same night when Herod was about to bring him out, Peter was sleeping between two soldiers, bound with two chains. Guards in front of the door kept the prison.\n12:7 And behold, an angel of the Lord stood by him, and a light shone in the cell. He struck Peter on the side and woke him up, saying, “Stand up quickly!” His chains fell off his hands.\n12:8 The angel said to him, “Get dressed and put on your sandals.” He did so. He said to him, “Put on your cloak and follow me.”\n12:9 And he went out and followed him. He didn’t know that what was being done by the angel was real, but thought he saw a vision.\n12:10 When they were past the first and the second guard, they came to the iron gate that leads into the city, which opened to them by itself. They went out and went down one street, and immediately the angel departed from him.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ACT12.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:5 Peter therefore was kept in the prison, but constant prayer was made by the assembly to God for him.",
+        "after": "12:11 When Peter had come to himself, he said, “Now I truly know that the Lord has sent out his angel and delivered me out of the hand of Herod, and from everything the Jewish people were expecting.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un ange libère Pierre de ses chaînes et de sa prison, dont la porte s'ouvre seule.",
+      "explanation": "Un ange réveille Pierre, ses chaînes tombent, et la porte de fer menant à la ville s'ouvre d'elle-même.",
+      "passages": [
+        {
+          "reference": "Actes 12:6-10",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:6 La nuit qui précéda le jour où Hérode allait le faire comparaître, Pierre, lié de deux chaînes, dormait entre deux soldats; et des sentinelles devant la porte gardaient la prison.\n12:7 Et voici, un ange du Seigneur survint, et une lumière brilla dans la prison. L’ange réveilla Pierre, en le frappant au côté, et en disant: Lève-toi promptement! Les chaînes tombèrent de ses mains.\n12:8 Et l’ange lui dit: Mets ta ceinture et tes sandales. Et il fit ainsi. L’ange lui dit encore: Enveloppe-toi de ton manteau, et suis-moi.\n12:9 Pierre sortit, et le suivit, ne sachant pas que ce qui se faisait par l’ange fût réel, et s’imaginant avoir une vision.\n12:10 Lorsqu’ils eurent passé la première garde, puis la seconde, ils arrivèrent à la porte de fer qui mène à la ville, et qui s’ouvrit d’elle-même devant eux; ils sortirent, et s’avancèrent dans une rue. Aussitôt l’ange quitta Pierre.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ACT12.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 12:6-10",
+          "context": {
+            "before": "12:5 Pierre donc était gardé dans la prison; et l’Église ne cessait d’adresser pour lui des prières à Dieu.",
+            "after": "12:11 Revenu à lui-même, Pierre dit: Je vois maintenant d’une manière certaine que le Seigneur a envoyé son ange, et qu’il m’a délivré de la main d’Hérode et de tout ce que le peuple juif attendait."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-228-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Describes reciprocal marital rights but assigns men a degree above women.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:228)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Women who are divorced shall wait, keeping themselves apart, three (monthly) courses. And it is not lawful for them that they should conceal that which Allah hath created in their wombs if they are believers in Allah and the Last Day. And their husbands would do better to take them back in that case if they desire a reconciliation. And they (women) have rights similar to those (of men) over them in kindness, and men are a degree above them. Allah is Mighty, Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "226 Those who forswear their wives must wait four months; then, if they change their mind, lo! Allah is Forgiving, Merciful\n227 And if they decide upon divorce (let them remember that) Allah is Hearer, Knower",
+        "after": "229 Divorce must be pronounced twice and then (a woman) must be retained in honour or released in kindness. And it is not lawful for you that ye take from women aught of that which ye have given them; except (in the case) when both fear that they may not be able to keep within the limits (imposed by) Allah. And if ye fear that they may not be able to keep the limits of Allah, in that case it is no sin for either of them if the woman ransom herself. These are the limits (imposed by) Allah. Transgress them not. For whoso transgresseth Allah's limits: such are wrong-doers\n230 And if he hath divorced her (the third time), then she is not lawful unto him thereafter until she hath wedded another husband. Then if he (the other husband) divorce her it is no sin for both of them that they come together again if they consider that they are able to observe the limits of Allah. These are the limits of Allah. He manifesteth them for people who have knowledge"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit des droits conjugaux réciproques mais attribue aux hommes un degré supérieur.",
+      "passages": [
+        {
+          "reference": "La vache (2:228)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:228",
+          "text": "Les femmes répudiées laisseront écouler le temps de trois menstrues avant de se remarier. Elles ne doivent point cacher ce que Dieu a créé dans leur sein, si elles croient en Dieu et au jour dernier. Il est plus équitable que les maris-les reprennent quand elles sont dans cet état, s’ils désirent le bien. Les femmes à l’égard de leurs maris, et ceux-ci à l’égard de leurs femmes, doivent se conduire honnêtement. Les maris ont le pas sur leurs femmes. Dieu est puissant et sage.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/228?translations=31",
+              "label": "Muhammad Hamidullah · 2:228"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:228)",
+          "context": {
+            "before": "226 Ceux qui s’abstiennent de leurs femmes auront un délai de quatre mois pour réfléchir et ne pas se séparer à la légère de leurs femmes. Si pendant ce temps-là ils reviennent à elles, Dieu est indulgent et miséricordieux.\n227 Si le divorce est fermement résolu, Dieu sait et entend tout.",
+            "after": "229 La répudiation peut se faire deux fois. Gardez-vous votre femme, traitez-la honnêtement ; la renvoyez-vous, renvoyez la avec générosité. Il ne vous est pas permis de vous approprier ce que vous leur avez donné, à moins que vous ne craigniez de ne point observer les limites de Dieu (en vivant avec elles). Si vous craignez de ne point les observer, il ne résultera aucun péché pour aucun de vous, de tout ce que la femme fera pour se racheter. Telles sont les limites posées par Dieu. Ne les franchissez pas ; car qui franchit les limites de Dieu est injuste.\n230 Si un mari répudie sa femme trois fois, il ne lui est permis de la reprendre que lorsqu’elle aura épousé un autre mari, et lorsque celui-ci l’aura répudiée à son tour. Il ne résultera aucun péché pour aucun des deux, s’ils se réconcilient, croyant pouvoir observer les limites de Dieu. Telles sont les limites que Dieu pose clairement aux hommes qui entendent."
+          }
+        }
+      ]
+    }
+  }
+}

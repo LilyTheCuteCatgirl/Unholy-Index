@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-93-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Threatens enduring hell, divine anger and curse for intentionally killing a believer.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:93)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Whoso slayeth a believer of set purpose, his reward is hell for ever. Allah is wroth against him and He hath cursed him and prepared for him an awful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "91 Ye will find others who desire that they should have security from you, and security from their own folk. So often as they are returned to hostility they are plunged therein. If they keep not aloof from you nor offer you peace nor hold their hands, then take them and kill them wherever ye find them. Against such We have given you clear warrant\n92 It is not for a believer to kill a believer unless (it be) by mistake. He who hath killed a believer by mistake must set free a believing slave, and pay the blood-money to the family of the slain, unless they remit it as a charity. If he (the victim) be of a people hostile unto you, and he is a believer, then (the penance is) to set free a believing slave. And if he cometh of a folk between whom and you there is a covenant, then the blood-money must be paid unto his folk and (also) a believing slave must be set free. And whoso hath not the wherewithal must fast two consecutive months. A penance from Allah. Allah is Knower, Wise",
+        "after": "94 O ye who believe! When ye go forth (to fight) in the way of Allah, be careful to discriminate, and say not unto one who offereth you peace: \"Thou art not a believer,\" seeking the chance profits of this life (so that ye may despoil him). With Allah are plenteous spoils. Even thus (as he now is) were ye before; but Allah hath since then been gracious unto you. Therefore take care to discriminate. Allah is ever Informed of what ye do\n95 Those of the believers who sit still, other than those who have a (disabling) hurt, are not on an equality with those who strive in the way of Allah with their wealth and lives. Allah hath conferred on those who strive with their wealth and lives a rank above the sedentary. Unto each Allah hath promised good, but He hath bestowed on those who strive a great reward above the sedentary"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace d'enfer durable, de colère et de malédiction divine pour le meurtre intentionnel d'un croyant.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:93)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:95",
+          "text": "Celui qui tuera un croyant volontairement aura l’enfer pour récompense ; il y demeurera éternellement. Dieu, irrité contre lui, le maudira et le condamnera à un supplice terrible.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/93?translations=31",
+              "label": "Muhammad Hamidullah · 4:93"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:93)",
+          "context": {
+            "before": "93 Vous en trouverez d’autres qui chercheront à gagner également votre confiance et celle de leur nation. Chaque fois qu’ils retourneront au désordre, ils seront défaits. S’ils ne se mettent pas à l’écart, s’ils ne vous offrent pas la paix et ne s’abstiennent pas de vous combattre, saisissez-les et mettez-les à mort partout où vous les trouverez. Nous vous donnons sur eux un pouvoir absolu.\n94 Pourquoi un croyant tuerait-il un autre croyant, sauf si c’est involontairement ? Celui qui en tuera un involontairement sera tenu d’affranchir un esclave croyant et de payer à la famille du mort le prix du sang fixé par la loi, à moins que la famille ne fasse convertir cette somme en aumône. Pour la mort d’un croyant d’une nation ennemie, on donnera la liberté à un esclave croyant. Pour la mort d’un individu d’une nation alliée, on affranchira un esclave croyant, et on payera à la famille du mort la somme prescrite. Celui qui ne trouvera pas d’esclave à racheter jeûnera deux mois de suite. Voilà les expiations établies par Dieu le savant, le sage.",
+            "after": "96 Ô croyants ! Lorsque vous entrez en campagne pour la guerre sainte, informez-vous avec exactitude ; ne dites pas à celui que vous rencontrerez et qui tous adressera le salut : Tu n’es pas un croyant ; ne le dites pas par convoitise des biens accidentels de ce monde. Dieu possède des richesses infinies. Telle a été votre conduite passée. Le ciel vous l’a pardonnée. Informez-vous donc avec exactitude avant d’agir. Dieu est instruit de toutes vos actions.\n97 Les fidèles qui resteront dans leurs foyers sans y être contraints par la nécessité ne seront pas traités comme ceux qui combattront dans le sentier de Dieu, avec le sacrifice de leurs biens et de leurs personnes. Dieu a assigné à ceux-ci un rang plus élevé qu’à ceux-là ; il a fait de belles promesses à tous ; mais il a destiné aux combattants une récompense plus grande qu’à ceux qui restent dans leurs foyers ;"
+          }
+        }
+      ]
+    }
+  }
+}

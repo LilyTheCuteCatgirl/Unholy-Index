@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-as-saff-61-10-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Promises forgiveness and paradise for belief and striving with wealth and lives.",
+  "passages": [
+    {
+      "reference": "As-Saff (61:10-12)",
+      "book": "As-Saff",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "10 O ye who believe! Shall I show you a commerce that will save you from a painful doom\n11 Ye should believe in Allah and His messenger, and should strive for the cause of Allah with your wealth and your lives. That is better for you, if ye did but know\n12 He will forgive you your sins and bring you into Gardens underneath which rivers flow, and pleasant dwellings in Gardens of Eden. That is the supreme triumph",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8 Fain would they put out the light of Allah with their mouths, but Allah will perfect His light however much the disbelievers are averse\n9 He it is Who hath sent His messenger with the guidance and the religion of truth, that He may make it conqueror of all religion however much idolaters may be averse",
+        "after": "13 And (He will give you) another (blessing) which ye love: help from Allah and present victory. Give good tidings (O Muhammad) to believers\n14 O ye who believe! Be Allah's helpers, even as Jesus son of Mary said unto the disciples: Who are my helpers for Allah? They said: We are Allah's helpers. And a party of the Children of Israel believed, while a party disbelieved. Then We strengthened those who believed against their foe, and they became the uppermost"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Promet pardon et paradis pour la foi et l'engagement par les biens et la vie.",
+      "passages": [
+        {
+          "reference": "Ordre de bataille (61:10-12)",
+          "book": "Ordre de bataille",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 61:10-12",
+          "text": "10 O croyants ! vous ferai-je connaître un capital capable de vous racheter des tourments de l’enfer ?\n11 Croyez en Dieu et à son apôtre, combattez dans le sentier de Dieu, faites le sacrifice de vos biens et de vos personnes ; cela vous sera plus avantageux, si vous le comprenez.\n12 Dieu vous pardonnera vos offenses. Il vous introduira dans les jardins arrosés par des cours d’eau, dans les habitations charmantes des jardins d’Éden, c’est un bonheur immense !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/61",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/61/10-12?translations=31",
+              "label": "Muhammad Hamidullah · 61:10–12"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "As-Saff (61:10-12)",
+          "context": {
+            "before": "8 Ils voudraient de leur souffle éteindre la lumière de Dieu, tandis que Dieu ajoute à sa lumière (à la lumière qu’il donne), dussent les infidèles en concevoir du dépit.\n9 C’est lui qui a donné à son apôtre la direction et la vraie religion, pour l’élever au-dessus de toutes les autres, dussent les idolâtres en concevoir du dépit.",
+            "after": "13 Il vous accordera encore d’autres biens que vous désirez, l’assistance de Dieu et la victoire immédiate. Annonce aux croyants d’heureuses nouvelles.\n14 O croyants ! soyez les aides de Dieu, ainsi que Jésus, fils de Marie, dit à ses disciples : Qui m’assistera dans la cause de Dieu ? — C’est ainsi qu’une portion des enfants d’Israël a cru, et que l’autre n’a point cru. Mais nous avons donné aux croyants la force contre leurs ennemis, et ils ont remporté la victoire."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-john-1-18--genesis-32-30-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contextual-tensions"],
+  "description": "John says no one has seen God; Jacob says he saw God face to face.",
+  "explanation": "John states that no one has ever seen God. After wrestling with a mysterious figure, Jacob names the place for having seen God face to face and survived.",
+  "passages": [
+    {
+      "reference": "John 1:18",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "No one has seen God at any time. The only born Son, who is in the bosom of the Father, has declared him.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JHN01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:16 From his fullness we all received grace upon grace.\n1:17 For the law was given through Moses. Grace and truth were realized through Jesus Christ.",
+        "after": "1:19 This is John’s testimony, when the Jews sent priests and Levites from Jerusalem to ask him, “Who are you?”\n1:20 He declared, and didn’t deny, but he declared, “I am not the Christ.”"
+      }
+    },
+    {
+      "reference": "Genesis 32:30",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Jacob called the name of the place Peniel; for he said, “I have seen God face to face, and my life is preserved.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN32.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "32:28 He said, “Your name will no longer be called Jacob, but Israel; for you have fought with God and with men, and have prevailed.”\n32:29 Jacob asked him, “Please tell me your name.” He said, “Why is it that you ask what my name is?” So he blessed him there.",
+        "after": "32:31 The sun rose on him as he passed over Peniel, and he limped because of his thigh.\n32:32 Therefore the children of Israel don’t eat the sinew of the hip, which is on the hollow of the thigh, to this day, because he touched the hollow of Jacob’s thigh in the sinew of the hip."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jean affirme que personne n'a vu Dieu ; Jacob dit l'avoir vu face à face.",
+      "explanation": "Jean affirme que personne n'a jamais vu Dieu. Après avoir lutté avec un personnage mystérieux, Jacob nomme le lieu en référence à sa rencontre avec Dieu face à face, à laquelle il a survécu.",
+      "passages": [
+        {
+          "reference": "Jean 1:18",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Personne n’a jamais vu Dieu; le Fils unique, qui est dans le sein du Père, est celui qui l’a fait connaître.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JHN01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 1:18",
+          "context": {
+            "before": "1:16 Et nous avons tous reçu de sa plénitude, et grâce pour grâce;\n1:17 car la loi a été donnée par Moïse, la grâce et la vérité sont venues par Jésus-Christ.",
+            "after": "1:19 Voici le témoignage de Jean, lorsque les Juifs envoyèrent de Jérusalem des sacrificateurs et des Lévites, pour lui demander: Toi, qui es-tu?\n1:20 Il déclara, et ne le nia point, il déclara qu’il n’était pas le Christ."
+          }
+        },
+        {
+          "reference": "Genèse 32:30",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Jacob appela ce lieu du nom de Peniel: car, dit-il, j’ai vu Dieu face à face, et mon âme a été sauvée.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN32.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 32:30",
+          "context": {
+            "before": "32:28 Il dit encore: Ton nom ne sera plus Jacob, mais tu seras appelé Israël; car tu as lutté avec Dieu et avec des hommes, et tu as été vainqueur.\n32:29 Jacob l’interrogea, en disant: Fais-moi je te prie, connaître ton nom. Il répondit: Pourquoi demandes-tu mon nom? Et il le bénit là.",
+            "after": "32:31 Le soleil se levait, lorsqu’il passa Peniel. Jacob boitait de la hanche.\n32:32 C’est pourquoi jusqu’à ce jour, les enfants d’Israël ne mangent point le tendon qui est à l’emboîture de la hanche; car Dieu frappa Jacob à l’emboîture de la hanche, au tendon."
+          }
+        }
+      ]
+    }
+  }
+}

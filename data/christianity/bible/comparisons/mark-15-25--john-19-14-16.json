@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-mark-15-25--john-19-14-16-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["conflicting-accounts"],
+  "description": "The timing of the crucifixion differs between Mark and John.",
+  "explanation": "Mark places the crucifixion at the third hour. John places Jesus before Pilate at about the sixth hour, before he is handed over for crucifixion.",
+  "passages": [
+    {
+      "reference": "Mark 15:25",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "It was the third hour when they crucified him.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MRK15.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:23 They offered him wine mixed with myrrh to drink, but he didn’t take it.\n15:24 Crucifying him, they parted his garments among them, casting lots on them, what each should take.",
+        "after": "15:26 The superscription of his accusation was written over him: “THE KING OF THE JEWS.”\n15:27 With him they crucified two robbers, one on his right hand, and one on his left."
+      }
+    },
+    {
+      "reference": "John 19:14-16",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:14 Now it was the Preparation Day of the Passover, at about the sixth hour. He said to the Jews, “Behold, your King!”\n19:15 They cried out, “Away with him! Away with him! Crucify him!” Pilate said to them, “Shall I crucify your King?” The chief priests answered, “We have no king but Caesar!”\n19:16 So then he delivered him to them to be crucified. So they took Jesus and led him away.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JHN19.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:12 At this, Pilate was seeking to release him, but the Jews cried out, saying, “If you release this man, you aren’t Caesar’s friend! Everyone who makes himself a king speaks against Caesar!”\n19:13 When Pilate therefore heard these words, he brought Jesus out and sat down on the judgment seat at a place called “The Pavement”, but in Hebrew, “Gabbatha.”",
+        "after": "19:17 He went out, bearing his cross, to the place called “The Place of a Skull”, which is called in Hebrew, “Golgotha”,\n19:18 where they crucified him, and with him two others, on either side one, and Jesus in the middle."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L'horaire de la crucifixion diffère entre Marc et Jean.",
+      "explanation": "Marc situe la crucifixion à la troisième heure. Jean situe Jésus devant Pilate vers la sixième heure, avant sa remise pour crucifixion.",
+      "passages": [
+        {
+          "reference": "Marc 15:25",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "C’était la troisième heure, quand ils le crucifièrent.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MRK15.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 15:25",
+          "context": {
+            "before": "15:23 Ils lui donnèrent à boire du vin mêlé de myrrhe, mais il ne le prit pas.\n15:24 Ils le crucifièrent, et se partagèrent ses vêtements, en tirant au sort pour savoir ce que chacun aurait.",
+            "after": "15:26 L’inscription indiquant le sujet de sa condamnation portait ces mots: Le roi des Juifs.\n15:27 Ils crucifièrent avec lui deux brigands, l’un à sa droite, et l’autre à sa gauche."
+          }
+        },
+        {
+          "reference": "Jean 19:14-16",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:14 C’était la préparation de la Pâque, et environ la sixième heure. Pilate dit aux Juifs: Voici votre roi.\n19:15 Mais ils s’écrièrent: Ote, ôte, crucifie-le! Pilate leur dit: Crucifierai-je votre roi? Les principaux sacrificateurs répondirent: Nous n’avons de roi que César.\n19:16 Alors il le leur livra pour être crucifié. Ils prirent donc Jésus, et l’emmenèrent.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JHN19.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 19:14-16",
+          "context": {
+            "before": "19:12 Dès ce moment, Pilate cherchait à le relâcher. Mais les Juifs criaient: Si tu le relâches, tu n’es pas ami de César. Quiconque se fait roi se déclare contre César.\n19:13 Pilate, ayant entendu ces paroles, amena Jésus dehors; et il s’assit sur le tribunal, au lieu appelé le Pavé, et en hébreu Gabbatha.",
+            "after": "19:17 Jésus, portant sa croix, arriva au lieu du crâne, qui se nomme en hébreu Golgotha.\n19:18 C’est là qu’il fut crucifié, et deux autres avec lui, un de chaque côté, et Jésus au milieu."
+          }
+        }
+      ]
+    }
+  }
+}

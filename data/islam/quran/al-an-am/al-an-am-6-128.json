@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-an-am-6-128-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "On the day of gathering, God tells the jinn and their human followers that the fire is their home. He says they will remain there forever, except as he wills.",
+  "passages": [
+    {
+      "reference": "Al-An'am (6:128)",
+      "book": "Al-An'am",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "In the day when He will gather them together (He will say): O ye assembly of the jinn! Many of humankind did ye seduce. And their adherents among humankind will say: Our Lord! We enjoyed one another, but now we have arrived at the appointed term which Thou appointedst for us. He will say: Fire is your home. Abide therein for ever, save him whom Allah willeth (to deliver). Lo! thy Lord is Wise, Aware",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "126 This is the path of thy Lord, a straight path. We have detailed Our revelations for a people who take heed\n127 For them is the abode of peace with their Lord. He will be their Protecting Friend because of what they used to do",
+        "after": "129 Thus We let some of the wrong-doers have power over others because of what they are wont to earn\n130 O ye assembly of the jinn and humankind! Came there not unto you messengers of your own who recounted unto you My tokens and warned you of the meeting of this your Day? They will say: We testify against ourselves. And the life of the world beguiled them. And they testify against themselves that they were disbelievers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Au jour du rassemblement, Dieu dit aux djinns et à leurs alliés humains que le feu est leur demeure. Il déclare qu’ils y resteront éternellement, sauf si Dieu en décide autrement.",
+      "passages": [
+        {
+          "reference": "Le bétail (6:128)",
+          "book": "Le bétail",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 6:128",
+          "text": "Au jour où il les rassemblera tous, il dira aux génies : Assemblée de génies ! Vous avez trop abusé des hommes. Seigneur, diront leurs clients parmi les hommes, nous nous rendions les uns aux autres des services réciproques. Nous voici parvenus au terme que tu nous as fixé. — Le feu sera votre demeure, répondra Dieu ; vous y resterez éternellement, à moins qu’il ne plaise autrement à Dieu ; car il est sage et savant.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/6/128?translations=31",
+              "label": "Muhammad Hamidullah · 6:128"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-An'am (6:128)",
+          "context": {
+            "before": "126 C’est le chemin de Dieu, il est droit. Nous avons déjà expliqué en détail les enseignements à ceux qui réfléchissent.\n127 Une demeure de paix leur est réservée près de Dieu ; il sera leur protecteur en récompense de leurs œuvres.",
+            "after": "129 C’est ainsi que parmi les méchants nous donnons les uns comme chefs aux autres, pour prix de leurs œuvres.\n130 O assemblée d’hommes et de génies ! N’avez-vous pas eu des apôtres choisis parmi vous qui vous répétaient nos enseignements, qui vous avertissaient de la comparution de ce jour ? Ils répondront : Nous le reconnaissons à notre perte. La vie de ce monde les a aveuglés, et ils reconnaîtront à leur perte qu’ils avaient été infidèles."
+          }
+        }
+      ]
+    }
+  }
+}

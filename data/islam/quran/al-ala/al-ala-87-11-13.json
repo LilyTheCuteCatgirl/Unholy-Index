@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ala-87-11-13-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the wretched entering the great fire, where they neither die nor live.",
+  "passages": [
+    {
+      "reference": "Al-Ala (87:11-13)",
+      "book": "Al-Ala",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "11 But the most hapless will flout it\n12 He who will be flung to the great Fire\n13 Wherein he will neither die nor live",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9 Therefor remind (men), for of use is the reminder\n10 He will heed who feareth",
+        "after": "14 He is successful who groweth\n15 And remembereth the name of his Lord, so prayeth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les malheureux entrant dans le grand feu, où ils ne meurent ni ne vivent.",
+      "passages": [
+        {
+          "reference": "Le très-haut (87:11-13)",
+          "book": "Le très-haut",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 87:11-13",
+          "text": "11 Le réprouvé seul s’en éloignera,\n12 Celui qui sera exposé au feu terrible ;\n13 Il n’y mourra pas, et il n’y vivra pas.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/87",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/87/11-13?translations=31",
+              "label": "Muhammad Hamidullah · 87:11–13"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ala (87:11-13)",
+          "context": {
+            "before": "9 Avertis, car tes avertissements sont salutaires.\n10 Quiconque craint Dieu y réfléchira.",
+            "after": "14 Heureux celui qui se conserve pur,\n15 Qui répète le nom de Dieu et prie."
+          }
+        }
+      ]
+    }
+  }
+}

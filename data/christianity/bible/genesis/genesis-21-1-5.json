@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-21-1-5-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Sarah bearing Abraham a son in their old age.",
+  "explanation": "The narrative says Sarah bears Isaac at the appointed time and Abraham is 100 years old. Genesis 17:17 gives Sarah's age as 90 when the birth is promised.",
+  "passages": [
+    {
+      "reference": "Genesis 21:1-5",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:1 The LORD visited Sarah as he had said, and the LORD did to Sarah as he had spoken.\n21:2 Sarah conceived, and bore Abraham a son in his old age, at the set time of which God had spoken to him.\n21:3 Abraham called his son who was born to him, whom Sarah bore to him, Isaac.\n21:4 Abraham circumcised his son, Isaac, when he was eight days old, as God had commanded him.\n21:5 Abraham was one hundred years old when his son, Isaac, was born to him.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "21:6 Sarah said, “God has made me laugh. Everyone who hears will laugh with me.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Sara donne un fils à Abraham dans leur vieillesse.",
+      "explanation": "Le récit affirme que Sara enfante Isaac au temps fixé et qu'Abraham a 100 ans. Genèse 17:17 donne à Sara 90 ans lors de la promesse de naissance.",
+      "passages": [
+        {
+          "reference": "Genèse 21:1-5",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:1 L’Éternel se souvint de ce qu’il avait dit à Sara, et l’Éternel accomplit pour Sara ce qu’il avait promis.\n21:2 Sara devint enceinte, et elle enfanta un fils à Abraham dans sa vieillesse, au temps fixé dont Dieu lui avait parlé.\n21:3 Abraham donna le nom d’Isaac au fils qui lui était né, que Sara lui avait enfanté.\n21:4 Abraham circoncit son fils Isaac, âgé de huit jours, comme Dieu le lui avait ordonné.\n21:5 Abraham était âgé de cent ans, à la naissance d’Isaac, son fils.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 21:1-5",
+          "context": {
+            "after": "21:6 Et Sara dit: Dieu m’a fait un sujet de rire; quiconque l’apprendra rira de moi."
+          }
+        }
+      ]
+    }
+  }
+}

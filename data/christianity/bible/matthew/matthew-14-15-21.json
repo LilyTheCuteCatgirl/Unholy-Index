@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-matthew-14-15-21-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports five loaves and two fish feeding thousands with leftovers.",
+  "explanation": "Jesus distributes five loaves and two fish through the disciples. About 5,000 men, besides women and children, eat, and twelve baskets of fragments remain.",
+  "passages": [
+    {
+      "reference": "Matthew 14:15-21",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14:15 When evening had come, his disciples came to him, saying, “This place is deserted, and the hour is already late. Send the multitudes away, that they may go into the villages, and buy themselves food.”\n14:16 But Jesus said to them, “They don’t need to go away. You give them something to eat.”\n14:17 They told him, “We only have here five loaves and two fish.”\n14:18 He said, “Bring them here to me.”\n14:19 He commanded the multitudes to sit down on the grass; and he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves to the disciples; and the disciples gave to the multitudes.\n14:20 They all ate and were filled. They took up twelve baskets full of that which remained left over from the broken pieces.\n14:21 Those who ate were about five thousand men, in addition to women and children.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT14.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:14 Jesus went out, and he saw a great multitude. He had compassion on them and healed their sick.",
+        "after": "14:22 Immediately Jesus made the disciples get into the boat and go ahead of him to the other side, while he sent the multitudes away."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que cinq pains et deux poissons nourrissent des milliers de personnes avec des restes.",
+      "explanation": "Jésus distribue cinq pains et deux poissons par les disciples. Environ 5 000 hommes, outre les femmes et les enfants, mangent, et douze paniers de morceaux restent.",
+      "passages": [
+        {
+          "reference": "Matthieu 14:15-21",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14:15 Le soir étant venu, les disciples s’approchèrent de lui, et dirent: Ce lieu est désert, et l’heure est déjà avancée; renvoie la foule, afin qu’elle aille dans les villages, pour s’acheter des vivres.\n14:16 Jésus leur répondit: Ils n’ont pas besoin de s’en aller; donnez-leur vous-mêmes à manger.\n14:17 Mais ils lui dirent: Nous n’avons ici que cinq pains et deux poissons.\n14:18 Et il dit: Apportez-les-moi.\n14:19 Il fit asseoir la foule sur l’herbe, prit les cinq pains et les deux poissons, et, levant les yeux vers le ciel, il rendit grâces. Puis, il rompit les pains et les donna aux disciples, qui les distribuèrent à la foule.\n14:20 Tous mangèrent et furent rassasiés, et l’on emporta douze paniers pleins des morceaux qui restaient.\n14:21 Ceux qui avaient mangé étaient environ cinq mille hommes, sans les femmes et les enfants.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT14.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 14:15-21",
+          "context": {
+            "before": "14:14 Quand il sortit de la barque, il vit une grande foule, et fut ému de compassion pour elle, et il guérit les malades.",
+            "after": "14:22 Aussitôt après, il obligea les disciples à monter dans la barque et à passer avant lui de l’autre côté, pendant qu’il renverrait la foule."
+          }
+        }
+      ]
+    }
+  }
+}

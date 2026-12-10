@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-baqarah-2-60-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports twelve springs flowing from a rock struck by Moses.",
+  "explanation": "Moses is instructed to strike the rock with his staff. Twelve springs gush from it, providing water for the people.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:60)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when Moses asked for water for his people, We said: Smite with thy staff the rock. And there gushed out therefrom twelve springs (so that) each tribe knew their drinking-place. Eat and drink of that which Allah hath provided, and do not act corruptly, making mischief in the earth",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "58 And when We said: Go into this township and eat freely of that which is therein, and enter the gate prostrate, and say: \"Repentance.\" We will forgive you your sins and will increase (reward) for the right-doers\n59 But those who did wrong changed the word which had been told them for another saying, and We sent down upon the evil-doers wrath from heaven for their evil-doing",
+        "after": "61 And when ye said: O Moses! We are weary of one kind of food; so call upon thy Lord for us that He bring forth for us of that which the earth groweth - of its herbs and its cucumbers and its corn and its lentils and its onions. He said: Would ye exchange that which is higher for that which is lower? Go down to settled country, thus ye shall get that which ye demand. And humiliation and wretchedness were stamped upon them and they were visited with wrath from Allah. That was because they disbelieved in Allah's revelations and slew the prophets wrongfully. That was for their disobedience and transgression\n62 Lo! Those who believe (in that which is revealed unto thee, Muhammad), and those who are Jews, and Christians, and Sabaeans - whoever believeth in Allah and the Last Day and doeth right - surely their reward is with their Lord, and there shall no fear come upon them neither shall they grieve"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que douze sources jaillissent d'un rocher frappé par Moïse.",
+      "explanation": "Moïse reçoit l'ordre de frapper le rocher avec son bâton. Douze sources en jaillissent, fournissant de l'eau au peuple.",
+      "passages": [
+        {
+          "reference": "La vache (2:60)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:57",
+          "text": "Moïse demanda à Dieu de l’eau pour désaltérer son peuple, et nous lui dîmes : Frappe le rocher de ta baguette. Tout d’un coup jaillirent douze sources, et chaque tribu connut aussitôt le lieu où elle devait se désaltérer. Nous dîmes aux enfants d’Israël : Mangez et buvez des biens que Dieu vous dispense, et n’agissez pas avec violence en vous livrant à toutes sortes de désordres dans ce pays.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/60?translations=31",
+              "label": "Muhammad Hamidullah · 2:60"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:60)",
+          "context": {
+            "before": "55 Souvenez-vous du jour où nous dîmes aux Israélites : Entrez dans cette ville, jouissez des biens qui s’y trouvent, au gré de vos désirs ; mais, en entrant dans la ville, prosternez-vous, et dites : Indulgence, ô Seigneur ! et il vous pardonnera vos péchés. Certes, nous comblerons les bons de nos faveurs.\n56 Mais les méchants d’entre eux substituèrent à la parole qui leur avait été indiquée, une autre parole, et nous fîmes descendre du ciel un châtiment comme rétribution de leur perfidie.",
+            "after": "58 C’est alors que vous dîtes : Ô Moïse ! nous ne pouvons supporter plus longtemps une seule et même nourriture ; prie ton Seigneur qu’il fasse pousser pour nous de ces produits de la terre, des légumes, des concombres, des lentilles, de l’ail et des oignons. Moïse vous répondit : Voulez-vous échanger ce qui est bon contre ce qui est mauvais ? Eh bien ! Rentrez en Égypte, vous y trouverez ce que vous demandez. Et l’avilissement et la pauvreté s’étendirent sur eux, et ils s’attirèrent la colère de Dieu, parce qu’ils ne croyaient point à ses signes et mettaient injustement à mort leurs prophètes. Voilà quelle fut la rétribution de leur révolte et de leurs violences.\n59 Certes, ceux qui croient, et ceux qui suivent la religion juive, et les chrétiens, et les sabéens, en un mot quiconque croit en Dieu et au jour dernier et qui aura fait le bien : tous ceux-là recevront une récompense de leur Seigneur ; la crainte ne descendra point sur eux, et ils ne seront point affligés."
+          }
+        }
+      ]
+    }
+  }
+}

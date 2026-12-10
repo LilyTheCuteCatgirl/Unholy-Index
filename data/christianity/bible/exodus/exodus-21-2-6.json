@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-21-2-6-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "A Hebrew male slave who wants to remain with his master-provided wife and children must accept permanent servitude.",
+  "passages": [
+    {
+      "reference": "Exodus 21:2-6",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:2 “If you buy a Hebrew servant, he shall serve six years, and in the seventh he shall go out free without paying anything.\n21:3 If he comes in by himself, he shall go out by himself. If he is married, then his wife shall go out with him.\n21:4 If his master gives him a wife and she bears him sons or daughters, the wife and her children shall be her master’s, and he shall go out by himself.\n21:5 But if the servant shall plainly say, ‘I love my master, my wife, and my children. I will not go out free;’\n21:6 then his master shall bring him to God, and shall bring him to the door or to the doorpost, and his master shall bore his ear through with an awl, and he shall serve him forever.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:1 “Now these are the ordinances which you shall set before them:",
+        "after": "21:7 “If a man sells his daughter to be a female servant, she shall not go out as the male servants do."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un esclave hébreu voulant rester avec sa famille fournie par son maître doit accepter la servitude permanente.",
+      "passages": [
+        {
+          "reference": "Exode 21:2-6",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:2 Si tu achètes un esclave hébreu, il servira six années; mais la septième, il sortira libre, sans rien payer.\n21:3 S’il est entré seul, il sortira seul; s’il avait une femme, sa femme sortira avec lui.\n21:4 Si c’est son maître qui lui a donné une femme, et qu’il en ait eu des fils ou des filles, la femme et ses enfants seront à son maître, et il sortira seul.\n21:5 Si l’esclave dit: J’aime mon maître, ma femme et mes enfants, je ne veux pas sortir libre,\n21:6 alors son maître le conduira devant Dieu, et le fera approcher de la porte ou du poteau, et son maître lui percera l’oreille avec un poinçon, et l’esclave sera pour toujours à son service.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 21:2-6",
+          "context": {
+            "before": "21:1 Voici les lois que tu leur présenteras.",
+            "after": "21:7 Si un homme vend sa fille pour être esclave, elle ne sortira point comme sortent les esclaves."
+          }
+        }
+      ]
+    }
+  }
+}

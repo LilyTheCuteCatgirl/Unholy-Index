@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ma-idah-5-60-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Describes certain people under divine curse as transformed into apes and pigs.",
+  "passages": [
+    {
+      "reference": "Al-Ma'idah (5:60)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Shall I tell thee of a worse (case) than theirs for retribution with Allah? (Worse is the case of him) whom Allah hath cursed, him on whom His wrath hath fallen and of whose sort Allah hath turned some to apes and swine, and who serveth idols. Such are in worse plight and further astray from the plain road",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "58 And when ye call to prayer they take it for a jest and sport. That is because they are a folk who understand not\n59 Say: O People of the Scripture! Do ye blame us for aught else than that we believe in Allah and that which is revealed unto us and that which was revealed aforetime, and because most of you are evil-livers",
+        "after": "61 When they come unto you (Muslims), they say: We believe; but they came in unbelief and they went out in the same; and Allah knoweth best what they were hiding\n62 And thou seest many of them vying one with another in sin and transgression and their devouring of illicit gain. Verily evil is what they do"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit certaines personnes maudites par Dieu transformées en singes et en porcs.",
+      "passages": [
+        {
+          "reference": "La Table (5:60)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 5:65",
+          "text": "Dis-leur encore : Vous annoncerai-je quelque rétribution plus terrible que celle que Dieu leur réserve ? Ceux que Dieu a maudits, ceux contre lesquels il est courroucé, qu’il a transformés en singes et en porcs ; ceux qui adorent Thagout, ceux-là auront une détestable place et seront bien loin du droit chemin.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/5/60?translations=31",
+              "label": "Muhammad Hamidullah · 5:60"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ma'idah (5:60)",
+          "context": {
+            "before": "63 N’en cherchez pas non plus auprès de ceux qui, quand ils vous entendent faire l’appel pour la prière, font d’elle un objet de raillerie et de dérision. Ils sont dépourvus de jugement.\n64 Dis a ceux qui ont reçu l’Écriture : Allez-vous nous désavouer parce que nous croyons en Dieu, à ce qui nous a été donné d’en haut, et a ce qui a été envoyé antérieurement, et parce que la plupart d’entre vous sont impies ?",
+            "after": "66 Lorsqu’ils se sont présentés devant vous, ils ont dit : Nous croyons. Ils sont entrés avec l’infidélité, et ils sont sortis avec elle. Mais Dieu connaît ce qu’ils cachaient.\n67 Parmi eux tu en verras un grand nombre courir au plus pressé vers l’iniquité, vers l’injustice, vers l’avide jouissance des choses illicites. Que leurs actions sont abominables !"
+          }
+        }
+      ]
+    }
+  }
+}

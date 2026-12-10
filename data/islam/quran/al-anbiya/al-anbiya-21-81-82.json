@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-anbiya-21-81-82-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports wind serving Solomon and devils diving and performing work for him.",
+  "explanation": "God subjects a powerful wind to Solomon's command and describes devils diving and doing other tasks under divine supervision.",
+  "passages": [
+    {
+      "reference": "Al-Anbiya (21:81-82)",
+      "book": "Al-Anbiya",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "81 And unto Solomon (We subdued) the wind in its raging. It set by his command toward the land which We had blessed. And of everything We are Aware\n82 And of the evil ones (subdued We unto him) some who dived (for pearls) for him and did other work, and We were warders unto them",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "79 And We made Solomon to understand (the case); and unto each of them We gave judgment and knowledge. And we subdued the hills and the birds to hymn (His) praise along with David. We were the doers (thereof)\n80 And We taught him the art of making garments (of mail) to protect you in your daring. Are ye then thankful",
+        "after": "83 And Job, when he cried unto his Lord, (saying): Lo! adversity afflicteth me, and Thou art Most Merciful of all who show mercy\n84 Then We heard his prayer and removed that adversity from which he suffered, and We gave him his household (that he had lost) and the like thereof along with them, a mercy from Our store, and a remembrance for the worshippers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que le vent sert Salomon et que des démons plongent et travaillent pour lui.",
+      "explanation": "Dieu soumet un vent puissant à l'ordre de Salomon et décrit des démons plongeant et accomplissant d'autres tâches sous surveillance divine.",
+      "passages": [
+        {
+          "reference": "Les prophètes (21:81-82)",
+          "book": "Les prophètes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 21:81-82",
+          "text": "81 Nous soumîmes à Salomon le vent impétueux, courant à ses ordres vers le pays que nous avons béni. Nous savions tout.\n82 Et parmi les démons nous lui en soumîmes qui plongeaient pour pêcher des perles pour lui, et exécutaient d’autres ordres encore. Nous les surveillions nous-même.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/21",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/21/81-82?translations=31",
+              "label": "Muhammad Hamidullah · 21:81–82"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anbiya (21:81-82)",
+          "context": {
+            "before": "79 Nous donnâmes à Salomon l’intelligence de cette affaire, et à tous les deux le pouvoir et la sagesse, et nous forçâmes les montagnes et les oiseaux à chanter avec David nos louanges. Nous avons agi.\n80 Nous apprîmes à David l’art de faire des cuirasses pour vous ; c’est pour vous mettre à l’abri des violences que vous exercez entre vous. Ne serez-vous pas reconnaissants ?",
+            "after": "83 Souviens-toi de Job quand il cria vers son Seigneur : Voici le malheur qui m’atteint ; mais tu es le plus compatissant des compatissants.\n84 Nous l’exauçâmes, et nous le délivrâmes du mal qui l’accablait ; nous lui rendîmes sa famille et en ajoutâmes une nouvelle, par l’effet de notre miséricorde, et pour servir d’avertissement à ceux qui nous adorent."
+          }
+        }
+      ]
+    }
+  }
+}

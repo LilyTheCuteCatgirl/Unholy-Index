@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-leviticus-20-15-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes death for a person and animal involved in bestiality.",
+  "passages": [
+    {
+      "reference": "Leviticus 20:15-16",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:15 “‘If a man lies with an animal, he shall surely be put to death; and you shall kill the animal.\n20:16 “‘If a woman approaches any animal and lies with it, you shall kill the woman and the animal. They shall surely be put to death. Their blood shall be upon them.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LEV20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:13 “‘If a man lies with a male, as with a woman, both of them have committed an abomination. They shall surely be put to death. Their blood shall be upon themselves.\n20:14 “‘If a man takes a wife and her mother, it is wickedness. They shall be burned with fire, both he and they, that there may be no wickedness among you.",
+        "after": "20:17 “‘If a man takes his sister—his father’s daughter, or his mother’s daughter—and sees her nakedness, and she sees his nakedness, it is a shameful thing. They shall be cut off in the sight of the children of their people. He has uncovered his sister’s nakedness. He shall bear his iniquity.\n20:18 “‘If a man lies with a woman having her monthly period, and uncovers her nakedness, he has made her fountain naked, and she has uncovered the fountain of her blood. Both of them shall be cut off from among their people."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la mort de la personne et de l'animal impliqués dans un acte de zoophilie.",
+      "passages": [
+        {
+          "reference": "Lévitique 20:15-16",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:15 Si un homme couche avec une bête, il sera puni de mort; et vous tuerez la bête.\n20:16 Si une femme s’approche d’une bête, pour se prostituer à elle, tu tueras la femme et la bête; elles seront mises à mort: leur sang retombera sur elles.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LEV20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 20:15-16",
+          "context": {
+            "before": "20:13 Si un homme couche avec un homme comme on couche avec une femme, ils ont fait tous deux une chose abominable; ils seront punis de mort: leur sang retombera sur eux.\n20:14 Si un homme prend pour femmes la fille et la mère, c’est un crime: on les brûlera au feu, lui et elles, afin que ce crime n’existe pas au milieu de vous.",
+            "after": "20:17 Si un homme prend sa sœur, fille de son père ou fille de sa mère, s’il voit sa nudité et qu’elle voie la sienne, c’est une infamie; ils seront retranchés sous les yeux des enfants de leur peuple: il a découvert la nudité de sa sœur, il portera la peine de son péché.\n20:18 Si un homme couche avec une femme qui a son indisposition, et découvre sa nudité, s’il découvre son flux, et qu’elle découvre le flux de son sang, ils seront tous deux retranchés du milieu de leur peuple."
+          }
+        }
+      ]
+    }
+  }
+}

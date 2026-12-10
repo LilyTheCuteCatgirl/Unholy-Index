@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-22-23-24-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["sexual-ethics"],
+  "description": "Prescribes death for both parties after intercourse in a city, treating a betrothed woman's silence as culpability.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 22:23-24",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:23 If there is a young lady who is a virgin pledged to be married to a husband, and a man finds her in the city, and lies with her,\n22:24 then you shall bring them both out to the gate of that city, and you shall stone them to death with stones; the lady, because she didn’t cry, being in the city; and the man, because he has humbled his neighbor’s wife. So you shall remove the evil from among you.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU22.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22:21 then they shall bring out the young lady to the door of her father’s house, and the men of her city shall stone her to death with stones, because she has done folly in Israel, to play the prostitute in her father’s house. So you shall remove the evil from among you.\n22:22 If a man is found lying with a woman married to a husband, then they shall both die, the man who lay with the woman and the woman. So you shall remove the evil from Israel.",
+        "after": "22:25 But if the man finds the lady who is pledged to be married in the field, and the man forces her and lies with her, then only the man who lay with her shall die;\n22:26 but to the lady you shall do nothing. There is in the lady no sin worthy of death; for as when a man rises against his neighbor and kills him, even so is this matter;"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la mort des deux partenaires en ville, considérant le silence de la fiancée comme une faute.",
+      "passages": [
+        {
+          "reference": "Deutéronome 22:23-24",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:23 Si une jeune fille vierge est fiancée, et qu’un homme la rencontre dans la ville et couche avec elle,\n22:24 vous les amènerez tous deux à la porte de la ville, vous les lapiderez, et ils mourront, la jeune fille pour n’avoir pas crié dans la ville, et l’homme pour avoir déshonoré la femme de son prochain. Tu ôteras ainsi le mal du milieu de toi.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU22.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 22:23-24",
+          "context": {
+            "before": "22:21 on fera sortir la jeune femme à l’entrée de la maison de son père; elle sera lapidée par les gens de la ville, et elle mourra, parce qu’elle a commis une infamie en Israël, en se prostituant dans la maison de son père. Tu ôteras ainsi le mal du milieu de toi.\n22:22 Si l’on trouve un homme couché avec une femme mariée, ils mourront tous deux, l’homme qui a couché avec la femme, et la femme aussi. Tu ôteras ainsi le mal du milieu d’Israël.",
+            "after": "22:25 Mais si c’est dans les champs que cet homme rencontre la jeune femme fiancée, lui fait violence et couche avec elle, l’homme qui aura couché avec elle sera seul puni de mort.\n22:26 Tu ne feras rien à la jeune fille; elle n’est pas coupable d’un crime digne de mort, car il en est de ce cas comme de celui où un homme se jette sur son prochain et lui ôte la vie."
+          }
+        }
+      ]
+    }
+  }
+}

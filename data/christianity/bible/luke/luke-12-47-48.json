@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-luke-12-47-48-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "A parable uses severe or light beatings of servants to illustrate accountability.",
+  "passages": [
+    {
+      "reference": "Luke 12:47-48",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:47 That servant who knew his lord’s will, and didn’t prepare nor do what he wanted, will be beaten with many stripes,\n12:48 but he who didn’t know, and did things worthy of stripes, will be beaten with few stripes. To whomever much is given, of him will much be required; and to whom much was entrusted, of him more will be asked.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LUK12.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:45 But if that servant says in his heart, ‘My lord delays his coming,’ and begins to beat the menservants and the maidservants, and to eat and drink and to be drunken,\n12:46 then the lord of that servant will come in a day when he isn’t expecting him and in an hour that he doesn’t know, and will cut him in two, and place his portion with the unfaithful.",
+        "after": "12:49 “I came to throw fire on the earth. I wish it were already kindled.\n12:50 But I have a baptism to be baptized with, and how distressed I am until it is accomplished!"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une parabole illustre la responsabilité par des coups plus ou moins sévères infligés aux serviteurs.",
+      "passages": [
+        {
+          "reference": "Luc 12:47-48",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:47 Le serviteur qui, ayant connu la volonté de son maître, n’a rien préparé et n’a pas agi selon sa volonté, sera battu d’un grand nombre de coups.\n12:48 Mais celui qui, ne l’ayant pas connue, a fait des choses dignes de châtiment, sera battu de peu de coups. On demandera beaucoup à qui l’on a beaucoup donné, et on exigera davantage de celui à qui l’on a beaucoup confié.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LUK12.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 12:47-48",
+          "context": {
+            "before": "12:45 Mais, si ce serviteur dit en lui-même: Mon maître tarde à venir; s’il se met à battre les serviteurs et les servantes, à manger, à boire et à s’enivrer,\n12:46 le maître de ce serviteur viendra le jour où il ne s’y attend pas et à l’heure qu’il ne connaît pas, il le mettra en pièces, et lui donnera sa part avec les infidèles.",
+            "after": "12:49 Je suis venu jeter un feu sur la terre, et qu’ai-je à désirer, s’il est déjà allumé?\n12:50 Il est un baptême dont je dois être baptisé, et combien il me tarde qu’il soit accompli!"
+          }
+        }
+      ]
+    }
+  }
+}

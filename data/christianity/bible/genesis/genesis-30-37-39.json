@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-genesis-30-37-39-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["scientific-tensions"],
+  "description": "Reports Jacob breeding marked offspring using striped rods placed before mating animals.",
+  "explanation": "Jacob places peeled rods before the animals while they mate; the narrative associates this with marked offspring. Coat patterns are determined by genetics, not by seeing stripes while mating.",
+  "passages": [
+    {
+      "reference": "Genesis 30:37-39",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "30:37 Jacob took to himself rods of fresh poplar, almond, and plane tree, peeled white streaks in them, and made the white appear which was in the rods.\n30:38 He set the rods which he had peeled opposite the flocks in the watering troughs where the flocks came to drink. They conceived when they came to drink.\n30:39 The flocks conceived before the rods, and the flocks produced streaked, speckled, and spotted.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN30.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "30:35 That day, he removed the male goats that were streaked and spotted, and all the female goats that were speckled and spotted, every one that had white in it, and all the black ones among the sheep, and gave them into the hand of his sons.\n30:36 He set three days’ journey between himself and Jacob, and Jacob fed the rest of Laban’s flocks.",
+        "after": "30:40 Jacob separated the lambs, and set the faces of the flocks toward the streaked and all the black in Laban’s flock. He put his own droves apart, and didn’t put them into Laban’s flock.\n30:41 Whenever the stronger of the flock conceived, Jacob laid the rods in front of the eyes of the flock in the watering troughs, that they might conceive among the rods;"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jacob obtient des petits tachetés à l'aide de branches rayées placées devant les animaux en accouplement.",
+      "explanation": "Jacob place des branches écorcées devant les animaux pendant l'accouplement ; le récit associe cette pratique aux petits tachetés. Les motifs du pelage sont déterminés génétiquement, non par la vue de rayures pendant l'accouplement.",
+      "passages": [
+        {
+          "reference": "Genèse 30:37-39",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "30:37 Jacob prit des branches vertes de peuplier, d’amandier et de platane; il y pela des bandes blanches, mettant à nu le blanc qui était sur les branches.\n30:38 Puis il plaça les branches, qu’il avait pelées, dans les auges, dans les abreuvoirs, sous les yeux des brebis qui venaient boire, pour qu’elles entrassent en chaleur en venant boire.\n30:39 Les brebis entraient en chaleur près des branches, et elles faisaient des petits rayés, tachetés et marquetés.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN30.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 30:37-39",
+          "context": {
+            "before": "30:35 Ce même jour, il mit à part les boucs rayés et marquetés, toutes les chèvres tachetées et marquetées, toutes celles où il y avait du blanc, et tout ce qui était noir parmi les brebis. Il les remit entre les mains de ses fils.\n30:36 Puis il mit l’espace de trois journées de chemin entre lui et Jacob; et Jacob fit paître le reste du troupeau de Laban.",
+            "after": "30:40 Jacob séparait les agneaux, et il mettait ensemble ce qui était rayé et tout ce qui était noir dans le troupeau de Laban. Il se fit ainsi des troupeaux à part, qu’il ne réunit point au troupeau de Laban.\n30:41 Toutes les fois que les brebis vigoureuses entraient en chaleur, Jacob plaçait les branches dans les auges, sous les yeux des brebis, pour qu’elles entrassent en chaleur près des branches."
+          }
+        }
+      ]
+    }
+  }
+}

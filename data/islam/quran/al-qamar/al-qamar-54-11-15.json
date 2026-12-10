@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-qamar-54-11-15-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports heavenly gates opening with pouring water and springs bursting from Earth during Noah's flood.",
+  "explanation": "The passage describes water coming from heaven and Earth, meeting according to a divine decree, and Noah being carried on a vessel of planks and fastenings.",
+  "passages": [
+    {
+      "reference": "Al-Qamar (54:11-15)",
+      "book": "Al-Qamar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "11 Then opened We the gates of heaven with pouring water\n12 And caused the earth to gush forth springs, so that the waters met for a predestined purpose\n13 And We carried him upon a thing of planks and nails\n14 That ran (upon the waters) in Our sight, as a reward for him who was rejected\n15 And verily We left it as a token; but is there any that remembereth",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10 So he cried unto his Lord, saying: I am vanquished, so give help",
+        "after": "16 Then see how (dreadful) was My punishment after My warnings"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte l'ouverture des portes du ciel et le jaillissement de sources terrestres lors du déluge de Noé.",
+      "explanation": "Le passage décrit l'eau venant du ciel et de la terre, se rejoignant selon un décret divin, et Noé transporté sur une embarcation faite de planches et d'attaches.",
+      "passages": [
+        {
+          "reference": "La lune (54:11-15)",
+          "book": "La lune",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 54:11-15",
+          "text": "11 Nous ouvrîmes les portes du ciel avec l’eau tombant en torrents.\n12 Nous fendîmes la terre en fontaines, et l’eau du ciel se réunit à l eau des sources, d’après l’arrêt fixé d’avance.\n13 Nous le (Noé) portâmes dans un vaisseau fait de planches et de clous.\n14 Il voguait sous nos yeux. C’était une récompense due à celui envers lequel on s’était montré ingrat (incrédule).\n15 Nous en avons fait un signe d’avertissement. N’y a-t-il personne qui réfléchisse ?",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/54/11-15?translations=31",
+              "label": "Muhammad Hamidullah · 54:11–15"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Qamar (54:11-15)",
+          "context": {
+            "before": "10 Il (Noé) cria vers son Seigneur en disant ; Je suis opprimé, viens à mon secours.",
+            "after": "16 Eh bien ! quels ont été notre châtiment et nos menaces ?"
+          }
+        }
+      ]
+    }
+  }
+}

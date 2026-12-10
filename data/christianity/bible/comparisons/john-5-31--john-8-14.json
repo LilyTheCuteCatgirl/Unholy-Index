@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-john-5-31--john-8-14-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contextual-tensions"],
+  "description": "Jesus makes different statements about the validity of his own testimony.",
+  "explanation": "John 5 says testimony about himself alone is not true; John 8 says that even his testimony about himself is true.",
+  "passages": [
+    {
+      "reference": "John 5:31",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“If I testify about myself, my witness is not valid.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JHN05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:29 and will come out; those who have done good, to the resurrection of life; and those who have done evil, to the resurrection of judgment.\n5:30 I can of myself do nothing. As I hear, I judge; and my judgment is righteous, because I don’t seek my own will, but the will of my Father who sent me.",
+        "after": "5:32 It is another who testifies about me. I know that the testimony which he testifies about me is true.\n5:33 You have sent to John, and he has testified to the truth."
+      }
+    },
+    {
+      "reference": "John 8:14",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Jesus answered them, “Even if I testify about myself, my testimony is true, for I know where I came from, and where I am going; but you don’t know where I came from, or where I am going.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JHN08.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:12 Again, therefore, Jesus spoke to them, saying, “I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.”\n8:13 The Pharisees therefore said to him, “You testify about yourself. Your testimony is not valid.”",
+        "after": "8:15 You judge according to the flesh. I judge no one.\n8:16 Even if I do judge, my judgment is true, for I am not alone, but I am with the Father who sent me."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus formule différentes affirmations sur la validité de son propre témoignage.",
+      "explanation": "Jean 5 affirme que son témoignage sur lui-même n'est pas vrai ; Jean 8 affirme que même son témoignage sur lui-même est vrai.",
+      "passages": [
+        {
+          "reference": "Jean 5:31",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Si c’est moi qui rends témoignage de moi-même, mon témoignage n’est pas vrai.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JHN05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 5:31",
+          "context": {
+            "before": "5:29 Ceux qui auront fait le bien ressusciteront pour la vie, mais ceux qui auront fait le mal ressusciteront pour le jugement.\n5:30 Je ne puis rien faire de moi-même: selon que j’entends, je juge; et mon jugement est juste, parce que je ne cherche pas ma volonté, mais la volonté de celui qui m’a envoyé.",
+            "after": "5:32 Il y en a un autre qui rend témoignage de moi, et je sais que le témoignage qu’il rend de moi est vrai.\n5:33 Vous avez envoyé vers Jean, et il a rendu témoignage à la vérité."
+          }
+        },
+        {
+          "reference": "Jean 8:14",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Jésus leur répondit: Quoique je rende témoignage de moi-même, mon témoignage est vrai, car je sais d’où je suis venu et où je vais; mais vous, vous ne savez d’où je viens ni où je vais.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JHN08.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 8:14",
+          "context": {
+            "before": "8:12 Jésus leur parla de nouveau, et dit: Je suis la lumière du monde; celui qui me suit ne marchera pas dans les ténèbres, mais il aura la lumière de la vie.\n8:13 Là-dessus, les pharisiens lui dirent: Tu rends témoignage de toi-même; ton témoignage n’est pas vrai.",
+            "after": "8:15 Vous jugez selon la chair; moi, je ne juge personne.\n8:16 Et si je juge, mon jugement est vrai, car je ne suis pas seul; mais le Père qui m’a envoyé est avec moi."
+          }
+        }
+      ]
+    }
+  }
+}

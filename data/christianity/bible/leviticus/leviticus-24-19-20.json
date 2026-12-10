@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-leviticus-24-19-20-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes reciprocal bodily injury for injuring another person.",
+  "passages": [
+    {
+      "reference": "Leviticus 24:19-20",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24:19 If anyone injures his neighbor, it shall be done to him as he has done:\n24:20 fracture for fracture, eye for eye, tooth for tooth. It shall be done to him as he has injured someone.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LEV24.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24:17 “‘He who strikes any man mortally shall surely be put to death.\n24:18 He who strikes an animal mortally shall make it good, life for life.",
+        "after": "24:21 He who kills an animal shall make it good; and he who kills a man shall be put to death.\n24:22 You shall have one kind of law for the foreigner as well as the native-born; for I am the LORD your God.’”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit d'infliger une blessure corporelle équivalente à celle causée à autrui.",
+      "passages": [
+        {
+          "reference": "Lévitique 24:19-20",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24:19 Si quelqu’un blesse son prochain, il lui sera fait comme il a fait:\n24:20 fracture pour fracture, œil pour œil, dent pour dent; il lui sera fait la même blessure qu’il a faite à son prochain.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LEV24.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 24:19-20",
+          "context": {
+            "before": "24:17 Celui qui frappera un homme mortellement sera puni de mort.\n24:18 Celui qui frappera un animal mortellement le remplacera: vie pour vie.",
+            "after": "24:21 Celui qui tuera un animal le remplacera, mais celui qui tuera un homme sera puni de mort.\n24:22 Vous aurez la même loi, l’étranger comme l’indigène; car je suis l’Éternel, votre Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

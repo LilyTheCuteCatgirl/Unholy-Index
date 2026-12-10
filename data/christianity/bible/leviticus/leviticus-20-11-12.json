@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-leviticus-20-11-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes death for specified sexual relations with relatives by marriage.",
+  "passages": [
+    {
+      "reference": "Leviticus 20:11-12",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:11 “‘The man who lies with his father’s wife has uncovered his father’s nakedness. Both of them shall surely be put to death. Their blood shall be upon themselves.\n20:12 “‘If a man lies with his daughter-in-law, both of them shall surely be put to death. They have committed a perversion. Their blood shall be upon themselves.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LEV20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:9 “‘For everyone who curses his father or his mother shall surely be put to death. He has cursed his father or his mother. His blood shall be upon himself.\n20:10 “‘The man who commits adultery with another man’s wife, even he who commits adultery with his neighbor’s wife, the adulterer and the adulteress shall surely be put to death.",
+        "after": "20:13 “‘If a man lies with a male, as with a woman, both of them have committed an abomination. They shall surely be put to death. Their blood shall be upon themselves.\n20:14 “‘If a man takes a wife and her mother, it is wickedness. They shall be burned with fire, both he and they, that there may be no wickedness among you."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la mort pour certains rapports sexuels avec des parents par alliance.",
+      "passages": [
+        {
+          "reference": "Lévitique 20:11-12",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:11 Si un homme couche avec la femme de son père, et découvre ainsi la nudité de son père, cet homme et cette femme seront punis de mort: leur sang retombera sur eux.\n20:12 Si un homme couche avec sa belle-fille, ils seront tous deux punis de mort; ils ont fait une confusion: leur sang retombera sur eux.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LEV20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 20:11-12",
+          "context": {
+            "before": "20:9 Si un homme quelconque maudit son père ou sa mère, il sera puni de mort; il a maudit son père ou sa mère: son sang retombera sur lui.\n20:10 Si un homme commet un adultère avec une femme mariée, s’il commet un adultère avec la femme de son prochain, l’homme et la femme adultères seront punis de mort.",
+            "after": "20:13 Si un homme couche avec un homme comme on couche avec une femme, ils ont fait tous deux une chose abominable; ils seront punis de mort: leur sang retombera sur eux.\n20:14 Si un homme prend pour femmes la fille et la mère, c’est un crime: on les brûlera au feu, lui et elles, afin que ce crime n’existe pas au milieu de vous."
+          }
+        }
+      ]
+    }
+  }
+}

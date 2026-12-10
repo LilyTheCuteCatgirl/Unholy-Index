@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-jinn-72-1-2-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports a group of jinn listening to the Quran and declaring belief in it.",
+  "explanation": "A group of jinn hears the recitation, describes it as wondrous and guiding toward righteousness, and announces belief.",
+  "passages": [
+    {
+      "reference": "Al-Jinn (72:1-2)",
+      "book": "Al-Jinn",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 Say (O Muhammad): It is revealed unto me that a company of the Jinn gave ear, and they said: Lo! we have heard a marvellous Qur'an\n2 Which guideth unto righteousness, so we believe in it and we ascribe no partner unto our Lord",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "3 And (we believe) that He - exalted be the glory of our Lord! - hath taken neither wife nor son\n4 And that the foolish one among us used to speak concerning Allah an atrocious lie"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un groupe de djinns écoute le Coran et déclare y croire.",
+      "explanation": "Un groupe de djinns entend la récitation, la décrit comme merveilleuse et guidant vers la droiture, puis annonce sa foi.",
+      "passages": [
+        {
+          "reference": "Les génies (72:1-2)",
+          "book": "Les génies",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 72:1-2",
+          "text": "1 Dis : Il m’a été révélé que quelques GÉNIES s’étant mis à écouter la lecture du Koran, s’écrièrent : Nous avons entendu une lecture extraordinaire.\n2 Elle conduit à la vérité ; nous croyons en elle, et nous n’associerons plus aucun être à notre Seigneur.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/72",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/72/1-2?translations=31",
+              "label": "Muhammad Hamidullah · 72:1–2"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Jinn (72:1-2)",
+          "context": {
+            "after": "3 Notre Seigneur (que sa majesté soit élevée !) n’a ni compagne ni enfant.\n4 Un d’entre-nous, insensé qu’il était, a proféré des extravagances au sujet de Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

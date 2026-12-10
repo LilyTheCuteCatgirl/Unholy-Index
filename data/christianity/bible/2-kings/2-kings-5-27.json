@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-2-kings-5-27-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "Elisha declares that Gehazi's disease will also cling to his descendants forever.",
+  "passages": [
+    {
+      "reference": "2 Kings 5:27",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Therefore the leprosy of Naaman will cling to you and to your offspring forever.” He went out from his presence a leper, as white as snow.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2KI05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:25 But he went in, and stood before his master. Elisha said to him, “Where did you come from, Gehazi?” He said, “Your servant went nowhere.”\n5:26 He said to him, “Didn’t my heart go with you when the man turned from his chariot to meet you? Is it a time to receive money, and to receive garments, and olive groves and vineyards, and sheep and cattle, and male servants and female servants?"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Élisée déclare que la maladie de Guéhazi atteindra éternellement ses descendants.",
+      "passages": [
+        {
+          "reference": "2 Rois 5:27",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "La lèpre de Naaman s’attachera à toi et à ta postérité pour toujours. Et Guéhazi sortit de la présence d’Élisée avec une lèpre comme la neige.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2KI05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 5:27",
+          "context": {
+            "before": "5:25 Puis il alla se présenter à son maître. Élisée lui dit: D’où viens-tu, Guéhazi? Il répondit: Ton serviteur n’est allé ni d’un côté ni d’un autre.\n5:26 Mais Élisée lui dit: Mon esprit n’était pas absent, lorsque cet homme a quitté son char pour venir à ta rencontre. Est-ce le temps de prendre de l’argent et de prendre des vêtements, puis des oliviers, des vignes, des brebis, des bœufs, des serviteurs et des servantes?"
+          }
+        }
+      ]
+    }
+  }
+}

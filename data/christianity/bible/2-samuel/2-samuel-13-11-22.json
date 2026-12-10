@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-samuel-13-11-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["sexual-ethics"],
+  "description": "Amnon rapes his half-sister Tamar and rejects her afterward.",
+  "passages": [
+    {
+      "reference": "2 Samuel 13:11-22",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13:11 When she had brought them near to him to eat, he took hold of her and said to her, “Come, lie with me, my sister!”\n13:12 She answered him, “No, my brother, do not force me! For no such thing ought to be done in Israel. Don’t you do this folly!\n13:13 As for me, where would I carry my shame? And as for you, you will be as one of the fools in Israel. Now therefore, please speak to the king; for he will not withhold me from you.”\n13:14 However, he would not listen to her voice; but being stronger than she, he forced her and lay with her.\n13:15 Then Amnon hated her with exceedingly great hatred; for the hatred with which he hated her was greater than the love with which he had loved her. Amnon said to her, “Arise, be gone!”\n13:16 She said to him, “Not so, because this great wrong in sending me away is worse than the other that you did to me!” But he would not listen to her.\n13:17 Then he called his servant who ministered to him, and said, “Now put this woman out from me, and bolt the door after her.”\n13:18 She had a garment of various colors on her, for the king’s daughters who were virgins dressed in such robes. Then his servant brought her out and bolted the door after her.\n13:19 Tamar put ashes on her head, and tore her garment of various colors that was on her; and she laid her hand on her head and went her way, crying aloud as she went.\n13:20 Absalom her brother said to her, “Has Amnon your brother been with you? But now hold your peace, my sister. He is your brother. Don’t take this thing to heart.” So Tamar remained desolate in her brother Absalom’s house.\n13:21 But when King David heard of all these things, he was very angry.\n13:22 Absalom spoke to Amnon neither good nor bad; for Absalom hated Amnon, because he had forced his sister Tamar.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2SA13.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13:10 Amnon said to Tamar, “Bring the food into the room, that I may eat from your hand.” Tamar took the cakes which she had made, and brought them into the room to Amnon her brother.",
+        "after": "13:23 After two full years, Absalom had sheep shearers in Baal Hazor, which is beside Ephraim; and Absalom invited all the king’s sons."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Amnon viole sa demi-sœur Tamar puis la rejette.",
+      "passages": [
+        {
+          "reference": "2 Samuel 13:11-22",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13:11 Comme elle les lui présentait à manger, il la saisit et lui dit: Viens, couche avec moi, ma sœur.\n13:12 Elle lui répondit: Non, mon frère, ne me déshonore pas, car on n’agit point ainsi en Israël; ne commets pas cette infamie.\n13:13 Où irais-je, moi, avec ma honte? Et toi, tu serais comme l’un des infâmes en Israël. Maintenant, je te prie, parle au roi, et il ne s’opposera pas à ce que je sois à toi.\n13:14 Mais il ne voulut pas l’écouter; il lui fit violence, la déshonora et coucha avec elle.\n13:15 Puis Amnon eut pour elle une forte aversion, plus forte que n’avait été son amour. Et il lui dit: Lève-toi, va-t’en!\n13:16 Elle lui répondit: N’augmente pas, en me chassant, le mal que tu m’as déjà fait.\n13:17 Il ne voulut pas l’écouter, et appelant le garçon qui le servait, il dit: Qu’on éloigne de moi cette femme et qu’on la mette dehors. Et ferme la porte après elle!\n13:18 Elle avait une tunique de plusieurs couleurs; car c’était le vêtement que portaient les filles du roi, aussi longtemps qu’elles étaient vierges. Le serviteur d’Amnon la mit dehors, et ferma la porte après elle.\n13:19 Tamar répandit de la cendre sur sa tête, et déchira sa tunique bigarrée; elle mit la main sur sa tête, et s’en alla en poussant des cris.\n13:20 Absalom, son frère, lui dit: Amnon, ton frère, a-t-il été avec toi? Maintenant, ma sœur, tais-toi, c’est ton frère; ne prends pas cette affaire trop à cœur. Et Tamar, désolée, demeura dans la maison d’Absalom, son frère.\n13:21 Le roi David apprit toutes ces choses, et il fut très irrité.\n13:22 Absalom ne parla ni en bien ni en mal avec Amnon; mais il le prit en haine, parce qu’il avait déshonoré Tamar, sa sœur.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2SA13.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 13:11-22",
+          "context": {
+            "before": "13:10 Alors Amnon dit à Tamar: Apporte le mets dans la chambre, et que je le mange de ta main. Tamar prit les gâteaux qu’elle avait faits, et les porta à Amnon, son frère, dans la chambre.",
+            "after": "13:23 Deux ans après, comme Absalom avait les tondeurs à Baal-Hatsor, près d’Éphraïm, il invita tous les fils du roi."
+          }
+        }
+      ]
+    }
+  }
+}

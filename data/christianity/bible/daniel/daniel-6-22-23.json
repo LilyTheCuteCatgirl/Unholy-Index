@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-daniel-6-22-23-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Daniel surviving a lions' den because an angel shuts the lions' mouths.",
+  "explanation": "Daniel attributes his survival to an angel sent by God. He is lifted from the den without injury.",
+  "passages": [
+    {
+      "reference": "Daniel 6:22-23",
+      "book": "Daniel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:22 My God has sent his angel, and has shut the lions’ mouths, and they have not hurt me, because innocence was found in me before him; and also before you, O king, I have done no harm.”\n6:23 Then the king was exceedingly glad, and commanded that they should take Daniel up out of the den. So Daniel was taken up out of the den, and no kind of harm was found on him, because he had trusted in his God.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DAN06.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:20 When he came near to Daniel in the den, he cried with a troubled voice. The king spoke and said to Daniel, “Daniel, servant of the living God, is your God, whom you serve continually, able to deliver you from the lions?”\n6:21 Then Daniel said to the king, “O king, live forever!",
+        "after": "6:24 The king commanded, and they brought those men who had accused Daniel, and they cast them into the den of lions—them, their children, and their wives; and the lions mauled them, and broke all their bones in pieces before they came to the bottom of the den.\n6:25 Then King Darius wrote to all the peoples, nations, and languages who dwell in all the earth: “Peace be multiplied to you."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Daniel survit à la fosse aux lions grâce à un ange fermant leur gueule.",
+      "explanation": "Daniel attribue sa survie à un ange envoyé par Dieu. Il est retiré de la fosse sans blessure.",
+      "passages": [
+        {
+          "reference": "Daniel 6:22-23",
+          "book": "Daniel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:22 Mon Dieu a envoyé son ange et fermé la gueule des lions, qui ne m’ont fait aucun mal, parce que j’ai été trouvé innocent devant lui; et devant toi non plus, ô roi, je n’ai rien fait de mauvais.\n6:23 Alors le roi fut très joyeux, et il ordonna qu’on fît sortir Daniel de la fosse. Daniel fut retiré de la fosse, et on ne trouva sur lui aucune blessure, parce qu’il avait eu confiance en son Dieu.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DAN06.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Daniel 6:22-23",
+          "context": {
+            "before": "6:20 En s’approchant de la fosse, il appela Daniel d’une voix triste. Le roi prit la parole et dit à Daniel: Daniel, serviteur du Dieu vivant, ton Dieu, que tu sers avec persévérance, a-t-il pu te délivrer des lions?\n6:21 Et Daniel dit au roi: Roi, vis éternellement?",
+            "after": "6:24 Le roi ordonna que ces hommes qui avaient accusé Daniel fussent amenés et jetés dans la fosse aux lions, eux, leurs enfants et leurs femmes; et avant qu’ils fussent parvenus au fond de la fosse, les lions les saisirent et brisèrent tous leurs os.\n6:25 Après cela, le roi Darius écrivit à tous les peuples, à toutes les nations, aux hommes de toutes langues, qui habitaient sur toute la terre: Que la paix vous soit donnée avec abondance!"
+          }
+        }
+      ]
+    }
+  }
+}

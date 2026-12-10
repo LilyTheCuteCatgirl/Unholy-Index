@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-qamar-54-33-39-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes punishment of Lot's people, including blinding those who demanded his guests.",
+  "passages": [
+    {
+      "reference": "Al-Qamar (54:33-39)",
+      "book": "Al-Qamar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "33 The folk of Lot rejected warnings\n34 Lo! We sent a storm of stones upon them (all) save the family of Lot, whom We rescued in the last watch of the night\n35 As grace from Us. Thus We reward him who giveth thanks\n36 And he indeed had warned them of Our blow, but they did doubt the warnings\n37 They even asked of him his guests for an ill purpose. Then We blinded their eyes (and said): Taste now My punishment after My warnings\n38 And in truth the punishment decreed befell them early in the morning\n39 Now taste My punishment after My warnings",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "32 And in truth We have made the Qur'an easy to remember; but is there any that remembereth",
+        "after": "40 And in truth We have made the Qur'an easy to remember; but is there any that remembereth"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit le châtiment du peuple de Lot, dont l'aveuglement de ceux réclamant ses invités.",
+      "passages": [
+        {
+          "reference": "La lune (54:33-39)",
+          "book": "La lune",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 54:33-39",
+          "text": "33 Et le peuple de Loth traita les menaces de mensonges.\n34 Nous envoyâmes contre ce peuple un orage lançant des pierres. Nous ne sauvâmes que la famille de Loth au point du jour.\n35 C’était une faveur de notre part ; ainsi nous récompensons quiconque est reconnaissant.\n36 Il (Loth) les menaçait de notre violence, mais il se mirent à révoquer en doute les menace.\n37 ils voulaient abuser de ses hôtes, nous leur avons ôté la vue, et nous dîmes : Éprouvez mon châtiment et mes menaces.\n38 Le lendemain un châtiment sévissant sans relâche les surprit.\n39 Éprouvez mes châtiments et mes menaces, disions-nous.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/54/33-39?translations=31",
+              "label": "Muhammad Hamidullah · 54:33–39"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Qamar (54:33-39)",
+          "context": {
+            "before": "32 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?",
+            "after": "40 Nous avons rendu le Koran facile à entendre, propre a servir d’admonition. N’y a-t-il personne qui réfléchisse ?"
+          }
+        }
+      ]
+    }
+  }
+}

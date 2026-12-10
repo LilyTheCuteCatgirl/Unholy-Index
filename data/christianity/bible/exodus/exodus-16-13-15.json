@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-exodus-16-13-15-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports an unfamiliar food appearing on the ground to feed the Israelites.",
+  "explanation": "After the morning dew disappears, a fine substance covers the ground. Moses identifies it as food supplied by God.",
+  "passages": [
+    {
+      "reference": "Exodus 16:13-15",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:13 In the evening, quail came up and covered the camp; and in the morning the dew lay around the camp.\n16:14 When the dew that lay had gone, behold, on the surface of the wilderness was a small round thing, small as the frost on the ground.\n16:15 When the children of Israel saw it, they said to one another, “What is it?” For they didn’t know what it was. Moses said to them, “It is the bread which the LORD has given you to eat.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO16.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16:11 The LORD spoke to Moses, saying,\n16:12 “I have heard the murmurings of the children of Israel. Speak to them, saying, ‘At evening you shall eat meat, and in the morning you shall be filled with bread. Then you will know that I am the LORD your God.’”",
+        "after": "16:16 This is the thing which the LORD has commanded: ‘Gather of it everyone according to his eating; an omer a head, according to the number of your persons, you shall take it, every man for those who are in his tent.’”\n16:17 The children of Israel did so, and some gathered more, some less."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte l'apparition d'une nourriture inconnue sur le sol pour nourrir les Israélites.",
+      "explanation": "Après la disparition de la rosée du matin, une substance fine couvre le sol. Moïse l'identifie comme une nourriture fournie par Dieu.",
+      "passages": [
+        {
+          "reference": "Exode 16:13-15",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:13 Le soir, il survint des cailles qui couvrirent le camp; et, au matin, il y eut une couche de rosée autour du camp.\n16:14 Quand cette rosée fut dissipée, il y avait à la surface du désert quelque chose de menu comme des grains, quelque chose de menu comme la gelée blanche sur la terre.\n16:15 Les enfants d’Israël regardèrent et ils se dirent l’un à l’autre: Qu’est-ce que cela? Car ils ne savaient pas ce que c’était. Moïse leur dit: C’est le pain que L’Éternel vous donne pour nourriture.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO16.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 16:13-15",
+          "context": {
+            "before": "16:11 L’Éternel, s’adressant à Moïse, dit:\n16:12 J’ai entendu les murmures des enfants d’Israël. Dis-leur: Entre les deux soirs vous mangerez de la viande, et au matin vous vous rassasierez de pain; et vous saurez que je suis l’Éternel, votre Dieu.",
+            "after": "16:16 Voici ce que l’Éternel a ordonné: Que chacun de vous en ramasse ce qu’il faut pour sa nourriture, un omer par tête, suivant le nombre de vos personnes; chacun en prendra pour ceux qui sont dans sa tente.\n16:17 Les Israélites firent ainsi; et ils en ramassèrent les uns plus, les autres moins."
+          }
+        }
+      ]
+    }
+  }
+}

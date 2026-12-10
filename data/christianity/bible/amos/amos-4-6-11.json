@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-amos-4-6-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God describes inflicting famine, drought, disease and destruction to induce repentance.",
+  "passages": [
+    {
+      "reference": "Amos 4:6-11",
+      "book": "Amos",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:6 “I also have given you cleanness of teeth in all your cities, and lack of bread in every town; yet you haven’t returned to me,” says the LORD.\n4:7 “I also have withheld the rain from you, when there were yet three months to the harvest; and I caused it to rain on one city, and caused it not to rain on another city. One field was rained on, and the field where it didn’t rain withered.\n4:8 So two or three cities staggered to one city to drink water, and were not satisfied; yet you haven’t returned to me,” says the LORD.\n4:9 “I struck you with blight and mildew many times in your gardens and your vineyards, and the swarming locusts have devoured your fig trees and your olive trees; yet you haven’t returned to me,” says the LORD.\n4:10 “I sent plagues among you like I did Egypt. I have slain your young men with the sword, and have carried away your horses. I filled your nostrils with the stench of your camp, yet you haven’t returned to me,” says the LORD.\n4:11 “I have overthrown some of you, as when God overthrew Sodom and Gomorrah, and you were like a burning stick plucked out of the fire; yet you haven’t returned to me,” says the LORD.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/AMO04.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:5 offer a sacrifice of thanksgiving of that which is leavened, and proclaim free will offerings and brag about them; for this pleases you, you children of Israel,” says the Lord GOD.",
+        "after": "4:12 “Therefore I will do this to you, Israel; because I will do this to you, prepare to meet your God, Israel."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu décrit des famines, sécheresses, maladies et destructions infligées pour susciter le repentir.",
+      "passages": [
+        {
+          "reference": "Amos 4:6-11",
+          "book": "Amos",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:6 Et moi, je vous ai envoyé la famine dans toutes vos villes, Le manque de pain dans toutes vos demeures. Malgré cela, vous n’êtes pas revenus à moi, dit l’Éternel.\n4:7 Et moi, je vous ai refusé la pluie, Lorsqu’il y avait encore trois mois jusqu’à la moisson; J’ai fait pleuvoir sur une ville, Et je n’ai pas fait pleuvoir sur une autre ville; Un champ a reçu la pluie, Et un autre qui ne l’a pas reçue s’est desséché.\n4:8 Deux, trois villes sont allées vers une autre pour boire de l’eau, Et elles n’ont point apaisé leur soif. Malgré cela, vous n’êtes pas revenus à moi, dit l’Éternel.\n4:9 Je vous ai frappés par la rouille et par la nielle; Vos nombreux jardins, vos vignes, vos figuiers et vos oliviers Ont été dévorés par les sauterelles. Malgré cela, vous n’êtes pas revenus à moi, dit l’Éternel.\n4:10 J’ai envoyé parmi vous la peste, comme en Égypte; J’ai tué vos jeunes gens par l’épée, Et laissé prendre vos chevaux; J’ai fait monter à vos narines l’infection de votre camp. Malgré cela, vous n’êtes pas revenus à moi, dit l’Éternel.\n4:11 Je vous ai bouleversés, Comme Sodome et Gomorrhe, que Dieu détruisit; Et vous avez été comme un tison arraché de l’incendie. Malgré cela, vous n’êtes pas revenus à moi, dit l’Éternel…",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/AMO04.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Amos 4:6-11",
+          "context": {
+            "before": "4:5 Faites vos sacrifices d’actions de grâces avec du levain! Proclamez, publiez vos offrandes volontaires! Car c’est là ce que vous aimez, enfants d’Israël, Dit le Seigneur, l’Éternel.",
+            "after": "4:12 C’est pourquoi je te traiterai de la même manière, Israël; Et puisque je te traiterai de la même manière, Prépare-toi à la rencontre de ton Dieu, ô Israël!"
+          }
+        }
+      ]
+    }
+  }
+}

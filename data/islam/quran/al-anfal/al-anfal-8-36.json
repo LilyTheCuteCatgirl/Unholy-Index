@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-anfal-8-36-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Threatens gathering disbelievers into hell after their efforts to obstruct God's path.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:36)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! those who disbelieve spend their wealth in order that they may debar (men) from the way of Allah. They will spend it, then it will become an anguish for them, then they will be conquered. And those who disbelieve will be gathered unto hell",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "34 What (plea) have they that Allah should not punish them, when they debar (His servants) from the Inviolable Place of Worship, though they are not its fitting guardians. Its fitting guardians are those only who keep their duty to Allah. But most of them know not\n35 And their worship at the (holy) House is naught but whistling and hand-clapping. Therefore (it is said unto them): Taste of the doom because ye disbelieve",
+        "after": "37 That Allah may separate the wicked from the good, The wicked will He place piece upon piece, and heap them all together, and consign them unto hell. Such verily are the losers\n38 Tell those who disbelieve that if they cease (from persecution of believers) that which is past will be forgiven them; but if they return (thereto) then the example of the men of old hath already gone (before them, for a warning)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace de rassembler les incroyants en enfer après leurs efforts pour entraver la voie de Dieu.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:36)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 8:36-37",
+          "text": "36 Les infidèles dépensent leurs richesses pour détourner les autres de la voie de Dieu ; ils les dépenseront toutes. Un repentir amer en sera le fruit, et ils seront vaincus.\n37 Les infidèles seront réunis dans l’enfer.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/8/36?translations=31",
+              "label": "Muhammad Hamidullah · 8:36"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anfal (8:36)",
+          "context": {
+            "before": "34 Mais rien n’empêchera Dieu de les châtier quand ils éloigneront les fidèles du temple sacré de la Mecque, quoiqu’ils n’en soient pas les gardiens ; car les gardiens du temple sont ceux qui craignent Dieu ; la plupart d’entre eux l’ignorent.\n35 Leur prière à la maison sainte n’était qu’un sifflement et un battement de mains. Ils entendront ces mots : Goûtez la peine de votre impiété.",
+            "after": "38 Dieu séparera le mauvais d’avec le bon ; il entassera le mauvais l’un sur l’autre, il en formera un faisceau et le mettra au feu de la géhenne. Ce sont les méchants qui seront alors perdus.\n39 Dis aux infidèles que, s’ils mettent fin à leur impiété, Dieu leur pardonnera le passé ; mais, s’ils y retombent, ils ont devant eux l’exemple des peuples d’autrefois."
+          }
+        }
+      ]
+    }
+  }
+}

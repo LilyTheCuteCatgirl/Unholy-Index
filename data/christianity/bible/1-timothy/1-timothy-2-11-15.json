@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-1-timothy-2-11-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Prohibits women from teaching or exercising authority over men, appealing to Adam and Eve.",
+  "passages": [
+    {
+      "reference": "1 Timothy 2:11-15",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:11 Let a woman learn in quietness with full submission.\n2:12 But I don’t permit a woman to teach, nor to exercise authority over a man, but to be in quietness.\n2:13 For Adam was formed first, then Eve.\n2:14 Adam wasn’t deceived, but the woman, being deceived, has fallen into disobedience;\n2:15 but she will be saved through her childbearing, if they continue in faith, love, and holiness with sobriety.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1TI02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:10 but with good works, which is appropriate for women professing godliness."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Interdit aux femmes d'enseigner ou d'exercer une autorité sur les hommes, invoquant Adam et Ève.",
+      "passages": [
+        {
+          "reference": "1 Timothée 2:11-15",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:11 Que la femme écoute l’instruction en silence, avec une entière soumission.\n2:12 Je ne permets pas à la femme d’enseigner, ni de prendre de l’autorité sur l’homme; mais elle doit demeurer dans le silence.\n2:13 Car Adam a été formé le premier, Eve ensuite;\n2:14 et ce n’est pas Adam qui a été séduit, c’est la femme qui, séduite, s’est rendue coupable de transgression.\n2:15 Elle sera néanmoins sauvée en devenant mère, si elle persévère avec modestie dans la foi, dans la charité, et dans la sainteté.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1TI02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Timothy 2:11-15",
+          "context": {
+            "before": "2:10 mais qu’elles se parent de bonnes œuvres, comme il convient à des femmes qui font profession de servir Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

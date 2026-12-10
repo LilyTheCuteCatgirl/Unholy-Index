@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-insan-76-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes chains, shackles and blazing fire prepared for disbelievers.",
+  "passages": [
+    {
+      "reference": "Al-Insan (76:4)",
+      "book": "Al-Insan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! We have prepared for disbelievers manacles and carcans and a raging fire",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2 Lo! We create man from a drop of thickened fluid to test him; so We make him hearing, knowing\n3 Lo! We have shown him the way, whether he be grateful or disbelieving",
+        "after": "5 Lo! the righteous shall drink of a cup whereof the mixture is of Kafur\n6 A spring wherefrom the slaves of Allah drink, making it gush forth abundantly"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les chaînes, carcans et feu ardent préparés pour les incroyants.",
+      "passages": [
+        {
+          "reference": "L’homme (76:4)",
+          "book": "L’homme",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 76:4",
+          "text": "Nous avons préparé aux infidèles des chaines, des colliers et un brasier ardent.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/76",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/76/4?translations=31",
+              "label": "Muhammad Hamidullah · 76:4"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Insan (76:4)",
+          "context": {
+            "before": "2 Nous avons créé l’homme du sperme contenant le mélange de deux sexes. C’était pour l’éprouver. Nous l’avons doué de vue et d’ouïe.\n3 Nous l’avons dirigé sur la droite voie, dut-il être reconnaissant ou ingrat.",
+            "after": "5 Les justes boiront des coupes remplies d’un mélange de cafour.\n6 C’est une source à laquelle boiront les serviteurs de Dieu (Ils la conduiront en rigoles où ils voudront)."
+          }
+        }
+      ]
+    }
+  }
+}

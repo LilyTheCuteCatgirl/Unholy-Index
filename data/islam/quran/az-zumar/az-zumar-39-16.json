@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-az-zumar-39-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes layers of fire above and below the condemned.",
+  "passages": [
+    {
+      "reference": "Az-Zumar (39:16)",
+      "book": "Az-Zumar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "They have an awning of fire above them and beneath them a dais (of fire). With this doth Allah appal His bondmen. O My bondmen, therefor fear Me",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14 Say: Allah I worship, making my religion pure for Him (only)\n15 Then worship what ye will beside Him. Say: The losers will be those who lose themselves and their housefolk on the Day of Resurrection. Ah, that will be the manifest loss",
+        "after": "17 And those who put away false gods lest they should worship them and turn to Allah in repentance, for them there are glad tidings. Therefor give good tidings (O Muhammad) to My bondmen\n18 Who hear advice and follow the best thereof. Such are those whom Allah guideth, and such are men of understanding"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit des couches de feu au-dessus et au-dessous des condamnés.",
+      "passages": [
+        {
+          "reference": "Troupes (39:16)",
+          "book": "Troupes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 39:18",
+          "text": "Au-dessus de leur tête s’étendra une couche de feu, et une couche de feu sous leurs pieds. Voilà de quoi Dieu menace ses serviteurs. Craignez-moi donc, ô mes serviteurs !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/39",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/39/16?translations=31",
+              "label": "Muhammad Hamidullah · 39:16"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Az-Zumar (39:16)",
+          "context": {
+            "before": "16 Dis : J’adorerai Dieu d’un culte sincère.\n17 Et vous, adorez les divinités que vous voulez, à côté de Dieu. Dis-leur encore : Ceux-là seront vraiment malheureux au jour de la résurrection, qui se perdent eux-mêmes et les leurs. N’est-ce pas une ruine évidente ?",
+            "after": "19 Bonnes nouvelles à ceux qui fuient le culte de Thaghout pour revenir à Dieu. Annonce le bonheur à ceux de mes serviteurs qui écoutent avidement mes paroles, et suivent ce qu’elles contiennent de plus beau. Ce sont eux que Dieu dirigera ; ce sont les hommes doués de sens.\n20 Sauveras-tu celui sur qui la sentence du châtiment aura été prononcée ? sauveras-tu celui qui sera une fois livré au feu ?"
+          }
+        }
+      ]
+    }
+  }
+}

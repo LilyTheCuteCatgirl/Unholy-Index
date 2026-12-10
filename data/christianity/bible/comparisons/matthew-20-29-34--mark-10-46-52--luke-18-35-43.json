@@ -1,0 +1,123 @@
+{
+  "id": "christianity-bible-matthew-20-29-34--mark-10-46-52--luke-18-35-43-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["conflicting-accounts"],
+  "description": "The accounts differ on the number of blind men and the direction of travel near Jericho.",
+  "explanation": "Matthew describes two blind men as Jesus leaves Jericho; Mark describes one named Bartimaeus as he leaves; Luke describes one as Jesus approaches the city.",
+  "passages": [
+    {
+      "reference": "Matthew 20:29-34",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:29 As they went out from Jericho, a great multitude followed him.\n20:30 Behold, two blind men sitting by the road, when they heard that Jesus was passing by, cried out, “Lord, have mercy on us, you son of David!”\n20:31 The multitude rebuked them, telling them that they should be quiet, but they cried out even more, “Lord, have mercy on us, you son of David!”\n20:32 Jesus stood still and called them, and asked, “What do you want me to do for you?”\n20:33 They told him, “Lord, that our eyes may be opened.”\n20:34 Jesus, being moved with compassion, touched their eyes; and immediately their eyes received their sight, and they followed him.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:28 even as the Son of Man came not to be served, but to serve, and to give his life as a ransom for many.”"
+      }
+    },
+    {
+      "reference": "Mark 10:46-52",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:46 They came to Jericho. As he went out from Jericho with his disciples and a great multitude, the son of Timaeus, Bartimaeus, a blind beggar, was sitting by the road.\n10:47 When he heard that it was Jesus the Nazarene, he began to cry out and say, “Jesus, you son of David, have mercy on me!”\n10:48 Many rebuked him, that he should be quiet, but he cried out much more, “You son of David, have mercy on me!”\n10:49 Jesus stood still and said, “Call him.” They called the blind man, saying to him, “Cheer up! Get up. He is calling you!”\n10:50 He, casting away his cloak, sprang up, and came to Jesus.\n10:51 Jesus asked him, “What do you want me to do for you?” The blind man said to him, “Rabboni, that I may see again.”\n10:52 Jesus said to him, “Go your way. Your faith has made you well.” Immediately he received his sight and followed Jesus on the way.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MRK10.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:45 For the Son of Man also came not to be served but to serve, and to give his life as a ransom for many.”"
+      }
+    },
+    {
+      "reference": "Luke 18:35-43",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18:35 As he came near Jericho, a certain blind man sat by the road, begging.\n18:36 Hearing a multitude going by, he asked what this meant.\n18:37 They told him that Jesus of Nazareth was passing by.\n18:38 He cried out, “Jesus, you son of David, have mercy on me!”\n18:39 Those who led the way rebuked him, that he should be quiet; but he cried out all the more, “You son of David, have mercy on me!”\n18:40 Standing still, Jesus commanded him to be brought to him. When he had come near, he asked him,\n18:41 “What do you want me to do?” He said, “Lord, that I may see again.”\n18:42 Jesus said to him, “Receive your sight. Your faith has healed you.”\n18:43 Immediately he received his sight and followed him, glorifying God. All the people, when they saw it, praised God.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LUK18.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18:34 They understood none of these things. This saying was hidden from them, and they didn’t understand the things that were said."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les récits divergent sur le nombre d'aveugles et le sens du trajet près de Jéricho.",
+      "explanation": "Matthieu décrit deux aveugles à la sortie de Jéricho ; Marc en décrit un, Bartimée, à la sortie ; Luc en décrit un à l'approche de la ville.",
+      "passages": [
+        {
+          "reference": "Matthieu 20:29-34",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:29 Lorsqu’ils sortirent de Jéricho, une grande foule suivit Jésus.\n20:30 Et voici, deux aveugles, assis au bord du chemin, entendirent que Jésus passait, et crièrent: Aie pitié de nous, Seigneur, Fils de David!\n20:31 La foule les reprenait, pour les faire taire; mais ils crièrent plus fort: Aie pitié de nous, Seigneur, Fils de David!\n20:32 Jésus s’arrêta, les appela, et dit: Que voulez-vous que je vous fasse?\n20:33 Ils lui dirent: Seigneur, que nos yeux s’ouvrent.\n20:34 Ému de compassion, Jésus toucha leurs yeux; et aussitôt ils recouvrèrent la vue, et le suivirent.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 20:29-34",
+          "context": {
+            "before": "20:28 C’est ainsi que le Fils de l’homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs."
+          }
+        },
+        {
+          "reference": "Marc 10:46-53",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:46 Ils arrivèrent à Jéricho. Et, lorsque Jésus en sortit, avec ses disciples et une assez grande foule, le fils de Timée, Bartimée, mendiant aveugle, était assis au bord du chemin.\n10:47 Il entendit que c’était Jésus de Nazareth, et il se mit à crier; Fils de David, Jésus aie pitié de moi!\n10:48 Plusieurs le reprenaient, pour le faire taire; mais il criait beaucoup plus fort; Fils de David, aie pitié de moi!\n10:49 Jésus s’arrêta, et dit: Appelez-le. Ils appelèrent l’aveugle, en lui disant: Prends courage, lève-toi, il t’appelle.\n10:50 L’aveugle jeta son manteau, et, se levant d’un bond, vint vers Jésus.\n10:51 Jésus, prenant la parole, lui dit: Que veux-tu que je te fasse? Rabbouni, lui répondit l’aveugle, que je recouvre la vue.\n10:52 Et Jésus lui dit: Va, ta foi t’a sauvé.\n10:53 Aussitôt il recouvra la vue, et suivit Jésus dans le chemin.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MRK10.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 10:46-52",
+          "context": {
+            "before": "10:45 Car le Fils de l’homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs."
+          }
+        },
+        {
+          "reference": "Luc 18:35-43",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18:35 Comme Jésus approchait de Jéricho, un aveugle était assis au bord du chemin, et mendiait.\n18:36 Entendant la foule passer, il demanda ce que c’était.\n18:37 On lui dit: C’est Jésus de Nazareth qui passe.\n18:38 Et il cria: Jésus, Fils de David, aie pitié de moi!\n18:39 Ceux qui marchaient devant le reprenaient, pour le faire taire; mais il criait beaucoup plus fort: Fils de David, aie pitié de moi!\n18:40 Jésus, s’étant arrêté, ordonna qu’on le lui amène; et, quand il se fut approché,\n18:41 il lui demanda: Que veux-tu que je te fasse? Il répondit: Seigneur, que je recouvre la vue.\n18:42 Et Jésus lui dit: Recouvre la vue; ta foi t’a sauvé.\n18:43 A l’instant il recouvra la vue, et suivit Jésus, en glorifiant Dieu. Tout le peuple, voyant cela, loua Dieu.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LUK18.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 18:35-43",
+          "context": {
+            "before": "18:34 Mais ils ne comprirent rien à cela; c’était pour eux un langage caché, des paroles dont ils ne saisissaient pas le sens."
+          }
+        }
+      ]
+    }
+  }
+}

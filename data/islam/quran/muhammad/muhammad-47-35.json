@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-muhammad-47-35-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Warns believers not to weaken and call for peace while they have the upper hand.",
+  "passages": [
+    {
+      "reference": "Muhammad (47:35)",
+      "book": "Muhammad",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "So do not falter and cry out for peace when ye (will be) the uppermost, and Allah is with you, and He will not grudge (the reward of) your actions",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "33 O ye who believe! Obey Allah and obey the messenger, and render not your actions vain\n34 Lo! those who disbelieve and turn from the way of Allah and then die disbelievers, Allah surely will not pardon them",
+        "after": "36 The life of the world is but a sport and a pastime. And if ye believe and ward off (evil). He will give you your wages, and will not ask of you your wordly wealth\n37 If He should ask it of you and importune you, ye would hoard it, and He would bring to light your (secret) hates"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déconseille aux croyants de faiblir et de proposer la paix lorsqu'ils ont l'avantage.",
+      "passages": [
+        {
+          "reference": "Mohammed (47:35)",
+          "book": "Mohammed",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 47:37",
+          "text": "Ne montrez point de lâcheté, et n’appelez point les infidèles à la paix quand vous êtes1 les plus forts, et que Dieu est avec vous ; Il ne vous privera point du prix de vos œuvres.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/47",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/47/35?translations=31",
+              "label": "Muhammad Hamidullah · 47:35"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Muhammad (47:35)",
+          "context": {
+            "before": "35 O croyants ! obéissez à Dieu, obéissez au prophète, ne rendez point nulles vos œuvres.\n36 Dieu n’accordera point le pardon aux Infidèles qui ont cherché à détourner les autres du chemin de Dieu, et qui sont morts dans leur infidélité.",
+            "after": "38 La vie de ce monde n’est qu’un jeu et un passe-ternes. Si vous croyez en Dieu et le craignez, il vous donnera votre récompense et ne vous demandera rien de vos biens.\n39 S’il vous les demandait, et vous pressait, vous vous montreriez avares ; alors il mettrait au grand jour votre méchanceté."
+          }
+        }
+      ]
+    }
+  }
+}

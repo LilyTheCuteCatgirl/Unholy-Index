@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ma-idah-5-90-91-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-restrictions"],
+  "description": "Commands avoidance of intoxicants and gambling as works of Satan.",
+  "passages": [
+    {
+      "reference": "Al-Ma'idah (5:90-91)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "90 O ye who believe! Strong drink and games of chance and idols and divining arrows are only an infamy of Satan's handiwork. Leave it aside in order that ye may succeed\n91 Satan seeketh only to cast among you enmity and hatred by means of strong drink and games of chance, and to turn you from remembrance of Allah and from (His) worship. Will ye then have done",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "88 Eat of that which Allah hath bestowed on you as food lawful and good, and keep your duty to Allah in Whom ye are believers\n89 Allah will not take you to task for that which is unintentional in your oaths, but He will take you to task for the oaths which ye swear in earnest. The expiation thereof is the feeding of ten of the needy with the average of that wherewith ye feed your own folk, or the clothing of them, or the liberation of a slave, and for him who findeth not (the wherewithal to do so) then a three days' fast. This is the expiation of your oaths when ye have sworn; and keep your oaths. Thus Allah expoundeth unto you His revelations in order that ye may give thanks",
+        "after": "92 Obey Allah and obey the messenger, and beware! But if ye turn away, then know that the duty of Our messenger is only plain conveyance (of the message)\n93 There shall be no sin (imputed) unto those who believe and do good works for what they may have eaten (in the past). So be mindful of your duty (to Allah), and believe, and do good works; and again: be mindful of your duty, and believe; and once again: be mindful of your duty, and do right. Allah loveth the good"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne d'éviter les boissons enivrantes et les jeux d'argent, présentés comme des œuvres de Satan.",
+      "passages": [
+        {
+          "reference": "La Table (5:90-91)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 5:92-93 · verset imprimé cité en entier",
+          "text": "92 Ô croyants ! le vin, les jeux de hasard, les statues et le sort des flèches sont une abomination inventée par Satan ; abstenez-vous-en, et vous serez heureux.\n93 Satan désire exciter la haine et l’inimitié entre vous par le vin et le jeu, et vous éloigner du souvenir de Dieu et de la prière. Ne vous en abstiendrez-vous donc pas ? Obéissez à Dieu, obéissez au prophète, et tenez-vous sur vos gardes ; car, si vous vous détournez, sachez que l’apôtre n’est obligé qu’à la prédication.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/5/90-91?translations=31",
+              "label": "Muhammad Hamidullah · 5:90–91"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ma'idah (5:90-91)",
+          "context": {
+            "before": "90 Nourrissez-vous des aliments que Dieu vous accorde, des aliments licites et bons, et craignez ce même Dieu qui est l’objet de votre croyance.\n91 Il ne vous châtiera pas pour une méprise dans vos serments, Mais il vous châtiera à cause de vos engagements sérieux que vous violeriez ; Et l’expiation d’une telle violation sera la nourriture de dix pauvres, nourriture de qualité moyenne et telle que vous la donnez à vos familles, ou bien leur vêtement, ou bien l’affranchissement d’un esclave. Celui qui sera hors d’état de satisfaire à cette peine jeûnera trois jours. Telle sera l’expiation de vos serments violés, quand vous aurez juré. Observez donc vos serments. C’est ainsi que Dieu vous manifeste ses signes, afin que vous soyez reconnaissants.",
+            "after": "94 Ceux qui croiront et qui auront fait le bien ne seront pas regardés comme coupables à cause de ce qu’ils mangent, s’ils ont cru et s’ils sont pénétrés de la crainte de Dieu, s’ils font le bien et craignent Dieu, s’ils croient et craignent encore et font le bien ; et certes Dieu aime ceux qui font le bien.\n95 Ô vous qui croyez ! Dieu cherchera à vous éprouver, quand il vous offrira durant vos pèlerinages à la Mecque quelque gibier que peuvent vous procurer vos bras et vos lances. Il fait cela pour savoir qui est celui qui le craint au fond de son cœur. Dorénavant quiconque transgressera ses lois sera livré au châtiment douloureux."
+          }
+        }
+      ]
+    }
+  }
+}

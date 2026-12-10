@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-2-kings-2-11-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Elijah ascending into heaven in a whirlwind as fiery horses and a chariot appear.",
+  "explanation": "A chariot and horses of fire separate Elijah from Elisha, and Elijah goes up into heaven in a whirlwind.",
+  "passages": [
+    {
+      "reference": "2 Kings 2:11",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "As they continued on and talked, behold, a chariot of fire and horses of fire separated them; and Elijah went up by a whirlwind into heaven.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2KI02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:9 When they had gone over, Elijah said to Elisha, “Ask what I shall do for you, before I am taken from you.” Elisha said, “Please let a double portion of your spirit be on me.”\n2:10 He said, “You have asked a hard thing. If you see me when I am taken from you, it will be so for you; but if not, it will not be so.”",
+        "after": "2:12 Elisha saw it, and he cried, “My father, my father, the chariots of Israel and its horsemen!” He saw him no more. Then he took hold of his own clothes and tore them in two pieces.\n2:13 He also took up Elijah’s mantle that fell from him, and went back and stood by the bank of the Jordan."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'Élie monte au ciel dans un tourbillon tandis qu'apparaissent un char et des chevaux de feu.",
+      "explanation": "Un char et des chevaux de feu séparent Élie d'Élisée, puis Élie monte au ciel dans un tourbillon.",
+      "passages": [
+        {
+          "reference": "2 Rois 2:11",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Comme ils continuaient à marcher en parlant, voici, un char de feu et des chevaux de feu les séparèrent l’un de l’autre, et Élie monta au ciel dans un tourbillon.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2KI02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 2:11",
+          "context": {
+            "before": "2:9 Lorsqu’ils eurent passé, Élie dit à Élisée: Demande ce que tu veux que je fasse pour toi, avant que je sois enlevé d’avec toi. Élisée répondit: Qu’il y ait sur moi, je te prie, une double portion de ton esprit!\n2:10 Élie dit: Tu demandes une chose difficile. Mais si tu me vois pendant que je serai enlevé d’avec toi, cela t’arrivera ainsi; sinon, cela n’arrivera pas.",
+            "after": "2:12 Élisée regardait et criait: Mon père! Mon père! Char d’Israël et sa cavalerie! Et il ne le vit plus. Saisissant alors ses vêtements, il les déchira en deux morceaux,\n2:13 et il releva le manteau qu’Élie avait laissé tomber. Puis il retourna, et s’arrêta au bord du Jourdain;"
+          }
+        }
+      ]
+    }
+  }
+}

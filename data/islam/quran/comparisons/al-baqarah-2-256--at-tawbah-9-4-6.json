@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-al-baqarah-2-256--at-tawbah-9-4-6-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "The prohibition of religious compulsion stands alongside commands to fight specified polytheists.",
+  "explanation": "Al-Baqarah prohibits religious compulsion. At-Tawbah orders fighting polytheists after the sacred months, exempts treaty-keepers and requires protection for those seeking refuge.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:256)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "There is no compulsion in religion. The right direction is henceforth distinct from error. And he who rejecteth false deities and believeth in Allah hath grasped a firm handhold which will never break. Allah is Hearer, Knower",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "254 O ye who believe! spend of that wherewith We have provided you ere a day come when there will be no trafficking, nor friendship, nor intercession. The disbelievers, they are the wrong-doers\n255 Allah! There is no deity save Him, the Alive, the Eternal. Neither slumber nor sleep overtaketh Him. Unto Him belongeth whatsoever is in the heavens and whatsoever is in the earth. Who is he that intercedeth with Him save by His leave? He knoweth that which is in front of them and that which is behind them, while they encompass nothing of His knowledge save what He will. His throne includeth the heavens and the earth, and He is never weary of preserving them. He is the Sublime, the Tremendous",
+        "after": "257 Allah is the Protecting Guardian of those who believe. He bringeth them out of darkness into light. As for those who disbelieve, their patrons are false deities. They bring them out of light into darkness. Such are rightful owners of the Fire. They will abide therein\n258 Bethink thee of him who had an argument with Abraham about his Lord, because Allah had given him the kingdom; how, when Abraham said: My Lord is He Who giveth life and causeth death, he answered: I give life and cause death. Abraham said: Lo! Allah causeth the sun to rise in the East, so do thou cause it to come up from the West. Thus was the disbeliever abashed. And Allah guideth not wrongdoing folk"
+      }
+    },
+    {
+      "reference": "At-Tawbah (9:4-6)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "4 Excepting those of the idolaters with whom ye (Muslims) have a treaty, and who have since abated nothing of your right nor have supported anyone against you. (As for these), fulfil their treaty to them till their term. Lo! Allah loveth those who keep their duty (unto Him)\n5 Then, when the sacred months have passed, slay the idolaters wherever ye find them, and take them (captive), and besiege them, and prepare for them each ambush. But if they repent and establish worship and pay the poor-due, then leave their way free. Lo! Allah is Forgiving, Merciful\n6 And if anyone of the idolaters seeketh thy protection (O Muhammad), then protect him so that he may hear the Word of Allah, and afterward convey him to his place of safety. That is because they are a folk who know not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2 Travel freely in the land four months, and know that ye cannot escape Allah and that Allah will confound the disbelievers (in His Guidance)\n3 And a proclamation from Allah and His messenger to all men on the day of the Greater Pilgrimage that Allah is free from obligation to the idolaters, and (so is) His messenger. So, if ye repent, it will be better for you; but if ye are averse, then know that ye cannot escape Allah. Give tidings (O Muhammad) of a painful doom to those who disbelieve",
+        "after": "7 How can there be a treaty with Allah and with His messenger for the idolaters save those with whom ye made a treaty at the Inviolable Place of Worship? So long as they are true to you, be true to them. Lo! Allah loveth those who keep their duty\n8 How (can there be any treaty for the others) when, if they have the upper hand of you, they regard not pact nor honour in respect of you? They satisfy you with their mouths the while their hearts refuse. And most of them are wrongdoers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L'interdiction de la contrainte religieuse côtoie des ordres de combattre certains polythéistes.",
+      "explanation": "Al-Baqarah interdit la contrainte religieuse. At-Tawbah ordonne de combattre les polythéistes après les mois sacrés, exempte ceux qui respectent leurs traités et exige la protection de ceux qui demandent refuge.",
+      "passages": [
+        {
+          "reference": "La vache (2:256)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:257",
+          "text": "Point de contrainte en religion. La vraie route se distingue assez de l’erreur. Celui qui ne croira pas à Thagout et croira en Dieu aura saisi une anse solide et à l’abri de toute brisure. Dieu entend et connaît tout.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/256?translations=31",
+              "label": "Muhammad Hamidullah · 2:256"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:256)",
+          "context": {
+            "before": "255 Ô croyants ! Donnez l’aumône des biens que nous vous avons départis, avant que le jour vienne où il n’y aura plus ni connais, ni amitié, ni intercession. Les infidèles sont les méchants.\n256 Dieu, est le seul Dieu ; il n’y a point d’autre Dieu que lui, le Vivant, l’immuable. Ni l’assoupissement ni le sommeil n’ont de prise sur lui. Tout ce qui est dans les cieux et sur la terre lui appartient. Qui peut intercéder auprès de lui sans sa permission ? Il connaît ce qui est devant eux et ce qui est derrière eux, et les hommes n’embrassent de sa science que ce qu’il a voulu leur apprendre. Son, trône s’étend sur les cieux et sur la terre, et leur garde ne lui coûte aucune peine. Il est le Très-Haut, le Grand.",
+            "after": "258 Dieu est le patron de ceux qui croient ; il les fera passer des ténèbres à la lumière.\n259 Quant aux infidèles, ils n’ont pas d’autres patrons que Thaghout. Il les conduira de la lumière dans les ténèbres ; ils seront voués aux flammes, où ils demeureront éternellement."
+          }
+        },
+        {
+          "reference": "L’immunité ou le repentir (9:4-6)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 9:4-6",
+          "text": "4 Cela toutefois ne concerne pas les idolâtres avec qui vous avez fait la paix, et qui ne l’ont point violée, ni prêté à personne aucun secours contre vous. Gardez fidèlement envers eux les engagements contractés pendant toute la durée de leur traité. Dieu aime ceux qui le craignent.\n5 Les mois sacrés expirés, tuez les idolâtres partout on vous les trouverez, faites-les prisonniers, assiégez-les et guettez-les à toute embuscade ; mais s’ils se convertissent, s’ils observent la prière, s’ils font l’aumône, alors laissez-les tranquilles, car Dieu est indulgent et miséricordieux.\n6 Si quelque idolâtre te demande un asile, accorde-le-lui, afin qu’il puisse entendre la parole de Dieu, puis fais-le reconduire à un lieu sûr. Ceci t’est prescrit, parce que ce sont des gens qui ne savent rien.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/9/4-6?translations=31",
+              "label": "Muhammad Hamidullah · 9:4–6"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tawbah (9:4-6)",
+          "context": {
+            "before": "2 Donc, nous les fidèles, voyagez dans le pays pendant quatre mois avec sécurité, et sachez que vous ne prévaudrez pas contre Dieu, mais que Dieu couvrira d’opprobre les infidèles.\n3 Voici la proclamation de la part de Dieu et de son prophète adressée aux hommes pour le jour du grand pèlerinage. Dieu est libre de tout engagement envers les idolâtres, ainsi que son apôtre. Si vous vous convertissez, cela vous sera plus avantageux ; si vous tournez le dos, sachez que vous ne prévaudrez pas contre Dieu. Annonce le châtiment douloureux a ceux qui ne croient pas.",
+            "after": "7 Comment pourrait-il y avoir quelque pacte entre Dieu. Son apôtre et les idolâtres, à moins que ce ne soit avec ceux avec qui vous l’avez contracté auprès de l’oratoire sacre ? Tant qu’ils agissent loyalement avec vous, agissez loyalement avec eux. Dieu aime ceux qui le craignent.\n8 Comment observeraient-ils cette alliance ? S’ils ont le dessus, ils n’auront aucun égard ni aux liens du sang ni à la foi jurés. Ils y consentent de leurs bouches, pendant que leurs cœurs s’y refusent. La plupart d’entre eux sont des criminels."
+          }
+        }
+      ]
+    }
+  }
+}

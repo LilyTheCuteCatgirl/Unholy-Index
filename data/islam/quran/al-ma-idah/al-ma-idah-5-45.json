@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ma-idah-5-45-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Recalls the Torah's bodily retaliation rule while praising forgiveness of retaliation.",
+  "passages": [
+    {
+      "reference": "Al-Ma'idah (5:45)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And We prescribed for them therein: The life for the life, and the eye for the eye, and the nose for the nose, and the ear for the ear, and the tooth for the tooth, and for wounds retaliation. But whoso forgoeth it (in the way of charity) it shall be expiation for him. Whoso judgeth not by that which Allah hath revealed: such are wrong-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "43 How come they unto thee for judgment when they have the Torah, wherein Allah hath delivered judgment (for them)? Yet even after that they turn away. Such (folk) are not believers\n44 Lo! We did reveal the Torah, wherein is guidance and a light, by which the prophets who surrendered (unto Allah) judged the Jews, and the rabbis and the priests (judged) by such of Allah's Scripture as they were bidden to observe, and thereunto were they witnesses. So fear not mankind, but fear Me. And My revelations for a little gain. Whoso judgeth not by that which Allah hath revealed: such are disbelievers",
+        "after": "46 And We caused Jesus, son of Mary, to follow in their footsteps, confirming that which was (revealed) before him in the Torah, and We bestowed on him the Gospel wherein is guidance and a light, confirming that which was (revealed) before it in the Torah - a guidance and an admonition unto those who ward off (evil)\n47 Let the People of the Gospel judge by that which Allah hath revealed therein. Whoso judgeth not by that which Allah hath revealed: such are evil-livers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rappelle le talion corporel de la Torah tout en valorisant le pardon.",
+      "passages": [
+        {
+          "reference": "La Table (5:45)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 5:49",
+          "text": "Dans ce code nous avons prescrit aux juifs : Ame pour âme, œil pour œil, nez pour nez, oreille pour oreille, dent pour dent. Les blessures seront punies par la loi du talion. Celui qui, recevant le prix de la peine, le changera en aumône, fera bien ; cela lui servira l’expiation de ses péchés. Ceux qui ne jugeront pas d’après les livres que nous avons fait descendre d’en haut sont infidèles.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/5/45?translations=31",
+              "label": "Muhammad Hamidullah · 5:45"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ma'idah (5:45)",
+          "context": {
+            "before": "47 Mais comment te prendraient-ils pour arbitre ? Ils ont cependant le Pentateuque, où sont renfermés les préceptes du Seigneur, mais ils s’en sont éloignés et ne croient pas ;\n48 Nous avons fait descendre le Pentateuque ; il contient la direction de la bonne voie et la lumière. Les prophètes, vrais croyants résignés à la volonté de Dieu, devaient juger les juifs selon ce livre ; les docteurs et les prêtres devaient juger selon les parties du livre de Dieu, dont ils avaient la garde ; ils étaient comme témoins de la loi vis-à-vis des juifs. Ô juifs ! Ne craignez point les hommes ; craignez-moi, et ne donnez pas mes signes en échange d’un prix intime. Ceux qui ne jugeront pas conformément à la vérité que Dieu a fait descendre d’en haut sont infidèles.",
+            "after": "50 Sur les pas des autres prophètes nous avons envoyé Jésus, fils de Marie, pour confirmer le Pentateuque. Nous lui avons donné l’Évangile, qui contient la direction et la lumière ; il confirme le Pentateuque ; l’Évangile contient aussi la direction et l’avertissement pour ceux qui craignent Dieu.\n51 Les gens de l’Évangile jugeront selon l’Évangile. Ceux qui ne jugeront pas d’après un livre de Dieu sont infidèles."
+          }
+        }
+      ]
+    }
+  }
+}

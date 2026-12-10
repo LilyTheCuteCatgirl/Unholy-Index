@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-161-162-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Pronounces an enduring curse on those who die in disbelief.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:161-162)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "161 Lo! Those who disbelieve, and die while they are disbelievers; on them is the curse of Allah and of angels and of men combined\n162 They ever dwell therein. The doom will not be lightened for them, neither will they be reprieved",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "159 Lo! Those who hide the proofs and the guidance which We revealed, after We had made it clear to mankind in the Scripture: such are accursed of Allah and accursed of those who have the power to curse\n160 Except those who repent and amend and make manifest (the truth). These it is toward whom I relent. I am the Relenting, the Merciful",
+        "after": "163 Your Allah is One Allah; there is no Allah save Him, the Beneficent, the Merciful\n164 Lo! In the creation of the heavens and the earth, and the difference of night and day, and the ships which run upon the sea with that which is of use to men, and the water which Allah sendeth down from the sky, thereby reviving the earth after its death, and dispersing all kinds of beasts therein, and (in) the ordinance of the winds, and the clouds obedient between heaven and earth: are signs (of Allah's Sovereignty) for people who have sense"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prononce une malédiction durable contre ceux qui meurent dans l'incroyance.",
+      "passages": [
+        {
+          "reference": "La vache (2:161-162)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:156-157",
+          "text": "156 Ceux qui mourront infidèles, sur ceux-là, la malédiction de Dieu, des anges et de tous les hommes !\n157 Ils en seront éternellement couverts ; leurs tourments ne s’adouciront point, et Dieu ne tournera point vers eux ses regards.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/161-162?translations=31",
+              "label": "Muhammad Hamidullah · 2:161–162"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:161-162)",
+          "context": {
+            "before": "154 Ceux qui dérobent à la connaissance des autres les signes évidents et la vraie direction, depuis que nous les avons fait connaître aux hommes dans le Livre (le Pentateuque), seront maudits de Dieu et de tous ceux qui savant maudire.\n155 Ceux qui reviennent à moi, qui se corrigent et font connaître la vérité aux autres, à ceux-là je reviendrai aussi ; car j’aime à revenir au pécheur converti, et je suis miséricordieux.",
+            "after": "158 Votre Dieu est le Dieu unique ; il n’y en a point d’autre, il est le Clément et le Miséricordieux.\n159 Certes, dans la création des cieux et de la terre, dans la succession alternative des jours et des nuits, dans les vaisseaux qui voguent à travers la mer pour apporter aux hommes des choses utiles, dans cette eau que Dieu fait descendre du ciel et avec laquelle il rend la vie à la terre morte naguère, et où il a disséminé des animaux de toute espèce, dans les variations des vents et dans les nuages astreints au service entre le ciel et la terre, dans tout cela il y a certes des avertissements pour tous ceux qui ont de l’intelligence."
+          }
+        }
+      ]
+    }
+  }
+}

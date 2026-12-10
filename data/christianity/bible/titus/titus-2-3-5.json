@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-titus-2-3-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Instructs younger women to be submissive to husbands and occupied with domestic responsibilities.",
+  "passages": [
+    {
+      "reference": "Titus 2:3-5",
+      "book": "Titus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:3 and that older women likewise be reverent in behavior, not slanderers nor enslaved to much wine, teachers of that which is good,\n2:4 that they may train the young wives to love their husbands, to love their children,\n2:5 to be sober minded, chaste, workers at home, kind, being in subjection to their own husbands, that God’s word may not be blasphemed.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/TIT02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:1 But say the things which fit sound doctrine,\n2:2 that older men should be temperate, sensible, sober minded, sound in faith, in love, and in perseverance,",
+        "after": "2:6 Likewise, exhort the younger men to be sober minded.\n2:7 In all things show yourself an example of good works. In your teaching, show integrity, seriousness, incorruptibility,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux jeunes femmes de se soumettre à leurs maris et de s'occuper du foyer.",
+      "passages": [
+        {
+          "reference": "Tite 2:3-5",
+          "book": "Tite",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:3 Dis que les femmes âgées doivent aussi avoir l’extérieur qui convient à la sainteté, n’être ni médisantes, ni adonnées au vin; qu’elles doivent donner de bonnes instructions,\n2:4 dans le but d’apprendre aux jeunes femmes à aimer leurs maris et leurs enfants,\n2:5 à être retenues, chastes, occupées aux soins domestiques, bonnes, soumises à leurs maris, afin que la parole de Dieu ne soit pas blasphémée.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/TIT02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Titus 2:3-5",
+          "context": {
+            "before": "2:1 Pour toi, dis les choses qui sont conformes à la saine doctrine.\n2:2 Dis que les vieillards doivent être sobres, honnêtes, modérés, sains dans la foi, dans la charité, dans la patience.",
+            "after": "2:6 Exhorte de même les jeunes gens à être modérés,\n2:7 te montrant toi-même à tous égards un modèle de bonnes œuvres, et donnant un enseignement pur, digne,"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ahzab-33-64-66-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes disbelievers cursed and abiding in blazing fire, their faces turned in it.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:64-66)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "64 Lo! Allah hath cursed the disbelievers, and hath prepared for them a flaming fire\n65 Wherein they will abide for ever. They will find (then) no protecting friend nor helper\n66 On the day when their faces are turned over in the Fire, they say: Oh, would that we had obeyed Allah and had obeyed His messenger",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "62 That was the way of Allah in the case of those who passed away of old; thou wilt not find for the way of Allah aught of power to change\n63 Men ask thee of the Hour. Say: The knowledge of it is with Allah only. What can convey (the knowledge) unto thee? It may be that the Hour is nigh",
+        "after": "67 And they say: Our Lord! Lo! we obeyed our princes and great men, and they misled us from the Way\n68 Our Lord! Oh, give them double torment and curse them with a mighty curse"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les incroyants maudits demeurant dans un feu ardent où leurs visages sont retournés.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:64-66)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 33:64-66",
+          "text": "64 Il a maudit les infidèles et les a menacés du feu.\n65 Ils y demeureront éternellement sans intercesseurs et sans secours.\n66 Le jour où ils tourneront leurs regards vers les flammes, ils s’écrieront : Plût à Dieu que nous eussions obéi à Dieu et au prophète !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/33/64-66?translations=31",
+              "label": "Muhammad Hamidullah · 33:64–66"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ahzab (33:64-66)",
+          "context": {
+            "before": "62 Telle a été la conduite de Dieu envers les hommes qui les ont précédés. Tu ne trouveras aucun changement dans la conduite de Dieu.\n63 Ils te demanderont quand viendra l’heure. Réponds : La connaissance de l’heure est auprès de Dieu ; et qui peut te dire si l’heure n’est pas proche ?",
+            "after": "67 Seigneur ! nous avons suivi nos princes et nos grands, et ils nous ont écartés du droit chemin.\n68 O Seigneur ! porte au double leur supplice et prononce sur eux une grande malédiction."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-145-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Assigns hypocrites to the lowest depth of the fire.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:145)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! the hypocrites (will be) in the lowest deep of the Fire, and thou wilt find no helper for them",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "143 Swaying between this (and that), (belonging) neither to these nor to those. He whom Allah causeth to go astray, thou (O Muhammad) wilt not find a way for him\n144 O ye who believe! Choose not disbelievers for (your) friends in place of believers. Would ye give Allah a clear warrant against you",
+        "after": "146 Save those who repent and amend and hold fast to Allah and make their religion pure for Allah (only). Those are with the believers. And Allah will bestow on the believers an immense reward\n147 What concern hath Allah for your punishment if ye are thankful (for His mercies) and believe (in Him)? Allah was ever Responsive, Aware"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Destine les hypocrites au plus bas degré du feu.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:145)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:144",
+          "text": "Les hypocrites seront au plus bas degré du feu, et tu ne leur verras pas de protecteur.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/145?translations=31",
+              "label": "Muhammad Hamidullah · 4:145"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:145)",
+          "context": {
+            "before": "142 Flottant entre l’un et l’autre, n’appartenant ni à ceux-ci ni à ceux-là. Mais celui que Dieu égare ne trouvera pas la route.\n143 Ô croyants ! Ne prenez point d’amis parmi les infidèles plutôt que parmi les croyants. Voulez-vous fournir à Dieu un argument contre vous, un argument irréfragable ?",
+            "after": "145 Mais ceux qui se seront convertis.et corrigés, qui se seront fermement attachés à Dieu et montrés sincères dans leur foi, seront de nouveau avec les croyants. Or, Dieu décernera aux croyants une récompense magnifique.\n146 Pourquoi Dieu vous infligerait-il le châtiment, si vous êtes reconnaissants et si vous avez cru ? Dieu est reconnaissant et il sait tout."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-luke-7-12-15-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Jesus reviving a widow's son during a funeral procession.",
+  "explanation": "Jesus stops the procession and addresses the dead young man. He sits up and begins speaking.",
+  "passages": [
+    {
+      "reference": "Luke 7:12-15",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:12 Now when he came near to the gate of the city, behold, one who was dead was carried out, the only born son of his mother, and she was a widow. Many people of the city were with her.\n7:13 When the Lord saw her, he had compassion on her and said to her, “Don’t cry.”\n7:14 He came near and touched the coffin, and the bearers stood still. He said, “Young man, I tell you, arise!”\n7:15 He who was dead sat up and began to speak. Then he gave him to his mother.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LUK07.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:11 Soon afterwards, he went to a city called Nain. Many of his disciples, along with a great multitude, went with him.",
+        "after": "7:16 Fear took hold of all, and they glorified God, saying, “A great prophet has arisen among us!” and, “God has visited his people!”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus ressuscite le fils d'une veuve pendant un cortège funèbre.",
+      "explanation": "Jésus arrête le cortège et s'adresse au jeune homme mort. Celui-ci s'assied et se met à parler.",
+      "passages": [
+        {
+          "reference": "Luc 7:12-15",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:12 Lorsqu’il fut près de la porte de la ville, voici, on portait en terre un mort, fils unique de sa mère, qui était veuve; et il y avait avec elle beaucoup de gens de la ville.\n7:13 Le Seigneur, l’ayant vue, fut ému de compassion pour elle, et lui dit: Ne pleure pas!\n7:14 Il s’approcha, et toucha le cercueil. Ceux qui le portaient s’arrêtèrent. Il dit: Jeune homme, je te le dis, lève-toi!\n7:15 Et le mort s’assit, et se mit à parler. Jésus le rendit à sa mère.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LUK07.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 7:12-15",
+          "context": {
+            "before": "7:11 Le jour suivant, Jésus alla dans une ville appelée Naïn; ses disciples et une grande foule faisaient route avec lui.",
+            "after": "7:16 Tous furent saisis de crainte, et ils glorifiaient Dieu, disant: Un grand prophète a paru parmi nous, et Dieu a visité son peuple."
+          }
+        }
+      ]
+    }
+  }
+}

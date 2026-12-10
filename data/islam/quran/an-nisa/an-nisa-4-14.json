@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Threatens enduring fire and humiliating punishment for violating God's and his messenger's limits.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:14)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And whoso disobeyeth Allah and His messenger and transgresseth His limits, He will make him enter Fire, where he will dwell for ever; his will be a shameful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12 And unto you belongeth a half of that which your wives leave, if they have no child; but if they have a child then unto you the fourth of that which they leave, after any legacy they may have bequeathed, or debt (they may have contracted, hath been paid). And unto them belongeth the fourth of that which ye leave if ye have no child, but if ye have a child then the eighth of that which ye leave, after any legacy ye may have bequeathed, or debt (ye may have contracted, hath been paid). And if a man or a woman have a distant heir (having left neither parent nor child), and he (or she) have a brother or a sister (only on the mother's side) then to each of them twain (the brother and the sister) the sixth, and if they be more than two, then they shall be sharers in the third, after any legacy that may have been bequeathed or debt (contracted) not injuring (the heirs by willing away more than a third of the heritage) hath been paid. A commandment from Allah. Allah is Knower, Indulgent\n13 These are the limits (imposed by) Allah. Whoso obeyeth Allah and His messenger, He will make him enter Gardens underneath which rivers flow, where such will dwell for ever. That will be the great success",
+        "after": "15 As for those of your women who are guilty of lewdness, call to witness four of you against them. And if they testify (to the truth of the allegation) then confine them to the houses until death take them or (until) Allah appoint for them a way (through new legislation)\n16 And as for the two of you who are guilty thereof, punish them both. And if they repent and improve, then let them be. Lo! Allah is ever relenting, Merciful"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace de feu durable et de châtiment humiliant ceux franchissant les limites de Dieu et de son messager.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:14)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:18",
+          "text": "Celui qui désobéira à Dieu et à son envoyé » et qui transgressera les commandements de Dieu, sera précipité dans le feu, où il restera éternellement, livré à un châtiment ignominieux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/14?translations=31",
+              "label": "Muhammad Hamidullah · 4:14"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:14)",
+          "context": {
+            "before": "16 Sans porter préjudice à qui que ce soit. C’est ce que Dieu vous recommande. Il est savant et clément.\n17 Tels sont les commandements de Dieu. Ceux qui écouteront Dieu et son envoyé seront introduits dans les jardins arrosés par des courants d’eau ; ils y demeureront éternellement. C’est un bonheur immense.",
+            "after": "19 Si vos femmes commettent l’action infâme, appelez quatre témoins. Si leurs témoignages se réunissent contre elles » enfermez-les dans des maisons jusqu’à ce que la mort les enlève ou que Dieu leur procure quelque moyen de salut.\n20 Si deux individus parmi vous commettent une action infâme, faites-leur du mal à tous deux ; mais s’ils se repentent et se corrigent, laissez-les tranquilles, car Dieu aime à pardonner » il est miséricordieux."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-genesis-22-1-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["children-rights"],
+  "description": "God tests Abraham by commanding him to sacrifice Isaac, stopping him before the killing.",
+  "passages": [
+    {
+      "reference": "Genesis 22:1-12",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:1 After these things, God tested Abraham, and said to him, “Abraham!” He said, “Here I am.”\n22:2 He said, “Now take your son, your only son, Isaac, whom you love, and go into the land of Moriah. Offer him there as a burnt offering on one of the mountains which I will tell you of.”\n22:3 Abraham rose early in the morning, and saddled his donkey; and took two of his young men with him, and Isaac his son. He split the wood for the burnt offering, and rose up, and went to the place of which God had told him.\n22:4 On the third day Abraham lifted up his eyes, and saw the place far off.\n22:5 Abraham said to his young men, “Stay here with the donkey. The boy and I will go over there. We will worship, and come back to you.”\n22:6 Abraham took the wood of the burnt offering and laid it on Isaac his son. He took in his hand the fire and the knife. They both went together.\n22:7 Isaac spoke to Abraham his father, and said, “My father?” He said, “Here I am, my son.” He said, “Here is the fire and the wood, but where is the lamb for a burnt offering?”\n22:8 Abraham said, “God will provide himself the lamb for a burnt offering, my son.” So they both went together.\n22:9 They came to the place which God had told him of. Abraham built the altar there, and laid the wood in order, bound Isaac his son, and laid him on the altar, on the wood.\n22:10 Abraham stretched out his hand, and took the knife to kill his son.\n22:11 The LORD’s angel called to him out of the sky, and said, “Abraham, Abraham!” He said, “Here I am.”\n22:12 He said, “Don’t lay your hand on the boy or do anything to him. For now I know that you fear God, since you have not withheld your son, your only son, from me.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN22.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "22:13 Abraham lifted up his eyes, and looked, and saw that behind him was a ram caught in the thicket by his horns. Abraham went and took the ram, and offered him up for a burnt offering instead of his son."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu met Abraham à l'épreuve en lui ordonnant de sacrifier Isaac, puis l'arrête avant le meurtre.",
+      "passages": [
+        {
+          "reference": "Genèse 22:1-12",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:1 Après ces choses, Dieu mit Abraham à l’épreuve, et lui dit: Abraham! Et il répondit: Me voici!\n22:2 Dieu dit: Prends ton fils, ton unique, celui que tu aimes, Isaac; va-t’en au pays de Morija, et là offre-le en holocauste sur l’une des montagnes que je te dirai.\n22:3 Abraham se leva de bon matin, sella son âne, et prit avec lui deux serviteurs et son fils Isaac. Il fendit du bois pour l’holocauste, et partit pour aller au lieu que Dieu lui avait dit.\n22:4 Le troisième jour, Abraham, levant les yeux, vit le lieu de loin.\n22:5 Et Abraham dit à ses serviteurs: Restez ici avec l’âne; moi et le jeune homme, nous irons jusque-là pour adorer, et nous reviendrons auprès de vous.\n22:6 Abraham prit le bois pour l’holocauste, le chargea sur son fils Isaac, et porta dans sa main le feu et le couteau. Et ils marchèrent tous deux ensemble.\n22:7 Alors Isaac, parlant à Abraham, son père, dit: Mon père! Et il répondit: Me voici, mon fils! Isaac reprit: Voici le feu et le bois; mais où est l’agneau pour l’holocauste?\n22:8 Abraham répondit: Mon fils, Dieu se pourvoira lui-même de l’agneau pour l’holocauste. Et ils marchèrent tous deux ensemble.\n22:9 Lorsqu’ils furent arrivés au lieu que Dieu lui avait dit, Abraham y éleva un autel, et rangea le bois. Il lia son fils Isaac, et le mit sur l’autel, par-dessus le bois.\n22:10 Puis Abraham étendit la main, et prit le couteau, pour égorger son fils.\n22:11 Alors l’ange de l’Éternel l’appela des cieux, et dit: Abraham! Abraham! Et il répondit: Me voici!\n22:12 L’ange dit: N’avance pas ta main sur l’enfant, et ne lui fais rien; car je sais maintenant que tu crains Dieu, et que tu ne m’as pas refusé ton fils, ton unique.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN22.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 22:1-12",
+          "context": {
+            "after": "22:13 Abraham leva les yeux, et vit derrière lui un bélier retenu dans un buisson par les cornes; et Abraham alla prendre le bélier, et l’offrit en holocauste à la place de son fils."
+          }
+        }
+      ]
+    }
+  }
+}

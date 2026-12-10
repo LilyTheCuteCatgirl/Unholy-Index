@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-matthew-25-41-46-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the condemned being sent to eternal fire and eternal punishment for failures of mercy.",
+  "passages": [
+    {
+      "reference": "Matthew 25:41-46",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25:41 Then he will say also to those on the left hand, ‘Depart from me, you cursed, into the eternal fire which is prepared for the devil and his angels;\n25:42 for I was hungry, and you didn’t give me food to eat; I was thirsty, and you gave me no drink;\n25:43 I was a stranger, and you didn’t take me in; naked, and you didn’t clothe me; sick, and in prison, and you didn’t visit me.’\n25:44 “Then they will also answer, saying, ‘Lord, when did we see you hungry, or thirsty, or a stranger, or naked, or sick, or in prison, and didn’t help you?’\n25:45 “Then he will answer them, saying, ‘Most certainly I tell you, because you didn’t do it to one of the least of these, you didn’t do it to me.’\n25:46 These will go away into eternal punishment, but the righteous into eternal life.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT25.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25:40 “The King will answer them, ‘Most certainly I tell you, because you did it to one of the least of these my brothers, you did it to me.’"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les condamnés envoyés au feu et au châtiment éternels pour leur manque de miséricorde.",
+      "passages": [
+        {
+          "reference": "Matthieu 25:41-46",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25:41 Ensuite il dira à ceux qui seront à sa gauche: Retirez-vous de moi, maudits; allez dans le feu éternel qui a été préparé pour le diable et pour ses anges.\n25:42 Car j’ai eu faim, et vous ne m’avez pas donné à manger; j’ai eu soif, et vous ne m’avez pas donné à boire;\n25:43 j’étais étranger, et vous ne m’avez pas recueilli; j’étais nu, et vous ne m’avez pas vêtu; j’étais malade et en prison, et vous ne m’avez pas visité.\n25:44 Ils répondront aussi: Seigneur, quand t’avons-nous vu ayant faim, ou ayant soif, ou étranger, ou nu, ou malade, ou en prison, et ne t’avons-nous pas assisté?\n25:45 Et il leur répondra: Je vous le dis en vérité, toutes les fois que vous n’avez pas fait ces choses à l’un de ces plus petits, c’est à moi que vous ne les avez pas faites.\n25:46 Et ceux-ci iront au châtiment éternel, mais les justes à la vie éternelle.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT25.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 25:41-46",
+          "context": {
+            "before": "25:40 Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l’un de ces plus petits de mes frères, c’est à moi que vous les avez faites."
+          }
+        }
+      ]
+    }
+  }
+}

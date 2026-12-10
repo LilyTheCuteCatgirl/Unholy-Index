@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-leviticus-12-1-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Prescribes twice the ritual purification period after bearing a daughter rather than a son.",
+  "passages": [
+    {
+      "reference": "Leviticus 12:1-5",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:1 The LORD spoke to Moses, saying,\n12:2 “Speak to the children of Israel, saying, ‘If a woman conceives, and bears a male child, then she shall be unclean seven days; as in the days of her monthly period she shall be unclean.\n12:3 In the eighth day the flesh of his foreskin shall be circumcised.\n12:4 She shall continue in the blood of purification thirty-three days. She shall not touch any holy thing, nor come into the sanctuary, until the days of her purifying are completed.\n12:5 But if she bears a female child, then she shall be unclean two weeks, as in her period; and she shall continue in the blood of purification sixty-six days.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LEV12.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "12:6 “‘When the days of her purification are completed for a son or for a daughter, she shall bring to the priest at the door of the Tent of Meeting, a year old lamb for a burnt offering, and a young pigeon or a turtledove, for a sin offering."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Double la durée de purification rituelle après la naissance d'une fille plutôt que d'un garçon.",
+      "passages": [
+        {
+          "reference": "Lévitique 12:1-5",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:1 L’Éternel parla à Moïse, et dit:\n12:2 Parle aux enfants d’Israël, et dis: Lorsqu’une femme deviendra enceinte, et qu’elle enfantera un mâle, elle sera impure pendant sept jours; elle sera impure comme au temps de son indisposition menstruelle.\n12:3 Le huitième jour, l’enfant sera circoncis.\n12:4 Elle restera encore trente-trois jours à se purifier de son sang; elle ne touchera aucune chose sainte, et elle n’ira point au sanctuaire, jusqu’à ce que les jours de sa purification soient accomplis.\n12:5 Si elle enfante une fille, elle sera impure pendant deux semaines, comme au temps de son indisposition menstruelle; elle restera soixante-six jours à se purifier de son sang.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LEV12.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 12:1-5",
+          "context": {
+            "after": "12:6 Lorsque les jours de sa purification seront accomplis, pour un fils ou pour une fille, elle apportera au sacrificateur, à l’entrée de la tente d’assignation, un agneau d’un an pour l’holocauste, et un jeune pigeon ou une tourterelle pour le sacrifice d’expiation."
+          }
+        }
+      ]
+    }
+  }
+}

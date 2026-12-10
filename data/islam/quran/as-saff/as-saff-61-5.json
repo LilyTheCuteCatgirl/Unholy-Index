@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-as-saff-61-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Says God caused people's hearts to deviate after they deviated.",
+  "passages": [
+    {
+      "reference": "As-Saff (61:5)",
+      "book": "As-Saff",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And (remember) when Moses said unto his people: O my people! Why persecute ye me, when ye well know that I am Allah's messenger unto you? So when they went astray Allah sent their hearts astray. And Allah guideth not the evil-living folk",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3 It is most hateful in the sight of Allah that ye say that which ye do not\n4 Lo! Allah loveth them who battle for His cause in ranks, as if they were a solid structure",
+        "after": "6 And when Jesus son of Mary said: O Children of Israel! Lo! I am the messenger of Allah unto you, confirming that which was (revealed) before me in the Torah, and bringing good tidings of a messenger who cometh after me, whose name is the Praised One. Yet when he hath come unto them with clear proofs, they say: This is mere magic\n7 And who doeth greater wrong than he who inventeth a lie against Allah when he is summoned unto Al-Islam? And Allah guideth not wrongdoing folk"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déclare que Dieu a fait dévier leurs cœurs après leur déviation.",
+      "passages": [
+        {
+          "reference": "Ordre de bataille (61:5)",
+          "book": "Ordre de bataille",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 61:5",
+          "text": "Moïse disait à son peuple : O mon peuple ! pourquoi me causez-vous de la peine ? Je suis l’apôtre de Dieu envoyé vers vous, vous le savez bien. Mais, lorsqu’ils dévièrent de la droite voie, Dieu fit dévier leurs cœurs, car Dieu ne dirige pas les transgresseurs.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/61",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/61/5?translations=31",
+              "label": "Muhammad Hamidullah · 61:5"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "As-Saff (61:5)",
+          "context": {
+            "before": "3 Grande est la haine de Dieu contre ceux qui disent ce qu’ils ne font pas.\n4 Il aime ceux qui combattent en ORDRE dans son sentier, et qui sont fermes comme un édifice solide.",
+            "after": "6 Jésus, fils de Marie, disait à son peuple : O enfants d’Israël je suis l’apôtre de Dieu envoyé vers vous, pour confirmer le Pentateuque qui vous a été donné avant moi, et pour vous annoncer la venue d’un apôtre après moi, dont le nom sera Ahmed. Et lorsqu’il (Jésus) leur fit voir des signes évidents, ils disaient : c’est de la magie manifeste.\n7 Et qui est plus impie que celui qui forge un mensonge sur le compte de Dieu, pendant qu’on l’appelle à l’islam (à se résigner à la volonté de Dieu) ? Dieu ne dirige pas les méchants."
+          }
+        }
+      ]
+    }
+  }
+}

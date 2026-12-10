@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-168-169-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Says God will not forgive specified disbelieving wrongdoers and assigns them everlasting hell.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:168-169)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "168 Lo! those who disbelieve and deal in wrong, Allah will never forgive them, neither will He guide them unto a road\n169 Except the road of hell, wherein they will abide for ever. And that is ever easy for Allah",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "166 But Allah (Himself) testifieth concerning that which He hath revealeth unto thee; in His knowledge hath He revealed it; and the angels also testify. And Allah is sufficient Witness\n167 Lo! those who disbelieve and hinder (others) from the way of Allah, they verily have wandered far astray",
+        "after": "170 O mankind! The messenger hath come unto you with the Truth from your Lord. Therefor believe; (it is) better for you. But if ye disbelieve, still, lo! unto Allah belongeth whatsoever is in the heavens and the earth. Allah is ever Knower, Wise\n171 O People of the Scripture! Do not exaggerate in your religion nor utter aught concerning Allah save the truth. The Messiah, Jesus son of Mary, was only a messenger of Allah, and His word which He conveyed unto Mary, and a spirit from Him. So believe in Allah and His messengers, and say not \"Three\" - Cease! (it is) better for you! - Allah is only One Allah. Far is it removed from His Transcendent Majesty that He should have a son. His is all that is in the heavens and all that is in the earth. And Allah is sufficient as Defender"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déclare que Dieu ne pardonnera pas à certains incroyants injustes et les destine à l'enfer éternel.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:168-169)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:166-167",
+          "text": "166 Ceux qui ne croient pas et agissent avec iniquité, Dieu ne leur pardonnera pas, il ne leur montrera pas le chemin ;\n167 Si ce n’est le chemin de la géhenne, où ils demeureront éternellement ; ce qui est facile à Dieu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/168-169?translations=31",
+              "label": "Muhammad Hamidullah · 4:168–169"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:168-169)",
+          "context": {
+            "before": "164 Dieu lui-même est témoin de ce qu’il t’a envoyé dans sa science ; les anges en sont témoins. Mais Dieu est un témoin suffisant.\n165 Ceux qui ne croient pas, qui détournent les autres du sentier de Dieu, sont dans une fausse route bien éloignée de la vraie.",
+            "after": "168 Ô hommes ! Un apôtre vous apportera vérité de la part de votre Seigneur. Croyez donc ; ceci vous sera plus avantageux : mais, si vous restez incrédules, tout ce qui est dans les cieux et sur la terre lui appartient, et il peut se passer de vous. Il est savant et sage.\n169 Ô vous qui avez reçu les Écritures ! Dans votre religion, ne dépassez pas la juste mesure, ne dites de Dieu que ce qui est vrai. Le Messie, Jésus, fils de Marie, est l’apôtre de Dieu et son verbe qu’il jeta dans Marie ; il est un esprit venant de Dieu. Croyez donc en Dieu et à ses apôtres, et ne dites point : Il y a trinité. Cessez de le faire. Ceci vous sera plus avantageux ; car Dieu est unique. Gloire à lui ; comment aurait-il un fils ? À lui appartient tout ce qui est dans les cieux et sur la terre. Son patronage suffit ; il suffit d’avoir Dieu pour patron."
+          }
+        }
+      ]
+    }
+  }
+}

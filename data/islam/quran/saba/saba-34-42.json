@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-saba-34-42-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Tells wrongdoers to taste the fire they denied.",
+  "passages": [
+    {
+      "reference": "Saba (34:42)",
+      "book": "Saba",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "That day ye will possess no use nor hurt one for another. And We shall say unto those who did wrong: Taste the doom of the Fire which ye used to deny",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "40 And on the day when He will gather them all together, He will say unto the angels: Did these worship you\n41 They will say: Be Thou Glorified. Thou (alone) art our Guardian, not them! Nay, but they worshipped the jinn; most of them were believers in them",
+        "after": "43 And if Our revelations are recited unto them in plain terms, they say: This is naught else than a man who would turn you away from what your fathers used to worship; and they say: This is naught else than an invented lie. Those who disbelieve say of the truth when it reacheth them: This is naught else than mere magic\n44 And We have given them no scriptures which they study, nor sent We unto them, before thee, any warner"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux injustes de goûter au feu qu'ils niaient.",
+      "passages": [
+        {
+          "reference": "Saba (34:42)",
+          "book": "Saba",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 34:41",
+          "text": "Ce jour-là aucun d’entre vous ne disposera en faveur de l’autre d’aucun bien ni d’aucun mal. Nous dirons aux infidèles : Goûtez le châtiment du feu que vous avez jadis traité de mensonge.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/34",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/34/42?translations=31",
+              "label": "Muhammad Hamidullah · 34:42"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Saba (34:42)",
+          "context": {
+            "before": "39 Un jour il vous rassemblera tous, puis il demandera aux anges : Est-ce vous qu’ils adoraient ?\n40 Et les anges répondront : Par ta gloire ! tu es notre patron et non point eux. Ils adoraient plutôt les génies ; le plus grand nombre croient en eux.",
+            "after": "42 Lorsqu’on leur récite nos enseignements, ils disent : Cet homme ne veut que nous détourner des divinités qu’adoraient nos pères. Ils diront encore ; Le Koran n’est qu’un mensonge forgé récemment. Quand la vérité se fait clairement voir à eux, les incrédules disent : Ce n’est que de la magie manifeste.\n43 Avant toi nous ne leur avions donné aucun livre, ni envoyé aucun apôtre."
+          }
+        }
+      ]
+    }
+  }
+}

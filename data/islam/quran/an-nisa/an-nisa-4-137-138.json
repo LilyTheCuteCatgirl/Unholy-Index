@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-137-138-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Threatens those who repeatedly believe and disbelieve, and hypocrites, with denial of forgiveness or painful punishment.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:137-138)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "137 Lo! those who believe, then disbelieve and then (again) believe, then disbelieve, and then increase in disbelief, Allah will never pardon them, nor will He guide them unto a way\n138 Bear unto the hypocrites the tidings that for them there is a painful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "135 O ye who believe! Be ye staunch in justice, witnesses for Allah, even though it be against yourselves or (your) parents or (your) kindred, whether (the case be of) a rich man or a poor man, for Allah is nearer unto both (them ye are). So follow not passion lest ye lapse (from truth) and if ye lapse or fall away, then lo! Allah is ever Informed of what ye do\n136 O ye who believe! Believe in Allah and His messenger and the Scripture which He hath revealed unto His messenger, and the Scripture which He revealed aforetime. Whoso disbelieveth in Allah and His angels and His scriptures and His messengers and the Last Day, he verily hath wandered far astray",
+        "after": "139 Those who chose disbelievers for their friends instead of believers! Do they look for power at their hands? Lo! all power appertaineth to Allah\n140 He hath already revealed unto you in the Scripture that, when ye hear the revelations of Allah rejected and derided, (ye) sit not with them (who disbelieve and mock) until they engage in some other conversation. Lo! in that case (if ye stayed) ye would be like unto them. Lo! Allah will gather hypocrites and disbelievers, all together, into hell"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace ceux alternant foi et incroyance, ainsi que les hypocrites, de refus du pardon ou de châtiment douloureux.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:137-138)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:136-137",
+          "text": "136 Ceux qui crurent et retournèrent à l’infidélité, puis crurent de nouveau, et ensuite redevinrent infidèles et puis accrurent leur infidélité, Dieu ne pardonnera pas à ceux-là, il ne les conduira pas dans le chemin droit.\n137 Annonce aux hypocrites un supplice douloureux ;",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/137-138?translations=31",
+              "label": "Muhammad Hamidullah · 4:137–138"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:137-138)",
+          "context": {
+            "before": "134 Ô croyants ! Soyez stricts observateurs de la justice quand vous témoignez devant Dieu, dussiez-vous témoigner contre vous-mêmes, contre vos parents, contre vos proches, vis-à-vis du riche ou du pauvre. Dieu est plus près que vous du riche et du pauvre. Ne suivez point vos passions, de peur de dévier. Si vous refusez votre témoignage, si vous vous abstenez, sachez que Dieu est instruit de ce que vous faites.\n135 Ô croyants ! Croyez en Dieu, en son apôtre, au Livre qu’il lui a envoyé, aux Écritures descendues avant lui. Celui qui ne croit pas en Dieu, en ses anges, à ses livres, à ses apôtres et au jour dernier, est dans un égarement lointain.",
+            "after": "138 À ces hypocrites qui cherchent leurs amis parmi les infidèles plutôt que parmi les croyants : Est-ce pour en acquérir de l’honneur ? L’honneur tout entier appartient à Dieu.\n139 On vous a déjà révélé dans le Koran que, lorsque vous êtes là pour écouter les signes de Dieu, on n’y croit pas ; on les prend en dérision. Gardez-vous donc de vous asseoir avec les infidèles, jusqu’à ce qu’ils parlent sur un autre sujet ; autrement vous deviendriez leurs semblables. Dieu réunira ensemble les hypocrites et les infidèles dans la géhenne."
+          }
+        }
+      ]
+    }
+  }
+}

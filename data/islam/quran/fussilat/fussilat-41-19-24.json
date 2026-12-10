@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-fussilat-41-19-24-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the condemned's senses and skin testifying against them and fire remaining their destination.",
+  "passages": [
+    {
+      "reference": "Fussilat (41:19-24)",
+      "book": "Fussilat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "19 And (make mention of) the day when the enemies of Allah are gathered unto the Fire, they are driven on\n20 Till, when they reach it, their ears and their eyes and their skins testify against them as to what they used to do\n21 And they say unto their skins: Why testify ye against us? They say: Allah hath given us speech Who giveth speech to all things, and Who created you at the first, and unto Whom ye are returned\n22 Ye did not hide yourselves lest your ears and your eyes and your skins should testify against you, but ye deemed that Allah knew not much of what ye did\n23 That, your thought which ye did think about your Lord, hath ruined you; and ye find yourselves (this day) among the lost\n24 And though they are resigned, yet the Fire is still their home; and if they ask for favour, yet they are not of those unto whom favour can be shown",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18 And We delivered those who believed and used to keep their duty to Allah",
+        "after": "25 And We assigned them comrades (in the world), who made their present and their past fairseeming unto them. And the Word concerning nations of the jinn and humankind who passed away before them hath effect for them. Lo! they were ever losers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les sens et la peau des condamnés témoignant contre eux, le feu demeurant leur destination.",
+      "passages": [
+        {
+          "reference": "Les développés (41:19-24)",
+          "book": "Les développés",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 41:18-23",
+          "text": "18 Avertis-les du jour où les ennemis de Dieu seront rassemblés devant le feu et marcheront en foule serrée.\n19 Jusqu’au moment où, étant placés devant le feu, leurs oreilles et leurs yeux et leurs peaux témoigneront contre eux de leurs actions.\n20 Ils diront à leurs peaux : Pourquoi témoignez-vous contre nous ? et leurs peaux répondront : C’est Dieu qui nous fait parler, ce Dieu qui a donné la parole à tout être. Il vous avait déjà créés une fois, et vous retournerez encore à lui.\n21 Vous ne pouviez vous cacher au point que vos oreilles, vos yeux et vos peaux ne témoignassent contre vous, et vous vous êtes imaginé que Dieu ignorera une grande partie de vos actions.\n22 C’est cette fausse opinion de Dieu, dont vous vous êtes bercés, qui vous a ruinés ; vous voilà perdus.\n23 Qu’ils supportent le feu avec constance, il n’en restera pas moins leur demeure ; qu’ils implorent le pardon de Dieu, ils n’en seront pas plus exaucés.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/41",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/41/19-24?translations=31",
+              "label": "Muhammad Hamidullah · 41:19–24"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Fussilat (41:19-24)",
+          "context": {
+            "before": "17 Nous sauvâmes ceux qui croyaient et craignaient Dieu.",
+            "after": "24 Nous leur avions attaché des compagnons inséparables qui ont tout embelli à leurs yeux. La sentence accomplie sur des générations qui les ont précédés, hommes et génies, sera aussi accomplie sur eux, et ils seront perdus."
+          }
+        }
+      ]
+    }
+  }
+}

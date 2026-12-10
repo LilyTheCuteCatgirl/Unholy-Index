@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nur-24-33-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["slavery"],
+  "description": "Regulates contracts for slaves to purchase freedom and prohibits forcing enslaved women into prostitution, without abolishing slavery.",
+  "passages": [
+    {
+      "reference": "An-Nur (24:33)",
+      "book": "An-Nur",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And let those who cannot find a match keep chaste till Allah give them independence by His grace. And such of your slaves as seek a writing (of emancipation), write it for them if ye are aware of aught of good in them, and bestow upon them of the wealth of Allah which He hath bestowed upon you. Force not your slave-girls to whoredom that ye may seek enjoyment of the life of the world, if they would preserve their chastity. And if one force them, then (unto them), after their compulsion, lo! Allah will be Forgiving, Merciful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "31 And tell the believing women to lower their gaze and be modest, and to display of their adornment only that which is apparent, and to draw their veils over their bosoms, and not to reveal their adornment save to their own husbands or fathers or husbands' fathers, or their sons or their husbands' sons, or their brothers or their brothers' sons or sisters' sons, or their women, or their slaves, or male attendants who lack vigour, or children who know naught of women's nakedness. And let them not stamp their feet so as to reveal what they hide of their adornment. And turn unto Allah together, O believers, in order that ye may succeed\n32 And marry such of you as are solitary and the pious of your slaves and maid-servants. If they be poor, Allah will enrich them of His bounty. Allah is of ample means, Aware",
+        "after": "34 And verily We have sent down for you revelations that make plain, and the example of those who passed away before you. An admonition unto those who ward off (evil)\n35 Allah is the Light of the heavens and the earth. The similitude of His light is as a niche wherein is a lamp. The lamp is in a glass. The glass is as it were a shining star. (This lamp is) kindled from a blessed tree, an olive neither of the East nor of the West, whose oil would almost glow forth (of itself) though no fire touched it. Light upon light. Allah guideth unto His light whom He will. And Allah speaketh to mankind in allegories, for Allah is Knower of all things"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Réglemente le rachat de la liberté et interdit la prostitution forcée des esclaves, sans abolir l'esclavage.",
+      "passages": [
+        {
+          "reference": "La lumière (24:33)",
+          "book": "La lumière",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 24:33",
+          "text": "Que ceux qui ne peuvent trouver un parti à cause de leur pauvreté vivent dans la continence jusqu’à ce que Dieu les ait enrichis, de sa faveur. Si quelqu’un de vos esclaves vous demande son affranchissement par écrit, donnez-le-lui si vous l’en jugez digne, donnez-leur quelque peu de ces biens que Dieu vous a accordés. Ne forcez point vos servantes à se prostituer pour vous procurer des biens passagers de ce monde, si elles désirent garder leur pudicité. Si quelqu’un les y forçait, Dieu leur pardonnerait à cause de la contrainte ; il est indulgent et compatissant.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/24",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/24/33?translations=31",
+              "label": "Muhammad Hamidullah · 24:33"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nur (24:33)",
+          "context": {
+            "before": "31 Commande aux femmes qui croient de baisser leurs yeux et d’observer la continence, de ne laisser voir de leurs ornements que ce qui est à l’extérieur, de couvrir leurs seins d’un voile, de ne faire voir leurs ornements qu’à leurs maris ou à leurs pères, ou aux pères de leurs maris, à leurs fils ou aux fils de leurs maris, à leurs frères ou aux fils de leurs frères, aux fils de leurs sœurs, ou aux femmes de ceux-ci, ou à leurs esclaves ou aux domestiques mâles qui n’ont pas besoin de femmes, ou aux enfants qui ne distinguent pas encore les parties sexuelles d’une femme. Que les femmes n’agitent point les pieds de manière à faire voir leurs ornements cachés. Tournez vos cœurs vers Dieu, afin que vous soyez heureux.\n32 Mariez ceux qui ne s nt pas encore mariés, vos serviteurs probes à vos servantes ; s’ils sont pauvres, Dieu les rendra riches du trésor de sa grâce ; car Dieu est immense ; il sait tout.",
+            "after": "34 Nous venons de vous révéler des versets qui vous expliquent tout clairement par des exemples tirés de ceux qui ont existé avant vous, et qui sont un avertissement pour ceux qui craignent Dieu.\n35 Dieu est la LUMIÈRE des cieux et de la terre. Cette lumière est comme un foyer dans lequel se trouve un flambeau, un flambeau placé dans un cristal, cristal semblable à une étoile brillante ; ce flambeau s’allume avec l’huile d’un arbre béni d’un olivier qui n’est ni de l’Orient ni de l’Occident, et dont l’huile brille quand même le feu ne la touche pas. C’est lumière sur lumière. Dieu conduit vers sa lumière celui qu’il veut, et propose aux, hommes des paraboles ; car il connaît tout."
+          }
+        }
+      ]
+    }
+  }
+}

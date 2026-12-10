@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-2-kings-25-17--jeremiah-52-22-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "The height of the bronze pillar capitals differs between accounts.",
+  "explanation": "Kings gives three cubits for the capital; Jeremiah gives five cubits.",
+  "passages": [
+    {
+      "reference": "2 Kings 25:17",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The height of the one pillar was eighteen cubits, and a capital of bronze was on it. The height of the capital was three cubits, with network and pomegranates on the capital around it, all of bronze; and the second pillar with its network was like these.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2KI25.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25:15 The captain of the guard took away the fire pans, the basins, that which was of gold, for gold, and that which was of silver, for silver.\n25:16 The two pillars, the one sea, and the bases, which Solomon had made for the LORD’s house, the bronze of all these vessels was not weighed.",
+        "after": "25:18 The captain of the guard took Seraiah the chief priest, Zephaniah the second priest, and the three keepers of the threshold;\n25:19 and out of the city he took an officer who was set over the men of war; and five men of those who saw the king’s face, who were found in the city; and the scribe, the captain of the army, who mustered the people of the land, and sixty men of the people of the land who were found in the city."
+      }
+    },
+    {
+      "reference": "Jeremiah 52:22",
+      "book": "Jeremiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "A capital of bronze was on it; and the height of the one capital was five cubits, with network and pomegranates on the capital all around, all of bronze. The second pillar also had the same, with pomegranates.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JER52.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "52:20 They took the two pillars, the one sea, and the twelve bronze bulls that were under the bases, which King Solomon had made for the LORD’s house. The bronze of all these vessels was without weight.\n52:21 As for the pillars, the height of the one pillar was eighteen cubits; and a line of twelve cubits encircled it; and its thickness was four fingers. It was hollow.",
+        "after": "52:23 There were ninety-six pomegranates on the sides; all the pomegranates were one hundred on the network all around.\n52:24 The captain of the guard took Seraiah the chief priest, and Zephaniah the second priest, and the three keepers of the threshold,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La hauteur des chapiteaux des colonnes de bronze diffère selon les récits.",
+      "explanation": "Les Rois indiquent trois coudées pour le chapiteau ; Jérémie en indique cinq.",
+      "passages": [
+        {
+          "reference": "2 Rois 25:17",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "La hauteur d’une colonne était de dix-huit coudées, et il y avait au-dessus un chapiteau d’airain dont la hauteur était de trois coudées; autour du chapiteau il y avait un treillis et des grenades, le tout d’airain; il en était de même pour la seconde colonne avec le treillis.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2KI25.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 25:17",
+          "context": {
+            "before": "25:15 Le chef des gardes prit encore les brasiers et les coupes, ce qui était d’or et ce qui était d’argent.\n25:16 Les deux colonnes, la mer, et les bases, que Salomon avait faites pour la maison de l’Éternel, tous ces ustensiles d’airain avaient un poids inconnu.",
+            "after": "25:18 Le chef des gardes prit Seraja, le souverain sacrificateur, Sophonie, le second sacrificateur, et les trois gardiens du seuil.\n25:19 Et dans la ville il prit un eunuque qui avait sous son commandement les gens de guerre, cinq hommes qui faisaient partie des conseillers du roi et qui furent trouvés dans la ville, le secrétaire du chef de l’armée qui était chargé d’enrôler le peuple du pays, et soixante hommes du peuple du pays qui se trouvèrent dans la ville."
+          }
+        },
+        {
+          "reference": "Jérémie 52:22",
+          "book": "Jérémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "il y avait au-dessus un chapiteau d’airain, et la hauteur d’un chapiteau était de cinq coudées; autour du chapiteau il y avait un treillis et des grenades, le tout d’airain; il en était de même pour la seconde colonne avec des grenades.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JER52.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Jeremiah 52:22",
+          "context": {
+            "before": "52:20 Les deux colonnes, la mer, et les douze bœufs d’airain qui servaient de base, et que le roi Salomon avait faits pour la maison de l’Éternel, tous ces ustensiles d’airain avaient un poids inconnu.\n52:21 La hauteur de l’une des colonnes était de dix-huit coudées, et un cordon de douze coudées l’entourait; elle était creuse, et son épaisseur avait quatre doigts;",
+            "after": "52:23 Il y avait quatre-vingt-seize grenades de chaque côté, et toutes les grenades autour du treillis étaient au nombre de cent.\n52:24 Le chef des gardes prit Seraja, le souverain sacrificateur, Sophonie, le second sacrificateur, et les trois gardiens du seuil."
+          }
+        }
+      ]
+    }
+  }
+}

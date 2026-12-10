@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-thessalonians-2-10-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["deception"],
+  "description": "God sends a powerful delusion so people who reject the truth believe falsehood and are condemned.",
+  "passages": [
+    {
+      "reference": "2 Thessalonians 2:10-12",
+      "book": "2 Thessalonians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:10 and with all deception of wickedness for those who are being lost, because they didn’t receive the love of the truth, that they might be saved.\n2:11 Because of this, God sends them a powerful delusion, that they should believe a lie,\n2:12 that they all might be judged who didn’t believe the truth, but had pleasure in unrighteousness.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2TH02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:8 Then the lawless one will be revealed, whom the Lord will kill with the breath of his mouth and destroy by the manifestation of his coming;\n2:9 even he whose coming is according to the working of Satan with all power and signs and lying wonders,",
+        "after": "2:13 But we are bound to always give thanks to God for you, brothers loved by the Lord, because God chose you from the beginning for salvation through sanctification of the Spirit and belief in the truth,\n2:14 to which he called you through our Good News, for the obtaining of the glory of our Lord Jesus Christ."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu envoie une illusion puissante pour que ceux rejetant la vérité croient au mensonge et soient condamnés.",
+      "passages": [
+        {
+          "reference": "2 Thessaloniciens 2:10-12",
+          "book": "2 Thessaloniciens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:10 et avec toutes les séductions de l’iniquité pour ceux qui périssent parce qu’ils n’ont pas reçu l’amour de la vérité pour être sauvés.\n2:11 Aussi Dieu leur envoie une puissance d’égarement, pour qu’ils croient au mensonge,\n2:12 afin que tous ceux qui n’ont pas cru à la vérité, mais qui ont pris plaisir à l’injustice, soient condamnés.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2TH02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Thessalonians 2:10-12",
+          "context": {
+            "before": "2:8 Et alors paraîtra l’impie, que le Seigneur Jésus détruira par le souffle de sa bouche, et qu’il anéantira par l’éclat de son avènement.\n2:9 L’apparition de cet impie se fera, par la puissance de Satan, avec toutes sortes de miracles, de signes et de prodiges mensongers,",
+            "after": "2:13 Pour nous, frères bien-aimés du Seigneur, nous devons à votre sujet rendre continuellement grâces à Dieu, parce que Dieu vous a choisis dès le commencement pour le salut, par la sanctification de l’Esprit et par la foi en la vérité.\n2:14 C’est à quoi il vous a appelés par notre Évangile, pour que vous possédiez la gloire de notre Seigneur Jésus-Christ."
+          }
+        }
+      ]
+    }
+  }
+}

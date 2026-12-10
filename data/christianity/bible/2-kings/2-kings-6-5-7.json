@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-2-kings-6-5-7-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Elisha making a lost iron axe head float after throwing wood into water.",
+  "explanation": "Elisha throws a piece of wood where the iron fell and makes the iron float. Solid iron is denser than water and ordinarily sinks.",
+  "passages": [
+    {
+      "reference": "2 Kings 6:5-7",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:5 But as one was cutting down a tree, the ax head fell into the water. Then he cried out and said, “Alas, my master! For it was borrowed.”\n6:6 The man of God asked, “Where did it fall?” He showed him the place. He cut down a stick, threw it in there, and made the iron float.\n6:7 He said, “Take it.” So he put out his hand and took it.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2KI06.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:3 One said, “Please be pleased to go with your servants.” He answered, “I will go.”\n6:4 So he went with them. When they came to the Jordan, they cut down wood.",
+        "after": "6:8 Now the king of Syria was at war against Israel; and he took counsel with his servants, saying, “My camp will be in such and such a place.”\n6:9 The man of God sent to the king of Israel, saying, “Beware that you not pass this place, for the Syrians are coming down there.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'Élisée fait flotter un fer de hache perdu après avoir jeté du bois dans l'eau.",
+      "explanation": "Élisée jette un morceau de bois là où le fer est tombé et fait flotter le fer. Le fer massif est plus dense que l'eau et coule normalement.",
+      "passages": [
+        {
+          "reference": "2 Rois 6:5-7",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:5 Et comme l’un d’eux abattait une poutre, le fer tomba dans l’eau. Il s’écria: Ah! Mon seigneur, il était emprunté!\n6:6 L’homme de Dieu dit: Où est-il tombé? Et il lui montra la place. Alors Élisée coupa un morceau de bois, le jeta à la même place, et fit surnager le fer.\n6:7 Puis il dit: Enlève-le! Et il avança la main, et le prit.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2KI06.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 6:5-7",
+          "context": {
+            "before": "6:3 Et l’un d’eux dit: Consens à venir avec tes serviteurs. Il répondit: J’irai.\n6:4 Il partit donc avec eux. Arrivés au Jourdain, ils coupèrent du bois.",
+            "after": "6:8 Le roi de Syrie était en guerre avec Israël, et, dans un conseil qu’il tint avec ses serviteurs, il dit: Mon camp sera dans un tel lieu.\n6:9 Mais l’homme de Dieu fit dire au roi d’Israël: Garde-toi de passer dans ce lieu, car les Syriens y descendent."
+          }
+        }
+      ]
+    }
+  }
+}

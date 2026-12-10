@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-al-baqarah-2-106--al-an-am-6-115-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "Revelations can be replaced, while God's words are described as unchangeable.",
+  "explanation": "Al-Baqarah describes God replacing a revelation that is abrogated or forgotten. Al-An'am says none can change God's words.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:106)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Nothing of our revelation (even a single verse) do we abrogate or cause be forgotten, but we bring (in place) one better or the like thereof. Knowest thou not that Allah is Able to do all things",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "104 O ye who believe, say not (unto the Prophet): \"Listen to us\" but say \"Look upon us,\" and be ye listeners. For disbelievers is a painful doom\n105 Neither those who disbelieve among the people of the Scripture nor the idolaters love that there should be sent down unto you any good thing from your Lord. But Allah chooseth for His mercy whom He will, and Allah is of Infinite Bounty",
+        "after": "107 Knowest thou not that it is Allah unto Whom belongeth the Sovereignty of the heavens and the earth; and ye have not, beside Allah, any guardian or helper\n108 Or would ye question your messenger as Moses was questioned aforetime? He who chooseth disbelief instead of faith, verily he hath gone astray from a plain road"
+      }
+    },
+    {
+      "reference": "Al-An'am (6:115)",
+      "book": "Al-An'am",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Perfected is the Word of thy Lord in truth and justice. There is naught that can change His words. He is the Hearer, the Knower",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "113 That the hearts of those who believe not in the Hereafter may incline thereto, and that they may take pleasure therein, and that they may earn what they are earning\n114 Shall I seek other than Allah for judge, when He it is Who hath revealed unto you (this) Scripture, fully explained? Those unto whom We gave the Scripture (aforetime) know that it is revealed from thy Lord in truth. So be not thou (O Muhammad) of the waverers",
+        "after": "116 If thou obeyedst most of those on earth they would mislead thee far from Allah's way. They follow naught but an opinion, and they do but guess\n117 Lo! thy Lord, He knoweth best who erreth from His way; and He knoweth best (who are) the rightly guided"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les révélations peuvent être remplacées, tandis que les paroles de Dieu sont décrites comme immuables.",
+      "explanation": "Al-Baqarah décrit Dieu remplaçant une révélation abrogée ou oubliée. Al-An'am affirme que nul ne peut changer les paroles de Dieu.",
+      "passages": [
+        {
+          "reference": "La vache (2:106)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:100",
+          "text": "Nous n’abrogerons aucun verset de ce livre, ni n’en ferons effacer un seul de ta mémoire sans le remplacer par un autre ; meilleur ou pareil. Ne sais-tu pas que Dieu est tout-puissant ?",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/106?translations=31",
+              "label": "Muhammad Hamidullah · 2:106"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:106)",
+          "context": {
+            "before": "98 Ô vous qui croyez ! ne vous servez pas du mot raïna (observez-nous), dites ondhorna (regardez-nous). Obéissez à cet ordre. Un châtiment douloureux attend les infidèles.\n99 Ceux qui possèdent les Écritures, ainsi que les idolâtres, ne veulent pas qu’une faveur quelconque descende sur vous de la part de votre Seigneur ; mais Dieu honore particulièrement de grâces celui qu’il veut ; or il est le maître de grandes faveurs.",
+            "after": "101 Ne sais-tu pas que l’empire du ciel et de la terre appartient à Dieu, et que vous n’avez d’autre protecteur ni de défenseur que lui ?\n102 Voudriez-vous demander à votre prophète (à Mohammed) ce qu’on demandait à Moïse autrefois. Sachez donc que celui qui échange la foi contre l’incrédulité, celui-là quitte le beau milieu du chemin."
+          }
+        },
+        {
+          "reference": "Le bétail (6:115)",
+          "book": "Le bétail",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 6:115",
+          "text": "Les paroles de ton Seigneur sont le comble de la vérité et de la justice. Nul ne peut changer ses paroles. Il entend et sait tout,",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/6/115?translations=31",
+              "label": "Muhammad Hamidullah · 6:115"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-An'am (6:115)",
+          "context": {
+            "before": "113 Laisse les cœurs de ceux qui ne croient pas à la vie future s’arrêter sur ce sentiment et s’y complaire ; laisse-les gagner ce qu’ils gagnent.\n114 Chercherai-je un autre juge que Dieu, ce Dieu qui vous a fait descendre le Koran par parties ? Ceux à qui nous avons donné les Écritures savent bien qu’il a été véritablement envoyé de Dieu. Ne sois donc point de ceux qui doutent.",
+            "after": "116 Si tu obéis au plus grand nombre de ceux qui habitent ce pays-ci, ils s’écarteront du sentier de Dieu ; ils ne suivent que des opinions et ne sont que des menteurs.\n117 Dieu, ton Seigneur, connaît le mieux celui qui s’égare dans sa route ; il connaît le mieux ceux qui sont dans la droite voie."
+          }
+        }
+      ]
+    }
+  }
+}

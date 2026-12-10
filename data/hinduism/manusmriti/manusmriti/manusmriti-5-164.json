@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-5-164-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Threatens disobedient wives with disgrace, animal rebirth and illness.",
+  "passages": [
+    {
+      "reference": "Manusmriti 5.164",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "By violating her duty towards her husband, a wife is disgraced in this world, (after death) she enters the womb of a jackal, and is tormented by diseases (the punishment of) her sin.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:162 Offspring begotten by another man is here not (considered lawful), nor (does offspring begotten) on another man's wife (belong to the begetter), nor is a second husband anywhere prescribed for virtuous women.\n5:163 She who cohabits with a man of higher caste, forsaking her own husband who belongs to a lower one, will become contemptible in this world, and is called a remarried woman (parapurva).",
+        "after": "5:165 She who, controlling her thoughts, words, and deeds, never slights her lord, resides (after death) with her husband (in heaven), and is called a virtuous (wife).\n5:166 In reward of such conduct, a female who controls her thoughts, speech, and actions, gains in this (life) highest renown, and in the next (world) a place near her husband."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace les épouses désobéissantes de disgrâce, de réincarnation animale et de maladies.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 5.164",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "Par son infidélité à son époux, une femme encourt le blâme dans ce monde; (après la mort) elle renaît dans le ventre d'un chacal, ou bien elle est tourmentée par des maladies (en punition) de son crime.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre5.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 5.164",
+          "context": {
+            "before": "5:162 Les enfants nés ici-bas d'un autre (que du mari) ne sont pas (légitimes), ni ceux (qu'un homme) a de la femme d'un autre (n'appartiennent au procréateur) ; en aucun cas il n'est permis aux femmes vertueuses de se remarier.\n5:163 Celle qui délaisse un époux de caste inférieure pour cohabiter avec un (homme) d'une caste supérieure, devient méprisable dans ce monde, et on la désigne sous le nom de « celle qui a eu d'abord un autre époux ».",
+            "after": "5:165 Celle qui, chaste dans ses pensées, ses paroles et son corps, ne trahit jamais son époux, obtient (d'être réunie) à lui dans l'autre monde, et les gens de bien l'appellent une femme vertueuse.\n5:166 Par une telle conduite une femme, chaste dans ses pensées, ses paroles et son corps acquiert ici-bas une excellente renommée, et dans l'autre monde (est réunie) à son époux."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nisa-4-139-144-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Warns believers against taking disbelievers as allies instead of believers.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:139-144)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "139 Those who chose disbelievers for their friends instead of believers! Do they look for power at their hands? Lo! all power appertaineth to Allah\n140 He hath already revealed unto you in the Scripture that, when ye hear the revelations of Allah rejected and derided, (ye) sit not with them (who disbelieve and mock) until they engage in some other conversation. Lo! in that case (if ye stayed) ye would be like unto them. Lo! Allah will gather hypocrites and disbelievers, all together, into hell\n141 Those who wait upon occasion in regard to you and, if a victory cometh unto you from Allah, say: Are we not with you? and if the disbelievers meet with a success say: Had we not the mastery of you, and did we not protect you from the believers? - Allah will judge between you at the Day of Resurrection, and Allah will not give the disbelievers any way (of success) against the believers\n142 Lo! the hypocrites seek to beguile Allah, but it is He Who beguileth them. When they stand up to worship they perform it languidly and to be seen of men, and are mindful of Allah but little\n143 Swaying between this (and that), (belonging) neither to these nor to those. He whom Allah causeth to go astray, thou (O Muhammad) wilt not find a way for him\n144 O ye who believe! Choose not disbelievers for (your) friends in place of believers. Would ye give Allah a clear warrant against you",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "138 Bear unto the hypocrites the tidings that for them there is a painful doom",
+        "after": "145 Lo! the hypocrites (will be) in the lowest deep of the Fire, and thou wilt find no helper for them"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Met en garde contre les alliances avec les incroyants plutôt qu'avec les croyants.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:139-144)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:138-143",
+          "text": "138 À ces hypocrites qui cherchent leurs amis parmi les infidèles plutôt que parmi les croyants : Est-ce pour en acquérir de l’honneur ? L’honneur tout entier appartient à Dieu.\n139 On vous a déjà révélé dans le Koran que, lorsque vous êtes là pour écouter les signes de Dieu, on n’y croit pas ; on les prend en dérision. Gardez-vous donc de vous asseoir avec les infidèles, jusqu’à ce qu’ils parlent sur un autre sujet ; autrement vous deviendriez leurs semblables. Dieu réunira ensemble les hypocrites et les infidèles dans la géhenne.\n140 Ce sont ceux qui attendent les événements. Si Dieu vous accorde la victoire, ils disent : Ne sommes-nous pas avec vous ? Si ce sont les infidèles qui ont du succès, ils disent à ceux-ci : N’avions-nous pas le dessus, et ne vous avons-nous pas protégés contre les croyants ? Dieu jugera entre vous au jour de la résurrection. Il ne donnera pas aux infidèles l’avantage sur les croyants.\n141 Les hypocrites cherchent à tromper Dieu ; c’est Dieu qui les trompera le premier. Quand ils se disposent à faire la prière, ils le font avec nonchalance ; ils en font étalage devant les hommes, mais ils ne pensent que très-peu à Dieu,\n142 Flottant entre l’un et l’autre, n’appartenant ni à ceux-ci ni à ceux-là. Mais celui que Dieu égare ne trouvera pas la route.\n143 Ô croyants ! Ne prenez point d’amis parmi les infidèles plutôt que parmi les croyants. Voulez-vous fournir à Dieu un argument contre vous, un argument irréfragable ?",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/139-144?translations=31",
+              "label": "Muhammad Hamidullah · 4:139–144"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:139-144)",
+          "context": {
+            "before": "137 Annonce aux hypocrites un supplice douloureux ;",
+            "after": "144 Les hypocrites seront au plus bas degré du feu, et tu ne leur verras pas de protecteur."
+          }
+        }
+      ]
+    }
+  }
+}

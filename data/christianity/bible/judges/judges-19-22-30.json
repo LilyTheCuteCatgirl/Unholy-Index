@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-judges-19-22-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["sexual-ethics"],
+  "description": "A man pushes his concubine outside to a crowd, who rape her through the night. In the morning he finds her at the door. He later cuts her body into twelve pieces and sends them throughout Israel.",
+  "passages": [
+    {
+      "reference": "Judges 19:22-30",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:22 As they were making their hearts merry, behold, the men of the city, certain wicked fellows, surrounded the house, beating at the door; and they spoke to the master of the house, the old man, saying, “Bring out the man who came into your house, that we can have sex with him!”\n19:23 The man, the master of the house, went out to them, and said to them, “No, my brothers, please don’t act so wickedly; since this man has come into my house, don’t do this folly.\n19:24 Behold, here is my virgin daughter and his concubine. I will bring them out now. Humble them, and do with them what seems good to you; but to this man don’t do any such folly.”\n19:25 But the men wouldn’t listen to him; so the man grabbed his concubine, and brought her out to them; and they had sex with her, and abused her all night until the morning. When the day began to dawn, they let her go.\n19:26 Then the woman came in the dawning of the day, and fell down at the door of the man’s house where her lord was, until it was light.\n19:27 Her lord rose up in the morning and opened the doors of the house, and went out to go his way; and behold, the woman his concubine had fallen down at the door of the house, with her hands on the threshold.\n19:28 He said to her, “Get up, and let’s get going!” but no one answered. Then he took her up on the donkey; and the man rose up, and went to his place.\n19:29 When he had come into his house, he took a knife and cut up his concubine, and divided her, limb by limb, into twelve pieces, and sent her throughout all the borders of Israel.\n19:30 It was so, that all who saw it said, “Such a deed has not been done or seen from the day that the children of Israel came up out of the land of Egypt to this day! Consider it, take counsel, and speak.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JDG19.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:21 So he brought him into his house, and gave the donkeys fodder. Then they washed their feet, and ate and drank."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un homme livre sa concubine à une foule qui la viole toute la nuit. Le matin, il la trouve devant la porte. Il découpe ensuite son corps en douze morceaux et les envoie à travers Israël.",
+      "passages": [
+        {
+          "reference": "Juges 19:22-30",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:22 Pendant qu’ils étaient à se réjouir, voici, les hommes de la ville, gens pervers, entourèrent la maison, frappèrent à la porte, et dirent au vieillard, maître de la maison: Fais sortir l’homme qui est entré chez toi, pour que nous le connaissions.\n19:23 Le maître de la maison, se présentant à eux, leur dit: Non, mes frères, ne faites pas le mal, je vous prie; puisque cet homme est entré dans ma maison, ne commettez pas cette infamie.\n19:24 Voici, j’ai une fille vierge, et cet homme a une concubine; je vous les amènerai dehors; vous les déshonorerez, et vous leur ferez ce qu’il vous plaira. Mais ne commettez pas sur cet homme une action aussi infâme.\n19:25 Ces gens ne voulurent point l’écouter. Alors l’homme prit sa concubine, et la leur amena dehors. Ils la connurent, et ils abusèrent d’elle toute la nuit jusqu’au matin; puis ils la renvoyèrent au lever de l’aurore.\n19:26 Vers le matin, cette femme alla tomber à l’entrée de la maison de l’homme chez qui était son mari, et elle resta là jusqu’au jour.\n19:27 Et le matin, son mari se leva, ouvrit la porte de la maison, et sortit pour continuer son chemin. Mais voici, la femme, sa concubine, était étendue à l’entrée de la maison, les mains sur le seuil.\n19:28 Il lui dit: Lève-toi, et allons-nous-en. Elle ne répondit pas. Alors le mari la mit sur un âne, et partit pour aller dans sa demeure.\n19:29 Arrivé chez lui, il prit un couteau, saisit sa concubine, et la coupa membre par membre en douze morceaux, qu’il envoya dans tout le territoire d’Israël.\n19:30 Tous ceux qui virent cela dirent: Jamais rien de pareil n’est arrivé et ne s’est vu depuis que les enfants d’Israël sont montés du pays d’Égypte jusqu’à ce jour; prenez la chose à cœur, consultez-vous, et parlez!",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JDG19.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 19:22-30",
+          "context": {
+            "before": "19:21 Il les fit entrer dans sa maison, et il donna du fourrage aux ânes. Les voyageurs se lavèrent les pieds; puis ils mangèrent et burent."
+          }
+        }
+      ]
+    }
+  }
+}

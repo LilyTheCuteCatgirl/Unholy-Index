@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-corinthians-6-14-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "Warns believers against being unequally yoked with unbelievers.",
+  "passages": [
+    {
+      "reference": "2 Corinthians 6:14-17",
+      "book": "2 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:14 Don’t be unequally yoked with unbelievers, for what fellowship do righteousness and iniquity have? Or what fellowship does light have with darkness?\n6:15 What agreement does Christ have with Belial? Or what portion does a believer have with an unbeliever?\n6:16 What agreement does a temple of God have with idols? For you are a temple of the living God. Even as God said, “I will dwell in them and walk in them. I will be their God and they will be my people.”\n6:17 Therefore “‘Come out from among them, and be separate,’ says the Lord. ‘Touch no unclean thing. I will receive you.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2CO06.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:13 Now in return—I speak as to my children—you also open your hearts.",
+        "after": "6:18 I will be to you a Father. You will be to me sons and daughters,’ says the Lord Almighty.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Met en garde les croyants contre les unions inégales avec les non-croyants.",
+      "passages": [
+        {
+          "reference": "2 Corinthiens 6:14-17",
+          "book": "2 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:14 Ne vous mettez pas avec les infidèles sous un joug étranger. Car quel rapport y a-t-il entre la justice et l’iniquité? Ou qu’y a-t-il de commun entre la lumière et les ténèbres?\n6:15 Quel accord y a-t-il entre Christ et Bélial? Ou quelle part a le fidèle avec l’infidèle?\n6:16 Quel rapport y a-t-il entre le temple de Dieu et les idoles? Car nous sommes le temple du Dieu vivant, comme Dieu l’a dit: J’habiterai et je marcherai au milieu d’eux; je serai leur Dieu, et ils seront mon peuple.\n6:17 C’est pourquoi, Sortez du milieu d’eux, et séparez-vous, dit le Seigneur; ne touchez pas à ce qui est impur, et je vous accueillerai.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2CO06.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Corinthians 6:14-17",
+          "context": {
+            "before": "6:13 Rendez-nous la pareille, je vous parle comme à mes enfants, élargissez-vous aussi!",
+            "after": "6:18 Je serai pour vous un père, Et vous serez pour moi des fils et des filles, Dit le Seigneur tout-puissant."
+          }
+        }
+      ]
+    }
+  }
+}

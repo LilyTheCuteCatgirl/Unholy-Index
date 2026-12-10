@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tawbah-9-84-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Forbids Muhammad from praying over specified deceased hypocrites or standing at their graves.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:84)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And never (O Muhammad) pray for one of them who dieth, nor stand by his grave. Lo! they disbelieved in Allah and His messenger, and they died while they were evil-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "82 Then let them laugh a little: they will weep much, as the reward of what they used to earn\n83 If Allah bring thee back (from the campaign) unto a party of them and they ask of thee leave to go out (to fight), then say unto them: Ye shall never more go out with me nor fight with me against a foe. Ye were content with sitting still the first time. So sit still, with the useless",
+        "after": "85 Let not their wealth nor their children please thee! Allah purposeth only to punish them thereby in the world, and that their souls shall pass away while they are disbelievers\n86 And when a surah is revealed (which saith): Believe in Allah and strive along with His messenger, the men of wealth among them still ask leave of thee and say: Suffer us to be with those who sit (at home)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Interdit à Muhammad de prier pour certains hypocrites décédés ou de se tenir devant leurs tombes.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:84)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 9:85",
+          "text": "S’il meurt quelqu’un d’entre eux, ne prie point pour lui, ne t’arrête point sur sa tombe, car ils n’ont point cru en Dieu et à son apôtre, et ils moururent impies.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/9/84?translations=31",
+              "label": "Muhammad Hamidullah · 9:84"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tawbah (9:84)",
+          "context": {
+            "before": "83 Qu’ils rient un peu, un jour ils pleureront beaucoup, en récompense de leurs œuvres.\n84 Si Dieu te ramène du combat, au milieu d’une troupe de ces gens, ils te demanderont la permission d’aller en expédition. Dis-leur : Vous n’irez jamais avec moi, jamais vous n’irez avec moi combattre l’ennemi. La première fois vous avez préféré rester ; restez maintenant avec ceux qui restent.",
+            "after": "86 Que leurs richesses et leurs enfants ne le séduisent pas. Dieu veut les punir par ces dons même dans ce monde ; leurs âmes les quitteront dans leur infidélité.\n87 Lorsque la sourate qui leur enjoignait de croire en Dieu et d’aller à la guerre avec le prophète fut envoyée d’en haut, les plus aisés d’entre eux te sollicitèrent pour être exemptés ; ils te dirent : Laisse-nous ici, nous resterons avec ceux qui restent."
+          }
+        }
+      ]
+    }
+  }
+}

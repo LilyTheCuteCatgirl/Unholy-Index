@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-isra-17-1-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports God's servant being transported between two sanctuaries in one night.",
+  "explanation": "The passage glorifies God for taking his servant by night from the Sacred Mosque to the Farthest Mosque in order to show him signs.",
+  "passages": [
+    {
+      "reference": "Al-Isra (17:1)",
+      "book": "Al-Isra",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Glorified be He Who carried His servant by night from the Inviolable Place of Worship to the Far distant place of worship the neighbourhood whereof We have blessed, that We might show him of Our tokens! Lo! He, only He, is the Hearer, the Seer",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "2 We gave unto Moses the Scripture, and We appointed it a guidance for the children of Israel, saying: Choose no guardian beside Me\n3 (They were) the seed of those whom We carried (in the ship) along with Noah. Lo! he was a grateful slave"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que le serviteur de Dieu est transporté entre deux sanctuaires en une nuit.",
+      "explanation": "Le passage glorifie Dieu pour avoir emmené son serviteur de nuit de la Mosquée sacrée à la Mosquée la plus éloignée afin de lui montrer des signes.",
+      "passages": [
+        {
+          "reference": "Le voyage nocturne (17:1)",
+          "book": "Le voyage nocturne",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 17:1",
+          "text": "Gloire à celui qui a transporté, pendant la nuit, son serviteur du temple sacré de la Mecque au temple éloigné de Jérusalem, dont nous avons béni l’enceinte, pour lui faire voir nos miracles. Dieu entend et voit tout.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/17",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/17/1?translations=31",
+              "label": "Muhammad Hamidullah · 17:1"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Isra (17:1)",
+          "context": {
+            "after": "2 Nous donnâmes à Moïse le Livre de la loi, et nous en avons fait un guide pour les enfants d’Israël. Ne prenez point, leur avons-nous dit, d’autre patron que moi.\n3 O postérité de ceux que nous avons portés dans l’arche avec Noé ! il était un serviteur reconnaissant."
+          }
+        }
+      ]
+    }
+  }
+}

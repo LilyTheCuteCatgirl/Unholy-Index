@@ -1,0 +1,55 @@
+{
+  "id": "islam-quran-al-fath-48-29-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Describes Muhammad's followers as stern toward disbelievers and compassionate among themselves.",
+  "passages": [
+    {
+      "reference": "Al-Fath (48:29)",
+      "book": "Al-Fath",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Muhammad is the messenger of Allah. And those with him are hard against the disbelievers and merciful among themselves. Thou (O Muhammad) seest them bowing and falling prostrate (in worship), seeking bounty from Allah and (His) acceptance. The mark of them is on their foreheads from the traces of prostration. Such is their likeness in the Torah and their likeness in the Gospel - like as sown corn that sendeth forth its shoot and strengtheneth it and riseth firm upon its stalk, delighting the sowers - that He may enrage the disbelievers with (the sight of) them. Allah hath promised, unto such of them as believe and do good works, forgiveness and immense reward",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "27 Allah hath fulfilled the vision for His messenger in very truth. Ye shall indeed enter the Inviolable Place of Worship, if Allah will, secure, (having your hair) shaven and cut, not fearing. But He knoweth that which ye know not, and hath given you a near victory beforehand\n28 He it is Who hath sent His messenger with the guidance and the religion of truth, that He may cause it to prevail over all religion. And Allah sufficeth as a Witness"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les disciples de Muhammad comme durs envers les incroyants et compatissants entre eux.",
+      "passages": [
+        {
+          "reference": "La victoire (48:29)",
+          "book": "La victoire",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 48:29",
+          "text": "Mohammed est l’envoyé de Dieu ; ses compagnons sont terribles aux infidèles et pleins de tendresse entre eux ; tu les verras agenouillés, prosternés, rechercher la faveur de Dieu et sa satisfaction ; sur leurs fronts vous verrez une marque, trace de leur dévotion. Voici à quoi les comparent le Pentateuque et l’Évangile : Ils sont comme cette semence qui a poussé ; elle grandit, elle grossit et s’affermit sur sa tige ; elle réjouit le laboureur. Tels ils sont, afin que les infidèles en conçoivent du dépit. Dieu a promis à ceux qui croient et pratiquent les bonnes œuvres, le pardon des péchés et une récompense généreuse.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/48",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/48/29?translations=31",
+              "label": "Muhammad Hamidullah · 48:29"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Fath (48:29)",
+          "context": {
+            "before": "27 Dieu a réalisé ce songe de l’apôtre quand il lui fit entendre ces paroles : Vous entrerez dans l’oratoire sacré, s’il plait à Dieu, sains et sauts, la tête rasée et les cheveux coupes court ; vous y entrerez sans crainte. Dieu sait ce que vous ignorez. En outre, il vous a réservé une victoire qui suivra sans retard.\n28 C’est lui qui a envoyé son apôtre muni de la direction et de la véritable religion, pour l’élever au-dessus de toutes les religions. Le témoignage de Dieu te suffit."
+          }
+        }
+      ]
+    }
+  }
+}

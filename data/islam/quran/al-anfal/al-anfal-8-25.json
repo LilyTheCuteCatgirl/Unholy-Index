@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-anfal-8-25-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Warns of a trial or affliction that will not strike only the wrongdoers among the community.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:25)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And guard yourselves against a chastisement which cannot fall exclusively on those of you who are wrong-doers, and know that Allah is severe in punishment",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "23 Had Allah known of any good in them He would have made them hear, but had He made them hear they would have turned away, averse\n24 O ye who believe! Obey Allah, and the messenger when He calleth you to that which quickeneth you, and know that Allah cometh in between the man and his own heart, and that He it is unto Whom ye will be gathered",
+        "after": "26 And remember, when ye were few and reckoned feeble in the land, and were in fear lest men should extirpate you, how He gave you refuge, and strengthened you with His help, and made provision of good things for you, that haply ye might be thankful\n27 O ye who believe! Betray not Allah and His messenger, nor knowingly betray your trusts"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Avertit d'une épreuve qui ne frappera pas uniquement les fautifs de la communauté.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:25)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 8:25",
+          "text": "Redoutez la tentation : Les injustes ne seront pas les seuls qu’elle atteindra, et sachez que Dieu est terrible dans ses châtiments.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/8/25?translations=31",
+              "label": "Muhammad Hamidullah · 8:25"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anfal (8:25)",
+          "context": {
+            "before": "23 Si Dieu leur eût connu quelque bonne disposition, il leur aurait donné l’ouïe ; mais, s’ils l’avaient, ils se détourneraient et s’éloigneraient de lui.\n24 Ô croyants ! Répondez à l’appel de Dieu et du prophète quand il vous appelle à ce qui vous fait vivre, et sachez que Dieu se glisse entre l’homme et son cœur, et que vous serez un jour rassemblés autour de lui.",
+            "after": "26 Souvenez-vous que, faibles et en petit nombre dans cette contrée, vous craigniez d’être exterminés par vos ennemis ; mais Dieu vous a donné un asile, il vous a protégés de son secours, et a pourvu à votre subsistance. Peut-être lui rendrez-vous des actions de grâces.\n27 Ô croyants ! Gardez-vous de tromper Dieu et le prophète. N’usez pas de fraude dans vos engagements, puisque vous êtes instruits."
+          }
+        }
+      ]
+    }
+  }
+}

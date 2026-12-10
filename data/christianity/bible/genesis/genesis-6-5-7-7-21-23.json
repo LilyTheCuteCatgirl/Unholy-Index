@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-6-5-7-7-21-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty", "mass-killing"],
+  "description": "God destroys nearly all land-dwelling humans and animals in the flood.",
+  "passages": [
+    {
+      "reference": "Genesis 6:5-7, 7:21-23",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:5 The LORD saw that the wickedness of man was great on the earth, and that every imagination of the thoughts of man’s heart was continually only evil.\n6:6 The LORD was sorry that he had made man on the earth, and it grieved him in his heart.\n6:7 The LORD said, “I will destroy man whom I have created from the surface of the ground—man, along with animals, creeping things, and birds of the sky—for I am sorry that I have made them.”\n7:21 All flesh died that moved on the earth, including birds, livestock, animals, every creeping thing that creeps on the earth, and every man.\n7:22 All on the dry land, in whose nostrils was the breath of the spirit of life, died.\n7:23 Every living thing was destroyed that was on the surface of the ground, including man, livestock, creeping things, and birds of the sky. They were destroyed from the earth. Only Noah was left, and those who were with him in the ship.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:4 The Nephilim were on the earth in those days, and also after that, when God’s sons came in to men’s daughters and had children with them. Those were the mighty men who were of old, men of renown.",
+        "after": "7:24 The waters flooded the earth one hundred fifty days."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu détruit presque tous les humains et animaux terrestres lors du déluge.",
+      "passages": [
+        {
+          "reference": "Genèse 6:5-7, 7:21-23",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:5 L’Éternel vit que la méchanceté des hommes était grande sur la terre, et que toutes les pensées de leur cœur se portaient chaque jour uniquement vers le mal.\n6:6 L’Éternel se repentit d’avoir fait l’homme sur la terre, et il fut affligé en son cœur.\n6:7 Et l’Éternel dit: J’exterminerai de la face de la terre l’homme que j’ai créé, depuis l’homme jusqu’au bétail, aux reptiles, et aux oiseaux du ciel; car je me repens de les avoir faits.\n7:21 Tout ce qui se mouvait sur la terre périt, tant les oiseaux que le bétail et les animaux, tout ce qui rampait sur la terre, et tous les hommes.\n7:22 Tout ce qui avait respiration, souffle de vie dans ses narines, et qui était sur la terre sèche, mourut.\n7:23 Tous les êtres qui étaient sur la face de la terre furent exterminés, depuis l’homme jusqu’au bétail, aux reptiles et aux oiseaux du ciel: ils furent exterminés de la terre. Il ne resta que Noé, et ce qui était avec lui dans l’arche.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 6:5-7, 7:21-23",
+          "context": {
+            "before": "6:4 Les géants étaient sur la terre en ces temps-là, après que les fils de Dieu furent venus vers les filles des hommes, et qu’elles leur eurent donné des enfants: ce sont ces héros qui furent fameux dans l’antiquité.",
+            "after": "7:24 Les eaux furent grosses sur la terre pendant cent cinquante jours."
+          }
+        }
+      ]
+    }
+  }
+}

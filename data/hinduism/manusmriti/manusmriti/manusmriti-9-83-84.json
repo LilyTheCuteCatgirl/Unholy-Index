@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-9-83-84-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["women-rights"],
+  "description": "Permits confining or repudiating a replaced wife who leaves angrily, and fines forbidden outings.",
+  "passages": [
+    {
+      "reference": "Manusmriti 9.83-84",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "9:83 A wife who, being superseded, in anger departs from (her husband's) house, must either be instantly confined or cast off in the presence of the family.\n9:84 But she who, though having been forbidden, drinks spirituous liquor even at festivals, or goes to public spectacles or assemblies, shall be fined six krishnalas.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:81 A barren wife may be superseded in the eighth year, she whose children (all) die in the tenth, she who bears only daughters in the eleventh, but she who is quarrelsome without delay.\n9:82 But a sick wife who is kind (to her husband) and virtuous in her conduct, may be superseded (only) with her own consent and must never be disgraced.",
+        "after": "9:85 If twice-born men wed women of their own and of other (lower castes), the seniority, honour, and habitation of those (wives) must be (settled) according to the order of the castes (varna).\n9:86 Among all (twice-born men) the wife of equal caste alone, not a wife of a different caste by any means, shall personally attend her husband and assist him in his daily sacred rites."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Autorise l'enfermement ou la répudiation d'une épouse remplacée qui part, et sanctionne certaines sorties interdites.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 9.83-84",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "9:83 Une femme remplacée qui quitte la maison (conjugale) en colère doit être immédiatement enfermée ou répudiée en présence de (sa) famille.\n9:84 Mais celle qui, malgré la défense, boit des liqueurs même à une fête, ou fréquente les spectacles et les réunions, sera punie d'une amende de six krichnalas.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre9.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 9.83-84",
+          "context": {
+            "before": "9:81 Une (femme) stérile peut être remplacée la huitième année, une (femme) dont tous les enfants sont morts la dixième, une (femme) qui n'enfante que des filles la onzième; mais celle qui est acariâtre (peut être remplacée) immédiatement.\n9:82 Mais une (femme) malade qui est bonne et vertueuse clans sa conduite ne peut être remplacée qu'avec son consentement, et ne doit jamais être traitée sans respect.",
+            "after": "9:85 Si les Dvidjas épousent des femmes de leur (caste) ou d'une autre (caste), la préséance, les honneurs et le logement de ces (femmes) doivent être (déterminés) d'après l'ordre de leur caste.\n9:86 Parmi tous (les Dvidjas, c'est) la (femme) de même (caste) et non jamais celle d'une autre caste qui doit remplir auprès de l'époux le service du corps, et (l'assister) dans les devoirs religieux de tous les jours."
+          }
+        }
+      ]
+    }
+  }
+}

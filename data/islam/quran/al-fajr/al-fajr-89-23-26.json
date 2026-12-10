@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-fajr-89-23-26-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes hell brought forth and divine punishment and binding unmatched by others.",
+  "passages": [
+    {
+      "reference": "Al-Fajr (89:23-26)",
+      "book": "Al-Fajr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "23 And hell is brought near that day; on that day man will remember, but how will the remembrance (then avail him)\n24 He will say: Ah, would that I had sent before me (some provision) for my life\n25 None punisheth as He will punish on that day\n26 None bindeth as He then will bind",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22 And thy Lord shall come with angels, rank on rank",
+        "after": "27 But ah! thou soul at peace"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit l'apparition de l'enfer et un châtiment divin et des liens sans équivalent.",
+      "passages": [
+        {
+          "reference": "Le point du jour (89:23-26)",
+          "book": "Le point du jour",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 89:24-26",
+          "text": "24 Lorsqu’on avancera la géhenne qui doit engloutir les criminels ; oh ! alors l’homme réfléchira ; mais à quoi lui servira alors de réfléchir ?\n25 Il s’écrira : Plût à Dieu que j’eusse fait le bien durant ma vie ! Ce jour-là, nul ne saurait punir comme Dieu.\n26 Nul ne saurait charger de chaînes comme Dieu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/89",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/89/23-26?translations=31",
+              "label": "Muhammad Hamidullah · 89:23–26"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Fajr (89:23-26)",
+          "context": {
+            "before": "22 Oui, lorsque la terre sera réduite en menues parcelles ;\n23 Lorsque ton Seigneur viendra, et que les anges formeront les rangs ;",
+            "after": "27 Et quant à toi, ô âme du fidèle ! Rassurée sur ton sort,\n28 Retourne auprès de Dieu, satisfaite de ta récompense, et agréable à Dieu ;"
+          }
+        }
+      ]
+    }
+  }
+}

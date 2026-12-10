@@ -1,0 +1,55 @@
+{
+  "id": "islam-quran-al-mujadilah-58-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Describes believers as not loving those who oppose God and his messenger, even close relatives.",
+  "passages": [
+    {
+      "reference": "Al-Mujadilah (58:22)",
+      "book": "Al-Mujadilah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Thou wilt not find folk who believe in Allah and the Last Day loving those who oppose Allah and His messenger, even though they be their fathers or their sons or their brethren or their clan. As for such, He hath written faith upon their hearts and hath strengthened them with a Spirit from Him, and He will bring them into Gardens underneath which rivers flow, wherein they will abide. Allah is well pleased with them, and they are well pleased with Him. They are Allah's party. Lo! is it not Allah's party who are the successful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20 Lo! those who oppose Allah and His messenger, they will be among the lowest\n21 Allah hath decreed: Lo! I verily shall conquer, I and My messengers. Lo! Allah is Strong, Almighty"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les croyants comme n'aimant pas ceux qui s'opposent à Dieu et à son messager, même leurs proches.",
+      "passages": [
+        {
+          "reference": "La plaideuse (58:22)",
+          "book": "La plaideuse",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 58:22",
+          "text": "Vous ne verrez aucun de ceux qui croient en Dieu et au jour dernier aimer l’infidèle qui est rebelle à Dieu et au prophète, fût-ce un père, un fils, un frère, un allié. Dieu a gravé la foi dans leurs cœurs, il(s) les inspire. Il les introduira dans les jardins de délices arrosés par des cours d’eau. Ils y demeureront éternellement. Dieu est satisfait d’eux, et ils sont satisfaits de Dieu ; ils forment le parti de Dieu : c’est le parti de Dieu qui doit prospérer.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/58",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/58/22?translations=31",
+              "label": "Muhammad Hamidullah · 58:22"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Mujadilah (58:22)",
+          "context": {
+            "before": "20 Satan s’est emparé d’eux et leur a fait perdre le souvenir de Dieu. Ils forment le parti de Satan ; c’est le parti de Satan qui est perdu.\n21 Ceux qui luttent contre Dieu et le prophète seront livrés au mépris. Dieu a écrit d’avance cet arrêt : J’aurai le dessus et mes envoyés aussi. Dieu est fort et puissant."
+          }
+        }
+      ]
+    }
+  }
+}

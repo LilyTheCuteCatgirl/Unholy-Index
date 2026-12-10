@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-numbers-22-28-30-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports God enabling Balaam's donkey to speak with him.",
+  "explanation": "God opens the donkey's mouth; it questions Balaam about his treatment of it, and Balaam replies.",
+  "passages": [
+    {
+      "reference": "Numbers 22:28-30",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:28 The LORD opened the mouth of the donkey, and she said to Balaam, “What have I done to you, that you have struck me these three times?”\n22:29 Balaam said to the donkey, “Because you have mocked me, I wish there were a sword in my hand, for now I would have killed you.”\n22:30 The donkey said to Balaam, “Am I not your donkey, on which you have ridden all your life long until today? Was I ever in the habit of doing so to you?” He said, “No.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM22.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22:26 The LORD’s angel went further, and stood in a narrow place, where there was no way to turn either to the right hand or to the left.\n22:27 The donkey saw the LORD’s angel, and she lay down under Balaam. Balaam’s anger burned, and he struck the donkey with his staff.",
+        "after": "22:31 Then the LORD opened the eyes of Balaam, and he saw the LORD’s angel standing in the way, with his sword drawn in his hand; and he bowed his head, and fell on his face.\n22:32 The LORD’s angel said to him, “Why have you struck your donkey these three times? Behold, I have come out as an adversary, because your way is perverse before me."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Dieu permet à l'ânesse de Balaam de lui parler.",
+      "explanation": "Dieu ouvre la bouche de l'ânesse ; elle interroge Balaam sur la manière dont il la traite, et Balaam lui répond.",
+      "passages": [
+        {
+          "reference": "Nombres 22:28-30",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:28 L’Éternel ouvrit la bouche de l’ânesse, et elle dit à Balaam: Que t’ai-je fait, pour que tu m’aies frappée déjà trois fois?\n22:29 Balaam répondit à l’ânesse: C’est parce que tu t’es moquée de moi; si j’avais une épée dans la main, je te tuerais à l’instant.\n22:30 L’ânesse dit à Balaam: Ne suis-je pas ton ânesse, que tu as de tout temps montée jusqu’à ce jour? Ai-je l’habitude de te faire ainsi? Et il répondit: Non.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM22.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 22:28-30",
+          "context": {
+            "before": "22:26 L’ange de l’Éternel passa plus loin, et se plaça dans un lieu où il n’y avait point d’espace pour se détourner à droite ou à gauche.\n22:27 L’ânesse vit l’ange de l’Éternel, et elle s’abattit sous Balaam. La colère de Balaam s’enflamma, et il frappa l’ânesse avec un bâton.",
+            "after": "22:31 L’Éternel ouvrit les yeux de Balaam, et Balaam vit l’ange de l’Éternel qui se tenait sur le chemin, son épée nue dans la main; et il s’inclina, et se prosterna sur son visage.\n22:32 L’ange de l’Éternel lui dit: Pourquoi as-tu frappé ton ânesse déjà trois fois? Voici, je suis sorti pour te résister, car c’est un chemin de perdition qui est devant moi."
+          }
+        }
+      ]
+    }
+  }
+}

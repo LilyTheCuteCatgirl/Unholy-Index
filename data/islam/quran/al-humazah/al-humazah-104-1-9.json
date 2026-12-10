@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-humazah-104-1-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Threatens slanderers and wealth-hoarders with a crushing fire that reaches the hearts and closes around them.",
+  "passages": [
+    {
+      "reference": "Al-Humazah (104:1-9)",
+      "book": "Al-Humazah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 Woe unto every slandering traducer\n2 Who hath gathered wealth (of this world) and arranged it\n3 He thinketh that his wealth will render him immortal\n4 Nay, but verily he will be flung to the Consuming One\n5 Ah, what will convey unto thee what the Consuming One is\n6 (It is) the fire of Allah, kindled\n7 Which leapeth up over the hearts (of men)\n8 Lo! it is closed in on them\n9 In outstretched columns",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace les calomniateurs et accumulateurs de richesses d'un feu écrasant atteignant les cœurs et les enfermant.",
+      "passages": [
+        {
+          "reference": "Le diffamateur (104:1-9)",
+          "book": "Le diffamateur",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 104:1-9",
+          "text": "1 Malheur à tout DIFFAMATEUR médisant,\n2 Qui ramasse des richesses et les garde pour l’avenir !\n3 Il s’imagine que ses trésors le feront vivre éternellement.\n4 Assurément il sera précipité dans Al-hotama.\n5 Qui est-ce qui t’apprendra ce que c’est qu’Al-hotama ?\n6 C’est le feu de Dieu, le feu allumé\n7 Qui envahira le cœur des réprouvés.\n8 Et les entourera comme une voûte\n9 Qui repose étendue sur des colonnes.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/104",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/104/1-9?translations=31",
+              "label": "Muhammad Hamidullah · 104:1–9"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Humazah (104:1-9)"
+        }
+      ]
+    }
+  }
+}

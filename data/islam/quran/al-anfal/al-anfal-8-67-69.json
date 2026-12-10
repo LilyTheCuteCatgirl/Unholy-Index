@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-anfal-8-67-69-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Criticizes taking prisoners before sufficiently subduing the enemy and permits acquired spoils.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:67-69)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "67 It is not for any prophet to have captives until he hath made slaughter in the land. Ye desire the lure of this world and Allah desireth (for you) the Hereafter, and Allah is Mighty, Wise\n68 Had it not been for an ordinance of Allah which had gone before, an awful doom had come upon you on account of what ye took\n69 Now enjoy what ye have won, as lawful and good, and keep your duty to Allah. Lo! Allah is Forgiving, Merciful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "65 O Prophet! Exhort the believers to fight. If there be of you twenty steadfast they shall overcome two hundred, and if there be of you a hundred (steadfast) they shall overcome a thousand of those who disbelieve, because they (the disbelievers) are a folk without intelligence\n66 Now hath Allah lightened your burden, for He knoweth that there is weakness in you. So if there be of you a steadfast hundred they shall overcome two hundred, and if there be of you a thousand (steadfast) they shall overcome two thousand by permission of Allah. Allah is with the steadfast",
+        "after": "70 O Prophet! Say unto those captives who are in your hands: If Allah knoweth any good in your hearts He will give you better than that which hath been taken from you, and will forgive you. Lo! Allah is Forgiving, Merciful\n71 And if they would betray thee, they betrayed Allah before, and He gave (thee) power over them. Allah is Knower, Wise"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Critique la prise de prisonniers avant d'avoir suffisamment soumis l'ennemi et autorise le butin acquis.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:67-69)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 8:68-70",
+          "text": "68 Il n’a jamais été donné à un prophète de faire des prisonniers sans commettre de grands massacres sur la terre. Vous désirez le bien de ce monde, et Dieu veut vous donner ceux de l’autre. Il est puissant et sage.\n69 Si une permission de Dieu n’avait pas eu lieu précédemment, vous auriez expié ce que vous avez pris par un châtiment douloureux.\n70 Nourrissez-vous des biens licites enlevés aux ennemis, et craignez le Seigneur. Il est clément et miséricordieux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/8/67-69?translations=31",
+              "label": "Muhammad Hamidullah · 8:67–69"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anfal (8:67-69)",
+          "context": {
+            "before": "66 O prophète ! Excite les croyants au combat. Vingt hommes fermes d’entre eux terrasseront deux cents infidèles. Cent en mettront mille en fuite, parce que les infidèles ne comprennent rien.\n67 Voilà que Dieu vous allège votre tache ; il sait combien vous êtes faibles. Cent hommes fermes d’entre vous vaincront deux cents ennemis, et mille triompheront de deux mille par la permission de Dieu, qui est avec les hommes fermes.",
+            "after": "71 Ô prophète ! Dis aux captifs qui sont entre vos mains : Si Dieu voit de la droiture dans vos cœurs, il vous donnera des richesses plus précieuses que celles qu’on vous a enlevées, et il vous pardonnera, parce qu’il est clément et miséricordieux.\n72 Mais s’ils (les captifs) veulent être perfides ; or ils avaient déjà été perfides envers Dieu ; tu sais que Dieu te les a livrés, et Dieu est savant et sage."
+          }
+        }
+      ]
+    }
+  }
+}

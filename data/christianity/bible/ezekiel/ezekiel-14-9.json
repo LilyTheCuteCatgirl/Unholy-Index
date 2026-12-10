@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-ezekiel-14-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["deception"],
+  "description": "God says that if a prophet is deceived, he has deceived that prophet and will destroy him.",
+  "passages": [
+    {
+      "reference": "Ezekiel 14:9",
+      "book": "Ezekiel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“‘“If the prophet is deceived and speaks a word, I, the LORD, have deceived that prophet, and I will stretch out my hand on him, and will destroy him from among my people Israel.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EZK14.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:7 “‘“For everyone of the house of Israel, or of the strangers who live in Israel, who separates himself from me and takes his idols into his heart, and puts the stumbling block of his iniquity before his face, and comes to the prophet to inquire for himself of me, I the LORD will answer him by myself.\n14:8 I will set my face against that man and will make him an astonishment, for a sign and a proverb, and I will cut him off from among my people. Then you will know that I am the LORD.",
+        "after": "14:10 They will bear their iniquity. The iniquity of the prophet will be even as the iniquity of him who seeks him,\n14:11 that the house of Israel may no more go astray from me, neither defile themselves any more with all their transgressions; but that they may be my people, and I may be their God,” says the Lord GOD.’”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu déclare avoir trompé le prophète induit en erreur et annonce sa destruction.",
+      "passages": [
+        {
+          "reference": "Ézékiel 14:9",
+          "book": "Ézékiel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Si le prophète se laisse séduire, s’il prononce une parole, c’est moi, l’Éternel, qui aurai séduit ce prophète; j’étendrai ma main contre lui, et je le détruirai du milieu de mon peuple d’Israël.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EZK14.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezekiel 14:9",
+          "context": {
+            "before": "14:7 Car tout homme de la maison d’Israël, ou des étrangers séjournant en Israël, qui s’est éloigné de moi, qui porte ses idoles dans son cœur, et qui attache les regards sur ce qui l’a fait tomber dans son iniquité, s’il vient s’adresser au prophète pour me consulter par lui, moi, l’Éternel, je lui répondrai par moi.\n14:8 Je tournerai ma face contre cet homme, je ferai de lui un signe et un sujet de sarcasme, et je l’exterminerai du milieu de mon peuple. Et vous saurez que je suis l’Éternel.",
+            "after": "14:10 Ils porteront ainsi la peine de leur iniquité; la peine du prophète sera comme la peine de celui qui consulte,\n14:11 afin que la maison d’Israël ne s’égare plus loin de moi, et qu’elle ne se souille plus par toutes ses transgressions. Alors ils seront mon peuple, et je serai leur Dieu, dit le Seigneur, l’Éternel."
+          }
+        }
+      ]
+    }
+  }
+}

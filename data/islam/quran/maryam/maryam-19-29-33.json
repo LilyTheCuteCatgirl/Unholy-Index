@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-maryam-19-29-33-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Jesus speaking intelligibly while still in the cradle.",
+  "explanation": "The infant answers those questioning Mary and identifies himself as God's servant and a prophet, with obligations of prayer and charity.",
+  "passages": [
+    {
+      "reference": "Maryam (19:29-33)",
+      "book": "Maryam",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "29 Then she pointed to him. They said: How can we talk to one who is in the cradle, a young boy\n30 He spake: Lo! I am the slave of Allah. He hath given me the Scripture and hath appointed me a Prophet\n31 And hath made me blessed wheresoever I may be, and hath enjoined upon me prayer and almsgiving so long as I remain alive\n32 And (hath made me) dutiful toward her who bore me, and hath not made me arrogant, unblest\n33 Peace on me the day I was born, and the day I die, and the day I shall be raised alive",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "28 O sister of Aaron! Thy father was not a wicked man nor was thy mother a harlot",
+        "after": "34 Such was Jesus, son of Mary: (this is) a statement of the truth concerning which they doubt"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus parle intelligiblement alors qu'il est encore au berceau.",
+      "explanation": "Le nourrisson répond à ceux qui interrogent Marie et se présente comme serviteur de Dieu et prophète, tenu à la prière et à l'aumône.",
+      "passages": [
+        {
+          "reference": "Marie (19:29-33)",
+          "book": "Marie",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 19:30-34",
+          "text": "30 Marie leur montra du doigt l’enfant, afin qu’ils l’interrogeassent : Comment, dirent-ils, parlerons-nous à un enfant au berceau ?\n31 — Je suis le serviteur de Dieu, leur dit Jésus, il m’a donné le Livre et m’a constitué prophète.\n32 Il a voulu que je sois béni partout où je me trouverai ; il m’a recommandé de faire la prière et l’aumône tant que je vivrai ;\n33 D’être pieux envers ma mère. Il ne permettra pas que je sois rebelle et abject.\n34 La paix sera sur moi au jour ou je naquis et au jour ou je mourrai, et au jour ou je serai ressuscite.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/19",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/19/29-33?translations=31",
+              "label": "Muhammad Hamidullah · 19:29–33"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Maryam (19:29-33)",
+          "context": {
+            "before": "29 O sœur d’Aaron ! ton père n’était pas un homme méchant, ni ta mère une femme dissolue.",
+            "after": "35 C’était Jésus, fils de Marie, pour parler la parole de la vérité, celui sur lequel ils élèvent des doutes."
+          }
+        }
+      ]
+    }
+  }
+}

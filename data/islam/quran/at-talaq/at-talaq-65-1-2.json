@@ -1,0 +1,55 @@
+{
+  "id": "islam-quran-at-talaq-65-1-2-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["women-rights"],
+  "description": "Regulates husbands' divorce of wives and decisions to retain or separate from them.",
+  "passages": [
+    {
+      "reference": "At-Talaq (65:1-2)",
+      "book": "At-Talaq",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 O Prophet! When ye (men) put away women, put them away for their (legal) period and reckon the period, and keep your duty to Allah, your Lord. Expel them not from their houses nor let them go forth unless they commit open immorality. Such are the limits (imposed by) Allah; and whoso transgresseth Allah's limits, he verily wrongeth his soul. Thou knowest not: it may be that Allah will afterward bring some new thing to pass\n2 Then, when they have reached their term, take them back in kindness or part from them in kindness, and call to witness two just men among you, and keep your testimony upright for Allah. Whoso believeth in Allah and the Last Day is exhorted to act thus. And whosoever keepeth his duty to Allah, Allah will appoint a way out for him",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "3 And will provide for him from (a quarter) whence he hath no expectation. And whosoever putteth his trust in Allah, He will suffice him. Lo! Allah bringeth His command to pass. Allah hath set a measure for all things\n4 And for such of your women as despair of menstruation, if ye doubt, their period (of waiting) shall be three months, along with those who have it not. And for those with child, their period shall be till they bring forth their burden. And whosoever keepeth his duty to Allah, He maketh his course easy for him"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Réglemente le divorce prononcé par les maris et leur décision de garder ou quitter leurs épouses.",
+      "passages": [
+        {
+          "reference": "Le divorce (65:1-2)",
+          "book": "Le divorce",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 65:1-2",
+          "text": "1 O prophète ! ne répudiez vos femmes qu’au terme marqué ; comptez les jours exactement. Avant ce temps vous ne pouvez ni les chasser de vos maisons, ni les en laisser sortir, à moins qu’elles n’aient commis un adultère prouvé. Tels sont les préceptes de Dieu ; celui qui les transgresse se perd lui-même. Vous ne savez pas si Dieu ne fera pas surgir quelque circonstance qui vous réconciliera avec elles.\n2 Lorsqu’elles auront attendu le terme prescrit, vous pouvez, les retenir avec bienveillance ou vous en séparer avec bienveillance. Appelez des témoins équitables, choisis parmi vous ; que le témoignage soit fait devant Dieu. Voilà ce qui est prescrit à ceux qui croient en lui ainsi qu’au jour du jugement. Dieu procurera à celui qui le craint une issue favorable, et le nourrira de dons qu’il ne s’imaginait pas.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/65",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/65/1-2?translations=31",
+              "label": "Muhammad Hamidullah · 65:1–2"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Talaq (65:1-2)",
+          "context": {
+            "after": "3 Dieu suffira à celui qui met sa confiance en lui. Dieu mène ses arrêts à bonne fin. Dieu a assigné un terme à toutes choses.\n4 Quant aux femmes qui n’espèrent plus (à cause de leur âge) d’avoir leurs règles, quoique vous n’en soyez pas sûrs, le terme est également de trois mois ; le même est prescrit pour celles qui n’ont point encore eu leurs mois ; pour les femmes grosses, attendez qu’elles aient accouché. Dieu aplanira ces difficultés à celui qui le craint."
+          }
+        }
+      ]
+    }
+  }
+}

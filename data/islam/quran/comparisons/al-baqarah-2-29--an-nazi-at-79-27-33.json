@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-al-baqarah-2-29--an-nazi-at-79-27-33-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "Earth's creation and preparation are placed differently relative to the heavens.",
+  "explanation": "Al-Baqarah describes creating what is on Earth before forming the seven heavens. An-Nazi'at describes building heaven before spreading Earth and bringing forth its water and pasture.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:29)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "He it is Who created for you all that is in the earth. Then turned He to the heaven, and fashioned it as seven heavens. And He is knower of all things",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "27 Those who break the covenant of Allah after ratifying it, and sever that which Allah ordered to be joined, and (who) make mischief in the earth: Those are they who are the losers\n28 How disbelieve ye in Allah when ye were dead and He gave life to you! Then He will give you death, then life again, and then unto Him ye will return",
+        "after": "30 And when thy Lord said unto the angels: Lo! I am about to place a viceroy in the earth, they said: Wilt thou place therein one who will do harm therein and will shed blood, while we, we hymn Thy praise and sanctify Thee? He said: Surely I know that which ye know not\n31 And He taught Adam all the names, then showed them to the angels, saying: Inform Me of the names of these, if ye are truthful"
+      }
+    },
+    {
+      "reference": "An-Nazi'at (79:27-33)",
+      "book": "An-Nazi'at",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "27 Are ye the harder to create, or is the heaven that He built\n28 He raised the height thereof and ordered it\n29 And He made dark the night thereof, and He brought forth the morn thereof\n30 And after that He spread the earth\n31 And produced therefrom the water thereof and the pasture thereof\n32 And He made fast the hills\n33 A provision for you and for your cattle",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "26 Lo! herein is indeed a lesson for him who feareth",
+        "after": "34 But when the great disaster cometh"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La création et l'aménagement de la terre sont placés différemment par rapport aux cieux.",
+      "explanation": "Al-Baqarah décrit la création de ce qui est sur terre avant la formation des sept cieux. An-Nazi'at décrit la construction du ciel avant l'étendue de la terre et l'apparition de son eau et de ses pâturages.",
+      "passages": [
+        {
+          "reference": "La vache (2:29)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:27",
+          "text": "C’est lui qui a créé pour vous tout ce qui est sur la terre ; Cette œuvre terminée, il se porta avec fermeté vers le ciel et en forma avec toute la perfection sept cieux, lui qui s’entend en toutes choses.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/29?translations=31",
+              "label": "Muhammad Hamidullah · 2:29"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:29)",
+          "context": {
+            "before": "25 Les méchants, qui brisent le pacte du Seigneur conclu antérieurement, qui séparent ce que Dieu avait ordonné de conserver uni, qui commettent des désordres sur la terre : Ceux-là sont des malheureux.\n26 Comment pouvez-vous être ingrats envers Dieu, vous qui étiez morts et à qui il a rendu la vie, envers Dieu qui vous fera mourir, qui plus tard vous fera revivre de nouveau, et auprès duquel vous retournerez un jour ?",
+            "after": "28 Lorsque Dieu dit aux anges : Je vais établir un vicaire sur la terre, les anges répondirent : Vas-tu placer sur terre un être qui y commettra des désordres et répande le sang, pendant que nous célébrons tes louanges et te glorifions et proclamons sans cesse ta sainteté ? —Je sais, répondit le Seigneur, ce que vous ne savez pas.\n29 Dieu apprit à Adam les noms de tous les êtres, puis, les amenant devant les anges, il leur dit : Nommez-les-moi, si vous êtes sincères."
+          }
+        },
+        {
+          "reference": "Les anges qui arrachent les âmes (79:27-33)",
+          "book": "Les anges qui arrachent les âmes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 79:27-33",
+          "text": "27 Est-ce vous qu’il était plus difficile de créer, ou bien de bâtir le ciel ?\n28 C’est Dieu qui l’a construit ; il éleva haut son sommet, et lui donna une forme parfaite.\n29 Il a donné les ténèbres à sa nuit, et il fit luire son jour,\n30 Et puis il étendit la terre.\n31 Il en a fait jaillir ses eaux et germer ses pâturages.\n32 Il a amarré les montagnes,\n33 Tout pour votre jouissance et celle de vos troupeaux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/79",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/79/27-33?translations=31",
+              "label": "Muhammad Hamidullah · 79:27–33"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nazi'at (79:27-33)",
+          "context": {
+            "before": "26 Il y a dans ceci un enseignement pour quiconque a de la crainte de Dieu.",
+            "after": "34 Et lorsque le grand bouleversement arrivera,"
+          }
+        }
+      ]
+    }
+  }
+}

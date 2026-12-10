@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-anfal-8-15-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Threatens divine wrath and hell for retreating from battle except for tactical reasons.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:15-16)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "15 O ye who believe! When ye meet those who disbelieve in battle, turn not your backs to them\n16 Whoso on that day turneth his back to them, unless manoeuvring for battle or intent to join a company, he truly hath incurred wrath from Allah, and his habitation will be hell, a hapless journey's end",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13 That is because they opposed Allah and His messenger. Whoso opposeth Allah and His messenger, (for him) lo! Allah is severe in punishment\n14 That (is the award), so taste it, and (know) that for disbelievers is the torment of the Fire",
+        "after": "17 Ye (Muslims) slew them not, but Allah slew them. And thou (Muhammad) threwest not when thou didst throw, but Allah threw, that He might test the believers by a fair test from Him. Lo! Allah is Hearer, Knower\n18 That (is the case); and (know) that Allah (it is) Who maketh weak the plan of disbelievers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace de colère divine et d'enfer pour la retraite au combat, sauf raisons tactiques.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:15-16)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 8:15-16",
+          "text": "15 Ô croyants ! Lorsque vous rencontrerez l’armée ennemie marchant en ordre, ne prenez pas la fuite.\n16 Quiconque tournera le dos au jour du combat, à moins que ce ne soit pour revenir à la charge ou pour se rallier, sera chargé de la colère de Dieu. Sa demeure sera l’enfer ; quel affreux séjour !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/8/15-16?translations=31",
+              "label": "Muhammad Hamidullah · 8:15–16"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anfal (8:15-16)",
+          "context": {
+            "before": "13 Ils se sont séparés de Dieu et de son envoyé. Quiconque se séparera de Dieu et de son apôtre, Dieu lui fera éprouver combien il est terrible dans ses châtiments.\n14 Telle est votre rétribution, souffrez-la ; le feu est préparé pour les infidèles.",
+            "after": "17 Ce n’est pas vous qui les tuez, c’est Dieu. Quand tu lances un trait, ce n’est pas toi qui le lances, c’est Dieu, pour éprouver les fidèles par une belle épreuve ; car Dieu entend et sait tout.\n18 Dieu le fait, parce qu’il met au néant les ruses des infidèles."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nahl-16-71-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["slavery"],
+  "description": "Uses the unequal distribution of wealth between people and those they own as part of a theological argument.",
+  "passages": [
+    {
+      "reference": "An-Nahl (16:71)",
+      "book": "An-Nahl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And Allah hath favoured some of you above others in provision. Now those who are more favoured will by no means hand over their provision to those (slaves) whom their right hands possess, so that they may be equal with them in respect thereof. Is it then the grace of Allah that they deny",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "69 Then eat of all fruits, and follow the ways of thy Lord, made smooth (for thee). There cometh forth from their bellies a drink divers of hues, wherein is healing for mankind. Lo! herein is indeed a portent for people who reflect\n70 And Allah createth you, then causeth you to die, and among you is he who is brought back to the most abject stage of life, so that he knoweth nothing after (having had) knowledge. Lo! Allah is Knower, Powerful",
+        "after": "72 And Allah hath given you wives of your own kind, and hath given you, from your wives, sons and grandsons, and hath made provision of good things for you. Is it then in vanity that they believe and in the grace of Allah that they disbelieve\n73 And they worship beside Allah that which owneth no provision whatsoever for them from the heavens or the earth, nor have they (whom they worship) any power"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Utilise l'inégalité de richesse entre maîtres et esclaves comme argument théologique.",
+      "passages": [
+        {
+          "reference": "L’abeille (16:71)",
+          "book": "L’abeille",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 16:73",
+          "text": "Dieu vous a favorisés les uns plus que les autres dans la distribution de ses dons. Mais ceux qui ont été favorisés font-ils participer à ces biens leurs esclaves, au point que tous y aient une part égale ? Nieront-ils les bienfaits de Dieu ?",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/16",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/16/71?translations=31",
+              "label": "Muhammad Hamidullah · 16:71"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nahl (16:71)",
+          "context": {
+            "before": "71 Nourris-toi de toute sorte de fruits, et chemine dans les chemins frayés par ton Seigneur. De leurs entrailles (des entrailles des abeilles) sort une liqueur de différentes espèces ; elle contient un remède pour les hommes. Certes il y a dans ceci des signes pour ceux qui réfléchissent.\n72 Dieu vous a créés, et il vous recueillera chez lui. Tel d’entre vous parviendra à l’âge de décrépitude, au point qu’il ne saura rien de ce qu’il avait su. Dieu est savant et puissant.",
+            "after": "74 Dieu vous a choisi des épouses de votre race. De vos épouses il vous donne des fils et des petits-fils ; il vous nourrit de mets délicieux. Croiront-ils en des divinités mensongères, et seront-ils ingrats envers les bienfaits de Dieu ?\n75 Adoreront-ils à côté de Dieu des êtres qui ne peuvent leur procurer aucune nourriture du ciel ni de la terre, et qui ne peuvent rien ?"
+          }
+        }
+      ]
+    }
+  }
+}

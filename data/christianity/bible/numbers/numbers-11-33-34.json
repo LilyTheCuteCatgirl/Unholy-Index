@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-numbers-11-33-34-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God strikes Israelites with a plague while they eat the meat they demanded.",
+  "passages": [
+    {
+      "reference": "Numbers 11:33-34",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11:33 While the meat was still between their teeth, before it was chewed, the LORD’s anger burned against the people, and the LORD struck the people with a very great plague.\n11:34 The name of that place was called Kibroth Hattaavah, because there they buried the people who lusted.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM11.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11:31 A wind from the LORD went out and brought quails from the sea, and let them fall by the camp, about a day’s journey on this side, and a day’s journey on the other side, around the camp, and about two cubits above the surface of the earth.\n11:32 The people rose up all that day, and all of that night, and all the next day, and gathered the quails. He who gathered least gathered ten homers; and they spread them all out for themselves around the camp.",
+        "after": "11:35 From Kibroth Hattaavah the people traveled to Hazeroth; and they stayed at Hazeroth."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu frappe les Israélites d'une épidémie pendant qu'ils mangent la viande réclamée.",
+      "passages": [
+        {
+          "reference": "Nombres 11:33-34",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11:33 Comme la chair était encore entre leurs dents sans être mâchée, la colère de l’Éternel s’enflamma contre le peuple, et l’Éternel frappa le peuple d’une très grande plaie.\n11:34 On donna à ce lieu le nom de Kibroth-Hattaava, parce qu’on y enterra le peuple que la convoitise avait saisi.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM11.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 11:33-34",
+          "context": {
+            "before": "11:31 L’Éternel fit souffler de la mer un vent, qui amena des cailles, et les répandit sur le camp, environ une journée de chemin d’un côté et environ une journée de chemin de l’autre côté, autour du camp. Il y en avait près de deux coudées au-dessus de la surface de la terre.\n11:32 Pendant tout ce jour et toute la nuit, et pendant toute la journée du lendemain, le peuple se leva et ramassa les cailles; celui qui en avait ramassé le moins en avait dix homers. Ils les étendirent pour eux autour du camp.",
+            "after": "11:35 De Kibroth-Hattaava le peuple partit pour Hatséroth, et il s’arrêta à Hatséroth."
+          }
+        }
+      ]
+    }
+  }
+}

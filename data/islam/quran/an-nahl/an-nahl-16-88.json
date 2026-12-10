@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nahl-16-88-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Promises increased punishment for disbelievers who obstruct God's path.",
+  "passages": [
+    {
+      "reference": "An-Nahl (16:88)",
+      "book": "An-Nahl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "For those who disbelieve and debar (men) from the way of Allah, We add doom to doom because they wrought corruption",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "86 And when those who ascribed partners to Allah behold those partners of theirs, they will say: Our Lord! these are our partners unto whom we used to cry instead of Thee. But they will fling to them the saying: Lo! ye verily are liars\n87 And they proffer unto Allah submission on that day, and all that they used to invent hath failed them",
+        "after": "89 And (bethink you of) the day when We raise in every nation a witness against them of their own folk, and We bring thee (Muhammad) as a witness against these. And We reveal the Scripture unto thee as an exposition of all things, and a guidance and a mercy and good tidings for those who have surrendered (to Allah)\n90 Lo! Allah enjoineth justice and kindness, and giving to kinsfolk, and forbiddeth lewdness and abomination and wickedness. He exhorteth you in order that ye may take heed"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Promet un châtiment accru aux incroyants entravant la voie de Dieu.",
+      "passages": [
+        {
+          "reference": "L’abeille (16:88)",
+          "book": "L’abeille",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 16:90",
+          "text": "Nous ferons subir châtiment sur châtiment, pour prix de leur méchanceté, a ceux qui n’ont point cru et qui ont détourné les autres du droit chemin.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/16",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/16/88?translations=31",
+              "label": "Muhammad Hamidullah · 16:88"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nahl (16:88)",
+          "context": {
+            "before": "88 Les idolâtres apercevront leurs compagnons, ces divinités qu’ils associent à Dieu, et diront : Seigneur, voici nos compagnons que nous adorions à côté de toi ; mais ceux-ci leur répondront : Vous n’êtes que des menteurs.\n89 Ce jour-là les idolâtres offriront leur soumission à Dieu, et les divinités qu’ils avaient inventées disparaîtront.",
+            "after": "91 Un jour nous susciterons du sein de chaque peuple un témoin qui déposera contre lui ; et toi, ô Mohammed ! nous t’instituerons témoin chargé de déposer contre les Arabes, car nous t’avons donné un livre qui contient l’explication de toute chose, qui est une preuve de notre miséricorde, qui sert de direction et annonce d’heureuses nouvelles à ceux qui se résignent à la volonté Dieu.\n92 Dieu commande la justice et la bienfaisance, la libéralité envers ses parents ; il défend la turpitude et l’iniquité, et l’injustice ; il vous avertit, afin que vous réfléchissiez."
+          }
+        }
+      ]
+    }
+  }
+}

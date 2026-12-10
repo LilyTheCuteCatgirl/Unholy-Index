@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-al-baqarah-2-48--ta-ha-20-109-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "Intercession is denied in one passage and permitted with divine authorization in another.",
+  "explanation": "Al-Baqarah warns of a day when intercession will not be accepted. Ta-Ha states that intercession will benefit only those authorized by the Merciful.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:48)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And guard yourselves against a day when no soul will in aught avail another, nor will intercession be accepted from it, nor will compensation be received from it, nor will they be helped",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "46 Who know that they will have to meet their Lord, and that unto Him they are returning\n47 O Children of Israel! Remember My favour wherewith I favoured you and how I preferred you to (all) creatures",
+        "after": "49 And (remember) when We did deliver you from Pharaoh's folk, who were afflicting you with dreadful torment, slaying your sons and sparing your women: that was a tremendous trial from your Lord\n50 And when We brought you through the sea and rescued you, and drowned the folk of Pharaoh in your sight"
+      }
+    },
+    {
+      "reference": "Ta-Ha (20:109)",
+      "book": "Ta-Ha",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "On that day no intercession availeth save (that of) him unto whom the Beneficent hath given leave and whose word He accepteth",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "107 Wherein thou seest neither curve nor ruggedness\n108 On that day they follow the summoner who deceiveth not, and voices are hushed for the Beneficent, and thou hearest but a faint murmur",
+        "after": "110 He knoweth (all) that is before them and (all) that is behind them, while they cannot compass it in knowledge\n111 And faces humble themselves before the Living, the Eternal. And he who beareth (a burden of) wrongdoing is indeed a failure (on that day)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L'intercession est refusée dans un passage et permise avec l'autorisation divine dans un autre.",
+      "explanation": "Al-Baqarah avertit d'un jour où aucune intercession ne sera acceptée. Ta-Ha précise que l'intercession ne sera utile qu'avec l'autorisation du Miséricordieux.",
+      "passages": [
+        {
+          "reference": "La vache (2:48)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:45",
+          "text": "Redoutez le jour où une âme ne satisfera point en quoique ce soit pour une autre âme, où aucune intercession ne sera acceptée de sa part, où aucune compensation ne sera reçue d’elle, où les méchants ne seront point secourus.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/48?translations=31",
+              "label": "Muhammad Hamidullah · 2:48"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:48)",
+          "context": {
+            "before": "43 Qui pensent qu’un jour ils reverront leur Seigneur et qu’ils retourneront auprès de lui.\n44 Ô enfants d’Israël, souvenez-vous des bienfaits dont je vous ai comblés, souvenez-vous que je vous ai élevés au-dessus de tous les humains.",
+            "after": "46 Souvenez-vous que nous vous avons délivrés de la famille de Pharaon qui vous infligeait de cruels supplices ; on immolait vos fils et l’on n’épargnait que vos filles. C’était une rude épreuve de la part de votre Seigneur.\n47 Souvenez-vous du jour où nous avons fendu la mer pour vous, où nous vous avons sauvés, et noyé Pharaon sous vos yeux."
+          }
+        },
+        {
+          "reference": "Ta ha (20:109)",
+          "book": "Ta ha",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 20:108",
+          "text": "Ce jour-là l’intercession de qui que ce soit ne pourra profiter, sauf l’intercession de celui à qui le Miséricordieux permettra de la faire et à qui il permettra de parler.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/20",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/20/109?translations=31",
+              "label": "Muhammad Hamidullah · 20:109"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ta-Ha (20:109)",
+          "context": {
+            "before": "106 Il les changera en plaines égales ; tu n’en trouveras plus les sinuosités, ni les terrains tantôt élevés, tantôt déprimés.\n107 Puis ils (tous les hommes) suivront celui qui les appellera au jugement, et qui n’a pas de détours ; les voix s’abaisseront devant le Miséricordieux, et tu n’entendras que le bruit sourd de leurs pas.",
+            "after": "109 Il connaît ce qui est devant et derrière eux. Les hommes n’embrassent pas cela avec leur science.\n110 Les fronts seront baissés alors devant le Vivant, l’immuable. Malheureux alors celui qui portera sa charge d’iniquité."
+          }
+        }
+      ]
+    }
+  }
+}

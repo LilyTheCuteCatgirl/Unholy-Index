@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-hud-11-36-44-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "God sends a flood against Noah's people; Noah's disbelieving son also drowns.",
+  "passages": [
+    {
+      "reference": "Hud (11:36-44)",
+      "book": "Hud",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "36 And it was inspired in Noah, (saying): No-one of thy folk will believe save him who hath believed already. Be not distressed because of what they do\n37 Build the ship under Our eyes and by Our inspiration, and speak not unto Me on behalf of those who do wrong. Lo! they will be drowned\n38 And he was building the ship, and every time that chieftains of his people passed him, they made mock of him. He said: Though ye make mock of Us, yet We mock at you even as ye mock\n39 And ye shall know to whom a punishment that will confound him cometh, and upon whom a lasting doom will fall\n40 (Thus it was) till, when Our commandment came to pass and the oven gushed forth water, We said: Load therein two of every kind, a pair (the male and female), and thy household, save him against whom the word hath gone forth already, and those who believe. And but a few were they who believed with him\n41 And he said: Embark therein! In the name of Allah be its course and its mooring. Lo! my Lord is Forgiving, Merciful\n42 And it sailed with them amid waves like mountains, and Noah cried unto his son - and he was standing aloof - O my son! Come ride with us, and be not with the disbelievers\n43 He said: I shall betake me to some mountain that will save me from the water. (Noah) said: This day there is none that saveth from the commandment of Allah save him on whom He hath had mercy. And the wave came in between them, so he was among the drowned\n44 And it was said: O earth! Swallow thy water and, O sky! be cleared of clouds! And the water was made to subside. And the commandment was fulfilled. And it (the ship) came to rest upon (the mount) Al-Judi and it was said: A far removal for wrongdoing folk",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "35 Or say they (again): He hath invented it? Say: If I have invented it, upon me be my crimes, but I am innocent of (all) that ye commit",
+        "after": "45 And Noah cried unto his Lord and said: My Lord! Lo! my son is of my household! Surely Thy promise is the truth and Thou are the Most Just of Judges"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu envoie le déluge contre le peuple de Noé ; son fils incroyant se noie également.",
+      "passages": [
+        {
+          "reference": "Houd (11:36-44)",
+          "book": "Houd",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 11:38-46",
+          "text": "38 Il a été ensuite révélé à Noé : Il n’y aura de croyants dans ton peuple que ceux qui ont déjà cru. Ne t’afflige point de leurs actions.\n39 Construis un vaisseau sous nos yeux et d’après notre révélation, et ne nous parle plus en faveur des méchants : Ils seront submergés.\n40 Et il construisit un vaisseau, et chaque fois que les chefs de son peuple passaient auprès de lui ils le raillaient. — ne me raillez pas, dit Noé, je vous raillerai à mon tour comme vous me raillez, et vous apprendrez\n41 Sur qui tombera le châtiment qui le couvrira d’opprobre. Ce châtiment restera perpétuellement sur sa tête.\n42 Et il en fut ainsi jusqu’au moment où notre ordre fut donné, et où la fournaise creva. Nous dîmes à Noé : Emporte dans ce vaisseau un couple de chaque espèce, ainsi que ta famille, excepté celui sur qui la sentence a été prononcée. Prends aussi tous ceux qui ont cru ; et il n’y eut qu’un petit nombre qui crut.\n43 Noé leur dit : Montez dans le vaisseau. Au nom de Dieu, qu’il vogue et qu’il jette l’ancre. Dieu est indulgent et miséricordieux.\n44 Et le vaisseau voguait avec eux au milieu des flots soulevés comme des montagnes. Noé cria à son fils qui était à l’écart : O mon enfant ! Monte avec nous, et ne reste pas avec les incrédules !\n45 — je me retirerai, dit-il, sur une montagne qui me mettra l’abri des eaux. Noé lui dit : Nul ne sera aujourd’hui à l’abri des arrêts de Dieu, excepté celui dont il aura eu pitié. Les flots les séparèrent ; et le fils de Noé fut submergé.\n46 Et il fut dit : O terre ! Absorbe tes eaux ; O ciel ! Arrête ; et les eaux diminuèrent ; l’arrêt fut accompli. Le vaisseau s’arrêta sur la montagne Al-Djoudi, et il fut dit : Loin d’ici les méchants !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/11",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/11/36-44?translations=31",
+              "label": "Muhammad Hamidullah · 11:36–44"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Hud (11:36-44)",
+          "context": {
+            "before": "37 Te diront-ils : Il l’a inventé, ce Koran ; dis-leur : Si je l’ai inventé, le crime en retombera sur moi, mais je suis innocent des vôtres.",
+            "after": "47 Noé cria vers son Seigneur, et dit : O mon Seigneur ! Mon fils est des miens ; tes promesses sont véritables, et tu es le meilleur des juges."
+          }
+        }
+      ]
+    }
+  }
+}

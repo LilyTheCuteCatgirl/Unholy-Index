@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-anbiya-21-98-100-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes condemned worshippers and objects of worship as fuel for hell, with groaning and inability to hear.",
+  "passages": [
+    {
+      "reference": "Al-Anbiya (21:98-100)",
+      "book": "Al-Anbiya",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "98 Lo! ye (idolaters) and that which ye worship beside Allah are fuel of hell. Thereunto ye will come\n99 If these had been gods they would not have come thither, but all will abide therein\n100 Therein wailing is their portion, and therein they hear not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "96 Until, when Gog and Magog are let loose, and they hasten out of every mound\n97 And the True Promise draweth nigh; then behold them, staring wide (in terror), the eyes of those who disbelieve! (They say): Alas for us! We (lived) in forgetfulness of this. Ah, but we were wrong-doers",
+        "after": "101 Lo! those unto whom kindness hath gone forth before from Us, they will be far removed from thence\n102 They will not hear the slightest sound thereof, while they abide in that which their souls desire"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit adorateurs condamnés et objets de culte comme combustible de l'enfer, avec gémissements et surdité.",
+      "passages": [
+        {
+          "reference": "Les prophètes (21:98-100)",
+          "book": "Les prophètes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 21:98-100",
+          "text": "98 En vérité, vous et les idoles que vous adorez à côté de Dieu, vous deviendrez la pâture de la géhenne, où vous serez précipités.\n99 Si ces idoles étaient des dieux, elles n’y seraient pas précipitées. Tous y resteront pour l’éternité.\n100 Ils y pousseront des sanglots et n’entendront rien.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/21",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/21/98-100?translations=31",
+              "label": "Muhammad Hamidullah · 21:98–100"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Anbiya (21:98-100)",
+          "context": {
+            "before": "96 Jusqu’à ce que le passage soit ouvert à Iadjoudj et à Madjoudj ; alors ils descendront rapidement de chaque montagne.\n97 Alors l’accomplissement de la promesse véritable sera près de s’accomplir, et les regards des infidèles seront fixés avec stupéfaction. Malheur à nous ! diront-ils. Nous étions insouciants de l’heure, et nous étions impies.",
+            "after": "101 Ceux à qui nous avions précédemment promis de belles récompenses seront éloignés de ce séjour terrible.\n102 Ils n’entendront pas le moindre bruit, et jouiront éternellement des objets de leurs désirs."
+          }
+        }
+      ]
+    }
+  }
+}

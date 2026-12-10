@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-luke-16-19-31-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "A parable depicts a rich man tormented in flames after death.",
+  "passages": [
+    {
+      "reference": "Luke 16:19-31",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:19 “Now there was a certain rich man, and he was clothed in purple and fine linen, living in luxury every day.\n16:20 A certain beggar, named Lazarus, was taken to his gate, full of sores,\n16:21 and desiring to be fed with the crumbs that fell from the rich man’s table. Yes, even the dogs came and licked his sores.\n16:22 The beggar died, and he was carried away by the angels to Abraham’s bosom. The rich man also died and was buried.\n16:23 In Hades, he lifted up his eyes, being in torment, and saw Abraham far off, and Lazarus at his bosom.\n16:24 He cried and said, ‘Father Abraham, have mercy on me, and send Lazarus, that he may dip the tip of his finger in water and cool my tongue! For I am in anguish in this flame.’\n16:25 “But Abraham said, ‘Son, remember that you, in your lifetime, received your good things, and Lazarus, in the same way, bad things. But here he is now comforted and you are in anguish.\n16:26 Besides all this, between us and you there is a great gulf fixed, that those who want to pass from here to you are not able, and that no one may cross over from there to us.’\n16:27 “He said, ‘I ask you therefore, father, that you would send him to my father’s house—\n16:28 for I have five brothers—that he may testify to them, so they won’t also come into this place of torment.’\n16:29 “But Abraham said to him, ‘They have Moses and the prophets. Let them listen to them.’\n16:30 “He said, ‘No, father Abraham, but if one goes to them from the dead, they will repent.’\n16:31 “He said to him, ‘If they don’t listen to Moses and the prophets, neither will they be persuaded if one rises from the dead.’”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LUK16.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16:18 “Everyone who divorces his wife and marries another commits adultery. He who marries one who is divorced from a husband commits adultery."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une parabole décrit un riche tourmenté dans les flammes après sa mort.",
+      "passages": [
+        {
+          "reference": "Luc 16:19-31",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:19 Il y avait un homme riche, qui était vêtu de pourpre et de fin lin, et qui chaque jour menait joyeuse et brillante vie.\n16:20 Un pauvre, nommé Lazare, était couché à sa porte, couvert d’ulcères,\n16:21 et désireux de se rassasier des miettes qui tombaient de la table du riche; et même les chiens venaient encore lécher ses ulcères.\n16:22 Le pauvre mourut, et il fut porté par les anges dans le sein d’Abraham. Le riche mourut aussi, et il fut enseveli.\n16:23 Dans le séjour des morts, il leva les yeux; et, tandis qu’il était en proie aux tourments, il vit de loin Abraham, et Lazare dans son sein.\n16:24 Il s’écria: Père Abraham, aie pitié de moi, et envoie Lazare, pour qu’il trempe le bout de son doigt dans l’eau et me rafraîchisse la langue; car je souffre cruellement dans cette flamme.\n16:25 Abraham répondit: Mon enfant, souviens-toi que tu as reçu tes biens pendant ta vie, et que Lazare a eu les maux pendant la sienne; maintenant il est ici consolé, et toi, tu souffres.\n16:26 D’ailleurs, il y a entre nous et vous un grand abîme, afin que ceux qui voudraient passer d’ici vers vous, ou de là vers nous, ne puissent le faire.\n16:27 Le riche dit: Je te prie donc, père Abraham, d’envoyer Lazare dans la maison de mon père; car j’ai cinq frères.\n16:28 C’est pour qu’il leur atteste ces choses, afin qu’ils ne viennent pas aussi dans ce lieu de tourments.\n16:29 Abraham répondit: Ils ont Moïse et les prophètes; qu’ils les écoutent.\n16:30 Et il dit: Non, père Abraham, mais si quelqu’un des morts va vers eux, ils se repentiront.\n16:31 Et Abraham lui dit: S’ils n’écoutent pas Moïse et les prophètes, ils ne se laisseront pas persuader quand même quelqu’un des morts ressusciterait.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LUK16.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 16:19-31",
+          "context": {
+            "before": "16:18 Quiconque répudie sa femme et en épouse une autre commet un adultère, et quiconque épouse une femme répudiée par son mari commet un adultère."
+          }
+        }
+      ]
+    }
+  }
+}

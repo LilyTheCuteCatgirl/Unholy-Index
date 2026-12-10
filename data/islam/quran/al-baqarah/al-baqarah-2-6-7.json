@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-6-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes God sealing disbelievers' hearts and hearing and assigns them severe punishment.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:6-7)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "6 As for the Disbelievers, Whether thou warn them or thou warn them not it is all one for them; they believe not\n7 Allah hath sealed their hearing and their hearts, and on their eyes there is a covering. Theirs will be an awful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4 And who believe in that which is revealed unto thee (Muhammad) and that which was revealed before thee, and are certain of the Hereafter\n5 These depend on guidance from their Lord. These are the successful",
+        "after": "8 And of mankind are some who say: We believe in Allah and the Last Day, when they believe not\n9 They think to beguile Allah and those who believe, and they beguile none save themselves; but they perceive not"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Dieu scellant le cœur et l'ouïe des incroyants et leur réservant un châtiment sévère.",
+      "passages": [
+        {
+          "reference": "La vache (2:6-7)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:5-6",
+          "text": "5 Pour les infidèles, il leur est égal que tu les avertisses ou non : ils ne croiront pas.\n6 Dieu a apposé un sceau sur leurs cœurs et sur leurs oreilles ; leurs yeux sont couverts d’un bandeau, et le châtiment cruel les attend.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/6-7?translations=31",
+              "label": "Muhammad Hamidullah · 2:6–7"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:6-7)",
+          "context": {
+            "before": "3 De ceux qui croient aux révélations envoyées d’en haut à toi et avant toi ; de ceux qui croient avec certitude à la vie future.\n4 Eux seuls seront conduits par leur Seigneur, eux seuls seront bienheureux.",
+            "after": "7 Il est des hommes qui disent : Nous croyons en Dieu et au jour dernier, et cependant ils ne sont pas du nombre des croyants.\n8 Ils cherchent à tromper Dieu et ceux qui croient, mais ils ne tromperont qu’eux-mêmes et ils ne le comprennent pas."
+          }
+        }
+      ]
+    }
+  }
+}

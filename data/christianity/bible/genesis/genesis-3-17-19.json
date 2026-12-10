@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-3-17-19-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God curses the ground and imposes toil and mortality in response to Adam's disobedience.",
+  "passages": [
+    {
+      "reference": "Genesis 3:17-19",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:17 To Adam he said, “Because you have listened to your wife’s voice, and have eaten from the tree, about which I commanded you, saying, ‘You shall not eat of it,’ the ground is cursed for your sake. You will eat from it with much labor all the days of your life.\n3:18 It will yield thorns and thistles to you; and you will eat the herb of the field.\n3:19 You will eat bread by the sweat of your face until you return to the ground, for you were taken out of it. For you are dust, and you shall return to dust.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN03.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:15 I will put hostility between you and the woman, and between your offspring and her offspring. He will bruise your head, and you will bruise his heel.”\n3:16 To the woman he said, “I will greatly multiply your pain in childbirth. You will bear children in pain. Your desire will be for your husband, and he will rule over you.”",
+        "after": "3:20 The man called his wife Eve because she would be the mother of all the living.\n3:21 The LORD God made garments of animal skins for Adam and for his wife, and clothed them."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu maudit le sol et impose le labeur et la mortalité en réponse à la désobéissance d'Adam.",
+      "passages": [
+        {
+          "reference": "Genèse 3:17-19",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:17 Il dit à l’homme: Puisque tu as écouté la voix de ta femme, et que tu as mangé de l’arbre au sujet duquel je t’avais donné cet ordre: Tu n’en mangeras point! Le sol sera maudit à cause de toi. C’est à force de peine que tu en tireras ta nourriture tous les jours de ta vie,\n3:18 il te produira des épines et des ronces, et tu mangeras de l’herbe des champs.\n3:19 C’est à la sueur de ton visage que tu mangeras du pain, jusqu’à ce que tu retournes dans la terre, d’où tu as été pris; car tu es poussière, et tu retourneras dans la poussière.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN03.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 3:17-19",
+          "context": {
+            "before": "3:15 Je mettrai inimitié entre toi et la femme, entre ta postérité et sa postérité: celle-ci t’écrasera la tête, et tu lui blesseras le talon.\n3:16 Il dit à la femme: J’augmenterai la souffrance de tes grossesses, tu enfanteras avec douleur, et tes désirs se porteront vers ton mari, mais il dominera sur toi.",
+            "after": "3:20 Adam donna à sa femme le nom d’Ève: car elle a été la mère de tous les vivants.\n3:21 L’Éternel Dieu fit à Adam et à sa femme des habits de peau, et il les en revêtit."
+          }
+        }
+      ]
+    }
+  }
+}

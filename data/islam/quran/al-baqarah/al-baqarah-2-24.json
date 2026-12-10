@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-24-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Warns disbelievers of a fire fueled by humans and stones.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:24)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And if ye do it not - and ye can never do it - then guard yourselves against the Fire prepared for disbelievers, whose fuel is of men and stones",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22 Who hath appointed the earth a resting-place for you, and the sky a canopy; and causeth water to pour down from the sky, thereby producing fruits as food for you. And do not set up rivals to Allah when ye know (better)\n23 And if ye are in doubt concerning that which We reveal unto Our slave (Muhammad), then produce a surah of the like thereof, and call your witness beside Allah if ye are truthful",
+        "after": "25 And give glad tidings (O Muhammad) unto those who believe and do good works; that theirs are Gardens underneath which rivers flow; as often as they are regaled with food of the fruit thereof, they say: this is what was given us aforetime; and it is given to them in resemblance. There for them are pure companions; there for ever they abide\n26 Lo! Allah disdaineth not to coin the similitude even of a gnat. Those who believe know that it is the truth from their Lord; but those who disbelieve say: What doth Allah wish (to teach) by such a similitude? He misleadeth many thereby, and He guideth many thereby; and He misleadeth thereby only miscreants"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace les incroyants d'un feu alimenté par des humains et des pierres.",
+      "passages": [
+        {
+          "reference": "La vache (2:24)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:22",
+          "text": "Mais si vous ne le faites pas, et à coup sûr vous ne le ferez pas, redoutez le feu préparé pour les infidèles, le feu dont les hommes et les pierres seront l’aliment.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/24?translations=31",
+              "label": "Muhammad Hamidullah · 2:24"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:24)",
+          "context": {
+            "before": "20 C’est Dieu qui vous a donné la terre pour lit et qui a élevé les cieux comme un édifice au-dessus de vos têtes ; C’est lui qui fait descendre l’eau des cieux, qui par elle fait germer les fruits destinés à vous nourrir. Ne donnez donc point d’associés à Dieu. Vous le savez.\n21 Si vous avez des doutes sur le livre que nous avons envoyé à notre serviteur, produisez un chapitre au moins pareil à ceux qu’il renferme, et appelez, si vous êtes sincères, vos témoins que vous invoquez à côté de Dieu.",
+            "after": "23 Annonce à ceux qui croient et qui pratiquent les bonnes œuvres, qu’ils auront pour demeure des jardins arrosés de courants d’eau. Chaque fois qu’ils prendront quelque nourriture des fruits de ces jardins, ils s’écrieront : Voilà les fruits dont nous nous nourrissions autrefois ; Mais ils n’en auront que l’apparence. Là, ils trouveront des femmes exemptes de toute souillure, et ils y demeureront éternellement.\n24 Dieu ne rougit pas d’offrir en parabole soit un moucheron soit quelque autre objet plus relevé. Les croyants savent que c’est la vérité qui leur vient de leur Seigneur : mais les infidèles disent : Qu’est-ce donc que Dieu a voulu nous dire en nous proposant cette parabole ? Par de telles paraboles, il égare les uns et dirige les autres. -Non, il n’y aura d’égarés que les méchants,"
+          }
+        }
+      ]
+    }
+  }
+}

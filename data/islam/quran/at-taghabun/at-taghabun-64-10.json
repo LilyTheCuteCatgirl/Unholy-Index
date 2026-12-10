@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-taghabun-64-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Assigns enduring fire to those who disbelieve and deny divine signs.",
+  "passages": [
+    {
+      "reference": "At-Taghabun (64:10)",
+      "book": "At-Taghabun",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "But those who disbelieve and deny Our revelations, such are owners of the Fire; they will abide therein - a hapless journey's end",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8 So believe in Allah and His messenger and the light which We have revealed. And Allah is Informed of what ye do\n9 The day when He shall gather you unto the Day of Assembling, that will be a day of mutual disillusion. And whoso believeth in Allah and doeth right, He will remit from him his evil deeds and will bring him unto Gardens underneath which rivers flow, therein to abide for ever. That is the supreme triumph",
+        "after": "11 No calamity befalleth save by Allah's leave. And whosoever believeth in Allah, He guideth his heart. And Allah is Knower of all things\n12 Obey Allah and obey His messenger; but if ye turn away, then the duty of Our messenger is only to convey (the message) plainly"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Destine au feu durable ceux qui ne croient pas et nient les signes divins.",
+      "passages": [
+        {
+          "reference": "Déception mutuelle (64:10)",
+          "book": "Déception mutuelle",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 64:10",
+          "text": "Les incrédules, ceux qui traitèrent nos signes de mensonges, seront livrés au feu et y demeureront éternellement. Quel détestable voyage !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/64",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/64/10?translations=31",
+              "label": "Muhammad Hamidullah · 64:10"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Taghabun (64:10)",
+          "context": {
+            "before": "8 Croyez en Dieu et à son apôtre, et à la lumière que Dieu vous a envoyée. Dieu est instruit de toutes vos actions.\n9 Le jour où il vous rassemblera pour la journée de la réunion, ce jour-là sera celui de la DÉCEPTION MUTUELLE. Celui qui aura cru en Dieu, et fait le bien, obtiendra le pardon de ses péchés. Il sera introduit dans les jardins baignés par des cours d’eau. Ces hommes y demeureront éternellement. Ce sera un bonheur immense.",
+            "after": "11 Aucun malheur n’atteint l’homme sans la permission de Dieu. Dieu dirigera le cœur de celui qui croira en lui. Dieu voit tout.\n12 Obéissez à Dieu, écoutez son apôtre ; mais, si vous tournez le dos, notre envoyé n’en sera pas coupable : il n’est chargé que de vous prêcher ouvertement."
+          }
+        }
+      ]
+    }
+  }
+}

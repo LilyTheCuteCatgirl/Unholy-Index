@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-a-raf-7-163-166-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes Sabbath violators being transformed into despised apes.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:163-166)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "163 Ask them (O Muhammad) of the township that was by the sea, how they did break the Sabbath, how their big fish came unto them visibly upon their Sabbath day and on a day when they did not keep Sabbath came they not unto them. Thus did We try them for that they were evil-livers\n164 And when a community among them said: Why preach ye to a folk whom Allah is about to destroy or punish with an awful doom, they said: In order to be free from guilt before your Lord, and that haply they may ward off (evil)\n165 And when they forgot that whereof they had been reminded, We rescued those who forbade wrong, and visited those who did wrong with dreadful punishment because they were evil-livers\n166 So when they took pride in that which they had been forbidden, We said unto them: Be ye apes despised and loathed",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "162 But those of them who did wrong changed the word which had been told them for another saying, and We sent down upon them wrath from heaven for their wrongdoing",
+        "after": "167 And (remember) when thy Lord proclaimed that He would raise against them till the Day of Resurrection those who would lay on them a cruel torment. Lo! verily thy Lord is swift in prosecution and lo! verily He is Forgiving, Merciful"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les profanateurs du sabbat transformés en singes méprisés.",
+      "passages": [
+        {
+          "reference": "El-araf (7:163-166)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 7:163-166 · verset imprimé cité en entier",
+          "text": "163 Interroge-les sur cette ville située sur le bord de la mer, dont les habitants transgressaient le sabbat, lorsque, le jour du sabbat, les poissons venaient paraître à la surface de l’eau et qu’ils disparaissaient les autres jours. C’est ainsi que nous les éprouvions, parce qu’ils étaient des prévaricateurs.\n164 Une partie d’entre eux disaient alors à ceux qui exhortaient les méchants : Pourquoi prêchez-vous un peuple que Dieu exterminera ou châtiera d’un châtiment terrible ? — c’est pour avoir une excuse devant Dieu, et afin qu’ils le craignent. —\n165 Et lorsque les méchants ont oublié ces exhortations, nous sauvâmes ceux qui défendaient de faire le mal, et nous surprîmes les méchants par un châtiment terrible, pour prix de leur impiété.\n166 Lorsqu’ils franchirent ce qu’on leur avait défendu de franchir, nous leur dîmes : Soyez changés en singes refoulés dans la mer. Ton Seigneur déclara alors que de là au jour de la résurrection il enverra contre eux une nation qui leur fera éprouver des maux terribles ; car ton Seigneur est prompt dans ses châtiments, mais il est indulgent et miséricordieux.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/7/163-166?translations=31",
+              "label": "Muhammad Hamidullah · 7:163–166"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-A'raf (7:163-166)",
+          "context": {
+            "before": "162 Mais les méchants parmi eux ont substitué d’autres paroles à celles qui leur avaient été recommandées. Alors nous envoyâmes contre eux un châtiment du ciel pour prix de leur méchanceté.",
+            "after": "167 Nous les avons morcelés sur la terre et partagés en peuplades. Il y en a qui sont vertueux, et d’autres qui ne le sont pas. Nous les avons éprouvés par le bien et par le mal, afin qu’ils reviennent à nous."
+          }
+        }
+      ]
+    }
+  }
+}

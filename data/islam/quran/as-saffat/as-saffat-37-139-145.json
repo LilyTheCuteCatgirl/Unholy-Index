@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-as-saffat-37-139-145-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Jonah being swallowed by a fish and later cast ashore.",
+  "explanation": "A fish swallows Jonah after he loses a drawing of lots. The passage says he would have remained inside until resurrection had he not glorified God, and describes him being cast ashore sick.",
+  "passages": [
+    {
+      "reference": "As-Saffat (37:139-145)",
+      "book": "As-Saffat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "139 And lo! Jonah verily was of those sent (to warn)\n140 When he fled unto the laden ship\n141 And then drew lots and was of those rejected\n142 And the fish swallowed him while he was blameworthy\n143 And had he not been one of those who glorify (Allah)\n144 He would have tarried in its belly till the day when they are raised\n145 Then We cast him on a desert shore while he was sick",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "138 And at night-time; have ye then no sense",
+        "after": "146 And We caused a tree of gourd to grow above him"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jonas est avalé par un poisson puis rejeté sur le rivage.",
+      "explanation": "Un poisson avale Jonas après qu'il a perdu un tirage au sort. Le passage affirme qu'il serait resté à l'intérieur jusqu'à la résurrection s'il n'avait pas glorifié Dieu, puis le décrit rejeté malade sur le rivage.",
+      "passages": [
+        {
+          "reference": "Les rangs (37:139-145)",
+          "book": "Les rangs",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 37:139-145",
+          "text": "139 Et Jonas aussi fut un de nos envoyés.\n140 Il se retira sur un vaisseau chargé.\n141 On jeta le sort, et il fut condamné à être jeté dans la mer.\n142 Le poisson l’avala ; or il avait encouru notre blâme.\n143 Et s’il n’avait point célébré nos louanges,\n144 Il serait resté dans les entrailles du poisson jusqu’au jour où les hommes seront ressuscités.\n145 Nous le rejetâmes sur une plage nue (aride) ; Il était malade.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/37",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/37/139-145?translations=31",
+              "label": "Muhammad Hamidullah · 37:139–145"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "As-Saffat (37:139-145)",
+          "context": {
+            "before": "138 Et la nuit ; ne réfléchissez-vous pas ?",
+            "after": "146 Nous fîmes pousser à ses côtés un arbuste."
+          }
+        }
+      ]
+    }
+  }
+}

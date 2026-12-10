@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-baqarah-2-167-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Says the condemned will not escape the fire.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:167)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And those who were but followers will say: If a return were possible for us, we would disown them even as they have disowned us. Thus will Allah show them their own deeds as anguish for them, and they will not emerge from the Fire",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "165 Yet of mankind are some who take unto themselves (objects of worship which they set as) rivals to Allah, loving them with a love like (that which is the due) of Allah (only) - those who believe are stauncher in their love for Allah - Oh, that those who do evil had but known, (on the day) when they behold the doom, that power belongeth wholly to Allah, and that Allah is severe in punishment\n166 (On the day) when those who were followed disown those who followed (them), and they behold the doom, and all their aims collapse with them",
+        "after": "168 O mankind! Eat of that which is lawful and wholesome in the earth, and follow not the footsteps of the devil. Lo! he is an open enemy for you\n169 He enjoineth upon you only the evil and the foul, and that ye should tell concerning Allah that which ye know not"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Déclare que les condamnés ne sortiront pas du feu.",
+      "passages": [
+        {
+          "reference": "La vache (2:167)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 2:162",
+          "text": "Ceux qui suivaient leurs chefs s’écrieront : Ah ! Si nous pouvions retourner sur la terre, nous les fuirions comme ils nous fuient maintenant. C’est ainsi que Dieu leur fera voir leurs œuvres. Ils pousseront des soupirs de regret, mais ils ne sortiront point du feu.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/2/167?translations=31",
+              "label": "Muhammad Hamidullah · 2:167"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Baqarah (2:167)",
+          "context": {
+            "before": "160 Il est des hommes qui placent à côté de Dieu des associés qu’ils aiment à l’égal de Dieu ; mais ceux qui croient aiment Dieu par-dessus tout. Oh ! Les impies reconnaîtront, au moment du châtiment, qu’il n’y a d’autre puissance que celle de Dieu, et que Dieu est terrible dans ses châtiments.\n161 Lorsque les chefs seront séparés de ceux qui les suivaient, lorsqu’ils verront le châtiment, et que tous les liens qui les unissaient seront rompus,",
+            "after": "163 Ô hommes ! nourrissez-vous de tous les fruits licites et bons. Ne marchez point sur les traces de Satan, car il est votre ennemi déclaré.\n164 Il vous ordonne le mal et les turpitudes ; il vous apprend à dire de Dieu ce que vous ne savez pas."
+          }
+        }
+      ]
+    }
+  }
+}

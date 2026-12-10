@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-matthew-26-34--mark-14-30-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["conflicting-accounts"],
+  "description": "Jesus' prediction of Peter's denial specifies different numbers of cockcrows.",
+  "explanation": "Matthew predicts three denials before the rooster crows; Mark specifies before the rooster crows twice.",
+  "passages": [
+    {
+      "reference": "Matthew 26:34",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Jesus said to him, “Most certainly I tell you that tonight, before the rooster crows, you will deny me three times.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT26.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "26:32 But after I am raised up, I will go before you into Galilee.”\n26:33 But Peter answered him, “Even if all will be made to stumble because of you, I will never be made to stumble.”",
+        "after": "26:35 Peter said to him, “Even if I must die with you, I will not deny you.” All of the disciples also said likewise.\n26:36 Then Jesus came with them to a place called Gethsemane, and said to his disciples, “Sit here, while I go there and pray.”"
+      }
+    },
+    {
+      "reference": "Mark 14:30",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Jesus said to him, “Most certainly I tell you that you today, even this night, before the rooster crows twice, you will deny me three times.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MRK14.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:28 However, after I am raised up, I will go before you into Galilee.”\n14:29 But Peter said to him, “Although all will be offended, yet I will not.”",
+        "after": "14:31 But he spoke all the more, “If I must die with you, I will not deny you.” They all said the same thing.\n14:32 They came to a place which was named Gethsemane. He said to his disciples, “Sit here while I pray.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La prédiction du reniement de Pierre mentionne des nombres différents de chants du coq.",
+      "explanation": "Matthieu prédit trois reniements avant le chant du coq ; Marc précise avant que le coq chante deux fois.",
+      "passages": [
+        {
+          "reference": "Matthieu 26:34",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Jésus lui dit: Je te le dis en vérité, cette nuit même, avant que le coq chante, tu me renieras trois fois.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT26.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 26:34",
+          "context": {
+            "before": "26:32 Mais, après que je serai ressuscité, je vous précèderai en Galilée.\n26:33 Pierre, prenant la parole, lui dit: Quand tu serais pour tous une occasion de chute, tu ne le seras jamais pour moi.",
+            "after": "26:35 Pierre lui répondit: Quand il me faudrait mourir avec toi, je ne te renierai pas. Et tous les disciples dirent la même chose.\n26:36 Là-dessus, Jésus alla avec eux dans un lieu appelé Gethsémané, et il dit aux disciples: Asseyez-vous ici, pendant que je m’éloignerai pour prier."
+          }
+        },
+        {
+          "reference": "Marc 14:30",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Et Jésus lui dit: Je te le dis en vérité, toi, aujourd’hui, cette nuit même, avant que le coq chante deux fois, tu me renieras trois fois.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MRK14.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 14:30",
+          "context": {
+            "before": "14:28 Mais, après que je serai ressuscité, je vous précéderai en Galilée.\n14:29 Pierre lui dit: Quand tous seraient scandalisés, je ne serai pas scandalisé.",
+            "after": "14:31 Mais Pierre reprit plus fortement: Quand il me faudrait mourir avec toi, je ne te renierai pas. Et tous dirent la même chose.\n14:32 Ils allèrent ensuite dans un lieu appelé Gethsémané, et Jésus dit à ses disciples: Asseyez-vous ici, pendant que je prierai."
+          }
+        }
+      ]
+    }
+  }
+}

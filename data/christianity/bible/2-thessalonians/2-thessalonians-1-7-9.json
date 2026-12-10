@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-thessalonians-1-7-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes punishment of those who do not know God or obey the gospel as everlasting destruction.",
+  "passages": [
+    {
+      "reference": "2 Thessalonians 1:7-9",
+      "book": "2 Thessalonians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:7 and to give relief to you who are afflicted with us when the Lord Jesus is revealed from heaven with his mighty angels in flaming fire,\n1:8 punishing those who don’t know God, and to those who don’t obey the Good News of our Lord Jesus,\n1:9 who will pay the penalty: eternal destruction from the face of the Lord and from the glory of his might,",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2TH01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:5 This is an obvious sign of the righteous judgment of God, to the end that you may be counted worthy of God’s Kingdom, for which you also suffer.\n1:6 For it is a righteous thing with God to repay affliction to those who afflict you,",
+        "after": "1:10 when he comes in that day to be glorified in his saints and to be admired among all those who have believed, because our testimony to you was believed.\n1:11 To this end we also pray always for you that our God may count you worthy of your calling, and fulfill every desire of goodness and work of faith with power,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit la destruction éternelle de ceux qui ne connaissent pas Dieu ou n'obéissent pas à l'Évangile.",
+      "passages": [
+        {
+          "reference": "2 Thessaloniciens 1:7-9",
+          "book": "2 Thessaloniciens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:7 et de vous donner, à vous qui êtes affligés, du repos avec nous, lorsque le Seigneur Jésus apparaîtra du ciel avec les anges de sa puissance,\n1:8 au milieu d’une flamme de feu, pour punir ceux qui ne connaissent pas Dieu et ceux qui n’obéissent pas à l’Évangile de notre Seigneur Jésus.\n1:9 Ils auront pour châtiment une ruine éternelle, loin de la face du Seigneur et de la gloire de sa force,",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2TH01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Thessalonians 1:7-9",
+          "context": {
+            "before": "1:5 C’est une preuve du juste jugement de Dieu, pour que vous soyez jugés dignes du royaume de Dieu, pour lequel vous souffrez.\n1:6 Car il est de la justice de Dieu de rendre l’affliction à ceux qui vous affligent,",
+            "after": "1:10 lorsqu’il viendra pour être, en ce jour-là, glorifié dans ses saints et admiré dans tous ceux qui auront cru, car notre témoignage auprès de vous a été cru.\n1:11 C’est pourquoi aussi nous prions continuellement pour vous, afin que notre Dieu vous juge dignes de la vocation, et qu’il accomplisse par sa puissance tous les desseins bienveillants de sa bonté, et l’œuvre de votre foi,"
+          }
+        }
+      ]
+    }
+  }
+}

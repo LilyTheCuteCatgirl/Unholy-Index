@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-muddaththir-74-26-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes hellfire that leaves nothing untouched and scorches skin.",
+  "passages": [
+    {
+      "reference": "Al-Muddaththir (74:26-30)",
+      "book": "Al-Muddaththir",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "26 Him shall I fling unto the burning\n27 Ah, what will convey unto thee what that burning is\n28 It leaveth naught; it spareth naught\n29 It shrivelleth the man\n30 Above it are nineteen",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25 This is naught else than speech of mortal man",
+        "after": "31 We have appointed only angels to be wardens of the Fire, and their number have We made to be a stumbling-block for those who disbelieve; that those to whom the Scripture hath been given may have certainty, and that believers may increase in faith; and that those to whom the Scripture hath been given and believers may not doubt; and that those in whose hearts there is disease, and disbelievers, may say: What meaneth Allah by this similitude? Thus Allah sendeth astray whom He will, and whom He will He guideth. None knoweth the hosts of thy Lord save Him. This is naught else than a Reminder unto mortals"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit un feu infernal ne laissant rien intact et brûlant la peau.",
+      "passages": [
+        {
+          "reference": "Couvert de son manteau (74:26-30)",
+          "book": "Couvert de son manteau",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 74:26-30",
+          "text": "26 - Nous le ferons chauffer au feu du sakar.\n27 Qu’est-ce qui fera connaitre le sakar (le feu de l’enfer).\n28 Il ne laisse rien qu’il ne consume, et ne laisse rien intact, rien échapper.\n29 Il brûle la chair de l’homme.\n30 Au-dessus se tiennent dix-neuf anges.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/74",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/74/26-30?translations=31",
+              "label": "Muhammad Hamidullah · 74:26–30"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Muddaththir (74:26-30)",
+          "context": {
+            "before": "25 Ce n’est que la parole d’un homme.",
+            "after": "31 Nous n’avons établi pour gardiens du feu que les anges ; nous n’avons énoncé leur nombre que pour en faire un sujet de tentation (d’épreuve) pour les infidèles ; un sujet de tentation (pour les mettre à l’épreuve), pour que les hommes des Écritures croient à la vérité du Koran, et que la foi des croyants en soit accrue,"
+          }
+        }
+      ]
+    }
+  }
+}

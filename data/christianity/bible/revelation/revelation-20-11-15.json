@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-revelation-20-11-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes those absent from the book of life being thrown into the lake of fire.",
+  "passages": [
+    {
+      "reference": "Revelation 20:11-15",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:11 I saw a great white throne and him who sat on it, from whose face the earth and the sky fled away. There was found no place for them.\n20:12 I saw the dead, the great and the small, standing before the throne, and they opened books. Another book was opened, which is the book of life. The dead were judged out of the things which were written in the books, according to their works.\n20:13 The sea gave up the dead who were in it. Death and Hades gave up the dead who were in them. They were judged, each one according to his works.\n20:14 Death and Hades were thrown into the lake of fire. This is the second death, the lake of fire.\n20:15 If anyone was not found written in the book of life, he was cast into the lake of fire.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/REV20.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:10 The devil who deceived them was thrown into the lake of fire and sulfur, where the beast and the false prophet are also. They will be tormented day and night forever and ever."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit ceux absents du livre de vie jetés dans l'étang de feu.",
+      "passages": [
+        {
+          "reference": "Apocalypse 20:11-15",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:11 Puis je vis un grand trône blanc, et celui qui était assis dessus. La terre et le ciel s’enfuirent devant sa face, et il ne fut plus trouvé de place pour eux.\n20:12 Et je vis les morts, les grands et les petits, qui se tenaient devant le trône. Des livres furent ouverts. Et un autre livre fut ouvert, celui qui est le livre de vie. Et les morts furent jugés selon leurs œuvres, d’après ce qui était écrit dans ces livres.\n20:13 La mer rendit les morts qui étaient en elle, la mort et le séjour des morts rendirent les morts qui étaient en eux; et chacun fut jugé selon ses œuvres.\n20:14 Et la mort et le séjour des morts furent jetés dans l’étang de feu. C’est la seconde mort, l’étang de feu.\n20:15 Quiconque ne fut pas trouvé écrit dans le livre de vie fut jeté dans l’étang de feu.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/REV20.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 20:11-15",
+          "context": {
+            "before": "20:10 Et le diable, qui les séduisait, fut jeté dans l’étang de feu et de soufre, où sont la bête et le faux prophète. Et ils seront tourmentés jour et nuit, aux siècles des siècles."
+          }
+        }
+      ]
+    }
+  }
+}

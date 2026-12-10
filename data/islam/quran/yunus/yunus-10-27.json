@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-yunus-10-27-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes evildoers as covered in darkness and abiding in fire.",
+  "passages": [
+    {
+      "reference": "Yunus (10:27)",
+      "book": "Yunus",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And those who earn ill-deeds, (for them) requital of each ill-deed by the like thereof; and ignominy overtaketh them - They have no protector from Allah - as if their faces had been covered with a cloak of darkest night. Such are rightful owners of the Fire; they will abide therein",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25 And Allah summoneth to the abode of peace, and leadeth whom He will to a straight path\n26 For those who do good is the best (reward) and more (thereto). Neither dust nor ignominy cometh near their faces. Such are rightful owners of the Garden; they will abide therein",
+        "after": "28 On the day when We gather them all together, then We say unto those who ascribed partners (unto Us): Stand back, ye and your (pretended) partners (of Allah)! And We separate them, the one from the other, and their (pretended) partners say: It was not us ye worshipped\n29 Allah sufficeth as a witness between us and you, that we were unaware of your worship"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les malfaiteurs couverts de ténèbres et demeurant dans le feu.",
+      "passages": [
+        {
+          "reference": "Jonas (10:27)",
+          "book": "Jonas",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 10:28",
+          "text": "Ceux qui feront le mal, leur rétribution sera pareille au mal ; l’ignominie les couvrira (et il n’y aura point de protecteur contre Dieu), et leurs visages seront noirs comme un lambeau de nuit épaisse. Ils habiteront le feu, et y demeureront éternellement.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/10",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/10/27?translations=31",
+              "label": "Muhammad Hamidullah · 10:27"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Yunus (10:27)",
+          "context": {
+            "before": "26 Dieu appelle au Séjour de paix et dirige celui qu’il veut vers le sentier droit.\n27 A ceux qui ont fait le bien, le bien et un surplus. Ni la noirceur ni la honte ne terniront l’éclat de leurs visages. Ils habiteront le paradis, et y resteront éternellement.",
+            "after": "29 Un jour nous les réunirons tous, et nous crierons à ceux qui donnaient des associés a Dieu : A vos places, vous et vos compagnons ! Puis nous les séparerons les uns des autres. Leurs compagnons leur diront alors : Ce n’est pas nous que vous avez adorés (mais plutôt vos passions).\n30 Dieu est un témoin compétent entre nous et vous. Nous ne faisions pas même attention à vos adorations."
+          }
+        }
+      ]
+    }
+  }
+}

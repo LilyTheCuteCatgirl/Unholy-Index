@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-az-zumar-39-71-72-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes disbelievers driven to hell in groups to abide there.",
+  "passages": [
+    {
+      "reference": "Az-Zumar (39:71-72)",
+      "book": "Az-Zumar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "71 And those who disbelieve are driven unto hell in troops till, when they reach it and the gates thereof are opened, and the warders thereof say unto them: Came there not unto you messengers of your own, reciting unto you the revelations of your Lord and warning you of the meeting of this your Day? they say: Yea, verily. But the word of doom of disbelievers is fulfilled\n72 It is said (unto them): Enter ye the gates of hell to dwell therein. Thus hapless is the journey's end of the scorners",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "69 And the earth shineth with the light of her Lord, and the Book is set up, and the prophets and the witnesses are brought, and it is judged between them with truth, and they are not wronged\n70 And each soul is paid in full for what it did. And He is Best Aware of what they do",
+        "after": "73 And those who keep their duty to their Lord are driven unto the Garden in troops till, when they reach it, and the gates thereof are opened, and the warders thereof say unto them: Peace be unto you! Ye are good, so enter ye (the Garden of delight), to dwell therein\n74 They say: Praise be to Allah, Who hath fulfilled His promise unto us and hath made us inherit the land, sojourning in the Garden where we will! So bounteous is the wage of workers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les incroyants conduits en groupes vers l'enfer pour y demeurer.",
+      "passages": [
+        {
+          "reference": "Troupes (39:71-72)",
+          "book": "Troupes",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 39:71-72",
+          "text": "71 Les infidèles seront poussés par TROUPES vers la géhenne, et, lorsqu’ils y arriveront, ses portes s’ouvriront devant eux, et leurs gardiens leur crieront : Des apôtres choisis parmi vous ne sont-ils pas venus vous réciter les miracles de votre Seigneur, et vous avertir que vous comparaîtrez devant lui dans ce jour ? — Oui, répondront-ils. Mais déjà l’arrêt du supplice enveloppera les infidèles.\n72 Entrez, leur dira-t-on, dans ces portes de la géhenne, vous y resterez éternellement. Qu’elle est affreuse la demeure des orgueilleux !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/39",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/39/71-72?translations=31",
+              "label": "Muhammad Hamidullah · 39:71–72"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Az-Zumar (39:71-72)",
+          "context": {
+            "before": "69 Et la terre brillera de la lumière de son Seigneur, et voilà que le Livre est déposé, et que les prophètes et les témoins sont mandés, et que la sentence sera prononcée avec justice, et que nul ne sera lésé.\n70 Et toute âme sera payée de ses œuvres. Or, Dieu sait le mieux ce que les hommes font.",
+            "after": "73 On fera marcher les croyants par troupes vers le paradis, et, lorsqu’ils y arriveront, ses portes s’ouvriront devant eux, et leurs gardiens leur diront : Que la paix soit avec vous ! Vous avez été vertueux, entrez dans le paradis pour y demeurer éternellement.\n74 Louange à Dieu ! diront-ils ; il a accompli ses promesses, et il nous avait accordé l’héritage de la terre, afin que nous pussions ensuite habiter le paradis partout où nous voudrions. Qu’elle : est belle la récompense de ceux qui ont fait le bien !"
+          }
+        }
+      ]
+    }
+  }
+}

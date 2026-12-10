@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-matthew-13-40-43-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes angels casting evildoers into a fiery furnace.",
+  "passages": [
+    {
+      "reference": "Matthew 13:40-43",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13:40 As therefore the darnel weeds are gathered up and burned with fire; so will it be at the end of this age.\n13:41 The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling and those who do iniquity,\n13:42 and will cast them into the furnace of fire. There will be weeping and gnashing of teeth.\n13:43 Then the righteous will shine like the sun in the Kingdom of their Father. He who has ears to hear, let him hear.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/MAT13.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13:39 The enemy who sowed them is the devil. The harvest is the end of the age, and the reapers are angels.",
+        "after": "13:44 “Again, the Kingdom of Heaven is like treasure hidden in the field, which a man found and hid. In his joy, he goes and sells all that he has and buys that field."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les anges jetant les malfaiteurs dans une fournaise.",
+      "passages": [
+        {
+          "reference": "Matthieu 13:40-43",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13:40 Or, comme on arrache l’ivraie et qu’on la jette au feu, il en sera de même à la fin du monde.\n13:41 Le Fils de l’homme enverra ses anges, qui arracheront de son royaume tous les scandales et ceux qui commettent l’iniquité:\n13:42 et ils les jetteront dans la fournaise ardente, où il y aura des pleurs et des grincements de dents.\n13:43 Alors les justes resplendiront comme le soleil dans le royaume de leur Père. Que celui qui a des oreilles pour entendre entende.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/MAT13.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 13:40-43",
+          "context": {
+            "before": "13:39 l’ennemi qui l’a semée, c’est le diable; la moisson, c’est la fin du monde; les moissonneurs, ce sont les anges.",
+            "after": "13:44 Le royaume des cieux est encore semblable à un trésor caché dans un champ. L’homme qui l’a trouvé le cache; et, dans sa joie, il va vendre tout ce qu’il a, et achète ce champ."
+          }
+        }
+      ]
+    }
+  }
+}

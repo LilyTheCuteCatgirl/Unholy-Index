@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-21-26-27-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Requires freeing slaves for specified permanent injuries caused by their owners, rather than prohibiting all beatings.",
+  "passages": [
+    {
+      "reference": "Exodus 21:26-27",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:26 “If a man strikes his servant’s eye, or his maid’s eye, and destroys it, he shall let him go free for his eye’s sake.\n21:27 If he strikes out his male servant’s tooth, or his female servant’s tooth, he shall let the servant go free for his tooth’s sake.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EXO21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:24 eye for eye, tooth for tooth, hand for hand, foot for foot,\n21:25 burning for burning, wound for wound, and bruise for bruise.",
+        "after": "21:28 “If a bull gores a man or a woman to death, the bull shall surely be stoned, and its meat shall not be eaten; but the owner of the bull shall not be held responsible.\n21:29 But if the bull had a habit of goring in the past, and this has been testified to its owner, and he has not kept it in, but it has killed a man or a woman, the bull shall be stoned, and its owner shall also be put to death."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exige l'affranchissement pour certaines blessures permanentes infligées aux esclaves, sans interdire tous les coups.",
+      "passages": [
+        {
+          "reference": "Exode 21:26-27",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:26 Si un homme frappe l’œil de son esclave, homme ou femme, et qu’il lui fasse perdre l’œil, il le mettra en liberté, pour prix de son œil.\n21:27 Et s’il fait tomber une dent à son esclave, homme ou femme, il le mettra en liberté, pour prix de sa dent.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EXO21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 21:26-27",
+          "context": {
+            "before": "21:24 œil pour œil, dent pour dent, main pour main, pied pour pied,\n21:25 brûlure pour brûlure, blessure pour blessure, meurtrissure pour meurtrissure.",
+            "after": "21:28 Si un bœuf frappe de ses cornes un homme ou une femme, et que la mort en soit la suite, le bœuf sera lapidé, sa chair ne sera point mangée, et le maître du bœuf ne sera point puni.\n21:29 Mais si le bœuf était auparavant sujet à frapper, et qu’on en ait averti le maître, qui ne l’a point surveillé, le bœuf sera lapidé, dans le cas où il tuerait un homme ou une femme, et son maître sera puni de mort."
+          }
+        }
+      ]
+    }
+  }
+}

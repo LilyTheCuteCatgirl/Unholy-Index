@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-jude-1-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["lgbt-discrimination", "disproportionate-punishment"],
+  "description": "Jude presents Sodom, Gomorrah and the surrounding cities as an example of punishment by eternal fire for sexual immorality and pursuing “other flesh.”",
+  "passages": [
+    {
+      "reference": "Jude 1:7",
+      "book": "Jude",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Even as Sodom and Gomorrah and the cities around them, having in the same way as these given themselves over to sexual immorality and gone after strange flesh, are shown as an example, suffering the punishment of eternal fire.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JUD01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:5 Now I desire to remind you, though you already know this, that the Lord, having saved a people out of the land of Egypt, afterward destroyed those who didn’t believe.\n1:6 Angels who didn’t keep their first domain, but deserted their own dwelling place, he has kept in everlasting bonds under darkness for the judgment of the great day.",
+        "after": "1:8 Yet in the same way, these also in their dreaming defile the flesh, despise authority, and slander celestial beings.\n1:9 But Michael, the archangel, when contending with the devil and arguing about the body of Moses, dared not bring against him an abusive condemnation, but said, “May the Lord rebuke you!”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jude présente Sodome, Gomorrhe et les villes voisines comme un exemple de châtiment par le feu éternel pour leur inconduite sexuelle et leur recherche d’une autre chair.",
+      "passages": [
+        {
+          "reference": "Jude 1:7",
+          "book": "Jude",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "que Sodome et Gomorrhe et les villes voisines, qui se livrèrent comme eux à l’impudicité et à des vices contre nature, sont données en exemple, subissant la peine d’un feu éternel.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JUD01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Jude 1:7",
+          "context": {
+            "before": "1:5 Je veux vous rappeler, à vous qui savez fort bien toutes ces choses, que le Seigneur, après avoir sauvé le peuple et l’avoir tiré du pays d’Égypte, fit ensuite périr les incrédules;\n1:6 qu’il a réservé pour le jugement du grand jour, enchaînés éternellement par les ténèbres, les anges qui n’ont pas gardé leur dignité, mais qui ont abandonné leur propre demeure;",
+            "after": "1:8 Malgré cela, ces hommes aussi, entraînés par leurs rêveries, souillent pareillement leur chair, méprisent l’autorité et injurient les gloires.\n1:9 Or, l’archange Michel, lorsqu’il contestait avec le diable et lui disputait le corps de Moïse, n’osa pas porter contre lui un jugement injurieux, mais il dit: Que le Seigneur te réprime!"
+          }
+        }
+      ]
+    }
+  }
+}

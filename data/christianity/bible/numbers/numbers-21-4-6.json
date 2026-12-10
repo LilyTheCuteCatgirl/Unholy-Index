@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-numbers-21-4-6-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["divine-cruelty"],
+  "description": "God sends venomous snakes after the people complain about wilderness conditions.",
+  "passages": [
+    {
+      "reference": "Numbers 21:4-6",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:4 They traveled from Mount Hor by the way to the Red Sea, to go around the land of Edom. The soul of the people was very discouraged because of the journey.\n21:5 The people spoke against God and against Moses: “Why have you brought us up out of Egypt to die in the wilderness? For there is no bread, there is no water, and our soul loathes this disgusting food!”\n21:6 The LORD sent venomous snakes among the people, and they bit the people. Many people of Israel died.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM21.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:2 Israel vowed a vow to the LORD, and said, “If you will indeed deliver this people into my hand, then I will utterly destroy their cities.”\n21:3 The LORD listened to the voice of Israel, and delivered up the Canaanites; and they utterly destroyed them and their cities. The name of the place was called Hormah.",
+        "after": "21:7 The people came to Moses, and said, “We have sinned, because we have spoken against the LORD and against you. Pray to the LORD, that he take away the serpents from us.” Moses prayed for the people.\n21:8 The LORD said to Moses, “Make a venomous snake, and set it on a pole. It shall happen that everyone who is bitten, when he sees it, shall live.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu envoie des serpents venimeux après les plaintes du peuple concernant le désert.",
+      "passages": [
+        {
+          "reference": "Nombres 21:4-6",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:4 Ils partirent de la montagne de Hor par le chemin de la mer Rouge, pour contourner le pays d’Édom. Le peuple s’impatienta en route,\n21:5 et parla contre Dieu et contre Moïse: Pourquoi nous avez-vous fait monter hors d’Égypte, pour que nous mourions dans le désert? Car il n’y a point de pain, et il n’y a point d’eau, et notre âme est dégoûtée de cette misérable nourriture.\n21:6 Alors l’Éternel envoya contre le peuple des serpents brûlants; ils mordirent le peuple, et il mourut beaucoup de gens en Israël.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM21.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 21:4-6",
+          "context": {
+            "before": "21:2 Alors Israël fit un vœu à l’Éternel, et dit: Si tu livres ce peuple entre mes mains, je dévouerai ses villes par interdit.\n21:3 L’Éternel entendit la voix d’Israël, et livra les Cananéens. On les dévoua par interdit, eux et leurs villes; et l’on nomma ce lieu Horma.",
+            "after": "21:7 Le peuple vint à Moïse, et dit: Nous avons péché, car nous avons parlé contre l’Éternel et contre toi. Prie l’Éternel, afin qu’il éloigne de nous ces serpents. Moïse pria pour le peuple.\n21:8 L’Éternel dit à Moïse: Fais-toi un serpent brûlant, et place-le sur une perche; quiconque aura été mordu, et le regardera, conservera la vie."
+          }
+        }
+      ]
+    }
+  }
+}

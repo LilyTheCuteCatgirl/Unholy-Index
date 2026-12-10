@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-1-peter-3-1-6-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Instructs wives to submit to husbands, citing Sarah's obedience to Abraham.",
+  "passages": [
+    {
+      "reference": "1 Peter 3:1-6",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:1 In the same way, wives, be in subjection to your own husbands, so that, even if any don’t obey the Word, they may be won by the behavior of their wives without a word,\n3:2 seeing your pure behavior in fear.\n3:3 Let your beauty come not from the outward adorning of braiding your hair, and of wearing gold ornaments or of putting on fine clothing,\n3:4 but from the hidden person of the heart, in the incorruptible adornment of a gentle and quiet spirit, which is very precious in God’s sight.\n3:5 For this is how in the past the holy women who hoped in God also adorned themselves, being in subjection to their own husbands.\n3:6 So Sarah obeyed Abraham, calling him lord, whose children you now are if you do well and are not put in fear by any terror.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1PE03.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "3:7 You husbands, in the same way, live with your wives according to knowledge, giving honor to the woman as to the weaker vessel, as also being joint heirs of the grace of life, that your prayers may not be hindered."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux épouses de se soumettre à leurs maris, citant l'obéissance de Sarah à Abraham.",
+      "passages": [
+        {
+          "reference": "1 Pierre 3:1-6",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:1 Femmes, soyez de même soumises à vos maris, afin que, si quelques-uns n’obéissent point à la parole, ils soient gagnés sans parole par la conduite de leurs femmes,\n3:2 en voyant votre manière de vivre chaste et réservée.\n3:3 Ayez, non cette parure extérieure qui consiste dans les cheveux tressés, les ornements d’or, ou les habits qu’on revêt,\n3:4 mais la parure intérieure et cachée dans le cœur, la pureté incorruptible d’un esprit doux et paisible, qui est d’un grand prix devant Dieu.\n3:5 Ainsi se paraient autrefois les saintes femmes qui espéraient en Dieu, soumises à leurs maris,\n3:6 comme Sara, qui obéissait à Abraham et l’appelait son seigneur. C’est d’elle que vous êtes devenues les filles, en faisant ce qui est bien, sans vous laisser troubler par aucune crainte.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1PE03.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Peter 3:1-6",
+          "context": {
+            "after": "3:7 Maris, montrez à votre tour de la sagesse dans vos rapports avec vos femmes, comme avec un sexe plus faible; honorez-les, comme devant aussi hériter avec vous de la grâce de la vie. Qu’il en soit ainsi, afin que rien ne vienne faire obstacle à vos prières."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-joel-3-7-8-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "God threatens to sell enemies' sons and daughters into the hands of distant peoples.",
+  "passages": [
+    {
+      "reference": "Joel 3:7-8",
+      "book": "Joel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:7 Behold, I will stir them up out of the place where you have sold them, and will return your repayment on your own head;\n3:8 and I will sell your sons and your daughters into the hands of the children of Judah, and they will sell them to the men of Sheba, to a faraway nation, for the LORD has spoken it.”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JOL03.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:5 Because you have taken my silver and my gold, and have carried my finest treasures into your temples,\n3:6 and have sold the children of Judah and the children of Jerusalem to the sons of the Greeks, that you may remove them far from their border.",
+        "after": "3:9 Proclaim this among the nations: “Prepare for war! Stir up the mighty men. Let all the warriors draw near. Let them come up.\n3:10 Beat your plowshares into swords, and your pruning hooks into spears. Let the weak say, ‘I am strong.’"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu menace de vendre les enfants de ses ennemis à des peuples éloignés.",
+      "passages": [
+        {
+          "reference": "Joël 3:7-8",
+          "book": "Joël",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:7 Voici, je les ferai revenir du lieu où vous les avez vendus, Et je ferai retomber votre vengeance sur vos têtes.\n3:8 Je vendrai vos fils et vos filles aux enfants de Juda, Et ils les vendront aux Sabéens, nation lointaine; Car l’Éternel a parlé.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JOL03.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Joel 3:7-8",
+          "context": {
+            "before": "3:5 Vous avez pris mon argent et mon or; Et ce que j’avais de plus précieux et de plus beau, Vous l’avez emporté dans vos temples.\n3:6 Vous avez vendu les enfants de Juda et de Jérusalem aux enfants de Javan, Afin de les éloigner de leur territoire.",
+            "after": "3:9 Publiez ces choses parmi les nations! Préparez la guerre! Réveillez les héros! Qu’ils s’approchent, qu’ils montent, Tous les hommes de guerre!\n3:10 De vos hoyaux forgez des épées, Et de vos serpes des lances! Que le faible dise: Je suis fort!"
+          }
+        }
+      ]
+    }
+  }
+}

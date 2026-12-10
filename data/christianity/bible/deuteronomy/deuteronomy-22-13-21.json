@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-22-13-21-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "Prescribes stoning a bride if an accusation of premarital sexual misconduct is upheld through the virginity procedure.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 22:13-21",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:13 If any man takes a wife, and goes in to her, hates her,\n22:14 accuses her of shameful things, gives her a bad name, and says, “I took this woman, and when I came near to her, I didn’t find in her the tokens of virginity;”\n22:15 then the young lady’s father and mother shall take and bring the tokens of the young lady’s virginity to the elders of the city in the gate.\n22:16 The young lady’s father shall tell the elders, “I gave my daughter to this man as his wife, and he hates her.\n22:17 Behold, he has accused her of shameful things, saying, ‘I didn’t find in your daughter the tokens of virginity;’ and yet these are the tokens of my daughter’s virginity.” They shall spread the cloth before the elders of the city.\n22:18 The elders of that city shall take the man and chastise him.\n22:19 They shall fine him one hundred shekels of silver, and give them to the father of the young lady, because he has given a bad name to a virgin of Israel. She shall be his wife. He may not put her away all his days.\n22:20 But if this thing is true, that the tokens of virginity were not found in the young lady,\n22:21 then they shall bring out the young lady to the door of her father’s house, and the men of her city shall stone her to death with stones, because she has done folly in Israel, to play the prostitute in her father’s house. So you shall remove the evil from among you.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/DEU22.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22:12 You shall make yourselves fringes on the four corners of your cloak with which you cover yourself.",
+        "after": "22:22 If a man is found lying with a woman married to a husband, then they shall both die, the man who lay with the woman and the woman. So you shall remove the evil from Israel."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit la lapidation d'une épouse si une accusation de rapports prénuptiaux est confirmée par l'épreuve de virginité.",
+      "passages": [
+        {
+          "reference": "Deutéronome 22:13-21",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:13 Si un homme, qui a pris une femme et est allé vers elle, éprouve ensuite de l’aversion pour sa personne,\n22:14 s’il lui impute des choses criminelles et porte atteinte à sa réputation, en disant: J’ai pris cette femme, je me suis approché d’elle, et je ne l’ai pas trouvée vierge,\n22:15 alors le père et la mère de la jeune femme prendront les signes de sa virginité et les produiront devant les anciens de la ville, à la porte.\n22:16 Le père de la jeune femme dira aux anciens: J’ai donné ma fille pour femme à cet homme, et il l’a prise en aversion;\n22:17 il lui impute des choses criminelles, en disant: Je n’ai pas trouvé ta fille vierge. Or voici les signes de virginité de ma fille. Et ils déploieront son vêtement devant les anciens de la ville.\n22:18 Les anciens de la ville saisiront alors cet homme et le châtieront;\n22:19 et, parce qu’il a porté atteinte à la réputation d’une vierge d’Israël, ils le condamneront à une amende de cent sicles d’argent, qu’ils donneront au père de la jeune femme. Elle restera sa femme, et il ne pourra pas la renvoyer, tant qu’il vivra.\n22:20 Mais si le fait est vrai, si la jeune femme ne s’est point trouvée vierge,\n22:21 on fera sortir la jeune femme à l’entrée de la maison de son père; elle sera lapidée par les gens de la ville, et elle mourra, parce qu’elle a commis une infamie en Israël, en se prostituant dans la maison de son père. Tu ôteras ainsi le mal du milieu de toi.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/DEU22.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 22:13-21",
+          "context": {
+            "before": "22:12 Tu mettras des franges aux quatre coins du vêtement dont tu te couvriras.",
+            "after": "22:22 Si l’on trouve un homme couché avec une femme mariée, ils mourront tous deux, l’homme qui a couché avec la femme, et la femme aussi. Tu ôteras ainsi le mal du milieu d’Israël."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-acts-9-36-41-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Peter reviving Tabitha after her body has been prepared for burial.",
+  "explanation": "Peter prays and tells Tabitha to rise. She opens her eyes and sits up, and Peter presents her alive.",
+  "passages": [
+    {
+      "reference": "Acts 9:36-41",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:36 Now there was at Joppa a certain disciple named Tabitha, which when translated means Dorcas. This woman was full of good works and acts of mercy which she did.\n9:37 In those days, she became sick and died. When they had washed her, they laid her in an upper room.\n9:38 As Lydda was near Joppa, the disciples, hearing that Peter was there, sent two men to him, imploring him not to delay in coming to them.\n9:39 Peter got up and went with them. When he had come, they brought him into the upper room. All the widows stood by him weeping, and showing the tunics and other garments which Dorcas had made while she was with them.\n9:40 Peter sent them all out, and knelt down and prayed. Turning to the body, he said, “Tabitha, get up!” She opened her eyes, and when she saw Peter, she sat up.\n9:41 He gave her his hand and raised her up. Calling the saints and widows, he presented her alive.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ACT09.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:35 All who lived at Lydda and in Sharon saw him, and they turned to the Lord.",
+        "after": "9:42 This became known throughout all Joppa, and many believed in the Lord."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Pierre ressuscite Tabitha après la préparation de son corps pour l'ensevelissement.",
+      "explanation": "Pierre prie et demande à Tabitha de se lever. Elle ouvre les yeux et s'assied, puis Pierre la présente vivante.",
+      "passages": [
+        {
+          "reference": "Actes 9:36-41",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:36 Il y avait à Joppé, parmi les disciples, une femme nommée Tabitha, ce qui signifie Dorcas: elle faisait beaucoup de bonnes œuvres et d’aumônes.\n9:37 Elle tomba malade en ce temps-là, et mourut. Après l’avoir lavée, on la déposa dans une chambre haute.\n9:38 Comme Lydde est près de Joppé, les disciples, ayant appris que Pierre s’y trouvait, envoyèrent deux hommes vers lui, pour le prier de venir chez eux sans tarder.\n9:39 Pierre se leva, et partit avec ces hommes. Lorsqu’il fut arrivé, on le conduisit dans la chambre haute. Toutes les veuves l’entourèrent en pleurant, et lui montrèrent les tuniques et les vêtements que faisait Dorcas pendant qu’elle était avec elles.\n9:40 Pierre fit sortir tout le monde, se mit à genoux, et pria; puis, se tournant vers le corps, il dit: Tabitha, lève-toi! Elle ouvrit les yeux, et ayant vu Pierre, elle s’assit.\n9:41 Il lui donna la main, et la fit lever. Il appela ensuite les saints et les veuves, et la leur présenta vivante.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ACT09.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 9:36-41",
+          "context": {
+            "before": "9:35 Tous les habitants de Lydde et du Saron le virent, et ils se convertirent au Seigneur.",
+            "after": "9:42 Cela fut connu de tout Joppé, et beaucoup crurent au Seigneur."
+          }
+        }
+      ]
+    }
+  }
+}

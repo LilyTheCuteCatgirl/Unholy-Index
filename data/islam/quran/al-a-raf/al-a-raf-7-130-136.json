@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-a-raf-7-130-136-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes God afflicting Pharaoh's people with famine and calamities before drowning them.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:130-136)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "130 And we straitened Pharaoh's folk with famine and dearth of fruits, that peradventure they might heed\n131 But whenever good befell them, they said: This is ours; and whenever evil smote them they ascribed it to the evil auspices of Moses and those with him. Surely their evil auspice was only with Allah. But most of them knew not\n132 And they said: Whatever portent thou bringest wherewith to bewitch us, we shall not put faith in thee\n133 So We sent against them the flood and the locusts and the vermin and the frogs and the blood - a succession of clear signs. But they were arrogant and became a guilty folk\n134 And when the terror fell on them they cried: O Moses! Pray for us unto thy Lord, because He hath a covenant with thee. If thou removest the terror from us we verily will trust thee and will let the Children of Israel go with thee\n135 But when We did remove from them the terror for a term which they must reach, behold! they broke their covenant\n136 Therefore We took retribution from them; therefore We drowned them in the sea: because they denied Our revelations and were heedless of them",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "129 They said: We suffered hurt before thou camest unto us, and since thou hast come unto us. He said: It may be that your Lord is going to destroy your adversary and make you viceroys in the earth, that He may see how ye behave",
+        "after": "137 And We caused the folk who were despised to inherit the eastern parts of the land and the western parts thereof which We had blessed. And the fair word of thy Lord was fulfilled for the Children of Israel because of their endurance; and We annihilated (all) that Pharaoh and his folk had done and that they had contrived"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Dieu frappant le peuple de Pharaon de famine et de calamités avant de le noyer.",
+      "passages": [
+        {
+          "reference": "El-araf (7:130-136)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 7:127-132",
+          "text": "127 Déjà nous avons fait sentir aux peuples de Pharaon la stérilité et un déchet dans leurs denrées, afin qu’ils réfléchissent.\n128 Quand ensuite nous leur avons accordé la prospérité, ils disaient : Voilà ce qui nous est dû. Qu’un malheur leur arrive, ils l’attribuent à la mauvaise fortune de Moïse et de ceux qui le suivent. Leur mauvaise fortune vient de Dieu, mais la plupart ne l’entendent guère.\n129 Ils dirent à Moïse : Tu as beau nous apporter des miracles Pour nous fasciner, nous ne te croirons pas.\n130 Alors nous envoyâmes contre eux l’inondation, les sauterelles, la vermine, les grenouilles et le sang, signes évidents ; mais ils s’enflèrent d’orgueil, car ils étaient criminels.\n131 Chaque fois qu’une plaie s’appesantissait sur eux, ils disaient à Moïse : Invoque ton Dieu suivant l’alliance que tu as contractée avec lui. Si tu nous délivres de cette plaie, nous t’ajouterons foi, et nous laisserons partir avec toi les enfants d’Israël. Mais, aussitôt que nous les eûmes délivrés de la plaie, et que le terme fixé d’avance fut expiré, ils violèrent leurs promesses.\n132 Nous avons tiré vengeance de ce peuple, et nous l’avons noyé dans la mer, parce qu’il a traité de mensonges nos signes, et n’y a prêté aucune attention.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/7/130-136?translations=31",
+              "label": "Muhammad Hamidullah · 7:130–136"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-A'raf (7:130-136)",
+          "context": {
+            "before": "126 — Nous étions opprimés avant toi, répondirent-ils, et nous le sommes encore. — Dieu peut exterminer vos ennemis, reprit Moïse, et vous faire héritiers de leur terre, pour voir comment vous vous conduirez.",
+            "after": "133 Nous avons donné en héritage aux faibles les contrées orientales et les contrées occidentales de la terre, sur lesquelles nous avons répandu nos bénédictions. Les magnifiques promesses de ton Seigneur aux enfants d’Israël se sont accomplies, parce qu’ils ont été constants. Nous avons détruit les ouvrages et les édifices de Pharaon et de son peuple."
+          }
+        }
+      ]
+    }
+  }
+}

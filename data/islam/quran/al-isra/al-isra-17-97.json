@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-isra-17-97-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes gathering the condemned blind, mute and deaf and repeatedly increasing the flames of hell.",
+  "passages": [
+    {
+      "reference": "Al-Isra (17:97)",
+      "book": "Al-Isra",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And he whom Allah guideth, he is led aright; while, as for him whom He sendeth astray, for them thou wilt find no protecting friends beside Him, and We shall assemble them on the Day of Resurrection on their faces, blind, dumb and deaf; their habitation will be hell; whenever it abateth, We increase the flame for them",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "95 Say: If there were in the earth angels walking secure, We had sent down for them from heaven an angel as messenger\n96 Say: Allah sufficeth for a witness between me and you. Lo! He is Knower, Seer of His slaves",
+        "after": "98 That is their reward because they disbelieved Our revelations and said: When we are bones and fragments shall we, forsooth, be raised up as a new creation\n99 Have they not seen that Allah Who created the heavens and the earth is Able to create the like of them, and hath appointed for them an end whereof there is no doubt? But the wrong-doers refuse aught save disbelief"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les condamnés rassemblés aveugles, muets et sourds, avec les flammes de l'enfer continuellement ravivées.",
+      "passages": [
+        {
+          "reference": "Le voyage nocturne (17:97)",
+          "book": "Le voyage nocturne",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 17:99",
+          "text": "Celui que Dieu dirige est seul bien dirigé ; celui que Dieu égare ne trouvera aucun patron hormis lui. Au jour de la résurrection, nous les réunirons tous, prosternés sur leurs faces, aveugles, muets et sourds. La géhenne sera leur demeure ; nous rallumerons son feu toutes les fois qu’il s’éteindra.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/17",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/17/97?translations=31",
+              "label": "Muhammad Hamidullah · 17:97"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Isra (17:97)",
+          "context": {
+            "before": "97 Dis-leur ? Si les anges marchaient sur la terre et y vivaient tranquillement, nous leur aurions envoyé un ange pour apôtre.\n98 Dis-leur : Dieu sera un témoin suffisant entre vous et moi, car il est instruit des actions de ses serviteurs et les voit.",
+            "after": "100 Telle sera leur rétribution de ce qu’ils n’ont point cru à nos miracles, et de ce qu’ils avaient coutume de dire : Quand nous ne serons qu’os et poussière, nous lèverons-nous revêtus d’une forme nouvelle ?\n101 Ne voient-ils pas que Dieu, qui a créé les cieux et la terre, peut aussi créer des corps semblables aux leurs ? Il a fixé un terme pour eux ; il n’y a point de doute là-dessus ; mais les injustes se refusent à tout, excepté à l’incrédulité."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "islam-quran-al-an-am-6-164--an-nahl-16-25-contradiction",
+  "type": "contradiction",
+  "religion": "islam",
+  "categories": ["contextual-tensions"],
+  "description": "No soul bears another's burden, yet misleaders bear some burdens of those they mislead.",
+  "explanation": "Al-An'am states that no burdened soul bears another's burden. An-Nahl says misleaders bear their own burdens in full and some burdens of those they mislead.",
+  "passages": [
+    {
+      "reference": "Al-An'am (6:164)",
+      "book": "Al-An'am",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Say: Shall I seek another than Allah for Lord, when He is Lord of all things? Each soul earneth only on its own account, nor doth any laden bear another's load. Then unto your Lord is your return and He will tell you that wherein ye differed",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "162 Say: Lo! my worship and my sacrifice and my living and my dying are for Allah, Lord of the Worlds\n163 He hath no partner. This am I commanded, and I am first of those who surrender (unto Him)",
+        "after": "165 He it is Who hath placed you as viceroys of the earth and hath exalted some of you in rank above others, that He may try you by (the test of) that which He hath given you. Lo! Thy Lord is swift in prosecution, and Lo! He verily is Forgiving, Merciful"
+      }
+    },
+    {
+      "reference": "An-Nahl (16:25)",
+      "book": "An-Nahl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "That they may bear their burdens undiminished on the Day of Resurrection, with somewhat of the burdens of those whom they mislead without knowledge. Ah! evil is that which they bear",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "23 Assuredly Allah knoweth that which they keep hidden and that which they proclaim. Lo! He loveth not the proud\n24 And when it is said unto them: What hath your Lord revealed? they say: (Mere) fables of the men of old",
+        "after": "26 Those before them plotted, so Allah struck at the foundations of their building, and then the roof fell down upon them from above them, and the doom came on them whence they knew not\n27 Then on the Day of Resurrection He will disgrace them and will say: Where are My partners, for whose sake ye opposed (My guidance)? Those who have been given knowledge will say: Disgrace this day and evil are upon the disbelievers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Nulle âme ne porte le fardeau d'une autre, mais les égareurs portent certains fardeaux de ceux qu'ils égarent.",
+      "explanation": "Al-An'am affirme que nul ne porte le fardeau d'autrui. An-Nahl attribue aux égareurs leurs propres fardeaux et une partie de ceux des personnes égarées.",
+      "passages": [
+        {
+          "reference": "Le bétail (6:164)",
+          "book": "Le bétail",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 6:164",
+          "text": "Désirerais-je avoir pour maitre un autre que Dieu, qui est le maître de toutes choses ? Toute âme ne fait des œuvres que pour son propre compte : aucune ne portera le fardeau d’une autre. Vous retournerez à votre Seigneur, qui vous déclarera ce sur quoi vous étiez en désaccord les uns avec les autres.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/6/164?translations=31",
+              "label": "Muhammad Hamidullah · 6:164"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-An'am (6:164)",
+          "context": {
+            "before": "162 Dis-leur : Le Seigneur m’a conduit dans le sentier droit, dans une religion droite, dans la croyance d’Abraham, qui était un vrai croyant et qui n’associait point (d’autres divinités à Dieu).\n163 Dis : Ma prière et mes actes de dévotion, ma vie et ma mort, appartiennent à Dieu, maître de l’univers, qui n’a point de compagnon. Ceci m’a été ordonné, et je suis le premier des musulmans (de ceux qui se résignent à la volonté de Dieu).",
+            "after": "165 C’est lui qui vous a établis sur la terre, pour remplacer vos devanciers ; Il assigna aux uns des degrés plus élevés qu’aux autres, afin de vous éprouver par cela même qu’il vous donne. Votre Seigneur est prompt dans ses châtiments, mais il est indulgent et miséricordieux."
+          }
+        },
+        {
+          "reference": "L’abeille (16:25)",
+          "book": "L’abeille",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 16:27",
+          "text": "Ils porteront tous le fardeau de leurs propres œuvres et le fardeau de ceux qu’ils ont égarés, ignorants qu’ils étaient eux-mêmes. Quel insupportable fardeau que le leur !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/16",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/16/25?translations=31",
+              "label": "Muhammad Hamidullah · 16:25"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nahl (16:25)",
+          "context": {
+            "before": "25 Il n’aime pas les orgueilleux.\n26 Quand on leur demande : Qu’est-ce que Dieu vous a envoyé d’en haut ? Ils disent : Ce sont des contes des anciens.",
+            "after": "28 Leurs devanciers avaient agi avec ruse. Dieu attaqua leur édifice par les fondements ; le toit s’écroula sur leurs têtes, et le châtiment les surprit du côté où ils ne s’attendaient pas.\n29 Ils les couvrira d’opprobre au jour de la résurrection. Il leur demandera : Où sont donc mes associes qui ont été le sujet de vos scissions ? Ceux qui ont reçu la science s’écrieront : Aujourd’hui l’ignominie et le supplice tomberont sur les infidèles."
+          }
+        }
+      ]
+    }
+  }
+}

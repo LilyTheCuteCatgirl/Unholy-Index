@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-an-nahl-16-29-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Commands the arrogant condemned to enter hell and abide there.",
+  "passages": [
+    {
+      "reference": "An-Nahl (16:29)",
+      "book": "An-Nahl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "So enter the gates of hell, to dwell therein for ever. Woeful indeed will be the lodging of the arrogant",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "27 Then on the Day of Resurrection He will disgrace them and will say: Where are My partners, for whose sake ye opposed (My guidance)? Those who have been given knowledge will say: Disgrace this day and evil are upon the disbelievers\n28 Whom the angels cause to die while they are wronging themselves. Then will they make full submission (saying): We used not to do any wrong. Nay! Surely Allah is Knower of what ye used to do",
+        "after": "30 And it is said unto those who ward off (evil): What hath your Lord revealed? They say: Good. For those who do good in this world there is a good (reward) and the home of the Hereafter will be better. Pleasant indeed will be the home of those who ward off (evil)\n31 Gardens of Eden which they enter, underneath which rivers flow, wherein they have what they will. Thus Allah repayeth those who ward off (evil)"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne aux condamnés arrogants d'entrer en enfer et d'y demeurer.",
+      "passages": [
+        {
+          "reference": "L’abeille (16:29)",
+          "book": "L’abeille",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 16:31",
+          "text": "Entrez dans les portes de la géhenne, vous y resterez éternellement. Qu’il est détestable le séjour des orgueilleux !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/16",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/16/29?translations=31",
+              "label": "Muhammad Hamidullah · 16:29"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "An-Nahl (16:29)",
+          "context": {
+            "before": "29 Ils les couvrira d’opprobre au jour de la résurrection. Il leur demandera : Où sont donc mes associes qui ont été le sujet de vos scissions ? Ceux qui ont reçu la science s’écrieront : Aujourd’hui l’ignominie et le supplice tomberont sur les infidèles.\n30 Ceux que les anges de la mort recueilleront à l’heure de la mort offriront leur soumission et diront : Nous n’avons fait aucun mal. — Oui, certes, vous l’avez ; fait, diront les anges, et Dieu sait bien ce que vous avez fait.",
+            "after": "32 On dira à ceux qui ont craint Dieu : Qu’est-ce que votre Seigneur vous a accordé ? — Il a accordé toute sorte de bienfaits dans ce monde à ceux qui ont fait le bien ; mais la vie future en est encore un plus grand. Quel beau séjour que celui des hommes pieux !\n33 Des jardins d’Eden où ils seront introduits, des rivières y coulent, et ils y trouveront tout ce qu’ils désireront. C’est ainsi que Dieu récompense ceux qui le craignent."
+          }
+        }
+      ]
+    }
+  }
+}

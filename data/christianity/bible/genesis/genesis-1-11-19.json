@@ -1,0 +1,61 @@
+{
+  "id": "christianity-bible-genesis-1-11-19-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["scientific-tensions"],
+  "description": "Places vegetation before the creation of the heavenly lights.",
+  "explanation": "The narrative places vegetation on day three and the heavenly lights on day four. Astronomical and geological evidence places the Sun's formation long before terrestrial plants.",
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/sun/facts/",
+      "label": "science.nasa.gov"
+    }
+  ],
+  "passages": [
+    {
+      "reference": "Genesis 1:11-19",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:11 God said, “Let the earth yield grass, herbs yielding seeds, and fruit trees bearing fruit after their kind, with their seeds in it, on the earth;” and it was so.\n1:12 The earth yielded grass, herbs yielding seed after their kind, and trees bearing fruit, with their seeds in it, after their kind; and God saw that it was good.\n1:13 There was evening and there was morning, a third day.\n1:14 God said, “Let there be lights in the expanse of the sky to divide the day from the night; and let them be for signs to mark seasons, days, and years;\n1:15 and let them be for lights in the expanse of the sky to give light on the earth;” and it was so.\n1:16 God made the two great lights: the greater light to rule the day, and the lesser light to rule the night. He also made the stars.\n1:17 God set them in the expanse of the sky to give light to the earth,\n1:18 and to rule over the day and over the night, and to divide the light from the darkness. God saw that it was good.\n1:19 There was evening and there was morning, a fourth day.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:10 God called the dry land “earth”, and the gathering together of the waters he called “seas”. God saw that it was good.",
+        "after": "1:20 God said, “Let the waters abound with living creatures, and let birds fly above the earth in the open expanse of the sky.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Place la végétation avant la création des luminaires célestes.",
+      "explanation": "Le récit place la végétation au troisième jour et les luminaires au quatrième. Les données astronomiques et géologiques placent la formation du Soleil bien avant les plantes terrestres.",
+      "passages": [
+        {
+          "reference": "Genèse 1:11-19",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:11 Puis Dieu dit: Que la terre produise de la verdure, de l’herbe portant de la semence, des arbres fruitiers donnant du fruit selon leur espèce et ayant en eux leur semence sur la terre. Et cela fut ainsi.\n1:12 La terre produisit de la verdure, de l’herbe portant de la semence selon son espèce, et des arbres donnant du fruit et ayant en eux leur semence selon leur espèce. Dieu vit que cela était bon.\n1:13 Ainsi, il y eut un soir, et il y eut un matin: ce fut le troisième jour.\n1:14 Dieu dit: Qu’il y ait des luminaires dans l’étendue du ciel, pour séparer le jour d’avec la nuit; que ce soient des signes pour marquer les époques, les jours et les années;\n1:15 et qu’ils servent de luminaires dans l’étendue du ciel, pour éclairer la terre. Et cela fut ainsi.\n1:16 Dieu fit les deux grands luminaires, le plus grand luminaire pour présider au jour, et le plus petit luminaire pour présider à la nuit; il fit aussi les étoiles.\n1:17 Dieu les plaça dans l’étendue du ciel, pour éclairer la terre,\n1:18 pour présider au jour et à la nuit, et pour séparer la lumière d’avec les ténèbres. Dieu vit que cela était bon.\n1:19 Ainsi, il y eut un soir, et il y eut un matin: ce fut le quatrième jour.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 1:11-19",
+          "context": {
+            "before": "1:10 Dieu appela le sec terre, et il appela l’amas des eaux mers. Dieu vit que cela était bon.",
+            "after": "1:20 Dieu dit: Que les eaux produisent en abondance des animaux vivants, et que des oiseaux volent sur la terre vers l’étendue du ciel."
+          }
+        }
+      ]
+    }
+  }
+}

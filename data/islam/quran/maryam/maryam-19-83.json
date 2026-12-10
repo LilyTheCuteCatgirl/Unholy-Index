@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-maryam-19-83-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["divine-cruelty"],
+  "description": "Describes God sending devils upon disbelievers to incite them.",
+  "passages": [
+    {
+      "reference": "Maryam (19:83)",
+      "book": "Maryam",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Seest thou not that We have set the devils on the disbelievers to confound them with confusion",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "81 And they have chosen (other) gods beside Allah that they may be a power for them\n82 Nay, but they will deny their worship of them, and become opponents unto them",
+        "after": "84 So make no haste against them (O Muhammad). We do but number unto them a sum (of days)\n85 On the day when We shall gather the righteous unto the Beneficent, a goodly company"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Dieu envoyant des démons aux incroyants pour les inciter.",
+      "passages": [
+        {
+          "reference": "Marie (19:83)",
+          "book": "Marie",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 19:86",
+          "text": "Ne vois-tu pas que nous envoyons vers les infidèles des démons pour les exciter au mal ?",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/19",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/19/83?translations=31",
+              "label": "Muhammad Hamidullah · 19:83"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Maryam (19:83)",
+          "context": {
+            "before": "84 Ils ont pris, à côté de Dieu, d’autres divinités pour s’en faire un appui.\n85 Ces divinités se montreront ingrates du culte qu’ils leur rendaient, et seront leurs adversaires.",
+            "after": "87 Ne cherche donc point à hâter leur supplice ; nous leur comptons nous-mêmes leurs jours.\n88 Le jour où nous rassemblerons devant le Miséricordieux les hommes pieux avec toutes les marques d’honneur,"
+          }
+        }
+      ]
+    }
+  }
+}

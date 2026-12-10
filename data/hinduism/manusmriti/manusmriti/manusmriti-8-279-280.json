@@ -1,0 +1,53 @@
+{
+  "id": "hinduism-manusmriti-manusmriti-8-279-280-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "hinduism",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes amputation for lower-caste people assaulting members of higher castes.",
+  "passages": [
+    {
+      "reference": "Manusmriti 8.279-280",
+      "book": "Manusmriti",
+      "work": "Manusmriti",
+      "version": "Georg Bühler (1886)",
+      "text": "8:279 With whatever limb a man of a low caste does hurt to (a man of the three) highest (castes), even that limb shall be cut off; that is the teaching of Manu.\n8:280 He who raises his hand or a stick, shall have his hand cut off; he who in anger kicks with his foot, shall have his foot cut off.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+          "label": "Georg Bühler — Fordham University, Internet Indian Sourcebook"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:277 A Vaisya and a Sudra must be punished exactly in the same manner according to their respective castes, but the tongue (of the Sudra) shall not be cut out; that is the decision.\n8:278 Thus the rules for punishments (applicable to cases) of defamation have been truly declared; I will next propound the decision (of cases) of assault.",
+        "after": "8:281 A low-caste man who tries to place himself on the same seat with a man of a high caste, shall be branded on his hip and be banished, or (the king) shall cause his buttock to be gashed.\n8:282 If out of arrogance he spits (on a superior), the king shall cause both his lips to be cut off; if he urines (on him), the penis; if he breaks wind (against him), the anus."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit l'amputation aux personnes de caste inférieure agressant des membres de castes supérieures.",
+      "passages": [
+        {
+          "reference": "Lois de Manou 8.279-280",
+          "book": "Lois de Manou",
+          "work": "Lois de Manou",
+          "version": "Georges Strehly (1893)",
+          "text": "8:279 Quel que soit le membre dont un (homme) de basse caste (se sert pour) blesser un supérieur, ce (membre) doit être coupé : tel est l'ordre de Manou.\n8:280 S'il lève la main ou un bâton, il mérite d'avoir la main coupée ; si dans la colère il frappe avec le pied, il mérite d'avoir le pied coupé.",
+          "sources": [
+            {
+              "url": "https://remacle.org/bloodwolf/philosophes/manou/livre8.htm",
+              "label": "Georges Strehly (1893)"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Manusmriti 8.279-280",
+          "context": {
+            "before": "8:277 La même punition doit être exactement appliquée à un Vaisya et à un Soudra suivant leur caste, sans mutilation (de la langue pour ce dernier) : telle est la règle.\n8:278 Ainsi vous a été exposée en détail la règle des châtiments pour les outrages en paroles; je vais dire maintenant la décision concernant les voies de fait.",
+            "after": "8:281 Un (homme) de caste inférieure qui s'avise de s'asseoir à côté d'un (homme) de caste élevée, doit être marqué sur la hanche et banni, ou bien (le roi) lui fera couper la fesse.\n8:282 Si par insolence il crache (sur un Brahmane), le roi lui fera couper les deux lèvres, s'il pisse (sur lui) le pénis, s'il pète (en sa présence) l'anus."
+          }
+        }
+      ]
+    }
+  }
+}

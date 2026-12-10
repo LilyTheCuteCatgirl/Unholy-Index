@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-tahrim-66-9-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["warfare"],
+  "description": "Commands striving against disbelievers and hypocrites and treating them harshly.",
+  "passages": [
+    {
+      "reference": "At-Tahrim (66:9)",
+      "book": "At-Tahrim",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O Prophet! Strive against the disbelievers and the hypocrites, and be stern with them. Hell will be their home, a hapless journey's end",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7 (Then it will be said): O ye who disbelieve! Make no excuses for yourselves this day. Ye are only being paid for what ye used to do\n8 O ye who believe! Turn unto Allah in sincere repentance! It may be that your Lord will remit from you your evil deeds and bring you into Gardens underneath which rivers flow, on the day when Allah will not abase the Prophet and those who believe with him. Their light will run before them and on their right hands; they will say: Our Lord! Perfect our light for us, and forgive us! Lo! Thou art Able to do all things",
+        "after": "10 Allah citeth an example for those who disbelieve: the wife of Noah and the wife of Lot, who were under two of Our righteous slaves yet betrayed them so that they (the husbands) availed them naught against Allah and it was said (unto them): Enter the Fire along with those who enter\n11 And Allah citeth an example for those who believe: the wife of Pharaoh when she said: My Lord! Build for me a home with thee in the Garden, and deliver me from Pharaoh and his work, and deliver me from evil-doing folk"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de lutter contre les incroyants et hypocrites et d'être dur envers eux.",
+      "passages": [
+        {
+          "reference": "La défense (66:9)",
+          "book": "La défense",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 66:9",
+          "text": "O prophète ! fais la guerre aux infidèles et aux hypocrites, sois sévère à leur égard. La géhenne sera leur demeure. Quel détestable séjour !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/66",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/66/9?translations=31",
+              "label": "Muhammad Hamidullah · 66:9"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "At-Tahrim (66:9)",
+          "context": {
+            "before": "7 O infidèles ! n’ayez point aujourd’hui recours à de vaines excuses. Vous serez récompensés selon vos œuvres.\n8 O croyants ! repentez-vous d’un repentir sincère ; peut-être Dieu effacera-t-il vos péchés et vous introduira-t-il dans les jardins arrosés de cours d’eau, au jour où il ne couvrira pas de honte le prophète et ceux qui l’ont suivi. Leur lumière courra devant eux et à leur droite. Ils diront : Seigneur, rends parfaite cette lumière, et pardonne-nous nos péchés, car tu es tout-puissant.",
+            "after": "10 Dieu propose pour exemple aux infidèles la femme de Noé et celle de Loth ; elles étaient sous l’empire de deux hommes justes d’entre nos serviteurs ; toutes deux ont été perfides envers leurs maris, mais cela ne leur servit de rien contre Dieu. On leur a dit : Entrez au feu avec ceux qui y entrent.\n11 Quant aux croyants, Dieu leur propose pour modèle la femme de Pharaon. Seigneur ! s’écriait-elle, construis-moi une maison chez toi, dans le paradis, et délivre-moi de Pharaon et de ses œuvres ; délivre-moi des méchants."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-numbers-31-7-18-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["warfare", "mass-killing", "children-rights"],
+  "description": "Moses orders the killing of captive boys and women who have had sex, while retaining virgin girls.",
+  "passages": [
+    {
+      "reference": "Numbers 31:7-18",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "31:7 They fought against Midian, as the LORD commanded Moses. They killed every male.\n31:8 They killed the kings of Midian with the rest of their slain: Evi, Rekem, Zur, Hur, and Reba, the five kings of Midian. They also killed Balaam the son of Beor with the sword.\n31:9 The children of Israel took the women of Midian captive with their little ones; and all their livestock, all their flocks, and all their goods, they took as plunder.\n31:10 All their cities in the places in which they lived, and all their encampments, they burned with fire.\n31:11 They took all the captives, and all the plunder, both of man and of animal.\n31:12 They brought the captives with the prey and the plunder, to Moses, and to Eleazar the priest, and to the congregation of the children of Israel, to the camp at the plains of Moab, which are by the Jordan at Jericho.\n31:13 Moses and Eleazar the priest, with all the princes of the congregation, went out to meet them outside of the camp.\n31:14 Moses was angry with the officers of the army, the captains of thousands and the captains of hundreds, who came from the service of the war.\n31:15 Moses said to them, “Have you saved all the women alive?\n31:16 Behold, these caused the children of Israel, through the counsel of Balaam, to commit trespass against the LORD in the matter of Peor, and so the plague was among the congregation of the LORD.\n31:17 Now therefore kill every male among the little ones, and kill every woman who has known man by lying with him.\n31:18 But all the girls, who have not known man by lying with him, keep alive for yourselves.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NUM31.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "31:6 Moses sent them, one thousand of every tribe, to the war with Phinehas the son of Eleazar the priest, to the war, with the vessels of the sanctuary and the trumpets for the alarm in his hand.",
+        "after": "31:19 “Encamp outside of the camp for seven days. Whoever has killed any person, and whoever has touched any slain, purify yourselves on the third day and on the seventh day, you and your captives."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Moïse ordonne de tuer les garçons captifs et les femmes non vierges, épargnant les filles vierges.",
+      "passages": [
+        {
+          "reference": "Nombres 31:7-18",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "31:7 Ils s’avancèrent contre Madian, selon l’ordre que l’Éternel avait donné à Moïse; et ils tuèrent tous les mâles.\n31:8 Ils tuèrent les rois de Madian avec tous les autres, Évi, Rékem, Tsur, Hur et Réba, cinq rois de Madian; ils tuèrent aussi par l’épée Balaam, fils de Beor.\n31:9 Les enfants d’Israël firent prisonnières les femmes des Madianites avec leurs petits enfants, et ils pillèrent tout leur bétail, tous leurs troupeaux et toutes leurs richesses.\n31:10 Ils incendièrent toutes les villes qu’ils habitaient et tous leurs enclos.\n31:11 Ils prirent toutes les dépouilles et tout le butin, personnes et bestiaux;\n31:12 et ils amenèrent les captifs, le butin et les dépouilles, à Moïse, au sacrificateur Éléazar, et à l’assemblée des enfants d’Israël, campés dans les plaines de Moab, près du Jourdain, vis-à-vis de Jéricho.\n31:13 Moïse, le sacrificateur Éléazar, et tous les princes de l’assemblée, sortirent au-devant d’eux, hors du camp.\n31:14 Et Moïse s’irrita contre les commandants de l’armée, les chefs de milliers et les chefs de centaines, qui revenaient de l’expédition.\n31:15 Il leur dit: Avez-vous laissé la vie à toutes les femmes?\n31:16 Voici, ce sont elles qui, sur la parole de Balaam, ont entraîné les enfants d’Israël à l’infidélité envers l’Éternel, dans l’affaire de Peor; et alors éclata la plaie dans l’assemblée de l’Éternel.\n31:17 Maintenant, tuez tout mâle parmi les petits enfants, et tuez toute femme qui a connu un homme en couchant avec lui;\n31:18 mais laissez en vie pour vous toutes les filles qui n’ont point connu la couche d’un homme.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NUM31.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 31:7-18",
+          "context": {
+            "before": "31:6 Moïse envoya à l’armée ces mille hommes par tribu, et avec eux le fils du sacrificateur Éléazar, Phinées, qui portait les instruments sacrés et les trompettes retentissantes.",
+            "after": "31:19 Et vous, campez pendant sept jours hors du camp; tous ceux d’entre vous qui ont tué quelqu’un, et tous ceux qui ont touché un mort, se purifieront le troisième et le septième jour, eux et vos prisonniers."
+          }
+        }
+      ]
+    }
+  }
+}

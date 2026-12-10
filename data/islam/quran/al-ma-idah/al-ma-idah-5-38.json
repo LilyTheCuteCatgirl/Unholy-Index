@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-ma-idah-5-38-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Prescribes cutting off the hands of male and female thieves.",
+  "passages": [
+    {
+      "reference": "Al-Ma'idah (5:38)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "As for the thief, both male and female, cut off their hands. It is the reward of their own deeds, an exemplary punishment from Allah. Allah is Mighty, Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "36 As for those who disbelieve, lo! if all that is in the earth were theirs, and as much again therewith, to ransom them from the doom on the Day of Resurrection, it would not be accepted from them. Theirs will be a painful doom\n37 They will wish to come forth from the Fire, but they will not come forth from it. Theirs will be a lasting doom",
+        "after": "39 But whoso repenteth after his wrongdoing and amendeth, lo! Allah will relent toward him. Lo! Allah is Forgiving, Merciful\n40 Knowest thou not that unto Allah belongeth the Sovereignty of the heavens and the earth? He punisheth whom He will, and forgiveth whom He will. Allah is Able to do all things"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prescrit de couper la main des voleurs et voleuses.",
+      "passages": [
+        {
+          "reference": "La Table (5:38)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 5:42",
+          "text": "Quant à un voleur et à une voleuse, vous leur couperez les mains comme rétribution de l’œuvre de leurs mains ; comme châtiment venant de Dieu ; or Dieu est puissant et sage.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/5/38?translations=31",
+              "label": "Muhammad Hamidullah · 5:38"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Ma'idah (5:38)",
+          "context": {
+            "before": "40 Quand les infidèles posséderaient deux fois autant de richesses que la terre en contient, et les offriraient pour se racheter du supplice au jour de la résurrection, leurs offres ne seraient point acceptées. Un châtiment cruel les attend.\n41 Ils voudraient sortir du feu, mais ils n’en sortiront jamais. Le châtiment qui leur est réservé est éternel,",
+            "after": "43 Quiconque se sera repenti de ses iniquités et se sera corrigé, Dieu accueillera son repentir ; car il est indulgent et miséricordieux.\n44 Ignores-tu que Dieu est le souverain des cieux et de la terre ? Il punit qui il veut, et pardonne à qui il veut ; Il est tout-puissant."
+          }
+        }
+      ]
+    }
+  }
+}

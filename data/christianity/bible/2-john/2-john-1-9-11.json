@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-john-1-9-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["religious-intolerance"],
+  "description": "Instructs believers not to welcome teachers who reject the specified doctrine of Christ.",
+  "passages": [
+    {
+      "reference": "2 John 1:9-11",
+      "book": "2 John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:9 Whoever transgresses and doesn’t remain in the teaching of Christ doesn’t have God. He who remains in the teaching has both the Father and the Son.\n1:10 If anyone comes to you and doesn’t bring this teaching, don’t receive him into your house, and don’t welcome him,\n1:11 for he who welcomes him participates in his evil deeds.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2JN01.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:7 For many deceivers have gone out into the world, those who don’t confess that Jesus Christ came in the flesh. This is the deceiver and the Antichrist.\n1:8 Watch yourselves, that we don’t lose the things which we have accomplished, but that we receive a full reward.",
+        "after": "1:12 Having many things to write to you, I don’t want to do so with paper and ink, but I hope to come to you and to speak face to face, that our joy may be made full.\n1:13 The children of your chosen sister greet you. Amen."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonne de ne pas accueillir les enseignants rejetant la doctrine du Christ mentionnée.",
+      "passages": [
+        {
+          "reference": "2 Jean 1:9-11",
+          "book": "2 Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:9 Quiconque va plus loin et ne demeure pas dans la doctrine de Christ n’a point Dieu; celui qui demeure dans cette doctrine a le Père et le Fils.\n1:10 Si quelqu’un vient à vous et n’apporte pas cette doctrine, ne le recevez pas dans votre maison, et ne lui dites pas: Salut!\n1:11 car celui qui lui dit: Salut! Participe à ses mauvaises œuvres.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2JN01.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 John 1:9-11",
+          "context": {
+            "before": "1:7 Car plusieurs séducteurs sont entrés dans le monde, qui ne confessent point que Jésus-Christ est venu en chair. Celui qui est tel, c’est le séducteur et l’antéchrist.\n1:8 Prenez garde à vous-mêmes, afin que vous ne perdiez pas le fruit de votre travail, mais que vous receviez une pleine récompense.",
+            "after": "1:12 Quoique j’eusse beaucoup de choses à vous écrire, je n’ai pas voulu le faire avec le papier et l’encre; mais j’espère aller chez vous, et vous parler bouche à bouche, afin que notre joie soit parfaite.\n1:13 Les enfants de ta sœur l’élue te saluent."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-al-hajj-22-72-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Threatens disbelievers who react angrily to revelation with fire.",
+  "passages": [
+    {
+      "reference": "Al-Hajj (22:72)",
+      "book": "Al-Hajj",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when Our revelations are recited unto them, thou knowest the denial in the faces of those who disbelieve; they all but attack those who recite Our revelations unto them. Say: Shall I proclaim unto you worse than that? The Fire! Allah hath promised it for those who disbelieve. A hapless journey's end",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "70 Hast thou not known that Allah knoweth all that is in the heaven and the earth? Lo! it is in a record. Lo! that is easy for Allah\n71 And they worship instead of Allah that for which He hath sent down no warrant, and that whereof they have no knowledge. For evil-doers there is no helper",
+        "after": "73 O mankind! A similitude is coined, so pay ye heed to it: Lo! those on whom ye call beside Allah will never create a fly though they combine together for the purpose. And if the fly took something from them, they could not rescue it from it. So weak are (both) the seeker and the sought\n74 They measure not Allah His rightful measure. Lo! Allah is Strong, Almighty"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menace de feu les incroyants réagissant avec colère à la révélation.",
+      "passages": [
+        {
+          "reference": "Le pèlerinage de La Mecque (22:72)",
+          "book": "Le pèlerinage de La Mecque",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 22:71",
+          "text": "Quand on lit aux infidèles nos signes, tu verras l’aversion se peindre sur leurs fronts ; ils sont prêts à se jeter sur ceux qui les leur récitent. Dis-leur : Vous annoncerai-je quelque chose de plus terrible ? C’est le feu que Dieu a promis à ceux, qui ne croient pas. Et quel affreux terme de voyage !",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/22",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/22/72?translations=31",
+              "label": "Muhammad Hamidullah · 22:72"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Hajj (22:72)",
+          "context": {
+            "before": "69 Ne sais-tu pas que Dieu connaît tout ce qui est dans les cieux et sur la terre ? Tout est inscrit dans le Livre, et cela est facile à Dieu.\n70 Ils adorent des divinités à côté de Dieu, bien que Dieu ne leur ait envoyé aucune preuve à l’appui de ce culte, des divinités dont ils ne savent rien. Mais les impies n’auront aucun protecteur.",
+            "after": "72 O hommes ! on vous propose une parabole ; écoutez-là. Ceux que vous invoquez à côté de Dieu ne sauront créer une mouche, quand même ils se réuniraient tous ; et si une mouche venait leur enlever quelque objet, ils ne sauraient le lui arracher. L’adoré et l’adorateur sont également impuissants.\n73 Les hommes ne savent point apprécier Dieu à sa juste valeur ; il est fort et puissant."
+          }
+        }
+      ]
+    }
+  }
+}

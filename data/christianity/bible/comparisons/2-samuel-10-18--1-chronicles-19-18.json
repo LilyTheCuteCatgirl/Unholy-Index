@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-2-samuel-10-18--1-chronicles-19-18-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["numerical-discrepancies"],
+  "description": "The parallel battle accounts report 700 versus 7,000 chariot-related losses.",
+  "explanation": "Samuel reports 700 chariots and 40,000 horsemen; Chronicles reports 7,000 chariot-related losses and 40,000 foot soldiers in common editions.",
+  "passages": [
+    {
+      "reference": "2 Samuel 10:18",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The Syrians fled before Israel; and David killed seven hundred charioteers of the Syrians and forty thousand horsemen, and struck Shobach the captain of their army, so that he died there.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2SA10.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:16 Hadadezer sent and brought out the Syrians who were beyond the River; and they came to Helam, with Shobach the captain of the army of Hadadezer at their head.\n10:17 David was told that; and he gathered all Israel together, passed over the Jordan, and came to Helam. The Syrians set themselves in array against David and fought with him.",
+        "after": "10:19 When all the kings who were servants to Hadadezer saw that they were defeated before Israel, they made peace with Israel and served them. So the Syrians were afraid to help the children of Ammon any more."
+      }
+    },
+    {
+      "reference": "1 Chronicles 19:18",
+      "book": "1 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The Syrians fled before Israel; and David killed of the Syrian men seven thousand charioteers and forty thousand footmen, and also killed Shophach the captain of the army.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1CH19.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:16 When the Syrians saw that they were defeated by Israel, they sent messengers and called out the Syrians who were beyond the River, with Shophach the captain of the army of Hadadezer leading them.\n19:17 David was told that, so he gathered all Israel together, passed over the Jordan, came to them, and set the battle in array against them. So when David had put the battle in array against the Syrians, they fought with him.",
+        "after": "19:19 When the servants of Hadadezer saw that they were defeated by Israel, they made peace with David and served him. The Syrians would not help the children of Ammon any more."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les récits parallèles rapportent 700 contre 7 000 pertes liées aux chars.",
+      "explanation": "Samuel mentionne 700 chars et 40 000 cavaliers ; les Chroniques mentionnent 7 000 pertes liées aux chars et 40 000 fantassins dans les éditions courantes.",
+      "passages": [
+        {
+          "reference": "2 Samuel 10:18",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Mais les Syriens s’enfuirent devant Israël. Et David leur tua les troupes de sept cents chars et quarante mille cavaliers; il frappa aussi le chef de leur armée, Schobac, qui mourut sur place.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2SA10.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 10:18",
+          "context": {
+            "before": "10:16 Hadarézer envoya chercher les Syriens qui étaient de l’autre côté du fleuve; et ils arrivèrent à Hélam, ayant à leur tête Schobac, chef de l’armée d’Hadarézer.\n10:17 On l’annonça à David, qui assembla tout Israël, passa le Jourdain, et vint à Hélam. Les Syriens se préparèrent à la rencontre de David, et lui livrèrent bataille.",
+            "after": "10:19 Tous les rois soumis à Hadarézer, se voyant battus par Israël, firent la paix avec Israël et lui furent assujettis. Et les Syriens n’osèrent plus secourir les fils d’Ammon."
+          }
+        },
+        {
+          "reference": "1 Chroniques 19:18",
+          "book": "1 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "David leur tua les troupes de sept mille chars et quarante mille hommes de pied, et il fit mourir Schophach, chef de l’armée.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1CH19.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Chronicles 19:18",
+          "context": {
+            "before": "19:16 Les Syriens, voyant qu’ils avaient été battus par Israël, envoyèrent chercher les Syriens qui étaient de l’autre côté du fleuve; et Schophach, chef de l’armée d’Hadarézer, était à leur tête.\n19:17 On l’annonça à David, qui assembla tout Israël, passa le Jourdain, marcha contre eux, et se prépara à les attaquer. David se rangea en bataille contre les Syriens. Mais les Syriens, après s’être battus avec lui, s’enfuirent devant Israël.",
+            "after": "19:19 Les serviteurs d’Hadarézer, se voyant battus par Israël, firent la paix avec David et lui furent assujettis. Et les Syriens ne voulurent plus secourir les fils d’Ammon."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-qasas-28-31-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": ["supernatural-claim"],
+  "description": "Reports Moses's staff moving like a snake, causing him to flee.",
+  "explanation": "Moses throws his staff down and sees it moving like a snake. He turns and flees before being reassured.",
+  "passages": [
+    {
+      "reference": "Al-Qasas (28:31)",
+      "book": "Al-Qasas",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Throw down thy staff. And when he saw it writhing as it had been a demon, he turned to flee headlong, (and it was said unto him): O Moses! Draw nigh and fear not. Lo! thou art of those who are secure",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "29 Then, when Moses had fulfilled the term, and was travelling with his housefolk, he saw in the distance a fire and said unto his housefolk: Bide ye (here). Lo! I see in the distance a fire; peradventure I shall bring you tidings thence, or a brand from the fire that ye may warm yourselves\n30 And when he reached it, he was called from the right side of the valley in the blessed field, from the tree: O Moses! Lo! I, even I, am Allah, the Lord of the Worlds",
+        "after": "32 Thrust thy hand into the bosom of thy robe it will come forth white without hurt. And guard thy heart from fear. Then these shall be two proofs from your Lord unto Pharaoh and his chiefs. Lo! they are evil-living folk\n33 He said: My Lord! Lo! I killed a man among them and I fear that they will kill me"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que le bâton de Moïse se meut comme un serpent et le fait fuir.",
+      "explanation": "Moïse jette son bâton et le voit se mouvoir comme un serpent. Il se retourne et fuit avant d'être rassuré.",
+      "passages": [
+        {
+          "reference": "L’histoire ou les aventures (28:31)",
+          "book": "L’histoire ou les aventures",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 28:31",
+          "text": "Jette ton bâton. Et quand Moïse, l’ayant jeté, le vit s’agiter comme un serpent, il se mit à fuir, sans se retourner. O Moïse ! lui cria une voix, approche ; ne crains rien, tu es en sûreté.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/28",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/28/31?translations=31",
+              "label": "Muhammad Hamidullah · 28:31"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Al-Qasas (28:31)",
+          "context": {
+            "before": "29 Lorsque Moïse eut accompli, au service de son beau-père, un certain temps, il partit avec sa famille. Tout d’un coup il aperçut du feu du côté de la montagne, et dit à sa famille : Attendez ici un instant, j’ai aperçu du feu ; j’irai pour vous en donner des nouvelles, ou je vous en apporterai un tison ardent pour vous réchauffer.\n30 Et quand il fut à l’endroit du feu, une voix lui cria du côté droit de la vallée, dans la plaine bénie, du fond d’un buisson : O Moïse ! je suis le Dieu maître de l’univers.",
+            "after": "32 Mets ta main dans ton sein, elle en sortira toute blanche sans que ce soit une maladie, et puis retire-la à toi, revenu de ta frayeur. Ce seront les deux arguments de la part de ton Seigneur auprès de Pharaon et des grands de son royaume. C’est un peuple de pervers.\n33 — Seigneur, répondit Moïse, j’ai tué un des leurs, et je crains qu’ils ne me mettent à mort."
+          }
+        }
+      ]
+    }
+  }
+}

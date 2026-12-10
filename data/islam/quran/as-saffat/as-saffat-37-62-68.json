@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-as-saffat-37-62-68-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["disproportionate-punishment"],
+  "description": "Describes the condemned eating the tree of Zaqqum and drinking boiling water.",
+  "passages": [
+    {
+      "reference": "As-Saffat (37:62-68)",
+      "book": "As-Saffat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "62 Is this better as a welcome, or the tree of Zaqqum\n63 Lo! We have appointed it a torment for wrong-doers\n64 Lo! it is a tree that springeth in the heart of hell\n65 Its crop is as it were the heads of devils\n66 And lo! they verily must eat thereof, and fill (their) bellies therewith\n67 And afterward, lo! thereupon they have a drink of boiling water\n68 And afterward, lo! their return is surely unto hell",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "61 For the like of this, then, let the workers work",
+        "after": "69 They indeed found their fathers astray"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit les condamnés mangeant de l'arbre de Zaqqoum et buvant de l'eau bouillante.",
+      "passages": [
+        {
+          "reference": "Les rangs (37:62-68)",
+          "book": "Les rangs",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 37:60-66",
+          "text": "60 Ceci vaut-il mieux comme repas, ou bien l’arbre de Zakkoum ?\n61 Nous en avons fait un sujet de dispute pour les méchants.\n62 C’est un arbre qui pousse du fond de l’enfer.\n63 Ses cimes sont comme si c’étaient des têtes de démons.\n64 Les réprouvés en seront nourris et s’en rempliront le ventre.\n65 Là-dessus ils boiront de l’eau bouillante ;\n66 Et puis ils retourneront au fond de l’enfer",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/37",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/37/62-68?translations=31",
+              "label": "Muhammad Hamidullah · 37:62–68"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "As-Saffat (37:62-68)",
+          "context": {
+            "before": "59 A l’œuvre, travailleurs ! pour en gagner un pareil.",
+            "after": "67 Ils voyaient leurs pères égarés,"
+          }
+        }
+      ]
+    }
+  }
+}

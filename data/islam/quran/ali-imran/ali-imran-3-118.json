@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ali-imran-3-118-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": ["religious-intolerance"],
+  "description": "Warns believers against taking outsiders as intimate confidants, describing hostility from the people in question.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:118)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Take not for intimates others than your own folk, who would spare no pains to ruin you; they love to hamper you. Hatred is revealed by (the utterance of) their mouths, but that which their breasts hide is greater. We have made plain for you the revelations if ye will understand",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "116 Lo! the riches and the progeny of those who disbelieve will not avail them aught against Allah; and such are rightful owners of the Fire. They will abide therein\n117 The likeness of that which they spend in this life of the world is as the likeness of a biting, icy wind which smiteth the harvest of a people who have wronged themselves, and devastateth it. Allah wronged them not, but they do wrong themselves",
+        "after": "119 Lo! ye are those who love them though they love you not, and ye believe in all the Scripture. When they fall in with you they say: We believe; but when they go apart they bite their finger-tips at you, for rage. Say: Perish in your rage! Lo! Allah is Aware of what is hidden in (your) breasts\n120 If a lucky chance befall you, it is evil unto them, and if disaster strike you they rejoice thereat. But if ye persevere and keep from evil their guile will never harm you. Lo! Allah is Surrounding what they do"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Met en garde contre les confidents extérieurs, décrivant l'hostilité des personnes concernées.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:118)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Kazimirski (1869) · numérotation de l’édition : 3:114",
+          "text": "Ô croyants ! ne formez de liaisons intimes qu’entre vous ; les infidèles ne manqueraient pas de vous corrompre t ils désirent votre perte. Leur haine perce dans leurs paroles ; mais ce que leurs cœurs recèlent est pire encore. Nous vous en avons déjà fait voir des preuves évidentes, si toutefois vous savez comprendre.",
+          "sources": [
+            {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/3/118?translations=31",
+              "label": "Muhammad Hamidullah · 3:118"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ali 'Imran (3:118)",
+          "context": {
+            "before": "112 Quant aux infidèles, leurs richesses et leurs enfants ne leur serviront nullement comme un équivalent de Dieu ; ils seront livrés au feu et y demeureront éternellement.\n113 Les aumônes qu’ils font dans ce monde seront comme un vent glacial qui souffle sur les campagnes des injustes et les détruit. Ce n’est point Dieu qui les traitera iniquement, ils ont été iniques envers eux-mêmes.",
+            "after": "115 Vous les aimez, et ils ne vous aiment point. Vous croyez au livre entier ; lorsqu’ils vous rencontrent, ils disent : Nous avons cru ; mais à peine vous ont-ils quittés, qu’enflammés de colère, ils se mordent les doigts. Dis-leur : Mourez dans votre colère ; Dieu connaît le fond de vos cœurs.\n116 Le bien qui vous arrive les afflige ; qu’il vous arrive un malheur, ils sont remplis de joie. Mais si vous avez de la patience et là crainte de Dieu, leurs artifices ne pourront vous nuire, car Dieu embrasse de sa science toutes leurs actions."
+          }
+        }
+      ]
+    }
+  }
+}
