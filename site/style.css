@@ -28,7 +28,7 @@ header {
   border-bottom: 1px solid var(--line);
 }
 .header-inner {
-  max-width: 840px;
+  width: 100%;
   margin: auto;
   display: flex;
   align-items: center;
@@ -36,7 +36,7 @@ header {
   padding: 12px 18px;
 }
 .search-bar {
-  max-width: 840px;
+  width: 100%;
   margin: auto;
   padding: 0 18px 12px;
 }
@@ -100,7 +100,7 @@ input:focus-visible {
 main,
 .page-meta,
 footer {
-  max-width: 840px;
+  width: 100%;
   margin: auto;
   padding-left: 18px;
   padding-right: 18px;
@@ -395,11 +395,13 @@ select {
 .overview-title {
   font-size: 21px;
   font-weight: 650;
+  text-align: center;
 }
 .overview-count {
   color: var(--muted);
   font-size: 14px;
   margin-top: 3px;
+  text-align: center;
 }
 .overview-chart {
   display: grid;
@@ -437,11 +439,7 @@ select {
   background-position: left center;
   border-radius: 3px;
 }
-.overview-open {
-  margin-top: auto;
-  color: #b3c9eb;
-  font-size: 14px;
-}
+
 .overview-note {
   margin-top: 16px;
 }
@@ -485,7 +483,7 @@ select {
 }
 .distribution-layout {
   display: grid;
-  grid-template-columns: minmax(150px, 0.8fr) minmax(0, 1.4fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: 24px;
   width: 100%;
@@ -494,7 +492,7 @@ select {
 .theme-donut {
   display: grid;
   place-items: center;
-  width: min(100%, 220px);
+  width: min(80%, 400px);
   aspect-ratio: 1;
   border-radius: 50%;
   justify-self: center;
@@ -510,7 +508,7 @@ select {
   background: var(--panel);
 }
 .donut-total {
-  font-size: 25px;
+  font-size: clamp(25px, 4vw, 52px);
   font-weight: 650;
   font-variant-numeric: tabular-nums;
 }
@@ -553,14 +551,14 @@ select {
     gap: 18px;
   }
   .theme-donut {
-    width: min(72%, 190px);
+    width: min(72%, 272px);
   }
 }
 .sources-heading {
   display: block;
 }
 .section-nav {
-  max-width: 840px;
+  width: 100%;
   margin: 16px auto 0;
   padding: 0 18px;
   display: grid;

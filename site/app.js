@@ -230,12 +230,12 @@ const COLORS = ["#f4d03f", "#f29b38", "#e34b45", "#7ca4cf", "#9d83c6", "#68b1a3"
 function overviewCard(items, religion = "", maxCount = 1) {
   const b = el("button", `religion-card${religion ? "" : " all-religions-card"}`);
 
-  b.append(
-    el("span", "overview-title", religion ? label(religion) : tr("All religions")),
-    el("span", "overview-count", countLabel(items.length)),
-  );
+    b.append(el("span", "overview-title", religion ? label(religion) : tr("All religions")));
 
-  const stats = themeStats(items);
+    const stats = themeStats(items);
+
+    if (religion || !stats.length)
+      b.append(el("span", "overview-count", countLabel(items.length)));
 
   if (!religion && stats.length) {
     const layout = el("span", "distribution-layout"),
@@ -308,8 +308,6 @@ function overviewCard(items, religion = "", maxCount = 1) {
 
     b.append(chart);
   }
-
-  b.append(el("span", "overview-open", tr("Open passages")));
 
   b.onclick = () => showList(religion);
 
@@ -721,7 +719,8 @@ function render() {
       if (openIds.has(node.dataset.entryId)) node.open = true;
   }
 
-  $("count").textContent = countLabel(items.length);
+    $("count").textContent = countLabel(items.length);
+    $("count").parentElement.hidden = view === "home";
 
   $("active-filters").textContent = [
     filters.religion && label(filters.religion),
