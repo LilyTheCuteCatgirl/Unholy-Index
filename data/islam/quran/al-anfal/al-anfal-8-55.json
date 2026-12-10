@@ -2,7 +2,9 @@
   "id": "islam-quran-al-anfal-8-55-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Calls persistent disbelievers the worst creatures in a passage concerning treaty breakers.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le Butin (8:55)",
           "book": "Le Butin",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 8:57",
-          "text": "Les plus mauvaises des bêtes de la terre auprès de Dieu, ce sont ceux qui sont ingrats, qui ne croient pas ;",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Les pires bêtes, auprès d'Allah, sont ceux qui ont été infidèles (dans le passé) et qui ne croient donc point (actuellement),",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/8:55",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/8/55?translations=31",
-              "label": "Muhammad Hamidullah · 8:55"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Anfal (8:55)",
           "context": {
-            "before": "55 C’est parce que Dieu ne change point les bienfaits dont il comble les hommes, tant qu’ils ne pervertissent point leurs cœurs. Il voit et entend tout.\n56 Leur sort ressemble à celui des gens de Pharaon et à ceux qui, avant eux, ont traité de mensonges les signes du Seigneur. Nous les avons anéantis à cause de leurs péchés, et nous avons submergé les gens de Pharaon ; Ce n’étaient que des impies.",
-            "after": "58 Ceux avec lesquels tu as fait un pacte et qui le rompent à tout moment, et qui ne craignent point Dieu.\n59 Si tu parviens à les saisir pendant la guerre, disperse par le spectacle de leur supplice ceux qui les suivront, afin qu’ils y réfléchissent."
+            "before": "53 C'est qu'en effet Allah ne modifie pas un bienfait dont Il a gratifié un peuple avant que celui-ci change ce qui est en lui-même. Et Allah est, Audient et Omniscient.\n54 Il en fut de même des gens de Pharaon et ceux qui avant eux avaient traité de mensonges les signes (enseignements) de leur Seigneur. Nous les avons fait périr pour leurs péchés. Et Nous avons noyé les gens de Pharaon. Car ils étaient tous des injustes.",
+            "after": "56 ceux-là mêmes avec lesquels tu as fait un pacte et qui chaque fois le rompent, sans aucune crainte [d'Allah].\n57 Donc, si tu les maîtrises à la guerre, inflige-leur un châtiment exemplaire de telle sorte que ceux qui sont derrière eux soient effarouchés. Afin qu'ils se souviennent."
           }
         }
       ]

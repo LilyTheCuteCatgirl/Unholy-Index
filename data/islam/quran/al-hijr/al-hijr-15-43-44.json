@@ -2,7 +2,9 @@
   "id": "islam-quran-al-hijr-15-43-44-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Assigns followers of Satan to hell, described as having seven gates.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Hedjr (15:43-44)",
           "book": "Hedjr",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 15:43-44",
-          "text": "43 La géhenne est le séjour qui leur est promis à tous.\n44 Elle a sept portes ; à chacune se tiendra une troupe séparée.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "43 Et l'Enfer sera sûrement leur lieu de rendez-vous à tous.\n44 Il a sept portes; et chaque porte en a sa part déterminée».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/15",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/15:43",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/15/43-44?translations=31",
-              "label": "Muhammad Hamidullah · 15:43–44"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Hijr (15:43-44)",
           "context": {
-            "before": "41 Dieu répondit : C’est précisément le chemin droit ;\n42 Car tu n’as aucun pouvoir sur mes serviteurs ; tu n’en auras que sur ceux qui te suivront et qui s’égareront.",
-            "after": "45 Quant à ceux qui craignent Dieu, ils seront au milieu de jardins et de sources d’eau.\n46 On leur dira : Entrez en paix, et à l’abri de toute crainte."
+            "before": "41 - «[Allah] dit: voici une voie droite [qui mène] vers Moi.\n42 Sur Mes serviteurs tu n'auras aucune autorité, excepté sur celui qui te suivra parmi les dévoyés.",
+            "after": "45 Certes, les pieux seront dans des jardins avec des sources.\n46 «Entrez-y en paix et en sécurité»."
           }
         }
       ]

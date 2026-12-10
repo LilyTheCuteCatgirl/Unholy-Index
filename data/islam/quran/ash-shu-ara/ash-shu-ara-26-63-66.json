@@ -2,7 +2,9 @@
   "id": "islam-quran-ash-shu-ara-26-63-66-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports Moses striking the sea with his staff and the sea splitting into mountain-like masses.",
   "explanation": "Moses strikes the sea at God's instruction. Its divided portions are compared to great mountains, allowing Moses's companions to escape.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "Les poètes (26:63-66)",
           "book": "Les poètes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 26:63-66",
-          "text": "63 Nous révélâmes à Moïse cet ordre : Frappe la mer de ta baguette. La mer se fendit en deux, et chacune de ses parties se dressait comme une grande montagne.\n64 Puis nous fîmes approcher les autres (les Égyptiens).\n65 Nous sauvâmes Moïse et tous ceux qui le suivirent,\n66 Et nous submergeâmes les autres.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "63 Alors Nous révélâmes à Moïse: «Frappe la mer de ton bâton». Elle se fendit alors, et chaque versant fut comme une énorme montagne.\n64 Nous fîmes approcher les autres [Pharaon et son peuple].\n65 Et Nous sauvâmes Moïse et tous ceux qui étaient avec lui;\n66 ensuite Nous noyâmes les autres.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/26",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/26:63",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/26/63-66?translations=31",
-              "label": "Muhammad Hamidullah · 26:63–66"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ash-Shu'ara (26:63-66)",
           "context": {
-            "before": "62 — Point du tout, dit Moïse. Dieu est avec moi, il me guidera.",
-            "after": "67 Certes il y a dans cet événement un signe de la puissance de Dieu ; mais la plupart des hommes ne croient pas."
+            "before": "62 Il dit: «Jamais, car j'ai avec moi mon Seigneur qui va me guider».",
+            "after": "67 Voilà bien là un prodige, mais la plupart d'entre eux ne croient pas."
           }
         }
       ]

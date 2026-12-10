@@ -2,7 +2,9 @@
   "id": "islam-quran-fussilat-41-27-28-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens disbelievers with severe punishment and an enduring abode in fire.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les développés (41:27-28)",
           "book": "Les développés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 41:26-28",
-          "text": "26 Nous ferons subir aux infidèles un châtiment terrible.\n27 Nous les rétribuerons selon les plus mauvaises de leurs actions.\n28 La récompense des ennemis de Dieu, c’est le feu ; il leur servira d’éternelle demeure, parce qu’ils ont nié nos signes.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "27 Nous ferons certes, goûter à ceux qui ne croient pas un dur châtiment, et les rétribuerons certes [d'une punition] pire que ce [que méritent] leurs méfaits.\n28 Ainsi, la rétribution des ennemis d'Allah sera le Feu où ils auront une demeure éternelle, comme punition pour avoir nié Nos versets [le Coran].",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/41",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/41:27",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/41/27-28?translations=31",
-              "label": "Muhammad Hamidullah · 41:27–28"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Fussilat (41:27-28)",
           "context": {
-            "before": "24 Nous leur avions attaché des compagnons inséparables qui ont tout embelli à leurs yeux. La sentence accomplie sur des générations qui les ont précédés, hommes et génies, sera aussi accomplie sur eux, et ils seront perdus.\n25 Les infidèles disent : N’écoutez pas la lecture du Koran, ou bien : Parlez haut pour couvrir la voix de ceux qui le lisent.",
-            "after": "29 Ils crieront alors : Seigneur, montre-nous ceux qui nous avaient égarés, hommes ou génies ; nous les jetterons sous nos pieds, afin qu’ils soient abaissés.\n30 Mais ceux qui s’écrient : Notre Seigneur est Dieu, et qui s’acheminent vers lui, reçoivent les visites des anges, qui leur disent : Ne craignez rien et ne vous affligez pas ; réjouissez-vous du paradis qui vous a été promis."
+            "before": "25 Et Nous leur avons destiné des compagnons inséparables [des démons] qui leur ont enjolivé ce qui était devant et derrière eux. Et le décret s'est avéré juste contre eux, comme contre les autres communautés de djinns et d'hommes qui ont vécu avant eux. Ils sont certes perdants!\n26 Et ceux qui avaient mécru dirent: «Ne prêtez pas l'oreille à ce Coran, et faites du chahut (pendant sa récitation), afin d'avoir le dessus».",
+            "after": "29 Et les mécréants diront: «Seigneur, fais-nous voir ceux des djinns et des humains qui nous ont égarés, afin que nous les placions tous sous nos pieds, pour qu'ils soient parmi les plus bas».\n30 Ceux qui disent: «Notre Seigneur est Allah», et qui se tiennent dans le droit chemin, les Anges descendent sur eux. «N'ayez pas peur et ne soyez pas affligés; mais ayez la bonne nouvelle du Paradis qui vous était promis."
           }
         }
       ]

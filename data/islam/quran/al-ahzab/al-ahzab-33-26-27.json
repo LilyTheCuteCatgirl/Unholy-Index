@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ahzab-33-26-27-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Describes killing and capturing People of the Book who supported enemy forces.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les confédérés (33:26-27)",
           "book": "Les confédérés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 33:26-27",
-          "text": "26 Il a fait sortir de leurs forts ceux des gens des Écritures qui aidaient les confédérés ; il a jeté dans leurs cœurs la terreur et le désespoir ; vous en avez tué une partie, vous en avez réduit en captivité une autre.\n27 Dieu vous a rendus héritiers de leur pays, de leurs maisons et de leurs richesses, du pays que vous n’aviez jamais foulé jusqu’alors de vos pieds. Dieu est tout-puissant.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "26 Et Il a fait descendre de leurs forteresses ceux des gens du Livre qui les avaient soutenus [les coalisés], et Il a jeté l'effroi dans leurs cœurs; un groupe d'entre eux vous tuiez, et un groupe vous faisiez prisonniers.\n27 Et Il vous a fait hériter leur terre, leurs demeures, leurs biens, et aussi une terre que vous n'aviez point foulée. Et Allah est Omnipotent.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:26",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/33/26-27?translations=31",
-              "label": "Muhammad Hamidullah · 33:26–27"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ahzab (33:26-27)",
           "context": {
-            "before": "24 Dieu récompensera de leur loyauté les hommes loyaux ; il punira les hypocrites s’il le veut, ou bien il leur pardonnera, car Dieu est enclin à pardonner et à avoir pitié.\n25 Dieu repoussa les infidèles avec leur colère. ils n’ont retiré aucun avantage dans cette guerre. Dieu suffit aux croyants dans les combats, car Dieu est fort et puissant.",
-            "after": "28 O prophète ! dis à tes femmes : Si vous recherchez la vie d’ici-bas avec sa pompe, venez, je vous accorderai une belle part et un congé honnête.\n29 Mais si vous recherchez Dieu et son apôtre, et le séjour de la vie future, Dieu a préparé des récompenses magnifiques à celles qui pratiquent la vertu."
+            "before": "24 afin qu'Allah récompense les véridiques pour leur sincérité, et châtie, s'Il veut, les hypocrites, ou accepte leur repentir. Car Allah est Pardonneur et Miséricordieux.\n25 Et Allah a renvoyé, avec leur rage, les infidèles sans qu'ils n'aient obtenu aucun bien, et Allah a épargné aux croyants le combat. Allah est Fort et Puissant.",
+            "after": "28 O Prophète! Dis à tes épouses: «Si c'est la vie présente que vous désirez et sa parure, alors venez! Je vous donnerai [les moyens] d'en jouir et vous libérerai [par un divorce] sans préjudice.\n29 Mais si c'est Allah que vous voulez et Son messager ainsi que la Demeure dernière, Allah a préparé pour les bienfaisantes parmi vous une énorme récompense."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-sad-38-55-58-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes hell with boiling and foul liquids and other punishments.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Sad (38:55-58)",
           "book": "Sad",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 38:55-58",
-          "text": "55 Oui, il en sera ainsi. Mais le plus affreux séjour est réservé aux pervers.\n56 C’est la géhenne, où ils seront brûlés. Quel affreux lieu de repos !\n57 Oui, et il en sera ainsi. Goûtez, leur dira-t-on, l’eau bouillante et le pus,\n58 Et autres supplices divers.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "55 Voilà! Alors que les rebelles auront certes la pire retraite,\n56 L'Enfer où ils brûleront. Et quel affreux lit!\n57 Voilà! Qu'ils y goûtent: eau bouillante et eau purulente,\n58 et d'autres punitions du même genre.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/38",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/38:55",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/38/55-58?translations=31",
-              "label": "Muhammad Hamidullah · 38:55–58"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Sad (38:55-58)",
           "context": {
-            "before": "54 — Voici, diront-ils, la provision qui ne nous manquera jamais.",
-            "after": "59 On dira aux chefs : Cette troupe qui vous a suivis sera précipitée avec vous. On ne leur dira point : Soyez les bienvenus, car ils seront brûlés au feu."
+            "before": "54 Ce sera Notre attribution inépuisable.",
+            "after": "59 Voici un groupe qui entre précipitamment en même temps que vous, nulle bienvenue à eux. Ils vont brûler dans le Feu."
           }
         }
       ]

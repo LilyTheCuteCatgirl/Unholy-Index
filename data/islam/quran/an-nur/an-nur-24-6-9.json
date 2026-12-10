@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nur-24-6-9-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["cruel-and-disproportionate-punishments"],
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
   "description": "Allows husbands to accuse wives of adultery through oaths; wives can avert punishment with counter-oaths.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La lumière (24:6-9)",
           "book": "La lumière",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 24:6-9",
-          "text": "6 Ceux qui accuseront leurs femmes et qui n’auront d’autres témoins à produire qu’eux-mêmes, jureront quatre fois devant Dieu qu’ils disent la vérité,\n7 Et la cinquième fois pour invoquer la malédiction de Dieu sur eux, s’ils ont menti.\n8 On n’infligera aucune peine à la femme, si elle jure quatre fois devant Dieu que son mari a menti,\n9 Et la cinquième fois, en invoquant la colère de Dieu sur elle si ce que le mari a avancé est vrai.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "6 Et quant à ceux qui lancent des accusations contre leurs propres épouses, sans avoir d'autres témoins qu'eux-mêmes, le témoignage de l'un d'eux doit être une quadruple attestation par Allah qu'il est du nombre des véridiques,\n7 et la cinquième [attestation] est «que la malédiction d'Allah tombe sur lui s'il est du nombre des menteurs».\n8 Et on ne lui infligera pas le châtiment [de la lapidation] si elle atteste quatre fois par Allah qu'il [son mari] est certainement du nombre des menteurs,\n9 et la cinquième [attestation] est que la colère d'Allah soit sur elle, s'il était du nombre des véridiques.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/24",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/24:6",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/24/6-9?translations=31",
-              "label": "Muhammad Hamidullah · 24:6–9"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nur (24:6-9)",
           "context": {
-            "before": "5 A moins qu’ils ne se repentent de leur méfait et ne se conduisent exemplairement ; car Dieu est indulgent et miséricordieux.",
-            "after": "10 N’était la grâce inépuisable de Dieu et sa miséricorde, il vous punirait à l’instant ; mais il aime à pardonner, et il est miséricordieux."
+            "before": "5 à l'exception de ceux qui, après cela, se repentent et se réforment, car Allah est Pardonneur et Miséricordieux.",
+            "after": "10 Et, n'étaient la grâce d'Allah sur vous et Sa miséricorde...! Allah est Grand Accueillant au repentir et Sage!"
           }
         }
       ]

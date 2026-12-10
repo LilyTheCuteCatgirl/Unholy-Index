@@ -2,7 +2,9 @@
   "id": "islam-quran-al-a-raf-7-163-166-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes Sabbath violators being transformed into despised apes.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "El-araf (7:163-166)",
           "book": "El-araf",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 7:163-166 · verset imprimé cité en entier",
-          "text": "163 Interroge-les sur cette ville située sur le bord de la mer, dont les habitants transgressaient le sabbat, lorsque, le jour du sabbat, les poissons venaient paraître à la surface de l’eau et qu’ils disparaissaient les autres jours. C’est ainsi que nous les éprouvions, parce qu’ils étaient des prévaricateurs.\n164 Une partie d’entre eux disaient alors à ceux qui exhortaient les méchants : Pourquoi prêchez-vous un peuple que Dieu exterminera ou châtiera d’un châtiment terrible ? — c’est pour avoir une excuse devant Dieu, et afin qu’ils le craignent. —\n165 Et lorsque les méchants ont oublié ces exhortations, nous sauvâmes ceux qui défendaient de faire le mal, et nous surprîmes les méchants par un châtiment terrible, pour prix de leur impiété.\n166 Lorsqu’ils franchirent ce qu’on leur avait défendu de franchir, nous leur dîmes : Soyez changés en singes refoulés dans la mer. Ton Seigneur déclara alors que de là au jour de la résurrection il enverra contre eux une nation qui leur fera éprouver des maux terribles ; car ton Seigneur est prompt dans ses châtiments, mais il est indulgent et miséricordieux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "163 Et interroge-les au sujet de la cité qui donnait sur la mer, lorsqu'on y transgressait le Sabbat! Que leurs poissons venaient à eux faisant surface, au jour de leur Sabbat, et ne venaient pas à eux le jour où ce n'était pas Sabbat! Ainsi les éprouvions-Nous pour la perversité qu'ils commettaient.\n164 Et quand parmi eux une communauté dit: «Pourquoi exhortez-vous un peuple qu'Allah va anéantir ou châtier d'un châtiment sévère?» Ils répondirent: «Pour dégager notre responsabilité vis-à-vis de votre Seigneur; et que peut-être ils deviendront pieux!»\n165 Puis, lorsqu'ils oublièrent ce qu'on leur avait rappelé, Nous sauvâmes ceux qui (leur) avaient interdit le mal et saisîmes par un châtiment rigoureux les injustes pour leurs actes pervers.\n166 Puis, lorsqu'ils refusèrent (par orgueil) d'abandonner ce qui leur avait été interdit, Nous leur dîmes: «Soyez des singes abjects».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:163",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/7/163-166?translations=31",
-              "label": "Muhammad Hamidullah · 7:163–166"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-A'raf (7:163-166)",
           "context": {
-            "before": "162 Mais les méchants parmi eux ont substitué d’autres paroles à celles qui leur avaient été recommandées. Alors nous envoyâmes contre eux un châtiment du ciel pour prix de leur méchanceté.",
-            "after": "167 Nous les avons morcelés sur la terre et partagés en peuplades. Il y en a qui sont vertueux, et d’autres qui ne le sont pas. Nous les avons éprouvés par le bien et par le mal, afin qu’ils reviennent à nous."
+            "before": "162 Puis, les injustes parmi eux changèrent en une autre, la parole qui leur était dite. Alors, Nous envoyâmes du ciel un châtiment sur eux, pour le méfait qu'ils avaient commis.",
+            "after": "167 Et lorsque ton Seigneur annonça qu'Il enverra certes contre eux quelqu'un qui leur imposera le pire châtiment jusqu'au Jour de la Résurrection. En vérité ton Seigneur est prompt à punir mais Il est aussi Pardonneur et Miséricordieux."
           }
         }
       ]

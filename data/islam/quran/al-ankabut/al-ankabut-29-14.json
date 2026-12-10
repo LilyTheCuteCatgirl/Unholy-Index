@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ankabut-29-14-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["scientific-error"],
+  "categories": [
+    "scientific-error"
+  ],
   "description": "Describes Noah remaining among his people for 950 years before the flood.",
   "explanation": "The passage assigns Noah a period of one thousand years minus fifty among his people. This duration alone greatly exceeds verified human longevity.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "L’araignée (29:14)",
           "book": "L’araignée",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 29:13",
-          "text": "Nous envoyâmes Noé vers son peuple, il demeura au milieu d’eux mille ans moins cinquante. Le déluge les surprit plongés dans leurs iniquités.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et en effet, Nous avons envoyé Noé vers son peuple. Il demeura parmi eux mille ans moins cinquante années. Puis le déluge les emporta alors qu'ils étaient injustes.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/29",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/29:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/29/14?translations=31",
-              "label": "Muhammad Hamidullah · 29:14"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ankabut (29:14)",
           "context": {
-            "before": "11 Les incrédules disent aux croyants : Suivez notre chemin, et nous porterons vos péchés. Ils ne sauront supporter quoi que ce soit de leurs péchés, mais ils mentent.\n12 Ils porteront leurs propres fardeaux, et d’autres encore que les leurs. Au jour de la résurrection, on leur demandera compte de leurs inventions mensongères.",
-            "after": "14 Nous le sauvâmes et ceux qui étaient avec lui dans le vaisseau ; nous en avons fait un signe pour les hommes.\n15 Nous envoyâmes ensuite Abraham. Il dit à son peuple-Adorez Dieu et craignez-le. Ceci vous sera plus avantageux, si vous avez quelque intelligence."
+            "before": "12 Et ceux qui ne croient pas disent à ceux qui croient; «Suivez notre sentier, et que nous supportions vos fautes». Mais ils ne supporteront rien de leurs fautes. En vérité ce sont des menteurs.\n13 Et très certainement, ils porteront leurs fardeaux et d'autres fardeaux en plus de leurs propres fardeaux. et ils seront interrogés, le Jour de la Résurrection, sur ce qu'ils inventaient.",
+            "after": "15 Puis Nous le sauvâmes, lui et les gens de l'arche; et Nous en fîmes un avertissement pour l'univers.\n16 Et Abraham, quand il dit à son peuple; «Adorez Allah et craignez-Le: cela vous est bien meilleur si vous saviez»."
           }
         }
       ]

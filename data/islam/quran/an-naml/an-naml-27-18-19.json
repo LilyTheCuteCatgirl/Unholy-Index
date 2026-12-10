@@ -2,7 +2,9 @@
   "id": "islam-quran-an-naml-27-18-19-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports an ant warning other ants about Solomon's army and Solomon understanding its words.",
   "explanation": "An ant tells the others to enter their dwellings to avoid being crushed by Solomon's army. Solomon understands the warning and smiles.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "La fourmi (27:18-19)",
           "book": "La fourmi",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 27:18-19",
-          "text": "18 Lorsque tout ce cortège arriva à la vallée des FOURMIS, une d’entre elles dit : O fourmis ! rentrez dans vos demeures, de peur que Salomon et ses armées ne vous écrasent sous leurs pieds sans le savoir.\n19 Et Salomon sourit à ces paroles de la fourmi, et dit : Seigneur ! fais que je te sois reconnaissant pour les bienfaits dont tu m’as comblé ainsi que mes pères ; fais que je pratique le bien pour te plaire, et assigne-moi une part dans la miséricorde dont tu environnes tes serviteurs vertueux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "18 Quand ils arrivèrent à la Vallée des Fourmis, une fourmi dit: «O fourmis, entrez dans vos demeures, [de peur] que Salomon et ses armées ne vous écrasent [sous leurs pieds] sans s'en rendre compte».\n19 Il sourit, amusé par ses propos et dit: «Permets-moi Seigneur, de rendre grâce pour le bienfait dont Tu m'as comblé ainsi que mes père et mère, et que je fasse une bonne œuvre que tu agrées et fais-moi entrer, par Ta miséricorde, parmi Tes serviteurs vertueux».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/27",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/27:18",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/27/18-19?translations=31",
-              "label": "Muhammad Hamidullah · 27:18–19"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Naml (27:18-19)",
           "context": {
-            "before": "16 Salomon fut l’héritier de David ; il dit : O hommes ! on nous a appris à comprendre le langage des Oiseaux, et on nous a comblé de toute sorte de choses. C’est une faveur évidente de Dieu.\n17 Un jour les armées de Salomon, composées de génies et d’hommes, se rassemblèrent devant lui, et les oiseaux aussi, tous rangés par troupes séparées.",
-            "after": "20 il passa en revue l’armée des oiseaux, et dit : Pourquoi ne vois-je pas ici la huppe ? Est-elle absente ?\n21 En vérité, je lui infligerai un dur châtiment, ou bien je la tuerai, à moins qu’elle ne me donne quelque excuse légitime."
+            "before": "16 Et Salomon hérita de David et dit: «O hommes! On nous a appris le langage des oiseaux; et on nous a donné part de toutes choses. C'est là vraiment la grâce évidente.\n17 Et furent rassemblées pour Salomon, ses armées de djinns, d'hommes et d'oiseaux, et furent placées en rangs.",
+            "after": "20 Puis il passa en revue les oiseaux et dit: «Pourquoi ne vois-je pas la huppe? est-elle parmi les absents?\n21 Je la châtierai sévèrement! ou je l'égorgerai! ou bien elle m'apportera un argument explicite»."
           }
         }
       ]

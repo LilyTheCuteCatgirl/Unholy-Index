@@ -2,7 +2,9 @@
   "id": "islam-quran-al-mulk-67-6-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes hell as the fate of those who disbelieve in their Lord.",
   "passages": [
     {
@@ -28,15 +30,19 @@
           "reference": "L’Empire (67:6)",
           "book": "L’Empire",
           "work": "Coran",
-          "version": "Kazimirski (1869)",
-          "text": "Ceux qui ne croient pas en Dieu recevront le châtiment de la géhenne. Quel affreux séjour !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ceux qui ont mécru à leur Seigneur auront le châtiment de l'Enfer. Et quelle mauvaise destination!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/67",
-              "label": "Kazimirski — Wikisource"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/67:6",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mulk (67:6)"
         }
       ]

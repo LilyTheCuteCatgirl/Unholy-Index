@@ -2,7 +2,9 @@
   "id": "islam-quran-al-qiyamah-75-22-23--al-an-am-6-103-contradiction",
   "type": "contradiction",
   "religion": "islam",
-  "categories": ["contextual-error"],
+  "categories": [
+    "contextual-error"
+  ],
   "description": "Faces look toward God in the afterlife, while vision is described as unable to encompass him.",
   "explanation": "Al-Qiyamah describes radiant faces looking toward their Lord. Al-An'am states that sight cannot perceive or encompass God, while he perceives all sight.",
   "passages": [
@@ -52,46 +54,46 @@
           "reference": "La résurrection (75:22-23)",
           "book": "La résurrection",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 75:22-23",
-          "text": "22 Ce jour-là, il y aura des visages qui brilleront d’un vif éclat,\n23 Et qui tourneront leurs regards vers leur Seigneur.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "22 Ce jour-là, il y aura des visages resplendissants\n23 qui regarderont leur Seigneur;",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/75",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/75:22",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/75/22-23?translations=31",
-              "label": "Muhammad Hamidullah · 75:22–23"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Qiyamah (75:22-23)",
           "context": {
-            "before": "20 Ne le faites pas dorénavant. Mais vous, hommes, vous aimez tous la prompte actualité (Le monde d’ici-bas).\n21 Et vous laissez là l’avenir (la vie future).",
-            "after": "24 Il y aura ce jour-là des visages ternes,\n25 Qui se douteront qu’une grande calamité va fondre sur eux."
+            "before": "20 Mais vous aimez plutôt [la vie] éphémère,\n21 et vous délaissez l'au-delà.",
+            "after": "24 et il y aura ce jour-là, des visages assombris,\n25 qui s'attendent à subir une catastrophe."
           }
         },
         {
           "reference": "Le bétail (6:103)",
           "book": "Le bétail",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 6:103",
-          "text": "Les regards des hommes ne sauraient l’atteindre ; lui il atteint tous les regards : Le Subtil, l’Instruit.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Les regards ne peuvent l'atteindre, cependant qu'Il saisit tous les regards. Et Il est le Doux, le Parfaitement Connaisseur.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/6:103",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/6/103?translations=31",
-              "label": "Muhammad Hamidullah · 6:103"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-An'am (6:103)",
           "context": {
-            "before": "101 Créateur du ciel et de la terre, comment aurait-il des enfants, lui qui n’a point de compagne, qui a créé toutes choses et qui connait toutes choses ?\n102 Celui-là est Dieu, votre Seigneur ; il n’y a point d’autre dieu que lui. Créateur de toutes choses, adorez-le ; Il veille sur toutes choses.",
-            "after": "104 L’évidence vous est venue de la part de votre Seigneur. Quiconque voit, voit à son propre profit ; quiconque est aveugle, l’est à son propre détriment. Moi, je ne suis point votre gardien.\n105 C’est ainsi que nous nous servons de nos signes (versets), afin qu’ils te disent : Tu as de l’instruction ; et afin que nous en instruisions ceux qui comprennent."
+            "before": "101 Créateur des cieux et de la terre. Comment aurait-Il un enfant, quand Il n'a pas de compagne? C'est Lui qui a tout créé, et Il est Omniscient.\n102 Voilà Allah, votre Seigneur! Il n'y a de divinité que Lui, Créateur de tout. Adorez-Le donc. C'est Lui qui a charge de tout.",
+            "after": "104 Certes, il vous est parvenu des preuves évidentes, de la part de votre Seigneur. Donc, quiconque voit clair, c'est en sa faveur; et quiconque reste aveugle, c'est à son détriment, car je ne suis nullement chargé de votre sauvegarde.\n105 C'est ainsi que Nous expliquons les versets. Et afin qu'ils disent: «Tu as étudié». Et afin de l'exposer clairement à des gens qui savent."
           }
         }
       ]

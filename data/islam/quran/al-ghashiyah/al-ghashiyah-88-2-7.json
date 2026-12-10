@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ghashiyah-88-2-7-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes humiliated people entering hot fire, drinking from a boiling spring and eating thorny food.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le jour qui enveloppe (88:2-7)",
           "book": "Le jour qui enveloppe",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 88:2-7",
-          "text": "2 Du jour où des visages seront baissés,\n3 Travaillant et accablés de fatigue,\n4 Brûlés au feu ardent,\n5 Abreuvés à une source ?\n6 Ils n’auront pas d’autre nourriture que le fruit de Dari.\n7 Qui ne leur donnera pas d’embonpoint, et n’apaisera pas leur faim.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "2 Ce jour-là, il y aura des visages humiliés,\n3 préoccupés, harassés.\n4 Ils brûleront dans un Feu ardent,\n5 et seront abreuvés d'une source bouillante.\n6 Il n'y aura pour eux d'autre nourriture que des plantes épineuses [darî'],\n7 qui n'engraisse, ni n'apaise la faim.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/88",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/88:2",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/88/2-7?translations=31",
-              "label": "Muhammad Hamidullah · 88:2–7"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ghashiyah (88:2-7)",
           "context": {
-            "before": "1 N’as-tu jamais entendu parler du jour qui enveloppera tout,",
-            "after": "8 Ce jour là d’autres visages seront joyeux ;"
+            "before": "1 T'est-il parvenu le récit de l'enveloppante?",
+            "after": "8 Ce jour-là, il y aura des visages épanouis,"
           }
         }
       ]

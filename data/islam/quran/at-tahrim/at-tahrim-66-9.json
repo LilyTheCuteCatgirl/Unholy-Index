@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tahrim-66-9-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Commands striving against disbelievers and hypocrites and treating them harshly.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La défense (66:9)",
           "book": "La défense",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 66:9",
-          "text": "O prophète ! fais la guerre aux infidèles et aux hypocrites, sois sévère à leur égard. La géhenne sera leur demeure. Quel détestable séjour !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O Prophète! Mène la lutte contre les mécréants et les hypocrites et sois rude à leur égard. Leur refuge sera l'Enfer, et quelle mauvaise destination!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/66",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/66:9",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/66/9?translations=31",
-              "label": "Muhammad Hamidullah · 66:9"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tahrim (66:9)",
           "context": {
-            "before": "7 O infidèles ! n’ayez point aujourd’hui recours à de vaines excuses. Vous serez récompensés selon vos œuvres.\n8 O croyants ! repentez-vous d’un repentir sincère ; peut-être Dieu effacera-t-il vos péchés et vous introduira-t-il dans les jardins arrosés de cours d’eau, au jour où il ne couvrira pas de honte le prophète et ceux qui l’ont suivi. Leur lumière courra devant eux et à leur droite. Ils diront : Seigneur, rends parfaite cette lumière, et pardonne-nous nos péchés, car tu es tout-puissant.",
-            "after": "10 Dieu propose pour exemple aux infidèles la femme de Noé et celle de Loth ; elles étaient sous l’empire de deux hommes justes d’entre nos serviteurs ; toutes deux ont été perfides envers leurs maris, mais cela ne leur servit de rien contre Dieu. On leur a dit : Entrez au feu avec ceux qui y entrent.\n11 Quant aux croyants, Dieu leur propose pour modèle la femme de Pharaon. Seigneur ! s’écriait-elle, construis-moi une maison chez toi, dans le paradis, et délivre-moi de Pharaon et de ses œuvres ; délivre-moi des méchants."
+            "before": "7 O vous qui avez mécru! Ne vous excusez pas aujourd'hui. Vous ne serez rétribués que selon ce que vous œuvriez.\n8 O vous qui avez cru! Repentez-vous à Allah d'un repentir sincère. Il se peut que votre Seigneur vous efface vos fautes et qu'Il vous fasse entrer dans des Jardins sous lesquels coulent les ruisseaux, le jour où Allah épargnera l'ignominie au Prophète et à ceux qui croient avec lui. Leur lumière courra devant eux et à leur droite; ils diront: «Seigneur, parfais-nous notre lumière et pardonne-nous. Car Tu es Omnipotent».",
+            "after": "10 Allah a cité en parabole pour ceux qui ont mécru la femme de Noé et la femme de Lot. Elles étaient sous l'autorité de deux vertueux de Nos serviteurs. Toutes deux les trahirent et ils ne furent d'aucune aide pour [ces deux femmes] vis-à-vis d'Allah. Et il [leur] fut dit: «Entrez au Feu toutes les deux, avec ceux qui y entrent»,\n11 et Allah a cité en parabole pour ceux qui croient, la femme de Pharaon, quand elle dit «Seigneur, construis-moi auprès de Toi une maison dans le Paradis, et sauve-moi de Pharaon et de son œuvre; et sauve-moi des gens injustes»."
           }
         }
       ]

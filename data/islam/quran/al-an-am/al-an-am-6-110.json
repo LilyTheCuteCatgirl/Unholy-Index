@@ -2,7 +2,9 @@
   "id": "islam-quran-al-an-am-6-110-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes God turning away people's hearts and eyes because they did not believe initially.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le bétail (6:110)",
           "book": "Le bétail",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 6:110",
-          "text": "Nous détournerons leurs cœurs et leurs yeux de la vérité, puisqu’ils n’ont point cru la première fois, et nous les laisserons errer confus dans leur égarement.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Parce qu'ils n'ont pas cru la première fois, nous détournerons leurs cœurs et leurs yeux; nous les laisserons marcher aveuglement dans leur rébellion.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/6:110",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/6/110?translations=31",
-              "label": "Muhammad Hamidullah · 6:110"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-An'am (6:110)",
           "context": {
-            "before": "108 N’injurie point les divinités qu’ils invoquent à côté de Dieu ; ils pourraient à leur tour dans leur extravagance injurier Dieu. C’est ainsi que nous avons tracé à chaque peuple ses actions. Plus tard ils retourneront à leur Seigneur, qui leur redira ce qu’ils faisaient.\n109 Ils ont juré devant Dieu, par le serment le plus solennel, que s’il leur fait voir un miracle, ils y croiront. Dis : Les miracles sont au pouvoir de Dieu, et qu’est-ce qui pourrait vous faire comprendre que lorsque le miracle éclatera ils n’y croiront pas ?",
-            "after": "111 Quand même nous ferions descendre les anges, quand même les morts leur parleraient, quand même nous rassemblerions devant leurs yeux tout ce qui existe, ils ne croiraient pas sans la volonté de Dieu ; mais la plupart d’entre eux ignorent cette vérité.\n112 C’est ainsi que nous avons suscité un ennemi à chaque prophète, des tentateurs parmi les génies et parmi les hommes, suggérant dans leur aveuglement les uns aux autres le clinquant des discours. Si Dieu avait voulu, ils ne l’auraient pas fait. Éloigne-toi d’eux et de ce qu’ils inventent."
+            "before": "108 N'injuriez pas ceux qu'ils invoquent, en dehors d'Allah, car par agressivité, ils injurieraient Allah, dans leur ignorance. De même, Nous avons enjolivé (aux yeux) de chaque communauté sa propre action. Ensuite, c'est vers leur Seigneur que sera leur retour; et Il les informera de ce qu'ils œuvraient.\n109 Et ils jurent par Allah de toute la force de leurs serments, que s'il leur venait un miracle, ils y croiraient (sans hésiter,) Dis: «En vérité, les miracles ne dépendent que d'Allah.» Mais qu'est ce qui vous fait penser que quand cela (le signe) arrivera, ils n'y croiront pas?",
+            "after": "111 Et si Nous faisions descendre les Anges vers eux, [comme ils l'avaient proposé] si les morts leur parlaient, et si Nous rassemblions toute chose devant eux, ils ne croiraient que si Allah veut. Mais la plupart d'entre eux ignorent.\n112 Ainsi, à chaque prophète avons-Nous assigné un ennemi: des diables d'entre les hommes et les djinns, qui s'inspirent trompeusement les uns aux autres des paroles enjolivées. Si ton Seigneur avait voulu, ils ne l'auraient pas fait; laisse-les donc avec ce qu'ils inventent."
           }
         }
       ]

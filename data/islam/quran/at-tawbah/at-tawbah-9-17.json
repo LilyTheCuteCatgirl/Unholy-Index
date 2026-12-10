@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-17-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Says polytheists' deeds are void and they will abide in fire.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:17)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:17",
-          "text": "Et pourquoi les infidèles visiteraient-ils les temples de Dieu, lorsqu’ils sont eux-mêmes témoins de leur infidélité ? Leurs œuvres deviendront nulles, et ils demeureront éternellement dans le feu.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Il n'appartient pas aux associateurs de peupler les mosquées d'Allah, vu qu'ils témoignent contre eux-mêmes de leur mécréance. Voilà ceux dont les œuvres sont vaines; et dans le Feu ils demeureront éternellement.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:17",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/17?translations=31",
-              "label": "Muhammad Hamidullah · 9:17"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:17)",
           "context": {
-            "before": "15 Afin qu’il anéantisse la colère dans les cœurs des infidèles. Dieu revient à celui qu’il veut, car il est savant et sage,\n16 Pensez-vous que vous serez abandonnés, comme si Dieu ne connaissait pas ceux d’entre vous qui combattent, et qui ne recherchent d’autre alliance que celle de Dieu, de son apôtre et des croyants ? Dieu est instruit de ce que vous faites.",
-            "after": "18 Que les temples de Dieu ne soient visités que par ceux qui croient en Dieu et au jour dernier, qui observent la prière et font l’aumône, et qui ne craignent que lui ; ceux-ci seront peut-être dirigés dans la droite voie.\n19 Mettrez-vous ceux qui portent de l’eau aux pèlerins et visitent l’oratoire sacré, au même niveau que celui qui croit en Dieu et au jour dernier, qui combat dans le sentier de Dieu ? Non, ils ne seront point égaux devant Dieu. Dieu ne dirige point les méchants."
+            "before": "15 Et il fera partir la colère de leurs cœurs. Allah accueille le repentir de qui Il veut. Allah est Omniscient et Sage.\n16 Pensez-vous que vous serez délaissés, cependant qu'Allah n'a pas encore distingué ceux d'entre vous qui ont lutté et qui n'ont pas cherché des alliés en dehors d'Allah, de Son messager et des croyants? Et Allah est Parfaitement Connaisseur de ce que vous faites.",
+            "after": "18 Ne peupleront les mosquées d'Allah que ceux qui croient en Allah et au Jour dernier, accomplissent la Salât, acquittent la Zakât et ne craignent qu'Allah. Il se peut que ceux-là soient du nombre des bien-guidés.\n19 Ferez-vous de la charge de donner à boire aux pèlerins et d'entretenir la Mosquée sacrée (des devoirs) comparables [au mérite] de celui qui croit en Allah et au Jour dernier et lutte dans le sentier d'Allah? Ils ne sont pas égaux auprès d'Allah et Allah ne guide pas les gens injustes."
           }
         }
       ]

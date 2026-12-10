@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-161-162-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Pronounces an enduring curse on those who die in disbelief.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:161-162)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:156-157",
-          "text": "156 Ceux qui mourront infidèles, sur ceux-là, la malédiction de Dieu, des anges et de tous les hommes !\n157 Ils en seront éternellement couverts ; leurs tourments ne s’adouciront point, et Dieu ne tournera point vers eux ses regards.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "161 Ceux qui ne croient pas et meurent mécréants, recevront la malédiction d'Allah, des Anges et de tous les hommes.\n162 Ils y demeureront éternellement; le châtiment ne leur sera pas allégé, et on ne leur accordera pas de répit.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:161",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/161-162?translations=31",
-              "label": "Muhammad Hamidullah · 2:161–162"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:161-162)",
           "context": {
-            "before": "154 Ceux qui dérobent à la connaissance des autres les signes évidents et la vraie direction, depuis que nous les avons fait connaître aux hommes dans le Livre (le Pentateuque), seront maudits de Dieu et de tous ceux qui savant maudire.\n155 Ceux qui reviennent à moi, qui se corrigent et font connaître la vérité aux autres, à ceux-là je reviendrai aussi ; car j’aime à revenir au pécheur converti, et je suis miséricordieux.",
-            "after": "158 Votre Dieu est le Dieu unique ; il n’y en a point d’autre, il est le Clément et le Miséricordieux.\n159 Certes, dans la création des cieux et de la terre, dans la succession alternative des jours et des nuits, dans les vaisseaux qui voguent à travers la mer pour apporter aux hommes des choses utiles, dans cette eau que Dieu fait descendre du ciel et avec laquelle il rend la vie à la terre morte naguère, et où il a disséminé des animaux de toute espèce, dans les variations des vents et dans les nuages astreints au service entre le ciel et la terre, dans tout cela il y a certes des avertissements pour tous ceux qui ont de l’intelligence."
+            "before": "159 Certes ceux qui cachent ce que Nous avons fait descendre en fait de preuves et de guide après l'exposé que Nous en avons fait aux gens, dans le Livre, voilà ceux qu'Allah maudit et que les maudisseurs maudissent,\n160 sauf ceux qui se sont repentis, corrigés et déclarés: d'eux Je reçois le repentir. Car c'est Moi, l'Accueillant au repentir, le Miséricordieux.",
+            "after": "163 Et votre Divinité est une divinité unique. Pas de divinité à part Lui, le Tout Miséricordieux, le Très Miséricordieux.\n164 Certes dans la création des cieux et de la terre, dans l'alternance de la nuit et du jour, dans le navire qui vogue en mer chargé de choses profitables aux gens, dans l'eau qu'Allah fait descendre du ciel, par laquelle Il rend la vie à la terre une fois morte et y répand des bêtes de toute espèce dans la variation des vents, et dans les nuages soumis entre le ciel et la terre, en tout cela il y a des signes, pour un peuple qui raisonne."
           }
         }
       ]

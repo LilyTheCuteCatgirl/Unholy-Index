@@ -2,7 +2,9 @@
   "id": "islam-quran-al-hajj-22-72-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens disbelievers who react angrily to revelation with fire.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le pèlerinage de La Mecque (22:72)",
           "book": "Le pèlerinage de La Mecque",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 22:71",
-          "text": "Quand on lit aux infidèles nos signes, tu verras l’aversion se peindre sur leurs fronts ; ils sont prêts à se jeter sur ceux qui les leur récitent. Dis-leur : Vous annoncerai-je quelque chose de plus terrible ? C’est le feu que Dieu a promis à ceux, qui ne croient pas. Et quel affreux terme de voyage !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et quand on leur récite Nos versets bien clairs, tu discerneras la réprobation sur les visages de ceux qui ont mécru. Peu s'en faut qu'ils ne se jettent sur ceux qui leur récitent Nos versets. Dis: «Vous informerai-je de quelque chose de plus terrible? - Le Feu: Allah l'a promis à ceux qui ont mécru. Et quel triste devenir!»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/22",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/22:72",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/22/72?translations=31",
-              "label": "Muhammad Hamidullah · 22:72"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Hajj (22:72)",
           "context": {
-            "before": "69 Ne sais-tu pas que Dieu connaît tout ce qui est dans les cieux et sur la terre ? Tout est inscrit dans le Livre, et cela est facile à Dieu.\n70 Ils adorent des divinités à côté de Dieu, bien que Dieu ne leur ait envoyé aucune preuve à l’appui de ce culte, des divinités dont ils ne savent rien. Mais les impies n’auront aucun protecteur.",
-            "after": "72 O hommes ! on vous propose une parabole ; écoutez-là. Ceux que vous invoquez à côté de Dieu ne sauront créer une mouche, quand même ils se réuniraient tous ; et si une mouche venait leur enlever quelque objet, ils ne sauraient le lui arracher. L’adoré et l’adorateur sont également impuissants.\n73 Les hommes ne savent point apprécier Dieu à sa juste valeur ; il est fort et puissant."
+            "before": "70 Ne sais-tu pas qu'Allah sait ce qu'il y a dans le ciel et sur la terre? Tout cela est dans un Livre, et cela est pour Allah bien facile.\n71 Et ils adorent en dehors d'Allah, ce en quoi Il n'a fait descendre aucune preuve et ce dont ils n'ont aucune connaissance. Et il n'y aura pas de protecteur pour les injustes.",
+            "after": "73 O hommes! Une parabole vous est proposée, écoutez-la: «Ceux que vous invoquez en dehors d'Allah ne sauraient même pas créer une mouche, quand même ils s'uniraient pour cela. Et si la mouche les dépouillait de quelque chose, ils ne sauraient le lui reprendre. Le solliciteur et le sollicité sont [également] faibles!»\n74 Ils n'ont pas estimé Allah à sa juste valeur; Allah est certes Fort et Puissant."
           }
         }
       ]

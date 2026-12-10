@@ -2,7 +2,9 @@
   "id": "islam-quran-al-jinn-72-23-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens everlasting hellfire for disobeying God and his messenger.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les génies (72:23)",
           "book": "Les génies",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 72:24",
-          "text": "Je n’ai point d’autre pouvoir que celui de vous prêcher ce qui vient de Dieu, et de vous porter ses messages. Quiconque est rebelle à Dieu et à son envoyé aura le feu de la géhenne pour récompense, et y restera éternellement.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "[Je ne puis que transmettre] une communication et des messages [émanant] d'Allah. Et quiconque désobéit à Allah et à Son Messager aura le feu de l'Enfer pour y demeurer éternellement.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/72",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/72:23",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/72/23?translations=31",
-              "label": "Muhammad Hamidullah · 72:23"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Jinn (72:23)",
           "context": {
-            "before": "22 Dis-leur : Personne ne saurait me protéger contre Dieu.\n23 En dehors de Dieu je ne trouverai point de refuge.",
-            "after": "25 Ils seront pervers jusqu’à ce qu’ils aient vu de leurs yeux ce dont on les menaçait. Ils apprendront alors qui de nous est plus faible en appui et plus petit en nombre.\n26 Dis-leur : J’ignore si les peines dont vous êtes menacés sont proches, ou bien si Dieu leur a assigné un terme éloigné. Dieu seul connait les choses cachées et il ne les dévoile à personne,"
+            "before": "21 Dis: «Je ne possède aucun moyen pour vous faire du mal, ni pour vous mettre sur le chemin droit».\n22 Dis: «Vraiment, personne ne saura me protéger contre Allah; et jamais je ne trouverai de refuge en dehors de Lui.",
+            "after": "24 Puis, quand ils verront ce dont on les menaçait, ils sauront lesquels ont les secours les plus faibles et [lesquels] sont les moins nombreux.\n25 Dis: «Je ne sais pas si ce dont vous êtes menacés est proche, ou bien, si mon Seigneur va lui assigner un délai."
           }
         }
       ]

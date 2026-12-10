@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-62--ali-imran-3-85-contradiction",
   "type": "contradiction",
   "religion": "islam",
-  "categories": ["contextual-error"],
+  "categories": [
+    "contextual-error"
+  ],
   "description": "Several religious communities are promised reward, while religion other than Islam is rejected.",
   "explanation": "Al-Baqarah promises reward to believers, Jews, Christians and Sabians who believe in God and the Last Day and act righteously. Ali 'Imran rejects religion other than Islam.",
   "passages": [
@@ -52,46 +54,46 @@
           "reference": "La vache (2:62)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:59",
-          "text": "Certes, ceux qui croient, et ceux qui suivent la religion juive, et les chrétiens, et les sabéens, en un mot quiconque croit en Dieu et au jour dernier et qui aura fait le bien : tous ceux-là recevront une récompense de leur Seigneur ; la crainte ne descendra point sur eux, et ils ne seront point affligés.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Certes, ceux qui ont cru, ceux qui se sont judaïsés, les Nazaréens, et les sabéens, quiconque d'entre eux a cru en Allah au Jour dernier et accompli de bonnes œuvres, sera récompensé par son Seigneur; il n'éprouvera aucune crainte et il ne sera jamais affligé.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:62",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/62?translations=31",
-              "label": "Muhammad Hamidullah · 2:62"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:62)",
           "context": {
-            "before": "57 Moïse demanda à Dieu de l’eau pour désaltérer son peuple, et nous lui dîmes : Frappe le rocher de ta baguette. Tout d’un coup jaillirent douze sources, et chaque tribu connut aussitôt le lieu où elle devait se désaltérer. Nous dîmes aux enfants d’Israël : Mangez et buvez des biens que Dieu vous dispense, et n’agissez pas avec violence en vous livrant à toutes sortes de désordres dans ce pays.\n58 C’est alors que vous dîtes : Ô Moïse ! nous ne pouvons supporter plus longtemps une seule et même nourriture ; prie ton Seigneur qu’il fasse pousser pour nous de ces produits de la terre, des légumes, des concombres, des lentilles, de l’ail et des oignons. Moïse vous répondit : Voulez-vous échanger ce qui est bon contre ce qui est mauvais ? Eh bien ! Rentrez en Égypte, vous y trouverez ce que vous demandez. Et l’avilissement et la pauvreté s’étendirent sur eux, et ils s’attirèrent la colère de Dieu, parce qu’ils ne croyaient point à ses signes et mettaient injustement à mort leurs prophètes. Voilà quelle fut la rétribution de leur révolte et de leurs violences.",
-            "after": "60 Souvenez-vous du jour où nous acceptâmes votre alliance et où nous élevâmes au-dessus de vos têtes le mont Sinaï, nous dîmes alors : Recevez avec fermeté les lois que nous vous donnons, et souvenez-vous de ce qu’elles contiennent. Peut-être craindrez-vous Dieu.\n61 Mais vous vous en êtes éloignés dans la suite, et, n’était la grâce de Dieu et sa miséricorde, vous auriez été du nombre des malheureux. Vous avez déjà su qui étaient ceux qui avaient violé le sabbat et à qui nous dîmes : Soyez changés en singes refoulés vers le rivage de la mer."
+            "before": "60 Et [rappelez-vous] quand Moïse demanda de l'eau pour désaltérer son peuple, c'est alors que Nous dîmes: «Frappe le rocher avec ton bâton». Et tout d'un coup, douze sources en jaillirent, et certes, chaque tribu sut où s'abreuver! - «Mangez et buvez de ce qu'Allah vous accorde; et ne semez pas de troubles sur la terre comme des fauteurs de désordre».\n61 Et [rappelez-vous] quand vous dîtes: «O Moïse, nous ne pouvons plus tolérer une seule nourriture. Prie donc ton Seigneur pour qu'Il nous fasse sortir de la terre ce qu'elle fait pousser, de ses légumes, ses concombres, son ail (ou blé), ses lentilles et ses oignons!» - Il vous répondit: «Voulez-vous échanger le meilleur pour le moins bon? Descendez donc à n'importe quelle ville; vous y trouverez certainement ce que vous demandez!». L'avilissement et la misère s'abattirent sur eux; ils encoururent la colère d'Allah. Cela est parce qu'ils reniaient les révélations d'Allah, et qu'ils tuaient sans droit les prophètes. Cela parce qu'ils désobéissaient et transgressaient.",
+            "after": "63 (Et rappelez-vous) quand Nous avons contracté un engagement avec vous et brandi sur vous le Mont -: «Tenez ferme ce que Nous vous avons donné et souvenez-vous de ce qui s'y trouve afin que vous soyez pieux!»\n64 Puis vous vous en détournâtes après vos engagements, n'eût été donc la grâce d'Allah et Sa miséricorde, vous seriez certes parmi les perdants."
           }
         },
         {
           "reference": "La famille d’Imran (3:85)",
           "book": "La famille d’Imran",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 3:79",
-          "text": "Quiconque désire un autre culte que la résignation à la volonté de Dieu (islam), ce culte ne sera point reçu de lui, et il sera dans l’autre monde du nombre des malheureux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et quiconque désire une religion autre que l'Islam, ne sera point agréé, et il sera, dans l'au-delà, parmi les perdants.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:85",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/3/85?translations=31",
-              "label": "Muhammad Hamidullah · 3:85"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ali 'Imran (3:85)",
           "context": {
-            "before": "77 Désirent-ils une autre religion que celle de Dieu, pendant que tout ce qui est dans les cieux et sur la terre se soumet à ses ordres de gré ou de force, et que tout doit un jour retourner à lui ?\n78 Dis : Nous croyons en Dieu, à ce qu’il nous a envoyé, à ce qu’il a révélé à Abraham, Ismaël, Jacob, et aux douze tribus ; nous croyons aux livres saints que Moïse, Jésus et les prophètes ont reçus du ciel ; nous ne mettons aucune différence entre eux, nous sommes résignés à la volonté de Dieu (nous sommes musulmans.)",
-            "after": "80 Comment Dieu dirigerait-il dans le sentier droit ceux qui, après avoir cru et rendu témoignage à la vérité de l’apôtre, après avoir été témoins des signes, retournent à l’infidélité ? Dieu ne conduit point les pervers.\n81 Leur récompense sera la malédiction de Dieu, des anges et de tous les hommes."
+            "before": "83 Désirent-ils une autre religion que celle d'Allah, alors que se soumet à Lui, bon gré, mal gré, tout ce qui existe dans les cieux et sur la terre, et que c'est vers Lui qu'ils seront ramenés?\n84 Dis: «Nous croyons en Allah, à ce qu'on a fait descendre sur nous, à ce qu'on a fait descendre sur Abraham, Ismaël, Isaac, Jacob et les Tribus, et à ce qui a été apporté à Moïse, à Jésus et aux prophètes, de la part de leur Seigneur: nous ne faisons aucune différence entre eux; et c'est à Lui que nous sommes Soumis».",
+            "after": "86 Comment Allah guiderait-Il des gens qui n'ont plus la foi après avoir cru et témoigné que le Messager est véridique, et après que les preuves leur sont venues? Allah ne guide pas les gens injustes.\n87 Ceux là, leur rétribution sera qu'ils auront sur eux la malédiction d'Allah, des Anges et de tous les êtres humains."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ankabut-29-28-35-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["lgbt-discrimination"],
+  "categories": [
+    "lgbt-discrimination"
+  ],
   "description": "Condemns Lot's people for approaching men, obstructing roads and public wrongdoing, followed by their destruction.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’araignée (29:28-35)",
           "book": "L’araignée",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 29:27-34",
-          "text": "27 Nous envoyâmes aussi Loth. Il dit à son peuple : Vous commettez une turpitude qu’aucun peuple du monde ne commettait avant vous.\n28 Aurez-vous commerce avec les hommes ? les attaquerez-vous sur les grands chemins ? commettrez-vous des iniquités dans vos assemblées ? Et quelle a été la réponse de ce peuple ? Ils disaient : Si tu es véridique, attire sur nous le châtiment de Dieu.\n29 — Seigneur, s’écria Loth, viens à mon secours contre le peuple méchant.\n30 Lorsque nos envoyés, porteurs d’une heureuse nouvelle, vinrent trouver Abraham, ils dirent : Nous allons anéantir les habitants de cette ville ; car les habitants de cette ville sont des impies.\n31 — Loth est parmi eux, dit Abraham. — Nous savons, reprirent-ils, qui est parmi eux. Nous le sauverons ainsi que sa famille, à l’exception toutefois de sa femme, qui restera en arrière.\n32 Lorsque nos envoyés vinrent chez Loth, il fut affligé à cause d’eux, et son bras fut impuissant pour les protéger. Ils lui dirent : Ne crains rien, et ne t’afflige pas. Nous te sauverons ainsi que ta famille, à l’exception de ta femme, qui restera en arrière.\n33 Nous ferons descendre du ciel un châtiment sur les habitants de cette ville pour prix de leurs crimes.\n34 Nous n’en avons laissé que ce qui servira de signe évident (d’exemple frappant) pour les hommes doués d’intelligence.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "28 Et Lot, quand il dit à son peuple: «Vraiment, vous commettez la turpitude où nul dans l'univers ne vous a précédés.\n29 Aurez-vous commerce charnel avec des mâles? Pratiquerez-vous le brigandage? Commettrez-vous le blâmable dans votre assemblée?» Mais son peuple ne fit d'autre réponse que: «Fais que le châtiment d'Allah nous vienne, si tu es du nombre des véridiques».\n30 Il dit: «Seigneur, donne-moi victoire sur ce peuple de corrupteurs!»\n31 Et quand Nos Anges apportèrent à Abraham la bonne annonce, ils dirent: «Nous allons anéantir les habitants de cette cité car ses habitants sont injustes».\n32 Il dit: «Mais Lot s'y trouve!» Ils dirent: «Nous savons parfaitement qui y habite: nous le sauverons certainement, lui et sa famille, excepté sa femme qui sera parmi ceux qui périront».\n33 Et quand Nos Anges vinrent à Lot, il fut affligé pour eux, et se sentit incapable de les protéger. Ils lui dirent: «Ne crains rien et ne t'afflige pas... Nous te sauverons ainsi que ta famille, excepté ta femme qui sera parmi ceux qui périront.\n34 Nous ferons tomber du ciel un châtiment sur les habitants de cette cité, pour leur perversité».\n35 Et certainement, Nous avons laissé (des ruines de cette cité) un signe (d'avertissement) évident pour des gens qui comprennent.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/29",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/29:28",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/29/28-35?translations=31",
-              "label": "Muhammad Hamidullah · 29:28–35"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ankabut (29:28-35)",
           "context": {
-            "before": "26 Nous donnâmes à Abraham Isaac et Jacob ; nous établîmes dans sa postérité la prophétie et le Livre ; nous lui accordâmes une récompense dans ce monde, et il est du nombre des justes dans l’autre.",
-            "after": "35 Nous envoyâmes vers les Madianites leur frère Choaïb, qui leur dit : O mon peuple ! adorez Dieu et attendez-vous à l’arrivée du jour dernier, et ne marchez point sur la terre pour y commettre des excès."
+            "before": "27 Nous lui donnâmes Isaac et Jacob, et plaçâmes dans sa descendance la prophétie et le Livre. Nous lui accordâmes sa récompense ici-bas, tandis que dans l'au-delà, il sera parmi les gens de bien.",
+            "after": "36 De même, aux Madyan (Nous envoyâmes) leur frère Chuayb qui leur dit: «O mon peuple, adorez Allah et attendez-vous au Jour dernier, et ne semez pas la corruption sur terre»."
           }
         }
       ]

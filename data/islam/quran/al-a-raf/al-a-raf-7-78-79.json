@@ -2,7 +2,9 @@
   "id": "islam-quran-al-a-raf-7-78-79-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes an earthquake destroying the people of Thamud after their rejection of Salih.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "El-araf (7:78-79)",
           "book": "El-araf",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 7:76-77",
-          "text": "76 Alors une commotion violente de la terre les surprit ; le lendemain on les trouva gisants, morts et la face contre terre dans leurs demeures.\n77 Saleh les laissa en disant : Je vous ai annonce l’avertissement de Dieu, et je vous ai donné des conseils ; mais vous n’aimez point ceux qui vous donnent des conseils.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "78 Le cataclysme les saisit; et les voilà étendus gisant dans leurs demeures.\n79 Alors il se détourna d'eux et dit: «O mon peuple, je vous avais communiqué le message de mon Seigneur et vous avais conseillé sincèrement. Mais vous n'aimez pas les conseillers sincères!»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:78",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/7/78-79?translations=31",
-              "label": "Muhammad Hamidullah · 7:78–79"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-A'raf (7:78-79)",
           "context": {
-            "before": "74 Quant à nous, répondaient les orgueilleux, nous n’admettons pas ce en quoi vous croyez.\n75 Et ils coupèrent les jarrets de la chamelle, furent rebelles aux commandements de Dieu, et dirent ensuite à Saleh : Fais donc que tes menaces s’accomplissent, si tu es réellement un envoyé de Dieu.",
-            "after": "78 Nous avons aussi envoyé Loth vers les siens. Il leur dit : Commettrez-vous des turpitudes qu’aucun peuple n’a jamais commises avant vous ?\n79 Abuserez-vous des hommes au lieu de femmes pour assouvir vos appétits charnels ? En vérité, vous êtes un peuple livré aux excès."
+            "before": "76 Ceux qui s'enflaient d'orgueil dirent: «Nous, nous ne croyons certainement pas en ce que vous avez cru».\n77 Ils tuèrent la chamelle, désobéirent au commandement de leur Seigneur et dirent: «O Sâlih, fais nous venir ce dont tu nous menaces, si tu es du nombre des Envoyés».",
+            "after": "80 Et Lot, quand il dit à son peuple: «Vous livrez vous à cette turpitude que nul, parmi les mondes, n'a commise avant vous?\n81 Certes, vous assouvissez vos désirs charnels avec les hommes au lieu des femmes! Vous êtes bien un peuple outrancier.»"
           }
         }
       ]

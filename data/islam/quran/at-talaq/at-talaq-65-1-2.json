@@ -2,7 +2,9 @@
   "id": "islam-quran-at-talaq-65-1-2-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights"],
+  "categories": [
+    "women-rights"
+  ],
   "description": "Regulates husbands' divorce of wives and decisions to retain or separate from them.",
   "passages": [
     {
@@ -31,22 +33,22 @@
           "reference": "Le divorce (65:1-2)",
           "book": "Le divorce",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 65:1-2",
-          "text": "1 O prophète ! ne répudiez vos femmes qu’au terme marqué ; comptez les jours exactement. Avant ce temps vous ne pouvez ni les chasser de vos maisons, ni les en laisser sortir, à moins qu’elles n’aient commis un adultère prouvé. Tels sont les préceptes de Dieu ; celui qui les transgresse se perd lui-même. Vous ne savez pas si Dieu ne fera pas surgir quelque circonstance qui vous réconciliera avec elles.\n2 Lorsqu’elles auront attendu le terme prescrit, vous pouvez, les retenir avec bienveillance ou vous en séparer avec bienveillance. Appelez des témoins équitables, choisis parmi vous ; que le témoignage soit fait devant Dieu. Voilà ce qui est prescrit à ceux qui croient en lui ainsi qu’au jour du jugement. Dieu procurera à celui qui le craint une issue favorable, et le nourrira de dons qu’il ne s’imaginait pas.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 O Prophète! Quand vous répudiez les femmes, répudiez-les conformément à leur période d'attente prescrite; et comptez la période; et craignez Allah votre Seigneur. Ne les faites pas sortir de leurs maisons, et qu'elles n'en sortent pas, à moins qu'elles n'aient commis une turpitude prouvée. Telles sont les lois d'Allah. Quiconque cependant transgresse les lois d'Allah, se fait du tort à lui-même. Tu ne sais pas si d'ici là Allah ne suscitera pas quelque chose de nouveau!\n2 Puis quand elles atteignent le terme prescrit, retenez-les de façon convenable, ou séparez-vous d'elles de façon convenable; et prenez deux hommes intègres parmi vous comme témoins. Et acquittez-vous du témoignage envers Allah. Voilà ce à quoi est exhorté celui qui croit en Allah et au Jour dernier. Et quiconque craint Allah, Il Lui donnera une issue favorable,",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/65",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/65:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/65/1-2?translations=31",
-              "label": "Muhammad Hamidullah · 65:1–2"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Talaq (65:1-2)",
           "context": {
-            "after": "3 Dieu suffira à celui qui met sa confiance en lui. Dieu mène ses arrêts à bonne fin. Dieu a assigné un terme à toutes choses.\n4 Quant aux femmes qui n’espèrent plus (à cause de leur âge) d’avoir leurs règles, quoique vous n’en soyez pas sûrs, le terme est également de trois mois ; le même est prescrit pour celles qui n’ont point encore eu leurs mois ; pour les femmes grosses, attendez qu’elles aient accouché. Dieu aplanira ces difficultés à celui qui le craint."
+            "after": "3 et lui accordera Ses dons par [des moyens] sur lesquels il ne comptait pas. Et quiconque place sa confiance en Allah, Il [Allah] lui suffit. Allah atteint ce qu'Il Se propose, et Allah a assigné une mesure à chaque chose.\n4 Si vous avez des doutes à propos (de la période d'attente) de vos femmes qui n'espèrent plus avoir de règles, leur délai est de trois mois. De même pour celles qui n'ont pas encore de règles. Et quant à celles qui sont enceintes, leur période d'attente se terminera à leur accouchement. Quiconque craint Allah cependant, Il lui facilite les choses."
           }
         }
       ]

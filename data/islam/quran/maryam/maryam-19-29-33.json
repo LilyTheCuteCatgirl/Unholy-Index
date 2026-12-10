@@ -2,7 +2,9 @@
   "id": "islam-quran-maryam-19-29-33-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports Jesus speaking intelligibly while still in the cradle.",
   "explanation": "The infant answers those questioning Mary and identifies himself as God's servant and a prophet, with obligations of prayer and charity.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "Marie (19:29-33)",
           "book": "Marie",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 19:30-34",
-          "text": "30 Marie leur montra du doigt l’enfant, afin qu’ils l’interrogeassent : Comment, dirent-ils, parlerons-nous à un enfant au berceau ?\n31 — Je suis le serviteur de Dieu, leur dit Jésus, il m’a donné le Livre et m’a constitué prophète.\n32 Il a voulu que je sois béni partout où je me trouverai ; il m’a recommandé de faire la prière et l’aumône tant que je vivrai ;\n33 D’être pieux envers ma mère. Il ne permettra pas que je sois rebelle et abject.\n34 La paix sera sur moi au jour ou je naquis et au jour ou je mourrai, et au jour ou je serai ressuscite.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "29 Elle fit alors un signe vers lui [le bébé]. Ils dirent: «Comment parlerions-nous à un bébé au berceau?»\n30 Mais (le bébé) dit: «Je suis vraiment le serviteur d'Allah. Il m'a donné le Livre et m'a désigné Prophète.\n31 Où que je sois, Il m'a rendu béni; et Il m'a recommandé, tant que je vivrai, la prière et la Zakât;\n32 et la bonté envers ma mère. Il ne m'a fait ni violent ni malheureux.\n33 Et que la paix soit sur moi le jour où je naquis, le jour où je mourrai, et le jour où je serai ressuscité vivant.»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/19",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/19:29",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/19/29-33?translations=31",
-              "label": "Muhammad Hamidullah · 19:29–33"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Maryam (19:29-33)",
           "context": {
-            "before": "29 O sœur d’Aaron ! ton père n’était pas un homme méchant, ni ta mère une femme dissolue.",
-            "after": "35 C’était Jésus, fils de Marie, pour parler la parole de la vérité, celui sur lequel ils élèvent des doutes."
+            "before": "28 «Sœur de Hârûn, ton père n'était pas un homme de mal et ta mère n'était pas une prostituée».",
+            "after": "34 Tel est Issa (Jésus), fils de Marie: parole de vérité, dont ils doutent."
           }
         }
       ]

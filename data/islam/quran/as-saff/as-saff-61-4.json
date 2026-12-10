@@ -2,7 +2,9 @@
   "id": "islam-quran-as-saff-61-4-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Praises those who fight in God's cause in organized ranks.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Ordre de bataille (61:4)",
           "book": "Ordre de bataille",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 61:4",
-          "text": "Il aime ceux qui combattent en ORDRE dans son sentier, et qui sont fermes comme un édifice solide.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Allah aime ceux qui combattent dans Son chemin en rang serré pareils à un édifice renforcé.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/61",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/61:4",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/61/4?translations=31",
-              "label": "Muhammad Hamidullah · 61:4"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "As-Saff (61:4)",
           "context": {
-            "before": "2 O croyants ! pourquoi dites-vous ce que vous ne faites pas ?\n3 Grande est la haine de Dieu contre ceux qui disent ce qu’ils ne font pas.",
-            "after": "5 Moïse disait à son peuple : O mon peuple ! pourquoi me causez-vous de la peine ? Je suis l’apôtre de Dieu envoyé vers vous, vous le savez bien. Mais, lorsqu’ils dévièrent de la droite voie, Dieu fit dévier leurs cœurs, car Dieu ne dirige pas les transgresseurs.\n6 Jésus, fils de Marie, disait à son peuple : O enfants d’Israël je suis l’apôtre de Dieu envoyé vers vous, pour confirmer le Pentateuque qui vous a été donné avant moi, et pour vous annoncer la venue d’un apôtre après moi, dont le nom sera Ahmed. Et lorsqu’il (Jésus) leur fit voir des signes évidents, ils disaient : c’est de la magie manifeste."
+            "before": "2 O vous qui avez cru! Pourquoi dites-vous ce que vous ne faites pas?\n3 C'est une grande abomination auprès d'Allah que de dire ce que vous ne faites pas.",
+            "after": "5 Et quand Moïse dit à son peuple: «O mon peuple! Pourquoi me maltraitez-vous alors que vous savez que je suis vraiment le Messager d'Allah [envoyé] à vous?» Puis quand ils dévièrent, Allah fit dévier leurs cœurs, car Allah ne guide pas les gens pervers.\n6 Et quand Jésus fils de Marie dit: «O Enfants d'Israël, je suis vraiment le Messager d'Allah [envoyé] à vous, confirmateur de ce qui, dans la Thora, est antérieur à moi, et annonciateur d'un Messager à venir après moi, dont le nom sera «Ahmad». Puis quand celui-ci vint à eux avec des preuves évidentes, ils dirent: «C'est là une magie manifeste»."
           }
         }
       ]

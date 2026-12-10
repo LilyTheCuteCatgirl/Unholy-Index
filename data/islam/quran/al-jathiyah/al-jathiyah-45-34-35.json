@@ -2,7 +2,9 @@
   "id": "islam-quran-al-jathiyah-45-34-35-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes the condemned left in fire with no helpers or opportunity to make amends.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’agenouillée (45:34-35)",
           "book": "L’agenouillée",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 45:33-34",
-          "text": "33 Ce jour-là on leur dira : Nous vous oublierons comme vous avez oublié le jour de la comparution devant votre Seigneur ; le feu sera votre demeure, et vous n’aurez point de secours.\n34 Et c’est parce que vous aviez pris les signes de Dieu pour l’objet de vos railleries, et que la vie de ce monde vous a éblouis. Ce jour-là on ne les fera plus revenir sur la terre pour mériter, par une vie exemplaire, la satisfaction de Dieu.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "34 Et on leur dira: «Aujourd'hui Nous vous oublions comme vous avez oublié la rencontre de votre jour que voici. Votre refuge est le Feu; et vous n'aurez point de secoureurs.\n35 Cela parce que vous preniez en raillerie les versets d'Allah et que la vie d'ici-bas vous trompait». Ce jour-là on ne les en fera pas sortir et on ne les excusera pas non plus.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Page:Le_Koran_(traduction_de_Kazimirski).djvu/411",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/45:34",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/45/34-35?translations=31",
-              "label": "Muhammad Hamidullah · 45:34–35"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Jathiyah (45:34-35)",
           "context": {
-            "before": "31 Quand on vous disait : Les promesses de Dieu sont la vérité même ; et l’arrivée de l’heure ne souffre pas de doute, vous disiez : Nous ne savons pas ce que c’est que l’heure ; nous n’en avons qu’une opinion vague, et nous n’en avons aucune certitude.\n32 Alors leurs mauvaises actions se présenteront à leurs yeux, et le châtiment dont ils se riaient les enveloppera de tous côtés.",
-            "after": "35 La gloire appartient toute à Dieu, à Dieu, maître des cieux et de la terre, maître de l’univers.\n36 La grandeur lui appartient aux cieux comme sur la terre ; il est le Puissant, le Sage."
+            "before": "32 Et quand on disait: «La promesse d'Allah est vérité; et l'Heure n'est pas l'objet d'un doute», vous disiez: «Nous ne savons pas ce que c'est que l'Heure; et nous ne faisions à son sujet que de simples conjectures et nous ne sommes pas convaincus [qu'elle arrivera].\n33 Et leur apparaîtra [la laideur] de leurs mauvaises actions. Et ce dont ils se moquaient les cernera.",
+            "after": "36 Louange à Allah, Seigneur des cieux et Seigneur de la terre: Seigneur de l'univers.\n37 Et à Lui la grandeur dans les cieux et la terre. Et c'est Lui le Puissant, le Sage."
           }
         }
       ]

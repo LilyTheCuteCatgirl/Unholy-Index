@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-282-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights"],
+  "categories": [
+    "women-rights"
+  ],
   "description": "Requires two female witnesses to replace one male witness in specified debt contracts.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:282)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:282",
-          "text": "Ô vous qui croyez ! Lorsque vous contractez une dette payable à une époque fixée, mettez-le par écrit. Qu’un écrivain la mette fidèlement par écrit. Que l’écrivain ne refuse point d’écrire selon la science que Dieu lui a enseignée ; qu’il écrive, et que le débiteur dicte ; qu’il craigne son Seigneur, et n’en ôte pas la moindre chose. Si le débiteur ne jouit pas de ses facultés, s’il est des faibles de ce monde, ou s’il n’est pas en état de dicter lui-même, que son patron (ou son ami) dicte fidèlement pour lui. Appelez deux témoins choisis parmi vous ; si vous ne trouvez pas deux hommes, appelez en un seul et deux femmes parmi les personnes habiles à témoigner, afin que, si l’une oublie, l’autre puisse rappeler le fait. Les témoins ne doivent pas refuser de faire leurs dépositions toutes les fois qu’ils en seront requis. Ne dédaignez point de mettre par écrit une dette, qu’elle soit petite ou grande, en indiquant le terme du payement. Ce procédé est plus juste devant Dieu, mieux accommodé au témoignage, et plus propre à ôter toute espèce de doute, à moins que la marchandise ne soit là devant vous, et que vous vous la passiez de main en main : alors il ne saurait y avoir de péché si vous ne mettez pas la transaction par écrit. Appelez des témoins dans vos transactions, et ne faites violence ni à l’écrivain ni au témoin ; si vous le faites, vous commettez un crime. Craignez Dieu : c’est lui qui vous instruit, et il est instruit de toutes choses.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O les croyants! Quand vous contractez une dette à échéance déterminée, mettez-la en écrit; et qu'un scribe l'écrive, entre vous, en toute justice; un scribe n'a pas à refuser d'écrire selon ce qu'Allah lui a enseigné; qu'il écrive donc, et que dicte le débiteur: qu'il craigne Allah son Seigneur, et se garde d'en rien diminuer. Si le débiteur est gaspilleur ou faible, ou incapable de dicter lui-même, que son représentant dicte alors en toute justice. Faites-en témoigner par deux témoins d'entre vos hommes; et à défaut de deux hommes, un homme et deux femmes d'entre ceux que vous agréez comme témoins, en sorte que si l'une d'elles s'égare, l'autre puisse lui rappeler. Et que les témoins ne refusent pas quand ils sont appelés. Ne vous lassez pas d'écrire la dette, ainsi que son terme, qu'elle soit petite ou grande: c'est plus équitable auprès d'Allah, et plus droit pour le témoignage, et plus susceptible d'écarter les doutes. Mais s'il s'agit d'une marchandise présente que vous négociez entre vous: dans ce cas, il n'y a pas de péché à ne pas l'écrire. Mais prenez des témoins lorsque vous faites une transaction entre vous; et qu'on ne fasse aucun tort à aucun scribe ni à aucun témoin. Si vous le faisiez, cela serait une perversité en vous. Et craignez Allah. Alors Allah vous enseigne et Allah est Omniscient.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:282",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/282?translations=31",
-              "label": "Muhammad Hamidullah · 2:282"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:282)",
           "context": {
-            "before": "280 Si votre débiteur éprouve de la gêne, attendez qu’il soit plus à son aise. Si vous lui remettez sa dette, ce sera plus méritoire pour vous, si vous le savez.\n281 Craignez le jour où vous retournerez à Dieu, où toute âme sera rétribuée selon ses œuvres ; nul n’y sera lésé.",
-            "after": "283 Si vous êtes en voyage, et que vous ne trouviez pas d’écrivain, il y a lieu à un nantissement. Mais si l’un confie à l’autre un objet, que celui à qui le gage est confié le restitue intact ; qu’il craigne Dieu, son Seigneur. Ne refusez point de rendre témoignage ; quiconque le refuse a le cœur corrompu. Mais Dieu connaît vos actions.\n284 Tout ce qui est dans les cieux et sur la terre appartient à Dieu ; que vous produisiez vos actions au grand jour ou que vous les cachiez, il vous en demandera compte ; il pardonnera a qui il voudra, et punira celui qu’il voudra. Dieu est tout-puissant."
+            "before": "280 A celui qui est dans la gêne, accordez un sursis jusqu'à ce qu'il soit dans l'aisance. Mais il est mieux pour vous de faire remise de la dette par charité! Si vous saviez!\n281 Et craignez le jour où vous serez ramenés vers Allah. Alors chaque âme sera pleinement rétribuée de ce qu'elle aura acquis. Et ils ne seront point lésés.",
+            "after": "283 Mais si vous êtes en voyage et ne trouvez pas de scribe, un gage reçu suffit. S'il y a entre vous une confiance réciproque, que celui à qui on a confié quelque chose la restitue; et qu'il craigne Allah son Seigneur. Et ne cachez pas le témoignage: quiconque le cache a, certes, un cœur pécheur. Allah, de ce que vous faites, est Omniscient.\n284 C'est à Allah qu'appartient tout ce qui est dans les cieux et sur la terre. Que vous manifestiez ce qui est en vous ou que vous le cachiez, Allah vous en demandera compte. Puis Il pardonnera à qui Il veut, et châtiera qui Il veut. Et Allah est Omnipotent."
           }
         }
       ]

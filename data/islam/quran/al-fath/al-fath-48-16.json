@@ -2,7 +2,9 @@
   "id": "islam-quran-al-fath-48-16-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Threatens punishment for those who refuse a future summons to fight a powerful people.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La victoire (48:16)",
           "book": "La victoire",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 48:16",
-          "text": "Dis encore aux Arabes du désert qui sont restés chez eux : Nous vous appellerons à marcher contre un peuple doué d’une puissance terrible, vous combattrez ces gens jusqu’à ce qu’ils se fassent musulmans. Si vous obéissez, Dieu vous accordera une belle récompense ; mais, si vous tergiversez comme vous l’avez déjà fait une fois, il vous infligera un châtiment douloureux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Dis à ceux des Bédouins qui restèrent en arrière: «vous serez bientôt appelés contre des gens d'une force redoutable. Vous les combattrez à moins qu'ils n'embrassent l'Islam, si vous obéissez, Allah vous donnera une belle récompense, et si vous vous détournez comme vous vous êtes détournés auparavant, Il vous châtiera d'un châtiment douloureux».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/48",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/48:16",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/48/16?translations=31",
-              "label": "Muhammad Hamidullah · 48:16"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Fath (48:16)",
           "context": {
-            "before": "14 Le royaume des cieux et de la terre appartient à Dieu ; il pardonne à qui il veut, et inflige le châtiment à qui il veut. il est indulgent et miséricordieux.\n15 Allez-vous enlever un butin sûr, oh ! alors, les Arabes qui sont restés dans leurs maisons vous diront : Laissez-nous marcher avec vous. Ils veulent changer la parole de Dieu. Dis-leur : Vous ne marcherez point avec nous. Dieu l’a ainsi décidé d’avance. Ils te diront que vous le faites par jalousie : point du tout, mais peu d’entre eux ont de l’intelligence.",
-            "after": "17 Si l’aveugle, le boiteux, l’infirme ne vont point à la guerre, on ne le leur imputera pas à crime. Quiconque obéit à Dieu et à son apôtre sera introduit dans les jardins arrosés de cours d’eau ; mais Dieu infligera un châtiment douloureux à ceux qui auront tourné le dos à ses commandements.\n18 Dieu a été satisfait de ces croyants qui t’ont donné la main en signe de fidélité sous l’arbre ; il connaissait les pensées de leurs cœurs ; il y a versé la tranquillité, et les a récompensés par une victoire immédiate,"
+            "before": "14 A Allah appartient la souveraineté des cieux et de la terre. Il pardonne à qui Il veut et châtie qui Il veut. Allah demeure cependant, Pardonneur et Miséricordieux.\n15 Ceux qui restèrent en arrière diront, quand vous vous dirigez vers le butin pour vous en emparer; «Laissez-nous vous suivre». Ils voudraient changer la parole d'Allah. Dis: «Jamais vous ne nous suivrez: ainsi Allah a déjà annoncé». Mais ils diront: «Vous êtes plutôt envieux à notre égard». Mais ils ne comprenaient en réalité que peu.",
+            "after": "17 Nul grief n'est à faire à l'aveugle, ni au boiteux ni au malade. Et quiconque obéit à Allah et à Son messager, Il le fera entrer dans des Jardins sous lesquels coulent les ruisseaux. Quiconque cependant se détourne, Il le châtiera d'un douloureux châtiment.\n18 Allah a très certainement agréé les croyants quand ils t'ont prêté le serment d'allégeance sous l'arbre. Il a su ce qu'il y avait dans leurs cœurs, et a fait descendre sur eux la quiétude, et Il les a récompensés par une victoire proche."
           }
         }
       ]

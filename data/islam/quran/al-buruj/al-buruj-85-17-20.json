@@ -2,7 +2,9 @@
   "id": "islam-quran-al-buruj-85-17-20-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Invokes Pharaoh and Thamud as examples of judgment against rejecters.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les signes célestes (85:17-20)",
           "book": "Les signes célestes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 85:17-20",
-          "text": "17 N’as-tu jamais entendu l’histoire des armées\n18 De Pharaon et des Thémoudites ?\n19 Mais les infidèles nient tout.\n20 Dieu est derrière eux ; il les cerne.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "17 T'est-il parvenu le récit des armées,\n18 de Pharaon, et de Thamûd?\n19 Mais ceux qui ne croient pas persistent à démentir,\n20 alors qu'Allah, derrière eux, les cerne de toutes parts.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/85",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/85:17",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/85/17-20?translations=31",
-              "label": "Muhammad Hamidullah · 85:17–20"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Buruj (85:17-20)",
           "context": {
-            "before": "16 Il fait ce qu’il lui plait.",
-            "after": "21 Ce Koran glorieux"
+            "before": "16 Il réalise parfaitement tout ce qu'Il veut.",
+            "after": "21 Mais c'est plutôt un Coran glorifié"
           }
         }
       ]

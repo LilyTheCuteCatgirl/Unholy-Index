@@ -2,7 +2,9 @@
   "id": "islam-quran-al-anbiya-21-81-82-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports wind serving Solomon and devils diving and performing work for him.",
   "explanation": "God subjects a powerful wind to Solomon's command and describes devils diving and doing other tasks under divine supervision.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "Les prophètes (21:81-82)",
           "book": "Les prophètes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 21:81-82",
-          "text": "81 Nous soumîmes à Salomon le vent impétueux, courant à ses ordres vers le pays que nous avons béni. Nous savions tout.\n82 Et parmi les démons nous lui en soumîmes qui plongeaient pour pêcher des perles pour lui, et exécutaient d’autres ordres encore. Nous les surveillions nous-même.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "81 Et (Nous avons soumis) à Salomon le vent impétueux qui, par son ordre, se dirigea vers la terre que Nous avions bénie. Et Nous sommes à même de tout savoir,\n82 et parmi les diables il en était qui plongeaient pour lui et faisaient d'autres travaux encore, et Nous les surveillions Nous-mêmes.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/21",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/21:81",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/21/81-82?translations=31",
-              "label": "Muhammad Hamidullah · 21:81–82"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Anbiya (21:81-82)",
           "context": {
-            "before": "79 Nous donnâmes à Salomon l’intelligence de cette affaire, et à tous les deux le pouvoir et la sagesse, et nous forçâmes les montagnes et les oiseaux à chanter avec David nos louanges. Nous avons agi.\n80 Nous apprîmes à David l’art de faire des cuirasses pour vous ; c’est pour vous mettre à l’abri des violences que vous exercez entre vous. Ne serez-vous pas reconnaissants ?",
-            "after": "83 Souviens-toi de Job quand il cria vers son Seigneur : Voici le malheur qui m’atteint ; mais tu es le plus compatissant des compatissants.\n84 Nous l’exauçâmes, et nous le délivrâmes du mal qui l’accablait ; nous lui rendîmes sa famille et en ajoutâmes une nouvelle, par l’effet de notre miséricorde, et pour servir d’avertissement à ceux qui nous adorent."
+            "before": "79 Nous la fîmes comprendre à Salomon. Et à chacun Nous donnâmes la faculté de juger et le savoir. Et Nous asservîmes les montagnes à exalter Notre Gloire en compagnie de David, ainsi que les oiseaux. Et c'est Nous qui sommes le Faiseur.\n80 Nous lui (David) apprîmes la fabrication des cottes de mailles afin qu'elles vous protègent contre vos violences mutuelles (la guerre). En êtes-vous donc reconnaissants?",
+            "after": "83 Et Job, quand il implora son Seigneur: «Le mal m'a touché. Mais Toi, tu es le plus miséricordieux des miséricordieux»!\n84 Nous l'exauçâmes, enlevâmes le mal qu'il avait, lui rendîmes les siens et autant qu'eux avec eux, par miséricorde de Notre part et en tant que rappel aux adorateurs."
           }
         }
       ]

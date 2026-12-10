@@ -2,7 +2,9 @@
   "id": "islam-quran-al-haqqah-69-30-31-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes a condemned person being bound and exposed to hellfire.",
   "passages": [
     {
@@ -28,15 +30,19 @@
           "reference": "Al-Haqqah (69:30-31)",
           "book": "Al-Haqqah",
           "work": "Coran",
-          "version": "Kazimirski (1869)",
-          "text": "30 Dieu dira alors aux gardiens de l’enfer : Saisissez-le et liez-le,\n31 Puis chauffez-le au feu de l’enfer.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "30 «Saisissez-le! Puis, mettez-lui un carcan;\n31 ensuite, brûlez-le dans la Fournaise;",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/69",
-              "label": "Kazimirski — Wikisource"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/69:30",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Haqqah (69:30-31)"
         }
       ],

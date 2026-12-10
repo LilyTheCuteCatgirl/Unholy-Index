@@ -2,7 +2,9 @@
   "id": "islam-quran-al-qasas-28-31-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports Moses's staff moving like a snake, causing him to flee.",
   "explanation": "Moses throws his staff down and sees it moving like a snake. He turns and flees before being reassured.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "L’histoire ou les aventures (28:31)",
           "book": "L’histoire ou les aventures",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 28:31",
-          "text": "Jette ton bâton. Et quand Moïse, l’ayant jeté, le vit s’agiter comme un serpent, il se mit à fuir, sans se retourner. O Moïse ! lui cria une voix, approche ; ne crains rien, tu es en sûreté.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et: «Jette ton bâton» Puis quand il le vit remuer comme si c'était un serpent, il tourna le dos sans même se retourner. «O Moïse! Approche et n'aie pas peur: tu es du nombre de ceux qui sont en sécurité.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/28",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/28:31",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/28/31?translations=31",
-              "label": "Muhammad Hamidullah · 28:31"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Qasas (28:31)",
           "context": {
-            "before": "29 Lorsque Moïse eut accompli, au service de son beau-père, un certain temps, il partit avec sa famille. Tout d’un coup il aperçut du feu du côté de la montagne, et dit à sa famille : Attendez ici un instant, j’ai aperçu du feu ; j’irai pour vous en donner des nouvelles, ou je vous en apporterai un tison ardent pour vous réchauffer.\n30 Et quand il fut à l’endroit du feu, une voix lui cria du côté droit de la vallée, dans la plaine bénie, du fond d’un buisson : O Moïse ! je suis le Dieu maître de l’univers.",
-            "after": "32 Mets ta main dans ton sein, elle en sortira toute blanche sans que ce soit une maladie, et puis retire-la à toi, revenu de ta frayeur. Ce seront les deux arguments de la part de ton Seigneur auprès de Pharaon et des grands de son royaume. C’est un peuple de pervers.\n33 — Seigneur, répondit Moïse, j’ai tué un des leurs, et je crains qu’ils ne me mettent à mort."
+            "before": "29 Puis, lorsque Moïse eut accompli la période convenue et qu'il se mit en route avec sa famille, il vit un feu du côté du Mont. Il dit à sa famille: «Demeurez ici. J'ai vu du feu. Peut-être vous en apporterai-je une nouvelle ou un tison de feu afin que vous vous réchauffiez».\n30 Puis quand il y arriva, on l'appela, du flanc droit de la vallée, dans la place bénie, à partir de l'arbre: «O Moïse! C'est Moi Allah, le Seigneur de l'univers».",
+            "after": "32 Introduis ta main dans l'ouverture de ta tunique: elle sortira blanche sans aucun mal. Et serre ton bras contre toi pour ne pas avoir peur. Voilà donc deux preuves de ton Seigneur pour Pharaon et ses notables. Ce sont vraiment des gens pervers».\n33 «Seigneur, dit [Moïse], j'ai tué un des leurs et je crains qu'ils ne me tuent."
           }
         }
       ]

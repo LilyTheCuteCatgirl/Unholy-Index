@@ -2,7 +2,9 @@
   "id": "islam-quran-al-mutaffifin-83-14-17-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes rejecters barred from their Lord and entering hell.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les fraudeurs (83:14-17)",
           "book": "Les fraudeurs",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 83:14-17",
-          "text": "14 Non. — Mais leurs mauvaises œuvres ont jeté un voile sur leurs cœurs.\n15 Assurément, ce jour-là ils seront séparés de la vue de leur Seigneur par un voile ;\n16 Ensuite ils seront précipités dans l’enfer.\n17 On leur dira : Voilà le châtiment que vous traitiez de mensonge.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "14 Pas du tout, mais ce qu'ils ont accompli couvre leurs cœurs.\n15 Qu'ils prennent garde! En vérité ce jour-là un voile les empêchera de voir leur Seigneur,\n16 ensuite, ils brûleront certes, dans la Fournaise;\n17 on [leur] dira alors: «Voilà ce que vous traitiez de mensonge!»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/83",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/83:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/83/14-17?translations=31",
-              "label": "Muhammad Hamidullah · 83:14–17"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mutaffifin (83:14-17)",
           "context": {
-            "before": "13 Eux qui, lorsqu’on leur récite nos versets, disent : Ce sont des contes des anciens.",
-            "after": "18 Assurément, la liste des justes est dans l’Illioun."
+            "before": "13 qui, lorsque Nos versets lui sont récités, dit: «[Ce sont] des contes d'anciens!»",
+            "after": "18 Qu'ils prennent garde! Le livre des bons sera dans l'Illiyûn -"
           }
         }
       ]

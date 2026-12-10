@@ -2,7 +2,9 @@
   "id": "islam-quran-ar-rad-13-5-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes those denying resurrection as having shackles around their necks and abiding in fire.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le tonnerre (13:5)",
           "book": "Le tonnerre",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 13:5-6",
-          "text": "5 Si quelque chose doit t’étonner de leur part, étonne-toi quand tu les entends dire : Se peut-il qu’étant changés en poussière, nous devenions ensuite une création nouvelle ?\n6 Ils ne croient point en Dieu ; des chaînes entoureront leurs cous, ils seront voués aux flammes, et y demeureront éternellement.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et si tu dois t'étonner, rien de plus étonnant que leurs dires: «Quand nous seront poussière, reviendrons-nous vraiment à une nouvelle création?» Ceux-là sont ceux qui ne croient pas en leur Seigneur. Et ce sont eux qui auront des jougs à leur cou. Et ce sont eux les gens du Feu, où ils demeureront éternellement.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/13",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/13:5",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/13/5?translations=31",
-              "label": "Muhammad Hamidullah · 13:5"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ar-Rad (13:5)",
           "context": {
-            "before": "3 C’est lui qui a étendu la terre, qui y a mis les montagnes et les fleuves, qui y a établi des couples dans toutes les productions, qui ordonne à la nuit d’envelopper le jour. Certes, dans tout cela il y a des signes pour ceux qui réfléchissent.\n4 Et sur la terre vous voyez des portions différentes par leur nature, quoique voisines, des jardins de vignes, des blés, des palmiers isolés ou réunis sur un tronc. Ils sont arrosés par la même eau, et c’est nous qui les rendons supérieurs les uns aux autres, quant au goût. Certes, il y a dans ceci des signes pour les hommes doués de sens.",
-            "after": "7 Ils te solliciteront plutôt de hâter le mal que le bien (la colère plutôt que la miséricorde de Dieu). De semblables exemples ont déjà eu lieu avant eux. Certes Dieu est indulgent pour les hommes, malgré leur iniquité ; mais aussi il est terrible dans ses châtiments.\n8 Les incrédules disent : Est-ce que par hasard Dieu ne lui aurait donné aucun pouvoir pour faire des miracles ? Tu n’es donc qu’un avertisseur, et chaque peuple a eu un envoyé chargé de le diriger."
+            "before": "3 Et c'est Lui qui a étendu la terre et y a placé montagnes et fleuves. Et de chaque espèce de fruits Il y établit deux éléments de couple. Il fait que la nuit couvre le jour. Voilà bien là des preuves pour des gens qui réfléchissent.\n4 Et sur la terre il y a des parcelles voisines les unes des autres, des jardins [plantés] de vignes, et des céréales et des palmiers, en touffes ou espacés, arrosés de la même eau, cependant Nous rendons supérieurs les uns aux autres quant au goût. Voilà bien là des preuves pour des gens qui raisonnent.",
+            "after": "6 Et ils te demandent de hâter [la venue] du malheur plutôt que celle du bonheur. Certes, il s'est produit avant eux des châtiments exemplaires. Ton Seigneur est Détenteur du pardon pour les gens, malgré leurs méfaits. Et ton Seigneur est assurément dur en punition.\n7 Et ceux qui ont mécru disent: «Pourquoi n'a-t-on pas fait descendre sur celui-ci (Muhammad) un miracle venant de son Seigneur?» Tu n'es qu'un avertisseur, et à chaque peuple un guide."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-anfal-8-60-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Commands military preparation to intimidate enemies.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le Butin (8:60)",
           "book": "Le Butin",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 8:62",
-          "text": "Mettez donc sur pied toutes les forces dont vous disposez et de forts escadrons, pour en intimider les ennemis de Dieu et les vôtres, et d’autres encore que vous ne connaissez pas et que Dieu connaît. Tout ce que vous aurez dépensé dans la voie de Dieu vous sera payé, et vous ne serez point lésés.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et préparez [pour lutter] contre eux tout ce que vous pouvez comme force et comme cavalerie équipée, afin d'effrayer l'ennemi d'Allah et le vôtre, et d'autres encore que vous ne connaissez pas en dehors de ceux-ci mais qu'Allah connaît. Et tout ce que vous dépensez dans le sentier d'Allah vous sera remboursé pleinement et vous ne serez point lésés.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/8:60",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/8/60?translations=31",
-              "label": "Muhammad Hamidullah · 8:60"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Anfal (8:60)",
           "context": {
-            "before": "60 Si tu appréhendes quelque trahison de la part d’une peuplade, rends-lui la pareille ; Dieu n’aime point les traîtres.\n61 Ne crois-pas que les infidèles aient le dessus, car ils ne sauraient affaiblir la puissance de Dieu.",
-            "after": "63 S’ils inclinent à la paix, tu t’y prêteras aussi, et tu mettras ta confiance en Dieu, car il entend et sait tout.\n64 S’ils te trahissent, Dieu te suffira : C’est lui qui t’a aidé par son assistance et par celle des fidèles. Il a uni leurs cœurs. Si tu avais dépensé toutes les richesses de la terre, tu n’y serais pas parvenu. Mais Dieu les a unis, car il est puissant et sage."
+            "before": "58 Et si jamais tu crains vraiment une trahison de la part d'un peuple, dénonce alors le pacte (que tu as conclu avec), d'une façon franche et loyale car Allah n'aime pas les traîtres.\n59 Que les mécréants ne pensent pas qu'ils Nous ont échappé. Non, ils ne pourront jamais Nous empêcher (de les rattraper à n'importe quel moment).",
+            "after": "61 Et s'ils inclinent à la paix, incline vers celle-ci (toi aussi) et place ta confiance en Allah, car c'est Lui l'Audient, l'Omniscient.\n62 Et s'ils veulent te tromper, alors Allah te suffira. C'est Lui qui t'a soutenu par Son secours, ainsi que par (l'assistance) des croyants."
           }
         }
       ]

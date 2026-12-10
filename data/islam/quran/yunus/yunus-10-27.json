@@ -2,7 +2,9 @@
   "id": "islam-quran-yunus-10-27-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes evildoers as covered in darkness and abiding in fire.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Jonas (10:27)",
           "book": "Jonas",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 10:28",
-          "text": "Ceux qui feront le mal, leur rétribution sera pareille au mal ; l’ignominie les couvrira (et il n’y aura point de protecteur contre Dieu), et leurs visages seront noirs comme un lambeau de nuit épaisse. Ils habiteront le feu, et y demeureront éternellement.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et ceux qui ont commis de mauvaises actions, la rétribution d'une mauvaise action sera l'équivalent. Un avilissement les couvrira, - pas de protecteur pour eux contre Allah -, comme si leurs visages se couvraient de lambeaux de ténèbres nocturnes. Ceux-là sont là les gens du Feu où ils demeureront éternellement.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/10",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/10:27",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/10/27?translations=31",
-              "label": "Muhammad Hamidullah · 10:27"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Yunus (10:27)",
           "context": {
-            "before": "26 Dieu appelle au Séjour de paix et dirige celui qu’il veut vers le sentier droit.\n27 A ceux qui ont fait le bien, le bien et un surplus. Ni la noirceur ni la honte ne terniront l’éclat de leurs visages. Ils habiteront le paradis, et y resteront éternellement.",
-            "after": "29 Un jour nous les réunirons tous, et nous crierons à ceux qui donnaient des associés a Dieu : A vos places, vous et vos compagnons ! Puis nous les séparerons les uns des autres. Leurs compagnons leur diront alors : Ce n’est pas nous que vous avez adorés (mais plutôt vos passions).\n30 Dieu est un témoin compétent entre nous et vous. Nous ne faisions pas même attention à vos adorations."
+            "before": "25 Allah appelle à la demeure de la paix et guide qui Il veut vers un droit chemin.\n26 A ceux qui agissent en bien est réservée la meilleure (récompense) et même davantage. Nulle fumée noircissante, nul avilissement ne couvriront leurs visages. Ceux-là sont les gens du Paradis, où ils demeureront éternellement.",
+            "after": "28 (Et rappelle-toi) le jour où Nous les rassemblerons tous. Puis, Nous dirons à ceux qui ont donné [à Allah] des associés: «A votre place, vous et vos associés.» Nous les séparerons les uns des autres et leurs associés diront: «Ce n'est pas nous que vous adoriez».\n29 Allah suffit comme témoin entre nous et vous. En vérité, nous étions indifférents à votre adoration»."
           }
         }
       ]

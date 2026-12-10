@@ -2,7 +2,9 @@
   "id": "islam-quran-al-buruj-85-10-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens hellfire for persecutors of believers who do not repent.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les signes célestes (85:10)",
           "book": "Les signes célestes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 85:10",
-          "text": "Ceux qui faisaient subir des tourments aux fidèles des deux sexes, qui n’ont pas fait pénitence, subiront les tourments de la géhenne, les tourments du feu.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ceux qui font subir des épreuves aux croyants et aux croyantes, puis ne se repentent pas, auront le châtiment de l'Enfer et le supplice du feu.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/85",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/85:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/85/10?translations=31",
-              "label": "Muhammad Hamidullah · 85:10"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Buruj (85:10)",
           "context": {
-            "before": "8 Ils ne les ont tourmentés que parce que ceux-ci croyaient en Dieu puissant et glorieux,\n9 En Dieu à qui appartient l’empire des cieux et de la terre, et qui est témoin de toutes les actions.",
-            "after": "11 Ceux qui auront cru et pratiqué le bien auront pour récompense les jardins baignés de cours d’eau. Ce sera un bonheur immense.\n12 La vengeance de ton Seigneur sera terrible."
+            "before": "8 à qui ils ne leur reprochaient que d'avoir cru en Allah, le Puissant, le Digne de louange,\n9 Auquel appartient la royauté des cieux et de la terre. Allah est témoin de toute chose.",
+            "after": "11 Ceux qui croient et accomplissent les bonnes œuvres auront des Jardins sous lesquels coulent les ruisseaux. Cela est le grand succès.\n12 La riposte de ton Seigneur est redoutable."
           }
         }
       ]

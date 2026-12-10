@@ -2,7 +2,9 @@
   "id": "islam-quran-maryam-19-83-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes God sending devils upon disbelievers to incite them.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Marie (19:83)",
           "book": "Marie",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 19:86",
-          "text": "Ne vois-tu pas que nous envoyons vers les infidèles des démons pour les exciter au mal ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "N'as-tu pas vu que Nous avons envoyé contre les mécréants des diables qui les excitent furieusement [à désobéir]?",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/19",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/19:83",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/19/83?translations=31",
-              "label": "Muhammad Hamidullah · 19:83"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Maryam (19:83)",
           "context": {
-            "before": "84 Ils ont pris, à côté de Dieu, d’autres divinités pour s’en faire un appui.\n85 Ces divinités se montreront ingrates du culte qu’ils leur rendaient, et seront leurs adversaires.",
-            "after": "87 Ne cherche donc point à hâter leur supplice ; nous leur comptons nous-mêmes leurs jours.\n88 Le jour où nous rassemblerons devant le Miséricordieux les hommes pieux avec toutes les marques d’honneur,"
+            "before": "81 Ils ont adopté des divinités en dehors d'Allah pour qu'ils leur soient des protecteurs (contre le châtiment).\n82 Bien au contraire! [ces divinités] renieront leur adoration et seront pour eux des adversaires.",
+            "after": "84 Ne te hâte donc pas contre eux: Nous tenons un compte précis de [tous leurs actes].\n85 (Rappelle-toi) le jour où Nous rassemblerons les pieux sur des montures et en grande pompe, auprès du Tout Miséricordieux,"
           }
         }
       ]

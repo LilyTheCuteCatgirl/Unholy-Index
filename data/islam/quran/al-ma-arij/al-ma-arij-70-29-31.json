@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-arij-70-29-31-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["sexual-slavery-forced-marriage-and-sexual-violence"],
+  "categories": [
+    "sexual-slavery-forced-marriage-and-sexual-violence"
+  ],
   "description": "Exempts spouses and those whom one's right hand possesses from its prohibition of sexual relations.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les degrés (70:29-31)",
           "book": "Les degrés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 70:29-31",
-          "text": "29 Ceux qui vivent avec continence,\n30 Et n’ont de commerce qu’avec leurs femmes et les esclaves qu’ils ont acquises, car alors ils n’encourent aucun blâme ;\n31 Et quiconque porte ses désirs au delà est transgresseur.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "29 et qui se maintiennent dans la chasteté\n30 et n'ont de rapports qu'avec leurs épouses ou les esclaves qu'ils possèdent car dans ce cas, ils ne sont pas blâmables,\n31 mais ceux qui cherchent [leur plaisir] en dehors de cela, sont des transgresseurs;",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/70",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/70:29",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/70/29-31?translations=31",
-              "label": "Muhammad Hamidullah · 70:29–31"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'arij (70:29-31)",
           "context": {
-            "before": "27 Que la pensée du châtiment de Dieu saisit d’effroi\n28 (Car nul n’est a l’abri du châtiment de Dieu) ;",
-            "after": "32 Ceux qui gardent fidèlement les dépôts qui leur sont confiés et remplissent leurs engagements,\n33 Qui sont inébranlables dans leurs témoignages,"
+            "before": "27 et ceux qui craignent le châtiment de leur Seigneur\n28 car vraiment, il n'y a nulle assurance contre le châtiment de leur Seigneur;",
+            "after": "32 et qui gardent les dépôts confiés à eux, et respectent leurs engagements scrupuleusement;\n33 et qui témoignent de la stricte vérité,"
           }
         }
       ]

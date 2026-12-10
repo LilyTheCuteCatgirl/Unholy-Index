@@ -2,7 +2,9 @@
   "id": "islam-quran-ali-imran-3-49-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports Jesus fashioning a bird from clay and bringing it to life by God's permission.",
   "explanation": "Jesus makes the shape of a bird from clay and breathes into it; it becomes a bird by God's permission.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "La famille d’Imran (3:49)",
           "book": "La famille d’Imran",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 3:43 · verset imprimé cité en entier",
-          "text": "Il lui enseignera le Livre et la sagesse, le Pentateuque et l’Évangile. Jésus sera son envoyé auprès des enfants d’Israël. Il leur dira : Je viens vers vous, accompagné des signes du Seigneur ; je formerai de boue la figure d’un oiseau, je soufflerai sur lui, et par la permission de Dieu l’oiseau sera vivant ; je guérirai l’aveugle de naissance et le lépreux ; je ressusciterai les morts par la permission de Dieu ; je vous dirai ce que vous aurez mangé et ce que vous aurez caché dans vos maisons. Tous ces faits seront autant de signes pour vous, si vous êtes croyants.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "et Il sera le messager aux enfants d'Israël, [et leur dira]: «En vérité, je viens à vous avec un signe de la part de votre Seigneur. Pour vous, je forme de la glaise comme la figure d'un oiseau, puis je souffle dedans: et, par la permission d'Allah, cela devient un oiseau. Et je guéris l'aveugle-né et le lépreux, et je ressuscite les morts, par la permission d'Allah. Et je vous apprends ce que vous mangez et ce que vous amassez dans vos maisons. Voilà bien là un signe, pour vous, si vous êtes croyants!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:49",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/3/49?translations=31",
-              "label": "Muhammad Hamidullah · 3:49"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ali 'Imran (3:49)",
           "context": {
-            "before": "41 Car il parlera aux humains, enfant au berceau et homme fait, et il sera du nombre des justes.\n42 Seigneur, répondit Marie, comment aurais-je un fils ? Aucun homme ne m’a touchée. — C’est ainsi, reprit l’ange, que Dieu crée ce qu’il veut. Il dit : Sois, et il est.",
-            "after": "44 Je viens pour confirmer le Pentateuque, que vous avez reçu avant moi ; je vous permettrai l’usage de certaines choses qui vous avaient été interdites. Je viens avec des signes de la part de votre Seigneur. Craignez-le et obéissez-moi. Il est mon Seigneur et le vôtre. Adorez-le : c’est le sentier droit.\n45 Mais dès que Jésus s’aperçut de leur infidélité, il s’écria : Qui sera mon auxiliaire pour conduire les hommes vers Dieu ? — C’est nous, répondirent les disciples de Jésus qui serons les auxiliaires de Dieu. Nous croyons en Dieu, et tu témoigneras que nous nous abandonnons à sa volonté."
+            "before": "47 - Elle dit: «Seigneur! Comment aurais-je un enfant, alors qu'aucun homme ne m'a touchée?» - «C'est ainsi!» dit-Il. Allah crée ce qu'Il veut. Quand Il décide d'une chose, Il lui dit seulement: «Sois» et elle est aussitôt.\n48 Et (Allah) lui enseignera l'écriture, la sagesse, la Thora et l'Evangile,",
+            "after": "50 Et je confirme ce qu'il y a dans la Thora révélée avant moi, et je vous rends licite une partie de ce qui vous était interdit. Et j'ai certes apporté un signe de votre Seigneur. Craignez Allah donc, et obéissez-moi.\n51 Allah est mon Seigneur et votre Seigneur. Adorez-Le donc: voilà le chemin droit.»"
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-76-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Commands believers to fight the allies of Satan in the passage's conflict context.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:76)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:78",
-          "text": "Les croyants combattent dans le sentier de Dieu, et les infidèles dans le chemin de Thagout. Combattez donc les suppôts de Satan, et certes les stratagèmes de Satan seront impuissants.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Les croyants combattent dans le sentier d'Allah, et ceux qui ne croient pas combattent dans le sentier du Tâghût. Eh bien, combattez les alliés du Diable, car la ruse du Diable est, certes, faible.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:76",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/76?translations=31",
-              "label": "Muhammad Hamidullah · 4:76"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:76)",
           "context": {
-            "before": "76 Que ceux qui sacrifient la vie d’ici-bas à la vie future combattent dans la voie de Dieu ; qu’ils succombent ou qu’ils soient vainqueurs, nous leur donnerons une récompense généreuse.\n77 Et pourquoi ne combattriez-vous pas dans le sentier du Seigneur, quand les faibles, les. femmes, les enfants, s’écrient : Seigneur, tire-sous de cette ville aux habitants oppresseurs, envoie-nous un défenseur de ta part, donne-nous un protecteur !",
-            "after": "79 Vous avez remarqué ceux à qui on a dit : Reposez-vous des combats pendant quelque temps, vaquez à la prière et faites l’aumône ; lorsque ensuite on leur eut ordonné de combattre, la plupart d’entre eux, craignant les hommes autant ou plus que Dieu même, se sont écriés : Seigneur, pourquoi nous ordonnes-tu la guerre ? Pourquoi ne nous donnes-tu pas quelque répit jusqu’à un temps prochain ? Réponds-leur : La jouissance de la vie d’ici-bas est peu de chose ; la vie future est le vrai bien pour ceux qui craignent Dieu. Là on ne vous trompera pas d’un seul brin.\n80 En quelque lieu que vous soyez, la mort vous atteindra ; elle vous atteindrait dans des tours élevées. S’il leur arrive quelque bonheur, ils disent : Cela vient de Dieu. Essuient-ils quelque disgrâce, ils s’écrient : Cela vient de toi, ô Mohammed ! Dis-leur : Tout vient de Dieu. Qu’a-t-il donc, ce peuple, qu’il est si loin de comprendre ?"
+            "before": "74 Qu'ils combattent donc dans le sentier d'Allah, ceux qui troquent la vie présente contre la vie future. Et quiconque combat dans le sentier d'Allah, tué ou vainqueur, Nous lui donnerons bientôt une énorme récompense.\n75 Et qu'avez-vous à ne pas combattre dans le sentier d'Allah, et pour la cause des faibles: hommes, femmes et enfants qui disent: «Seigneur! Fais-nous sortir de cette cité dont les gens sont injustes, et assigne-nous de Ta part un allié, et assigne-nous de Ta part un secoureur».",
+            "after": "77 N'as-tu pas vu ceux auxquels on avait dit: «Abstenez-vous de combattre, accomplissez la Salât et acquittez la Zakât!» Puis lorsque le combat leur fut prescrit, voilà qu'une partie d'entre eux se mit à craindre les gens comme on craint Allah, ou même d'une crainte plus forte encore, et à dire: «O notre Seigneur! Pourquoi nous as-Tu prescrit le combat? Pourquoi n'as-Tu pas reporté cela à un peu plus tard?» Dis: «La jouissance d'ici-bas est éphémère, mais la vie future est meilleure pour quiconque est pieux. Et on ne vous lésera pas, fût-ce d'un brin de noyau de datte.\n78 Où que vous soyez, la mort vous atteindra, fussiez-vous dans des tours imprenables. Qu'un bien les atteigne, ils disent: «C'est de la part d'Allah.» Qu'un mal les atteigne, ils disent: «C'est dû à toi (Muhammad).» Dis: «Tout est d'Allah.» Mais qu'ont-ils ces gens, à ne comprendre presque aucune parole?"
           }
         }
       ]

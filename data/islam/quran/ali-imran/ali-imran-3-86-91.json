@@ -2,7 +2,9 @@
   "id": "islam-quran-ali-imran-3-86-91-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Describes curses and punishment for those who reject faith after believing, with an exception for repentance.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La famille d’Imran (3:86-91)",
           "book": "La famille d’Imran",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 3:80-85",
-          "text": "80 Comment Dieu dirigerait-il dans le sentier droit ceux qui, après avoir cru et rendu témoignage à la vérité de l’apôtre, après avoir été témoins des signes, retournent à l’infidélité ? Dieu ne conduit point les pervers.\n81 Leur récompense sera la malédiction de Dieu, des anges et de tous les hommes.\n82 Ils en seront éternellement couverts. Leur supplice ne s’adoucira point, et Dieu ne jettera pas un seul regard sur eux.\n83 Il n’en sera pas de même de ceux qui reviendront au Seigneur par leur repentir et qui feront le bien, car Dieu est indulgent et miséricordieux.\n84 Ceux qui redeviennent infidèles après avoir cru, et qui ne font ensuite qu’accroître leur infidélité, le repentir de ceux-là ne sera point accueilli, et ils resteront dans l’égarement.\n85 Pour ceux qui sont infidèles et meurent infidèles, autant d’or que la terre en peut contenir ne saurait les racheter du châtiment cruel. Ils n’auront point de défenseur.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "86 Comment Allah guiderait-Il des gens qui n'ont plus la foi après avoir cru et témoigné que le Messager est véridique, et après que les preuves leur sont venues? Allah ne guide pas les gens injustes.\n87 Ceux là, leur rétribution sera qu'ils auront sur eux la malédiction d'Allah, des Anges et de tous les êtres humains.\n88 Ils y demeureront éternellement. Le châtiment ne leur sera pas allégé, et ils n'auront aucun répit,\n89 excepté ceux qui par la suite se repentiront et se réformeront: car Allah est certes Pardonneur et Miséricordieux.\n90 En vérité, ceux qui ne croient plus après avoir eu la foi, et laissent augmenter encore leur mécréance, leur repentir ne sera jamais accepté. Ceux-là sont vraiment les égarés.\n91 Ceux qui ne croient pas et qui meurent mécréants, il ne sera jamais accepté, d'aucun d'eux de se racheter même si pour cela il (donnait) le contenu, en or, de la terre. Ils auront un châtiment douloureux, et ils n'auront point de secoureurs.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:86",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/3/86-91?translations=31",
-              "label": "Muhammad Hamidullah · 3:86–91"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ali 'Imran (3:86-91)",
           "context": {
-            "before": "79 Quiconque désire un autre culte que la résignation à la volonté de Dieu (islam), ce culte ne sera point reçu de lui, et il sera dans l’autre monde du nombre des malheureux.",
-            "after": "86 Vous n’atteindrez à la piété parfaite que lorsque vous aurez fait l’aumône de ce que vous chérissez le plus. Tout ce que vous aurez donné, Dieu le saura."
+            "before": "85 Et quiconque désire une religion autre que l'Islam, ne sera point agréé, et il sera, dans l'au-delà, parmi les perdants.",
+            "after": "92 Vous n'atteindrez la (vraie) piété, que si vous faites largesses de ce que vous chérissez. Tout ce dont vous faites largesses, Allah le sait certainement bien."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-qamar-54-11-15-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports heavenly gates opening with pouring water and springs bursting from Earth during Noah's flood.",
   "explanation": "The passage describes water coming from heaven and Earth, meeting according to a divine decree, and Noah being carried on a vessel of planks and fastenings.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "La lune (54:11-15)",
           "book": "La lune",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 54:11-15",
-          "text": "11 Nous ouvrîmes les portes du ciel avec l’eau tombant en torrents.\n12 Nous fendîmes la terre en fontaines, et l’eau du ciel se réunit à l eau des sources, d’après l’arrêt fixé d’avance.\n13 Nous le (Noé) portâmes dans un vaisseau fait de planches et de clous.\n14 Il voguait sous nos yeux. C’était une récompense due à celui envers lequel on s’était montré ingrat (incrédule).\n15 Nous en avons fait un signe d’avertissement. N’y a-t-il personne qui réfléchisse ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "11 Nous ouvrîmes alors les portes du ciel à une eau torrentielle,\n12 et fîmes jaillir la terre en sources. Les eaux se rencontrèrent d'après un ordre qui était déjà décrété dans une chose [faite].\n13 Et Nous le portâmes sur un objet [fait] de planches et de clous [l'arche],\n14 voguant sous Nos yeux: récompense pour celui qu'on avait renié [Noé].\n15 Et Nous la laissâmes, comme un signe [d'avertissement]. Y a-t-il quelqu'un pour réfléchir?",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/54:11",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/54/11-15?translations=31",
-              "label": "Muhammad Hamidullah · 54:11–15"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Qamar (54:11-15)",
           "context": {
-            "before": "10 Il (Noé) cria vers son Seigneur en disant ; Je suis opprimé, viens à mon secours.",
-            "after": "16 Eh bien ! quels ont été notre châtiment et nos menaces ?"
+            "before": "10 Il invoqua donc son Seigneur: «Moi, je suis vaincu. Fais triompher (Ta cause)».",
+            "after": "16 Comment furent Mon châtiment et Mes avertissements?"
           }
         }
       ]

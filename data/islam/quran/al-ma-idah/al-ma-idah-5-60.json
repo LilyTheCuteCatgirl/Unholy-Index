@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-idah-5-60-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Describes certain people under divine curse as transformed into apes and pigs.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La Table (5:60)",
           "book": "La Table",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 5:65",
-          "text": "Dis-leur encore : Vous annoncerai-je quelque rétribution plus terrible que celle que Dieu leur réserve ? Ceux que Dieu a maudits, ceux contre lesquels il est courroucé, qu’il a transformés en singes et en porcs ; ceux qui adorent Thagout, ceux-là auront une détestable place et seront bien loin du droit chemin.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Dis: «Puis-je vous informer de ce qu'il y a de pire, en fait de rétribution auprès d'Allah? Celui qu'Allah a maudit, celui qui a encouru Sa colère, et ceux dont Il a fait des singes, des porcs, et de même, celui qui a adoré le Tâghût, ceux-là ont la pire des places et sont les plus égarés du chemin droit».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:60",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/5/60?translations=31",
-              "label": "Muhammad Hamidullah · 5:60"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'idah (5:60)",
           "context": {
-            "before": "63 N’en cherchez pas non plus auprès de ceux qui, quand ils vous entendent faire l’appel pour la prière, font d’elle un objet de raillerie et de dérision. Ils sont dépourvus de jugement.\n64 Dis a ceux qui ont reçu l’Écriture : Allez-vous nous désavouer parce que nous croyons en Dieu, à ce qui nous a été donné d’en haut, et a ce qui a été envoyé antérieurement, et parce que la plupart d’entre vous sont impies ?",
-            "after": "66 Lorsqu’ils se sont présentés devant vous, ils ont dit : Nous croyons. Ils sont entrés avec l’infidélité, et ils sont sortis avec elle. Mais Dieu connaît ce qu’ils cachaient.\n67 Parmi eux tu en verras un grand nombre courir au plus pressé vers l’iniquité, vers l’injustice, vers l’avide jouissance des choses illicites. Que leurs actions sont abominables !"
+            "before": "58 Et lorsque vous faites l'appel à la Salât, ils la prennent en raillerie et jeu. C'est qu'ils sont des gens qui ne raisonnent point.\n59 Dis: «O gens du Livre! Est-ce que vous nous reprochez autre chose que de croire en Allah, à ce qu'on a fait descendre vers nous et à ce qu'on a fait descendre auparavant? Mais la plupart d'entre vous sont des pervers.",
+            "after": "61 Lorsqu'ils viennent chez vous, ils disent: «Nous croyons.» Alors qu'ils sont entrés avec la mécréance et qu'ils sont sortis avec. Et Allah sait parfaitement ce qu'ils cachent.\n62 Et tu verras beaucoup d'entre eux se précipiter vers le péché et l'iniquité, et manger des gains illicites. Comme est donc mauvais ce qu'ils œuvrent!"
           }
         }
       ]

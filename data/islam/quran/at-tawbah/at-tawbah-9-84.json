@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-84-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Forbids Muhammad from praying over specified deceased hypocrites or standing at their graves.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:84)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:85",
-          "text": "S’il meurt quelqu’un d’entre eux, ne prie point pour lui, ne t’arrête point sur sa tombe, car ils n’ont point cru en Dieu et à son apôtre, et ils moururent impies.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et ne fais jamais la Salât sur l'un d'entre eux qui meurt, et ne te tiens pas debout auprès de sa tombe, parce qu'ils n'ont pas cru en Allah et en Son messager, et ils sont morts tout en étant pervers.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:84",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/84?translations=31",
-              "label": "Muhammad Hamidullah · 9:84"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:84)",
           "context": {
-            "before": "83 Qu’ils rient un peu, un jour ils pleureront beaucoup, en récompense de leurs œuvres.\n84 Si Dieu te ramène du combat, au milieu d’une troupe de ces gens, ils te demanderont la permission d’aller en expédition. Dis-leur : Vous n’irez jamais avec moi, jamais vous n’irez avec moi combattre l’ennemi. La première fois vous avez préféré rester ; restez maintenant avec ceux qui restent.",
-            "after": "86 Que leurs richesses et leurs enfants ne le séduisent pas. Dieu veut les punir par ces dons même dans ce monde ; leurs âmes les quitteront dans leur infidélité.\n87 Lorsque la sourate qui leur enjoignait de croire en Dieu et d’aller à la guerre avec le prophète fut envoyée d’en haut, les plus aisés d’entre eux te sollicitèrent pour être exemptés ; ils te dirent : Laisse-nous ici, nous resterons avec ceux qui restent."
+            "before": "82 Qu'ils rient un peu et qu'ils pleurent beaucoup en récompense de ce qu'ils se sont acquis.\n83 Si Allah te ramène vers un groupe de ces (gens-là), et qu'ils te demandent permission de partir au combat, alors dis: «Vous ne sortirez plus jamais en ma compagnie, et vous ne combattrez plus jamais d'ennemis avec moi. Vous avez été plus contents de rester chez vous la première fois; demeurez donc chez vous en compagnie de ceux qui se tiennent à l'arrière».",
+            "after": "85 Et que ni leurs biens ni leurs enfants ne t'émerveillent! Allah ne veut par là, que les châtier ici-bas, et qu'ils rendent péniblement l'âme en mécréants.\n86 Et lorsqu'une Sourate est révélée: «Croyez en Allah et luttez en compagnie de Son messager», les gens qui ont tous les moyens (de combattre) parmi eux te demandent de les dispenser (du combat), et disent: «Laisse-nous avec ceux qui restent»."
           }
         }
       ]

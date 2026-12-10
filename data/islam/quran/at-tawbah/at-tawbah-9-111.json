@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-111-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Promises paradise in exchange for believers' lives and wealth in fighting, killing and being killed in God's cause.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:111)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:112",
-          "text": "Dieu a acheté aux croyants leurs biens et leurs personnes pour leur donner le paradis en retour ; ils combattront dans le sentier de Dieu, ils tueront et seront tués. La promesse de Dieu est vraie : il l’a faite dans le Pentateuque, dans l’Évangile, dans le Koran ; et qui est plus fidèle à son alliance que Dieu ? Réjouissez-vous du pacte que vous avez contracté ; c’est un bonheur immense.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Certes, Allah a acheté des croyants, leurs personnes et leurs biens en échange du Paradis. Ils combattent dans le sentier d'Allah: ils tuent, et ils se font tuer. C'est une promesse authentique qu'Il a prise sur Lui-même dans la Thora, l'Evangile et le Coran. Et qui est plus fidèle qu'Allah à son engagement? Réjouissez-vous donc de l'échange que vous avez fait: Et c'est là le très grand succès.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:111",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/111?translations=31",
-              "label": "Muhammad Hamidullah · 9:111"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:111)",
           "context": {
-            "before": "110 Lequel des deux vaut mieux ; est-ce celui qui a établi les fondements d’un temple sur la crainte de Dieu et sur le désir de lui plaire, ou celui qui les a assis sur un escarpement d’argile miné par un torrent, et prêt à s’écrouler avec lui dans le feu de la géhenne ? Dieu ne conduit pas les méchants.\n111 Le temple qu’ils ont construit ne cessera pas d’être une occasion de doute dans leurs cœurs, jusqu’à ce que leurs cœurs soient brisés en morceaux. Dieu est savant et sage.",
-            "after": "113 Ceux qui reviennent à Dieu, qui adorent Dieu, qui le louent, qui le célèbrent, qui font des génuflexions et des prostrations, qui recommandent le bien et défendent le mal, qui respectent les limites de Dieu, seront récompensés. Annonce cette bonne nouvelle aux croyants.\n114 Il ne sied point au prophète ni aux croyants d’implorer le pardon de Dieu pour les idolâtres, fussent-ils leurs parents, lorsqu’il est devenu évident qu’ils seront livrés au feu."
+            "before": "109 Lequel est plus méritant? Est-ce celui qui a fondé son édifice sur la piété et l'agrément d'Allah, ou bien celui qui a placé les assises de sa construction sur le bord d'une falaise croulante et qui croula avec lui dans le feu de l'Enfer? Et Allah ne guide pas les gens injustes.\n110 La construction qu'ils ont édifiée sera toujours une source de doute dans leurs cœurs, jusqu'à ce que leurs cœurs se déchirent. Et Allah est Omniscient et Sage.",
+            "after": "112 Ils sont ceux qui se repentent, qui adorent, qui louent, qui parcourent la terre (ou qui jeûnent), qui s'inclinent, qui se prosternent, qui commandent le convenable et interdisent le blâmable et qui observent les lois d'Allah... et fais bonne annonce aux croyants.\n113 Il n'appartient pas au Prophète et aux croyants d'implorer le pardon en faveur des associateurs, fussent-ils des parents alors qu'il leur est apparu clairement que ce sont les gens de l'Enfer."
           }
         }
       ]

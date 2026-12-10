@@ -2,7 +2,9 @@
   "id": "islam-quran-as-saff-61-10-12-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Promises forgiveness and paradise for belief and striving with wealth and lives.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Ordre de bataille (61:10-12)",
           "book": "Ordre de bataille",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 61:10-12",
-          "text": "10 O croyants ! vous ferai-je connaître un capital capable de vous racheter des tourments de l’enfer ?\n11 Croyez en Dieu et à son apôtre, combattez dans le sentier de Dieu, faites le sacrifice de vos biens et de vos personnes ; cela vous sera plus avantageux, si vous le comprenez.\n12 Dieu vous pardonnera vos offenses. Il vous introduira dans les jardins arrosés par des cours d’eau, dans les habitations charmantes des jardins d’Éden, c’est un bonheur immense !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "10 O vous qui avez cru! vous indiquerai-je un commerce qui vous sauvera d'un châtiment douloureux?\n11 Vous croyez en Allah et en Son messager et vous combattez avec vos biens et vos personnes dans le chemin d'Allah, et cela vous est bien meilleur, si vous saviez!\n12 Il vous pardonnera vos péchés et vous fera entrer dans des Jardins sous lesquels coulent les ruisseaux, et dans des demeures agréables dans les jardins d'Eden. Voilà l'énorme succès",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/61",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/61:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/61/10-12?translations=31",
-              "label": "Muhammad Hamidullah · 61:10–12"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "As-Saff (61:10-12)",
           "context": {
-            "before": "8 Ils voudraient de leur souffle éteindre la lumière de Dieu, tandis que Dieu ajoute à sa lumière (à la lumière qu’il donne), dussent les infidèles en concevoir du dépit.\n9 C’est lui qui a donné à son apôtre la direction et la vraie religion, pour l’élever au-dessus de toutes les autres, dussent les idolâtres en concevoir du dépit.",
-            "after": "13 Il vous accordera encore d’autres biens que vous désirez, l’assistance de Dieu et la victoire immédiate. Annonce aux croyants d’heureuses nouvelles.\n14 O croyants ! soyez les aides de Dieu, ainsi que Jésus, fils de Marie, dit à ses disciples : Qui m’assistera dans la cause de Dieu ? — C’est ainsi qu’une portion des enfants d’Israël a cru, et que l’autre n’a point cru. Mais nous avons donné aux croyants la force contre leurs ennemis, et ils ont remporté la victoire."
+            "before": "8 Ils veulent éteindre de leurs bouches la lumière d'Allah, alors qu'Allah parachèvera Sa lumière en dépit de l'aversion des mécréants.\n9 C'est Lui qui a envoyé Son messager avec la guidée et la Religion de Vérité, pour la placer au-dessus de toute autre religion, en dépit de l'aversion des associateurs.",
+            "after": "13 et Il vous accordera d'autres choses encore que vous aimez bien: un secours [venant] d'Allah et une victoire prochaine. Et annonce la bonne nouvelle aux croyants.\n14 O vous qui avez cru! Soyez les alliés d'Allah, à l'instar de ce que Jésus fils de Marie a dit aux apôtres: «Qui sont mes alliés (pour la cause) d'Allah?» - Les apôtres dirent: «Nous sommes les alliés d'Allah». Un groupe des Enfants d'Israël crut, tandis qu'un groupe nia. Nous aidâmes donc ceux qui crurent contre leur ennemi, et ils triomphèrent."
           }
         }
       ]

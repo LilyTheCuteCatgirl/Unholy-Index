@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-174-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes those who conceal revelation for gain as consuming fire and facing painful punishment.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:174)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:169",
-          "text": "Ceux qui cachent aux hommes des parties du livre envoyé d’en haut, et achètent par là un objet d’une valeur infime, remplissent de feu leurs entrailles. Dieu ne leur adressera pas la parole au jour de la résurrection et ne les absoudra pas. Un supplice douloureux les attend.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ceux qui cachent ce qu'Allah a fait descendre du Livre et le vendent à vil prix, ceux-là ne s'emplissent le ventre que de Feu. Allah ne leur adressera pas la parole, au Jour de la Résurrection, et ne les purifiera pas. Et il y aura pour eux un douloureux châtiment.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:174",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/174?translations=31",
-              "label": "Muhammad Hamidullah · 2:174"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:174)",
           "context": {
-            "before": "167 Ô croyants ! Nourrissez-vous des mets délicieux que nous vous accordons, et rendez grâce à Dieu, si vous êtes ses adorateurs.\n168 Il vous est interdit de manger les animaux morts, le sang, la chair de porc, et tout animal sur lequel on aura invoqué un autre nom que celui de Dieu. Celui qui le ferait, contraint par la nécessité, et non comme rebelle et transgresseur, ne sera pas coupable. Dieu est indulgent et miséricordieux.",
-            "after": "170 Ceux-là sont des hommes qui échangent la vraie direction contre l’égarement, et le pardon de Dieu contre ses châtiments ; comment supporteront-ils le feu ?\n171 Ils y seront condamnés, parce que Dieu a envoyé un livre vrai, et que ceux qui disputent à son sujet forment une scission qui les met bien loin de la vérité."
+            "before": "172 O les croyants! Mangez des (nourritures) licites que Nous vous avons attribuées. Et remerciez Allah, si c'est Lui que vous adorez.\n173 Certes, Il vous interdit la chair d'une bête morte, le sang, la viande de porc et ce sur quoi on a invoqué un autre qu'Allah. Il n'y a pas de péché sur celui qui est contraint sans toutefois abuser ni transgresser, car Allah est Pardonneur et Miséricordieux.",
+            "after": "175 Ceux-là ont échangé la bonne direction contre l'égarement et le pardon contre le châtiment. Qu'est-ce qui leur fera supporter le Feu?!\n176 C'est ainsi, car c'est avec la vérité qu'Allah a fait descendre le Livre; et ceux qui s'opposent au sujet du Livre sont dans une profonde divergence."
           }
         }
       ]

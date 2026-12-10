@@ -2,7 +2,9 @@
   "id": "islam-quran-ar-rahman-55-41-44-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes criminals seized and moving between hell and intensely boiling water.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le miséricordieux (55:41-44)",
           "book": "Le miséricordieux",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 55:41-44",
-          "text": "41 Les criminels seront reconnus à leurs marques ; on les saisira par les chevelures et par les pieds.\n42 Lequel, etc.\n43 Voilà la géhenne que les criminels traitaient de fable.\n44 Ils tourneront autour des flammes et de l’eau bouillante.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "41 On reconnaîtra les criminels à leurs traits. Ils seront donc saisis par les toupets et les pieds.\n42 Lequel donc des bienfaits de votre Seigneur nierez-vous?\n43 Voilà l'Enfer que les criminels traitaient de mensonge.\n44 Ils feront le va-et-vient entre lui (l'Enfer) et une eau bouillante extrêmement chaude.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/55",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/55:41",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/55/41-44?translations=31",
-              "label": "Muhammad Hamidullah · 55:41–44"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ar-Rahman (55:41-44)",
           "context": {
-            "before": "40 Lequel, etc.",
-            "after": "45 Lequel, etc."
+            "before": "40 Lequel donc des bienfaits de votre Seigneur nierez-vous?",
+            "after": "45 Lequel donc des bienfaits de votre Seigneur nierez-vous?"
           }
         }
       ]

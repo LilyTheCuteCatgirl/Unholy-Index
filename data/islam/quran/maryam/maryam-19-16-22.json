@@ -2,7 +2,9 @@
   "id": "islam-quran-maryam-19-16-22-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports Mary conceiving a child despite saying no man has touched her.",
   "explanation": "A messenger announces a son to Mary. She asks how she can have a child without a man having touched her; she subsequently conceives.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "Marie (19:16-22)",
           "book": "Marie",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 19:16-22",
-          "text": "16 Ô Mohammed ! parle dans le Koran de Marie (Mariam), comme elle se retira de chez sa famille et alla du côté de l’est.\n17 Elle se couvrit d’un voile qui la déroba à leurs regards. Nous envoyâmes vers elle notre esprit. Il prit devant elle la forme d’un homme d’une figure parfaite.\n18 Elle lui dit : Je cherche auprès du Miséricordieux un refuge contre toi. Si tu le crains…\n19 Il répondit : Je suis l’envoyé de ton Seigneur, chargé de te donner un fils saint.\n20 — Comment, répondit-elle, aurais-je un fils ? Aucun homme n’a jamais approché de moi, et je ne suis point une femme dissolue.\n21 Il répondit : Il en sera ainsi ; ton Seigneur a dit : Ceci est facile pour moi. Il sera notre signe devant les hommes, et la preuve de notre miséricorde. L’arrêt est prononcé.\n22 Elle devint grosse de l’enfant, et se retira dans un endroit éloigné.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "16 Mentionne, dans le Livre (le Coran), Marie, quand elle se retira de sa famille en un lieu vers l'Orient.\n17 Elle mit entre elle et eux un voile. Nous lui envoyâmes Notre Esprit (Gabriel), qui se présenta à elle sous la forme d'un homme parfait.\n18 Elle dit: «Je me réfugie contre toi auprès du Tout Miséricordieux. Si tu es pieux, [ne m'approche point].»\n19 Il dit: «Je suis en fait un Messager de ton Seigneur pour te faire don d'un fils pur».\n20 Elle dit: «Comment aurais-je un fils, quand aucun homme ne m'a touchée, et que je ne suis pas prostituée?»\n21 Il dit: «Ainsi sera-t-il! Cela M'est facile, a dit ton Seigneur! Et Nous ferons de lui un signe pour les gens, et une miséricorde de Notre part. C'est une affaire déjà décidée».\n22 Elle devint donc enceinte [de l'enfant], et elle se retira avec lui en un lieu éloigné.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/19",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/19:16",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/19/16-22?translations=31",
-              "label": "Muhammad Hamidullah · 19:16–22"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Maryam (19:16-22)",
           "context": {
-            "before": "15 Que la paix soit sur lui au jour où il naquit, et au jour où il mourra, et au jour où il sera ressuscité !",
-            "after": "23 Les douleurs de l’enfantement la surprirent auprès d’un tronc de palmier. Plût à Dieu, s’écria-t-elle, que je fusse morte avant, et que je fusse oubliée d’un oubli éternel !"
+            "before": "15 Que la paix soit sur lui le jour où il naquit, le jour où il mourra, et le jour où il sera ressuscité vivant!",
+            "after": "23 Puis les douleurs de l'enfantement l'amenèrent au tronc du palmier, et elle dit: «Malheur à moi! Que je fusse morte avant cet instant! Et que je fusse totalement oubliée!»"
           }
         }
       ]

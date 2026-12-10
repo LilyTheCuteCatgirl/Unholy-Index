@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-106--al-an-am-6-115-contradiction",
   "type": "contradiction",
   "religion": "islam",
-  "categories": ["contextual-error"],
+  "categories": [
+    "contextual-error"
+  ],
   "description": "Revelations can be replaced, while God's words are described as unchangeable.",
   "explanation": "Al-Baqarah describes God replacing a revelation that is abrogated or forgotten. Al-An'am says none can change God's words.",
   "passages": [
@@ -52,46 +54,46 @@
           "reference": "La vache (2:106)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:100",
-          "text": "Nous n’abrogerons aucun verset de ce livre, ni n’en ferons effacer un seul de ta mémoire sans le remplacer par un autre ; meilleur ou pareil. Ne sais-tu pas que Dieu est tout-puissant ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Si Nous abrogeons un verset quelconque ou que Nous le fassions oublier, Nous en apportons un meilleur, ou un semblable. Ne sais-tu pas qu'Allah est Omnipotent?",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:106",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/106?translations=31",
-              "label": "Muhammad Hamidullah · 2:106"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:106)",
           "context": {
-            "before": "98 Ô vous qui croyez ! ne vous servez pas du mot raïna (observez-nous), dites ondhorna (regardez-nous). Obéissez à cet ordre. Un châtiment douloureux attend les infidèles.\n99 Ceux qui possèdent les Écritures, ainsi que les idolâtres, ne veulent pas qu’une faveur quelconque descende sur vous de la part de votre Seigneur ; mais Dieu honore particulièrement de grâces celui qu’il veut ; or il est le maître de grandes faveurs.",
-            "after": "101 Ne sais-tu pas que l’empire du ciel et de la terre appartient à Dieu, et que vous n’avez d’autre protecteur ni de défenseur que lui ?\n102 Voudriez-vous demander à votre prophète (à Mohammed) ce qu’on demandait à Moïse autrefois. Sachez donc que celui qui échange la foi contre l’incrédulité, celui-là quitte le beau milieu du chemin."
+            "before": "104 O vous qui croyez! Ne dites pas: «Râ'inâ» (favorise-nous) mais dites: «Onzurnâ» (regarde-nous); et écoutez! Un châtiment douloureux sera pour les infidèles.\n105 Ni les mécréants parmi les gens du Livre, ni les Associateurs n'aiment qu'on fasse descendre sur vous un bienfait de la part de votre Seigneur, alors qu'Allah réserve à qui Il veut sa Miséricorde. Et c'est Allah le Détenteur de l'abondante grâce.",
+            "after": "107 Ne sais-tu pas qu'à Allah, appartient le royaume des cieux et de la terre, et qu'en dehors d'Allah vous n'avez ni protecteur ni secoureur?\n108 Voudriez-vous interroger votre Messager comme auparavant on interrogea Moïse? Quiconque substitue la mécréance à la foi s'égare certes du droit chemin."
           }
         },
         {
           "reference": "Le bétail (6:115)",
           "book": "Le bétail",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 6:115",
-          "text": "Les paroles de ton Seigneur sont le comble de la vérité et de la justice. Nul ne peut changer ses paroles. Il entend et sait tout,",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et la parole de ton Seigneur s'est accomplie en toute vérité et équité. Nul ne peut modifier Ses paroles. Il est l'Audient, l'Omniscient.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/6:115",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/6/115?translations=31",
-              "label": "Muhammad Hamidullah · 6:115"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-An'am (6:115)",
           "context": {
-            "before": "113 Laisse les cœurs de ceux qui ne croient pas à la vie future s’arrêter sur ce sentiment et s’y complaire ; laisse-les gagner ce qu’ils gagnent.\n114 Chercherai-je un autre juge que Dieu, ce Dieu qui vous a fait descendre le Koran par parties ? Ceux à qui nous avons donné les Écritures savent bien qu’il a été véritablement envoyé de Dieu. Ne sois donc point de ceux qui doutent.",
-            "after": "116 Si tu obéis au plus grand nombre de ceux qui habitent ce pays-ci, ils s’écarteront du sentier de Dieu ; ils ne suivent que des opinions et ne sont que des menteurs.\n117 Dieu, ton Seigneur, connaît le mieux celui qui s’égare dans sa route ; il connaît le mieux ceux qui sont dans la droite voie."
+            "before": "113 Et pour que les cœurs de ceux qui ne croient pas à l'au-delà se penchent vers elles, qu'ils les agréent, et qu'ils perpètrent ce qu'ils perpètrent.\n114 Chercherai-je un autre juge qu'Allah, alors que c'est Lui qui a fait descendre vers vous ce Livre bien exposé? Ceux auxquels Nous avons donné le Livre savent qu'il est descendu avec la vérité venant de ton Seigneur. Ne sois donc point du nombre de ceux qui doutent.",
+            "after": "116 Et si tu obéis à la majorité de ceux qui sont sur la terre, ils t'égareront du sentier d'Allah: ils ne suivent que la conjecture et ne font que fabriquer des mensonges.\n117 Certes ton Seigneur connaît le mieux ceux qui s'égarent de Son sentier, et c'est Lui qui connaît le mieux les bien-guidés."
           }
         }
       ]

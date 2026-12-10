@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-78--an-nisa-4-79-contradiction",
   "type": "contradiction",
   "religion": "islam",
-  "categories": ["contextual-error"],
+  "categories": [
+    "contextual-error"
+  ],
   "description": "Successive verses attribute misfortunes to God and to the individual.",
   "explanation": "Verse 78 says all things come from God; verse 79 attributes good to God and evil to oneself.",
   "passages": [
@@ -52,46 +54,46 @@
           "reference": "Les femmes (4:78)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:80",
-          "text": "En quelque lieu que vous soyez, la mort vous atteindra ; elle vous atteindrait dans des tours élevées. S’il leur arrive quelque bonheur, ils disent : Cela vient de Dieu. Essuient-ils quelque disgrâce, ils s’écrient : Cela vient de toi, ô Mohammed ! Dis-leur : Tout vient de Dieu. Qu’a-t-il donc, ce peuple, qu’il est si loin de comprendre ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Où que vous soyez, la mort vous atteindra, fussiez-vous dans des tours imprenables. Qu'un bien les atteigne, ils disent: «C'est de la part d'Allah.» Qu'un mal les atteigne, ils disent: «C'est dû à toi (Muhammad).» Dis: «Tout est d'Allah.» Mais qu'ont-ils ces gens, à ne comprendre presque aucune parole?",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:78",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/78?translations=31",
-              "label": "Muhammad Hamidullah · 4:78"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:78)",
           "context": {
-            "before": "78 Les croyants combattent dans le sentier de Dieu, et les infidèles dans le chemin de Thagout. Combattez donc les suppôts de Satan, et certes les stratagèmes de Satan seront impuissants.\n79 Vous avez remarqué ceux à qui on a dit : Reposez-vous des combats pendant quelque temps, vaquez à la prière et faites l’aumône ; lorsque ensuite on leur eut ordonné de combattre, la plupart d’entre eux, craignant les hommes autant ou plus que Dieu même, se sont écriés : Seigneur, pourquoi nous ordonnes-tu la guerre ? Pourquoi ne nous donnes-tu pas quelque répit jusqu’à un temps prochain ? Réponds-leur : La jouissance de la vie d’ici-bas est peu de chose ; la vie future est le vrai bien pour ceux qui craignent Dieu. Là on ne vous trompera pas d’un seul brin.",
-            "after": "81 S’il t’arrive quelque bien, il t’arrive de Dieu. Le mal viens de toi. Et toi, Mohammed, nous t’avons envoyé vers les hommes avec la mission de prophète. Le témoignage de Dieu est suffisant.\n82 Celui qui obéit au Prophète obéit à Dieu. Nous ne t’avons pas envoyé pour être le gardien de ceux qui se détournent de toi."
+            "before": "76 Les croyants combattent dans le sentier d'Allah, et ceux qui ne croient pas combattent dans le sentier du Tâghût. Eh bien, combattez les alliés du Diable, car la ruse du Diable est, certes, faible.\n77 N'as-tu pas vu ceux auxquels on avait dit: «Abstenez-vous de combattre, accomplissez la Salât et acquittez la Zakât!» Puis lorsque le combat leur fut prescrit, voilà qu'une partie d'entre eux se mit à craindre les gens comme on craint Allah, ou même d'une crainte plus forte encore, et à dire: «O notre Seigneur! Pourquoi nous as-Tu prescrit le combat? Pourquoi n'as-Tu pas reporté cela à un peu plus tard?» Dis: «La jouissance d'ici-bas est éphémère, mais la vie future est meilleure pour quiconque est pieux. Et on ne vous lésera pas, fût-ce d'un brin de noyau de datte.",
+            "after": "79 Tout bien qui t'atteint vient d'Allah, et tout mal qui t'atteint vient de toi-même. Et nous t'avons envoyé aux gens comme Messager. Et Allah suffit comme témoin.\n80 Quiconque obéit au Messager obéit certainement à Allah. Et quiconque tourne le dos... Nous ne t'avons pas envoyé à eux comme gardien."
           }
         },
         {
           "reference": "Les femmes (4:79)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:81",
-          "text": "S’il t’arrive quelque bien, il t’arrive de Dieu. Le mal viens de toi. Et toi, Mohammed, nous t’avons envoyé vers les hommes avec la mission de prophète. Le témoignage de Dieu est suffisant.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Tout bien qui t'atteint vient d'Allah, et tout mal qui t'atteint vient de toi-même. Et nous t'avons envoyé aux gens comme Messager. Et Allah suffit comme témoin.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:79",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/79?translations=31",
-              "label": "Muhammad Hamidullah · 4:79"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:79)",
           "context": {
-            "before": "79 Vous avez remarqué ceux à qui on a dit : Reposez-vous des combats pendant quelque temps, vaquez à la prière et faites l’aumône ; lorsque ensuite on leur eut ordonné de combattre, la plupart d’entre eux, craignant les hommes autant ou plus que Dieu même, se sont écriés : Seigneur, pourquoi nous ordonnes-tu la guerre ? Pourquoi ne nous donnes-tu pas quelque répit jusqu’à un temps prochain ? Réponds-leur : La jouissance de la vie d’ici-bas est peu de chose ; la vie future est le vrai bien pour ceux qui craignent Dieu. Là on ne vous trompera pas d’un seul brin.\n80 En quelque lieu que vous soyez, la mort vous atteindra ; elle vous atteindrait dans des tours élevées. S’il leur arrive quelque bonheur, ils disent : Cela vient de Dieu. Essuient-ils quelque disgrâce, ils s’écrient : Cela vient de toi, ô Mohammed ! Dis-leur : Tout vient de Dieu. Qu’a-t-il donc, ce peuple, qu’il est si loin de comprendre ?",
-            "after": "82 Celui qui obéit au Prophète obéit à Dieu. Nous ne t’avons pas envoyé pour être le gardien de ceux qui se détournent de toi.\n83 Ils disent devant toi : Nous obéissons. Sortis de ta présence, la plupart d’entre eux couvent dans la trait des desseins contraires à leurs paroles ; mais Dieu met par écrit leurs machinations. Éloigne-toi d’eux, et mets ta confiance en Dieu. Il te suffira de l’avoir pour défenseur."
+            "before": "77 N'as-tu pas vu ceux auxquels on avait dit: «Abstenez-vous de combattre, accomplissez la Salât et acquittez la Zakât!» Puis lorsque le combat leur fut prescrit, voilà qu'une partie d'entre eux se mit à craindre les gens comme on craint Allah, ou même d'une crainte plus forte encore, et à dire: «O notre Seigneur! Pourquoi nous as-Tu prescrit le combat? Pourquoi n'as-Tu pas reporté cela à un peu plus tard?» Dis: «La jouissance d'ici-bas est éphémère, mais la vie future est meilleure pour quiconque est pieux. Et on ne vous lésera pas, fût-ce d'un brin de noyau de datte.\n78 Où que vous soyez, la mort vous atteindra, fussiez-vous dans des tours imprenables. Qu'un bien les atteigne, ils disent: «C'est de la part d'Allah.» Qu'un mal les atteigne, ils disent: «C'est dû à toi (Muhammad).» Dis: «Tout est d'Allah.» Mais qu'ont-ils ces gens, à ne comprendre presque aucune parole?",
+            "after": "80 Quiconque obéit au Messager obéit certainement à Allah. Et quiconque tourne le dos... Nous ne t'avons pas envoyé à eux comme gardien.\n81 Ils disent: «Obéissance!» Puis, sitôt sortis de chez toi, une partie d'entre eux délibère au cours de la nuit de tout autre chose que ce qu'elle t'a dit. [Cependant] Allah enregistre ce qu'ils font la nuit. Pardonne-leur donc et place ta confiance en Allah. Et Allah suffit comme Protecteur."
           }
         }
       ]

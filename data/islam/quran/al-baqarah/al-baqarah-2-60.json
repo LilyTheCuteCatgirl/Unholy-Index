@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-60-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports twelve springs flowing from a rock struck by Moses.",
   "explanation": "Moses is instructed to strike the rock with his staff. Twelve springs gush from it, providing water for the people.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "La vache (2:60)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:57",
-          "text": "Moïse demanda à Dieu de l’eau pour désaltérer son peuple, et nous lui dîmes : Frappe le rocher de ta baguette. Tout d’un coup jaillirent douze sources, et chaque tribu connut aussitôt le lieu où elle devait se désaltérer. Nous dîmes aux enfants d’Israël : Mangez et buvez des biens que Dieu vous dispense, et n’agissez pas avec violence en vous livrant à toutes sortes de désordres dans ce pays.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et [rappelez-vous] quand Moïse demanda de l'eau pour désaltérer son peuple, c'est alors que Nous dîmes: «Frappe le rocher avec ton bâton». Et tout d'un coup, douze sources en jaillirent, et certes, chaque tribu sut où s'abreuver! - «Mangez et buvez de ce qu'Allah vous accorde; et ne semez pas de troubles sur la terre comme des fauteurs de désordre».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:60",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/60?translations=31",
-              "label": "Muhammad Hamidullah · 2:60"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:60)",
           "context": {
-            "before": "55 Souvenez-vous du jour où nous dîmes aux Israélites : Entrez dans cette ville, jouissez des biens qui s’y trouvent, au gré de vos désirs ; mais, en entrant dans la ville, prosternez-vous, et dites : Indulgence, ô Seigneur ! et il vous pardonnera vos péchés. Certes, nous comblerons les bons de nos faveurs.\n56 Mais les méchants d’entre eux substituèrent à la parole qui leur avait été indiquée, une autre parole, et nous fîmes descendre du ciel un châtiment comme rétribution de leur perfidie.",
-            "after": "58 C’est alors que vous dîtes : Ô Moïse ! nous ne pouvons supporter plus longtemps une seule et même nourriture ; prie ton Seigneur qu’il fasse pousser pour nous de ces produits de la terre, des légumes, des concombres, des lentilles, de l’ail et des oignons. Moïse vous répondit : Voulez-vous échanger ce qui est bon contre ce qui est mauvais ? Eh bien ! Rentrez en Égypte, vous y trouverez ce que vous demandez. Et l’avilissement et la pauvreté s’étendirent sur eux, et ils s’attirèrent la colère de Dieu, parce qu’ils ne croyaient point à ses signes et mettaient injustement à mort leurs prophètes. Voilà quelle fut la rétribution de leur révolte et de leurs violences.\n59 Certes, ceux qui croient, et ceux qui suivent la religion juive, et les chrétiens, et les sabéens, en un mot quiconque croit en Dieu et au jour dernier et qui aura fait le bien : tous ceux-là recevront une récompense de leur Seigneur ; la crainte ne descendra point sur eux, et ils ne seront point affligés."
+            "before": "58 Et [rappelez-vous] lorsque Nous dîmes: «Entrez dans cette ville, et mangez-y à l'envie où il vous plaira; mais entrez par la porte en vous prosternant et demandez la «rémission» (de vos péchés); Nous vous pardonnerons vos fautes si vous faites cela et donnerons davantage de récompense pour les bienfaisants.\n59 Mais, à ces paroles, les pervers en substituèrent d'autres, et pour les punir de leur fourberie Nous leur envoyâmes du ciel un châtiment avilissant.",
+            "after": "61 Et [rappelez-vous] quand vous dîtes: «O Moïse, nous ne pouvons plus tolérer une seule nourriture. Prie donc ton Seigneur pour qu'Il nous fasse sortir de la terre ce qu'elle fait pousser, de ses légumes, ses concombres, son ail (ou blé), ses lentilles et ses oignons!» - Il vous répondit: «Voulez-vous échanger le meilleur pour le moins bon? Descendez donc à n'importe quelle ville; vous y trouverez certainement ce que vous demandez!». L'avilissement et la misère s'abattirent sur eux; ils encoururent la colère d'Allah. Cela est parce qu'ils reniaient les révélations d'Allah, et qu'ils tuaient sans droit les prophètes. Cela parce qu'ils désobéissaient et transgressaient.\n62 Certes, ceux qui ont cru, ceux qui se sont judaïsés, les Nazaréens, et les sabéens, quiconque d'entre eux a cru en Allah au Jour dernier et accompli de bonnes œuvres, sera récompensé par son Seigneur; il n'éprouvera aucune crainte et il ne sera jamais affligé."
           }
         }
       ]

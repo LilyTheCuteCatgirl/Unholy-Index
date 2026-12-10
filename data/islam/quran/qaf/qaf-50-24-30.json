@@ -2,7 +2,9 @@
   "id": "islam-quran-qaf-50-24-30-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Orders casting specified disbelievers into hell, which asks whether there are more.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Kaf (50:24-30)",
           "book": "Kaf",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 50:23-29",
-          "text": "23 Jetez dans l’enfer tout infidèle endurci,\n24 Qui s’opposait au bien, violait les lois et doutait ;\n25 Qui plaçait à côté de Dieu d’autres dieux. Précipitez-le dans le tourment affreux.\n26 Celui qui l’accompagne dira à Dieu : Seigneur, ce n’est pas moi qui l’ai séduit ; cet homme était dans une fausse route, bien éloignée de la vraie.\n27 — Ne disputez pas devant moi, dira Dieu : Je vous avais bien menacés avant ce jour-ci.\n28 Ma parole ne change pas, et je ne suis point l’oppresseur des hommes.\n29 Alors nous crierons à l’enfer : Es-tu rempli ? et il répondra : En avez-vous encore ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "24 «Vous deux, jetez dans l'Enfer tout mécréant endurci et rebelle,\n25 acharné à empêcher le bien, transgresseur, douteur,\n26 celui qui plaçait à côté d'Allah une autre divinité. Jetez-le donc dans le dur châtiment».\n27 Son camarade (le Diable) dira: «Seigneur, ce n'est pas moi qui l'ai fait transgresser; mais il était déjà dans un profond égarement».\n28 Alors [Allah] dira:«Ne vous disputez pas devant moi! Alors que Je vous ai déjà fait part de la menace.\n29 Chez Moi, la parole ne change pas; et Je n'opprime nullement les serviteurs».\n30 Le jour où Nous dirons à l'Enfer; «Es-tu rempli?» Il dira: «Y en a-t-il encore?»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/50",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/50:24",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/50/24-30?translations=31",
-              "label": "Muhammad Hamidullah · 50:24–30"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Qaf (50:24-30)",
           "context": {
-            "before": "22 Celui qui l’accompagne lui dira : Voilà ce que j’ai préparé contre toi.",
-            "after": "30 Non loin de là est préparé pour les justes le jardin des délices."
+            "before": "23 Et son compagnon dira: «Voilà ce qui est avec moi, tout prêt».",
+            "after": "31 Le Paradis sera rapproché à proximité des pieux."
           }
         }
       ]

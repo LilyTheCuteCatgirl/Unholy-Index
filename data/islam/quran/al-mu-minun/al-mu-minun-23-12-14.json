@@ -2,7 +2,9 @@
   "id": "islam-quran-al-mu-minun-23-12-14-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["scientific-error"],
+  "categories": [
+    "scientific-error"
+  ],
   "description": "Describes embryonic formation as a succession including bones followed by flesh covering them.",
   "explanation": "The sequence describes a drop, a clinging substance, a lump, bones and then flesh covering bones. In human embryology, muscle and skeletal tissues develop in overlapping stages.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "Les croyants (23:12-14)",
           "book": "Les croyants",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 23:12-14",
-          "text": "12 Nous avons créé l’homme de l’argile fine ;\n13 Ensuite nous l’avons fait une goutte de sperme fixée dans un réceptacle solide ;\n14 Ensuite nous avons fait de la goutte de sperme un grumeau de sang, puis du grumeau de sang un morceau de chair ; puis nous avons fait ce morceau de chair os, et les os nous les avons revêtus de chair, ensuite nous, l’avons produit au grand jour comme une autre création. Béni soit Dieu, le plus habile des créateurs !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "12 Nous avons certes créé l'homme d'un extrait d'argile.\n13 puis Nous en fîmes une goutte de sperme dans un reposoir solide.\n14 Ensuite, Nous avons fait du sperme une adhérence; et de l'adhérence Nous avons créé un embryon; puis, de cet embryon Nous avons créé des os et Nous avons revêtu les os de chair. Ensuite, Nous l'avons transformé en une tout autre création. Gloire à Allah le Meilleur des créateurs!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/23",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/23:12",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/23/12-14?translations=31",
-              "label": "Muhammad Hamidullah · 23:12–14"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mu'minun (23:12-14)",
           "context": {
-            "before": "10 Ceux-là seront de véritables héritiers,\n11 Qui hériteront du paradis pour y demeurer éternellement.",
-            "after": "15 Après avoir été créés, vous mourrez ;\n16 Et ensuite vous serez ressuscités le jour de la résurrection."
+            "before": "10 Ce sont eux les héritiers,\n11 qui hériteront le Paradis pour y demeurer éternellement.",
+            "after": "15 Et puis, après cela vous mourrez.\n16 Et puis au Jour de la Résurrection vous serez ressuscités."
           }
         }
       ]

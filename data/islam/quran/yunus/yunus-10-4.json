@@ -2,7 +2,9 @@
   "id": "islam-quran-yunus-10-4-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes boiling drink and painful punishment for disbelief.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Jonas (10:4)",
           "book": "Jonas",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 10:4",
-          "text": "Vous retournerez tous à lui. Telle est la promesse véritable de Dieu ; il fait émaner la création, et puis il la fait rentrer, pour récompenser ceux qui croient, qui font le bien avec toute équité. Ceux qui ne croient pas auront pour breuvage l’eau bouillante, et un châtiment douloureux pour prix de leur incrédulité.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "C'est vers Lui que vous retournerez tous, c'est là, la promesse d'Allah en toute vérité! C'est Lui qui fait la création une première fois puis la refait (en la ressuscitant) afin de rétribuer en toute équité ceux qui ont cru et fait de bonnes œuvres. Quant à ceux qui n'ont pas cru, ils auront un breuvage d'eau bouillante et un châtiment douloureux à cause de leur mécréance!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/10",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/10:4",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/10/4?translations=31",
-              "label": "Muhammad Hamidullah · 10:4"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Yunus (10:4)",
           "context": {
-            "before": "2 Les hommes s’étonnent-ils de ce que nous avons accordé la révélation à un homme pris parmi eux, en lui disant : Avertis les hommes, et annonce à ceux qui croient qu’ils ont auprès de Dieu la préséance méritée par leur foi ? Les infidèles disent : Cet homme est un sorcier avéré.\n3 Votre Seigneur est ce Dieu qui créa les cieux et la terre en six jours, et s’assit ensuite sur le trône pour traiter les affaires de l’univers. Il n’y a point d’intercesseur auprès de lui, sauf quand il le permet. C’est Dieu votre Seigneur, adorez-le. N’y réfléchirez-vous pas ?",
-            "after": "5 C’est lui qui a établi le soleil pour répandre la clarté et la lune pour donner la lumière, qui a détermine les phases de celle-ci afin que vous connaissiez le nombre des années et leur comput. Dieu n’a point créé tout cela en vain, mais dans un but sérieux ; il explique ses signes à ceux qui comprennent.\n6 Et certes, dans l’alternative du jour et de la nuit, et dans tout ce que Dieu a créé, il y a des signes d’avertissement pour ceux qui craignent."
+            "before": "2 Est-il étonnant pour les gens, que Nous ayons révélé à un homme d'entre eux: «Avertis les gens, et annonce la bonne nouvelle aux croyants qu'ils ont auprès de leur Seigneur une présence méritée [pour leur loyauté antérieure]? Les mécréants dirent alors: «Celui-ci est certainement un magicien évident».\n3 Votre Seigneur est, Allah qui créa les cieux et la terre en six jours, puis S'est établi «Istawâ» sur le Trône, administrant toute chose. Il n'y a d'intercesseur qu'avec Sa permission. Tel est Allah votre Seigneur. Adorez-Le donc. Ne réfléchissez-vous pas?",
+            "after": "5 C'est Lui qui a fait du soleil une clarté et de la lune une lumière, et Il en a déterminé les phases afin que vous sachiez le nombre des années et le calcul (du temps). Allah n'a créé cela qu'en toute vérité. Il expose les signes pour les gens doués de savoir.\n6 Dans l'alternance de la nuit et du jour, et aussi dans tout ce qu'Allah a créé dans les cieux et la terre, il y a des signes, certes, pour des gens qui craignent (Allah)."
           }
         }
       ]

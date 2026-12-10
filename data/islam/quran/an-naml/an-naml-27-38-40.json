@@ -2,7 +2,9 @@
   "id": "islam-quran-an-naml-27-38-40-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports the Queen of Sheba's throne being brought to Solomon before his glance returns.",
   "explanation": "A person possessing knowledge of the Book offers to bring the throne before Solomon's glance returns. Solomon then sees the throne placed before him.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "La fourmi (27:38-40)",
           "book": "La fourmi",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 27:38-40",
-          "text": "38 Salomon dit aux siens : O seigneurs ! qui d’entre vous m’apportera le trône de la reine avant qu’ils viennent eux-mêmes s abandonnant à la volonté de Dieu ?\n39 Ce sera moi, répondit Ifrit, un des génies ; je te l’apporterai avant que tu te sois levé de ta place. Je suis assez fort pour cela, et fidèle.\n40 Un autre génie, celui qui avait la science du Livre, dit à Salomon : Je te l’apporterai avant que tu aies cligné de l’œil. Et lorsque Salomon vit le trône placé devant lui, il dit : C’est une marque de la faveur de Dieu ; il m’éprouve pour savoir si je serai reconnaissant ou ingrat. Quiconque est reconnaissant l’est à son avantage ; quiconque est ingrat, Dieu peut s’en passer, car il est riche et généreux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "38 Il dit: «O notables! Qui de vous m'apportera son trône avant qu'ils ne viennent à moi soumis?»\n39 Un djinn redoutable dit: «Je te l'apporterai avant que tu ne te lèves de ta place: pour cela, je suis fort et digne de confiance».\n40 Quelqu'un qui avait une connaissance du Livre dit: «Je te l'apporterai avant que tu n'aies cligné de l'œil». Quand ensuite, Salomon a vu le trône installé auprès de lui, il dit: «Cela est de la grâce de mon Seigneur, pour m'éprouver si je suis reconnaissant ou si je suis ingrat. Quiconque est reconnaissant c'est dans son propre intérêt qu'il le fait, et quiconque est ingrat... alors mon Seigneur Se suffit à Lui-même et Il est Généreux».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/27",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/27:38",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/27/38-40?translations=31",
-              "label": "Muhammad Hamidullah · 27:38–40"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Naml (27:38-40)",
           "context": {
-            "before": "36 Lorsque l’envoyé de la reine se présenta devant Salomon, celui-ci lui dit : Vous voulez donc m’assister de vos trésors ? Ce que Dieu m’a donné vaut mieux que ce qu’il vous a donné à vous. Mais vous tirez vanité de vos dons !\n37 Retourne vers le peuple qui t’envoie. Nous irons l’attaquer avec une armée à laquelle il ne saurait résister. Nous les chasserons de leur pays, avilis et humiliés.",
-            "after": "41 Rendez-lui méconnaissable ce trône, dit Salomon aux génies. Nous verrons si elle est sur la droite voie, ou bien du nombre de ceux qui ne sauraient être dirigés.\n42 Et lorsqu’elle (la reine) se présenta devant Salomon, on lui demanda : Est-ce là votre trône ? elle répondit : On dirait que c’est lui-même. Or, nous avions reçu la science avant elle, et nous étions résignés à la volonté de Dieu."
+            "before": "36 Puis, lorsque [la délégation] arriva auprès de Salomon, celui-ci dit: «Est-ce avec des biens que vous voulez m'aider? alors que ce qu'Allah m'a procuré est meilleur que ce qu'Il vous a procuré. Mais c'est vous plutôt qui vous réjouissez de votre cadeau.\n37 Retourne vers eux. Nous viendrons avec des armées contre lesquelles ils n'auront aucune résistance, et nous les en expulserons tout humiliés et méprisés.",
+            "after": "41 Et il dit [encore]: «Rendez-lui son trône méconnaissable, nous verrons alors si elle sera guidée ou si elle est du nombre de ceux qui ne sont pas guidés».\n42 Quand elle fut venue on lui dit: «Est-ce que ton trône est ainsi?» Elle dit: «C'est comme s'il l'était». - [Salomon dit]: «Le savoir nous a été donné avant elle; et nous étions déjà soumis»."
           }
         }
       ]

@@ -2,8 +2,11 @@
   "id": "islam-quran-al-mu-minun-23-5-7-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["sexual-slavery-forced-marriage-and-sexual-violence", "slavery"],
-  "description": "The passage praises sexual restraint and exempts relations with spouses and enslaved women. Kazimirski explicitly calls the latter “esclaves.”",
+  "categories": [
+    "sexual-slavery-forced-marriage-and-sexual-violence",
+    "slavery"
+  ],
+  "description": "The passage praises sexual restraint and exempts relations with spouses and those held in slavery.",
   "passages": [
     {
       "reference": "Al-Mu'minun (23:5-7)",
@@ -26,29 +29,29 @@
   ],
   "translations": {
     "fr": {
-      "description": "Le passage loue la retenue sexuelle et en excepte les rapports avec les épouses et les femmes détenues en esclavage. Kazimirski emploie expressément le mot « esclaves ».",
+      "description": "Le passage prescrit la retenue sexuelle, à l’exception des rapports avec les épouses ou les esclaves possédés.",
       "passages": [
         {
           "reference": "Les croyants (23:5-7)",
           "book": "Les croyants",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 23:5-7",
-          "text": "5 Qui savent commander à leurs appétits charnels,\n6 Et qui bornent leurs jouissances à leurs femmes et aux esclaves que leur a procurées leur main droite ; dans ce cas ils ne sont point à blâmer.\n7 Mais celui qui porte ses désirs au delà est transgresseur.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "5 et qui préservent leurs sexes [de tout rapport],\n6 si ce n'est qu'avec leurs épouses ou les esclaves qu'ils possèdent, car là vraiment, on ne peut les blâmer;\n7 alors que ceux qui cherchent au-delà de ces limites sont des transgresseurs;",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/23",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/23:5",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/23/5-7?translations=31",
-              "label": "Muhammad Hamidullah · 23:5–7"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mu'minun (23:5-7)",
           "context": {
-            "before": "3 Qui évitent toute parole déshonnête,\n4 Qui font l’aumône,",
-            "after": "8 Ceux qui gardent les dépôts confiés à leurs soins et les engagements,\n9 Qui observent les heures de la prière,"
+            "before": "3 qui se détournent des futilités,\n4 qui s'acquittent de la Zakât,",
+            "after": "8 et qui veillent à la sauvegarde des dépôts confiés à eux et honorent leurs engagements,\n9 et qui observent strictement leur Salât."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-idah-5-45-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["cruel-and-disproportionate-punishments"],
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
   "description": "Recalls the Torah's bodily retaliation rule while praising forgiveness of retaliation.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La Table (5:45)",
           "book": "La Table",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 5:49",
-          "text": "Dans ce code nous avons prescrit aux juifs : Ame pour âme, œil pour œil, nez pour nez, oreille pour oreille, dent pour dent. Les blessures seront punies par la loi du talion. Celui qui, recevant le prix de la peine, le changera en aumône, fera bien ; cela lui servira l’expiation de ses péchés. Ceux qui ne jugeront pas d’après les livres que nous avons fait descendre d’en haut sont infidèles.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et Nous y avons prescrit pour eux vie pour vie, œil pour œil, nez pour nez, oreille pour oreille, dent pour dent. Les blessures tombent sous la loi du talion. Après, quiconque y renonce par charité, cela lui vaudra une expiation. Et ceux qui ne jugent pas d'après ce qu'Allah a fait descendre, ceux-là sont des injustes.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:45",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/5/45?translations=31",
-              "label": "Muhammad Hamidullah · 5:45"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'idah (5:45)",
           "context": {
-            "before": "47 Mais comment te prendraient-ils pour arbitre ? Ils ont cependant le Pentateuque, où sont renfermés les préceptes du Seigneur, mais ils s’en sont éloignés et ne croient pas ;\n48 Nous avons fait descendre le Pentateuque ; il contient la direction de la bonne voie et la lumière. Les prophètes, vrais croyants résignés à la volonté de Dieu, devaient juger les juifs selon ce livre ; les docteurs et les prêtres devaient juger selon les parties du livre de Dieu, dont ils avaient la garde ; ils étaient comme témoins de la loi vis-à-vis des juifs. Ô juifs ! Ne craignez point les hommes ; craignez-moi, et ne donnez pas mes signes en échange d’un prix intime. Ceux qui ne jugeront pas conformément à la vérité que Dieu a fait descendre d’en haut sont infidèles.",
-            "after": "50 Sur les pas des autres prophètes nous avons envoyé Jésus, fils de Marie, pour confirmer le Pentateuque. Nous lui avons donné l’Évangile, qui contient la direction et la lumière ; il confirme le Pentateuque ; l’Évangile contient aussi la direction et l’avertissement pour ceux qui craignent Dieu.\n51 Les gens de l’Évangile jugeront selon l’Évangile. Ceux qui ne jugeront pas d’après un livre de Dieu sont infidèles."
+            "before": "43 Mais comment te demanderaient-ils d'être leur juge quand ils ont avec eux la Thora dans laquelle se trouve le jugement d'Allah? Et puis, après cela, ils rejettent ton jugement. Ces gens-là ne sont nullement les croyants.\n44 Nous avons fait descendre la Thora dans laquelle il y a guide et lumière. C'est sur sa base que les prophètes qui se sont soumis à Allah, ainsi que les rabbins et les docteurs jugent les affaires des Juifs. Car on leur a confié la garde du Livre d'Allah, et ils en sont les témoins. Ne craignez donc pas les gens, mais craignez Moi. Et ne vendez pas Mes enseignements à vil prix. Et ceux qui ne jugent pas d'après ce qu'Allah a fait descendre, les voilà les mécréants.",
+            "after": "46 Et Nous avons envoyé après eux Jésus, fils de Marie, pour confirmer ce qu'il y avait dans la Thora avant lui. Et Nous lui avons donné l'Evangile, où il y a guide et lumière, pour confirmer ce qu'il y avait dans la Thora avant lui, et un guide et une exhortation pour les pieux.\n47 Que les gens de l'Evangile jugent d'après ce qu'Allah y a fait descendre. Ceux qui ne jugent pas d'après ce qu'Allah a fait descendre, ceux-là sont les pervers."
           }
         }
       ]

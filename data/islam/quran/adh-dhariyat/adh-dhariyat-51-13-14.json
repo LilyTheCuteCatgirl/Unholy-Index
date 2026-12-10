@@ -2,7 +2,9 @@
   "id": "islam-quran-adh-dhariyat-51-13-14-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes deniers being tested or tormented over fire.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Qui éparpillent (51:13-14)",
           "book": "Qui éparpillent",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 51:13-14",
-          "text": "13 Ce jour-là ils seront brûlés au feu.\n14 On leur dira : Subissez la peine que vous hâtiez.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "13 Le jour où ils seront éprouvés au Feu:\n14 «Goûtez à votre épreuve [punition]; voici ce que vous cherchiez à hâter».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/51",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/51:13",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/51/13-14?translations=31",
-              "label": "Muhammad Hamidullah · 51:13–14"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Adh-Dhariyat (51:13-14)",
           "context": {
-            "before": "11 Les menteurs qui s’égarent dans la profondeur de l’ignorance.\n12 Ils demandent quand viendra le jour de la rétribution.",
-            "after": "15 Ceux qui craignent Dieu seront au milieu des jardins et des sources,\n16 Jouissant de ce que leur Seigneur leur a donné, parce qu’ils avaient pratiqué le bien."
+            "before": "11 qui sont plongés dans l'insouciance.\n12 Ils demandent: «A quand le jour de la Rétribution?»",
+            "after": "15 Les pieux seront dans des Jardins et [parmi] des sources,\n16 recevant ce que leur Seigneur leur aura donné. Car ils ont été auparavant des bienfaisants:"
           }
         }
       ]

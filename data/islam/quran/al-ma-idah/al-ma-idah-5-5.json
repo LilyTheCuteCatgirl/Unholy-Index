@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-idah-5-5-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights"],
+  "categories": [
+    "women-rights"
+  ],
   "description": "Permits Muslim men to marry chaste Jewish and Christian women without stating reciprocal permission for women.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La Table (5:5)",
           "book": "La Table",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 5:7",
-          "text": "Aujourd’hui on vous a permis tout ce qui est bon ; la nourriture de ceux qui ont reçu les Écritures est licite pour vous, et la vôtre C’est également pour eux. Il vous est permis d’épouser les filles honnêtes des croyants et de ceux qui ont reçu les Écritures avant vous, pourvu que vous leur donniez leur récompense. Vivez chastement avec elles, en vous gardant de la débauche et sans prendre de concubines. Celui qui trahira sa foi perdra le fruit de ses bonnes œuvres, et sera dans l’autre monde au nombre des malheureux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "«Vous sont permises, aujourd'hui, les bonnes nourritures. Vous est permise la nourriture des gens du Livre, et votre propre nourriture leur est permise. (Vous sont permises) les femmes vertueuses d'entre les croyantes, et les femmes vertueuses d'entre les gens qui ont reçu le Livre avant vous, si vous leur donnez leur mahr avec contrat de mariage, non en débauchés ni en preneurs d'amantes. Et quiconque abjure la foi, alors vaine devient son action, et il sera dans l'au-delà, du nombre des perdants",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:5",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/5/5?translations=31",
-              "label": "Muhammad Hamidullah · 5:5"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'idah (5:5)",
           "context": {
-            "before": "5 Aujourd’hui j’ai parfait votre religion et mis le comble à mes bienfaits pour vous. Il m’a plu de vous donner l’islam pour religion. Celui qui cédant à la nécessité de la faim, et sans dessein de mal faire, aura transgressé nos dispositions, celui-là sera absous, car Dieu est indulgent et miséricordieux.\n6 Ils te demanderont ce qui leur est permis. Réponds-leur : Les choses bonnes vous sont permises. La proie des animaux de chasse que vous aurez dressés à la manière des chiens, d’après la science que vous avez reçue de Dieu, vous est permise. Mangez ce qu’ils vous auront procuré en invoquant le nom de Dieu. Craignez-le, car il est prompt à faire rendre compte.",
-            "after": "8 Ô croyants ! quand vous vous disposez à faire la prière, lavez-vous le visage et les mains jusqu’au coude ; essuyez-vous la tête et les pieds jusqu’aux talons.\n9 Purifiez-vous après la cohabitation avec vos épouses ; mais lorsque vous êtes malades ou en voyage, lorsque vous venez de satisfaire vos besoins naturels, et lorsque vous aurez eu commerce avec une femme, si vous ne trouvez pas d’eau, frottez-vous le visage et les mains avec du sable fin et pur. Dieu ne veut vous Imposer aucune charge ; mais il veut vous rendre purs et mettre le comble à ses bienfaits, afin que vous lui soyez reconnaissants."
+            "before": "3 Vous sont interdits la bête trouvée morte, le sang, la chair de porc, ce sur quoi on a invoqué un autre nom que celui d'Allah, la bête étouffée, la bête assommée ou morte d'une chute ou morte d'un coup de corne, et celle qu'une bête féroce a dévorée - sauf celle que vous égorgez avant qu'elle ne soit morte -. (Vous sont interdits aussi la bête) qu'on a immolée sur les pierres dressées, ainsi que de procéder au partage par tirage au sort au moyen de flèches. Car cela est perversité. Aujourd'hui, les mécréants désespèrent (de vous détourner) de votre religion: ne les craignez donc pas et craignez-Moi. Aujourd'hui, J'ai parachevé pour vous votre religion, et accompli sur vous Mon bienfait. Et J'agrée l'Islam comme religion pour vous. Si quelqu'un est contraint par la faim, sans inclination vers le péché... alors, Allah est Pardonneur et Miséricordieux.\n4 Ils t'interrogent sur ce qui leur est permis. Dis: «Vous sont permises les bonnes nourritures, ainsi que ce que capturent les carnassiers que vous avez dressés, en leur apprenant ce qu'Allah vous a appris. Mangez donc de ce qu'elles capturent pour vous et prononcez dessus le nom d'Allah. Et craignez Allah. Car Allah est, certes, prompt dans les comptes.",
+            "after": "6 O les croyants! Lorsque vous vous levez pour la Salât, lavez vos visages et vos mains jusqu'aux coudes; passez les mains mouillées sur vos têtes; et lavez-vous les pieds jusqu'aux chevilles. Et si vous êtes pollués «junub», alors purifiez-vous (par un bain); mais si vous êtes malades, ou en voyage, ou si l'un de vous revient du lieu où il a fait ses besoins ou si vous avez touché aux femmes et que vous ne trouviez pas d'eau, alors recourez à la terre pure, passez-en sur vos visages et vos mains. Allah ne veut pas vous imposer quelque gêne, mais Il veut vous purifier et parfaire sur vous Son bienfait. Peut-être serez-vous reconnaissants.\n7 Et rappelez-vous le bienfait d'Allah sur vous, ainsi que l'alliance qu'Il a conclue avec vous, quand vous avez dit: «Nous avons entendu et nous avons obéi». Et craignez Allah. Car Allah connaît parfaitement le contenu des cœurs."
           }
         }
       ]

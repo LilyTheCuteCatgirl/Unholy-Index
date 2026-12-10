@@ -2,7 +2,9 @@
   "id": "islam-quran-al-qamar-54-1-2-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Describes the moon splitting and people dismissing a sign as magic.",
   "explanation": "The passage announces the approach of the Hour and the splitting of the moon, then describes people turning away from a sign and calling it magic.",
   "passages": [
@@ -33,22 +35,22 @@
           "reference": "La lune (54:1-2)",
           "book": "La lune",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 54:1-2",
-          "text": "1 L’heure s’approcha, et la LUNE se tendit ;\n2 Mais les infidèles, tout en voyant un miracle, se détournent et disent : C’est une magie continuelle.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 L'Heure approche et la Lune s'est fendue.\n2 Et s'ils voient un prodige, ils s'en détournent et disent: «Une magie persistante».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/54:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/54/1-2?translations=31",
-              "label": "Muhammad Hamidullah · 54:1–2"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Qamar (54:1-2)",
           "context": {
-            "after": "3 Et ils ont traité ces avertissements de mensonges : ils ont suivi leurs appétits, mais toute chose est fixée invariablement.\n4 On leur a cependant fait entendre des récits on il y avait de quoi les saisir de terreur."
+            "after": "3 Et ils [le] traitent de mensonge et suivent leurs propres impulsions, or chaque chose arrivera à son terme [et son but].\n4 Ils ont pourtant reçu comme nouvelles de quoi les empêcher (du mal);"
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-hadid-57-13-15-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes hypocrites separated from believers by a wall and told no ransom will be accepted.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le fer (57:13-15)",
           "book": "Le fer",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 57:13-14",
-          "text": "13 Ce jour-là les hypocrites, hommes et femmes, diront aux croyants : Regardez-nous ; attendez un instant que nous vous empruntions quelques parcelles de votre lumière ; mais on leur dira : Retournez sur la terre et demandez-en là. Entre eux s’élèvera une muraille qui aura une porte, en dedans de laquelle siégera la Miséricorde, en dehors et en face le Supplice. Les hypocrites crieront aux croyants : N’avons-nous pas été avec vous ? — Oui, répondront ceux-ci, mais vous vous laissiez aller à la tentation en attendant le moment propice ; vous vous êtes jetés dans le doute, et les vanités du monde vous ont aveuglés, jusqu’à ce que l’arrêt de Dieu vint s’accomplir. Le Séducteur vous a aveuglés sur Dieu.\n14 Aujourd’hui on ne recevra plus de rançon ni de vous ni des infidèles. Le feu sera votre demeure : voilà ce que vous avez gagné. Quelle affreuse fin !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "13 Le jour où les hypocrites, hommes et femmes, diront à ceux qui croient: «Attendez que nous empruntions [un peu] de votre lumière». Il sera dit: «Revenez en arrière, et cherchez de la lumière». C'est alors qu'on éleva entre eux une muraille ayant une porte dont l'intérieur contient la miséricorde, et dont la face apparente a devant elle le châtiment [l'Enfer].\n14 «N'étions-nous pas avec vous?» leur crieront-ils. «Oui, répondront [les autres] mais vous vous êtes laissés tenter, vous avez comploté (contre les croyants) et vous avez douté et de vains espoirs vous ont trompés, jusqu'à ce que vînt l'ordre d'Allah. Et le séducteur [le diable] vous a trompés au sujet d'Allah.\n15 Aujourd'hui donc, on n'acceptera de rançon ni de vous ni de ceux qui ont mécru. Votre asile est le Feu: c'est lui qui est votre compagnon inséparable. Et quelle mauvaise destination!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/57",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/57:13",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/57/13-15?translations=31",
-              "label": "Muhammad Hamidullah · 57:13–15"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Hadid (57:13-15)",
           "context": {
-            "before": "11 Qui est-ce qui fera à Dieu un prêt généreux, pour que Dieu le lui porte au double, et lui donne en sus une récompense généreuse ?\n12 Un jour tu verras les croyants, hommes et femmes ; leur lumière courra devant eux, et à leur droite. Aujourd’hui, leur dira-t-on, nous vous annonçons une heureuse nouvelle, celle des jardins baignés de cours d’eau, et où vous resterez éternellement. C’est un bonheur immense.",
-            "after": "15 Le temps n’est-il pas déjà venu pour les croyants d’humilier leurs cœurs devant l’avertissement de Dieu et devant le Livre de la vérité qu’il a envoyé ? Qu’ils ne ressemblent pas à ceux qui avaient précédemment reçu le Livre, dont les cœurs s’endurcissent avec le temps, et parmi lesquels une grande partie sont des pervers.\n16 Sache que Dieu rend la vie à la terre morte. Nous vous avons déjà expliqué ces miracles, afin que vous les compreniez."
+            "before": "11 Quiconque fait à Allah un prêt sincère, Allah le lui multiplie, et il aura une généreuse récompense.\n12 Le jour où tu verras les croyants et les croyantes, leur lumière courant devant eux et à leur droite; (on leur dira): «Voici une bonne nouvelle pour vous, aujourd'hui: des Jardins sous lesquels coulent les ruisseaux pour y demeurer éternellement». Tel est l'énorme succès.",
+            "after": "16 Le moment n'est-il pas venu pour ceux qui ont cru, que leurs cœurs s'humilient à l'évocation d'Allah et devant ce qui est descendu de la vérité [le Coran]? Et de ne point être pareils à ceux qui ont reçu le Livre avant eux. Ceux-ci trouvèrent le temps assez long et leurs cœurs s'endurcirent, et beaucoup d'entre eux sont pervers.\n17 Sachez qu'Allah redonne la vie à la terre une fois morte. Certes, Nous vous avons exposé les preuves clairement afin que vous raisonniez."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-infitar-82-14-16-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes the wicked entering hell and not being absent from it.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le ciel qui se fend (82:14-16)",
           "book": "Le ciel qui se fend",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 82:14-16",
-          "text": "14 Et certes, les libertins seront dans l’enfer.\n15 Au jour de la rétribution, ils seront brûlés au feu.\n16 Ils ne pourront s’y soustraire.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "14 et les libertins seront, certes, dans une fournaise\n15 où ils brûleront, le jour de la Rétribution\n16 incapables de s'en échapper.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/82",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/82:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/82/14-16?translations=31",
-              "label": "Muhammad Hamidullah · 82:14–16"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Infitar (82:14-16)",
           "context": {
-            "before": "12 Ils savent ce que vous faites.\n13 Certes, les justes seront dans le séjour des délices,",
-            "after": "17 Qu’est-ce qui te fera connaître ce que c’est que le jour de la rétribution ?\n18 Encore une fois, qu’est-ce qui te fera connaitre ce que c’est que le jour de la rétribution ?"
+            "before": "12 qui savent ce que vous faites.\n13 Les bons seront, certes, dans un [jardin] de délice,",
+            "after": "17 Et qui te dira ce qu'est le jour de la Rétribution?\n18 Encore une fois, qui te dira ce qu'est le jour de la Rétribution?"
           }
         }
       ]

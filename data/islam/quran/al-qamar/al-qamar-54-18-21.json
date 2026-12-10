@@ -2,7 +2,9 @@
   "id": "islam-quran-al-qamar-54-18-21-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes a violent wind destroying the people of Ad.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La lune (54:18-21)",
           "book": "La lune",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 54:18-21",
-          "text": "18 Ad a traité la vérité d’imposture. Eh bien ! quels ont été notre châtiment et nos menaces ?\n19 Nous envoyâmes contre eux (les Adites) un vent impétueux dans un jour néfaste, soufflant sans relâche.\n20 Il enlevait les hommes comme des chicots de palmier arrachés avec violence.\n21 Eh bien ! quels ont été notre châtiment et nos menaces ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "18 Les 'Aad ont traité de menteur (leur Messager). Comment furent Mon châtiment et Mes avertissements?\n19 Nous avons envoyé contre eux un vent violent et glacial, en un jour néfaste et interminable;\n20 il arrachait les gens comme des souches de palmiers déracinés.\n21 Comment furent Mon châtiment et Mes avertissements?",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/54:18",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/54/18-21?translations=31",
-              "label": "Muhammad Hamidullah · 54:18–21"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Qamar (54:18-21)",
           "context": {
-            "before": "17 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?",
-            "after": "22 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?"
+            "before": "17 En effet, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir?",
+            "after": "22 En effet, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir?"
           }
         }
       ]

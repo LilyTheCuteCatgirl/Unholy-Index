@@ -2,9 +2,11 @@
   "id": "islam-quran-at-tariq-86-5-7-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["scientific-error"],
+  "categories": [
+    "scientific-error"
+  ],
   "description": "The passage asks people to consider their origin and describes a fluid coming from between the loins and the ribs.",
-  "explanation": "Pickthall places the fluid between the loins and ribs. Kazimirski describes a drop emerging from the loins and the bones of the chest. Sperm are produced in the testes, and most seminal fluid comes from the seminal vesicles and prostate.",
+  "explanation": "Pickthall and Hamidullah describe a fluid emerging between the loins and ribs. If read as a description of semen production, this raises an anatomical issue: sperm are produced in the testes, and most seminal fluid comes from the seminal vesicles and prostate.",
   "sources": [
     {
       "url": "https://my.clevelandclinic.org/health/body/semen",
@@ -33,30 +35,30 @@
   ],
   "translations": {
     "fr": {
-      "description": "Le passage invite l’être humain à considérer son origine et décrit un liquide sortant d’entre les reins et les os de la poitrine.",
-      "explanation": "Pickthall situe le liquide entre les reins et les côtes. Kazimirski décrit une goutte sortant des reins et des os de la poitrine. Les spermatozoïdes sont produits dans les testicules, et l’essentiel du liquide séminal provient des vésicules séminales et de la prostate.",
+      "description": "Le passage évoque l’origine de l’être humain et situe la sortie d’un liquide entre les lombes et les côtes.",
+      "explanation": "Pickthall et Hamidullah situent la sortie du liquide entre les lombes et les côtes. Si le passage est compris comme une description de la production du sperme, cette localisation pose problème : les spermatozoïdes sont produits dans les testicules et l’essentiel du liquide séminal provient des vésicules séminales et de la prostate.",
       "passages": [
         {
           "reference": "L’étoile nocturne (86:5-7)",
           "book": "L’étoile nocturne",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 86:5-7",
-          "text": "5 Que l’homme considère de quoi il a été créé :\n6 D’une goutte d’eau répandue,\n7 Sortie des reins et des os de la poitrine.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "5 Que l'homme considère donc de quoi il a été créé.\n6 Il a été créé d'une giclée d'eau\n7 sortie d'entre les lombes et les côtes.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/86",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/86:5",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/86/5-7?translations=31",
-              "label": "Muhammad Hamidullah · 86:5–7"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tariq (86:5-7)",
           "context": {
-            "before": "3 C’est l’étoile qui lance des dards.\n4 Toute rame a un gardien qui la surveille.",
-            "after": "8 Certainement Dieu peut le ressusciter,\n9 Le jour ou tout ce qui est caché sera dévoilé,"
+            "before": "3 C'est l'étoile vivement brillante.\n4 Il n'est pas d'âme qui n'ait sur elle un gardien.",
+            "after": "8 Allah est certes capable de le ressusciter.\n9 Le jour où les cœurs dévoileront leurs secrets,"
           }
         }
       ]

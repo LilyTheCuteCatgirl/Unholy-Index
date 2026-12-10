@@ -2,7 +2,9 @@
   "id": "islam-quran-al-muzzammil-73-12-13-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes shackles, blazing fire, choking food and painful punishment.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’enveloppé (73:12-13)",
           "book": "L’enveloppé",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 73:12-13",
-          "text": "12 Nous avons pour eux de lourdes chaînes et un brasier ardent,\n13 Un repas qui les suffoquera, et un supplice douloureux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "12 Nous avons [pour eux] lourdes chaînes et Enfer,\n13 et nourriture à faire suffoquer, et châtiment douloureux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/73",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/73:12",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/73/12-13?translations=31",
-              "label": "Muhammad Hamidullah · 73:12–13"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Muzzammil (73:12-13)",
           "context": {
-            "before": "10 Supporte avec patience les discours des infidèles, et sépare-toi d’eux d’une manière convenable.\n11 Laisse-moi seul aux prises avec les incrédules qui jouissent des biens de ce monde. Accords-leur un peu de répit.",
-            "after": "14 Le jour on la terre sera ébranlée et les montagnes aussi, les montagnes deviendront des amas de sable dispersé.\n15 Nous vous avons envoyé un apôtre chargé de témoigner contre vous, ainsi que nous en avions envoyé un auprès de Pharaon."
+            "before": "10 Et endure ce qu'ils disent; et écarte-toi d'eux d'une façon convenable.\n11 Et laisse-moi avec ceux qui crient au mensonge et qui vivent dans l'aisance; et accorde-leur un court répit:",
+            "after": "14 Le jour où la terre et les montagnes trembleront, tandis que les montagnes deviendront comme une dune de sable dispersée.\n15 Nous vous avons envoyé un Messager pour être témoin contre vous, de même que Nous avions envoyé un Messager à Pharaon."
           }
         }
       ]

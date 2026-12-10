@@ -2,7 +2,9 @@
   "id": "islam-quran-ali-imran-3-10-12-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes disbelievers as fuel for the fire and destined for hell.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La famille d’Imran (3:10-12)",
           "book": "La famille d’Imran",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 3:8-10",
-          "text": "8 Pour les infidèles, leurs richesses ni leurs enfants ne sauraient leur servir nullement comme équivalent de Dieu ; ils seront l’aliment du feu.\n9 Tel a été le sort des gens de Pharaon et de ceux qui l’ont précédé. Ils ont traité nos signes de mensonges. Dieu les a saisis pour leurs péchés, et il est terrible dans ses châtiments.\n10 Dis aux incrédules : Bientôt vous serez vaincus et rassemblés dans la géhenne. Quel affreux séjour !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "10 Ceux qui ne croient pas, ni leurs biens ni leurs enfants ne les mettront aucunement à l' abri de la punition d'Allah. Ils seront du combustible pour le Feu,\n11 comme les gens de Pharaon et ceux qui vécurent avant eux. Ils avaient traité de mensonges Nos preuves. Allah les saisit donc, pour leurs péchés. Et Allah est dur en punition.\n12 Dis à ceux qui ne croient pas: «Vous serez vaincus bientôt; et vous serez rassemblés vers l'Enfer. Et quel mauvais endroit pour se reposer!»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/3/10-12?translations=31",
-              "label": "Muhammad Hamidullah · 3:10–12"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ali 'Imran (3:10-12)",
           "context": {
-            "before": "6 Seigneur ! ne permets point à nos cœurs de dévier de la droite voie, quand tu nous y as dirigés une fois. Accorde-nous ta miséricorde, car tu es le dispensateur suprême.\n7 Seigneur ! tu rassembleras le genre humain dans le jour au sujet duquel il n’y a point de doute. Certes, Dieu ne manque point à ses promesses.",
-            "after": "11 Dans ces deux troupes qui en vinrent aux mains, l’une combattant dans la voie de Dieu, l’autre infidèle, il y avait un signe pour vous. Les infidèles semblaient voir de leurs yeux deux fois autant d’ennemis ; mais c’est Dieu qui appuyait de son secours celui qu’il voulait. Certes il y avait dans ceci un avertissement pour les hommes clairvoyants.\n12 L’amour des plaisirs, tels que les femmes, les enfants, les trésors entassés d’or et d’argent, les chevaux portant des marques imprimées, les troupeaux, les campagnes, tout cela paraît beau aux hommes, mais ce ne sont que des jouissances temporaires de ce monde ; mais la belle retraite est auprès de Dieu."
+            "before": "8 «Seigneur! Ne laisse pas dévier nos cœurs après que Tu nous aies guidés; et accorde-nous Ta miséricorde. C'est Toi, certes, le Grand Donateur!\n9 Seigneur! C'est Toi qui rassembleras les gens, un jour - en quoi il n'y a point de doute - Allah, vraiment, ne manque jamais à Sa promesse.»",
+            "after": "13 Il y eut déjà pour vous un signe dans ces deux troupes qui s'affrontèrent: l'une combattait dans le sentier d'Allah; et l'autre, était mécréante. Ces derniers voyaient (les croyants) de leurs propres yeux, deux fois plus nombreux qu'eux-mêmes. Or Allah secourt qui Il veut de Son aide. Voilà bien là un exemple pour les doués de clairvoyance!\n14 On a enjolivé aux gens l'amour des choses qu'ils désirent: femmes, enfants, trésors thésaurisés d'or et d'argent, chevaux marqués, bétail et champs; tout cela est l'objet de jouissance pour la vie présente, alors que c'est près d'Allah qu'il y a bon retour."
           }
         }
       ]

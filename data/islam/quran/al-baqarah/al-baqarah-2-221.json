@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-221-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Prohibits specified marriages between believers and polytheists.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:221)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:220-221",
-          "text": "220 N’épousez point les femmes idolâtres tant qu’elles n’auront pas cru. Une esclave croyante vaut mieux qu’une femme libre idolâtre, quand même celle-ci vous plairait davantage. Ne donnez point vos filles aux idolâtres tant qu’ils n’auront pas cru. Un esclave croyant vaut mieux qu’un incrédule libre, quand même il vous plairait davantage.\n221 Les infidèles vous appellent au feu, et Dieu vous invite au paradis et au pardon s’il le veut ; il explique ses enseignements aux hommes, afin qu’ils les méditent.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et n'épousez pas les femmes associatrices tant qu'elles n'auront pas la foi, et certes, une esclave croyante vaut mieux qu'une associatrice même si elle vous enchante. Et ne donnez pas d'épouses aux associateurs tant qu'ils n'auront pas la foi, et certes, un esclave croyant vaut mieux qu'un associateur même s'il vous enchante. Car ceux-là [les associateurs] invitent au Feu; tandis qu'Allah invite, de par Sa Grâce, au Paradis et au pardon Et Il expose aux gens Ses enseignements afin qu'ils se souviennent!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:221",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/221?translations=31",
-              "label": "Muhammad Hamidullah · 2:221"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:221)",
           "context": {
-            "before": "218 Sur ce monde et sur l’autre. Ils t’interrogeront sur les orphelins. Dis-leur : Leur faire du bien est une belle action.\n219 Dès que vous vous mêlez à eux, ils sont vos frères : Dieu sait distinguer celui qui fait le mal de celui qui fait le bien. Il peut vous affliger s’il le veut, car il est puissant et sage.",
-            "after": "222 Ils t’interrogeront sur les règles des femmes. Dis-leur : C’est un inconvénient. Séparez-vous de vos épouses pendant ce temps, et n’en approchez que lorsqu’elles seront purifiées. Lorsqu’elles seront purifiées, voyez-les comme Dieu vous l’a ordonné. Il aime ceux qui se repentent, il aime ceux qui cherchent à se conserver purs.\n223 Vos femmes sont votre champ. Allez à votre champ comme vous voudrez, mais faites auparavant quelque chose en faveur de vos âmes. Craignez Dieu, et sachez qu’un jour vous serez en sa présence. Et toi, Ô Mohammed ! annonce aux croyants d’heureuses nouvelles."
+            "before": "219 Ils t'interrogent sur le vin et les jeux de hasard. Dis: «Dans les deux il y a un grand péché et quelques avantages pour les gens; mais dans les deux, le péché est plus grand que l'utilité». Et ils t'interrogent: «Que doit-on dépenser (en charité)?» Dis: «L'excédent de vos biens.» Ainsi, Allah vous explique Ses versets afin que vous méditiez\n220 sur ce monde et sur l'au-delà! Et ils t'interrogent au sujet des orphelins. Dis: «Leur faire du bien est la meilleure action. Si vous vous mêlez à eux, ce sont alors vos frères [en religion]. Allah distingue celui qui sème le désordre de celui qui fait le bien. Et si Allah avait voulu, Il vous aurait accablés. Certes Allah est Puissant et Sage.",
+            "after": "222 - Et ils t'interrogent sur la menstruation des femmes. - Dis: «C'est un mal. Eloignez-vous donc des femmes pendant les menstrues, et ne les approchez que quand elles sont pures. Quand elles se sont purifiées, alors cohabitez avec elles suivant les prescriptions d'Allah car Allah aime ceux qui se repentent, et Il aime ceux qui se purifient».\n223 Vos épouses sont pour vous un champ de labour; allez à votre champ comme [et quand] vous le voulez et œuvrez pour vous-mêmes à l'avance. Craignez Allah et sachez que vous Le rencontrerez. Et fais gracieuse annonce aux croyants!"
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-ali-imran-3-85-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Declares that a religion other than Islam will not be accepted in the hereafter.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La famille d’Imran (3:85)",
           "book": "La famille d’Imran",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 3:79",
-          "text": "Quiconque désire un autre culte que la résignation à la volonté de Dieu (islam), ce culte ne sera point reçu de lui, et il sera dans l’autre monde du nombre des malheureux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et quiconque désire une religion autre que l'Islam, ne sera point agréé, et il sera, dans l'au-delà, parmi les perdants.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:85",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/3/85?translations=31",
-              "label": "Muhammad Hamidullah · 3:85"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ali 'Imran (3:85)",
           "context": {
-            "before": "77 Désirent-ils une autre religion que celle de Dieu, pendant que tout ce qui est dans les cieux et sur la terre se soumet à ses ordres de gré ou de force, et que tout doit un jour retourner à lui ?\n78 Dis : Nous croyons en Dieu, à ce qu’il nous a envoyé, à ce qu’il a révélé à Abraham, Ismaël, Jacob, et aux douze tribus ; nous croyons aux livres saints que Moïse, Jésus et les prophètes ont reçus du ciel ; nous ne mettons aucune différence entre eux, nous sommes résignés à la volonté de Dieu (nous sommes musulmans.)",
-            "after": "80 Comment Dieu dirigerait-il dans le sentier droit ceux qui, après avoir cru et rendu témoignage à la vérité de l’apôtre, après avoir été témoins des signes, retournent à l’infidélité ? Dieu ne conduit point les pervers.\n81 Leur récompense sera la malédiction de Dieu, des anges et de tous les hommes."
+            "before": "83 Désirent-ils une autre religion que celle d'Allah, alors que se soumet à Lui, bon gré, mal gré, tout ce qui existe dans les cieux et sur la terre, et que c'est vers Lui qu'ils seront ramenés?\n84 Dis: «Nous croyons en Allah, à ce qu'on a fait descendre sur nous, à ce qu'on a fait descendre sur Abraham, Ismaël, Isaac, Jacob et les Tribus, et à ce qui a été apporté à Moïse, à Jésus et aux prophètes, de la part de leur Seigneur: nous ne faisons aucune différence entre eux; et c'est à Lui que nous sommes Soumis».",
+            "after": "86 Comment Allah guiderait-Il des gens qui n'ont plus la foi après avoir cru et témoigné que le Messager est véridique, et après que les preuves leur sont venues? Allah ne guide pas les gens injustes.\n87 Ceux là, leur rétribution sera qu'ils auront sur eux la malédiction d'Allah, des Anges et de tous les êtres humains."
           }
         }
       ]

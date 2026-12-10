@@ -2,7 +2,10 @@
   "id": "islam-quran-an-nisa-4-24-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["sexual-slavery-forced-marriage-and-sexual-violence", "slavery"],
+  "categories": [
+    "sexual-slavery-forced-marriage-and-sexual-violence",
+    "slavery"
+  ],
   "description": "The verse prohibits relations with married women but makes an exception for female captives held as slaves.",
   "passages": [
     {
@@ -32,23 +35,23 @@
           "reference": "Les femmes (4:24)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:28",
-          "text": "Il vous est défendu d’épouser des femmes mariées, excepté celles qui seraient tombées entre vos mains comme esclaves : C’est la loi de Dieu à votre égard. Il vous est permis, du reste, d’aller au-delà si vous désirez y employer vos biens ; mais toujours vivant avec réserve et sans vous livrer à la débauche. Donnez à celle avec laquelle vous avez cohabité la dot promise, ceci est obligatoire. Il n’y a aucun crime de faire des conventions en sus de ce que la loi prescrit. Dieu est savant et sage.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "et, parmi les femmes, les dames (qui ont un mari), sauf si elles sont vos esclaves en toute propriété. Prescription d'Allah sur vous! A part cela, il vous est permis de les rechercher, en vous servant de vos biens et en concluant mariage, non en débauchés. Puis, de même que vous jouissez d'elles, donnez-leur leur mahr comme une chose due. Il n'y a aucun péché contre vous à ce que vous concluez un accord quelconque entre vous après la fixation du mahr Car Allah est, certes, Omniscient et Sage.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:24",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/24?translations=31",
-              "label": "Muhammad Hamidullah · 4:24"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:24)",
           "context": {
-            "before": "26 N’épousez pas les femmes qui ont été les épouses de vos pères ; c’est une turpitude, c’est une abomination et un mauvais usage : toutefois laissez subsister ce qui est déjà accomplit\n27 Il vous est interdit d’épouser vos mères, vos filles, vos sœurs, vos tantes paternelles et maternelles, vos nièces (filles de vos frères ou de vos sœurs), vos nourrices, vos sœurs de lait, les mères de vos femmes, les filles confiées à votre tutelle et issues de femmes avec lesquelles vous auriez cohabité. Mais, si vous n’avez pas cohabité avec elles, il n’y a aucun crime à les épouser. N’épousez pas non plus les filles de vos fils que vous avez engendrés, ni deux sœurs. Si le fait est accompli, Dieu sera indulgent et miséricordieux.",
-            "after": "29 Celui qui ne sera pas assez riche pour épouser des femmes honnêtes et croyantes, prendra des esclaves croyantes. Dieu connaît votre foi. Vous venez tous les uns des autres (et d’Adam, le père commun). N’épousez les esclaves qu’avec la permission de leurs maîtres. Dotez-les équitablement. Qu’elles soient chastes, qu’elles évitent la débauche, et qu’elles n’aient point d’amants.\n30 Si après le mariage elles commettent l’adultère, qu’on leur inflige la moitié de la peine prononcée contre les femmes libres. Cette loi est établie en faveur de celui qui craint de pécher en restant célibataire. Mais si vous vous absteniez, cela serait plus méritoire. Dieu est indulgent et miséricordieux."
+            "before": "22 Et n'épousez pas les femmes que vos pères ont épousées, exception faite pour le passé. C'est une turpitude, une abomination, et quelle mauvaise conduite!\n23 Vous sont interdites vos mères, filles, sœurs, tantes paternelles et tantes maternelles, filles d'un frère et filles d'une sœur, mères qui vous ont allaités, sœurs de lait, mères de vos femmes, belles-filles sous votre tutelle et issues des femmes avec qui vous avez consommé le mariage; si le mariage n'a pas été consommé, ceci n'est pas un péché de votre part; les femmes de vos fils nés de vos reins; de même que deux sœurs réunies - exception faite pour le passé. Car vraiment Allah est Pardonneur et Miséricordieux;",
+            "after": "25 Et quiconque parmi vous n'a pas les moyens pour épouser des femmes libres (non esclaves) croyantes, eh bien (il peut épouser) une femme parmi celles de vos esclaves croyantes. Allah connaît mieux votre foi, car vous êtes les uns des autres (de la même religion). Et épousez-les avec l'autorisation de leurs maîtres (Waliy) et donnez-leur un mahr convenable; (épousez-les) étant vertueuses et non pas livrées à la débauche ni ayant des amants clandestins. Si, une fois engagées dans le mariage, elles commettent l'adultère, elles reçoivent la moitié du châtiment qui revient aux femmes libres (non esclaves) mariées. Ceci est autorisé à celui d'entre vous qui craint la débauche; mais ce serait mieux pour vous d'être endurant. Et Allah est Pardonneur et Miséricordieux.\n26 Allah veut vous éclairer, vous montrer les voies des hommes d'avant vous, et aussi accueillir votre repentir. Et Allah est Omniscient et Sage."
           }
         }
       ]

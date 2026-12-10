@@ -2,7 +2,9 @@
   "id": "islam-quran-al-anfal-8-14-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Warns of punishment in the Fire in a passage about battle.",
   "passages": [
     {
@@ -28,15 +30,19 @@
           "reference": "Le Butin (8:14)",
           "book": "Le Butin",
           "work": "Coran",
-          "version": "Kazimirski (1869)",
-          "text": "Telle est votre rétribution, souffrez-la ; le feu est préparé pour les infidèles.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Voilà (votre sort); goûtez-le donc! Et aux mécréants le châtiment du Feu (sera réservé).",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
-              "label": "Kazimirski — Wikisource"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/8:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Anfal (8:14)"
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-mujadilah-58-17-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Assigns enduring fire to the condemned despite their wealth and children.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La plaideuse (58:17)",
           "book": "La plaideuse",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 58:18",
-          "text": "Ni leurs richesses ni leurs enfants ne leur serviront de rien auprès de Dieu ; ils seront les victimes d’un feu éternel.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ni leurs biens, ni leurs enfants ne leur seront d'aucune utilité contre la [punition] d'Allah. Ce sont les gens du Feu où ils demeureront éternellement.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/58",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/58:17",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/58/17?translations=31",
-              "label": "Muhammad Hamidullah · 58:17"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mujadilah (58:17)",
           "context": {
-            "before": "16 Dieu leur a préparé un châtiment terrible, car leurs œuvres sont détestables.\n17 Ils se couvrent du manteau de leur prétendue foi, et éloignent les autres du sentier de Dieu ; mais un châtiment ignominieux les attend.",
-            "after": "19 Le jour où Dieu les ressuscitera tous, ils jureront, comme ils jurent devant vous, qu’ils croyaient ; ils s’imagineront que cela leur servira d’appui. Oh ! qu’ils sont menteurs !\n20 Satan s’est emparé d’eux et leur a fait perdre le souvenir de Dieu. Ils forment le parti de Satan ; c’est le parti de Satan qui est perdu."
+            "before": "15 Allah leur a préparé un dur châtiment. Ce qu'ils faisaient alors était très mauvais.\n16 Prenant leurs serments comme boucliers, ils obstruent le chemin d'Allah. Ils auront donc un châtiment avilissant.",
+            "after": "18 Le jour où Allah les ressuscitera tous, ils Lui jureront alors comme ils vous jurent à vous-mêmes, pensant s'appuyer sur quelque chose de solide. Mais ce sont eux les menteurs.\n19 Le Diable les a dominés et leur a fait oublier le rappel d'Allah. Ceux-là sont le parti du Diable et c'est le parti du Diable qui sont assurément les perdants."
           }
         }
       ]

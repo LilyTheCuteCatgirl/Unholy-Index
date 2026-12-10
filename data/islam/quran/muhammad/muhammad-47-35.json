@@ -2,7 +2,9 @@
   "id": "islam-quran-muhammad-47-35-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Warns believers not to weaken and call for peace while they have the upper hand.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Mohammed (47:35)",
           "book": "Mohammed",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 47:37",
-          "text": "Ne montrez point de lâcheté, et n’appelez point les infidèles à la paix quand vous êtes1 les plus forts, et que Dieu est avec vous ; Il ne vous privera point du prix de vos œuvres.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ne faiblissez donc pas et n'appelez pas à la paix alors que vous êtes les plus hauts, qu'Allah est avec vous, et qu'Il ne vous frustrera jamais [du mérite] de vos œuvres.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/47",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/47:35",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/47/35?translations=31",
-              "label": "Muhammad Hamidullah · 47:35"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Muhammad (47:35)",
           "context": {
-            "before": "35 O croyants ! obéissez à Dieu, obéissez au prophète, ne rendez point nulles vos œuvres.\n36 Dieu n’accordera point le pardon aux Infidèles qui ont cherché à détourner les autres du chemin de Dieu, et qui sont morts dans leur infidélité.",
-            "after": "38 La vie de ce monde n’est qu’un jeu et un passe-ternes. Si vous croyez en Dieu et le craignez, il vous donnera votre récompense et ne vous demandera rien de vos biens.\n39 S’il vous les demandait, et vous pressait, vous vous montreriez avares ; alors il mettrait au grand jour votre méchanceté."
+            "before": "33 O vous qui avez cru ! Obéissez à Allah, obéissez au Messager, et ne rendez pas vaines vos œuvres.\n34 Ceux qui ont mécru et obstrué le chemin d'Allah puis sont morts tout en étant mécréants, Allah ne leur pardonnera jamais.",
+            "after": "36 La vie présente n'est que jeu et amusement; alors que si vous croyez et craignez, [Allah], Il vous accordera vos récompenses et ne vous demandera pas vos biens.\n37 S'Il vous les demandait importunément, vous deviendriez avares et Il ferait apparaître vos haines."
           }
         }
       ]

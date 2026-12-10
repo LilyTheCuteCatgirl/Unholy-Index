@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-244-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Commands fighting in God's cause.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:244)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:245",
-          "text": "Combattez dans le sentier de Dieu, et sachez que Dieu entend et sait tout.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et combattez dans le sentier d'Allah. Et sachez qu'Allah est Audient et Omniscient.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:244",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/244?translations=31",
-              "label": "Muhammad Hamidullah · 2:244"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:244)",
           "context": {
-            "before": "243 C’est ainsi que Dieu vous explique ses signes, afin que vous réfléchissiez.\n244 N’as-tu pas remarqué ceux qui, au nombre de plusieurs mille, sortirent de leur pays par crainte de la mort ? Dieu leur a dit : Mourez. Puis il les a rendus à la vie, car Dieu est plein de bonté pour les hommes ; mais la plupart ne le remercient point de ses bienfaits.",
-            "after": "246 Qui veut faire un prêt magnifique à Dieu ? Dieu le multipliera à l’infini, car Dieu restreint ou étend ses faveurs à son gré, et vous retournerez tous à lui.\n247 Rappelle-toi l’assemblée des enfants d’Israël après la mort de Moïse, lorsqu’ils dirent à un de leurs prophètes : Créez-nous un roi, et nous combattrons dans le sentier de Dieu. — Et lorsqu’on vous le commandera, leur répondit-il, ne vous y refuserez-vous pas ? — Et pourquoi ne combattrions-nous pas dans le sentier de Dieu, dirent-ils, nous qui avons été chassés de notre pays et séparés de nos enfants ? Cependant, lorsqu’on leur ordonna de marcher, ils changèrent d’avis, un petit nombre excepté. Mais Dieu connaît les méchants."
+            "before": "242 C'est ainsi qu'Allah vous explique Ses versets, afin que vous raisonniez!\n243 N'as-tu pas vu ceux qui sortirent de leurs demeures, - il y en avait des milliers -, par crainte de la mort? Puis Allah leur dit: «Mourez». Après quoi Il les rendit à la vie. Certes, Allah est Détenteur de la Faveur, envers les gens; mais la plupart des gens ne sont pas reconnaissants.",
+            "after": "245 Quiconque prête à Allah de bonne grâce, Il le lui rendra multiplié plusieurs fois. Allah restreint ou étend (Ses faveurs.) Et c'est à Lui que vous retournerez.\n246 N'as-tu pas su l'histoire des notables, parmi les enfants d'Israël, lorsqu'après Moïse ils dirent à un prophète à eux: «Désigne-nous un roi, pour que nous combattions dans le sentier d'Allah». Il dit: «Et si vous ne combattez pas, quand le combat vous sera prescrit?» Ils dirent: «Et qu'aurions-nous à ne pas combattre dans le sentier d'Allah, alors qu'on nous a expulsés de nos maisons et qu'on a capturé nos enfants?» Et quand le combat leur fut prescrit, ils tournèrent le dos, sauf un petit nombre d'entre eux. Et Allah connaît bien les injustes."
           }
         }
       ]

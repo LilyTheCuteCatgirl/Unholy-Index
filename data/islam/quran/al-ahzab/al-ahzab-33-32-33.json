@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ahzab-33-32-33-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights"],
+  "categories": [
+    "women-rights"
+  ],
   "description": "Gives Muhammad's wives special restrictions on speech, public display and remaining in their homes.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les confédérés (33:32-33)",
           "book": "Les confédérés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 33:32-33",
-          "text": "32 O femmes du prophète ! vous n’êtes point comme les autres femmes ; si vous craignez Dieu, ne montrez pas trop de complaisance dans vos paroles, de peur que l’homme dont le cœur est atteint d’une infirmité ne vienne à former sur vous des désirs coupables. Tenez toujours un langage décent.\n33 Restez tranquilles dans vos maisons, n’affectez pas le luxe des temps passés de l’ignorance ; observez les heures de la prière ; faites l’aumône ; obéissez à Dieu et à son apôtre. Dieu ne veut qu’éloigner l’abomination de vous tous, de sa famille, et vous assurer une pureté parfaite.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "32 O femmes du Prophète! Vous n'êtes comparables à aucune autre femme. Si vous êtes pieuses, ne soyez pas trop complaisantes dans votre langage, afin que celui dont le cœur est malade [l'hypocrite] ne vous convoite pas. Et tenez un langage décent.\n33 Restez dans vos foyers; et ne vous exhibez pas à la manière des femmes d'avant l'Islam (Jâhiliyah). Accomplissez la Salât, acquittez la Zakât et obéissez à Allah et à Son messager. Allah ne veut que vous débarrasser de toute souillure, ô gens de la maison [du prophète], et veut vous purifier pleinement.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:32",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/33/32-33?translations=31",
-              "label": "Muhammad Hamidullah · 33:32–33"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ahzab (33:32-33)",
           "context": {
-            "before": "30 O femmes du prophète ! si une d’entre vous se rend coupable de la turpitude qui soit prouvée, Dieu portera sa peine au double ; cela est facile à Dieu.\n31 Celle qui croira fermement en Dieu et en son apôtre, qui fera le bien, à celle-là nous porterons la récompense au double ; nous lui avons préparé une part généreuse.",
-            "after": "34 Repassez dans votre mémoire les versets du Koran que l’on récite dans vos maisons, ainsi que les enseignements de la sagesse. Certes, Dieu est bon, et il est instruis de tout.\n35 Les hommes et les femmes qui s’abandonnent entièrement à Dieu, les hommes et les femmes qui croient, les personnes pieuses des deux sexes, les personnes justes des deux sexes, les personnes des deux sexes qui supportent tout avec patience, les humbles des deux sexes, les hommes et les femmes qui font l’aumône, les personnes des deux sexes qui observent le jeûne, les personnes chastes des deux sexes, les hommes et les femmes qui se souviennent de Dieu à tout moment, tous obtiendront le pardon de Dieu et une récompense généreuse."
+            "before": "30 O femmes du Prophète! Celle d'entre vous qui commettra une turpitude prouvée, le châtiment lui sera doublé par deux fois! Et ceci est facile pour Allah.\n31 Et celle d'entre vous qui est entièrement soumise à Allah et à Son messager et qui fait le bien, Nous lui accorderons deux fois sa récompense, et Nous avons préparé pour elle une généreuse attribution.",
+            "after": "34 Et gardez dans vos mémoires ce qui, dans vos foyers, est récité des versets d'Allah et de la sagesse. Allah est Doux et Parfaitement Connaisseur.\n35 Les Musulmans et Musulmanes, croyants et croyantes, obéissants et obéissantes, loyaux et loyales, endurants et endurantes, craignants et craignantes, donneurs et donneuses d'aumône, jeûnants et jeûnantes, gardiens de leur chasteté et gardiennes, invocateurs souvent d'Allah et invocatrices: Allah a préparé pour eux un pardon et une énorme récompense."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-219-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["other-restrictions-and-discriminatory-rules"],
+  "categories": [
+    "other-restrictions-and-discriminatory-rules"
+  ],
   "description": "Describes intoxicants and gambling as containing greater sin than benefit.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:219)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:216-217",
-          "text": "216 Ils t’interrogeront sur le vin et le jeu. Dis-leur : Dans l’un comme dans l’autre il y a du mal et des avantages pour les hommes, mais le mal l’emporte sur les avantages qu’ils procurent. Ils t’interrogeront aussi sur ce qu’ils doivent dépenser en largesses.\n217 Réponds-leur : Donnez votre superflu. C’est ainsi que Dieu vous explique ses signes, afin que vous méditiez",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ils t'interrogent sur le vin et les jeux de hasard. Dis: «Dans les deux il y a un grand péché et quelques avantages pour les gens; mais dans les deux, le péché est plus grand que l'utilité». Et ils t'interrogent: «Que doit-on dépenser (en charité)?» Dis: «L'excédent de vos biens.» Ainsi, Allah vous explique Ses versets afin que vous méditiez",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:219",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/219?translations=31",
-              "label": "Muhammad Hamidullah · 2:219"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:219)",
           "context": {
-            "before": "214 Ils t’interrogeront sur le mois sacré, sur la guerre dans ce mois. Dis-leur : La guerre dans ce mois est un péché grave ; mais se détourner de la voie de Dieu, ne point croire en lui et à l’ora toire sacré, chasser de son enceinte ceux qui l’habitent, est un péché encore plus grave. La tentation de l’idolâtrie est pire que le carnage. Les infidèles ne cesseront point de vous faire la guerre tant qu’ils ne vous auront pas fait renoncer à votre religion, s’ils le peuvent Mais ceux d’entre vous qui renonceront à leur religion et mourront en état d’infidélité, ceux-là sont les hommes dont les œuvres seront en pure perte dans cette vie et dans l’autre : ce sont les hommes voués au feu, et ils y demeureront éternellement.\n215 Ceux qui abandonnent leur pays et combattent dans le sentier de Dieu peuvent espérer sa miséricorde, car il est indulgent et miséricordieux.",
-            "after": "218 Sur ce monde et sur l’autre. Ils t’interrogeront sur les orphelins. Dis-leur : Leur faire du bien est une belle action.\n219 Dès que vous vous mêlez à eux, ils sont vos frères : Dieu sait distinguer celui qui fait le mal de celui qui fait le bien. Il peut vous affliger s’il le veut, car il est puissant et sage."
+            "before": "217 Ils t'interrogent sur le fait de faire la guerre pendant les mois sacrés. - Dis: «Y combattre est un péché grave, mais plus grave encore auprès d'Allah est de faire obstacle au sentier d'Allah, d'être impie envers Celui-ci et la Mosquée sacrée, et d'expulser de là ses habitants. L'association est plus grave que le meurtre.» Or, ils ne cesseront de vous combattre jusqu'à, s'ils peuvent, vous détourner de votre religion. Et ceux qui parmi vous abjureront leur religion et mourront infidèles, vaines seront pour eux leurs actions dans la vie immédiate et la vie future. Voilà les gens du Feu: ils y demeureront éternellement.\n218 Certes, ceux qui ont cru, émigré et lutté dans le sentier d'Allah, ceux-là espèrent la miséricorde d'Allah. Et Allah est Pardonneur et Miséricordieux.",
+            "after": "220 sur ce monde et sur l'au-delà! Et ils t'interrogent au sujet des orphelins. Dis: «Leur faire du bien est la meilleure action. Si vous vous mêlez à eux, ce sont alors vos frères [en religion]. Allah distingue celui qui sème le désordre de celui qui fait le bien. Et si Allah avait voulu, Il vous aurait accablés. Certes Allah est Puissant et Sage.\n221 Et n'épousez pas les femmes associatrices tant qu'elles n'auront pas la foi, et certes, une esclave croyante vaut mieux qu'une associatrice même si elle vous enchante. Et ne donnez pas d'épouses aux associateurs tant qu'ils n'auront pas la foi, et certes, un esclave croyant vaut mieux qu'un associateur même s'il vous enchante. Car ceux-là [les associateurs] invitent au Feu; tandis qu'Allah invite, de par Sa Grâce, au Paradis et au pardon Et Il expose aux gens Ses enseignements afin qu'ils se souviennent!"
           }
         }
       ]

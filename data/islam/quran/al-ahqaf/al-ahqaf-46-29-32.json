@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ahqaf-46-29-32-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports jinn listening to revelation and returning to warn their own people.",
   "explanation": "God directs a group of jinn to listen to the Quran. They return to their people as warners, urging them to respond to God's caller.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "Alahkaf (46:29-32)",
           "book": "Alahkaf",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 46:28-31",
-          "text": "28 Un jour nous avons amené une troupe de génies pour leur faire écouter le Koran ; ils se présentèrent, et se dirent les uns aux autres : Écoutez ; et quand la lecture fut terminée, ils retournèrent apôtres au milieu de leur peuple.\n29 O notre peuple ! dirent-ils, nous avons entendu un livre descendu du ciel depuis Moïse, et qui confirme les livres antérieurs ; il conduit à la vérité et dans le sentier droit.\n30 O notre peuple ! écoutez le prédicateur de Dieu, et croyez en lui ; il effacera vos péchés et vous sauvera d’un supplice cruel.\n31 Celui qui ne répondra pas à l’appel du prédicateur de Dieu, le prédicateur de Dieu ne prévaudra pas sur la terre, et ne trouvera pas d’autre protecteur que Dieu. De tels hommes sont dans un égarement évident.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "29 (Rappelle-toi) lorsque Nous dirigeâmes vers toi une troupe de djinns pour qu'ils écoutent le Coran. Quand ils assistèrent [à sa lecture] ils dirent: «Ecoutez attentivement»... Puis, quand ce fut terminé, ils retournèrent à leur peuple en avertisseurs\n30 Ils dirent: «O notre peuple! Nous venons d'entendre un Livre qui a été descendu après Moïse, confirmant ce qui l'a précédé. Il guide vers la vérité et vers un chemin droit.\n31 O notre peuple! Répondez au prédicateur d'Allah et croyez en lui. Il [Allah] vous pardonnera une partie de vos péchés et vous protègera contre un châtiment douloureux.\n32 Et quiconque ne répond pas au prédicateur d'Allah ne saura échapper au pouvoir [d'Allah] sur terre. Et il n'aura pas de protecteurs en dehors de Lui. Ceux-là sont dans un égarement évident.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/46",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/46:29",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/46/29-32?translations=31",
-              "label": "Muhammad Hamidullah · 46:29–32"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ahqaf (46:29-32)",
           "context": {
-            "before": "27 Et pourquoi ceux qu’ils s’étaient choisis à côté de Dieu pour être leurs divinités et l’objet de leur culte, ne les ont-ils pas secourus ? Loin de là, ils ont disparu de leurs yeux. Voilà leurs impostures, voilà ce qu’ils (les infidèles) inventent.",
-            "after": "32 Ne voient-ils pas que c’est Dieu qui a créé les cieux et la terre ? Il n’a point été fatigué de leur création, et il peut ressusciter les morts ; oui, il peut tout."
+            "before": "28 Pourquoi donc ne les secourent pas, ceux qu'ils avaient pris, en dehors d'Allah, comme divinités pour [soi-disant] les rapprocher de Lui? Ceux-ci, au contraire, les abandonnèrent; telle est leur imposture et voilà ce qu'ils inventaient comme mensonges.",
+            "after": "33 Ne voient-ils pas qu'Allah qui a créé les cieux et la terre, et qui n'a pas été fatigué par leur création, est capable en vérité de redonner la vie aux morts? Mais si. Il est certes Omnipotent."
           }
         }
       ]

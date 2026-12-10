@@ -2,7 +2,9 @@
   "id": "islam-quran-at-taghabun-64-10-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Assigns enduring fire to those who disbelieve and deny divine signs.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Déception mutuelle (64:10)",
           "book": "Déception mutuelle",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 64:10",
-          "text": "Les incrédules, ceux qui traitèrent nos signes de mensonges, seront livrés au feu et y demeureront éternellement. Quel détestable voyage !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et ceux qui ont mécru et traité de mensonges Nos versets, ceux-là sont les gens du Feu où ils demeureront éternellement. Et quelle mauvaise destination!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/64",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/64:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/64/10?translations=31",
-              "label": "Muhammad Hamidullah · 64:10"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Taghabun (64:10)",
           "context": {
-            "before": "8 Croyez en Dieu et à son apôtre, et à la lumière que Dieu vous a envoyée. Dieu est instruit de toutes vos actions.\n9 Le jour où il vous rassemblera pour la journée de la réunion, ce jour-là sera celui de la DÉCEPTION MUTUELLE. Celui qui aura cru en Dieu, et fait le bien, obtiendra le pardon de ses péchés. Il sera introduit dans les jardins baignés par des cours d’eau. Ces hommes y demeureront éternellement. Ce sera un bonheur immense.",
-            "after": "11 Aucun malheur n’atteint l’homme sans la permission de Dieu. Dieu dirigera le cœur de celui qui croira en lui. Dieu voit tout.\n12 Obéissez à Dieu, écoutez son apôtre ; mais, si vous tournez le dos, notre envoyé n’en sera pas coupable : il n’est chargé que de vous prêcher ouvertement."
+            "before": "8 Croyez en Allah donc et en Son messager, ainsi qu'en la Lumière [le Coran] que Nous avons fait descendre. Et Allah est Parfaitement Connaisseur de ce que vous faites.\n9 Le jour où Il vous réunira pour le jour du Rassemblement, ce sera le jour de la grande perte. Et celui qui croit en Allah et accomplit les bonnes œuvres, Il lui effacera ses mauvaises actions et le fera entrer dans des Jardins sous lesquels coulent les ruisseaux où ils demeureront éternellement. Voilà l'énorme succès!",
+            "after": "11 Nul malheur n'atteint [l'homme] que par la permission d'Allah. Et quiconque croit en Allah, [Allah] guide son cœur. Allah est Omniscient.\n12 Obéissez à Allah et obéissez au Messager et si vous vous détournez... il n'incombe à Notre messager que de transmettre en clair (son message)."
           }
         }
       ]

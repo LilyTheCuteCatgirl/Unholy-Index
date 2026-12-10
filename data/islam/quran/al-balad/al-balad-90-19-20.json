@@ -2,7 +2,9 @@
   "id": "islam-quran-al-balad-90-19-20-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes those who reject divine signs enclosed by fire.",
   "passages": [
     {
@@ -31,22 +33,22 @@
           "reference": "Le pays (90:19-20)",
           "book": "Le pays",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 90:19-20",
-          "text": "19 Ceux qui ne croiront pas à nos signes seront les hommes de la gauche ;\n20 Au-dessus d’eux s’étendra le feu.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "19 alors que ceux qui ne croient pas en Nos versets sont les gens de la gauche.\n20 Le Feu se refermera sur eux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/90",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/90:19",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/90/19-20?translations=31",
-              "label": "Muhammad Hamidullah · 90:19–20"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Balad (90:19-20)",
           "context": {
-            "before": "17 Et qui en outre est du nombre de ceux dpi croient et se recommandent mutuellement la patience, qui se recommandent la compassion.\n18 Tous ceux-là seront les hommes de la droite du jour du jugement dernier."
+            "before": "17 Et c'est être, en outre, de ceux qui croient et s'enjoignent mutuellement l'endurance, et s'enjoignent mutuellement la miséricorde.\n18 Ceux-là sont les gens de la droite;"
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-az-zukhruf-43-74-77-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes criminals abiding in hell without relief, asking for death and being denied it.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Ornement d’or (43:74-77)",
           "book": "Ornement d’or",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 43:74-77",
-          "text": "74 Les méchants éprouveront éternellement le supplice de la géhenne.\n75 On ne le leur adoucira pas, ils seront hors de tout espoir du salut.\n76 Ce n’est pas nous qui les avons traités injustement, ils ont été iniques envers eux-mêmes.\n77 Ils crieront : O Malek ! que ton Seigneur mette un terme à nos supplices ! — Non, répondra-t-il, vous y resterez.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "74 Quant aux criminels, ils demeureront éternellement dans le châtiment de l'Enfer,\n75 qui ne sera jamais interrompu pour eux et où ils seront en désespoir.\n76 Nous ne leur avons fait aucun tort, mais c'étaient eux les injustes.\n77 et ils crieront: «O Mâlik! Que ton Seigneur nous achève!» Il dira: «En vérité, vous êtes pour y demeurer [éternellement]»!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/43",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/43:74",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/43/74-77?translations=31",
-              "label": "Muhammad Hamidullah · 43:74–77"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Az-Zukhruf (43:74-77)",
           "context": {
-            "before": "73 Vous y avez des fruits en abondance : nourrissez-vous-en.",
-            "after": "78 Nous vous apportâmes la vérité ; mais la plupart d’entre vous conçurent de la répugnance pour la vérité."
+            "before": "73 Il y aura là pour vous beaucoup de fruits dont vous mangerez».",
+            "after": "78 «Certes, Nous vous avions apporté la Vérité; mais la plupart d'entre vous détestaient la Vérité»."
           }
         }
       ]

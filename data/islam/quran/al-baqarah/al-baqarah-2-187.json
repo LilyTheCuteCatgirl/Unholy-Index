@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-187-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["other-restrictions-and-discriminatory-rules"],
+  "categories": [
+    "other-restrictions-and-discriminatory-rules"
+  ],
   "description": "Restricts sexual relations during devotional retreat in mosques.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:187)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:183",
-          "text": "Il vous est permis de vous approcher de vos femmes dans la nuit du jeûne. Elles sont votre vêtement et vous êtes le leur. Dieu sait bien que vous vous trompez vous-mêmes. Il est revenu à vous et vous a pardonné. Voyez vos femmes dans le désir de recueillir les fruits qui vous sont réservés. Il vous est permis de manger et de boire jusqu’au moment où vous pourrez déjà distinguer un fil blanc d’un fil noir. À partir de ce moment, observez strictement le jeûne jusqu’à la nuit. Pendant ce temps n’ayez aucun commerce avec vos femmes ; passez-le plutôt en actes de dévotion dans les mosquées. Telles sont les limites de Dieu. N’en approchez point, de peur de les, franchir. C’est ainsi que Dieu développe ses signes aux hommes, afin qu’ils le craignent.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "On vous a permis, la nuit d'as-Siyâm, d'avoir des rapports avec vos femmes; elles sont un vêtement pour vous et vous êtes un vêtement pour elles. Allah sait que vous aviez clandestinement des rapports avec vos femmes. Il vous a pardonné et vous a graciés. Cohabitez donc avec elles, maintenant, et cherchez ce qu'Allah a prescrit en votre faveur; mangez et buvez jusqu'à ce que se distingue, pour vous, le fil blanc de l'aube du fil noir de la nuit. Puis accomplissez le jeûne jusqu'à la nuit. Mais ne cohabitez pas avec elles pendant que vous êtes en retraite rituelle dans les mosquées. Voilà les lois d'Allah: ne vous en approchez donc pas (pour les transgresser). C'est ainsi qu'Allah expose aux hommes Ses enseignements, afin qu'ils deviennent pieux!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:187",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/187?translations=31",
-              "label": "Muhammad Hamidullah · 2:187"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:187)",
           "context": {
-            "before": "181 La lune de Ramadan, dans laquelle le Koran est descendu d’en haut pour servir de direction aux hommes, d’explication claire des préceptes, et de distinction entre le bien et le mal, c’est le temps qu’il faut jeûner. Quiconque aura aperçu cette lune se disposera aussitôt à jeûner. Celui qui sera malade ou en voyage jeûnera dans la suite un nombre de jours égal. Dieu veut votre aise, il ne veut pas votre gêne. Il veut seulement que vous accomplissiez le nombre voulu, et que vous le glorifiiez de ce qu’il vous dirige dans la droite voie ; il veut que vous soyez reconnaissants.\n182 Lorsque mes serviteurs te parleront de moi, je serai près d’eux, j’exaucerai la prière du suppliant qui m’implore ; mais qu’ils m’écoutent, qu’ils croient en moi, afin qu’ils marchent droit.",
-            "after": "184 Ne dévorez pas entre vous vos richesses en les dépensant en choses vaines ; ne les portez pas non plus aux juges dans le but de consumer injustement le bien d’autrui. Vous le savez.\n185 Ils t’interrogeront sur les nouvelles lunes. Dis-leur : Ce sont les époques fixées pour l’utilité de tous les hommes et pour marquer le pèlerinage de la Mecque. Ta piété ne consiste pas en ce que vous rentriez dans vos maisons par une ouverture pratiquée par derrière, elle consiste dans la crainte de Dieu. Entrez donc dans vos maisons par les portes d’entrée, et craignez Dieu. — Vous serez heureux."
+            "before": "185 (Ces jours sont) le mois de Ramadân au cours duquel le Coran a été descendu comme guide pour les gens, et preuves claires de la bonne direction et du discernement. Donc, quiconque d'entre vous est présent en ce mois, qu'il jeûne! Et quiconque est malade ou en voyage, alors qu'il jeûne un nombre égal d'autres jours. - Allah veut pour vous la facilité, Il ne veut pas la difficulté pour vous, afin que vous en complétiez le nombre et que vous proclamiez la grandeur d'Allah pour vous avoir guidés, et afin que vous soyez reconnaissants!\n186 Et quand Mes serviteurs t'interrogent sur Moi.. alors Je suis tout proche: Je réponds à l'appel de celui qui Me prie quand il Me prie. Qu'ils répondent à Mon appel, et qu'ils croient en Moi, afin qu'ils soient bien guidés.",
+            "after": "188 Et ne dévorez pas mutuellement et illicitement vos biens; et ne vous en servez pas pour corrompre des juges pour vous permettre de dévorer une partie des biens des gens, injustement et sciemment.\n189 Ils t'interrogent sur les nouvelles lunes - Dis: «Elles servent aux gens pour compter le temps, et aussi pour le hajj [pèlerinage]. Et ce n'est pas un acte de bienfaisance que de rentrer chez vous par l'arrière des maisons. Mais la bonté pieuse consiste à craindre Allah. Entrez donc dans les maisons par leurs portes. Et craignez Allah, afin que vous réussissiez!"
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-saba-34-14-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports Solomon's death remaining unnoticed by jinn until a creature consumes his staff.",
   "explanation": "The narrative says Solomon's death becomes apparent when a creature of the earth eats his staff and he falls down. The jinn then recognize their ignorance.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "Saba (34:14)",
           "book": "Saba",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 34:13",
-          "text": "Et lorsque nous décrétâmes qu’il mourût, ce fut un reptile de la terre qui l’apprit le premier à tous : il avait rongé son bâton qui soutenait le cadavre ; et quand celui-ci tomba, les génies reconnurent que, s’ils avaient pénétré le mystère, ils ne seraient pas restés aussi longtemps dans cette peine avilissante",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Puis, quand Nous décidâmes sa mort, il n'y eut pour les avertir de sa mort que la «bête de terre», qui rongea sa canne. Puis lorsqu'il s'écroula, il apparut de toute évidence aux djinns que s'ils savaient vraiment l'inconnu, ils ne seraient pas restés dans le supplice humiliant [de la servitude].",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/34",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/34:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/34/14?translations=31",
-              "label": "Muhammad Hamidullah · 34:14"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Saba (34:14)",
           "context": {
-            "before": "11 Nous assujettîmes le vent à Salomon. Il soufflait un mois le matin et un mois le soir. Nous fîmes couler pour lui une fontaine d’airain. Les génies travaillaient sous ses yeux, par la permission du Seigneur, et quiconque s’écartait de nos ordres était livré au supplice du brasier ardent.\n12 Ils exécutaient pour lui tous les travaux qu’il voulait, des palais, des statues, des plateaux larges comme des bassins, des chaudrons solidement étayés. O famille de David ! rendez-nous des actions de grâces. Qu’il y a peu d’hommes reconnaissants parmi mes serviteurs !",
-            "after": "14 Les habitants de SABA avaient, dans le pays qu’ils habitaient, un signe d’avertissement : deux jardins, à droite et à gauche. Nous leur dîmes : Mangez de la nourriture que vous donne votre Seigneur ; rendez-lui des actions de grâces. Vous avez une contrée charmante et un Seigneur indulgent.\n15 Mais ils se détournèrent de la vérité. Nous envoyâmes contre eux l’inondation des digues, et nous échangeâmes leurs deux jardins contre deux autres produisant des fruits amers, des tamarins et quelques fruits du petit lotus."
+            "before": "12 Et à Salomon (Nous avons assujetti) le vent, dont le parcours du matin équivaut à un mois (de marche) et le parcours du soir, un mois aussi. Et pour lui Nous avons fait couler la source de cuivre. Et parmi les djinns il y en a qui travaillaient sous ses ordres, par permission de son Seigneur. Quiconque d'entre eux, cependant, déviait de Notre ordre, Nous lui faisions goûter au châtiment de la fournaise.\n13 Ils exécutaient pour lui ce qu'il voulait: sanctuaires, statues, plateaux comme des bassins, et marmites bien ancrées. - «O famille de David, œuvrez par gratitude», alors qu'il y a eu peu de Mes serviteurs qui sont reconnaissants.",
+            "after": "15 Il y avait assurément, pour la tribu de Saba' un Signe dans leurs habitat: deux jardins, l'un à droite et l'autre à gauche. «Mangez de ce que votre Seigneur vous a attribué, et soyez-Lui reconnaissants: une bonne contrée et un Seigneur Pardonneur».\n16 Mais ils se détournèrent. Nous déchaînâmes contre eux l'inondation du Barrage, et leur changeâmes leurs deux jardins en deux jardins aux fruits amers, tamaris et quelques jujubiers."
           }
         }
       ]

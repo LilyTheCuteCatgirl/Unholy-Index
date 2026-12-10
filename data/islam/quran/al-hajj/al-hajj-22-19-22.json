@@ -2,7 +2,9 @@
   "id": "islam-quran-al-hajj-22-19-22-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes garments of fire, boiling water and iron instruments of punishment, with escape attempts thwarted.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le pèlerinage de La Mecque (22:19-22)",
           "book": "Le pèlerinage de La Mecque",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 22:20-22",
-          "text": "20 Les fidèles et les infidèles, ce sont deux adversaires qui disputent au sujet de Dieu : mais les vêtements des infidèles seront taillés de feu, et l’eau bouillante sera versée sur leurs têtes.\n21 Leurs entrailles et leur peau en seront consumées ; ils seront frappés de gourdins de fer.\n22 Toutes les fois que, transis de douleur, ils voudront s’en évader, on les y fera rentrer, et on leur criera : Subissez le supplice du feu.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "19 Voici deux clans adverses qui disputaient au sujet de leur Seigneur. A ceux qui ne croient pas, on taillera des vêtements de feu, tandis que sur leurs têtes on versera de l'eau bouillante,\n20 qui fera fondre ce qui est dans leurs ventres de même que leurs peaux.\n21 Et il y aura pour eux des maillets de fer.\n22 Toutes les fois qu'ils voudront en sortir (pour échapper) à la détresse, on les y remettra et (on leur dira): «Goûtez au châtiment de la Fournaise.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/22",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/22:19",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/22/19-22?translations=31",
-              "label": "Muhammad Hamidullah · 22:19–22"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Hajj (22:19-22)",
           "context": {
-            "before": "18 Ne vois-tu pas que tout ce qui est dans les cieux et sur fa terre adore le Seigneur, le soleil, la lune, les étoiles, les montagnes, les arbres, les animaux et une grande partie des hommes ? Le supplice est déjà résolu pour une grande partie.\n19 Et celui que Dieu rendra méprisable, qui l’honorera ? Dieu fait ce qu’il lui plaît.",
-            "after": "23 Dieu introduira les croyants qui auront pratiqué le bien dans des jardins arrosés par des cours d’eau ; ils y porteront des bracelets d’or et de perles ; ils s’y vêtiront de soie.\n24 C’est qu’ils ont été conduits pour entendre de belles paroles, et guidés dans le glorieux chemin."
+            "before": "18 N'as-tu pas vu que c'est devant Allah que se prosternent tous ceux qui sont dans les cieux et tous ceux qui sont sur la terre, le soleil, la lune, les étoiles, les montagnes, les arbres, les animaux, ainsi que beaucoup de gens? Il y en a aussi beaucoup qui méritent le châtiment. Et quiconque Allah avilit n'a personne pour l'honorer, car Allah fait ce qu'il veut.",
+            "after": "23 Certes Allah introduit ceux qui croient et font de bonnes œuvres aux Jardins sous lesquels coulent les ruisseaux. Là, ils seront parés de bracelets d'or, et aussi de perles; et leurs vêtements y seront de soie."
           }
         }
       ]

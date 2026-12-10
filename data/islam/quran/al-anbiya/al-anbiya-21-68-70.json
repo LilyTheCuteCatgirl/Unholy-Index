@@ -2,7 +2,9 @@
   "id": "islam-quran-al-anbiya-21-68-70-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports a fire becoming cool and safe for Abraham at God's command.",
   "explanation": "Abraham's opponents call for him to be burned. God commands the fire to become cool and safe for him.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "Les prophètes (21:68-70)",
           "book": "Les prophètes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 21:68-70",
-          "text": "68 — Brûlez-le ! s’écrièrent-ils, et venez au secours de nos dieux, si vous voulez faire quelque chose.\n69 Et nous, nous avons dit : O feu ! sois-lui frais ! que la paix soit sur Abraham !\n70 Ils ont voulu lui tendre des pièges ; mais nous leur avons fait perdre la partie.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "68 Ils dirent: «Brûlez-le. Secourez vos divinités si vous voulez faire quelque chose (pour elles)».\n69 Nous dîmes: «O feu, sois pour Abraham une fraîcheur salutaire».\n70 Ils voulaient ruser contre lui, mais ce sont eux que Nous rendîmes les plus grands perdants.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/21",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/21:68",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/21/68-70?translations=31",
-              "label": "Muhammad Hamidullah · 21:68–70"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Anbiya (21:68-70)",
           "context": {
-            "before": "66 Et puis ils revinrent à leurs anciennes erreurs, et dirent à Abraham : Tu sais bien que les idoles ne parlent pas.\n67 Adorerez-vous, à côté de Dieu, ce qui ne peut ni vous être utile à rien, ni vous nuire ? Honte sur vous et sur ce que vous adorez à côté de Dieu ! Ne le comprendrez-vous pas ?",
-            "after": "71 Nous le sauvâmes, ainsi que Loth, et nous le transportâmes dans un pays dont nous avions béni tous les hommes.\n72 Nous lui donnâmes Isaac et Jacob comme une faveur surérogatoire, et nous en fîmes des hommes justes."
+            "before": "66 Il dit: «Adorez-vous donc, en dehors d'Allah, ce qui ne saurait en rien vous être utile ni vous nuire non plus.\n67 Fi de vous et de ce que vous adorez en dehors d'Allah! Ne raisonnez-vous pas?»",
+            "after": "71 Et Nous le sauvâmes, ainsi que Lot, vers une terre que Nous avions bénie pour tout l'univers.\n72 Et Nous lui donnâmes Isaac et, de surcroît Jacob, desquels Nous fîmes des gens de bien."
           }
         }
       ]

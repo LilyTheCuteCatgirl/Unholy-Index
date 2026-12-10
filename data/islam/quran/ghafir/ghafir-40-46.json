@@ -2,7 +2,9 @@
   "id": "islam-quran-ghafir-40-46-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes Pharaoh's people exposed to fire morning and evening before final punishment.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le croyant (40:46)",
           "book": "Le croyant",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 40:49",
-          "text": "C’est le feu où on la mène le matin et le soir, et le jour où surgira l’heure, on lui criera : Famille de Pharaon, allez au plus terrible des châtiments.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "le Feu, auquel ils sont exposés matin et soir. Et le jour où l'Heure arrivera (il sera dit): «Faites entrer les gens de Pharaon au plus dur du châtiment».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/40",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/40:46",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/40/46?translations=31",
-              "label": "Muhammad Hamidullah · 40:46"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ghafir (40:46)",
           "context": {
-            "before": "47 Vous vous souviendrez alors de mes paroles ; quant à moi, je me confie tout entier en Dieu, qui voit les hommes\n48 Dieu préserva cet homme des mauvais desseins qu’ils avaient imaginés contre lui, et la famille de Pharaon fut enveloppée des peines du châtiment.",
-            "after": "50 Lorsque, au milieu du feu, les impies disputeront entre eux, les faibles de ce monde diront aux orgueilleux (aux grands ) : Nous vous avions suivis sur la terre, pouvez-vous nous servir à quelque chose dans ce feu qui nous est échu en partage.\n51 Et les orgueilleux répondront : Nous y voilà tous. Dieu vient de prononcer son arrêt sur les hommes."
+            "before": "44 Bientôt vous vous rappellerez ce que je vous dis; et je confie mon sort à Allah. Allah est, certes, Clairvoyant sur les serviteurs.\n45 Allah donc le protégea des méfaits de leurs ruses, alors que le pire châtiment cerna les gens de Pharaon:",
+            "after": "47 Et quand ils se disputeront dans le Feu, les faibles diront à ceux qui s'enflaient d'orgueil: «Nous vous avions suivis: pourriez-vous nous préserver d'une partie du feu?»\n48 Et ceux qui s'enflaient d'orgueil diront: «En vérité, nous y voilà tous». Allah a déjà rendu son jugement entre les serviteurs."
           }
         }
       ]

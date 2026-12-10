@@ -2,7 +2,11 @@
   "id": "islam-quran-an-nisa-4-3-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["sexual-slavery-forced-marriage-and-sexual-violence", "slavery", "women-rights"],
+  "categories": [
+    "sexual-slavery-forced-marriage-and-sexual-violence",
+    "slavery",
+    "women-rights"
+  ],
   "description": "Permits a man to marry up to four wives if he can treat them justly. The verse directs him toward one wife or enslaved women if he fears he cannot do so.",
   "passages": [
     {
@@ -32,23 +36,23 @@
           "reference": "Les femmes (4:3)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:3 · verset imprimé cité en entier",
-          "text": "Si vous craignez de n’être pas équitables envers les orphelins, n’épousez, parmi les femmes qui vous plaisent, que deux, trois ou quatre. Si vous craignez encore d’être injustes, n’en épousez qu’une seule ou une esclave. Cette conduite vous aidera à ne pas être injustes. Assignez librement à vos femmes leurs dots, et, s’il leur plaît de vous en abandonner quelque chose de plein gré, jouissez-en commodément et à votre aise.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et si vous craignez de n'être pas justes envers les orphelins,... Il est permis d'épouser deux, trois ou quatre, parmi les femmes qui vous plaisent, mais, si vous craignez de n'être pas justes avec celles-ci, alors une seule, ou des esclaves que vous possédez. Cela, afin de ne pas faire d'injustice (ou afin de ne pas aggraver votre charge de famille).",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:3",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/3?translations=31",
-              "label": "Muhammad Hamidullah · 4:3"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:3)",
           "context": {
-            "before": "1 Ô hommes ! craignez votre Seigneur, qui vous a créés tous d’un seul individu ; il créa de lui sa compagne, et puis de ces deux être il fit sortir tant d’hommes et de femmes. Craignez le Seigneur au nom duquel vous vous faites des demandes mutuelles, et respectez les entrailles qui vous ont portés ; certes Dieu vous observe.\n2 Restituez aux orphelins majeurs leurs biens ; ne substituez pas le mauvais (de vos biens) au bon (qui leur appartenait). Ne consumez pas leur héritage en le confondant avec le vôtre ; c’est un crime énorme.",
-            "after": "4 Ne confiez pas aux ineptes les biens que Dieu a confiés à vos soins comme un fonds ; mais, les gérant vous-mêmes, fournissez leur sur ce fonds la nourriture et les vêtements, et tenez-leur toujours un langage doux et honnête.\n5 Éprouvez les facultés intellectuelles des orphelins jusqu’à l’âge où ils pourront se marier, et si vous leur trouvez un jugement sain, alors remettez-leur leur fortune. Gardez-vous de la consumer par la prodigalité, et ne vous hâtez pas de la leur confier."
+            "before": "1 O hommes! Craignez votre Seigneur qui vous a créés d'un seul être, et a créé de celui-ci son épouse, et qui de ces deux là a fait répandre (sur la terre) beaucoup d'hommes et de femmes. Craignez Allah au nom duquel vous vous implorez les uns les autres, et craignez de rompre les liens du sang. Certes Allah vous observe parfaitement.\n2 Et donnez aux orphelins leurs biens; n'y substituez pas le mauvais au bon. Ne mangez pas leurs biens avec les vôtres: c'est vraiment un grand péché.",
+            "after": "4 Et donnez aux épouses leur mahr, de bonne grâce. Si de bon gré, elles vous en abandonnent quelque chose, disposez-en alors à votre aise et de bon cœur.\n5 Et ne confiez pas aux incapables vos biens dont Allah a fait votre subsistance. Mais prélevez-en, pour eux, nourriture et vêtement; et parlez-leur convenablement."
           }
         }
       ]

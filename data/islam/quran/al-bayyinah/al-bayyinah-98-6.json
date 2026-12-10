@@ -2,7 +2,10 @@
   "id": "islam-quran-al-bayyinah-98-6-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance", "hell-and-eternal-punishment"],
+  "categories": [
+    "religious-intolerance",
+    "hell-and-eternal-punishment"
+  ],
   "description": "Calls disbelievers among scriptural communities and polytheists the worst creatures, assigning them enduring hellfire. Assigns everlasting hellfire to specified disbelievers.",
   "passages": [
     {
@@ -32,23 +35,23 @@
           "reference": "Le signe évident (98:6)",
           "book": "Le signe évident",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 98:5",
-          "text": "Les infidèles, parmi ceux qui ont reçu les Écritures, et les idolâtres, resteront éternellement dans le feu de la géhenne. Ils sont les plus méchants de tous les êtres créés.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Les infidèles parmi les gens du Livre, ainsi que les Associateurs iront au feu de l'Enfer, pour y demeurer éternellement. De toute la création, ce sont eux les pires.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/98",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/98:6",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/98/6?translations=31",
-              "label": "Muhammad Hamidullah · 98:6"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Bayyinah (98:6)",
           "context": {
-            "before": "3 Ceux qui ont reçu les Écritures ne se sont divisés en sectes que lorsque le signe évident leur fut offert.\n4 Que leur commande-t-on, si ce n’est d’adorer Dieu d’un culte sincère, d’être dévoués à Dieu, d’observer la prière, de faire l’aumône ? C’est la religion vraie.",
-            "after": "6 Ceux qui croient et pratiquent le bien sont les meilleurs de tous les êtres créés.\n7 Leur récompense auprès de Dieu, ce sont les jardins d’Eden baignés de courants d’eau, et ils y demeureront éternellement."
+            "before": "4 Et ceux à qui le Livre a été donné ne se sont divisés qu'après que la preuve leur fut venue.\n5 Il ne leur a été commandé, cependant, que d'adorer Allah, Lui vouant un culte exclusif, d'accomplir la Salât et d'acquitter la Zakât. Et voilà la religion de droiture.",
+            "after": "7 Quant à ceux qui croient et accomplissent les bonnes œuvres, ce sont les meilleurs de toute la création.\n8 Leur récompense auprès d'Allah sera les Jardins de séjour, sous lesquels coulent les ruisseaux, pour y demeurer éternellement. Allah les agrée et ils L'agréent. Telle sera [la récompense] de celui qui craint son Seigneur."
           }
         }
       ]

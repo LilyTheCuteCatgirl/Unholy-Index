@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-30-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens fire for the aggression and injustice prohibited in the preceding verse.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:30)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:34",
-          "text": "Quiconque agira ainsi par iniquité et méchanceté, nous le ferons consumer par le feu. Certes, cela sera facile à Dieu.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et quiconque commet cela, par excès et par iniquité, Nous le jetterons au Feu, voilà qui est facile pour Allah.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:30",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/30?translations=31",
-              "label": "Muhammad Hamidullah · 4:30"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:30)",
           "context": {
-            "before": "32 Dieu veut agréer votre repentir ; mais ceux qui suivent leurs passions veulent vous entraîner dans une pente rapide. Dieu veut vous rendre son joug léger, car l’homme a été créé faible.\n33 Ô croyants ! Ne consumez pas vos biens entre vous en choses vaines, à moins que ce ne soit un marché conclu à l’amiable ; ne vous tuez pas entre vous. Dieu certes est miséricordieux envers vous.",
-            "after": "35 Si vous savez éviter les grands péchés qu’on vous a défendu de commettre, nous effacerons vos fautes, et nous vous procurerons une entrée honorable (dans le paradis).\n36 Ne convoitez pas les biens par lesquels Dieu vous a élevés les uns au-dessus des autres. Les hommes auront chacun la portion qu’ils auront gagnée, et les femmes la portion qu’elles auront gagnée. C’est à Dieu que vous demanderez ses dons. Il a la connaissance de toutes choses."
+            "before": "28 Allah veut vous alléger (les obligations,) car l'homme a été créé faible.\n29 O les croyants! Que les uns d'entre vous ne mangent pas les biens des autres illégalement. Mais qu'il y ait du négoce (légal), entre vous, par consentement mutuel. Et ne vous tuez pas vous-mêmes. Allah, en vérité, est Miséricordieux envers vous.",
+            "after": "31 Si vous évitez les grands péchés qui vous sont interdits, Nous effacerons vos méfaits de votre compte, et Nous vous ferons entrer dans un endroit honorable (le Paradis).\n32 Ne convoitez pas ce qu'Allah a attribué aux uns d'entre vous plus qu'aux autres; aux hommes la part qu'ils ont acquise, et aux femmes la part qu'elles ont acquise. Demandez à Allah de Sa grâce. Car Allah, certes, est Omniscient."
           }
         }
       ]

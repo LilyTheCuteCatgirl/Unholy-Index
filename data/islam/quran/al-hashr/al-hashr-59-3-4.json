@@ -2,7 +2,9 @@
   "id": "islam-quran-al-hashr-59-3-4-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes exile as divine punishment, stating that otherwise the community would have been punished in this world.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’émigration (59:3-4)",
           "book": "L’émigration",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 59:3-4",
-          "text": "3 Si Dieu n’avait point écrit d’avance dans ses arrêts leur exil, il les aurait châtiés dans ce monde. Le supplice du feu les attend toujours dans l’autre,\n4 Est-ce, parce qu’ils ont rompu avec Dieu et avec son apôtre. Or, quiconque rompt avec Dieu, qu’il sache que Dieu est terrible dans ses châtiments.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "3 Et si Allah n'avait pas prescrit contre eux l'expatriation, Il les aurait certainement châtiés ici-bas; et dans l'au-delà ils auront le châtiment du feu.\n4 Il en est ainsi parce qu'ils se sont dressés contre Allah et Son messager. Et quiconque se dresse contre Allah... alors, vraiment Allah est dur en punition.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/59",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/59:3",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/59/3-4?translations=31",
-              "label": "Muhammad Hamidullah · 59:3–4"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Hashr (59:3-4)",
           "context": {
-            "before": "1 Tout ce qui est dans les cieux et sur la terre chante les louanges de Dieu. Il est le Puissant, le Sage.\n2 C’est lui qui a fait sortir de leurs demeures les infidèles parmi les gens des Écritures. C’est le commencement de leur émigration. Vous ne croyiez pas qu’ils en sortissent, et eux ils pensaient que leurs forteresses les protégeraient contre Dieu. Eh bien ! Dieu les attaqua du côté d’où ils ne s’y attendaient pas, il jeta la terreur dans leurs cœurs ; ils démolissaient leurs maisons de leurs propres mains, et avec les mains des croyants. Profitez de cet exemple, hommes doués d’intelligence !",
-            "after": "5 Vous avez coupé quantité de leurs palmiers, et vous en avez laissé un certain nombre debout. Ce fut avec la permission de Dieu, pour apaiser les impies.\n6 Le butin qu’il a accordé au prophète, vous ne l’avez disputé ni avec vos chameaux ni avec vos chevaux, c’est Dieu qui donne le pouvoir à ses envoyés sur qui il lui plait. Il est tout-puissant."
+            "before": "1 Ce qui est dans les cieux et ce qui est sur la terre glorifient Allah, et Il est le Puissant, le Sage.\n2 C'est Lui qui a expulsé de leurs maisons, ceux parmi les gens du Livre qui ne croyaient pas, lors du premier exode. Vous ne pensiez pas qu'ils partiraient, et ils pensaient qu'en vérité leurs forteresses les défendraient contre Allah. Mais Allah est venu à eux par où ils ne s'attendaient point, et a lancé la terreur dans leurs cœurs. Ils démolissaient leurs maisons de leurs propres mains, autant que des mains des croyants. Tirez-en une leçon, ô vous qui êtes doués de clairvoyance.",
+            "after": "5 Tout palmier que vous avez coupé ou que vous avez laissé debout sur ses racines, c'est avec la permission d'Allah et afin qu'Il couvre ainsi d'ignominie les pervers.\n6 Le butin provenant de leurs biens et qu'Allah a accordé sans combat à Son Messager, vous n'y aviez engagé ni chevaux, ni chameaux; mais Allah, donne à Ses messagers la domination sur qui Il veut et Allah est Omnipotent."
           }
         }
       ]

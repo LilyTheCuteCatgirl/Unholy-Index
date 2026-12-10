@@ -2,7 +2,9 @@
   "id": "islam-quran-al-fajr-89-23-26-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes hell brought forth and divine punishment and binding unmatched by others.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le point du jour (89:23-26)",
           "book": "Le point du jour",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 89:24-26",
-          "text": "24 Lorsqu’on avancera la géhenne qui doit engloutir les criminels ; oh ! alors l’homme réfléchira ; mais à quoi lui servira alors de réfléchir ?\n25 Il s’écrira : Plût à Dieu que j’eusse fait le bien durant ma vie ! Ce jour-là, nul ne saurait punir comme Dieu.\n26 Nul ne saurait charger de chaînes comme Dieu.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "23 et que ce jour-là, on amènera l'Enfer; ce jour-là, l'homme se rappellera. Mais à quoi lui servira de se souvenir?\n24 Il dira: «Hélas! Que n'ai-je fait du bien pour ma vie future!\n25 Ce jour-là donc, nul ne saura châtier comme Lui châtie,\n26 et nul ne saura garrotter comme Lui garrotte.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/89",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/89:23",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/89/23-26?translations=31",
-              "label": "Muhammad Hamidullah · 89:23–26"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Fajr (89:23-26)",
           "context": {
-            "before": "22 Oui, lorsque la terre sera réduite en menues parcelles ;\n23 Lorsque ton Seigneur viendra, et que les anges formeront les rangs ;",
-            "after": "27 Et quant à toi, ô âme du fidèle ! Rassurée sur ton sort,\n28 Retourne auprès de Dieu, satisfaite de ta récompense, et agréable à Dieu ;"
+            "before": "22 et que ton Seigneur viendra ainsi que les Anges, rang par rang,",
+            "after": "27 «O toi, âme apaisée,"
           }
         }
       ]

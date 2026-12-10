@@ -2,7 +2,9 @@
   "id": "islam-quran-ali-imran-3-118-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Warns believers against taking outsiders as intimate confidants, describing hostility from the people in question.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La famille d’Imran (3:118)",
           "book": "La famille d’Imran",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 3:114",
-          "text": "Ô croyants ! ne formez de liaisons intimes qu’entre vous ; les infidèles ne manqueraient pas de vous corrompre t ils désirent votre perte. Leur haine perce dans leurs paroles ; mais ce que leurs cœurs recèlent est pire encore. Nous vous en avons déjà fait voir des preuves évidentes, si toutefois vous savez comprendre.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O les croyants, ne prenez pas de confidents en dehors de vous-mêmes: ils ne failliront pas à vous bouleverser. Ils souhaiteraient que vous soyez en difficulté. La haine certes s'est manifestée dans leurs bouches, mais ce que leurs poitrines cachent est encore plus énorme. Voilà que Nous vous exposons les signes. Si vous pouviez raisonner!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:118",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/3/118?translations=31",
-              "label": "Muhammad Hamidullah · 3:118"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ali 'Imran (3:118)",
           "context": {
-            "before": "112 Quant aux infidèles, leurs richesses et leurs enfants ne leur serviront nullement comme un équivalent de Dieu ; ils seront livrés au feu et y demeureront éternellement.\n113 Les aumônes qu’ils font dans ce monde seront comme un vent glacial qui souffle sur les campagnes des injustes et les détruit. Ce n’est point Dieu qui les traitera iniquement, ils ont été iniques envers eux-mêmes.",
-            "after": "115 Vous les aimez, et ils ne vous aiment point. Vous croyez au livre entier ; lorsqu’ils vous rencontrent, ils disent : Nous avons cru ; mais à peine vous ont-ils quittés, qu’enflammés de colère, ils se mordent les doigts. Dis-leur : Mourez dans votre colère ; Dieu connaît le fond de vos cœurs.\n116 Le bien qui vous arrive les afflige ; qu’il vous arrive un malheur, ils sont remplis de joie. Mais si vous avez de la patience et là crainte de Dieu, leurs artifices ne pourront vous nuire, car Dieu embrasse de sa science toutes leurs actions."
+            "before": "116 Quant à ceux qui ne croient pas, ni leurs biens, ni leurs enfants ne pourront jamais leur servir contre la punition d'Allah. Et ce sont les gens du Feu: ils y demeureront éternellement.\n117 Ce qu'ils dépensent dans la vie présente ressemble à un vent glacial qui s'abat sur un champ appartenant à des gens qui se sont lésés eux-mêmes, et le détruit. Car ce n'est pas Allah qui leur cause du mal, mais ils se font du mal à eux-mêmes.",
+            "after": "119 Vous, (Musulmans) vous les aimez, alors qu'ils ne vous aiment pas; et vous avez foi dans le Livre tout entier. Et lorsqu'ils vous rencontrent, ils disent: «Nous croyons» et une fois seuls, de rage contre vous, ils se mordent les bouts des doigts. Dis: «mourez de votre rage». En vérité, Allah connaît fort bien le contenu des cœurs.\n120 Qu'un bien vous touche, ils s'en affligent. Qu'un mal vous atteigne, ils s'en réjouissent. Mais si vous êtes endurants et pieux, leur manigance ne vous causera aucun mal. Allah connaît parfaitement tout ce qu'ils font."
           }
         }
       ]

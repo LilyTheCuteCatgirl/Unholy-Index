@@ -2,7 +2,9 @@
   "id": "islam-quran-az-zukhruf-43-36-39-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes assigning a devil as a companion to those who turn away from remembrance of God.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Ornement d’or (43:36-39)",
           "book": "Ornement d’or",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 43:35-38",
-          "text": "35 Celui qui cherchera à se soustraire aux exhortations du Très-Haut, nous lui attacherons Satan avec une chaîne ; il sera son compagnon inséparable.\n36 Les démons détourneront les hommes du sentier de Dieu, et ils croiront cependant suivre le droit chemin,\n37 Jusqu’au moment où, arrivé devant nous, l’homme s’écriera : Plût à Dieu qu’il y eût entre moi et Satan la distance des deux levers du soleil ! Quel détestable compagnon que Satan !\n38 Mais ces regret ne vous serviront de rien dans ce jour ; si vous avec été injustes, vous serez encore compagnons dans le supplice.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "36 Et quiconque s'aveugle (et s'écarte) du rappel du Tout Miséricordieux, Nous lui désignons un diable qui devient son compagnon inséparable.\n37 Ils [Les diables] détournent certes [les hommes] du droit chemin, tandis que ceux-ci s'estiment être bien guidés.\n38 Lorsque cet [homme] vient à Nous, il dira [à son démon]: «Hélas! Que n'y a-t-il entre toi et moi la distance entre les deux orients [l'Est et l'Ouest]» - Quel mauvais compagnon [que tu es]!\n39 Il ne vous profitera point ce jour-là - du moment que vous avez été injustes - que vous soyez associés dans le châtiment.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/43",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/43:36",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/43/36-39?translations=31",
-              "label": "Muhammad Hamidullah · 43:36–39"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Az-Zukhruf (43:36-39)",
           "context": {
-            "before": "34 Et des ORNEMENTS D’OR. Tout ceci n’est qu’une jouissance passagère de cette vie, car la vie future, ton Seigneur la réserve aux pieux.",
-            "after": "39 Saurais-tu, ô Mohammed ! faire entendre le sourd, et diriger l’aveugle et l’homme engagé évidement dans une fausse route ?"
+            "before": "35 ainsi que des ornements. Et tout cela ne serait que jouissance temporaire de la vie d'ici-bas, alors que l'au-delà, auprès de ton Seigneur, est pour les pieux.",
+            "after": "40 Est-ce donc toi qui fait entendre les sourds ou qui guide les aveugles et ceux qui sont dans un égarement évident?"
           }
         }
       ]

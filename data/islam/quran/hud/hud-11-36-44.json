@@ -2,7 +2,9 @@
   "id": "islam-quran-hud-11-36-44-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "God sends a flood against Noah's people; Noah's disbelieving son also drowns.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Houd (11:36-44)",
           "book": "Houd",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 11:38-46",
-          "text": "38 Il a été ensuite révélé à Noé : Il n’y aura de croyants dans ton peuple que ceux qui ont déjà cru. Ne t’afflige point de leurs actions.\n39 Construis un vaisseau sous nos yeux et d’après notre révélation, et ne nous parle plus en faveur des méchants : Ils seront submergés.\n40 Et il construisit un vaisseau, et chaque fois que les chefs de son peuple passaient auprès de lui ils le raillaient. — ne me raillez pas, dit Noé, je vous raillerai à mon tour comme vous me raillez, et vous apprendrez\n41 Sur qui tombera le châtiment qui le couvrira d’opprobre. Ce châtiment restera perpétuellement sur sa tête.\n42 Et il en fut ainsi jusqu’au moment où notre ordre fut donné, et où la fournaise creva. Nous dîmes à Noé : Emporte dans ce vaisseau un couple de chaque espèce, ainsi que ta famille, excepté celui sur qui la sentence a été prononcée. Prends aussi tous ceux qui ont cru ; et il n’y eut qu’un petit nombre qui crut.\n43 Noé leur dit : Montez dans le vaisseau. Au nom de Dieu, qu’il vogue et qu’il jette l’ancre. Dieu est indulgent et miséricordieux.\n44 Et le vaisseau voguait avec eux au milieu des flots soulevés comme des montagnes. Noé cria à son fils qui était à l’écart : O mon enfant ! Monte avec nous, et ne reste pas avec les incrédules !\n45 — je me retirerai, dit-il, sur une montagne qui me mettra l’abri des eaux. Noé lui dit : Nul ne sera aujourd’hui à l’abri des arrêts de Dieu, excepté celui dont il aura eu pitié. Les flots les séparèrent ; et le fils de Noé fut submergé.\n46 Et il fut dit : O terre ! Absorbe tes eaux ; O ciel ! Arrête ; et les eaux diminuèrent ; l’arrêt fut accompli. Le vaisseau s’arrêta sur la montagne Al-Djoudi, et il fut dit : Loin d’ici les méchants !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "36 Et il fut révélé à Noé: «De ton peuple, il n'y aura plus de croyants que ceux qui ont déjà cru. Ne t'afflige pas de ce qu'ils faisaient.\n37 Et construis l'arche sous Nos yeux et d'après Notre révélation. Et ne M'interpelle plus au sujet des injustes, car ils vont être noyés».\n38 Et il construisait l'arche. Et chaque fois que des notables de son peuple passaient près de lui, ils se moquaient de lui. Il dit: «Si vous vous moquez de nous, eh bien, nous nous moquerons de vous, comme vous vous moquez [de nous].\n39 Et vous saurez bientôt à qui viendra un châtiment qui l'humiliera, et sur qui s'abattra un châtiment durable!»\n40 Puis, lorsque Notre commandement vint et que le four se mit à bouillonner [d'eau], Nous dîmes: «Charge [dans l'arche] un couple de chaque espèce ainsi que ta famille - sauf ceux contre qui le décret est déjà prononcé - et ceux qui croient». Or, ceux qui avaient cru avec lui étaient peu nombreux.\n41 Et il dit: «Montez dedans. Que sa course et son mouillage soient au nom d'Allah. Certes mon Seigneur est Pardonneur et Miséricordieux».\n42 Et elle vogua en les emportant au milieu des vagues comme des montagnes. Et Noé appela son fils, qui restait en un lieu écarté (non loin de l'arche): «O mon enfant, monte avec nous et ne reste pas avec les mécréants».\n43 Il répondit: «Je vais me réfugier vers un mont qui me protègera de l'eau». Et Noé lui dit: «Il n'y a aujourd'hui aucun protecteur contre l'ordre d'Allah. (Tous périront) sauf celui à qui Il fait miséricorde». Et les vagues s'interposèrent entre les deux, et le fils fut alors du nombre des noyés.\n44 Et il fut dit: «O terre, absorbe ton eau! Et toi, ciel, cesse [de pleuvoir]!» L'eau baissa, l'ordre fut exécuté et l'arche s'installa sur le Jûdi, et il fut dit: «Que disparaissent les gens pervers»!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/11",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/11:36",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/11/36-44?translations=31",
-              "label": "Muhammad Hamidullah · 11:36–44"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Hud (11:36-44)",
           "context": {
-            "before": "37 Te diront-ils : Il l’a inventé, ce Koran ; dis-leur : Si je l’ai inventé, le crime en retombera sur moi, mais je suis innocent des vôtres.",
-            "after": "47 Noé cria vers son Seigneur, et dit : O mon Seigneur ! Mon fils est des miens ; tes promesses sont véritables, et tu es le meilleur des juges."
+            "before": "35 Ou bien ils disent: il l'a inventé? Dis: «Si je l'ai inventé, que mon crime retombe sur moi! Et je suis innocent de vos criminelles accusations».",
+            "after": "45 Et Noé invoqua son Seigneur et dit: «O mon Seigneur, certes mon fils est de ma famille et Ta promesse est vérité. Tu es le plus juste des juges»."
           }
         }
       ]

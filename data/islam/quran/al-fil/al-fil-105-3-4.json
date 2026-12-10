@@ -2,7 +2,9 @@
   "id": "islam-quran-al-fil-105-3-4-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Describes flying creatures pelting the owners of the elephant with stones.",
   "passages": [
     {
@@ -28,15 +30,19 @@
           "reference": "L’Éléphant (105:3-4)",
           "book": "L’Éléphant",
           "work": "Coran",
-          "version": "Kazimirski (1869)",
-          "text": "3 N’a-t-il pas envoyé contre eux les oiseaux ababils,\n4 Qui leur lançaient des pierres portant des marques imprimées au ciel.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "3 et envoyé sur eux des oiseaux par volées\n4 qui leur lançaient des pierres d'argile?",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/105",
-              "label": "Kazimirski — Wikisource"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/105:3",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Fil (105:3-4)"
         }
       ]

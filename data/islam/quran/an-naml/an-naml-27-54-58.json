@@ -2,7 +2,9 @@
   "id": "islam-quran-an-naml-27-54-58-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["lgbt-discrimination"],
+  "categories": [
+    "lgbt-discrimination"
+  ],
   "description": "Lot condemns men approaching men with desire instead of women; his people receive a destructive rain.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La fourmi (27:54-58)",
           "book": "La fourmi",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 27:55-59",
-          "text": "55 Nous envoyâmes Loth, qui disait à son peuple : commettrez-vous une turpitude ? Vous le savez cependant.\n56 Aurez-vous par concupiscence charnelle commerce avec des hommes plutôt qu’avec des femmes ? Vous êtes dans l’égarement.\n57 Et quelle a été là réponse de son peuple ? Ils se dirent entre eux : Chassons la famille de Loth de notre ville ; ce sont des hommes qui veulent faire les chastes.\n58 Nous sauvâmes ta famille de Loth, à l’exception de la femme, que nous avions destinée à être parmi ceux qui restaient en arrière.\n59 Nous avons fait pleuvoir une pluie de pierres ; Quelle, fut terrible, la pluie qui tomba sur ces hommes, qu’on avertissait en vain !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "54 [Et rappelle-leur] Lot, quand il dit à son peuple: «Vous livrez-vous à la turpitude [l'homosexualité] alors que vous voyez clair».\n55 Vous allez aux hommes au lieu de femmes pour assouvir vos désirs? Vous êtes plutôt un peuple ignorant.\n56 Puis son peuple n'eut que cette réponse: «Expulsez de votre cité la famille de Lot! Car ce sont des gens qui affectent la pureté.\n57 Nous le sauvâmes ainsi que sa famille, sauf sa femme pour qui Nous avions déterminé qu'elle serait du nombre des exterminés.\n58 Et Nous fîmes pleuvoir sur eux une pluie (de pierres). Et quelle mauvaise pluie que celle des gens prévenus!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/27",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/27:54",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/27/54-58?translations=31",
-              "label": "Muhammad Hamidullah · 27:54–58"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Naml (27:54-58)",
           "context": {
-            "before": "54 Nous sauvâmes ceux qui avaient cru et qui craignent Dieu.",
-            "after": "60 Dis : Louange à Dieu, et paix a ceux d’entre ses serviteurs qu’il a élus ! Qui, de Dieu ou des idoles qu’ils lui associent, mérite la préférence ?"
+            "before": "53 Et Nous sauvâmes ceux qui avaient cru et étaient pieux.",
+            "after": "59 Dis: «Louange à Allah et paix sur Ses serviteurs qu'Il a élus!» Lequel est meilleur: Allah ou bien ce qu'ils Lui associent?"
           }
         }
       ]

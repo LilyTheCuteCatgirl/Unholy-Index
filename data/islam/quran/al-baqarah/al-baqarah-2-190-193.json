@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-190-193-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Commands fighting opponents until persecution or religious strife ends, prohibiting transgression and providing for cessation.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:190-193)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:186-189",
-          "text": "186 Combattez dans la voie de Dieu contre ceux qui vous feront la guerre. Mais ne commettez point d’injustice en les attaquant les premiers, car Dieu n’aime point les injustes\n187 Tuez-les partout où vous les trouverez, et chassez-les d’où ils vous auront chassés. La tentation de l’idolâtrie est pire que le carnage à la guerre. Ne leur livrez point de combat auprès de l’oratoire sacré, à moins qu’ils ne vous y attaquent. S’ils le font, tuez-les. Telle est la récompense des infidèles\n188 S’ils mettent un terme à ce qu’ils font, certes Dieu est indulgent et miséricordieux\n189 Combattez-les jusqu’à ce que vous n’ayez point à craindre la tentation, et que tout culte soit celui du Dieu unique. S’ils mettent un terme à leurs actions, alors plus d’hostilités, si ce n’est contre les méchants",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "190 Combattez dans le sentier d'Allah ceux qui vous combattent, et ne transgressez pas. Certes, Allah n'aime pas les transgresseurs!\n191 Et tuez-les, où que vous les rencontriez; et chassez-les d'où ils vous ont chassés: l'association est plus grave que le meurtre. Mais ne les combattez pas près de la Mosquée sacrée avant qu'ils ne vous y aient combattus. S'ils vous y combattent, tuez-les donc. Telle est la rétribution des mécréants.\n192 S'ils cessent, Allah est, certes, Pardonneur et Miséricordieux.\n193 Et combattez-les jusqu'à ce qu'il n'y ait plus d'association et que la religion soit entièrement à Allah seul. S'ils cessent, donc plus d'hostilités, sauf contre les injustes.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:190",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/190-193?translations=31",
-              "label": "Muhammad Hamidullah · 2:190–193"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:190-193)",
           "context": {
-            "before": "185 Ils t’interrogeront sur les nouvelles lunes. Dis-leur : Ce sont les époques fixées pour l’utilité de tous les hommes et pour marquer le pèlerinage de la Mecque. Ta piété ne consiste pas en ce que vous rentriez dans vos maisons par une ouverture pratiquée par derrière, elle consiste dans la crainte de Dieu. Entrez donc dans vos maisons par les portes d’entrée, et craignez Dieu. — Vous serez heureux.",
-            "after": "190 Le mois sacré pour le mois sacré, et les lieux sacrés sous la sauvegarde des représailles. Si quelqu’un vous opprime, op primez-le comme il vous a opprimé. Craignez le Seigneur, et apprenez qu’il est avec ceux qui le craignent."
+            "before": "189 Ils t'interrogent sur les nouvelles lunes - Dis: «Elles servent aux gens pour compter le temps, et aussi pour le hajj [pèlerinage]. Et ce n'est pas un acte de bienfaisance que de rentrer chez vous par l'arrière des maisons. Mais la bonté pieuse consiste à craindre Allah. Entrez donc dans les maisons par leurs portes. Et craignez Allah, afin que vous réussissiez!",
+            "after": "194 Le Mois sacré pour le mois sacré! - Le talion s'applique à toutes choses sacrées -. Donc, quiconque transgresse contre vous, transgressez contre lui, à transgression égale. Et craignez Allah. Et sachez qu'Allah est avec les pieux."
           }
         }
       ]

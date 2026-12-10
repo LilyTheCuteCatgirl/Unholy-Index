@@ -2,7 +2,9 @@
   "id": "islam-quran-al-masad-111-3-5-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes Abu Lahab and his wife in an image of punishment involving fire and a rope.",
   "passages": [
     {
@@ -28,15 +30,19 @@
           "reference": "Abou-Lahab (111:3-5)",
           "book": "Abou-Lahab",
           "work": "Coran",
-          "version": "Kazimirski (1869)",
-          "text": "3 Il sera brûlé au feu flamboyant,\n4 Ainsi que sa femme, porteuse de bois,\n5 À son cou sera attachée une corde de filaments de palmier.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "3 Il sera brûlé dans un Feu plein de flammes,\n4 de même sa femme, la porteuse de bois,\n5 à son cou, une corde de fibres.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/111",
-              "label": "Kazimirski — Wikisource"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/111:3",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Masad (111:3-5)"
         }
       ]

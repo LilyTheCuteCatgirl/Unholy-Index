@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-72-73-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports a slain person being struck with part of a sacrificed cow as a sign of resurrection.",
   "explanation": "After a killing and a dispute about it, God commands that the victim be struck with part of the cow. The passage presents this as a demonstration of how God brings the dead to life.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "La vache (2:72-73)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:67-68",
-          "text": "67 Rappelez-vous ce meurtre qui a été commis sur un homme d’entre vous ; ce meurtre était l’objet de vos disputes. Dieu fit voir au grand jour ce que vous cachiez.\n68 Nous ordonnâmes de frapper le mort avec un des membres de la vache ; c’est ainsi que Dieu ressuscite les morts et fait briller à vos yeux ses miracles ; peut-être finirez-vous par comprendre.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "72 Et quand vous aviez tué un homme et que chacun de vous cherchait à se disculper!... Mais Allah démasque ce que vous dissimuliez.\n73 Nous dîmes donc: «Frappez le tué avec une partie de la vache». - Ainsi Allah ressuscite les morts et vous montre les signes (de Sa puissance) afin que vous raisonniez",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:72",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/72-73?translations=31",
-              "label": "Muhammad Hamidullah · 2:72–73"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:72-73)",
           "context": {
-            "before": "65 Prie ton Seigneur de nous expliquer clairement quelle doit être cette vache, car nous trouvons bien des vaches qui se ressemblent, et nous ne serons bien dirigés dans notre choix que si Dieu le veut.\n66 - Dieu vous dit, reprit Moïse, que ce ne soit pas une vache fatiguée par le labourage ou l’arrosement des champs, mais une vache dont le mâle n’aura jamais approché ; qu’elle soit sans aucune tache. — Maintenant, dit le peuple, tu nous as dit la vérité. — Ils immolèrent la vache, et cependant peu s’en fallut qu’ils ne l’eussent point fait.",
-            "after": "69 Vos cœurs se sont endurcis depuis ; ils sont comme des rochers, et plus durs encore, car des rochers coulent des torrents ; les rochers se fendent et font jaillir l’eau ; il y en a qui s’affaissent par la crainte de Dieu, et certes Dieu n’est pas inattentif à vos actions.\n70 Désirez-vous maintenant, Ô musulmans ! Qu’ils (les Israélites de ce temps-ci) deviennent croyants pour vous (pour vous plaire) ? Un certain nombre d’entre eux cependant obéissaient à la parole de Dieu, mais par la suite ils l’altérèrent après l’avoir comprise, et ils le savaient bien."
+            "before": "70 - Ils dirent: «Demande pour nous à ton Seigneur qu'Il nous précise ce qu'elle est car pour nous, les vaches se confondent. Mais, nous y serions certainement bien guidés, si Allah le veut».\n71 - Il dit: «Allah dit que c'est bien une vache qui n'a pas été asservie à labourer la terre ni à arroser le champ, indemne d'infirmité et dont la couleur est unie». - Ils dirent: «Te voilà enfin, tu nous as apporté la vérité!» Ils l'immolèrent alors mais il s'en fallut qu'ils ne l'eussent pas fait.",
+            "after": "74 Puis, et en dépit de tout cela, vos cœurs se sont endurcis; ils sont devenus comme des pierres ou même plus durs encore; car il y a des pierres d'où jaillissent les ruisseaux, d'autres se fendent pour qu'en surgisse l'eau, d'autres s'affaissent par crainte d'Allah. Et Allah n'est certainement jamais inattentif à ce que vous faites\n75 - Eh bien, espérez-vous [Musulmans] que des pareils gens (les Juifs) vous partageront la foi? alors qu'un groupe d'entre eux; après avoir entendu et compris la parole d'Allah, la falsifièrent sciemment."
           }
         }
       ]

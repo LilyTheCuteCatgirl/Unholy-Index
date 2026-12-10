@@ -2,7 +2,9 @@
   "id": "islam-quran-ali-imran-3-110-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Calls the believing community the best community and describes most People of the Book as defiantly disobedient.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La famille d’Imran (3:110)",
           "book": "La famille d’Imran",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 3:106",
-          "text": "Vous êtes le peuple le plus excellent qui ait jamais surgi parmi les hommes ; vous ordonnez ce qui est bon et défendez ce qui est mauvais, et vous croyez en Dieu. Si les hommes qui ont reçu les Écritures voulaient croire, cela ne tournerait qu’à leur avantage ; mais quelques-uns d’entre eux croient, tandis que la plupart sont pervers.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Vous êtes la meilleure communauté, qu'on ait fait surgir pour les hommes. Vous ordonnez le convenable, interdisez le blâmable et croyez à Allah. Si les gens du Livre croyaient, ce serait meilleur pour eux, il y en a qui ont la foi, mais la plupart d'entre eux sont des pervers.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:110",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/3/110?translations=31",
-              "label": "Muhammad Hamidullah · 3:110"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ali 'Imran (3:110)",
           "context": {
-            "before": "104 Voilà les signes de Dieu que nous te récitons en toute Vérité, car Dieu ne veut pas le mal des humains.\n105 À lui appartient tout ce qui est dans les cieux et sur la terre, et tout retournera à lui.",
-            "after": "107 Ils ne sauraient vous causer que des dommages insignifiants. S’ils s’avisent de vous faire la guerre, ils tourneront bientôt le dos et ne seront point secourus.\n108 Partout où ils s’arrêteront, l’opprobre s’étendra comme une tente au-dessus de leurs têtes, s’ils ne cherchent pas une alliance avec Dieu ou avec les hommes. Ils s’attireront la colère de Dieu, et la misère s’étendra encore comme une tente au-dessus de leurs têtes. Cela aura lieu parce qu’ils ont refusé de croire aux signes de Dieu, qu’ils tuaient injustement les prophètes : ce sera le prix de leur rébellion et de leurs iniquités,"
+            "before": "108 Tels sont les versets d'Allah; Nous te (Muhammad) les récitons avec vérité. Et Allah ne veut point léser les mondes.\n109 A Allah appartient tout ce qui est dans les cieux et sur la terre. Et c'est vers Allah que toute chose sera ramenée.",
+            "after": "111 Ils ne sauront jamais vous causer de grand mal, seulement une nuisance (par la langue); et s'ils vous combattent, ils vous tourneront le dos, et ils n'auront alors point de secours.\n112 Où qu'ils se trouvent, ils sont frappés d'avilissement, à moins d'un secours providentiel d'Allah ou d'un pacte conclu avec les hommes. Ils ont encouru la colère d'Allah, et les voilà frappés de malheur, pour n'avoir pas cru aux signes d'Allah, et assassiné injustement les prophètes, et aussi pour avoir désobéi et transgressé."
           }
         }
       ]

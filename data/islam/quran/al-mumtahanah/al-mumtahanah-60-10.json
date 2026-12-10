@@ -2,7 +2,9 @@
   "id": "islam-quran-al-mumtahanah-60-10-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights"],
+  "categories": [
+    "women-rights"
+  ],
   "description": "Prohibits returning believing female emigrants to unbelieving husbands and treats those marriages as unlawful.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Mise à l’épreuve (60:10)",
           "book": "Mise à l’épreuve",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 60:10",
-          "text": "Lorsque des femmes croyantes, fuyant l’idolâtrie, viennent à vous, mettez leur foi à L’ÉPREUVE. Dieu connaît bien leur foi ; mais vous, éprouvez-les, et, si vous êtes sûrs qu’elles sont croyantes, ne les laissez plus retourner auprès des infidèles ; il n’est pas légitime qu’elles soient à eux, ni qu’eux soient leurs maris ; mais restituez ce qu’ils leur ont donné (leur dot). Il n’y a pas de crime pour vous à les épouser, mais assurez-leur leur dot. Ne gardez point les femmes infidèles, mais demandez la restitution de ce que vous leur avez donné à titre de dot, de même que les infidèles vous redemanderont ce qu’ils auront donné aux leurs. C’est un précepte que Dieu établit entre vous ; il est savant et sage.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui avez cru! Quand les croyantes viennent à vous en émigrées, éprouvez-les; Allah connaît mieux leur foi; si vous constatez qu'elles sont croyantes, ne les renvoyez pas aux mécréants. Elles ne sont pas licites [en tant qu'épouses] pour eux, et eux non plus ne sont pas licites [en tant qu'époux] pour elles. Et rendez-leur ce qu'ils ont dépensé (comme mahr). Il ne vous sera fait aucun grief en vous mariant avec elles quand vous leur aurez donné leur mahr. Et ne gardez pas de liens conjugaux avec les mécréantes. Réclamez ce que vous avez dépensé et que (les mécréants) aussi réclament ce qu'ils ont dépensé. Tel est le jugement d'Allah par lequel Il juge entre vous, et Allah est Omniscient et Sage.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/60",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/60:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/60/10?translations=31",
-              "label": "Muhammad Hamidullah · 60:10"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mumtahanah (60:10)",
           "context": {
-            "before": "8 Dieu ne vous défend pas d’être bons et équitables envers ceux qui n’ont point combattu contre vous à cause de votre religion, et qui ne vous ont point bannis de vos foyers. Ils aiment ceux qui agissent avec équité.\n9 Mais il vous interdit toute liaison avec ceux qui vous ont combattus pour cause de religion, qui vous ont chassés de vos foyers, ou qui ont aidé les autres a le faire. Ceux qui les prendraient pour amis seraient des méchants.",
-            "after": "11 O vous qui croyez ! si quelqu’une de vos femmes disparaissait pour se rendre chez les infidèles, et que vous preniez un butin, restituez à ceux dont les femmes auraient fui la dot égale à celle de la femme qui a fui.\n12 O prophète ! si des femmes fidèles prêtent serment de fidélité entre tes mains, et s’engagent à ne point associer d’autres divinités à Dieu, à ne point dérober, à ne point commettre d’adultère, à ne point tuer leurs enfants, à ne point tenir de propos calomnieux, à ne point te désobéir en rien de ce qui est bon, accueille leur pacte, et implore le pardon de Dieu pour elles. Il est indulgent et miséricordieux."
+            "before": "8 Allah ne vous défend pas d'être bienfaisants et équitables envers ceux qui ne vous ont pas combattus pour la religion et ne vous ont pas chassés de vos demeures. Car Allah aime les équitables.\n9 Allah vous défend seulement de prendre pour alliés ceux qui vous ont combattus pour la religion, chassés de vos demeures et ont aidé à votre expulsion. Et ceux qui les prennent pour alliés sont les injustes.",
+            "after": "11 Et si quelqu'une de vos épouses s'échappe vers les mécréants, et que vous fassiez des représailles, restituez à ceux dont les épouses sont parties autant que ce qu'ils avaient dépensé. Craignez Allah en qui vous croyez.\n12 O Prophète! Quand les croyantes viennent te prêter serment d'allégeance, [et en jurent] qu'elles n'associeront rien à Allah, qu'elles ne voleront pas, qu'elles ne se livreront pas à l'adultère, qu'elles ne tueront pas leurs propres enfants, qu'elles ne commettront aucune infamie ni avec leurs mains ni avec leurs pieds et qu'elles ne désobéiront pas en ce qui est convenable, alors reçois leur serment d'allégeance, et implore d'Allah le pardon pour elles. Allah est certes, Pardonneur et Très Miséricordieux."
           }
         }
       ]

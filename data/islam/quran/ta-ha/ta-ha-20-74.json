@@ -2,7 +2,9 @@
   "id": "islam-quran-ta-ha-20-74-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes the criminal in hell as neither dying nor living.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Ta ha (20:74)",
           "book": "Ta ha",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 20:76",
-          "text": "Celui qui se présentera devant Dieu chargé de crimes aura pour récompense la géhenne. Il n’y mourra pas et n’y vivra pas.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Quiconque vient en criminel à son Seigneur, aura certes l'Enfer où il ne meurt ni ne vit.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/20",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/20:74",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/20/74?translations=31",
-              "label": "Muhammad Hamidullah · 20:74"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ta-Ha (20:74)",
           "context": {
-            "before": "74 .— Comment ! dit Pharaon, vous avez cru en lui sans attendre ma permission ? A coup sûr, il est votre chef, et c’est lui qui vous a enseigné la magie. Je vous ferai couper les mains et les pieds alternés, et je vous ferai crucifier aux tiges de palmiers. Je vous apprendrai qui de nous est plus terrible dans ses châtiments, et qui restera plus longtemps, de Dieu de moi.\n75 Les magiciens reprirent ; Nous ne te mettrons pas au-dessus des signes évidents, ni au-dessus de celui qui nous a créés. Accomplis ce que tu as résolu ; tu ne peux décider que des choses de ce monde. Quant à nous, nous avons cru en notre Seigneur, afin qu’il vous pardonne nos péchés et les artifices magiques auxquels tu nous as contraints. Dieu vaut mieux, et il restera plus longtemps que toi.",
-            "after": "77 Mais tous ceux qui se présenteront devant lui ayant la foi et les bonnes œuvres, tous ceux-là occuperont les degrés élevés de la vie future.\n78 Ils habiteront les jardins où coulent des rivières ; ils y resteront éternellement. C’est la récompense de celui qui a été juste."
+            "before": "72 «Par celui qui nous a créés, dirent-ils, nous ne te préférerons jamais à ce qui nous est parvenu comme preuves évidentes. Décrète donc ce que tu as à décréter. Tes décrets ne touchent que cette présente vie.\n73 Nous croyons en notre Seigneur, afin qu'Il nous pardonne nos fautes ainsi que la magie à laquelle tu nous as contraints». Et Allah est meilleur et éternel.",
+            "after": "75 Et quiconque vient auprès de Lui en croyant, après avoir fait de bonnes œuvres, voilà donc ceux qui auront les plus hauts rangs,\n76 les jardins du séjour (éternel), sous lesquels coulent les ruisseaux, où ils demeureront éternellement. Et voilà la récompense de ceux qui se purifient [de la mécréance et des péchés]."
           }
         }
       ]

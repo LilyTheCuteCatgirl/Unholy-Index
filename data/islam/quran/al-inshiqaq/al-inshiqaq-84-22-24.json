@@ -2,7 +2,9 @@
   "id": "islam-quran-al-inshiqaq-84-22-24-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Announces painful punishment for those who disbelieve and deny the message.",
   "passages": [
     {
@@ -28,15 +30,19 @@
           "reference": "Al-Inshiqaq (84:22-24)",
           "book": "Al-Inshiqaq",
           "work": "Coran",
-          "version": "Kazimirski (1869)",
-          "text": "22 Bien plus : Les infidèles le traitent d’imposture.\n23 Mais Dieu connaît leur haine secrète.\n24 Annonce le châtiment terrible,",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "22 Mais ceux qui ne croient pas, le traitent plutôt de mensonge.\n23 Or, Allah sait bien ce qu'ils dissimulent.\n24 Annonce-leur donc un châtiment douloureux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/84",
-              "label": "Kazimirski — Wikisource"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/84:22",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Inshiqaq (84:22-24)"
         }
       ]

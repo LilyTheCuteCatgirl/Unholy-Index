@@ -2,7 +2,9 @@
   "id": "islam-quran-al-qamar-54-9-16-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes the destructive flood against Noah's people as a divine sign.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La lune (54:9-16)",
           "book": "La lune",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 54:9-16",
-          "text": "9 Avant eux, le peuple de Noé traita la vérité d’imposture ; il traita notre serviteur (Noé) de menteur. On disait : C’est un possédé, et il fut repoussé.\n10 Il (Noé) cria vers son Seigneur en disant ; Je suis opprimé, viens à mon secours.\n11 Nous ouvrîmes les portes du ciel avec l’eau tombant en torrents.\n12 Nous fendîmes la terre en fontaines, et l’eau du ciel se réunit à l eau des sources, d’après l’arrêt fixé d’avance.\n13 Nous le (Noé) portâmes dans un vaisseau fait de planches et de clous.\n14 Il voguait sous nos yeux. C’était une récompense due à celui envers lequel on s’était montré ingrat (incrédule).\n15 Nous en avons fait un signe d’avertissement. N’y a-t-il personne qui réfléchisse ?\n16 Eh bien ! quels ont été notre châtiment et nos menaces ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "9 Avant eux, le peuple de Noé avait crié au mensonge. Ils traitèrent Notre serviteur de menteur et dirent: «C'est un possédé!» et il fut repoussé.\n10 Il invoqua donc son Seigneur: «Moi, je suis vaincu. Fais triompher (Ta cause)».\n11 Nous ouvrîmes alors les portes du ciel à une eau torrentielle,\n12 et fîmes jaillir la terre en sources. Les eaux se rencontrèrent d'après un ordre qui était déjà décrété dans une chose [faite].\n13 Et Nous le portâmes sur un objet [fait] de planches et de clous [l'arche],\n14 voguant sous Nos yeux: récompense pour celui qu'on avait renié [Noé].\n15 Et Nous la laissâmes, comme un signe [d'avertissement]. Y a-t-il quelqu'un pour réfléchir?\n16 Comment furent Mon châtiment et Mes avertissements?",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/54:9",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/54/9-16?translations=31",
-              "label": "Muhammad Hamidullah · 54:9–16"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Qamar (54:9-16)",
           "context": {
-            "before": "8 Courant à pas précipités auprès de l’ange qui les a appelés Les incrédules diront alors : Voici le jour difficile.",
-            "after": "17 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?"
+            "before": "8 courant, le cou tendu, vers l'appeleur. Les mécréants diront: «Voilà un jour difficile».",
+            "after": "17 En effet, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir?"
           }
         }
       ]

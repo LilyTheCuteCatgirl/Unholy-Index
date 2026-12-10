@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-11-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights"],
+  "categories": [
+    "women-rights"
+  ],
   "description": "Assigns a son twice the inheritance share of a daughter when both inherit in the specified circumstances.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:11)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:12",
-          "text": "Dieu vous commande, dans le partage de vos biens entre vos enfants, de donner au garçon la portion de deux filles ; s’il n’y a que des filles, et qu’elles soient plus de deux, elles auront les deux tiers de ce que le père laisse ; s’il n’y en a qu’une seule, elle recevra la moitié. Les père et mère du défunt auront chacun le sixième de ce que l’homme laisse, s’il a laissé un enfant ; s’il n’en laisse aucun et que ses ascendants lui succèdent, la mère aura un tiers ; s’il laisse des frères, la mère aura un sixième, après que les legs et les dettes du testateur auront été acquittés. Vous ne savez pas qui de vos parents ou de vos enfants vous sont plus utiles. Telle est la loi de Dieu. Il est savant et sage.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Voici ce qu'Allah vous enjoint au sujet de vos enfants: au fils, une part équivalente à celle de deux filles. S'il n'y a que des filles, même plus de deux, à elles alors deux tiers de ce que le défunt laisse. Et s'il n'y en a qu'une, à elle alors la moitié. Quant aux père et mère du défunt, à chacun d'eux le sixième de ce qu'il laisse, s'il a un enfant. S'il n'a pas d'enfant et que ses père et mère héritent de lui, à sa mère alors le tiers. Mais s'il a des frères, à la mère alors le sixième, après exécution du testament qu'il aurait fait ou paiement d'une dette. De vos ascendants ou descendants, vous ne savez pas qui est plus près de vous en utilité. Ceci est un ordre obligatoire de la part d'Allah, car Allah est, certes, Omniscient et Sage.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:11",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/11?translations=31",
-              "label": "Muhammad Hamidullah · 4:11"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:11)",
           "context": {
-            "before": "10 Que ceux qui craignent de laisser après eux des enfants faibles par leur bas-âge songent à ce qu’ils font eux-mêmes ; qu’ils craignent Dieu et aient une parole droite.\n11 Ceux qui dévorent iniquement l’héritage des orphelins introduisent le feu dans leurs entrailles, et seront un jour consumés par les flammes ardentes.",
-            "after": "13 À vous hommes la moitié de ce que laissent vos épouses, si elles n’ont pas d’enfants ; et si elles en laissent, vous aurez le quart, après les legs qu’elles auront faits et les dettes payées.\n14 Elles (les femmes vos épouses), auront le quart de ce que vous (leurs maris) laissez, après les legs que vous aurez faits et les dettes payées, si vous n’avez pas d’enfants ; et si vous avez des enfants, elles auront le huitième de la succession après les legs que vous aurez faits et les dettes payées."
+            "before": "9 Que la crainte saisisse ceux qui laisseraient après eux une descendance faible, et qui seraient inquiets à leur sujet; qu'ils redoutent donc Allah et qu'ils prononcent des paroles justes.\n10 Ceux qui mangent [disposent] injustement des biens des orphelins ne font que manger du feu dans leurs ventres. Ils brûleront bientôt dans les flammes de l'Enfer.",
+            "after": "12 Et à vous la moitié de ce que laissent vos épouses, si elles n'ont pas d'enfants. Si elles ont un enfant, alors à vous le quart de ce qu'elles laissent, après exécution du testament qu'elles auraient fait ou paiement d'une dette. Et à elles un quart de ce que vous laissez, si vous n'avez pas d'enfant. Mais si vous avez un enfant, à elles alors le huitième de ce que vous laissez après exécution du testament que vous auriez fait ou paiement d'une dette. Et si un homme, ou une femme meurt sans héritier direct, cependant qu'il laisse un frère ou une sœur, à chacun de ceux-ci alors, un sixième. S'ils sont plus de deux, tous alors participeront au tiers, après exécution du testament ou paiement d'une dette, sans préjudice à quiconque. (Telle est l') Injonction d'Allah! Et Allah est Omniscient et Indulgent.\n13 Tels sont les ordres d'Allah. Et quiconque obéit à Allah et à Son messager, Il le fera entrer dans les Jardins sous lesquels coulent les ruisseaux, pour y demeurer éternellement. Et voilà la grande réussite."
           }
         }
       ]

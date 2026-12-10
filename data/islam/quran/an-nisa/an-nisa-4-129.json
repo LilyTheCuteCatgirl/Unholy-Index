@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-129-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights"],
+  "categories": [
+    "women-rights"
+  ],
   "description": "Permits continuation of polygynous marriages despite acknowledging that complete equality between wives is unattainable.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:129)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:128",
-          "text": "Vous ne pourrez jamais traiter également toutes vos femmes, quand même vous le désireriez ardemment. Gardez-vous donc de suivre entièrement la pente, et d’en laisser une comme en suspens ; mais si vous êtes généreux et si vous craignez Dieu, il est indulgent et miséricordieux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Vous ne pourrez jamais être équitables entre vos femmes, même si vous en êtes soucieux. Ne vous penchez pas tout à fait vers l'une d'elles, au point de laisser l'autre comme en suspens. Mais si vous vous réconciliez et vous êtes pieux... donc Allah est, certes, Pardonneur et Miséricordieux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:129",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/129?translations=31",
-              "label": "Muhammad Hamidullah · 4:129"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:129)",
           "context": {
-            "before": "126 Ils te consulteront au sujet des femmes. Dis-leur ; Dieu vous a instruits là-dessus ; on vous lit dans le Livre (Le Koran) des préceptes relatifs aux orphelines, à qui vous ne donnez pas ce qu’on vous a prescrit, et que vous refusez d’épouser. Il vous instruit relativement aux enfants faibles ; il vous prescrit d’agir en toute équité avec les orphelins. Vous ne ferez aucune bonne action qui soit inconnue de Dieu.\n127 Si une femme craint la violence de son mari ou son aversion pour elle, il n’y a pas de mal à s’arranger ? ; la paix est un grand bien. Les âmes des hommes sont livrées à l’avarice ; si vous êtes bienfaisants et si vous craignez Dieu, il sera instruit de vos actions.",
-            "after": "129 Si les deux époux se séparent, Dieu est assez riche pour compenser à l’un et à l’autre leur séparation. Il est immense et sage.\n130 À lui appartient ce qui est dans les cieux et sur la terre. Nous avons déjà recommandé à ceux qui ont reçu les Écritures avant vous, ainsi qu’à vous-mêmes, de craindre Dieu et de n’être point incrédules. Si vous l’êtes, sachez que tout ce qui est dans les cieux et sur la terre lui appartient. Il est riche et plein de gloire."
+            "before": "127 Et ils te consultent à propos de ce qui a été décrété au sujet des femmes. Dis: «Allah vous donne Son décret là-dessus, en plus de ce qui vous est récité dans le Livre, au sujet des orphelines auxquelles vous ne donnez pas ce qui leur a été prescrit, et que vous désirez épouser, et au sujet des mineurs encore d'âge faible». Vous devez agir avec équité envers les orphelins. Et de tout ce que vous faites de bien, Allah en est, certes, Omniscient.\n128 Et si une femme craint de son mari abandon ou indifférence, alors ce n'est pas un péché pour les deux s'ils se réconcilient par un compromis quelconque, et la réconciliation est meilleure, puisque les âmes sont portées à la ladrerie. Mais si vous agissez en bien et vous êtes pieux... Allah est, certes, Parfaitement Connaisseur de ce que vous faites.",
+            "after": "130 Si les deux se séparent, Allah de par Sa largesse, accordera à chacun d'eux un autre destin. Et Allah est plein de largesses et parfaitement Sage.\n131 A Allah seul appartient tout ce qui est dans les cieux et sur la terre. «Craignez Allah!» Voilà ce que Nous avons enjoint à ceux auxquels avant vous le Livre fut donné, tout comme à vous-mêmes. Et si vous ne croyez pas (cela ne nuit pas à Allah, car) très certainement à Allah seul appartient tout ce qui est dans les cieux et sur la terre. Et Allah se suffit à Lui-même et Il est digne de louange."
           }
         }
       ]

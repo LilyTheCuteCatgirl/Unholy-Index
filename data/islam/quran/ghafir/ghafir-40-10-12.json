@@ -2,7 +2,9 @@
   "id": "islam-quran-ghafir-40-10-12-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes condemned disbelievers' pleas for escape being rejected because of their rejection of monotheism.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le croyant (40:10-12)",
           "book": "Le croyant",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 40:10-12",
-          "text": "10 Les infidèles entendront dans ce jour une voix qui leur criera : La haine de Dieu contre vous est plus grande que n’a été votre haine contre vous-mêmes, quand, invités à la foi, vous n’avez point cru.\n11 Seigneur, répondront-ils, tu nous as fait mourir deux fois et tu nous as ranimés deux fois. Nous confessons nos péchés. Eh bien ! n’y a-t-il pas quelque moyen de sortir d’ici ?\n12 Voilà ce que vous aurez, vous qui n’avez point cru quand on vous prêchait le Dieu unique, et qui vous montriez croyants toutes les fois qu’on lui donnait des compagnons. Mais la décision suprême appartient à Dieu, le Haut, le Grand.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "10 A ceux qui n'auront pas cru on proclamera: «l'aversion d'Allah [envers vous] est plus grande que votre aversion envers vous-mêmes, lorsque vous étiez appelés à la foi et que vous persistiez dans la mécréance».\n11 Ils diront: «Notre Seigneur, Tu nous as fais mourir deux fois et redonné la vie deux fois: nous reconnaissons donc nos péchés. Y a-t-il un moyen d'en sortir?»\n12 «... Il en est ainsi car lorsqu'Allah était invoqué seul (sans associé), vous ne croyiez pas; et si on Lui donnait des associés, alors vous croyiez. Le jugement appartient à Allah, le Très Haut, le Très Grand».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/40",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/40:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/40/10-12?translations=31",
-              "label": "Muhammad Hamidullah · 40:10–12"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ghafir (40:10-12)",
           "context": {
-            "before": "8 Seigneur, introduis-les dans les jardins d’Éden, que tu leur as promis, ainsi que leurs parents, leurs épouses et leurs enfants qui auront bien vécu. Tu es le Puissant, le Sage.\n9 Préserve-les des mauvaises actions. Or celui qui se garantira contre les mauvaises actions, tu auras pitié de lui, et c’est un bonheur immense.",
-            "after": "13 C’est lui qui vous fait voir ses miracles, qui vous envoie la nourriture du ciel ; mais celui-là seul profite de l’avertissement, qui se tourne vers Dieu.\n14 Priez donc Dieu en lui offrant un culte pur et sincère, dussent les infidèles en concevoir du dépit."
+            "before": "8 Seigneur! Fais-les entrer aux jardins d'Eden que Tu leur as promis, ainsi qu'aux vertueux parmi leurs ancêtres, leurs épouses et leurs descendants, car c'est Toi le Puissant, le Sage.\n9 Et préserve-les [du châtiment] des mauvaises actions. Quiconque Tu préserves [du châtiment] des mauvaises actions ce jour-là, Tu lui feras miséricorde». Et c'est là l'énorme succès.",
+            "after": "13 C'est Lui qui vous fait voir Ses preuves, et fait descendre du ciel, pour vous, une subsistance. Seul se rappelle celui qui revient [à Allah].\n14 Invoquez Allah donc, en Lui vouant un culte exclusif quelque répulsion qu'en aient les mécréants."
           }
         }
       ]

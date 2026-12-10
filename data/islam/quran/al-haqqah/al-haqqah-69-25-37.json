@@ -2,7 +2,9 @@
   "id": "islam-quran-al-haqqah-69-25-37-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes a condemned person bound in a lengthy chain, cast into hell and fed foul matter.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Al-Haqqah (69:25-37)",
           "book": "Al-Haqqah",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 69:25-37",
-          "text": "25 Celui à qui son livre sera donné dans la main gauche s’écriera : Plût à Dieu qu’on ne m’eût pas présenté mon livre,\n26 Et que je n’eusse jamais connu ce compte !\n27 Plût à Dieu que la mort eût terminé ma vie !\n28 A quoi me servent mes richesses ? .\n29 Ma puissance s’est évanouie.\n30 Dieu dira alors aux gardiens de l’enfer : Saisissez-le et liez-le,\n31 Puis chauffez-le au feu de l’enfer.\n32 Charger-le ensuite de chaînes de soixante-dix coudées,\n33 Car il n’a pas cru en Dieu le Très-Haut.\n34 Il 11’a pas été jaloux de nourrir le pauvre.\n35 Aussi aujourd’hui il n’a pas ici de protecteur,\n36 Ni d’autre nourriture que le pus,\n37 Les coupables seuls s’en nourriront.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "25 Quant à celui à qui on aura remis le Livre en sa main gauche, il dira: «Hélas pour moi! J'aurai souhaité qu'on ne m'ait pas remis mon livre,\n26 et ne pas avoir connu mon compte...\n27 Hélas, comme j'aurai souhaité que [ma première mort] fût la définitive.\n28 Ma fortune ne m'a servi à rien.\n29 Mon autorité est anéantie et m'a quitté!»\n30 «Saisissez-le! Puis, mettez-lui un carcan;\n31 ensuite, brûlez-le dans la Fournaise;\n32 puis, liez-le avec une chaîne de soixante-dix coudées,\n33 car il ne croyait pas en Allah, le Très Grand.\n34 et n'incitait pas à nourrir le pauvre.\n35 Il n'a pour lui ici, aujourd'hui, point d'ami chaleureux [pour le protéger],\n36 ni d'autre nourriture que du pus,\n37 que seuls les fautifs mangeront».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/69",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/69:25",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/69/25-37?translations=31",
-              "label": "Muhammad Hamidullah · 69:25–37"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Haqqah (69:25-37)",
           "context": {
-            "before": "24 Mangez et buvez, grand bien vous fasse, leur dira-t-on, pour prix de vos actions dans les jours écoulés.",
-            "after": "38 Je ne jurerai pas par ce que vous voyez,"
+            "before": "24 «Mangez et buvez agréablement pour ce que vous avez avancé dans les jours passés».",
+            "after": "38 Mais non... Je jure par ce que vous voyez,"
           }
         }
       ]

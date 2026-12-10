@@ -2,7 +2,9 @@
   "id": "islam-quran-al-hijr-15-67-77-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["lgbt-discrimination"],
+  "categories": [
+    "lgbt-discrimination"
+  ],
   "description": "Recounts Lot's confrontation with a crowd and the destruction of the town.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Hedjr (15:67-77)",
           "book": "Hedjr",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 15:67-77",
-          "text": "67 Des habitants de la ville vinrent tout joyeux chez Loth.\n68 Il leur dit ; Ce sont mes hôtes, ne me déshonorez pas.\n69 Craignez Dieu, et ne me couvrez pas d’opprobre.\n70 Ils répondirent : Ne t’avons-nous pas défendu de donner asile à qui que ce soit au monde ?\n71 — Voici mes filles, dit Loth, si vous voulez commettre quelque turpitude.\n72 Par ta vie, ô Mohammed ! ils étaient comme étourdis dans leur ivresse.\n73 Au lever du soleil une tempête les surprit.\n74 Nous avons renversé ces villes de fond en comble, et nous avons fait pleuvoir sur eux des briques cuites.\n75 Il y a dans ceci des signes pour les hommes qui les examinent avec attention.\n76 Ces villes étaient sur le chemin qui est là.\n77 Il y a dans ceci des signes pour les croyants.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "67 Et les habitants de la ville (Sodome) vinrent [à lui] dans la joie.\n68 - Il dit: «Ceux-ci sont mes hôtes, ne me déshonorez donc pas.\n69 Et craignez Allah. Et ne me couvrez pas d'ignominie.»\n70 Ils dirent: «Ne t'avions-nous pas interdit de [recevoir] du monde?»\n71 Il dit: «Voici mes filles, si vous voulez faire [quelque chose]!»\n72 Par ta vie! ils se confondaient dans leur délire.\n73 Alors, au lever du soleil le Cri (la catastrophe) les saisit.\n74 Et Nous renversâmes [la ville] de fond en comble et fîmes pleuvoir sur eux des pierres d'argile dure.\n75 Voilà vraiment des preuves, pour ceux qui savent observer!\n76 Elle [cette ville] se trouvait sur un chemin connu de tous.\n77 Voilà vraiment une exhortation pour les croyants!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/15",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/15:67",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/15/67-77?translations=31",
-              "label": "Muhammad Hamidullah · 15:67–77"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Hijr (15:67-77)",
           "context": {
-            "before": "66 Nous lui signifiâmes cet ordre parce que ce peuple devait être anéanti jusqu’au dernier, avant le lendemain.",
-            "after": "78 Et somme les habitants de la forêt (de Madian) étaient aussi des méchants,"
+            "before": "66 Et Nous lui annonçâmes cet ordre: que ces gens-là, au matin, seront anéantis jusqu'au dernier.",
+            "after": "78 Et les habitants d'al-Aïka étaient [aussi] des injustes."
           }
         }
       ]

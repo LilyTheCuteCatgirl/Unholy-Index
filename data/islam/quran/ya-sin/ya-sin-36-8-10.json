@@ -2,7 +2,9 @@
   "id": "islam-quran-ya-sin-36-8-10-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes barriers placed before and behind certain people so that warnings do not lead them to believe.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Ya. sin. (36:8-10)",
           "book": "Ya. sin.",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 36:7-9",
-          "text": "7 Nous avons chargé leurs cous de chaines qui leur serrent le menton ; ils ne peuvent plus redresser leurs têtes.\n8 Nous leur avons attaché une barre par devant et une barre par derrière. Nous avons couvert leurs yeux d’un voile, et ils ne voient rien.\n9 C’est tout un pour eux ; que tu les avertisses ou non, ils ne croiront pas.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "8 Nous mettrons des carcans à leurs cous, et il y en aura jusqu'aux mentons: et voilà qu'ils iront têtes dressées.\n9 et Nous mettrons une barrière devant eux et une barrière derrière eux; Nous les recouvrirons d'un voile: et voilà qu'ils ne pourront rien voir.\n10 Cela leur est égal que tu les avertisses ou que tu ne les avertisses pas: ils ne croiront jamais.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/36",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/36:8",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/36/8-10?translations=31",
-              "label": "Muhammad Hamidullah · 36:8–10"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ya-Sin (36:8-10)",
           "context": {
-            "before": "5 Ann que tu avertisses ceux dont les pères n’ont pas été avertis, et qui vivent dans l’insouciance.\n6 Notre parole s’est vérifiée à l’égard de la plupart d’ entre eux, et ils ne croiront pas.",
-            "after": "10 Prêche plutôt ceux qui suivent le Koran et redoutent Dieu dans le secret de leurs cœurs ; annonce-leur le pardon et une récompense magnifique.\n11 Nous ressuscitons les morts, et nous inscrivons leurs œuvres et leurs traces. Nous avons compté tout dans le prototype évident."
+            "before": "6 pour que tu avertisses un peuple dont les ancêtres n'ont pas été avertis: ils sont donc insouciants.\n7 En effet, la Parole contre la plupart d'entre eux s'est réalisée: ils ne croiront donc pas.",
+            "after": "11 Tu avertis seulement celui qui suit le Rappel (le Coran), et craint le Tout Miséricordieux, malgré qu'il ne Le voit pas. Annonce-lui un pardon et une récompense généreuse.\n12 C'est Nous qui ressuscitons les morts et écrivons ce qu'ils ont fait [pour l'au-delà] ainsi que leurs traces. Et Nous avons dénombré toute chose dans un registre explicite."
           }
         }
       ]

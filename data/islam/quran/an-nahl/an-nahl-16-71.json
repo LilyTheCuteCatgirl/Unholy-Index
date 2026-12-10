@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nahl-16-71-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["slavery"],
+  "categories": [
+    "slavery"
+  ],
   "description": "Uses the unequal distribution of wealth between people and those they own as part of a theological argument.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’abeille (16:71)",
           "book": "L’abeille",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 16:73",
-          "text": "Dieu vous a favorisés les uns plus que les autres dans la distribution de ses dons. Mais ceux qui ont été favorisés font-ils participer à ces biens leurs esclaves, au point que tous y aient une part égale ? Nieront-ils les bienfaits de Dieu ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Allah a favorisé les uns d'entre vous par rapport aux autres dans [la répartition] de Ses dons. Ceux qui ont été favorisés ne sont nullement disposés à donner leur portion à ceux qu'ils possèdent de plein droit [esclaves] au point qu'ils y deviennent associés à part égale. Nieront-ils les bienfaits d'Allah?",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/16",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/16:71",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/16/71?translations=31",
-              "label": "Muhammad Hamidullah · 16:71"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nahl (16:71)",
           "context": {
-            "before": "71 Nourris-toi de toute sorte de fruits, et chemine dans les chemins frayés par ton Seigneur. De leurs entrailles (des entrailles des abeilles) sort une liqueur de différentes espèces ; elle contient un remède pour les hommes. Certes il y a dans ceci des signes pour ceux qui réfléchissent.\n72 Dieu vous a créés, et il vous recueillera chez lui. Tel d’entre vous parviendra à l’âge de décrépitude, au point qu’il ne saura rien de ce qu’il avait su. Dieu est savant et puissant.",
-            "after": "74 Dieu vous a choisi des épouses de votre race. De vos épouses il vous donne des fils et des petits-fils ; il vous nourrit de mets délicieux. Croiront-ils en des divinités mensongères, et seront-ils ingrats envers les bienfaits de Dieu ?\n75 Adoreront-ils à côté de Dieu des êtres qui ne peuvent leur procurer aucune nourriture du ciel ni de la terre, et qui ne peuvent rien ?"
+            "before": "69 Puis mangez de toute espèce de fruits, et suivez les sentiers de votre Seigneur, rendus faciles pour vous. De leur ventre, sort une liqueur, aux couleurs variées, dans laquelle il y a une guérison pour les gens. Il y a vraiment là une preuve pour des gens qui réfléchissent.\n70 Allah vous a créés! Puis Il vous fera mourir. Tel parmi vous sera reconduit jusqu'à l'âge le plus vil, de sorte qu'après avoir su, il arrive à ne plus rien savoir. Allah est, certes, Omniscient et Omnipotent.",
+            "after": "72 Allah vous a fait à partir de vous-mêmes des épouses, et de vos épouses Il vous a donné des enfants et des petits-enfants. Et Il vous a attribué de bonnes choses. Croient-ils donc au faux et nient-ils le bienfait d'Allah?\n73 Et ils adorent, en dehors d'Allah, ce qui ne peut leur procurer aucune nourriture des cieux et de la terre et qui n'est capable de rien."
           }
         }
       ]

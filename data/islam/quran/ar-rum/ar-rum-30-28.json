@@ -2,7 +2,9 @@
   "id": "islam-quran-ar-rum-30-28-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["slavery"],
+  "categories": [
+    "slavery"
+  ],
   "description": "Uses the assumed inequality between owners and slaves as an analogy against associating partners with God.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les Grecs (30:28)",
           "book": "Les Grecs",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 30:27",
-          "text": "Il vous propose des exemples tirés de vous-mêmes. Prenez-vous vos esclaves, que vos mains vous ont acquis, pour vos associés dans la jouissance des biens que nous vous avons donnés, au point que vos portions soient égales ? Avez-vous à leur égard cette crainte (cette réserve) que vous avez dans vos rapports entre vous ? (C’est ainsi que nous exposons nos enseignements aux hommes doués d’intelligence.)",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Il vous a cité une parabole de vous-mêmes: Avez-vous associé vos esclaves à ce que Nous vous avons attribué en sorte que vous soyez tous égaux [en droit de propriété] et que vous les craignez [autant] que vous vous craignez mutuellement? C'est ainsi que Nous exposons Nos versets pour des gens qui raisonnent.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/30",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/30:28",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/30/28?translations=31",
-              "label": "Muhammad Hamidullah · 30:28"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ar-Rum (30:28)",
           "context": {
-            "before": "25 À lui appartient tout ce qui est dans les cieux et sur li terre : tout lui est soumis.\n26 C’est lui qui produit la création et qui la fera rentrer ta son sein : cela lui est facile. Lui seul a le droit d’être comparé à tout ce qu’il y a de plus élevé dans les cieux et sur la terre.",
-            "after": "28 Non, cela n’est pas, seulement les méchants suivent leurs passions sans discernement. Et qui dirigera celui que Dieu a égaré ? qui peut lui servir de protecteur ?\n29 Redresse donc, pieux et dévoué, ton front pour cette religion, œuvre de Dieu, œuvre pour laquelle il a créé les hommes. La création de Dieu ne saurait être changée. Cette religion est immuable, mais la plupart des hommes ne l’entendent pas."
+            "before": "26 A Lui tous ceux qui sont dans les cieux et la terre: tous Lui sont entièrement soumis.\n27 Et c'est Lui qui commence la création puis la refait; et cela Lui est plus facile. Il a la transcendance absolue dans les cieux et sur la terre. C'est Lui le Tout Puissant, le Sage.",
+            "after": "29 Ceux qui ont été injustes ont plutôt suivi leurs propres passions, sans savoir. Qui donc peut guider celui qu'Allah égare? Et ils n'ont pas pour eux, de protecteur.\n30 Dirige tout ton être vers la religion exclusivement [pour Allah], telle est la nature qu'Allah a originellement donnée aux hommes - pas de changement à la création d'Allah -. Voilà la religion de droiture; mais la plupart des gens ne savent pas."
           }
         }
       ]

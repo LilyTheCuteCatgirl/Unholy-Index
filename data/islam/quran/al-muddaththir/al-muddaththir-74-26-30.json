@@ -2,7 +2,9 @@
   "id": "islam-quran-al-muddaththir-74-26-30-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes hellfire that leaves nothing untouched and scorches skin.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Couvert de son manteau (74:26-30)",
           "book": "Couvert de son manteau",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 74:26-30",
-          "text": "26 - Nous le ferons chauffer au feu du sakar.\n27 Qu’est-ce qui fera connaitre le sakar (le feu de l’enfer).\n28 Il ne laisse rien qu’il ne consume, et ne laisse rien intact, rien échapper.\n29 Il brûle la chair de l’homme.\n30 Au-dessus se tiennent dix-neuf anges.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "26 Je vais le brûler dans le Feu intense (Saqar).\n27 Et qui te dira ce qu'est Saqar?\n28 Il ne laisse rien et n'épargne rien;\n29 Il brûle la peau et la noircit.\n30 Ils sont dix neuf à y veiller.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/74",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/74:26",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/74/26-30?translations=31",
-              "label": "Muhammad Hamidullah · 74:26–30"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Muddaththir (74:26-30)",
           "context": {
-            "before": "25 Ce n’est que la parole d’un homme.",
-            "after": "31 Nous n’avons établi pour gardiens du feu que les anges ; nous n’avons énoncé leur nombre que pour en faire un sujet de tentation (d’épreuve) pour les infidèles ; un sujet de tentation (pour les mettre à l’épreuve), pour que les hommes des Écritures croient à la vérité du Koran, et que la foi des croyants en soit accrue,"
+            "before": "25 ce n'est là que la parole d'un humain».",
+            "after": "31 Nous n'avons assigné comme gardiens du Feu que des Anges. Cependant, Nous n'en avons fixé le nombre que pour éprouver les mécréants, et aussi afin que ceux à qui le Livre a été apporté soient convaincus, et que croisse la foi de ceux qui croient, et que ceux à qui le Livre a été apporté et les croyants n'aient point de doute; et pour que ceux qui ont au cœur quelque maladie ainsi que les mécréants disent: «Qu'a donc voulu Allah par cette parabole?» C'est ainsi qu'Allah égare qui Il veut et guide qui Il veut. Nul ne connaît les armées de ton Seigneur, à part Lui. Et ce n'est là qu'un rappel pour les humains."
           }
         }
       ]

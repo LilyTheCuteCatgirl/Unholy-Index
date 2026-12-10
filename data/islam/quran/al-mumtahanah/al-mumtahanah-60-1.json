@@ -2,7 +2,9 @@
   "id": "islam-quran-al-mumtahanah-60-1-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Forbids taking God's and the believers' enemies as allies, in a context of expulsion and hostility.",
   "passages": [
     {
@@ -31,22 +33,22 @@
           "reference": "Mise à l’épreuve (60:1)",
           "book": "Mise à l’épreuve",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 60:1",
-          "text": "O vous qui croyez ! ne prenez point mes ennemis et les vôtres pour amis. Vous leur témoignez de l’amitié après qu’ils ont témoigne qu’ils ne croyaient pas à la vérité qui vous a été révélée ; ils vous repoussent vous et le prophète de leur sein, parce que vous croyez en Dieu votre Seigneur. Quand vous sortez de vos foyers pour la guerre sainte, pour combattre dans ma voie et pour obtenir ma satisfaction, leur témoignerez-vous de l’amitié ? Mais, moi, je sais le mieux ce que vous cachez et ce que vous produisez au grand jour, et quiconque d’entre vous le fait s’écarte de la vraie route.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui avez cru! Ne prenez pas pour alliés Mon ennemi et le vôtre, leur offrant l'amitié, alors qu'ils ont nié ce qui vous est parvenu de la vérité. Ils expulsent le Messager et vous-mêmes parce que vous croyez en Allah, votre Seigneur. Si vous êtes sortis pour lutter dans Mon chemin et pour rechercher Mon agrément, leur témoignerez-vous secrètement de l'amitié, alors que Je connais parfaitement ce que vous cachez et ce que vous divulguez? Et quiconque d'entre vous le fait s'égare de la droiture du sentier.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/60",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/60:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/60/1?translations=31",
-              "label": "Muhammad Hamidullah · 60:1"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mumtahanah (60:1)",
           "context": {
-            "after": "2 S’ils vous rencontraient seulement quelque part, ils feraient voir combien ils vous sont hostiles, ils étendraient sur vous leurs bras et leurs langues pour vous nuire ; ils désireraient vous rendre de nouveau infidèles.\n3 Au jour de la résurrection, vos parents ni vos enfants ne vous serviront de rien. Dieu vous séparera les uns des autres ; il voit vos actions."
+            "after": "2 S'ils vous dominent, ils seront des ennemis pour vous et étendront en mal leurs mains et leurs langues vers vous; et ils aimeraient que vous deveniez mécréants.\n3 Ni vos proches parents ni vos enfants ne vous seront d'aucune utilité le Jour de la Résurrection, Il [Allah] décidera entre vous, et Allah est Clairvoyant sur ce que vous faites."
           }
         }
       ]

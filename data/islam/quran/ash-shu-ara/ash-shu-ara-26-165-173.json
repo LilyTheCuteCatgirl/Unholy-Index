@@ -2,7 +2,9 @@
   "id": "islam-quran-ash-shu-ara-26-165-173-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["lgbt-discrimination"],
+  "categories": [
+    "lgbt-discrimination"
+  ],
   "description": "Lot condemns men approaching males instead of their wives; his people are destroyed.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les poètes (26:165-173)",
           "book": "Les poètes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 26:165-173",
-          "text": "165 Parmi toutes les créatures de l’univers, allez-vous avoir commerce avec des hommes,\n166 Abandonnant les femmes que Dieu a créées pour vous ? En vérité, vous êtes un peuple transgresseur.\n167 Ils lui répondirent : Si tu ne cesses pas tes exhortations, nous te chasserons de la ville.\n168 — J’ai en horreur ce que vous faites.\n169 Seigneur, délivrez-moi et ma famille de ce qu’ils font.\n170 Nous le sauvâmes ainsi que toute sa famille,\n171 Excepté une vieille qui était restée en arrière ;\n172 Puis nous exterminâmes les autres.\n173 Nous fîmes pleuvoir sur eux une pluie ; quelle terrible pluie que celle qui fondit sur ces hommes que nous exhortions !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "165 Accomplissez-vous l'acte charnel avec les mâles de ce monde?\n166 Et délaissez-vous les épouses que votre Seigneur a créées pour vous? Mais vous n'êtes que des gens transgresseurs».\n167 Ils dirent: «Si tu ne cesses pas, Lot, tu seras certainement du nombre des expulsés».\n168 Il dit: «Je déteste vraiment ce que vous faites.\n169 Seigneur, sauve-moi ainsi que ma famille de ce qu'ils font».\n170 Nous le sauvâmes alors, lui et toute sa famille,\n171 sauf une vieille qui fut parmi les exterminés.\n172 Puis Nous détruisîmes les autres;\n173 et Nous fîmes pleuvoir sur eux une pluie (de pierres). Et quelle pluie fatale pour ceux qui sont avertis!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/26",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/26:165",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/26/165-173?translations=31",
-              "label": "Muhammad Hamidullah · 26:165–173"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ash-Shu'ara (26:165-173)",
           "context": {
-            "before": "164 Je ne vous en demande aucun salaire ; mon salaire est à la charge de Dieu, souverain de l’univers.",
-            "after": "174 C’était un signe du ciel ; mais la plupart ne croient pas."
+            "before": "164 Je ne vous demande pas de salaire pour cela; mon salaire n'incombe qu'au Seigneur de l'univers.",
+            "after": "174 Voilà bien là un prodige. Cependant, la plupart d'entre eux ne croient pas."
           }
         }
       ]

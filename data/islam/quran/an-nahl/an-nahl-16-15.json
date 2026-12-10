@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nahl-16-15-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["scientific-error"],
+  "categories": [
+    "scientific-error"
+  ],
   "description": "Describes mountains being placed on Earth to prevent it from shaking with people.",
   "explanation": "The verse links firm mountains with preventing the Earth from swaying. Mountain-building often occurs in tectonically active regions that experience earthquakes.",
   "sources": [
@@ -40,23 +42,23 @@
           "reference": "L’abeille (16:15)",
           "book": "L’abeille",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 16:15",
-          "text": "Il a établi de hautes montagnes sur la terre, afin qu’elles se meuvent avec vous ; il a tracé des fleuves et des chemins, afin que vous soyez dirigés dans votre marche.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et Il a implanté des montagnes immobiles dans la terre afin qu'elle ne branle pas en vous emportant avec elle de même que des rivières et des sentiers, pour que vous vous guidiez,",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/16",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/16:15",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/16/15?translations=31",
-              "label": "Muhammad Hamidullah · 16:15"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nahl (16:15)",
           "context": {
-            "before": "13 Il en est ainsi de tout ce qu’il a crée d’espèces différentes sur la terre. Il y a dans ceci des signes pour ceux qui y songent.\n14 C’est lui qui vous a soumis la mer ; vous en mangez des chairs fraîches, vous en retirez des ornements dont vous vous parez. Vous voyez les vaisseaux fendre les flots pour demander à Dieu des trésors de sa bonté. Peut-être serez-vous reconnaissants.",
-            "after": "16 Il a posé des signes de routes. Les hommes se dirigent aussi d’après les étoiles.\n17 Celui qui crée sera-t-il semblable à celui qui ne crée rien ? N’y réfléchirez-vous pas ?"
+            "before": "13 Ce qu'Il a créé pour vous sur la terre a des couleurs diverses. Voilà bien là une preuve pour des gens qui se rappellent.\n14 Et c'est Lui qui a assujetti la mer afin que vous en mangiez une chair fraîche, et que vous en retiriez des parures que vous portez. Et tu vois les bateaux fendre la mer avec bruit, pour que vous partiez en quête de Sa grâce et afin que vous soyez reconnaissants.",
+            "after": "16 ainsi que des points de repère. Et au moyen des étoiles [les gens] se guident.\n17 Celui qui crée est-il semblable à celui qui ne crée rien? Ne vous souvenez-vous pas?"
           }
         }
       ]

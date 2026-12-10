@@ -2,7 +2,9 @@
   "id": "islam-quran-al-mursalat-77-29-33-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes deniers sent toward a smoke column that offers no protection from fire.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les envoyés (77:29-33)",
           "book": "Les envoyés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 77:29-33",
-          "text": "29 Allez au supplice que vous avez traité de mensonge.\n30 Allez sous l’ombre qui fourche en trois colonnes,\n31 Qui n’ombrage pas ; elle ne vous servira nullement pour vous garantir des flammes ;\n32 Elle lancera des étincelles comme des tours,\n33 Semblables à des chameaux roux,",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "29 Allez vers ce que vous traitiez alors de mensonge!\n30 Allez vers une ombre [fumée de l'Enfer] à trois branches;\n31 qui n'est ni ombreuse ni capable de protéger contre la flamme;\n32 car [le feu] jette des étincelles volumineuses comme des châteaux,\n33 et qu'on prendrait pour des chameaux jaunes.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/77",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/77:29",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/77/29-33?translations=31",
-              "label": "Muhammad Hamidullah · 77:29–33"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mursalat (77:29-33)",
           "context": {
-            "before": "28 Malheur dans ce jour aux incrédules !",
-            "after": "34 Malheur dans ce jour aux incrédules !"
+            "before": "28 Malheur, ce jour-là, à ceux qui criaient au mensonge.",
+            "after": "34 Malheur, ce jour-là, à ceux qui criaient au mensonge."
           }
         }
       ]

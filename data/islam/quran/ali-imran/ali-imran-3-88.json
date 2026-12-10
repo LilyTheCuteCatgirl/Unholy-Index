@@ -2,7 +2,9 @@
   "id": "islam-quran-ali-imran-3-88-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Says punishment will not be lightened or postponed for the condemned described in the preceding verses.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La famille d’Imran (3:88)",
           "book": "La famille d’Imran",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 3:82",
-          "text": "Ils en seront éternellement couverts. Leur supplice ne s’adoucira point, et Dieu ne jettera pas un seul regard sur eux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ils y demeureront éternellement. Le châtiment ne leur sera pas allégé, et ils n'auront aucun répit,",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:88",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/3/88?translations=31",
-              "label": "Muhammad Hamidullah · 3:88"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ali 'Imran (3:88)",
           "context": {
-            "before": "80 Comment Dieu dirigerait-il dans le sentier droit ceux qui, après avoir cru et rendu témoignage à la vérité de l’apôtre, après avoir été témoins des signes, retournent à l’infidélité ? Dieu ne conduit point les pervers.\n81 Leur récompense sera la malédiction de Dieu, des anges et de tous les hommes.",
-            "after": "83 Il n’en sera pas de même de ceux qui reviendront au Seigneur par leur repentir et qui feront le bien, car Dieu est indulgent et miséricordieux.\n84 Ceux qui redeviennent infidèles après avoir cru, et qui ne font ensuite qu’accroître leur infidélité, le repentir de ceux-là ne sera point accueilli, et ils resteront dans l’égarement."
+            "before": "86 Comment Allah guiderait-Il des gens qui n'ont plus la foi après avoir cru et témoigné que le Messager est véridique, et après que les preuves leur sont venues? Allah ne guide pas les gens injustes.\n87 Ceux là, leur rétribution sera qu'ils auront sur eux la malédiction d'Allah, des Anges et de tous les êtres humains.",
+            "after": "89 excepté ceux qui par la suite se repentiront et se réformeront: car Allah est certes Pardonneur et Miséricordieux.\n90 En vérité, ceux qui ne croient plus après avoir eu la foi, et laissent augmenter encore leur mécréance, leur repentir ne sera jamais accepté. Ceux-là sont vraiment les égarés."
           }
         }
       ]

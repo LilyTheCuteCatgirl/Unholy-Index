@@ -2,7 +2,9 @@
   "id": "islam-quran-al-fath-48-29-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Describes Muhammad's followers as stern toward disbelievers and compassionate among themselves.",
   "passages": [
     {
@@ -31,22 +33,22 @@
           "reference": "La victoire (48:29)",
           "book": "La victoire",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 48:29",
-          "text": "Mohammed est l’envoyé de Dieu ; ses compagnons sont terribles aux infidèles et pleins de tendresse entre eux ; tu les verras agenouillés, prosternés, rechercher la faveur de Dieu et sa satisfaction ; sur leurs fronts vous verrez une marque, trace de leur dévotion. Voici à quoi les comparent le Pentateuque et l’Évangile : Ils sont comme cette semence qui a poussé ; elle grandit, elle grossit et s’affermit sur sa tige ; elle réjouit le laboureur. Tels ils sont, afin que les infidèles en conçoivent du dépit. Dieu a promis à ceux qui croient et pratiquent les bonnes œuvres, le pardon des péchés et une récompense généreuse.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Muhammad est le Messager d'Allah. Et ceux qui sont avec lui sont durs envers les mécréants, miséricordieux entre eux. Tu les vois inclinés, prosternés, recherchant d'Allah grâce et agrément. Leurs visages sont marqués par la trace laissée par la prosternation. Telle est leur image dans la Thora. Et l'image que l'on donne d'eux dans l'Evangile est celle d'une semence qui sort sa pousse, puis se raffermit, s'épaissit, et ensuite se dresse sur sa tige, à l'émerveillement des semeurs. [Allah] par eux [les croyants] remplit de dépit les mécréants. Allah promet à ceux d'entre eux qui croient et font de bonnes œuvres, un pardon et une énorme récompense.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/48",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/48:29",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/48/29?translations=31",
-              "label": "Muhammad Hamidullah · 48:29"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Fath (48:29)",
           "context": {
-            "before": "27 Dieu a réalisé ce songe de l’apôtre quand il lui fit entendre ces paroles : Vous entrerez dans l’oratoire sacré, s’il plait à Dieu, sains et sauts, la tête rasée et les cheveux coupes court ; vous y entrerez sans crainte. Dieu sait ce que vous ignorez. En outre, il vous a réservé une victoire qui suivra sans retard.\n28 C’est lui qui a envoyé son apôtre muni de la direction et de la véritable religion, pour l’élever au-dessus de toutes les religions. Le témoignage de Dieu te suffit."
+            "before": "27 Allah a été véridique en la vision par laquelle Il annonça à Son messager en toute vérité: vous entrerez dans la Mosquée Sacrée si Allah veut, en toute sécurité, ayant rasé vos têtes ou coupé vos cheveux, sans aucune crainte. Il savait donc ce que vous ne saviez pas. Il a placé en deçà de cela (la trêve de Houdaybiya) une victoire proche.\n28 C'est Lui qui a envoyé Son messager avec la guidée et la religion de vérité [l'Islam] pour la faire triompher sur toute autre religion. Allah suffit comme témoin."
           }
         }
       ]

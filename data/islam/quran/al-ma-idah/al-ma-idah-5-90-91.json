@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-idah-5-90-91-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["other-restrictions-and-discriminatory-rules"],
+  "categories": [
+    "other-restrictions-and-discriminatory-rules"
+  ],
   "description": "Commands avoidance of intoxicants and gambling as works of Satan.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La Table (5:90-91)",
           "book": "La Table",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 5:92-93 · verset imprimé cité en entier",
-          "text": "92 Ô croyants ! le vin, les jeux de hasard, les statues et le sort des flèches sont une abomination inventée par Satan ; abstenez-vous-en, et vous serez heureux.\n93 Satan désire exciter la haine et l’inimitié entre vous par le vin et le jeu, et vous éloigner du souvenir de Dieu et de la prière. Ne vous en abstiendrez-vous donc pas ? Obéissez à Dieu, obéissez au prophète, et tenez-vous sur vos gardes ; car, si vous vous détournez, sachez que l’apôtre n’est obligé qu’à la prédication.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "90 O les croyants! Le vin, le jeu de hasard, les pierres dressées, les flèches de divination ne sont qu'une abomination, œuvre du Diable. Ecartez-vous en, afin que vous réussissiez.\n91 Le Diable ne veut que jeter parmi vous, à travers le vin et le jeu de hasard, l'inimitié et la haine, et vous détourner d'invoquer Allah et de la Salât. Allez-vous donc y mettre fin?",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:90",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/5/90-91?translations=31",
-              "label": "Muhammad Hamidullah · 5:90–91"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'idah (5:90-91)",
           "context": {
-            "before": "90 Nourrissez-vous des aliments que Dieu vous accorde, des aliments licites et bons, et craignez ce même Dieu qui est l’objet de votre croyance.\n91 Il ne vous châtiera pas pour une méprise dans vos serments, Mais il vous châtiera à cause de vos engagements sérieux que vous violeriez ; Et l’expiation d’une telle violation sera la nourriture de dix pauvres, nourriture de qualité moyenne et telle que vous la donnez à vos familles, ou bien leur vêtement, ou bien l’affranchissement d’un esclave. Celui qui sera hors d’état de satisfaire à cette peine jeûnera trois jours. Telle sera l’expiation de vos serments violés, quand vous aurez juré. Observez donc vos serments. C’est ainsi que Dieu vous manifeste ses signes, afin que vous soyez reconnaissants.",
-            "after": "94 Ceux qui croiront et qui auront fait le bien ne seront pas regardés comme coupables à cause de ce qu’ils mangent, s’ils ont cru et s’ils sont pénétrés de la crainte de Dieu, s’ils font le bien et craignent Dieu, s’ils croient et craignent encore et font le bien ; et certes Dieu aime ceux qui font le bien.\n95 Ô vous qui croyez ! Dieu cherchera à vous éprouver, quand il vous offrira durant vos pèlerinages à la Mecque quelque gibier que peuvent vous procurer vos bras et vos lances. Il fait cela pour savoir qui est celui qui le craint au fond de son cœur. Dorénavant quiconque transgressera ses lois sera livré au châtiment douloureux."
+            "before": "88 Et mangez de ce qu'Allah vous a attribué de licite et de bon. Craignez Allah, en qui vous avez foi.\n89 Allah ne vous sanctionne pas pour la frivolité dans vos serments, mais Il vous sanctionne pour les serments que vous avez l'intention d'exécuter. L'expiation en sera de nourrir dix pauvres, de ce dont vous nourrissez normalement vos familles, ou de les habiller, ou de libérer un esclave. Quiconque n'en trouve pas les moyens devra jeûner trois jours. Voilà l'expiation pour vos serments, lorsque vous avez juré. Et tenez à vos serments. Ainsi Allah vous explique Ses versets, afin que vous soyez reconnaissants!",
+            "after": "92 Obéissez à Allah, obéissez au Messager, et prenez garde! Si ensuite vous vous détournez... alors sachez qu'il n'incombe à Notre messager que de transmettre le message clairement.\n93 Ce n'est pas un péché pour ceux qui ont la foi et font de bonnes œuvres en ce qu'ils ont consommé (du vin et des gains des jeux de hasard avant leur prohibition) pourvu qu'ils soient pieux (en évitant les choses interdites après en avoir eu connaissance) et qu'ils croient (en acceptant leur prohibition) et qu'ils fassent de bonnes œuvres; puis qui (continuent) d'être pieux et de croire et qui (demeurent) pieux et bienfaisants. Car Allah aime les bienfaisants."
           }
         }
       ]

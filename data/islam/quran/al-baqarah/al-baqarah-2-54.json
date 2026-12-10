@@ -2,8 +2,10 @@
   "id": "islam-quran-al-baqarah-2-54-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["cruel-and-disproportionate-punishments"],
-  "description": "Moses rebukes his people for worshipping the calf and calls on them to repent. Pickthall renders his command as “kill (the guilty) yourselves.” Kazimirski has “donnez-vous la mort.”",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "Moses rebukes his people for worshipping the calf and calls on them to repent by killing the guilty among themselves, as rendered by Pickthall and Hamidullah.",
   "passages": [
     {
       "reference": "Al-Baqarah (2:54)",
@@ -26,29 +28,29 @@
   ],
   "translations": {
     "fr": {
-      "description": "Moïse reproche à son peuple d’avoir adoré le veau et l’appelle à se repentir. Kazimirski lui fait dire « donnez-vous la mort ». Pickthall écrit en anglais « kill (the guilty) yourselves ».",
+      "description": "Moïse reproche à son peuple d’avoir adoré le veau et l’appelle à se repentir en mettant à mort les coupables.",
       "passages": [
         {
           "reference": "La vache (2:54)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:51",
-          "text": "Moïse dit à son peuple : Vous avez agi iniquement envers vous-mêmes en adorant le veau. Revenez à votre créateur, ou bien donnez-vous la mort ; ceci vous servira mieux auprès de lui. Il reviendra à vous (il vous pardonnera), car il aime à revenir vers celui qui se repent ; il est miséricordieux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et [rappelez-vous] lorsque Moïse dit à son peuple: «O mon peuple, certes vous vous êtes fait du tort à vous-mêmes en prenant le Veau pour idole. Revenez donc à votre Créateur; puis, tuez donc les coupables vous-mêmes: ce serait mieux pour vous, auprès de votre Créateur!»... C'est ainsi qu'Il agréa votre repentir; car c'est Lui, certes, le Repentant et le Miséricordieux!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:54",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/54?translations=31",
-              "label": "Muhammad Hamidullah · 2:54"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:54)",
           "context": {
-            "before": "49 Nous vous pardonnâmes ensuite, afin que vous nous soyez reconnaissants.\n50 Nous donnâmes à Moïse le livre et la distinction, afin que vous soyez dirigés dans la droite voie.",
-            "after": "52 Souvenez-vous du jour où vous dites alors à Moïse : Ô Moïse, nous ne t’accorderons aucune créance avant que nous ayons vu Dieu clairement. Le feu du ciel vous frappa pendant que vous y portiez vos regards.\n53 Nous vous ressuscitâmes après votre mort, afin que vous soyez reconnaissants"
+            "before": "52 Mais en dépit de cela Nous vous pardonnâmes, afin que vous reconnaissiez (Nos bienfaits à votre égard).\n53 Et [rappelez-vous] lorsque Nous avons donné à Moïse le Livre et le Discernement afin que vous soyez guidés.",
+            "after": "55 Et [rappelez-vous] lorsque vous dites: «O Moïse, nous ne te croirons qu'après avoir vu Allah clairement»!... Alors la foudre vous saisit tandis que vous regardiez.\n56 Puis Nous vous ressuscitâmes après votre mort afin que vous soyez reconnaissants."
           }
         }
       ]

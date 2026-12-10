@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-idah-5-33-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["cruel-and-disproportionate-punishments"],
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
   "description": "Prescribes execution, crucifixion, cross-amputation or exile for violent corruption; 5:34 exempts certain repentant offenders.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La Table (5:33)",
           "book": "La Table",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 5:37",
-          "text": "Voici quelle sera la récompense de ceux qui font la guerre à Dieu et à son envoyé, et qui emploient toutes leurs forces à commettre des désordres sur la terre : Vous les mettrez à mort ou vous leur ferez subir le supplice de la croix ; vous leur couperez les mains et les pieds alternés ; ils seront chassés de leur pays. L’ignominie les couvrira dans ce monde, et un châtiment cruel les attend dans l’autre.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "La récompense de ceux qui font la guerre contre Allah et Son messager, et qui s'efforcent de semer la corruption sur la terre, c'est qu'ils soient tués, ou crucifiés, ou que soient coupées leur main et leur jambe opposées, ou qu'ils soient expulsés du pays. Ce sera pour eux l'ignominie ici-bas; et dans l'au-delà, il y aura pour eux un énorme châtiment,",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:33",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/5/33?translations=31",
-              "label": "Muhammad Hamidullah · 5:33"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'idah (5:33)",
           "context": {
-            "before": "35 C’est pourquoi nous avons écrit cette loi pour les enfants d’Israël : Celui qui aura tué un homme sans que celui-ci ait tué un homme ou semé le désordre dans le pays, sera regardé comme le meurtrier du genre humain ; et celui qui aura rendu la vie a un homme sera regardé comme s’il avait rendu la vie a tout le genre humain.\n36 Nos envoyés ont paru au milieu d’eux accompagnés de signes évidents ; mais, même après l’apparition de ces signes, la plupart des hommes commettaient des excès.",
-            "after": "38 Sauf ceux qui se seront repentis avant que vous les ayez en votre pouvoir, car sachez que Dieu est indulgent et miséricordieux.\n39 Ô croyants ! Craignez Dieu ; efforcez-vous de mériter un accès auprès de lui ; combattez pour sa religion, et vous serez heureux."
+            "before": "31 Puis Allah envoya un corbeau qui se mit à gratter la terre pour lui montrer comment ensevelir le cadavre de son frère. Il dit: «Malheur à moi! Suis-je incapable d'être, comme ce corbeau, à même d'ensevelir le cadavre de mon frère?» Il devint alors du nombre de ceux que ronge le remords.\n32 C'est pourquoi Nous avons prescrit pour les Enfants d'Israël que quiconque tuerait une personne non coupable d'un meurtre ou d'une corruption sur la terre, c'est comme s'il avait tué tous les hommes. Et quiconque lui fait don de la vie, c'est comme s'il faisait don de la vie à tous les hommes. En effet Nos messagers sont venus à eux avec les preuves. Et puis voilà, qu'en dépit de cela, beaucoup d'entre eux se mettent à commettre des excès sur la terre.",
+            "after": "34 excepté ceux qui se sont repentis avant de tomber en votre pouvoir: sachez qu'alors, Allah est Pardonneur et Miséricordieux.\n35 O les croyants! Craignez Allah, cherchez le moyen de vous rapprocher de Lui et luttez pour Sa cause. Peut-être serez-vous de ceux qui réussissent!"
           }
         }
       ]

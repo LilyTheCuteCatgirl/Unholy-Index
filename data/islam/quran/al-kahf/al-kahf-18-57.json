@@ -2,7 +2,9 @@
   "id": "islam-quran-al-kahf-18-57-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes God placing coverings over people's hearts and deafness in their ears, preventing their guidance.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La caverne (18:57)",
           "book": "La caverne",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 18:55-56",
-          "text": "55 Quel être plus coupable que celui qui se détourne quand on lui récite nos enseignements, qui oublie les actions qu’il avait commises lui-même ? Nous avons recouvert leurs cœurs de plus d’une enveloppe, pour qu’ils ne comprennent point le Koran, et nous avons jeté la pesanteur dans leurs oreilles.\n56 Quand même tu les appellerais à la droite voie, ils ne la suivraient alors jamais.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Quel pire injuste que celui à qui on a rappelé les versets de son Seigneur et qui en détourna le dos en oubliant ce que ses deux mains ont commis? Nous avons placé des voiles sur leurs cœurs, de sorte qu'ils ne comprennent pas (le Coran), et mis une lourdeur dans leurs oreilles. Même si tu les appelles vers la bonne voie, jamais ils ne pourront donc se guider.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/18",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/18:57",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/18/57?translations=31",
-              "label": "Muhammad Hamidullah · 18:57"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Kahf (18:57)",
           "context": {
-            "before": "53 Qu’est-ce donc qui empêche les hommes de cuire, quand la direction du droit chemin leur a été donnée ? qu’est-ce qui les empêche d’implorer le pardon de Dieu ? Peut-être attendent-ils le sort des hommes d’autrefois, ou que le châtiment les atteigne à la face de l’univers. .\n54 Nous envoyons des apôtres chargés d’avertir et d’annoncer. Les incrédules se servent d’arguments futiles pour effacer la vérité, et prennent nos miracles et les peines dont on les menace pour l’objet de leurs railleries.",
-            "after": "57 Ton Seigneur est indulgent et plein de compassion ; s’il voulait les punir de leurs œuvres, il aurait avancé l’heure du châtiment. Mais ils ont un terme fixé pour l’accomplissement des menaces, et ils ne trouveront aucun refuge contre sa vengeance.\n58 Nous avons détruit ces anciennes cités, à cause de leur impiété ; or nous avions précédemment prédit leur ruine."
+            "before": "55 Qu'est-ce qui a donc empêché les gens de croire, lorsque le guide leur est venu, ainsi que de demander pardon à leur Seigneur, si ce n'est qu'ils veulent subir le sort des Anciens, ou se trouver face à face avec le châtiment.\n56 Et Nous n'envoyons des messagers que pour annoncer la bonne nouvelle et avertir. Et ceux qui ont mécru disputent avec de faux arguments, afin d'infirmer la vérité et prennent en raillerie Mes versets (le Coran) ainsi que ce (châtiment) dont on les a avertis.",
+            "after": "58 Et ton Seigneur est le Pardonneur, le Détenteur de la miséricorde. S'Il s'en prenait à eux pour ce qu'ils ont acquis, Il leur hâterait certes le châtiment. Mais il y a pour eux un terme fixé (pour l'accomplissement des menaces) contre lequel ils ne trouveront aucun refuge.\n59 Et voilà les villes que Nous avons fait périr quand leurs peuples commirent des injustices et Nous avons fixé un rendez-vous pour leur destruction."
           }
         }
       ]

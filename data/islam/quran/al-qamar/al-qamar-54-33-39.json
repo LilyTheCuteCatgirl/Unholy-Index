@@ -2,7 +2,9 @@
   "id": "islam-quran-al-qamar-54-33-39-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes punishment of Lot's people, including blinding those who demanded his guests.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La lune (54:33-39)",
           "book": "La lune",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 54:33-39",
-          "text": "33 Et le peuple de Loth traita les menaces de mensonges.\n34 Nous envoyâmes contre ce peuple un orage lançant des pierres. Nous ne sauvâmes que la famille de Loth au point du jour.\n35 C’était une faveur de notre part ; ainsi nous récompensons quiconque est reconnaissant.\n36 Il (Loth) les menaçait de notre violence, mais il se mirent à révoquer en doute les menace.\n37 ils voulaient abuser de ses hôtes, nous leur avons ôté la vue, et nous dîmes : Éprouvez mon châtiment et mes menaces.\n38 Le lendemain un châtiment sévissant sans relâche les surprit.\n39 Éprouvez mes châtiments et mes menaces, disions-nous.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "33 Le peuple de Lot traita de mensonges les avertissements.\n34 Nous lachâmes sur eux un ouragan, excepté la famille de Lot que Nous sauvâmes avant l'aube,\n35 à titre de bienfait de Notre part: ainsi récompensons-Nous celui qui est reconnaissant.\n36 Il les avait pourtant avertis de Nos représailles. Mais ils mirent les avertissements en doute.\n37 En effet, ils voulaient séduire ses hôtes. Nous aveuglâmes leurs yeux «Goûtez donc Mon châtiment et Mes avertissements».\n38 En effet, au petit matin, un châtiment persistant les surprit.\n39 Goûtez donc Mon châtiment et Mes avertissements.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/54:33",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/54/33-39?translations=31",
-              "label": "Muhammad Hamidullah · 54:33–39"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Qamar (54:33-39)",
           "context": {
-            "before": "32 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?",
-            "after": "40 Nous avons rendu le Koran facile à entendre, propre a servir d’admonition. N’y a-t-il personne qui réfléchisse ?"
+            "before": "32 Et vraiment, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir?",
+            "after": "40 Et vraiment, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir?"
           }
         }
       ]

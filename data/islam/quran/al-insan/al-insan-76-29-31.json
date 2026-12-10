@@ -2,7 +2,9 @@
   "id": "islam-quran-al-insan-76-29-31-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "States that human willing depends on God's will and that he has prepared painful punishment for wrongdoers.",
   "passages": [
     {
@@ -31,22 +33,22 @@
           "reference": "L’homme (76:29-31)",
           "book": "L’homme",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 76:29-31",
-          "text": "29 Voilà l’avertissement ; que celui donc qui veut, prenne la route qui mène vers son Seigneur.\n30 Mais ils ne peuvent vouloir que ce que Dieu voudra ; car il est savant et sage.\n31 Il embrassera de sa miséricorde ceux qu’il voudra ; il a préparé aux méchants un supplice douloureux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "29 Ceci est un rappel. Que celui qui veut prenne donc le chemin vers son Seigneur!\n30 Cependant, vous ne saurez vouloir, à moins qu'Allah veuille. Et Allah est Omniscient et Sage.\n31 Il fait entrer qui Il veut dans Sa miséricorde. Et quant aux injustes, Il leur a préparé un châtiment douloureux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/76",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/76:29",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/76/29-31?translations=31",
-              "label": "Muhammad Hamidullah · 76:29–31"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Insan (76:29-31)",
           "context": {
-            "before": "27 Ces hommes-ci aiment le présent, qui s’écoule promptement, et négligent la journée difficile de l’autre monde.\n28 Nous les avons créés, et nous leur avons donné de la force ; si nous voulions, nous pourrions les remplacer par d’autres hommes."
+            "before": "27 Ces gens-là aiment [la vie] éphémère (la vie sur terre) et laissent derrière eux un jour bien lourd [le Jour du Jugement].\n28 C'est Nous qui les avons créés et avons fortifié leur constitution. Quand Nous voulons, cependant, Nous les remplaçons [facilement] par leurs semblables."
           }
         }
       ]

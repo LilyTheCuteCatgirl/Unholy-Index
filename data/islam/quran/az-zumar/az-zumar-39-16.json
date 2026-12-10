@@ -2,7 +2,9 @@
   "id": "islam-quran-az-zumar-39-16-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes layers of fire above and below the condemned.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Troupes (39:16)",
           "book": "Troupes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 39:18",
-          "text": "Au-dessus de leur tête s’étendra une couche de feu, et une couche de feu sous leurs pieds. Voilà de quoi Dieu menace ses serviteurs. Craignez-moi donc, ô mes serviteurs !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Au-dessus d'eux ils auront des couches de feu et des couches au-dessous d'eux. Voilà ce dont Allah menace Ses esclaves. «O Mes esclaves, craignez-Moi donc!»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/39",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/39:16",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/39/16?translations=31",
-              "label": "Muhammad Hamidullah · 39:16"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Az-Zumar (39:16)",
           "context": {
-            "before": "16 Dis : J’adorerai Dieu d’un culte sincère.\n17 Et vous, adorez les divinités que vous voulez, à côté de Dieu. Dis-leur encore : Ceux-là seront vraiment malheureux au jour de la résurrection, qui se perdent eux-mêmes et les leurs. N’est-ce pas une ruine évidente ?",
-            "after": "19 Bonnes nouvelles à ceux qui fuient le culte de Thaghout pour revenir à Dieu. Annonce le bonheur à ceux de mes serviteurs qui écoutent avidement mes paroles, et suivent ce qu’elles contiennent de plus beau. Ce sont eux que Dieu dirigera ; ce sont les hommes doués de sens.\n20 Sauveras-tu celui sur qui la sentence du châtiment aura été prononcée ? sauveras-tu celui qui sera une fois livré au feu ?"
+            "before": "14 Dis: «C'est Allah que j'adore, et Lui voue exclusivement mon culte.\n15 Adorez donc, en dehors de Lui, qui vous voudrez!» - Dis: «Les perdants sont ceux qui, au Jour de la Résurrection, auront causé la perte de leurs propres âmes et celles de leurs familles». C'est bien cela la perte évidente.",
+            "after": "17 Et à ceux qui s'écartent des Taghût pour ne pas les adorer, tandis qu'ils reviennent à Allah, à eux la bonne nouvelle! Annonce la bonne nouvelle à Mes serviteurs\n18 qui prêtent l'oreille à la Parole, puis suivent ce qu'elle contient de meilleur. Ce sont ceux-là qu'Allah a guidés et ce sont eux les doués d'intelligence!"
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ahzab-33-37-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["other-restrictions-and-discriminatory-rules"],
+  "categories": [
+    "other-restrictions-and-discriminatory-rules"
+  ],
   "description": "God authorizes Muhammad's marriage to his adopted son's former wife to remove restrictions on such marriages.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les confédérés (33:37)",
           "book": "Les confédérés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 33:37",
-          "text": "O Mohammed ! tu as dit un jour à cet homme envers lequel Dieu a été plein de bonté, et qu’il a comblé de ses faveurs : Garde ta femme et crains Dieu ; et tu cachais dans ton cœur ce que Dieu devait bientôt mettre au grand jour. Tu as craint les hommes, il était cependant plus juste de craindre Dieu. Mais lorsque Zeïd prit un parti, et résolut de répudier sa femme, nous l’unîmes à toi par le mariage, afin que ce ne soit pas pour les croyants un crime d’épouser les femmes de leurs fils adoptifs, après leur répudiation. Et l’arrêt de Dieu s’accomplit.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Quand tu disais à celui qu'Allah avait comblé de bienfait, tout comme toi-même l'avais comblé: «Garde pour toi ton épouse et crains Allah», et tu cachais en ton âme ce qu'Allah allait rendre public. Tu craignais les gens, et c'est Allah qui est plus digne de ta crainte. Puis quand Zayd eut cessé toute relation avec elle, Nous te la fîmes épouser, afin qu'il n'y ait aucun empêchement pour les croyants d'épouser les femmes de leurs fils adoptifs, quand ceux-ci cessent toute relation avec elles. Le commandement d'Allah doit être exécuté.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:37",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/33/37?translations=31",
-              "label": "Muhammad Hamidullah · 33:37"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ahzab (33:37)",
           "context": {
-            "before": "35 Les hommes et les femmes qui s’abandonnent entièrement à Dieu, les hommes et les femmes qui croient, les personnes pieuses des deux sexes, les personnes justes des deux sexes, les personnes des deux sexes qui supportent tout avec patience, les humbles des deux sexes, les hommes et les femmes qui font l’aumône, les personnes des deux sexes qui observent le jeûne, les personnes chastes des deux sexes, les hommes et les femmes qui se souviennent de Dieu à tout moment, tous obtiendront le pardon de Dieu et une récompense généreuse.\n36 il ne convient pas aux croyants des deux sexes de suivre leur propre choix, si Dieu et son apôtre en ont décidé autrement. Quiconque désobéit à Dieu et à son apôtre est dans un égarement manifeste.",
-            "after": "38 Il n’y a point de crime de la part du prophète d’avoir accepté ce que Dieu lui accordait ; Dieu avait coutume de le faire pour ceux qui ont vécu avant toi. (Les ordres de Dieu sont fixés d’avance.)\n39 Pour ceux qui remplissaient la mission dont Dieu les avait chargés, qui craignaient Dieu et ne craignaient que lui. Dieu suffit pour tous."
+            "before": "35 Les Musulmans et Musulmanes, croyants et croyantes, obéissants et obéissantes, loyaux et loyales, endurants et endurantes, craignants et craignantes, donneurs et donneuses d'aumône, jeûnants et jeûnantes, gardiens de leur chasteté et gardiennes, invocateurs souvent d'Allah et invocatrices: Allah a préparé pour eux un pardon et une énorme récompense.\n36 Il n'appartient pas à un croyant ou à une croyante, une fois qu'Allah et Son messager ont décidé d'une chose d'avoir encore le choix dans leur façon d'agir. Et quiconque désobéit à Allah et à Son messager, s'est égaré certes, d'un égarement évident.",
+            "after": "38 Nul grief à faire au Prophète en ce qu'Allah lui a imposé, conformément aux lois établies pour ceux qui vécurent antérieurement. Le commandement d'Allah est un décret inéluctable.\n39 Ceux qui communiquaient les messages d'Allah, Le craignaient et ne redoutaient nul autre qu'Allah. Et Allah suffit pour tenir le compte de tout."
           }
         }
       ]

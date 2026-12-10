@@ -2,7 +2,9 @@
   "id": "islam-quran-fussilat-41-19-24-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes the condemned's senses and skin testifying against them and fire remaining their destination.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les développés (41:19-24)",
           "book": "Les développés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 41:18-23",
-          "text": "18 Avertis-les du jour où les ennemis de Dieu seront rassemblés devant le feu et marcheront en foule serrée.\n19 Jusqu’au moment où, étant placés devant le feu, leurs oreilles et leurs yeux et leurs peaux témoigneront contre eux de leurs actions.\n20 Ils diront à leurs peaux : Pourquoi témoignez-vous contre nous ? et leurs peaux répondront : C’est Dieu qui nous fait parler, ce Dieu qui a donné la parole à tout être. Il vous avait déjà créés une fois, et vous retournerez encore à lui.\n21 Vous ne pouviez vous cacher au point que vos oreilles, vos yeux et vos peaux ne témoignassent contre vous, et vous vous êtes imaginé que Dieu ignorera une grande partie de vos actions.\n22 C’est cette fausse opinion de Dieu, dont vous vous êtes bercés, qui vous a ruinés ; vous voilà perdus.\n23 Qu’ils supportent le feu avec constance, il n’en restera pas moins leur demeure ; qu’ils implorent le pardon de Dieu, ils n’en seront pas plus exaucés.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "19 Et le jour où les ennemis d'Allah seront rassemblés en masse vers le Feu... Puis on les poussera [dans sa direction].\n20 Alors, quand ils y seront, leur ouïe, leurs yeux et leurs peaux témoigneront contre eux de ce qu'ils œuvraient.\n21 Ils diront à leurs peaux: «Pourquoi avez-vous témoigné contre nous?» Elles diront: «C'est Allah qui nous a fait parler, Lui qui fait parler toute chose. C'est Lui qui vous a créés une première fois et c'est vers Lui que vous serez retournés».\n22 Vous ne pouviez vous cacher au point que ni votre ouïe, ni vos yeux et ni vos peaux ne puissent témoigner contre vous. Mais vous pensiez qu'Allah ne savait pas beaucoup de ce que vous faisiez.\n23 Et c'est cette pensée que vous avez eue de votre Seigneur, qui vous a ruinés, de sorte que vous êtes devenus du nombre des perdants.\n24 S'ils endurent, le Feu sera leur lieu de séjour; et s'ils cherchent à s'excuser, ils ne seront pas excusés.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/41",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/41:19",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/41/19-24?translations=31",
-              "label": "Muhammad Hamidullah · 41:19–24"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Fussilat (41:19-24)",
           "context": {
-            "before": "17 Nous sauvâmes ceux qui croyaient et craignaient Dieu.",
-            "after": "24 Nous leur avions attaché des compagnons inséparables qui ont tout embelli à leurs yeux. La sentence accomplie sur des générations qui les ont précédés, hommes et génies, sera aussi accomplie sur eux, et ils seront perdus."
+            "before": "18 Et Nous sauvâmes ceux qui croyaient et craignaient Allah.",
+            "after": "25 Et Nous leur avons destiné des compagnons inséparables [des démons] qui leur ont enjolivé ce qui était devant et derrière eux. Et le décret s'est avéré juste contre eux, comme contre les autres communautés de djinns et d'hommes qui ont vécu avant eux. Ils sont certes perdants!"
           }
         }
       ]

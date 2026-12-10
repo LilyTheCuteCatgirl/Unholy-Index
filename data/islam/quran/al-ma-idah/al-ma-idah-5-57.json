@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-idah-5-57-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Warns against taking those who ridicule the religion as allies.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La Table (5:57)",
           "book": "La Table",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 5:62",
-          "text": "Ô croyants ! Ne cherchez point d’appui chez les hommes qui ont reçu l’Écriture, ni chez les infidèles qui font de votre culte l’objet de leurs railleries. Craignez Dieu, si vous êtes fidèles.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O les croyants! N'adoptez pas pour alliés ceux qui prennent en raillerie et jeu votre religion, parmi ceux à qui le Livre fut donné avant vous et parmi les mécréants. Et craignez Allah si vous êtes croyants.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:57",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/5/57?translations=31",
-              "label": "Muhammad Hamidullah · 5:57"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'idah (5:57)",
           "context": {
-            "before": "60 Vos amis sont Dieu et son apôtre, et ceux qui croient, qui s’acquittent avec exactitude de la prière, qui font l’aumône et s’inclinent devant Dieu.\n61 Ceux qui prennent pour ami Dieu, son apôtre et les croyants, forment le parti de Dieu. Ce sont eux qui seront les plus forts.",
-            "after": "63 N’en cherchez pas non plus auprès de ceux qui, quand ils vous entendent faire l’appel pour la prière, font d’elle un objet de raillerie et de dérision. Ils sont dépourvus de jugement.\n64 Dis a ceux qui ont reçu l’Écriture : Allez-vous nous désavouer parce que nous croyons en Dieu, à ce qui nous a été donné d’en haut, et a ce qui a été envoyé antérieurement, et parce que la plupart d’entre vous sont impies ?"
+            "before": "55 Vous n'avez d'autres alliés qu'Allah, Son messager, et les croyants qui accomplissent la Salât, s'acquittent de la Zakât, et s'inclinent (devant Allah).\n56 Et quiconque prend pour alliés Allah, Son messager et les croyants, [réussira] car c'est le parti d'Allah qui sera victorieux.",
+            "after": "58 Et lorsque vous faites l'appel à la Salât, ils la prennent en raillerie et jeu. C'est qu'ils sont des gens qui ne raisonnent point.\n59 Dis: «O gens du Livre! Est-ce que vous nous reprochez autre chose que de croire en Allah, à ce qu'on a fait descendre vers nous et à ce qu'on a fait descendre auparavant? Mais la plupart d'entre vous sont des pervers."
           }
         }
       ]

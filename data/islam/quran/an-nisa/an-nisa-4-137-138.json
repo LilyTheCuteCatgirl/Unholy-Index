@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-137-138-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Threatens those who repeatedly believe and disbelieve, and hypocrites, with denial of forgiveness or painful punishment.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:137-138)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:136-137",
-          "text": "136 Ceux qui crurent et retournèrent à l’infidélité, puis crurent de nouveau, et ensuite redevinrent infidèles et puis accrurent leur infidélité, Dieu ne pardonnera pas à ceux-là, il ne les conduira pas dans le chemin droit.\n137 Annonce aux hypocrites un supplice douloureux ;",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "137 Ceux qui ont cru, puis sont devenus mécréants, puis ont cru de nouveau, ensuite sont redevenus mécréants, et n'ont fait que croître en mécréance, Allah ne leur pardonnera pas, ni les guidera vers un chemin (droit).\n138 Annonce aux hypocrites qu'il y a pour eux un châtiment douloureux,",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:137",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/137-138?translations=31",
-              "label": "Muhammad Hamidullah · 4:137–138"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:137-138)",
           "context": {
-            "before": "134 Ô croyants ! Soyez stricts observateurs de la justice quand vous témoignez devant Dieu, dussiez-vous témoigner contre vous-mêmes, contre vos parents, contre vos proches, vis-à-vis du riche ou du pauvre. Dieu est plus près que vous du riche et du pauvre. Ne suivez point vos passions, de peur de dévier. Si vous refusez votre témoignage, si vous vous abstenez, sachez que Dieu est instruit de ce que vous faites.\n135 Ô croyants ! Croyez en Dieu, en son apôtre, au Livre qu’il lui a envoyé, aux Écritures descendues avant lui. Celui qui ne croit pas en Dieu, en ses anges, à ses livres, à ses apôtres et au jour dernier, est dans un égarement lointain.",
-            "after": "138 À ces hypocrites qui cherchent leurs amis parmi les infidèles plutôt que parmi les croyants : Est-ce pour en acquérir de l’honneur ? L’honneur tout entier appartient à Dieu.\n139 On vous a déjà révélé dans le Koran que, lorsque vous êtes là pour écouter les signes de Dieu, on n’y croit pas ; on les prend en dérision. Gardez-vous donc de vous asseoir avec les infidèles, jusqu’à ce qu’ils parlent sur un autre sujet ; autrement vous deviendriez leurs semblables. Dieu réunira ensemble les hypocrites et les infidèles dans la géhenne."
+            "before": "135 O les croyants! Observez strictement la justice et soyez des témoins (véridiques) comme Allah l'ordonne, fût-ce contre vous-mêmes, contre vos père et mère ou proches parents. Qu'il s'agisse d'un riche ou d'un besogneux, Allah a priorité sur eux deux (et Il est plus connaisseur de leur intérêt que vous). Ne suivez donc pas les passions, afin de ne pas dévier de la justice. Si vous portez un faux témoignage ou si vous le refusez, [sachez qu'] Allah est Parfaitement Connaisseur de ce que vous faites.\n136 O les croyants! Soyez fermes en votre foi en Allah, en Son messager, au Livre qu'Il a fait descendre sur Son messager, et au Livre qu'Il a fait descendre avant. Quiconque ne croit pas en Allah, en Ses anges, en Ses Livres, en Ses messagers et au Jour dernier, s'égare, loin dans l'égarement.",
+            "after": "139 ceux qui prennent pour alliés des mécréants au lieu des croyants, est-ce la puissance qu'ils recherchent auprès d'eux? (En vérité) la puissance appartient entièrement à Allah.\n140 Dans le Livre, Il vous a déjà révélé ceci: lorsque vous entendez qu'on renie les versets (le Coran) d'Allah et qu'on s'en raille, ne vous asseyez point avec ceux-là jusqu'à ce qu'ils entreprennent une autre conversation. Sinon, vous serez comme eux. Allah rassemblera, certes, les hypocrites et les mécréants, tous, dans l'Enfer."
           }
         }
       ]

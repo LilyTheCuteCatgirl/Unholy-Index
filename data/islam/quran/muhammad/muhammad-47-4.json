@@ -2,7 +2,9 @@
   "id": "islam-quran-muhammad-47-4-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Commands striking enemies in battle, then binding captives and later releasing them through grace or ransom.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Mohammed (47:4)",
           "book": "Mohammed",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 47:4-5",
-          "text": "4 Lorsque nous rencontrez des infidèles, eh bien ! tuez-les au point d’en faire un grand carnage, et serrez fort les entraves des captifs.\n5 Ensuite vous les mettrez en liberté, ou les rendrez moyennant une rançon, lorsque la guerre aura cessé. Agissez ainsi. Si Dieu voulait, il triompherait d’eux lui-même ; il les exterminerait ; mais il vous fait combattre pour vous éprouver les uns par les autres. Ceux qui auront succombé dans le chemin de Dieu, Dieu ne fera point périr leurs œuvres.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Lorsque vous rencontrez (au combat) ceux qui ont mécru frappez-en les cous. Puis, quand vous les avez dominés, enchaînez-les solidement. Ensuite, c'est soit la libération gratuite, soit la rançon, jusqu'à ce que la guerre dépose ses fardeaux. Il en est ainsi, car si Allah voulait, Il se vengerait Lui-même contre eux, mais c'est pour vous éprouver les uns par les autres. Et ceux qui seront tués dans le chemin d'Allah, Il ne rendra jamais vaines leurs actions.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/47",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/47:4",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/47/4?translations=31",
-              "label": "Muhammad Hamidullah · 47:4"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Muhammad (47:4)",
           "context": {
-            "before": "2 Quant à ceux qui ont la foi, pratiquent le bien et croient en ce qui a été révélé à Mohammed (or, ceci est la vérité venant du Seigneur), Dieu effacera leurs péchés et rendra leurs cœurs droits.\n3 Il en sera ainsi ; parce que les infidèles ont suivi le mensonge, et que les croyants ont suivi la vérité qui leur venait de leur Seigneur. C’est ainsi que Dieu propose des exemples aux hommes.",
-            "after": "6 Il les dirigera et rendra leurs cœurs droits.\n7 Il les introduira dans le paradis qu’il leur a déjà fait connaître."
+            "before": "2 Et ceux qui ont cru et accompli de bonnes œuvres et ont cru en ce qui a été descendu sur Muhammad - et c'est la vérité venant de leur Seigneur - Il leur efface leurs méfaits et améliore leur condition.\n3 Il en est ainsi parce que ceux qui ont mécru ont suivi le Faux et que ceux qui ont cru ont suivi la Vérité émanant de leur Seigneur. C'est ainsi qu'Allah propose leurs exemples aux gens.",
+            "after": "5 Il les guidera et améliorera leur condition.\n6 et les fera entrer au Paradis qu'Il leur aura fait connaître."
           }
         }
       ]

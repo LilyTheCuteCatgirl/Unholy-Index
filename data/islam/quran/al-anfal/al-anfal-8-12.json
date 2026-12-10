@@ -2,7 +2,9 @@
   "id": "islam-quran-al-anfal-8-12-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Describes God instructing angels to strike the enemy during battle.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le Butin (8:12)",
           "book": "Le Butin",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 8:12",
-          "text": "Il dit alors aux anges : le serai avec vous. Allez affermir les croyants. Moi, je jetterai la terreur dans le cœur des infidèles. Et vous, frappez-les sur les nuques et sur les extrémités des doigt.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et ton Seigneur révéla aux Anges: «Je suis avec vous: affermissez donc les croyants. Je vais jeter l'effroi dans les cœurs des mécréants. Frappez donc au-dessus des cous et frappez-les sur tous les bouts des doigts.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/8:12",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/8/12?translations=31",
-              "label": "Muhammad Hamidullah · 8:12"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Anfal (8:12)",
           "context": {
-            "before": "10 Il vous fit cette promesse afin de porter dans vos cœurs la joie et la confiance. Tout Secours vient de Dieu, car il est puissant et sage.\n11 Souvenez vous de ce moment où, en signe de sécurité de sa part, il vous enveloppa dans le sommeil, ou il fit descendre l’eau du ciel pour vous purifier, pour éloigner de vous l’abomination de Satan, pour lier vos cœurs par la foi et affermir vos pas.",
-            "after": "13 Ils se sont séparés de Dieu et de son envoyé. Quiconque se séparera de Dieu et de son apôtre, Dieu lui fera éprouver combien il est terrible dans ses châtiments.\n14 Telle est votre rétribution, souffrez-la ; le feu est préparé pour les infidèles."
+            "before": "10 Allah ne fit cela que pour (vous) apporter une bonne nouvelle et pour qu'avec cela vos cœurs se tranquillisent. Il n'y a de victoire que de la part d'Allah. Allah est Puissant et Sage.\n11 Et quand Il vous enveloppa de sommeil comme d'une sécurité de Sa part, et du ciel Il fit descendre de l'eau sur vous afin de vous en purifier, d'écarter de vous la souillure du Diable, de renforcer les cœurs et d'en raffermir les pas! [vos pas].",
+            "after": "13 Ce, parce qu'ils ont désobéi à Allah et à Son messager.» Et quiconque désobéit à Allah et à Son messager... Allah est certainement dur en punition!\n14 Voilà (votre sort); goûtez-le donc! Et aux mécréants le châtiment du Feu (sera réservé)."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-anfal-8-36-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens gathering disbelievers into hell after their efforts to obstruct God's path.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le Butin (8:36)",
           "book": "Le Butin",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 8:36-37",
-          "text": "36 Les infidèles dépensent leurs richesses pour détourner les autres de la voie de Dieu ; ils les dépenseront toutes. Un repentir amer en sera le fruit, et ils seront vaincus.\n37 Les infidèles seront réunis dans l’enfer.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ceux qui ne croient pas dépensent leurs biens pour éloigner (les gens) du sentier d'Allah. Or, après les avoir dépensés, ils seront pour eux un sujet de regret. Puis ils seront vaincus, et tous ceux qui ne croient pas seront rassemblés vers l'Enfer,",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/8:36",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/8/36?translations=31",
-              "label": "Muhammad Hamidullah · 8:36"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Anfal (8:36)",
           "context": {
-            "before": "34 Mais rien n’empêchera Dieu de les châtier quand ils éloigneront les fidèles du temple sacré de la Mecque, quoiqu’ils n’en soient pas les gardiens ; car les gardiens du temple sont ceux qui craignent Dieu ; la plupart d’entre eux l’ignorent.\n35 Leur prière à la maison sainte n’était qu’un sifflement et un battement de mains. Ils entendront ces mots : Goûtez la peine de votre impiété.",
-            "after": "38 Dieu séparera le mauvais d’avec le bon ; il entassera le mauvais l’un sur l’autre, il en formera un faisceau et le mettra au feu de la géhenne. Ce sont les méchants qui seront alors perdus.\n39 Dis aux infidèles que, s’ils mettent fin à leur impiété, Dieu leur pardonnera le passé ; mais, s’ils y retombent, ils ont devant eux l’exemple des peuples d’autrefois."
+            "before": "34 Qu'ont-ils donc pour qu'Allah ne les châtie pas, alors qu'ils repoussent (les croyants) de la Mosquée sacrée, quoiqu'ils n'en soient pas les gardiens, car ses gardiens ne sont que les pieux. Mais la plupart d'entre eux ne le savent pas.\n35 Et leur prière, auprès de la Maison, n'est que sifflement et battements de mains: «Goûtez donc au châtiment, à cause de votre mécréance!»",
+            "after": "37 afin qu'Allah distingue le mauvais du bon, et qu'Il place les mauvais les uns sur les autres, pour en faire un amoncellement qu'Il jettera dans l'Enfer. Ceux-là sont les perdants.\n38 Dis à ceux qui ne croient pas que, s'ils cessent, on leur pardonnera ce qui s'est passé. Et s'ils récidivent, (ils seront châtiés); à l'exemple de (leurs) devanciers."
           }
         }
       ]

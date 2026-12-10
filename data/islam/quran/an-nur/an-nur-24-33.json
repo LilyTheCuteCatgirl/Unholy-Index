@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nur-24-33-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["slavery"],
+  "categories": [
+    "slavery"
+  ],
   "description": "Regulates contracts for slaves to purchase freedom and prohibits forcing enslaved women into prostitution, without abolishing slavery.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La lumière (24:33)",
           "book": "La lumière",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 24:33",
-          "text": "Que ceux qui ne peuvent trouver un parti à cause de leur pauvreté vivent dans la continence jusqu’à ce que Dieu les ait enrichis, de sa faveur. Si quelqu’un de vos esclaves vous demande son affranchissement par écrit, donnez-le-lui si vous l’en jugez digne, donnez-leur quelque peu de ces biens que Dieu vous a accordés. Ne forcez point vos servantes à se prostituer pour vous procurer des biens passagers de ce monde, si elles désirent garder leur pudicité. Si quelqu’un les y forçait, Dieu leur pardonnerait à cause de la contrainte ; il est indulgent et compatissant.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et que ceux qui n'ont pas de quoi se marier, cherchent à rester chastes jusqu'à ce qu'Allah les enrichisse par Sa grâce. Ceux de vos esclaves qui cherchent un contrat d'affranchissement, concluez ce contrat avec eux si vous reconnaissez du bien en eux; et donnez-leur des biens d'Allah qu'Il vous a accordés. Et dans votre recherche des profits passagers de la vie présente, ne contraignez pas vos femmes esclaves à la prostitution, si elles veulent rester chastes. Si on les y contraint, Allah leur accorde après qu'elles aient été contraintes, Son pardon et Sa miséricorde.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/24",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/24:33",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/24/33?translations=31",
-              "label": "Muhammad Hamidullah · 24:33"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nur (24:33)",
           "context": {
-            "before": "31 Commande aux femmes qui croient de baisser leurs yeux et d’observer la continence, de ne laisser voir de leurs ornements que ce qui est à l’extérieur, de couvrir leurs seins d’un voile, de ne faire voir leurs ornements qu’à leurs maris ou à leurs pères, ou aux pères de leurs maris, à leurs fils ou aux fils de leurs maris, à leurs frères ou aux fils de leurs frères, aux fils de leurs sœurs, ou aux femmes de ceux-ci, ou à leurs esclaves ou aux domestiques mâles qui n’ont pas besoin de femmes, ou aux enfants qui ne distinguent pas encore les parties sexuelles d’une femme. Que les femmes n’agitent point les pieds de manière à faire voir leurs ornements cachés. Tournez vos cœurs vers Dieu, afin que vous soyez heureux.\n32 Mariez ceux qui ne s nt pas encore mariés, vos serviteurs probes à vos servantes ; s’ils sont pauvres, Dieu les rendra riches du trésor de sa grâce ; car Dieu est immense ; il sait tout.",
-            "after": "34 Nous venons de vous révéler des versets qui vous expliquent tout clairement par des exemples tirés de ceux qui ont existé avant vous, et qui sont un avertissement pour ceux qui craignent Dieu.\n35 Dieu est la LUMIÈRE des cieux et de la terre. Cette lumière est comme un foyer dans lequel se trouve un flambeau, un flambeau placé dans un cristal, cristal semblable à une étoile brillante ; ce flambeau s’allume avec l’huile d’un arbre béni d’un olivier qui n’est ni de l’Orient ni de l’Occident, et dont l’huile brille quand même le feu ne la touche pas. C’est lumière sur lumière. Dieu conduit vers sa lumière celui qu’il veut, et propose aux, hommes des paraboles ; car il connaît tout."
+            "before": "31 Et dis aux croyantes de baisser leurs regards, de garder leur chasteté, et de ne montrer de leurs atours que ce qui en paraît et qu'elles rabattent leur voile sur leurs poitrines; et qu'elles ne montrent leurs atours qu'à leurs maris, ou à leurs pères, ou aux pères de leurs maris, ou à leurs fils, ou aux fils de leurs maris, ou à leurs frères, ou aux fils de leurs frères, ou aux fils de leurs sœurs, ou aux femmes musulmanes, ou aux esclaves qu'elles possèdent, ou aux domestiques mâles impuissants, ou aux garçons impubères qui ignorent tout des parties cachées des femmes. Et qu'elles ne frappent pas avec leurs pieds de façon que l'on sache ce qu'elles cachent de leurs parures. Et repentez-vous tous devant Allah, ô croyants, afin que vous récoltiez le succès.\n32 Mariez les célibataires d'entre vous et les gens de bien parmi vos esclaves, hommes et femmes. S'ils sont besogneux, Allah les rendra riches par Sa grâce. Car (la grâce d') Allah est immense et Il est Omniscient.",
+            "after": "34 Nous avons effectivement fait descendre vers vous des versets clairs, donnant une parabole de ceux qui ont vécu avant vous, et une exhortation pour les pieux!\n35 Allah est la Lumière des cieux et de la terre. Sa lumière est semblable à une niche où se trouve une lampe. La lampe est dans un (récipient de) cristal et celui-ci ressemble à un astre de grand éclat; son combustible vient d'un arbre béni: un olivier ni oriental ni occidental dont l'huile semble éclairer sans même que le feu la touche. Lumière sur lumière. Allah guide vers Sa lumière qui Il veut. Allah propose aux hommes des paraboles et Allah est Omniscient."
           }
         }
       ]

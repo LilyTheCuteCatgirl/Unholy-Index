@@ -2,7 +2,10 @@
   "id": "islam-quran-al-an-am-6-70-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance", "hell-and-eternal-punishment"],
+  "categories": [
+    "religious-intolerance",
+    "hell-and-eternal-punishment"
+  ],
   "description": "Instructs leaving those who treat religion as amusement and describes punishment for disbelief. Describes boiling drink and painful punishment for disbelief.",
   "passages": [
     {
@@ -32,23 +35,23 @@
           "reference": "Le bétail (6:70)",
           "book": "Le bétail",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 6:69",
-          "text": "Éloigne-toi de ceux qui regardent leur religion comme un jeu et un passe-temps. La vie de ce monde les a aveuglés. Avertis-les que toute âme sera perdue par ses œuvres. Il n’y aura pour elle aucun autre protecteur ni intercesseur, hormis Dieu. Quand même elle offrirait toute sorte de compensation, elle sera refusée. Ceux qui seront voués à la perte éternelle en rétribution de leurs œuvres auront pour boisson l’eau bouillante, et un supplice cruel sera le prix de leur infidélité.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Laisse ceux qui prennent leur religion pour jeu et amusement, et qui sont séduits par la vie sur terre. Et rappelle par ceci (le Coran) pour qu'une âme ne s'expose pas à sa perte selon ce qu'elle aura acquis, elle n'aura en dehors d'Allah, ni allié ni intercesseur. Et quelle que soit la compensation qu'elle offrirait, elle ne sera pas acceptée d'elle. Ceux-là se sont abandonnés à leur perdition à cause de ce qu'ils ont acquis. Leur breuvage sera l'eau bouillante et ils auront un châtiment douloureux, pour avoir mécru.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/6:70",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/6/70?translations=31",
-              "label": "Muhammad Hamidullah · 6:70"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-An'am (6:70)",
           "context": {
-            "before": "67 Lorsque tu vois les infidèles entamer la conversation sur nos signes, éloigne-toi d’eux jusqu’à ce qu’ils entament une autre matière. Satan peut te faire oublier ce précepte. Aussitôt que tu t’en ressouviendras, ne reste pas avec les méchants.\n68 On n’en demandera pas compte à ceux qui craignent Dieu ; mais ils doivent se le rappeler afin qu’ils craignent Dieu.",
-            "after": "70 Dis : Invoquerons-nous, à côté de Dieu, ceux qui ne peuvent ni nous être utiles ni nous nuire ? Retournerons-nous sur nos pas après que Dieu nous a dirigés dans le chemin droit, pareils à celui que les démons égarent dans le désert, pendant que ses compagnons l’appellent a la route droite, et lui crient : Viens à nous ? Dis : La direction de Dieu, voilà la direction ! Nous avons reçu l’ordre de nous résigner à la volonté de Dieu, maître de l’univers.\n71 Accomplissez exactement la prière, et craignez Dieu ; c’est devant lui que vous serez rassemblés."
+            "before": "68 Quand tu vois ceux qui pataugent dans des discussions à propos de Nos versets, éloigne-toi d'eux jusqu'à ce qu'ils entament une autre discussion. Et si le Diable te fait oublier, alors, dès que tu te rappelles, ne reste pas avec les injustes.\n69 Il n'incombe nullement à ceux qui sont pieux de rendre compte pour ces gens là. Mais c'est à titre de rappel. Peut-être craindront-ils [Allah].",
+            "after": "71 Dis: «Invoquerons-nous, au lieu d'Allah, ce qui ne peut nous profiter ni nous nuire? Et reviendrons-nous sur nos talons après qu'Allah nous a guidés, comme quelqu'un que les diables ont séduit et qui erre perplexe sur la terre, bien que des amis l'appellent vers le droit chemin (lui disant): - «Viens à nous». Dis: «Le vrai chemin, c'est le chemin d'Allah. Et il nous a été commandé de nous soumettre au Seigneur de l'Univers,\n72 Et d'accomplir la Salât et de Le craindre. C'est vers Lui que vous serez rassemblés»."
           }
         }
       ]

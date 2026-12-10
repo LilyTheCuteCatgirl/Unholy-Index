@@ -2,7 +2,9 @@
   "id": "islam-quran-al-insan-76-4-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes chains, shackles and blazing fire prepared for disbelievers.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’homme (76:4)",
           "book": "L’homme",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 76:4",
-          "text": "Nous avons préparé aux infidèles des chaines, des colliers et un brasier ardent.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Nous avons préparé pour les infidèles des chaînes, des carcans et une fournaise ardente.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/76",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/76:4",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/76/4?translations=31",
-              "label": "Muhammad Hamidullah · 76:4"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Insan (76:4)",
           "context": {
-            "before": "2 Nous avons créé l’homme du sperme contenant le mélange de deux sexes. C’était pour l’éprouver. Nous l’avons doué de vue et d’ouïe.\n3 Nous l’avons dirigé sur la droite voie, dut-il être reconnaissant ou ingrat.",
-            "after": "5 Les justes boiront des coupes remplies d’un mélange de cafour.\n6 C’est une source à laquelle boiront les serviteurs de Dieu (Ils la conduiront en rigoles où ils voudront)."
+            "before": "2 En effet, Nous avons créé l'homme d'une goutte de sperme mélangé [aux composantes diverses] pour le mettre à l'épreuve. [C'est pourquoi] Nous l'avons fait entendant et voyant.\n3 Nous l'avons guidé dans le chemin, - qu'il soit reconnaissant ou ingrat -",
+            "after": "5 Les vertueux boiront d'une coupe dont le mélange sera de camphre,\n6 d'une source de laquelle boiront les serviteurs d'Allah et ils la feront jaillir en abondance."
           }
         }
       ]

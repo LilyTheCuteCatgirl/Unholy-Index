@@ -2,7 +2,9 @@
   "id": "islam-quran-ali-imran-3-28-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Warns believers against taking disbelievers as allies instead of believers, with an exception for self-protection.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La famille d’Imran (3:28)",
           "book": "La famille d’Imran",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 3:27 · verset imprimé cité en entier",
-          "text": "Que les croyants ne prennent point pour amis (ou alliés ou patrons) des infidèles plutôt que des croyants. Ceux qui le feraient ne doivent rien espérer de la part de Dieu, à moins que vous n’ayez à craindre quelque chose de leur côté. Dieu vous avertit de le craindre ; car c’est auprès de lui que vous retournerez. Dis-leur : Soit que vous cachiez ce qui est dans vos cœurs, soit que vous le produisiez au grand jour, Dieu le saura. Il connaît ce qui est dans les cieux et sur la terre, il est tout-puissant.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Que les croyants ne prennent pas, pour alliés, des infidèles, au lieu de croyants. Quiconque le fait contredit la religion d'Allah, à moins que vous ne cherchiez à vous protéger d'eux. Allah vous met en garde à l'égard de Lui-même. Et c'est à Allah le retour.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:28",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/3/28?translations=31",
-              "label": "Muhammad Hamidullah · 3:28"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ali 'Imran (3:28)",
           "context": {
-            "before": "25 Dis : Seigneur, le pouvoir est entre tes mains : tu le donnes à qui tu veux, et tu l’ôtes à qui il te plaît ; tu élèves qui tu veux, et tu abaisses qui tu veux. Le bien est entre tes mains, car tu es tout-puissant.\n26 Tu fais entrer la nuit dans le jour et le jour dans la nuit tu fais sortir la vie de la mort et la mort de la vie. Tu accordes la nourriture à qui tu veux sans compte ni mesure.",
-            "after": "28 Le jour où toute âme retrouvera devant elle le bien qu’elle a fait et le mal qu’elle a commis, ce jour-là elle désirera qu’un espace immense la sépare de ses mauvaises actions : Dieu vous avertit qu’il faut le craindre, car il est bienveillant pour ses serviteurs.\n29 Dis-leur : Si vous aimez Dieu, suivez-moi ; Il vous aimera, il vous pardonnera vos péchés ; il est indulgent et miséricordieux. Obéissez à Dieu et au prophète ; Mais si vous tergiversez, sachez que Dieu n’aime point les infidèles."
+            "before": "26 - Dis: «O Allah, Maître de l'autorité absolue. Tu donnes l'autorité à qui Tu veux, et Tu arraches l'autorité à qui Tu veux; et Tu donnes la puissance à qui Tu veux, et Tu humilies qui Tu veux. Le bien est en Ta main et Tu es Omnipotent.\n27 Tu fais pénétrer la nuit dans le jour, et Tu fais pénétrer le jour dans la nuit, et Tu fais sortir le vivant du mort, et Tu fais sortir le mort du vivant. Et Tu accordes attribution à qui Tu veux, sans compter».",
+            "after": "29 Dis: «Que vous cachiez ce qui est dans vos poitrines ou bien vous le divulguiez, Allah le sait. Il connaît tout ce qui est dans les cieux et sur la terre. Et Allah est Omnipotent.\n30 Le jour où chaque âme se trouvera confrontée avec ce qu'elle aura fait de bien et ce qu'elle aura fait de mal; elle souhaitera qu'il y ait entre elle et ce mal une longue distance! Allah vous met en garde à l'égard de Lui-même. Allah est Compatissant envers [Ses] serviteurs."
           }
         }
       ]

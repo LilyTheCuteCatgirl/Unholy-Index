@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-168-169-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Says God will not forgive specified disbelieving wrongdoers and assigns them everlasting hell.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:168-169)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:166-167",
-          "text": "166 Ceux qui ne croient pas et agissent avec iniquité, Dieu ne leur pardonnera pas, il ne leur montrera pas le chemin ;\n167 Si ce n’est le chemin de la géhenne, où ils demeureront éternellement ; ce qui est facile à Dieu.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "168 Ceux qui ne croient pas et qui pratiquent l'injustice, Allah n'est nullement disposé à leur pardonner, ni à les guider dans un chemin\n169 (autre) que le chemin de l'Enfer où ils demeureront éternellement. Et cela est facile à Allah.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:168",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/168-169?translations=31",
-              "label": "Muhammad Hamidullah · 4:168–169"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:168-169)",
           "context": {
-            "before": "164 Dieu lui-même est témoin de ce qu’il t’a envoyé dans sa science ; les anges en sont témoins. Mais Dieu est un témoin suffisant.\n165 Ceux qui ne croient pas, qui détournent les autres du sentier de Dieu, sont dans une fausse route bien éloignée de la vraie.",
-            "after": "168 Ô hommes ! Un apôtre vous apportera vérité de la part de votre Seigneur. Croyez donc ; ceci vous sera plus avantageux : mais, si vous restez incrédules, tout ce qui est dans les cieux et sur la terre lui appartient, et il peut se passer de vous. Il est savant et sage.\n169 Ô vous qui avez reçu les Écritures ! Dans votre religion, ne dépassez pas la juste mesure, ne dites de Dieu que ce qui est vrai. Le Messie, Jésus, fils de Marie, est l’apôtre de Dieu et son verbe qu’il jeta dans Marie ; il est un esprit venant de Dieu. Croyez donc en Dieu et à ses apôtres, et ne dites point : Il y a trinité. Cessez de le faire. Ceci vous sera plus avantageux ; car Dieu est unique. Gloire à lui ; comment aurait-il un fils ? À lui appartient tout ce qui est dans les cieux et sur la terre. Son patronage suffit ; il suffit d’avoir Dieu pour patron."
+            "before": "166 Mais Allah témoigne de ce qu'Il a fait descendre vers toi, Il l'a fait descendre en toute connaissance. Et les Anges en témoignent. Et Allah suffit comme témoin.\n167 Ceux qui ne croient pas et qui obstruent le sentier d'Allah, s'égarent certes loin dans l'égarement.",
+            "after": "170 O gens! Le Messager vous a apporté la vérité de la part de votre Seigneur. Ayez la foi, donc, cela vous sera meilleur. Et si vous ne croyez pas (qu'importe!), c'est à Allah qu'appartient tout ce qui est dans les cieux et sur la terre. Et Allah est Omniscient et Sage.\n171 O gens du Livre (Chrétiens), n'exagérez pas dans votre religion, et ne dites d'Allah que la vérité. Le Messie Jésus, fils de Marie, n'est qu'un Messager d'Allah, Sa parole qu'Il envoya à Marie, et un souffle (de vie) venant de Lui. Croyez donc en Allah et en Ses messagers. Et ne dites pas «Trois». Cessez! Ce sera meilleur pour vous. Allah n'est qu'un Dieu unique. Il est trop glorieux pour avoir un enfant. C'est à Lui qu'appartient tout ce qui est dans les cieux et sur la terre et Allah suffit comme protecteur."
           }
         }
       ]

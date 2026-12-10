@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ala-87-11-13-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes the wretched entering the great fire, where they neither die nor live.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le très-haut (87:11-13)",
           "book": "Le très-haut",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 87:11-13",
-          "text": "11 Le réprouvé seul s’en éloignera,\n12 Celui qui sera exposé au feu terrible ;\n13 Il n’y mourra pas, et il n’y vivra pas.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "11 et s'en écartera le grand malheureux,\n12 qui brûlera dans le plus grand Feu,\n13 où il ne mourra ni ne vivra.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/87",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/87:11",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/87/11-13?translations=31",
-              "label": "Muhammad Hamidullah · 87:11–13"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ala (87:11-13)",
           "context": {
-            "before": "9 Avertis, car tes avertissements sont salutaires.\n10 Quiconque craint Dieu y réfléchira.",
-            "after": "14 Heureux celui qui se conserve pur,\n15 Qui répète le nom de Dieu et prie."
+            "before": "9 Rappelle, donc, où le Rappel doit être utile.\n10 Quiconque craint (Allah) s'[en] rappellera,",
+            "after": "14 Réussit, certes, celui qui se purifie,\n15 et se rappelle le nom de son Seigneur, puis célèbre la Salât."
           }
         }
       ]

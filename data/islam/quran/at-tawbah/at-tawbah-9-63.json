@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-63-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens enduring hell for opposing God and his messenger.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:63)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:64",
-          "text": "Ne savent-ils pas que le feu est réservé à celui qui s’oppose à Dieu et à son apôtre ? Il y demeurera éternellement. C’est un grand opprobre.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ne savent-ils pas qu'en vérité quiconque s'oppose à Allah et à Son messager, aura le feu de l'Enfer pour y demeurer éternellement? Et voilà l'immense opprobre.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:63",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/63?translations=31",
-              "label": "Muhammad Hamidullah · 9:63"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:63)",
           "context": {
-            "before": "62 La miséricorde est réservée à ceux d’entre vous qui croient en Dieu. Ceux qui font du mal à l’apôtre de Dieu éprouveront un châtiment douloureux.\n63 ils jureront devant vous par le nom de Dieu pour vous plaire ; cependant Dieu et son apôtre méritent bien plus qu’ils cherchent à leur plaire, s’ils sont croyants.",
-            "after": "65 Les hypocrites craignent qu’une sourate ne descende d’en-haut et ne dévoile ce qui est dans leurs cœurs. Dis : Vous riez. Dieu fera sortir au grand jour ce que vous appréhendez.\n66 Si tu leur demandes la cause de leur rire, ils diront : Nous étions en conversation et nous plaisantions. Dis-leur : Vous moquerez-vous de Dieu, de ses miracles et de son apôtre ?"
+            "before": "61 Et il en est parmi eux ceux qui font du tort au Prophète et disent: «Il est tout oreille». - Dis: «Une oreille pour votre bien. Il croit en Allah et fait confiance aux croyants, et il est une miséricorde pour ceux d'entre vous qui croient. Et ceux qui font du tort au Messager d'Allah auront un châtiment douloureux».\n62 Ils vous jurent par Allah pour vous satisfaire. Alors qu'Allah - ainsi que Son messager - est plus en droit qu'ils Le satisfassent, s'ils sont vraiment croyants.",
+            "after": "64 Les hypocrites craignent que l'on fasse descendre sur eux une Sourate leur dévoilant ce qu'il y a dans leurs cœurs. Dis: «Moquez-vous! Allah fera surgir ce que vous prenez la précaution (de cacher)».\n65 Et si tu les interrogeais, ils diraient très certainement: «Vraiment, nous ne faisions que bavarder et jouer.» Dis: «Est-ce d'Allah, de Ses versets (le Coran) et de Son messager que vous vous moquiez?»"
           }
         }
       ]

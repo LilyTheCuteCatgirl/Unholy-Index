@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-74-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Promises a great reward to those who fight in God's cause, whether killed or victorious.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:74)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:76",
-          "text": "Que ceux qui sacrifient la vie d’ici-bas à la vie future combattent dans la voie de Dieu ; qu’ils succombent ou qu’ils soient vainqueurs, nous leur donnerons une récompense généreuse.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Qu'ils combattent donc dans le sentier d'Allah, ceux qui troquent la vie présente contre la vie future. Et quiconque combat dans le sentier d'Allah, tué ou vainqueur, Nous lui donnerons bientôt une énorme récompense.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:74",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/74?translations=31",
-              "label": "Muhammad Hamidullah · 4:74"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:74)",
           "context": {
-            "before": "74 Il y aura parmi vous tel qui se traînera lentement à votre suite. Si vous éprouvez des revers, il dira : Dieu m’a témoigné une grâce particulière, en ce que je n’ai point assisté au combat.\n75 S’il vous arrive une faveur de Dieu, qui vous donne la victoire, il dira (comme si aucune amitié n’existait entre vous et lui) : Plût à Dieu que j’eusse combattu avec eux ! J’aurais emporté un riche butin.",
-            "after": "77 Et pourquoi ne combattriez-vous pas dans le sentier du Seigneur, quand les faibles, les. femmes, les enfants, s’écrient : Seigneur, tire-sous de cette ville aux habitants oppresseurs, envoie-nous un défenseur de ta part, donne-nous un protecteur !\n78 Les croyants combattent dans le sentier de Dieu, et les infidèles dans le chemin de Thagout. Combattez donc les suppôts de Satan, et certes les stratagèmes de Satan seront impuissants."
+            "before": "72 Parmi vous, il y aura certes, quelqu'un qui tardera [à aller au combat] et qui, si un malheur vous atteint, dira: «Certes, Allah m'a fait une faveur en ce que je ne me suis pas trouvé en leur compagnie»\n73 et si c'est une grâce qui vous atteint de la part d'Allah, il se mettra, certes, à dire, comme s'il n'y avait aucune affection entre vous et lui: «Quel dommage! Si j'avais été avec eux, j'aurais alors acquis un gain énorme».",
+            "after": "75 Et qu'avez-vous à ne pas combattre dans le sentier d'Allah, et pour la cause des faibles: hommes, femmes et enfants qui disent: «Seigneur! Fais-nous sortir de cette cité dont les gens sont injustes, et assigne-nous de Ta part un allié, et assigne-nous de Ta part un secoureur».\n76 Les croyants combattent dans le sentier d'Allah, et ceux qui ne croient pas combattent dans le sentier du Tâghût. Eh bien, combattez les alliés du Diable, car la ruse du Diable est, certes, faible."
           }
         }
       ]

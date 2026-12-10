@@ -2,7 +2,10 @@
   "id": "islam-quran-at-tawbah-9-73-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing", "hell-and-eternal-punishment"],
+  "categories": [
+    "warfare-genocide-and-mass-killing",
+    "hell-and-eternal-punishment"
+  ],
   "description": "The verse addresses the Prophet, ordering him to strive against disbelievers and hypocrites and to be harsh with them. It names hell as their destination.",
   "passages": [
     {
@@ -32,23 +35,23 @@
           "reference": "L’immunité ou le repentir (9:73)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:74",
-          "text": "O prophète ! Combats les hypocrites et les infidèles, traite-les avec rigueur. La géhenne est leur demeure. Quel détestable séjour !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O Prophète, lutte contre les mécréants et les hypocrites, et sois rude avec eux; l'Enfer sera leur refuge, et quelle mauvaise destination!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:73",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/73?translations=31",
-              "label": "Muhammad Hamidullah · 9:73"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:73)",
           "context": {
-            "before": "72 Les croyants, hommes et femmes, sont amis les uns des autres ; ils se recommandent mutuellement le bien et s’interdiront mutuellement le mal ; ils observent la prière, font l’aumône, obéissent à Dieu et à son apôtre. Dieu aura pitié d’eux, car Dieu est puissant et sage.\n73 Dieu a promis aux croyants, hommes et femmes, les jardins arrosés par des cours d’eau ; ils y demeureront éternellement, il leur a promis des habitations charmantes dans les jardins d’Eden. La satisfaction de Dieu est quelque chose de plus grand encore ; c’est un bonheur immense.",
-            "after": "75 Ils jurent par le nom de Dieu de n’avoir pas dit telle chose, et cependant ils ont dit la parole de l’incrédulité, ils sont devenus infidèles après avoir embrasse l’islam. Ils ont formé un dessein, mais ne l’ont point accompli, et ils ne l’ont formé que parce que Dieu et son apôtre les ont enrichis par l’effet de leur bonté. S’ils se convertissent, cela leur sera plus avantageux ; mais, s’ils tergiversent, Dieu les châtiera d’un châtiment douloureux dans ce monde et dans l’autre. Sur toute la terre ils ne trouveront ni protection ni aide.\n76 Il en est parmi eux qui avaient pris cet engagement avec Dieu : S’il nous accorde des dons de sa grâce, nous ferons l’aumône et nous serons justes."
+            "before": "71 Les croyants et les croyantes sont alliés les uns des autres. Ils commandent le convenable, interdisent le blâmable accomplissent la ?alât, acquittent la Zakât et obéissent à Allah et à Son messager. Voilà ceux auxquels Allah fera miséricorde, car Allah est Puissant et Sage.\n72 Aux croyants et aux croyantes, Allah a promis des Jardins sous lesquels coulent les ruisseaux, pour qu'ils y demeurent éternellement, et des demeures excellentes, aux jardins d'Eden [du séjour permanent]. Et la satisfaction d'Allah est plus grande encore, et c'est là l'énorme succès.",
+            "after": "74 Ils jurent par Allah qu'ils n'ont pas dit (ce qu'ils ont proféré), alors qu'en vérité ils ont dit la parole de la mécréance et ils ont rejeté la foi après avoir été musulmans. Ils ont projeté ce qu'ils n'ont pu accomplir. Mais ils n'ont pas de reproche à faire si ce n'est qu'Allah - ainsi que Son messager - les a enrichis par Sa grâce. S'ils se repentaient, ce serait mieux pour eux. Et s'ils tournent le dos, Allah les châtiera d'un douloureux châtiment, ici-bas et dans l'au-delà; et ils n'auront sur terre ni allié ni secoureur.\n75 Et parmi eux il en est qui avaient pris l'engagement envers Allah: «S'Il nous donne de Sa grâce, nous payerons, certes, la Zakât, et serons du nombre des gens de bien»."
           }
         }
       ]

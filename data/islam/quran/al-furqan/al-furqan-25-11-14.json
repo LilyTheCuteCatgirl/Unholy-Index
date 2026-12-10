@@ -2,7 +2,9 @@
   "id": "islam-quran-al-furqan-25-11-14-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes deniers of the final hour chained in a confined place in blazing fire.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Alforkan ou distinction (25:11-14)",
           "book": "Alforkan ou distinction",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 25:12-15",
-          "text": "12 Mais ils traitent de mensonge l’arrivée de l’heure. Nous avons préparé un feu ardent pour ceux qui la traitent de mensonge.\n13 Lorsqu’il les verra de loin, ils l’entendront mugir de rage et ronfler.\n14 Et lorsqu’ils seront précipités daris un espace resserré, entassés les uns sur les autres, ils appelleront la mort.\n15 N’en appelez pas une seulement, appelez plusieurs genres de mort, leur dira-t-on.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "11 Mais ils ont plutôt qualifié l'Heure de mensonge. Nous avons cependant préparé, pour quiconque qualifie l'Heure de mensonge, une Flamme brûlante.\n12 Lorsque de loin elle les voit, ils entendront sa fureur et ses pétillements.\n13 Et quand on les y aura jetés, dans un étroit réduit, les mains liées derrière le cou, ils souhaiteront alors leur destruction complète.\n14 «Aujourd'hui, ne souhaitez pas la destruction une seule fois, mais souhaitez-en plusieurs.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/25",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/25:11",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/25/11-14?translations=31",
-              "label": "Muhammad Hamidullah · 25:11–14"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Furqan (25:11-14)",
           "context": {
-            "before": "11 Béni soit celui qui, s’il lui plaît, peut te donner quelque chose de plus précieux que leurs biens, des jardins où coulent des eaux, et des palais.",
-            "after": "16 Dis-leur : Qu’est-ce qui vaut mieux, de ceci ou du jardin de l’éternité, qui a été promis aux hommes pieux, et qui doit leur servir de récompense et de terme de voyage ?"
+            "before": "10 Béni soit Celui qui, s'Il le veut, t'accordera bien mieux que cela: des Jardins sous lesquels coulent les ruisseaux; et Il t'assignera des châteaux.",
+            "after": "15 Dis: «Est-ce mieux ceci? ou bien le Paradis éternel qui a été promis aux pieux, comme récompense et destination dernière?"
           }
         }
       ]

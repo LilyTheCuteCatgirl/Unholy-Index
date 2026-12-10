@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-38-39-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Threatens painful punishment for refusing the summons to fight.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:38-39)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:38-39",
-          "text": "38 O croyants ! Qu’avez-vous donc, lorsqu’au moment où l’on vous a dit : Allez combattre dans le sentier de Dieu, vous vous êtes montrés lourds et comme attachés à la terre ? Vous avez préféré la vie de ce monde à la vie future ; les jouissances d’ici-bas sont bien peu de chose, comparées à la vie future.\n39 Si vous ne marchez pas au combat, Dieu vous châtiera d’un châtiment douloureux ; il vous remplacera par un autre peuple, et vous ne saurez lui nuire (à Dieu) en aucune manière. Dieu est tout-puissant.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "38 O vous qui croyez! Qu'avez-vous? Lorsque l'on vous a dit: «Elancez-vous dans le sentier d'Allah» vous vous êtes appesantis sur la terre. La vie présente vous agrée-t-elle plus que l'au-delà? - Or, la jouissance de la vie présente ne sera que peu de chose, comparée à l'au-delà!\n39 Si vous ne vous lancez pas au combat, Il vous châtiera d'un châtiment douloureux et vous remplacera par un autre peuple. Vous ne Lui nuirez en rien. Et Allah est Omnipotent.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:38",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/38-39?translations=31",
-              "label": "Muhammad Hamidullah · 9:38–39"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:38-39)",
           "context": {
-            "before": "36 Le nombre des mois est de douze devant Dieu, tel il est dans le livre de Dieu, depuis le jour ou il créa les cieux et la terre. Quatre de ces mois sont sacrés ; c’est la croyance constante. Pendant ces mois, n’agissez point avec iniquité envers vous-mêmes, mais combattez les idolâtres dans tous les mois, de même qu’ils vous combattent dans tous les temps, et sachez que Dieu est avec ceux qui le craignent.\n37 Transporter à un autre temps les mois sacrés est un surcroît d’infidélité, c’est rendre licite ce qui ne l’est pas, et vice versa. Les infidèles sont dans l’égarement. Ils le permettent pour une année, et le défendent pour une autre, afin d’accomplir le nombre des mois déclarés sacrés par Dieu, de façon qu’ils rendent licite ce que Dieu à interdit. Leurs mauvaises actions ont été exprès préparées pour eux par Satan, car Dieu ne dirige point les infidèles.",
-            "after": "40 Si vous ne secourez pas votre prophète, Dieu le secourra, comme il l’a déjà secouru lorsque les infidèles l’ont chassé quand il n’avait qu’un seul homme avec lui. Ils étaient tous deux dans une caverne ; il dit alors à son compagnon : Ne t’afflige point, car Dieu est avec nous. Il a fait descendre d’en haut sa protection, il l’a soutenue par des armées invisibles, et il a abaissé la parole des infidèles. La parole de Dieu est bien la plus élevée. Dieu est le Puissant, le Sage.\n41 Chargés ou légers, marchez et combattez dans le sentier de Dieu, avec vos biens et vos personnes. Cela vous sera plus avantageux, si vous le comprenez."
+            "before": "36 Le nombre de mois, auprès d'Allah, est de douze [mois], dans la prescription d'Allah, le jour où Il créa les cieux et la terre. Quatre d'entre eux sont sacrés: telle est la religion droite. [Durant ces mois], ne faites pas de tort à vous-mêmes. Combattez les associateurs sans exception, comme ils vous combattent sans exception. Et sachez qu'Allah est avec les pieux.\n37 Le report d'un mois sacré à un autre est un surcroît de mécréance. Par là, les mécréants sont égarés: une année, ils le font profane, et une année, ils le font sacré, afin d'ajuster le nombre de mois qu'Allah a fait sacrés. Ainsi rendent-ils profane ce qu'Allah a fait sacré. Leurs méfaits leurs sont enjolivés. Et Allah ne guide pas les gens mécréants.",
+            "after": "40 Si vous ne lui portez pas secours... Allah l'a déjà secouru, lorsque ceux qui avaient mécru l'avaient banni, deuxième de deux. Quand ils étaient dans la grotte et qu'il disait à son compagnon: «Ne t'afflige pas, car Allah est avec nous.» Allah fit alors descendre sur Lui Sa sérénité «Sa sakîna» et le soutint de soldats (Anges) que vous ne voyiez pas, et Il abaissa ainsi la parole des mécréants, tandis que la parole d'Allah eut le dessus. Et Allah est Puissant et Sage.\n41 Légers ou lourds, lancez-vous au combat, et luttez avec vos biens et vos personnes dans le sentier d'Allah. Cela est meilleur pour vous, si vous saviez."
           }
         }
       ]

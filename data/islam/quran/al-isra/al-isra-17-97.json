@@ -2,7 +2,9 @@
   "id": "islam-quran-al-isra-17-97-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes gathering the condemned blind, mute and deaf and repeatedly increasing the flames of hell.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le voyage nocturne (17:97)",
           "book": "Le voyage nocturne",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 17:99",
-          "text": "Celui que Dieu dirige est seul bien dirigé ; celui que Dieu égare ne trouvera aucun patron hormis lui. Au jour de la résurrection, nous les réunirons tous, prosternés sur leurs faces, aveugles, muets et sourds. La géhenne sera leur demeure ; nous rallumerons son feu toutes les fois qu’il s’éteindra.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Celui qu'Allah guide, c'est lui le bien-guidé et ceux qu'Il égare... tu ne leur trouveras jamais d'alliés en dehors de Lui et au Jour de la Résurrection, Nous les rassemblerons traînés sur leurs visages, aveugles, muets et sourds. L'Enfer sera leur demeure: chaque fois que son feu s'affaiblit, Nous leur accroîtrons la flamme ardente.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/17",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/17:97",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/17/97?translations=31",
-              "label": "Muhammad Hamidullah · 17:97"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Isra (17:97)",
           "context": {
-            "before": "97 Dis-leur ? Si les anges marchaient sur la terre et y vivaient tranquillement, nous leur aurions envoyé un ange pour apôtre.\n98 Dis-leur : Dieu sera un témoin suffisant entre vous et moi, car il est instruit des actions de ses serviteurs et les voit.",
-            "after": "100 Telle sera leur rétribution de ce qu’ils n’ont point cru à nos miracles, et de ce qu’ils avaient coutume de dire : Quand nous ne serons qu’os et poussière, nous lèverons-nous revêtus d’une forme nouvelle ?\n101 Ne voient-ils pas que Dieu, qui a créé les cieux et la terre, peut aussi créer des corps semblables aux leurs ? Il a fixé un terme pour eux ; il n’y a point de doute là-dessus ; mais les injustes se refusent à tout, excepté à l’incrédulité."
+            "before": "95 Dis: «S'il y avait sur terre des Anges marchant tranquillement, Nous aurions certes fait descendre sur eux du ciel un Ange-Messager».\n96 Dis: «Allah suffit comme témoin entre vous et moi». Il est, sur Ses serviteurs, Parfaitement Connaisseur et Clairvoyant.",
+            "after": "98 Telle sera leur sanction parce qu'ils ne croient pas en Nos preuves et disent: «Quand nous serons ossements et poussière, serons-nous ressuscités en une nouvelle création?»\n99 N'ont-ils pas vu qu'Allah qui a créé les cieux et la terre est capable de créer leurs pareils? Il leur a fixé un terme, sur lequel il n'y a aucun doute, mais les injustes s'obstinent dans leur mécréance."
           }
         }
       ]

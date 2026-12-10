@@ -2,7 +2,9 @@
   "id": "islam-quran-al-kahf-18-74-18-80-81-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["children-rights"],
+  "categories": [
+    "children-rights"
+  ],
   "description": "A divinely guided figure kills a boy, citing his future rebellion and disbelief.",
   "passages": [
     {
@@ -32,27 +34,23 @@
           "reference": "La caverne (18:74, 18:80-81)",
           "book": "La caverne",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 18:73, 18:79-80",
-          "text": "73 Ils partirent, et ils marchèrent jusqu’à ce qu’ils eussent rencontré un jeune homme. L’inconnu le tua. — Eh quoi ! tu viens de tuer un homme innocent qui n’a tué personnel Tu as commis là une action détestable.\n79 Quant au jeune homme, ses parents étaient croyants, et nous avons craint qu’il ne les infectât de sa perversité et de son incrédulité.\n80 Nous avons voulu que Dieu leur donnât en retour un fils plus vertueux et plus digne d’affection.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "74 Puis ils partirent tous deux; et quand ils eurent rencontré un enfant, [l'homme] le tua. Alors [Moïse] lui dit: «As-tu tué un être innocent, qui n'a tué personne? Tu as commis certes, une chose affreuse!»\n80 Quant au garçon, ses père et mère étaient des croyants; nous avons craint qu'il ne leur imposât la rébellion et la mécréance.\n81 Nous avons donc voulu que leur Seigneur leur accordât en échange un autre plus pur et plus affectueux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/18",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/18:74",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/18/74?translations=31",
-              "label": "Muhammad Hamidullah · 18:74"
-            },
-            {
-              "url": "https://quran.com/fr/18/80-81?translations=31",
-              "label": "Muhammad Hamidullah · 18:80–81"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Kahf (18:74, 18:80-81)",
           "context": {
-            "before": "71 — Ne t’ai-je pas dit que tu n’auras pas assez de patience pour rester avec moi ?\n72 Ne me blâme pas, reprit Moïse, d’avoir oublié tes ordres, et ne m’impose point des obligations trop difficiles.",
-            "after": "81 Le mur était l’héritage de deux garçons, orphelins, de cette ville. Sous ce mur était un trésor qui leur appartenait. Leur père était un homme de bien. Le Seigneur a voulu les laisser atteindre l’âge de puberté pour leur rendre le trésor. Ce n’est point de mon propre chef que j’ai fait tout cela. Voilà les choses dont tu n’as pas eu la patience d’attendre l’explication.\n82 On t’interrogera, ô Mohammed ! au sujet de Dhoul’Karneïn. Réponds : Je vais vous raconter son histoire."
+            "before": "72 [L'autre] répondit: «N'ai-je pas dit que tu ne pourrais pas garder patience en ma compagnie?»\n73 «Ne t'en prends pas à moi, dit [Moïse,] pour un oubli de ma part; et ne m'impose pas de grande difficulté dans mon affaire».",
+            "after": "82 Et quant au mur, il appartenait à deux garçons orphelins de la ville, et il y avait dessous un trésor à eux; et leur père était un homme vertueux. Ton Seigneur a donc voulu que tous deux atteignent leur maturité et qu'ils extraient, [eux-mêmes] leur trésor, par une miséricorde de ton Seigneur. Je ne l'ai d'ailleurs pas fait de mon propre chef. Voilà l'interprétation de ce que tu n'as pas pu endurer avec patience».\n83 Et ils t'interrogent sur Dûl-Qarnayn. Dis: «Je vais vous en citer quelque fait mémorable»."
           }
         }
       ]

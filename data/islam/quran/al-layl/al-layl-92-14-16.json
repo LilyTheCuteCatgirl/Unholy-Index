@@ -2,7 +2,9 @@
   "id": "islam-quran-al-layl-92-14-16-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Warns of blazing fire for those who deny the message and turn away.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La nuit (92:14-16)",
           "book": "La nuit",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 92:14-16",
-          "text": "14 Je vous ai déjà avertis du feu qui flamboie.\n15 Il n’y sera jeté que le misérable\n16 Qui traite de mensonge ta révélation et tourne le dos.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "14 Je vous ai donc avertis d'un Feu qui flambe\n15 où ne brûlera que le damné,\n16 qui dément et tourne le dos;",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/92",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/92:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/92/14-16?translations=31",
-              "label": "Muhammad Hamidullah · 92:14–16"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Layl (92:14-16)",
           "context": {
-            "before": "12 C’est nous qui nous chargeons de diriger les hommes\n13 À nous appartiennent la vie future et la vie d’ici-bas.",
-            "after": "17 L’homme pieux y échappera,\n18 Celui qui dépense ses richesses pour se rendre plus pur,"
+            "before": "12 C'est à Nous, certes, de guider;\n13 à Nous appartient, certes, la vie dernière et la vie présente.",
+            "after": "17 alors qu'en sera écarté le pieux,\n18 qui donne ses biens pour se purifier"
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ahzab-33-59-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights"],
+  "categories": [
+    "women-rights"
+  ],
   "description": "Instructs believing women to draw outer garments around themselves to be recognized and avoid harassment.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les confédérés (33:59)",
           "book": "Les confédérés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 33:59",
-          "text": "O prophète ! prescris à tes épouses, à tes filles et aux femmes des croyants de laisser tomber leur voile jusqu’en bas ; ainsi il sera plus facile d’obtenir qu’elles ne soient ni méconnues ni calomniées. Dieu est indulgent et miséricordieux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O Prophète! Dis à tes épouses, à tes filles, et aux femmes des croyants, de ramener sur elles leurs grands voiles: elles en seront plus vite reconnues et éviteront d'être offensées. Allah est Pardonneur et Miséricordieux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:59",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/33/59?translations=31",
-              "label": "Muhammad Hamidullah · 33:59"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ahzab (33:59)",
           "context": {
-            "before": "57 Ceux qui offenseront Dieu et son envoyé seront maudits dans ce monde et dans l’autre, et voués au supplice ignominieux,\n58 Ceux qui font du mal aux croyants, hommes ou femmes, sans qu’ils l’aient mérité, commettent un mensonge et un énorme péché.",
-            "after": "60 Si les hypocrites, les hommes dont le cœur est atteint d’une maladie, et les propagateurs de fausses nouvelles à Médine, ne cessent leurs méfaits, nous t’exciterons contre eux pour les châtier, et nous ne les laisserons demeurer à côté de toi que très-peu de temps.\n61 Maudits en quelque lieu qu’ils soient, ils seront saisis et tués dans un carnage terrible."
+            "before": "57 Ceux qui offensent Allah et Son messager, Allah les maudit ici-bas, comme dans l'au-delà et leur prépare un châtiment avilissant.\n58 Et ceux qui offensent les croyants et les croyantes sans qu'ils l'aient mérité, se chargent d'une calomnie et d'un péché évident.",
+            "after": "60 Certes, si les hypocrites, ceux qui ont la maladie au cœur, et les alarmistes [semeurs de troubles] à Médine ne cessent pas, Nous t'inciterons contre eux, et alors, ils n'y resteront que peu de temps en ton voisinage.\n61 Ce sont des maudits. Où qu'on les trouve, ils seront pris et tués impitoyablement:"
           }
         }
       ]

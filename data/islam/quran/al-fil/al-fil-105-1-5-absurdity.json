@@ -2,7 +2,9 @@
   "id": "islam-quran-al-fil-105-1-5-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports flocks of birds pelting the army of the elephant with stones of baked clay.",
   "explanation": "God sends birds in flocks carrying stones against the army of the elephant. The resulting condition of the army is compared to eaten straw.",
   "passages": [
@@ -30,19 +32,19 @@
           "reference": "L’Éléphant (105:1-5)",
           "book": "L’Éléphant",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 105:1-5",
-          "text": "1 As-tu vu comment le Seigneur a traité les hommes à L’ÉLÉPHANT ?\n2 N’a-t-il pas dérouté leurs stratagèmes ?\n3 N’a-t-il pas envoyé contre eux les oiseaux ababils,\n4 Qui leur lançaient des pierres portant des marques imprimées au ciel.\n5 Il en a fait comme de la balle dont la grain a été mangé.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 N'as-tu pas vu comment ton Seigneur a agi envers les gens de l'Eléphant?\n2 N'a-t-Il pas rendu leur ruse complètement vaine?\n3 et envoyé sur eux des oiseaux par volées\n4 qui leur lançaient des pierres d'argile?\n5 Et Il les a rendus semblables à une paille mâchée.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/105",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/105:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/105/1-5?translations=31",
-              "label": "Muhammad Hamidullah · 105:1–5"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Fil (105:1-5)"
         }
       ]

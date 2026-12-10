@@ -2,7 +2,9 @@
   "id": "islam-quran-al-a-raf-7-171-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports a mountain raised above a community like a canopy.",
   "explanation": "The mountain is described as being raised above the people so that they fear it will fall upon them, accompanying a command to uphold revelation.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "El-araf (7:171)",
           "book": "El-araf",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 7:170",
-          "text": "Quand nous élevâmes la montagne de Sinaï comme un ombrage au-dessus de leurs tète, ils croyaient qu’elle allait tomber sur eux ; alors nous leur dîmes : Recevez ces tables que nous vous donnons, avec une ferme résolution de les observer, et souvenez-vous de ce qu’elles contiennent, afin que vous craigniez le Seigneur.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et lorsque Nous avons brandi au-dessus d'eux le Mont, comme si c'eût été une ombrelle. Ils pensaient qu'il allait tomber sur eux. «Tenez fermement à ce que Nous vous donnons et rappelez-vous son contenu. Peut-être craindrez vous Allah».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:171",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/7/171?translations=31",
-              "label": "Muhammad Hamidullah · 7:171"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-A'raf (7:171)",
           "context": {
-            "before": "168 De mauvais successeurs succédèrent à ceux-là ; ils sont héritiers du Livre (du Pentateuque), et ils reçoivent les biens périssables de ce vil monde pour prix de leur perversité, et disent : Cela nous sera pardonné ; et puis, si on leur en offre de nouveaux, ils les reçoivent encore. N’a-t-on pas reçu de leur part un engagement solennel, le pacte des Écritures, lorsqu’on leur a recommandé de ne dire sur Dieu que la vérité ? Ils (les juifs d’aujourd’hui) étudient cependant ce que ces Écritures contiennent ; et d’ailleurs le séjour de l’autre monde à plus de valeur pour ceux qui craignent Dieu, ne le comprendrez-vous pas ?\n169 Il a plus de valeur pour ceux qui s’attachent fermement au Livre, qui observent la prière ; et certes, nous ne ferons point périr la récompense des justes.",
-            "after": "171 Souvenez-vous que Dieu tira un jour des reins des fils d’Adam tous leurs descendants et leur fit rendre un témoignage contre eux. Il leur dit : Ne suis-je pas votre Seigneur ? Ils répondirent : Oui, nous l’attestons. — Nous l’avons fait, afin que vous ne disiez pas au jour de la résurrection : Nous n’en savions rien.\n172 Afin que vous ne disiez pas : Nos pères associaient d’autres divinités à Dieu avant nous ; nous sommes leur postérité, nous perdras-tu pour les actions de ceux qui ont menti ?"
+            "before": "169 Puis les suivirent des successeurs qui héritèrent le Livre, mais qui préférèrent ce qu'offre la vie d'ici-bas en disant: «Nous aurons le pardon.» Et si des choses semblables s'offrent à eux, ils les acceptent. N'avait-on pas pris d'eux l'engagement du Livre, qu'ils ne diraient sur Allah que la vérité? Ils avaient pourtant étudié ce qui s'y trouve. Et l'ultime demeure est meilleure pour ceux qui pratiquent la piété, - Ne comprendrez-vous donc pas? -\n170 Et ceux qui se conforment au Livre et accomplissent laSalât, [en vérité], Nous ne laissons pas perdre la récompense de ceux qui s'amendent.",
+            "after": "172 Et quand ton Seigneur tira une descendance des reins des fils d'Adam et les fit témoigner sur eux-mêmes: «Ne suis-Je pas votre Seigneur?» Ils répondirent: «Mais si, nous en témoignons...» - afin que vous ne disiez point, au Jour de la Résurrection: «Vraiment, nous n'y avons pas fait attention»,\n173 ou que vous auriez dit (tout simplement): «Nos ancêtres autrefois donnaient des associés à Allah, et nous sommes leurs descendants, après eux. Vas-Tu nous détruire pour ce qu'ont fait les imposteurs?»"
           }
         }
       ]

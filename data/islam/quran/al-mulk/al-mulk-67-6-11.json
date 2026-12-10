@@ -2,7 +2,9 @@
   "id": "islam-quran-al-mulk-67-6-11-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes disbelievers thrown into a roaring hell whose inhabitants acknowledge rejecting warnings.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’Empire (67:6-11)",
           "book": "L’Empire",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 67:6-11",
-          "text": "6 Ceux qui ne croient pas en Dieu recevront le châtiment de la géhenne. Quel affreux séjour !\n7 Lorsqu’ils y seront précipites, ils l’entendront rugir, et le feu brûlera avec force.\n8 Peu s’en faut que l’enfer ne crève de fureur : toutes les fois qu’on y précipitera une foule d’infidèles, les gardiens de l’enfer leur crieront : Aucun apôtre n’était-il allé vous prêcher ?\n9 — Oui, répondront-ils, un apôtre parut au milieu de nous ; mais nous l’avons traité d’imposteur, nous lui avons dit : Dieu ne t’a rien révélé. Vous êtes dans une erreur grossière.\n10 Ils diront : Si nous avions écouté, si nous avions réfléchi, nous ne serions pas jetés dans ce brasier.\n11 Ils feront l’aveu de leurs crimes. Loin d’ici, ô vous, habitants de l’enfer !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "6 Ceux qui ont mécru à leur Seigneur auront le châtiment de l'Enfer. Et quelle mauvaise destination!\n7 Quand ils y seront jetés, ils lui entendront un gémissement, tandis qu'il bouillonne.\n8 Peu s'en faut que, de rage, il n'éclate. Toutes les fois qu'un groupe y est jeté, ses gardiens leur demandent: «Quoi! ne vous est-il pas venu d'avertisseur?»\n9 Ils dirent: «Mais si! un avertisseur nous était venu certes, mais nous avons crié au mensonge et avons dit: Allah n'a rien fait descendre: vous n'êtes que dans un grand égarement».\n10 Et ils dirent: «Si nous avions écouté ou raisonné, nous ne serions pas parmi les gens de la Fournaise».\n11 Ils ont reconnu leur péché. Que les gens de la Fournaise soient anéantis à jamais.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/67",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/67:6",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/67/6-11?translations=31",
-              "label": "Muhammad Hamidullah · 67:6–11"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mulk (67:6-11)",
           "context": {
-            "before": "5 Nous avons orné le ciel le plus proche de ce monde de flambeaux ; nous les y avons placés afin de repousser les démons, pour lesquels nous avons préparé les brasiers de l’enfer.",
-            "after": "12 Ceux qui craignent leur Seigneur au fond de leur cœur obtiendront le pardon de leurs péchés et une récompense généreuse."
+            "before": "5 Nous avons effectivement embelli le ciel le plus proche avec des lampes [des étoiles] dont Nous avons fait des projectiles pour lapider les diables et Nous leur avons préparé le châtiment de la Fournaise.",
+            "after": "12 Ceux qui redoutent leur Seigneur bien qu'ils ne L'aient jamais vu auront un pardon et une grande récompense."
           }
         }
       ]

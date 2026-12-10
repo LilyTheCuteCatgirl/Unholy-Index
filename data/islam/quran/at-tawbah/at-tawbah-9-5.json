@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-5-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Commands killing and capturing specified polytheists after sacred months, with treaty and asylum exceptions.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:5)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:5",
-          "text": "Les mois sacrés expirés, tuez les idolâtres partout on vous les trouverez, faites-les prisonniers, assiégez-les et guettez-les à toute embuscade ; mais s’ils se convertissent, s’ils observent la prière, s’ils font l’aumône, alors laissez-les tranquilles, car Dieu est indulgent et miséricordieux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Après que les mois sacrés expirent, tuez les associateurs où que vous les trouviez. Capturez-les, assiégez-les et guettez-les dans toute embuscade. Si ensuite ils se repentent, accomplissent la Salât et acquittent la Zakât, alors laissez-leur la voie libre, car Allah est Pardonneur et Miséricordieux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:5",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/5?translations=31",
-              "label": "Muhammad Hamidullah · 9:5"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:5)",
           "context": {
-            "before": "1 Voici la déclaration d’immunité de la part de Dieu et de son prophète a ceux d’entre les idolâtres avec lesquels vous avez fait alliance.\n2 Donc, nous les fidèles, voyagez dans le pays pendant quatre mois avec sécurité, et sachez que vous ne prévaudrez pas contre Dieu, mais que Dieu couvrira d’opprobre les infidèles.\n3 Voici la proclamation de la part de Dieu et de son prophète adressée aux hommes pour le jour du grand pèlerinage. Dieu est libre de tout engagement envers les idolâtres, ainsi que son apôtre. Si vous vous convertissez, cela vous sera plus avantageux ; si vous tournez le dos, sachez que vous ne prévaudrez pas contre Dieu. Annonce le châtiment douloureux a ceux qui ne croient pas.\n4 Cela toutefois ne concerne pas les idolâtres avec qui vous avez fait la paix, et qui ne l’ont point violée, ni prêté à personne aucun secours contre vous. Gardez fidèlement envers eux les engagements contractés pendant toute la durée de leur traité. Dieu aime ceux qui le craignent.",
-            "after": "6 Si quelque idolâtre te demande un asile, accorde-le-lui, afin qu’il puisse entendre la parole de Dieu, puis fais-le reconduire à un lieu sûr. Ceci t’est prescrit, parce que ce sont des gens qui ne savent rien.\n7 Comment pourrait-il y avoir quelque pacte entre Dieu. Son apôtre et les idolâtres, à moins que ce ne soit avec ceux avec qui vous l’avez contracté auprès de l’oratoire sacre ? Tant qu’ils agissent loyalement avec vous, agissez loyalement avec eux. Dieu aime ceux qui le craignent."
+            "before": "1 Désaveu de la part d'Allah et de Son messager à l'égard des associateurs avec qui vous avez conclu un pacte:\n2 Parcourez la terre durant quatre mois; et sachez que vous ne réduirez pas Allah à l'impuissance et qu'Allah couvre d'ignominie les mécréants.»\n3 Et proclamation aux gens, de la part d'Allah et de Son messager, au jour du Grand Pèlerinage, qu'Allah et Son messager, désavouent les associateurs. Si vous vous repentez, ce sera mieux pour vous. Mais si vous vous détournez, sachez que vous ne réduirez pas Allah à l'impuissance. Et annonce un châtiment douloureux à ceux qui ne croient pas.\n4 A l'exception des associateurs avec lesquels vous avez conclu un pacte, puis ils ne vous ont manqué en rien, et n'ont soutenu personne [à lutter] contre vous: respectez pleinement le pacte conclu avec eux jusqu'au terme convenu. Allah aime les pieux.",
+            "after": "6 Et si l'un des associateurs te demande asile, accorde-le lui, afin qu'il entende la parole d'Allah, puis fais-le parvenir à son lieu de sécurité. Car ce sont des gens qui ne savent pas.\n7 Comment y aurait-il pour les associateurs un pacte admis par Allah et par Son messager? A l'exception de ceux avec lesquels vous avez conclu un pacte près de la Mosquée sacrée. Tant qu'ils sont droits envers vous, soyez droits envers eux. Car Allah aime les pieux."
           }
         }
       ]

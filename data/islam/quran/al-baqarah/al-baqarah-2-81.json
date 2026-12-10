@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-81-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes abiding in fire for those encompassed by their sins.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:81)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:75",
-          "text": "Bien loin de là : Ceux qui n’ont pour tout gain que leurs mauvaises actions, ceux que leurs péchés enveloppent de toutes parts, ceux-là seront voués au feu, et ils y demeureront éternellement.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Bien au contraire! Ceux qui font le mal et qui se font cerner par leurs péchés, ceux-là sont les gens du Feu où ils demeureront éternellement.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:81",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/81?translations=31",
-              "label": "Muhammad Hamidullah · 2:81"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:81)",
           "context": {
-            "before": "73 Parmi eux les hommes du commun ne connaissent pas le livre (le Pentateuque), mais seulement les contes mensongers, et ils n’ont que des idées vagues. Malheur à ceux qui, écrivant le livre de leurs mains corruptrices, disent : Voilà ce qui vient de Dieu, pour en retirer un bénéfice infime ! Malheur à eux, à cause de ce que leurs mains ont écrit, et à cause du gain qu’ils en retirent !\n74 Ils disent : Si le feu nous atteint, ce ne sera que pour un petit nombre de jours. Dis-leur : En avez-vous reçu de Dieu un engagement qu’il ne révoquera jamais ou bien dites-vous simplement au sujet de Dieu ce que vous ne savez pas ?",
-            "after": "76 Mais ceux qui ont cru et fait le bien, ceux-là seront en possession du paradis et y séjourneront éternellement.\n77 Quand nous reçûmes l’alliance des enfants d’Israël, nous leur dîmes : N’adorez qu’un seul Dieu ; tenez une belle conduite envers vos pères et mères, envers vos proches, envers les orphelins et les pauvres ; n’ayez que des paroles de bonté pour tous les hommes ; acquittez-vous exactement de la prière ; donnez l’aumône. Excepté un petit nombre, vous vous êtes montrés récalcitrants, et vous vous êtes détournés de nos commandements."
+            "before": "79 Malheur, donc, à ceux qui de leurs propres mains composent un livre puis le présentent comme venant d'Allah pour en tirer un vil profit! - Malheur à eux, donc, à cause de ce que leurs mains ont écrit, et malheur à eux à cause de ce qu'ils en profitent!\n80 Et ils ont dit: «Le Feu ne nous touchera que pour quelques jours comptés!». Dis: «Auriez-vous pris un engagement avec Allah - car Allah ne manque jamais à Son engagement; - non, mais vous dites sur Allah ce que vous ne savez pas».",
+            "after": "82 Et ceux qui croient et pratiquent les bonnes œuvres, ceux-là sont les gens du Paradis où ils demeureront éternellement.\n83 Et [rappelle-toi], lorsque Nous avons pris l'engagement des enfants d'Israël de n'adorer qu'Allah, de faire le bien envers les pères, les mères, les proches parents, les orphelins et les nécessiteux, d'avoir de bonnes paroles avec les gens; d'accomplir régulièrement la Salât et d'acquitter la Zakât! - Mais à l'exception d'un petit nombre de vous, vous manquiez à vos engagements en vous détournant de Nos commandements."
           }
         }
       ]

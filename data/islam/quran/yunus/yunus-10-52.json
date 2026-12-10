@@ -2,7 +2,9 @@
   "id": "islam-quran-yunus-10-52-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes enduring punishment for wrongdoers.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Jonas (10:52)",
           "book": "Jonas",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 10:53",
-          "text": "On dira alors aux injustes : Goûtez le châtiment éternel ; seriez-vous rétribués autrement que selon vos mérites ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Puis il sera dit aux injustes: «Goûtez au châtiment éternel! Etes-vous rétribués autrement qu'en rapport de ce que vous acquériez?»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/10",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/10:52",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/10/52?translations=31",
-              "label": "Muhammad Hamidullah · 10:52"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Yunus (10:52)",
           "context": {
-            "before": "51 Dis-leur : Si le châtiment de Dieu doit les surprendre pendant la nuit ou pendant le jour, pourquoi les coupables voudraient-ils le hâter ?\n52 Y croirez-vous au moment où le châtiment viendra vous surprendre ? — Oui, vous y croirez alors ; mais pourquoi l’avez-vous hâté ?",
-            "after": "54 Ils viendront s’informer chez toi s’il en sera véritablement ainsi. Dis-leur : Oui, j’en jure par mon Seigneur, c’est la vérité ; et vous ne pouvez pas affaiblir la puissance de Dieu.\n55 Certes, toute âme qui a commis des iniquités désirerait alors se racheter au prix de toutes les richesses de la terre. Ils (les humains) cacheront leur regret lorsqu’ils verront le châtiment qui les attend. Leur cause sera décidée bientôt, et ils ne seront pas lésés."
+            "before": "50 Dis: «Voyez-vous! Si Son châtiment vous arrivait de nuit ou de jour, les criminels pourraient-ils en hâter quelque chose?\n51 «Est-ce au moment où le châtiment se produira que vous croirez? [Il vous sera dit: «Inutile».] Maintenant! Autrefois, vous en réclamiez [ironiquement] la prompte arrivée!»",
+            "after": "53 Et ils s'informent auprès de toi: «Est-ce vrai?» - Dis: «Oui! Par mon Seigneur! C'est bien vrai. Et vous ne pouvez vous soustraire à la puissance d'Allah.\n54 Si chaque âme injuste possédait tout ce qu'il y a sur terre, elle le donnerait pour sa rançon. Ils dissimuleront leur regret quand ils verront le châtiment. Et il sera décidé entre eux en toute équité, et ils ne seront point lésés."
           }
         }
       ]

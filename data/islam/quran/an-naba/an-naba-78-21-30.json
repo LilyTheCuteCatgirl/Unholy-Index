@@ -2,7 +2,9 @@
   "id": "islam-quran-an-naba-78-21-30-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes hell as an ambush where transgressors receive boiling and foul liquids and increasing punishment.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La grande nouvelle (78:21-30)",
           "book": "La grande nouvelle",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 78:21-30",
-          "text": "21 La géhenne sera toute formée d’embûches,\n22 Retraite des méchants,\n23 Pour y demeurer des siècles.\n24 Ils n’y gouteront ni la fraicheur d’aucune boisson,\n25 Si ce n’est l’eau bouillante et le pus,\n26 Comme récompense conforme à leurs œuvres ;\n27 Car ils n’ont jamais pensé qu’il faudra régler le compte,\n28 Et ils niaient nos signes, les traitant de mensonges.\n29 Mais nous avons compté et inscrit tout.\n30 Goutez-en donc la récompense, nous n’augmenterons que vos supplices.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "21 L'Enfer demeure aux aguets,\n22 refuge pour les transgresseurs.\n23 Ils y demeureront pendant des siècles successifs.\n24 Ils n'y goûteront ni fraîcheur ni breuvage,\n25 Hormis une eau bouillante et un pus\n26 comme rétribution équitable.\n27 Car ils ne s'attendaient pas à rendre compte,\n28 et traitaient de mensonges, continuellement, Nos versets,\n29 alors que Nous avons dénombré toutes choses en écrit.\n30 Goûtez-donc. Nous n'augmenterons pour vous que le châtiment!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/78",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/78:21",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/78/21-30?translations=31",
-              "label": "Muhammad Hamidullah · 78:21–30"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Naba (78:21-30)",
           "context": {
-            "before": "20 Les montagnes seront mises en mouvement et paraîtront comme un mirage.",
-            "after": "31 Un séjour de bonheur est réservé à ceux qui craignent Dieu."
+            "before": "20 et les montagnes seront mises en marche et deviendront un mirage.",
+            "after": "31 Pour les pieux ce sera une réussite:"
           }
         }
       ]

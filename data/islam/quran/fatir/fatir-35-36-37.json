@@ -2,7 +2,9 @@
   "id": "islam-quran-fatir-35-36-37-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes disbelievers in fire without death or relief, with pleas to return rejected.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les anges ou le créateur (35:36-37)",
           "book": "Les anges ou le créateur",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 35:33-35",
-          "text": "33 A ceux qui n’ont point cru, le feu de la géhenne. L’arrêt qui les fasse mourir et termine leurs tourments ne sera pas porté, ni le supplice de l’enfer adouci. C’est ainsi que nous rétribuerons quiconque ne croit pas.\n34 Ils crieront du fond de l’enfer : Seigneur ! fais-nous sortit d’ici ; nous pratiquerons la vertu autrement que nous ne l’avions fait auparavant. — Ne vous avons-nous pas accordé une vie assez longue pour que celui qui devait réfléchir eût le temps de le faire ? Un apôtre fut envoyé vers vous.\n35 Subissez donc votre peine ; il n’y a point de protecteur pour les méchants.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "36 Et ceux qui ont mécru auront le feu de l'Enfer: on ne les achève pas pour qu'ils meurent; on ne leur allège rien de ses tourments. C'est ainsi que Nous récompensons tout négateur obstiné.\n37 Et là, ils hurleront: «Seigneur, fais-nous sortir; nous ferons le bien, contrairement à ce que nous faisions». «Ne vous avons-Nous pas donné une vie assez longue pour que celui qui réfléchit réfléchisse? L'avertisseur, cependant, vous était venu. Et bien, goûtez (votre punition). Car pour les injustes, il n'y a pas de secoureur».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/35",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/35:36",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/35/36-37?translations=31",
-              "label": "Muhammad Hamidullah · 35:36–37"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Fatir (35:36-37)",
           "context": {
-            "before": "31 lis diront : Gloire à Dieu, qui a éloigné de nous l’affliction ! Notre Seigneur est indulgent et reconnaissant.\n32 Par un effet de sa grâce, il nous a donné l’hospitalité dans l’habitation éternelle, où la fatigue ne nous atteindra plus, où la langueur ne nous saisira point.",
-            "after": "36 Dieu connaît les secrets des cieux et de la terre, il connaît ce que les cœurs recèlent.\n37 C’est lui qui vous constitue ses lieutenants sur la terre : quiconque ne croit pas portera la charge de son incrédulité ; elle ne fera qu’accroître la haine de Dieu contre les infidèles, elle ne fera que mettre le comble à leur ruine."
+            "before": "34 Et ils diront: «Louange à Allah qui a écarté de nous l'affliction. Notre Seigneur est certes Pardonneur et Reconnaissant.\n35 C'est Lui qui nous a installés, par Sa grâce, dans la Demeure de la stabilité, où nulle fatigue, nulle lassitude ne nous touchent».",
+            "after": "38 Allah connaît l'Inconnaissable dans les cieux et la terre. Il connaît le contenu des poitrines.\n39 C'est Lui qui a fait de vous des successeurs sur terre. Quiconque mécroit, sa mécréance retombera sur lui. Leur mécréance n'ajoute aux mécréants qu'opprobre auprès de leur Seigneur. Leur mécréance n'ajoute que perte aux mécréants."
           }
         }
       ]

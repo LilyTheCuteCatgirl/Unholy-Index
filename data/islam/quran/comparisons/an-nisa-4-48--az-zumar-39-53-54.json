@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-48--az-zumar-39-53-54-contradiction",
   "type": "contradiction",
   "religion": "islam",
-  "categories": ["contextual-error"],
+  "categories": [
+    "contextual-error"
+  ],
   "description": "Associating partners with God is described as unforgivable, while all sins are promised forgiveness.",
   "explanation": "An-Nisa excludes association with God from forgiveness while allowing other sins to be forgiven at God's will. Az-Zumar promises forgiveness of all sins and calls people to return to God.",
   "passages": [
@@ -52,46 +54,46 @@
           "reference": "Les femmes (4:48)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:51",
-          "text": "Dieu ne pardonnera point qu’on lui associe d’autre » dieux, il pardonnera les autres péchés à qui il voudra, car celui qui associe à Dieu d’autres créatures commet un crime énorme.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Certes Allah ne pardonne pas qu'on Lui donne quelqu'associé. A part cela, Il pardonne à qui Il veut. Mais quiconque donne à Allah quelqu'associé commet un énorme péché.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:48",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/48?translations=31",
-              "label": "Muhammad Hamidullah · 4:48"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:48)",
           "context": {
-            "before": "49 Que ne disent-ils plutôt : Nous avons entendu et nous obéirons ? Écoute-nous et jette un regard sur nous. Ce langage leur serait bien plus profitable et serait plus loyal. Mais Dieu les a maudits à cause de leur infidélité, et il n’y a parmi eux qu’un petit nombre de croyants.\n50 Vous qui avez reçu des Écritures, croyez à ce que Dieu a fait descendre du ciel pour confirmer vos livres sacrés, avant que nous effacions les traits de nos visages et que nous les tournions du côté opposé. Croyez avant que nous vous maudissions, comme nous avons maudit ceux qui violaient le sabbat ; l’ordre de Dieu fut aussitôt accompli.",
-            "after": "52 Vous les avez vus, ces hommes, comme ils cherchaient à se justifier. Mais Dieu ne justifiera que ceux qu’il voudra, et ils hommes ne seront pas lésés du volume d’un brin.\n53 Ne vois-tu pas comme ils forgent des mensonges à l’égard de Dieu ? Cela suffit pour en faire un crime manifeste."
+            "before": "46 Il en est parmi les Juifs qui détournent les mots de leur sens, et disent: «Nous avions entendu, mais nous avons désobéi», «Ecoute sans qu'il te soit donné d'entendre», et favorise nous «Ra'inâ», tordant la langue et attaquant la religion. Si au contraire ils disaient: «Nous avons entendu et nous avons obéi», «Ecoute», et «Regarde-nous», ce serait meilleur pour eux, et plus droit. Mais Allah les a maudits à cause de leur mécréance; leur foi est donc bien médiocre.\n47 O vous à qui on a donné le Livre, croyez à ce que Nous avons fait descendre, en confirmation de ce que vous aviez déjà, avant que Nous effacions des visages et les retournions sens devant derrière, ou que Nous les maudissions comme Nous avons maudit les gens du Sabbat. Car le commandement d'Allah est toujours exécuté.",
+            "after": "49 N'as-tu pas vu ceux-là qui se déclarent purs? Mais c'est Allah qui purifie qui Il veut; et ils ne seront point lésés, fût-ce d'un brin de noyau de datte.\n50 Regarde comme ils inventent le mensonge à l'encontre d'Allah. Et çà, c'est assez comme péché manifeste!"
           }
         },
         {
           "reference": "Troupes (39:53-54)",
           "book": "Troupes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 39:54-55",
-          "text": "54 Dis : O mes serviteurs À vous qui avez agi iniquement envers vous-mêmes, ne désespérez point de la miséricorde divine, car Dieu pardonne tous les péchés ; il est l’Indulgent, le Miséricordieux.\n55 Retournez donc à Dieu, et livrez-vous entièrement à lui avant que le châtiment vous atteigne là où vous ne trouverez aucun secours.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "53 Dis: «O Mes serviteurs qui avez commis des excès à votre propre détriment, ne désespérez pas de la miséricorde d'Allah. Car Allah pardonne tous les péchés. Oui, c'est Lui le Pardonneur, le Très Miséricordieux.\n54 Et revenez repentant à votre Seigneur, et soumettez-vous à Lui, avant que ne vous vienne le châtiment et vous ne recevez alors aucun secours.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/39",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/39:53",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/39/53-54?translations=31",
-              "label": "Muhammad Hamidullah · 39:53–54"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Az-Zumar (39:53-54)",
           "context": {
-            "before": "52 Les crimes qu’ils avaient commis retombèrent sur eux ; les crimes de ceux-là (les Mecquois) aussi retomberont sur eux ; ils ne sauront prévaloir contre Dieu.\n53 Ne savent-ils pas que Dieu donne à pleines mains la nourriture à qui il veut, ou la départit dans une certaine mesure. Il y a dans ceci des signes pour ceux qui croient.",
-            "after": "56 Suivez ces beaux commandements que Dieu vous a révélés, avant que le châtiment vous saisisse subitement et quand vous ne vous y attendrez pas ;\n57 Et avant que l’âme s’écrie : Malheur à moi, qui me suis rendue coupable envers Dieu, et qui me riais de la vérité !"
+            "before": "51 Ils furent donc atteints par les mauvaises conséquences de leurs acquis. Ceux de ces gens [les Mecquois] qui auront commis l'injustice seront atteints par les mauvaises conséquences de leurs acquis et ils ne pourront s'opposer à la puissance [d'Allah].\n52 Ne savent-ils pas qu'Allah attribue Ses dons avec largesse ou les restreint à qui Il veut? Il y a en cela des preuves pour des gens qui croient.",
+            "after": "55 Et suivez la meilleure révélation qui vous est descendue de la part de votre Seigneur, avant que le châtiment ne vous vienne soudain, sans que vous ne [le] pressentiez;\n56 avant qu'une âme ne dise: «Malheur à moi pour mes manquements envers Allah. Car j'ai été certes, parmi les railleurs»"
           }
         }
       ]

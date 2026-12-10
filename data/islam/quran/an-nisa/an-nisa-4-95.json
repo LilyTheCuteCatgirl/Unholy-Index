@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-95-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Ranks believers who fight with wealth and lives above those who remain behind, except those with disabilities.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:95)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:97",
-          "text": "Les fidèles qui resteront dans leurs foyers sans y être contraints par la nécessité ne seront pas traités comme ceux qui combattront dans le sentier de Dieu, avec le sacrifice de leurs biens et de leurs personnes. Dieu a assigné à ceux-ci un rang plus élevé qu’à ceux-là ; il a fait de belles promesses à tous ; mais il a destiné aux combattants une récompense plus grande qu’à ceux qui restent dans leurs foyers ;",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ne sont pas égaux ceux des croyants qui restent chez eux - sauf ceux qui ont quelque infirmité - et ceux qui luttent corps et biens dans le sentier d'Allah. Allah donne à ceux qui luttent corps et biens un grade d'excellence sur ceux qui restent chez eux. Et à chacun Allah a promis la meilleure récompense; et Allah a mis les combattants au-dessus des non combattants en leur accordant une rétribution immense;",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:95",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/95?translations=31",
-              "label": "Muhammad Hamidullah · 4:95"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:95)",
           "context": {
-            "before": "95 Celui qui tuera un croyant volontairement aura l’enfer pour récompense ; il y demeurera éternellement. Dieu, irrité contre lui, le maudira et le condamnera à un supplice terrible.\n96 Ô croyants ! Lorsque vous entrez en campagne pour la guerre sainte, informez-vous avec exactitude ; ne dites pas à celui que vous rencontrerez et qui tous adressera le salut : Tu n’es pas un croyant ; ne le dites pas par convoitise des biens accidentels de ce monde. Dieu possède des richesses infinies. Telle a été votre conduite passée. Le ciel vous l’a pardonnée. Informez-vous donc avec exactitude avant d’agir. Dieu est instruit de toutes vos actions.",
-            "after": "98 Des degrés plus élevés auprès de lui, l’indulgence et la miséricorde. Certes Dieu est indulgent et miséricordieux.\n99 Les anges, en ôtant la vie à ceux qui avaient agi iniquement envers eux-mêmes, leur demandèrent : Qu’avez-vous fait ? Ils répondirent : Nous étions les faibles de la terre. Les anges leur dirent : La terre de Dieu n’est-elle pas assez vaste ? Ne pouviez-vous pas, en abandonnant votre pays, chercher un asile quelque part ? C’est pourquoi l’enfer sera leur demeure.. Quelle détestable route que la leur !"
+            "before": "93 Quiconque tue intentionnellement un croyant, Sa rétribution alors sera l'Enfer, pour y demeurer éternellement. Allah l'a frappé de Sa colère, l'a maudit et lui a préparé un énorme châtiment.\n94 O les croyants! Lorsque vous sortez pour lutter dans le sentier d'Allah, voyez bien clair (ne vous hâtez pas) et ne dites pas à quiconque vous adresse le salut (de l'Islam): «Tu n'es pas croyant», convoitant les biens de la vie d'ici-bas. Or c'est auprès d'Allah qu'il y a beaucoup de butin. C'est ainsi que vous étiez auparavant; puis Allah vous a accordé Sa grâce. Voyez donc bien clair. Allah est, certes, Parfaitement Connaisseur de ce que vous faites.",
+            "after": "96 des grades de supériorité de Sa part ainsi qu'un pardon et une miséricorde. Allah est Pardonneur et Miséricordieux.\n97 Ceux qui ont fait du tort à eux-mêmes, les Anges enlèveront leurs âmes en disant: «Où en étiez-vous?» (à propos de votre religion) - «Nous étions impuissants sur terre», dirent-ils. Alors les Anges diront: «La terre d'Allah n'était-elle pas assez vaste pour vous permettre d'émigrer?» Voilà bien ceux dont le refuge est l'Enfer. Et quelle mauvaise destination!"
           }
         }
       ]

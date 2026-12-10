@@ -2,7 +2,9 @@
   "id": "islam-quran-as-saffat-37-62-68-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes the condemned eating the tree of Zaqqum and drinking boiling water.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les rangs (37:62-68)",
           "book": "Les rangs",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 37:60-66",
-          "text": "60 Ceci vaut-il mieux comme repas, ou bien l’arbre de Zakkoum ?\n61 Nous en avons fait un sujet de dispute pour les méchants.\n62 C’est un arbre qui pousse du fond de l’enfer.\n63 Ses cimes sont comme si c’étaient des têtes de démons.\n64 Les réprouvés en seront nourris et s’en rempliront le ventre.\n65 Là-dessus ils boiront de l’eau bouillante ;\n66 Et puis ils retourneront au fond de l’enfer",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "62 Est-ce que ceci est meilleur comme séjour, ou l'arbre de Zaqqûm?\n63 Nous l'avons assigné en épreuve aux injustes.\n64 C'est un arbre qui sort du fond de la Fournaise.\n65 Ses fruits sont comme des têtes de diables.\n66 Ils doivent certainement en manger et ils doivent s'en remplir le ventre.\n67 Ensuite ils auront par-dessus une mixture d'eau bouillante.\n68 Puis leur retour sera vers la Fournaise.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/37",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/37:62",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/37/62-68?translations=31",
-              "label": "Muhammad Hamidullah · 37:62–68"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "As-Saffat (37:62-68)",
           "context": {
-            "before": "59 A l’œuvre, travailleurs ! pour en gagner un pareil.",
-            "after": "67 Ils voyaient leurs pères égarés,"
+            "before": "61 C'est pour une chose pareille que doivent ouvrer ceux qui ouvrent.",
+            "after": "69 C'est qu'ils ont trouvé leurs ancêtres dans l'égarement,"
           }
         }
       ]

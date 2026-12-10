@@ -2,7 +2,9 @@
   "id": "islam-quran-al-kahf-18-25-26-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Associates the sleepers in the cave with a stay of 300 years plus nine.",
   "explanation": "The passage gives a duration of 300 years plus nine and says God knows best how long they stayed. This is much longer than a verified human lifespan.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "La caverne (18:25-26)",
           "book": "La caverne",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 18:24-25",
-          "text": "24 Ces jeunes gens demeurèrent dans leur caverne trois cents ans, plus neuf.\n25 Dis : Dieu sait mieux que personne combien de temps ils y demeurèrent : les secrets des cieux et de la terre lui appartiennent : oh ! qu’il voit bien ! oh ! qu’il entend bien ! Les hommes n’ont point d’autre patron que lui ; Dieu ne s’associe personne dans ses arrêts.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "25 Or, ils demeurèrent dans leur caverne trois cents ans et en ajoutèrent neuf (années).\n26 Dis: «Allah sait mieux combien de temps ils demeurèrent là. A Lui appartient l'Inconnaissable des cieux et de la terre. Comme Il est Voyant et Audient! Ils n'ont aucun allié en dehors de Lui et Il n'associe personne à Son commandement.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/18",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/18:25",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/18/25-26?translations=31",
-              "label": "Muhammad Hamidullah · 18:25–26"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Kahf (18:25-26)",
           "context": {
-            "before": "22 Aussi ne dispute point à ce sujet, si ce n’est pour la forme, et ne demande point (à aucun chrétien) des avis à cet égard.\n23 Ne dis jamais : Je ferai telle chose demain, sans ajouter : Si c’est la volonté de Dieu. Souviens-toi de Dieu, si tu viens à l’oublier, et dis : Peut-être Dieu me dirigera-t-il vers la vraie connaissance de cette aventure.",
-            "after": "26 Révèle ce qui t’a été révélé du Livre de Dieu ; il n’est personne qui soit capable de changer ses paroles ; en dehors de lui tu ne trouverais aucun refuge.\n27 Sois indulgent à l’égard de ceux qui invoquent le Seigneur le matin et le soir, par désir de voir la face de leur Seigneur. Ne détourne point tes yeux d’eux par désir du brillant de ce monde, et n’obéis point à celui dont nous avons rendu le cœur insouciant de notre souvenir, à celui qui suit ses penchants, et dont toutes les actions sont un dérèglement."
+            "before": "23 Et ne dis jamais, à propos d'une chose: «Je la ferai sûrement demain»,\n24 sans ajouter: «Si Allah le veut», et invoque ton Seigneur quand tu oublies et dis: «Je souhaite que mon Seigneur me guide et me mène plus près de ce qui est correct».",
+            "after": "27 Et récite ce qui t'a été révélé du Livre de ton Seigneur. Nul ne peut changer Ses paroles. Et tu ne trouveras, en dehors de Lui, aucun refuge.\n28 Fais preuve de patience [en restant] avec ceux qui invoquent leur Seigneur matin et soir, désirant Sa Face. Et que tes yeux ne se détachent point d'eux, en cherchant (le faux) brillant de la vie sur terre. Et n'obéis pas à celui dont Nous avons rendu le cœur inattentif à Notre Rappel, qui poursuit sa passion et dont le comportement est outrancier."
           }
         }
       ]

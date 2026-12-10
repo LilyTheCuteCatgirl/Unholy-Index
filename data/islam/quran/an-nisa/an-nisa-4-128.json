@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-128-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights"],
+  "categories": [
+    "women-rights"
+  ],
   "description": "Encourages negotiation when wives fear mistreatment or abandonment, without the disciplinary powers in 4:34.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:128)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:127",
-          "text": "Si une femme craint la violence de son mari ou son aversion pour elle, il n’y a pas de mal à s’arranger ? ; la paix est un grand bien. Les âmes des hommes sont livrées à l’avarice ; si vous êtes bienfaisants et si vous craignez Dieu, il sera instruit de vos actions.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et si une femme craint de son mari abandon ou indifférence, alors ce n'est pas un péché pour les deux s'ils se réconcilient par un compromis quelconque, et la réconciliation est meilleure, puisque les âmes sont portées à la ladrerie. Mais si vous agissez en bien et vous êtes pieux... Allah est, certes, Parfaitement Connaisseur de ce que vous faites.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:128",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/128?translations=31",
-              "label": "Muhammad Hamidullah · 4:128"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:128)",
           "context": {
-            "before": "125 À Dieu appartient tout ce qui est dans les cieux et sur la terre. Il environne tout.\n126 Ils te consulteront au sujet des femmes. Dis-leur ; Dieu vous a instruits là-dessus ; on vous lit dans le Livre (Le Koran) des préceptes relatifs aux orphelines, à qui vous ne donnez pas ce qu’on vous a prescrit, et que vous refusez d’épouser. Il vous instruit relativement aux enfants faibles ; il vous prescrit d’agir en toute équité avec les orphelins. Vous ne ferez aucune bonne action qui soit inconnue de Dieu.",
-            "after": "128 Vous ne pourrez jamais traiter également toutes vos femmes, quand même vous le désireriez ardemment. Gardez-vous donc de suivre entièrement la pente, et d’en laisser une comme en suspens ; mais si vous êtes généreux et si vous craignez Dieu, il est indulgent et miséricordieux.\n129 Si les deux époux se séparent, Dieu est assez riche pour compenser à l’un et à l’autre leur séparation. Il est immense et sage."
+            "before": "126 C'est à Allah qu'appartient tout ce qui est dans les cieux et sur la terre. Et Allah embrasse toute chose (de Sa science et de Sa puissance).\n127 Et ils te consultent à propos de ce qui a été décrété au sujet des femmes. Dis: «Allah vous donne Son décret là-dessus, en plus de ce qui vous est récité dans le Livre, au sujet des orphelines auxquelles vous ne donnez pas ce qui leur a été prescrit, et que vous désirez épouser, et au sujet des mineurs encore d'âge faible». Vous devez agir avec équité envers les orphelins. Et de tout ce que vous faites de bien, Allah en est, certes, Omniscient.",
+            "after": "129 Vous ne pourrez jamais être équitables entre vos femmes, même si vous en êtes soucieux. Ne vous penchez pas tout à fait vers l'une d'elles, au point de laisser l'autre comme en suspens. Mais si vous vous réconciliez et vous êtes pieux... donc Allah est, certes, Pardonneur et Miséricordieux.\n130 Si les deux se séparent, Allah de par Sa largesse, accordera à chacun d'eux un autre destin. Et Allah est plein de largesses et parfaitement Sage."
           }
         }
       ]

@@ -2,7 +2,10 @@
   "id": "islam-quran-al-ahzab-33-53-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights", "other-restrictions-and-discriminatory-rules"],
+  "categories": [
+    "women-rights",
+    "other-restrictions-and-discriminatory-rules"
+  ],
   "description": "Requires visitors to ask Muhammad's wives for items from behind a screen and prohibits marrying his widows. Imposes special household restrictions on visitors to Muhammad and prohibits marriage to his widows.",
   "passages": [
     {
@@ -32,23 +35,23 @@
           "reference": "Les confédérés (33:53)",
           "book": "Les confédérés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 33:53",
-          "text": "O croyants ! n’entrez point sans permission dans les maisons du prophète, excepté lorsqu’on vous permet de prendre un repas avec lui et sans vous y attendre. Mais lorsque vous y êtes invités, entrez-y, et dès que vous avez mangé, séparez-vous et n’engagez pas familièrement des entretiens, car cela lui cause de la peine ; le prophète rougit de vous le dire ; mais Dieu ne rougit point de la vérité. Si vous voulez demander quelque objet à ses femmes, demandez-le à travers un voile ; c’est ainsi que vos cœurs et les leurs se conserveront en pureté. Évitez de faire de la peine à l’envoyé de Dieu. N’épousez jamais les femmes avec qui il aura eu commerce ; ce serait grave aux yeux de Dieu.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui croyez! N'entrez pas dans les demeures du Prophète, à moins qu'invitation ne vous soit faite à un repas, sans être là à attendre sa cuisson. Mais lorsqu'on vous appelle, alors, entrez. Puis, quand vous aurez mangé, dispersez-vous, sans chercher à vous rendre familiers pour causer. Cela faisait de la peine au Prophète, mais il se gênait de vous (congédier), alors qu'Allah ne se gêne pas de la vérité. Et si vous leur demandez (à ses femmes) quelque objet, demandez-le leur derrière un rideau: c'est plus pur pour vos cœurs et leurs cœurs; vous ne devez pas faire de la peine au Messager d'Allah, ni jamais vous marier avec ses épouses après lui; ce serait, auprès d'Allah, un énorme péché.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:53",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/33/53?translations=31",
-              "label": "Muhammad Hamidullah · 33:53"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ahzab (33:53)",
           "context": {
-            "before": "51 Tu peux donner de l’espoir à celle que tu voudras, et recevoir dans ta couche celle que tu voudras, et celle que tu désires de nouveau après l’avoir négligée. Tu ne seras pas coupable en agissant ainsi. Il sera ainsi plus facile de les consoler. Qu’elles ne soient jamais affligées, que toutes soient satisfaites de ce que tu leur accordes. Dieu connaît ce qui est dans vos cœurs ; il est savant et humain.\n52 Il ne t’est pas permis de prendre d’autres femmes dorénavant, ni de les échanger contre d’autres, quand même leur beauté te charmerait, à l’exception des esclaves que tu peux acquérir. Or Dieu observe tout.",
-            "after": "54 Soit que vous produisiez une chose au grand jour, soit que vous la cachiez, Dieu connaît tout.\n55 Vos épouses peuvent se découvrir devant leurs pères, leurs enfants, leurs neveux et leurs femmes, et devant leurs esclaves. Craignez le Seigneur, il est témoin de toutes vos actions."
+            "before": "51 Tu fais attendre qui tu veux d'entre elles, et tu héberges chez toi qui tu veux. Puis il ne t'est fait aucun grief si tu invites chez toi l'une de celles que tu avais écartées. Voilà ce qui est le plus propre à les réjouir, à leur éviter tout chagrin et à leur faire accepter de bon cœur ce que tu leur as donné à toutes. Allah sait, cependant, ce qui est en vos cœurs. Et Allah est Omniscient et Indulgent.\n52 Il ne t'est plus permis désormais de prendre [d'autres] femmes, ni de changer d'épouses, même si leur beauté te plaît; - à l'exception des esclaves que tu possèdes. Et Allah observe toute chose.",
+            "after": "54 Que vous divulguiez une chose ou que vous la cachiez,... Allah demeure Omniscient.\n55 Nul grief sur elles au sujet de leurs pères, leurs fils, leurs frères, les fils de leurs frères, les fils de leurs sœurs, leurs femmes [de suite] et les esclaves qu'elles possèdent. Et craignez Allah. Car Allah est témoin de toute chose."
           }
         }
       ]

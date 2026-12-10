@@ -2,7 +2,9 @@
   "id": "islam-quran-nuh-71-26-28-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Noah prays that no disbeliever be left on earth, arguing that they will produce wicked disbelieving offspring.",
   "passages": [
     {
@@ -31,22 +33,22 @@
           "reference": "Noé (71:26-28)",
           "book": "Noé",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 71:27-29",
-          "text": "27 Noé cria vers Dieu, et dit : Seigneur, ne laisse pas subsister un seul d’entre les infidèles ;\n28 Car, si tu en laissais, ils séduiraient les serviteurs, et n’enfanteraient que des impies et des incrédules.\n29 Seigneur, pardonne-moi, ainsi qu’a mes enfants, aux fidèles qui entreront dans ma maison, aux hommes, aux femmes qui croient, et extermine les méchants.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "26 Et Noé dit: «Seigneur, ne laisse sur la terre aucun infidèle.\n27 Si Tu les laisses [en vie], ils égareront Tes serviteurs et n'engendreront que des pécheurs infidèles.\n28 Seigneur! Pardonne-moi, et à mes père et mère et à celui qui entre dans ma demeure croyant, ainsi qu'aux croyants et croyantes; et ne fais croître les injustes qu'en perdition».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/71",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/71:26",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/71/26-28?translations=31",
-              "label": "Muhammad Hamidullah · 71:26–28"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Nuh (71:26-28)",
           "context": {
-            "before": "25 En punition de leurs péchés, ils ont été noyés et puis précipités dans le feu.\n26 Ils ne purent trouver de protecteurs contre Dieu."
+            "before": "24 Elles [les idoles] ont déjà égaré plusieurs. Ne fais (Seigneur) croître les injustes qu'en égarement.\n25 A cause de leurs fautes, ils ont été noyés, puis on les a fait entrer au Feu, et ils n'ont pas trouvé en dehors d'Allah, de secoureurs»."
           }
         }
       ]

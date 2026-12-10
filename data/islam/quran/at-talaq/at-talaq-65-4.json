@@ -2,7 +2,9 @@
   "id": "islam-quran-at-talaq-65-4-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["children-rights"],
+  "categories": [
+    "children-rights"
+  ],
   "description": "The divorce rule sets a three-month waiting period for women past menstruation and for those who have not menstruated. For a pregnant woman the period lasts until she gives birth.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le divorce (65:4)",
           "book": "Le divorce",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 65:4",
-          "text": "Quant aux femmes qui n’espèrent plus (à cause de leur âge) d’avoir leurs règles, quoique vous n’en soyez pas sûrs, le terme est également de trois mois ; le même est prescrit pour celles qui n’ont point encore eu leurs mois ; pour les femmes grosses, attendez qu’elles aient accouché. Dieu aplanira ces difficultés à celui qui le craint.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Si vous avez des doutes à propos (de la période d'attente) de vos femmes qui n'espèrent plus avoir de règles, leur délai est de trois mois. De même pour celles qui n'ont pas encore de règles. Et quant à celles qui sont enceintes, leur période d'attente se terminera à leur accouchement. Quiconque craint Allah cependant, Il lui facilite les choses.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/65",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/65:4",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/65/4?translations=31",
-              "label": "Muhammad Hamidullah · 65:4"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Talaq (65:4)",
           "context": {
-            "before": "2 Lorsqu’elles auront attendu le terme prescrit, vous pouvez, les retenir avec bienveillance ou vous en séparer avec bienveillance. Appelez des témoins équitables, choisis parmi vous ; que le témoignage soit fait devant Dieu. Voilà ce qui est prescrit à ceux qui croient en lui ainsi qu’au jour du jugement. Dieu procurera à celui qui le craint une issue favorable, et le nourrira de dons qu’il ne s’imaginait pas.\n3 Dieu suffira à celui qui met sa confiance en lui. Dieu mène ses arrêts à bonne fin. Dieu a assigné un terme à toutes choses.",
-            "after": "5 Tel est l’ordre de Dieu qu’il vous a envoyé. Dieu effacera les péchés de ceux qui le craignent, et il augmentera leur récompense.\n6 Logez les femmes que vous avez répudiées là où vous logez vous-mêmes et selon les moyens que vous possédez ; ne leur causez pas de peine en les mettant trop à l’étroit. Ayez soin de celles qui sont enceintes, tâchez de pourvoir à leurs besoins jusqu’à ce qu’elles aient accouché ; si elles allaitent vos enfants, donnez-leur une récompense ; consultez-vous là-dessus, et agissez généreusement. S’il se trouve des obstacles, qu’une autre femme allaite l’enfant."
+            "before": "2 Puis quand elles atteignent le terme prescrit, retenez-les de façon convenable, ou séparez-vous d'elles de façon convenable; et prenez deux hommes intègres parmi vous comme témoins. Et acquittez-vous du témoignage envers Allah. Voilà ce à quoi est exhorté celui qui croit en Allah et au Jour dernier. Et quiconque craint Allah, Il Lui donnera une issue favorable,\n3 et lui accordera Ses dons par [des moyens] sur lesquels il ne comptait pas. Et quiconque place sa confiance en Allah, Il [Allah] lui suffit. Allah atteint ce qu'Il Se propose, et Allah a assigné une mesure à chaque chose.",
+            "after": "5 Tel est le commandement d'Allah qu'Il a fait descendre vers vous. Quiconque craint Allah cependant, Il lui efface ses fautes et lui accorde une grosse récompense.\n6 Et faites que ces femmes habitent où vous habitez, et suivant vos moyens. Et ne cherchez pas à leur nuire en les contraignant à vivre à l'étroit. Et si elles sont enceintes, pourvoyez à leurs besoins jusqu'à ce qu'elles aient accouché. Puis, si elles allaitent [l'enfant né] de vous, donnez-leur leurs salaires. Et concertez vous [à ce sujet] de façon convenable. Et si vous rencontrez des difficultés réciproques, alors, une autre allaitera pour lui."
           }
         }
       ]

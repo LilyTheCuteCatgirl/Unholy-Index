@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ahzab-33-64-66-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes disbelievers cursed and abiding in blazing fire, their faces turned in it.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les confédérés (33:64-66)",
           "book": "Les confédérés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 33:64-66",
-          "text": "64 Il a maudit les infidèles et les a menacés du feu.\n65 Ils y demeureront éternellement sans intercesseurs et sans secours.\n66 Le jour où ils tourneront leurs regards vers les flammes, ils s’écrieront : Plût à Dieu que nous eussions obéi à Dieu et au prophète !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "64 Allah a maudit les infidèles et leur a préparé une fournaise,\n65 pour qu'ils y demeurent éternellement, sans trouver ni allié ni secoureur.\n66 Le jour où leurs visages seront tournés et retournés dans le Feu, ils diront: «Hélas pour nous! Si seulement nous avions obéi à Allah et obéi au Messager!»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:64",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/33/64-66?translations=31",
-              "label": "Muhammad Hamidullah · 33:64–66"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ahzab (33:64-66)",
           "context": {
-            "before": "62 Telle a été la conduite de Dieu envers les hommes qui les ont précédés. Tu ne trouveras aucun changement dans la conduite de Dieu.\n63 Ils te demanderont quand viendra l’heure. Réponds : La connaissance de l’heure est auprès de Dieu ; et qui peut te dire si l’heure n’est pas proche ?",
-            "after": "67 Seigneur ! nous avons suivi nos princes et nos grands, et ils nous ont écartés du droit chemin.\n68 O Seigneur ! porte au double leur supplice et prononce sur eux une grande malédiction."
+            "before": "62 Telle était la loi établie par Allah envers ceux qui ont vécu auparavant et tu ne trouveras pas de changement dans la loi d'Allah.\n63 Les gens t'interrogent au sujet de l'Heure. Dis: «Sa connaissance est exclusive à Allah». Qu'en sais-tu? Il se peut que l'Heure soit proche.",
+            "after": "67 Et ils dirent: «Seigneur, nous avons obéi à nos chefs et à nos grands. C'est donc eux qui nous ont égarés du Sentier.\n68 O notre Seigneur, inflige-leur deux fois le châtiment et maudis les d'une grande malédiction»."
           }
         }
       ]

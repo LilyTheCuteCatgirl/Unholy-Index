@@ -2,7 +2,9 @@
   "id": "islam-quran-al-humazah-104-1-9-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens slanderers and wealth-hoarders with a crushing fire that reaches the hearts and closes around them.",
   "passages": [
     {
@@ -28,19 +30,19 @@
           "reference": "Le diffamateur (104:1-9)",
           "book": "Le diffamateur",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 104:1-9",
-          "text": "1 Malheur à tout DIFFAMATEUR médisant,\n2 Qui ramasse des richesses et les garde pour l’avenir !\n3 Il s’imagine que ses trésors le feront vivre éternellement.\n4 Assurément il sera précipité dans Al-hotama.\n5 Qui est-ce qui t’apprendra ce que c’est qu’Al-hotama ?\n6 C’est le feu de Dieu, le feu allumé\n7 Qui envahira le cœur des réprouvés.\n8 Et les entourera comme une voûte\n9 Qui repose étendue sur des colonnes.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 Malheur à tout calomniateur diffamateur,\n2 qui amasse une fortune et la compte,\n3 pensant que sa fortune l'immortalisera.\n4 Mais non! Il sera certes, jeté dans la Hutamah.\n5 Et qui te dira ce qu'est la Hutamah?\n6 Le Feu attisé d'Allah\n7 qui monte jusqu'aux cœurs.\n8 Il se refermera sur eux,\n9 en colonnes (de flammes) étendues.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/104",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/104:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/104/1-9?translations=31",
-              "label": "Muhammad Hamidullah · 104:1–9"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Humazah (104:1-9)"
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-mulk-67-5-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["scientific-error"],
+  "categories": [
+    "scientific-error"
+  ],
   "description": "Describes heavenly lamps and their use as missiles against devils.",
   "explanation": "The verse describes lamps adorning the nearest heaven and being made into missiles against devils. Stars and meteors are distinct astronomical phenomena: meteors arise from material entering Earth's atmosphere.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "L’Empire (67:5)",
           "book": "L’Empire",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 67:5",
-          "text": "Nous avons orné le ciel le plus proche de ce monde de flambeaux ; nous les y avons placés afin de repousser les démons, pour lesquels nous avons préparé les brasiers de l’enfer.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Nous avons effectivement embelli le ciel le plus proche avec des lampes [des étoiles] dont Nous avons fait des projectiles pour lapider les diables et Nous leur avons préparé le châtiment de la Fournaise.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/67",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/67:5",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/67/5?translations=31",
-              "label": "Muhammad Hamidullah · 67:5"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mulk (67:5)",
           "context": {
-            "before": "3 Il a formé les sept cieux poses les uns au-dessus des autres. Tu ne trouveras aucune imperfection dans la création du Miséricordieux. Lève les yeux vers le firmament ; y vois-tu une seule fissure ?\n4 Lève-les encore deux fois, et tes regards retourneront à toi frustrés et fatigués.",
-            "after": "6 Ceux qui ne croient pas en Dieu recevront le châtiment de la géhenne. Quel affreux séjour !\n7 Lorsqu’ils y seront précipites, ils l’entendront rugir, et le feu brûlera avec force."
+            "before": "3 Celui qui a créé sept cieux superposés sans que tu voies de disproportion en la création du Tout Miséricordieux. Ramène [sur elle] le regard. Y vois-tu une brèche quelconque?\n4 Puis, retourne ton regard à deux fois: le regard te reviendra humilié et frustré.",
+            "after": "6 Ceux qui ont mécru à leur Seigneur auront le châtiment de l'Enfer. Et quelle mauvaise destination!\n7 Quand ils y seront jetés, ils lui entendront un gémissement, tandis qu'il bouillonne."
           }
         }
       ]

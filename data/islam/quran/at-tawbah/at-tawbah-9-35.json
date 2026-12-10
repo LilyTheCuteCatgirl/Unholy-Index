@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-35-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes hoarded wealth being heated in hell and used to brand foreheads, sides and backs.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:35)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:35",
-          "text": "Le jour où le feu de la géhenne sera allumé sur leurs têtes, des marques brulantes seront imprimées avec cet or et cet argent, sur leurs fronts, sur leurs flancs et sur leurs reins, et on leur lira : Voilà ce que vous avez vous-mêmes amassé pour vous. Goûtez ce que vous avez amassé.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "le jour où (ces trésors) seront portés à l'incandescence dans le feu de l'Enfer et qu'ils en seront cautérisés, front, flancs et dos: voici ce que vous avez thésaurisé pour vous-mêmes. Goûtez de ce que vous thésaurisiez.»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:35",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/35?translations=31",
-              "label": "Muhammad Hamidullah · 9:35"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:35)",
           "context": {
-            "before": "33 C’est lui qui a envoyé son apôtre avec la direction et la vraie religion, pour élever celle--ci au-dessus de toutes les autres religions, dussent les idolâtres en concevoir du dépit.\n34 O croyants ! Un grand nombre de docteurs et de moines consument les biens des autres en choses vaines, et détournent les hommes du sentier de Dieu. Annonce un châtiment douloureux à ceux qui amassent l’or et l’argent, et ne le dépensent point dans le Sentier de Dieu.",
-            "after": "36 Le nombre des mois est de douze devant Dieu, tel il est dans le livre de Dieu, depuis le jour ou il créa les cieux et la terre. Quatre de ces mois sont sacrés ; c’est la croyance constante. Pendant ces mois, n’agissez point avec iniquité envers vous-mêmes, mais combattez les idolâtres dans tous les mois, de même qu’ils vous combattent dans tous les temps, et sachez que Dieu est avec ceux qui le craignent.\n37 Transporter à un autre temps les mois sacrés est un surcroît d’infidélité, c’est rendre licite ce qui ne l’est pas, et vice versa. Les infidèles sont dans l’égarement. Ils le permettent pour une année, et le défendent pour une autre, afin d’accomplir le nombre des mois déclarés sacrés par Dieu, de façon qu’ils rendent licite ce que Dieu à interdit. Leurs mauvaises actions ont été exprès préparées pour eux par Satan, car Dieu ne dirige point les infidèles."
+            "before": "33 C'est Lui qui a envoyé Son messager avec la bonne direction et la religion de la vérité, afin qu'elle triomphe sur toute autre religion, quelque répulsion qu'en aient les associateurs.\n34 O vous qui croyez! Beaucoup de rabbins et de moines dévorent, les biens des gens illégalement et [leur] obstruent le sentier d'Allah. A ceux qui thésaurisent l'or et l'argent et ne les dépensent pas dans le sentier d'Allah, annonce un châtiment douloureux,",
+            "after": "36 Le nombre de mois, auprès d'Allah, est de douze [mois], dans la prescription d'Allah, le jour où Il créa les cieux et la terre. Quatre d'entre eux sont sacrés: telle est la religion droite. [Durant ces mois], ne faites pas de tort à vous-mêmes. Combattez les associateurs sans exception, comme ils vous combattent sans exception. Et sachez qu'Allah est avec les pieux.\n37 Le report d'un mois sacré à un autre est un surcroît de mécréance. Par là, les mécréants sont égarés: une année, ils le font profane, et une année, ils le font sacré, afin d'ajuster le nombre de mois qu'Allah a fait sacrés. Ainsi rendent-ils profane ce qu'Allah a fait sacré. Leurs méfaits leurs sont enjolivés. Et Allah ne guide pas les gens mécréants."
           }
         }
       ]

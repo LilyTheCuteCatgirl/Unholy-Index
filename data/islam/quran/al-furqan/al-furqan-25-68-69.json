@@ -2,7 +2,9 @@
   "id": "islam-quran-al-furqan-25-68-69-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens multiplied and enduring punishment for specified sins, with repentance excepted in the next verse.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Alforkan ou distinction (25:68-69)",
           "book": "Alforkan ou distinction",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 25:68-69",
-          "text": "68 Qui n’invoquent point avec Dieu d’autres divinités ; qui ne tuent point une âme vivante, ainsi que Dieu l’a défendu, excepté pour une juste raison, qui ne commettent point d’adultère. Celui qui le fait recevra le prix de l’iniquité.\n69 Au jour de la résurrection, le supplice lui sera doublé ; il le subira éternellement, couvert d’ignominie.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "68 Qui n'invoquent pas d'autre dieu avec Allah et ne tuent pas la vie qu'Allah a rendue sacrée, sauf à bon droit; qui ne commettent pas de fornication - car quiconque fait cela encourra une punition\n69 et le châtiment lui sera doublé, au Jour de la Résurrection, et il y demeurera éternellement couvert d'ignominie;",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/25",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/25:68",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/25/68-69?translations=31",
-              "label": "Muhammad Hamidullah · 25:68–69"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Furqan (25:68-69)",
           "context": {
-            "before": "66 Qui disent : Seigneur, éloigne de nous le supplice de la géhenne, car ses tourments sont perpétuels, car c’est un mauvais lieu pour s’y reposer et pour s’y arrêter ;\n67 Qui, dans leurs largesses, ne sont ni prodigues ni avares, mais qui se tiennent entre les deux ;",
-            "after": "70 Mais ceux qui se repentiront, qui auront cru et pratiqué les bonnes œuvres, Dieu changera les mauvaises actions de ceux-là en bonnes ; car Dieu est indulgent et miséricordieux.\n71 Celui qui se repent et qui croit, revient à. Dieu et en est accueilli."
+            "before": "66 Quels mauvais gîte et lieu de séjour!\n67 Qui, lorsqu'ils dépensent, ne sont ni prodigues ni avares mais se tiennent au juste milieu.",
+            "after": "70 sauf celui qui se repent, croit et accomplit une bonne œuvre; ceux-là Allah changera leurs mauvaises actions en bonnes, et Allah est Pardonneur et Miséricordieux;\n71 et quiconque se repent et accomplit une bonne œuvre c'est vers Allah qu'aboutira son retour."
           }
         }
       ]

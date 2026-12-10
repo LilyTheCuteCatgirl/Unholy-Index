@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ahzab-33-51-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["other-restrictions-and-discriminatory-rules"],
+  "categories": [
+    "other-restrictions-and-discriminatory-rules"
+  ],
   "description": "Allows Muhammad discretion over which wives to postpone or receive.",
   "passages": [
     {
@@ -32,23 +34,27 @@
           "reference": "Les confédérés (33:51)",
           "book": "Les confédérés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 33:51",
-          "text": "Tu peux donner de l’espoir à celle que tu voudras, et recevoir dans ta couche celle que tu voudras, et celle que tu désires de nouveau après l’avoir négligée. Tu ne seras pas coupable en agissant ainsi. Il sera ainsi plus facile de les consoler. Qu’elles ne soient jamais affligées, que toutes soient satisfaites de ce que tu leur accordes. Dieu connaît ce qui est dans vos cœurs ; il est savant et humain.",
+          "version": "Muhammad Hamidullah · Tanzil (2011) / Quran.com (variantes fournies)",
+          "text": "Tu fais attendre qui tu veux d'entre elles, et tu héberges chez toi qui tu veux. Puis il ne t'est fait aucun grief si tu invites chez toi l'une de celles que tu avais écartées. Voilà ce qui est le plus propre à les réjouir, à leur éviter tout chagrin et à leur faire accepter de bon cœur ce que tu leur as donné à toutes. Allah sait, cependant, ce qui est en vos cœurs. Et Allah est Omniscient et Indulgent.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:51",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/33/51?translations=31",
-              "label": "Muhammad Hamidullah · 33:51"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            },
+            {
+              "url": "https://quran.com/fr/33/50?translations=31",
+              "label": "Quran.com · Hamidullah 33:50 (texte fourni)"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ahzab (33:51)",
           "context": {
-            "before": "49 O prophète ! il t’est permis d’épouser les femmes que tu auras dotées, les captives que Dieu a fait tomber entre tes mains, les filles de tes oncles et de tes tantes maternels et paternels qui ont pris la fuite avec toi, et toute femme fidèle qui aura donné son âme (elle-même) au prophète, si le prophète veut l’épouser. C’est une prérogative que nous t’accordons sur les autres croyants.\n50 Nous savons ce que nous vous avons prescrit au sujet de vos épouses et de vos esclaves, afin qu’il n’y ait là aucun péché de ta part. Dieu est indulgent et miséricordieux.",
-            "after": "52 Il ne t’est pas permis de prendre d’autres femmes dorénavant, ni de les échanger contre d’autres, quand même leur beauté te charmerait, à l’exception des esclaves que tu peux acquérir. Or Dieu observe tout.\n53 O croyants ! n’entrez point sans permission dans les maisons du prophète, excepté lorsqu’on vous permet de prendre un repas avec lui et sans vous y attendre. Mais lorsque vous y êtes invités, entrez-y, et dès que vous avez mangé, séparez-vous et n’engagez pas familièrement des entretiens, car cela lui cause de la peine ; le prophète rougit de vous le dire ; mais Dieu ne rougit point de la vérité. Si vous voulez demander quelque objet à ses femmes, demandez-le à travers un voile ; c’est ainsi que vos cœurs et les leurs se conserveront en pureté. Évitez de faire de la peine à l’envoyé de Dieu. N’épousez jamais les femmes avec qui il aura eu commerce ; ce serait grave aux yeux de Dieu."
+            "before": "49 O vous qui croyez! Quand vous vous mariez avec des croyantes et qu'ensuite vous divorcez d'avec elles avant de les avoir touchées, vous ne pouvez leur imposer un délai d'attente. Donnez-leur jouissance [d'un bien] et libérez-les [par un divorce] sans préjudice.\n50 Ô Prophète ! Nous t’avons rendue licites tes épouses à qui tu as donné leur mahr (dot), ce que tu as possédé légalement parmi les captives [ou esclaves] qu’Allah t’a destinées, les filles de ton oncle paternel, les filles de tes tantes paternelles, les filles de ton oncle maternel, et les filles de tes tantes maternelles, - celles qui avaient émigré en ta compagnie, - ainsi que toute femme croyante si elle fait don de sa personne au Prophète, pourvu que le Prophète consente à se marier avec elle: c’est là un privilège pour toi, à l’exclusion des autres croyants. Nous savons certes, ce que nous leur avons imposé au sujet de leurs épouses et des esclaves qu’ils possèdent, afin qu’il n’eût donc point de blâme contre toi. Allah est Pardonneur et Miséricordieux.",
+            "after": "52 Il ne t'est plus permis désormais de prendre [d'autres] femmes, ni de changer d'épouses, même si leur beauté te plaît; - à l'exception des esclaves que tu possèdes. Et Allah observe toute chose.\n53 O vous qui croyez! N'entrez pas dans les demeures du Prophète, à moins qu'invitation ne vous soit faite à un repas, sans être là à attendre sa cuisson. Mais lorsqu'on vous appelle, alors, entrez. Puis, quand vous aurez mangé, dispersez-vous, sans chercher à vous rendre familiers pour causer. Cela faisait de la peine au Prophète, mais il se gênait de vous (congédier), alors qu'Allah ne se gêne pas de la vérité. Et si vous leur demandez (à ses femmes) quelque objet, demandez-le leur derrière un rideau: c'est plus pur pour vos cœurs et leurs cœurs; vous ne devez pas faire de la peine au Messager d'Allah, ni jamais vous marier avec ses épouses après lui; ce serait, auprès d'Allah, un énorme péché."
           }
         }
       ]

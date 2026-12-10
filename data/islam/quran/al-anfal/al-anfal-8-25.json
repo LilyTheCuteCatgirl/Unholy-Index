@@ -2,7 +2,9 @@
   "id": "islam-quran-al-anfal-8-25-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Warns of a trial or affliction that will not strike only the wrongdoers among the community.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le Butin (8:25)",
           "book": "Le Butin",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 8:25",
-          "text": "Redoutez la tentation : Les injustes ne seront pas les seuls qu’elle atteindra, et sachez que Dieu est terrible dans ses châtiments.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et craignez une calamité qui n'affligera pas exclusivement les injustes d'entre vous. Et sachez qu'Allah est dur en punition.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/8:25",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/8/25?translations=31",
-              "label": "Muhammad Hamidullah · 8:25"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Anfal (8:25)",
           "context": {
-            "before": "23 Si Dieu leur eût connu quelque bonne disposition, il leur aurait donné l’ouïe ; mais, s’ils l’avaient, ils se détourneraient et s’éloigneraient de lui.\n24 Ô croyants ! Répondez à l’appel de Dieu et du prophète quand il vous appelle à ce qui vous fait vivre, et sachez que Dieu se glisse entre l’homme et son cœur, et que vous serez un jour rassemblés autour de lui.",
-            "after": "26 Souvenez-vous que, faibles et en petit nombre dans cette contrée, vous craigniez d’être exterminés par vos ennemis ; mais Dieu vous a donné un asile, il vous a protégés de son secours, et a pourvu à votre subsistance. Peut-être lui rendrez-vous des actions de grâces.\n27 Ô croyants ! Gardez-vous de tromper Dieu et le prophète. N’usez pas de fraude dans vos engagements, puisque vous êtes instruits."
+            "before": "23 Et si Allah avait reconnu en eux quelque bien, Il aurait fait qu'ils entendent. Mais, même s'Il les faisait entendre, ils tourneraient [sûrement] le dos en s'éloignant.\n24 O vous qui croyez! Répondez à Allah et au Messager lorsqu'il vous appelle à ce qui vous donne la (vraie) vie, et sachez qu'Allah s'interpose entre l'homme et son cœur, et que c'est vers Lui que vous serez rassemblés.",
+            "after": "26 Et rappelez-vous quand vous étiez peu nombreux, opprimés sur terre, craignant de vous faire enlever par des gens. Il vous donna asile, vous renforça de Son secours et vous attribua de bonnes choses afin que vous soyez reconnaissants.\n27 O vous qui croyez! Ne trahissez pas Allah et le Messager. Ne trahissez pas sciemment la confiance qu'on a placée en vous?"
           }
         }
       ]

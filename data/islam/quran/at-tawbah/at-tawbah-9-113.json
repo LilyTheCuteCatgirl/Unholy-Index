@@ -2,7 +2,10 @@
   "id": "islam-quran-at-tawbah-9-113-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance", "hell-and-eternal-punishment"],
+  "categories": [
+    "religious-intolerance",
+    "hell-and-eternal-punishment"
+  ],
   "description": "Forbids seeking forgiveness for polytheists once their fate in hell is considered clear, even if they are relatives.",
   "passages": [
     {
@@ -32,23 +35,23 @@
           "reference": "L’immunité ou le repentir (9:113)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:114",
-          "text": "Il ne sied point au prophète ni aux croyants d’implorer le pardon de Dieu pour les idolâtres, fussent-ils leurs parents, lorsqu’il est devenu évident qu’ils seront livrés au feu.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Il n'appartient pas au Prophète et aux croyants d'implorer le pardon en faveur des associateurs, fussent-ils des parents alors qu'il leur est apparu clairement que ce sont les gens de l'Enfer.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:113",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/113?translations=31",
-              "label": "Muhammad Hamidullah · 9:113"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:113)",
           "context": {
-            "before": "112 Dieu a acheté aux croyants leurs biens et leurs personnes pour leur donner le paradis en retour ; ils combattront dans le sentier de Dieu, ils tueront et seront tués. La promesse de Dieu est vraie : il l’a faite dans le Pentateuque, dans l’Évangile, dans le Koran ; et qui est plus fidèle à son alliance que Dieu ? Réjouissez-vous du pacte que vous avez contracté ; c’est un bonheur immense.\n113 Ceux qui reviennent à Dieu, qui adorent Dieu, qui le louent, qui le célèbrent, qui font des génuflexions et des prostrations, qui recommandent le bien et défendent le mal, qui respectent les limites de Dieu, seront récompensés. Annonce cette bonne nouvelle aux croyants.",
-            "after": "115 Abraham n’implora le pardon de Dieu pour son père que parce qu’il le lui avait promis ; mais quand il lui fut démontré que son père était l’ennemi de Dieu, il ne voulut plus s’en mêler, et pourtant Abraham était compatissant et humain.\n116 Dieu n’égare un peuple, après l’avoir conduit dans le chemin droit, que lorsqu’il lui a déclaré ce qu’il devrait craindre. Dieu sait tout."
+            "before": "111 Certes, Allah a acheté des croyants, leurs personnes et leurs biens en échange du Paradis. Ils combattent dans le sentier d'Allah: ils tuent, et ils se font tuer. C'est une promesse authentique qu'Il a prise sur Lui-même dans la Thora, l'Evangile et le Coran. Et qui est plus fidèle qu'Allah à son engagement? Réjouissez-vous donc de l'échange que vous avez fait: Et c'est là le très grand succès.\n112 Ils sont ceux qui se repentent, qui adorent, qui louent, qui parcourent la terre (ou qui jeûnent), qui s'inclinent, qui se prosternent, qui commandent le convenable et interdisent le blâmable et qui observent les lois d'Allah... et fais bonne annonce aux croyants.",
+            "after": "114 Abraham ne demanda pardon en faveur de son père qu'à cause d'une promesse qu'il lui avait faite. Mais, dès qu'il lui apparut clairement qu'il était un ennemi d'Allah, il le désavoua. Abraham était certes plein de sollicitude et indulgent.\n115 Allah n'est point tel à égarer un peuple après qu'Il les a guidés, jusqu'à ce qu'Il leur ait montré clairement ce qu'ils doivent éviter. Certes, Allah est Omniscient."
           }
         }
       ]

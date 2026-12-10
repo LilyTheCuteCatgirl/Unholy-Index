@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-48--ta-ha-20-109-contradiction",
   "type": "contradiction",
   "religion": "islam",
-  "categories": ["contextual-error"],
+  "categories": [
+    "contextual-error"
+  ],
   "description": "Intercession is denied in one passage and permitted with divine authorization in another.",
   "explanation": "Al-Baqarah warns of a day when intercession will not be accepted. Ta-Ha states that intercession will benefit only those authorized by the Merciful.",
   "passages": [
@@ -52,46 +54,46 @@
           "reference": "La vache (2:48)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:45",
-          "text": "Redoutez le jour où une âme ne satisfera point en quoique ce soit pour une autre âme, où aucune intercession ne sera acceptée de sa part, où aucune compensation ne sera reçue d’elle, où les méchants ne seront point secourus.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et redoutez le jour où nulle âme ne suffira en quoi que ce soit à une autre; où l'on n'acceptera d'elle aucune intercession; et où on ne recevra d'elle aucune compensation. Et ils ne seront point secourus.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:48",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/48?translations=31",
-              "label": "Muhammad Hamidullah · 2:48"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:48)",
           "context": {
-            "before": "43 Qui pensent qu’un jour ils reverront leur Seigneur et qu’ils retourneront auprès de lui.\n44 Ô enfants d’Israël, souvenez-vous des bienfaits dont je vous ai comblés, souvenez-vous que je vous ai élevés au-dessus de tous les humains.",
-            "after": "46 Souvenez-vous que nous vous avons délivrés de la famille de Pharaon qui vous infligeait de cruels supplices ; on immolait vos fils et l’on n’épargnait que vos filles. C’était une rude épreuve de la part de votre Seigneur.\n47 Souvenez-vous du jour où nous avons fendu la mer pour vous, où nous vous avons sauvés, et noyé Pharaon sous vos yeux."
+            "before": "46 qui ont la certitude de rencontrer leur Seigneur (après leur résurrection) et retourner à Lui seul.\n47 O Enfants d'Israël, rappelez-vous Mon bienfait dont Je vous ai comblés, (Rappelez-vous) que Je vous ai préférés à tous les peuples (de l'époque).",
+            "after": "49 Et [rappelez-vous] lorsque Nous vous avons délivrés des gens de Pharaon; qui vous infligeaient le pire châtiment: en égorgeant vos fils et épargnant vos femmes. C'était là une grande épreuve de la part de votre Seigneur.\n50 Et [rappelez-vous] lorsque Nous avons fendu la mer pour vous donner passage!... Nous vous avons donc délivrés, et noyé les gens de Pharaon, tandis que vous regardiez."
           }
         },
         {
           "reference": "Ta ha (20:109)",
           "book": "Ta ha",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 20:108",
-          "text": "Ce jour-là l’intercession de qui que ce soit ne pourra profiter, sauf l’intercession de celui à qui le Miséricordieux permettra de la faire et à qui il permettra de parler.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ce jour-là, l'intercession ne profitera qu'à celui auquel le Tout Miséricordieux aura donné Sa permission et dont Il agréera la parole.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/20",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/20:109",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/20/109?translations=31",
-              "label": "Muhammad Hamidullah · 20:109"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ta-Ha (20:109)",
           "context": {
-            "before": "106 Il les changera en plaines égales ; tu n’en trouveras plus les sinuosités, ni les terrains tantôt élevés, tantôt déprimés.\n107 Puis ils (tous les hommes) suivront celui qui les appellera au jugement, et qui n’a pas de détours ; les voix s’abaisseront devant le Miséricordieux, et tu n’entendras que le bruit sourd de leurs pas.",
-            "after": "109 Il connaît ce qui est devant et derrière eux. Les hommes n’embrassent pas cela avec leur science.\n110 Les fronts seront baissés alors devant le Vivant, l’immuable. Malheureux alors celui qui portera sa charge d’iniquité."
+            "before": "107 dans laquelle tu ne verras ni tortuosité, ni dépression.\n108 Ce jour-là, ils suivront le Convocateur sans tortuosité; et les voix baisseront devant le Tout Miséricordieux. Tu n'entendras alors qu'un chuchotement.",
+            "after": "110 Il connaît ce qui est devant eux et ce qui est derrière eux, alors qu'eux-mêmes ne Le cernent pas de leur science.\n111 Et les visages s'humilieront devant Le Vivant, Celui qui subsiste par Lui-même «al-Qayyûm», et malheureux sera celui qui [se présentera devant Lui] chargé d'une iniquité."
           }
         }
       ]

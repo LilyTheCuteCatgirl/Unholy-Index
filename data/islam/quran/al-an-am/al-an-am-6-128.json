@@ -2,7 +2,9 @@
   "id": "islam-quran-al-an-am-6-128-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "On the day of gathering, God tells the jinn and their human followers that the fire is their home. He says they will remain there forever, except as he wills.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le bétail (6:128)",
           "book": "Le bétail",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 6:128",
-          "text": "Au jour où il les rassemblera tous, il dira aux génies : Assemblée de génies ! Vous avez trop abusé des hommes. Seigneur, diront leurs clients parmi les hommes, nous nous rendions les uns aux autres des services réciproques. Nous voici parvenus au terme que tu nous as fixé. — Le feu sera votre demeure, répondra Dieu ; vous y resterez éternellement, à moins qu’il ne plaise autrement à Dieu ; car il est sage et savant.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et le jour où Il les rassemblera tous: «O communauté des djinns, vous avez trop abusé des humains». Et leurs alliés parmi les humains diront: «O notre Seigneur, nous avons profité les uns des autres, et nous avons atteint le terme que Tu avais fixé pour nous.» Il leur dira: «l'Enfer est votre demeure, pour y rester éternellement, sauf si Allah en décide autrement.» Vraiment ton Seigneur est Sage et Omniscient.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/6",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/6:128",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/6/128?translations=31",
-              "label": "Muhammad Hamidullah · 6:128"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-An'am (6:128)",
           "context": {
-            "before": "126 C’est le chemin de Dieu, il est droit. Nous avons déjà expliqué en détail les enseignements à ceux qui réfléchissent.\n127 Une demeure de paix leur est réservée près de Dieu ; il sera leur protecteur en récompense de leurs œuvres.",
-            "after": "129 C’est ainsi que parmi les méchants nous donnons les uns comme chefs aux autres, pour prix de leurs œuvres.\n130 O assemblée d’hommes et de génies ! N’avez-vous pas eu des apôtres choisis parmi vous qui vous répétaient nos enseignements, qui vous avertissaient de la comparution de ce jour ? Ils répondront : Nous le reconnaissons à notre perte. La vie de ce monde les a aveuglés, et ils reconnaîtront à leur perte qu’ils avaient été infidèles."
+            "before": "126 Telle est la voie de ton Seigneur dans toute sa rectitude. Nous avons [effectivement] bien détaillé les signes (ou versets) à des gens qui se rappellent.\n127 Pour eux la maison du Salut auprès de leur Seigneur. Et c'est Lui qui est leur protecteur, pour ce qu'ils faisaient (sur terre).",
+            "after": "129 Et ainsi accordons-Nous, à certains injustes l'autorité sur d'autres, (injustes) à cause de ce qu'ils ont acquis.\n130 O communauté des djinns et des humains, ne vous est-il pas venu des messagers, choisis parmi vous, qui vous ont raconté Mes signes et averti de la rencontre de ce jour? Ils diront: «Nous témoignons contre nous-mêmes.» La vie présente les a trompés; et ils ont témoigné contre eux-mêmes qu'en (vérité) ils étaient mécréants."
           }
         }
       ]

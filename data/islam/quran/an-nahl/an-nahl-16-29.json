@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nahl-16-29-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Commands the arrogant condemned to enter hell and abide there.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’abeille (16:29)",
           "book": "L’abeille",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 16:31",
-          "text": "Entrez dans les portes de la géhenne, vous y resterez éternellement. Qu’il est détestable le séjour des orgueilleux !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Entrez donc par les portes de l'Enfer pour y demeurer éternellement. Combien est mauvaise la demeure des orgueilleux!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/16",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/16:29",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/16/29?translations=31",
-              "label": "Muhammad Hamidullah · 16:29"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nahl (16:29)",
           "context": {
-            "before": "29 Ils les couvrira d’opprobre au jour de la résurrection. Il leur demandera : Où sont donc mes associes qui ont été le sujet de vos scissions ? Ceux qui ont reçu la science s’écrieront : Aujourd’hui l’ignominie et le supplice tomberont sur les infidèles.\n30 Ceux que les anges de la mort recueilleront à l’heure de la mort offriront leur soumission et diront : Nous n’avons fait aucun mal. — Oui, certes, vous l’avez ; fait, diront les anges, et Dieu sait bien ce que vous avez fait.",
-            "after": "32 On dira à ceux qui ont craint Dieu : Qu’est-ce que votre Seigneur vous a accordé ? — Il a accordé toute sorte de bienfaits dans ce monde à ceux qui ont fait le bien ; mais la vie future en est encore un plus grand. Quel beau séjour que celui des hommes pieux !\n33 Des jardins d’Eden où ils seront introduits, des rivières y coulent, et ils y trouveront tout ce qu’ils désireront. C’est ainsi que Dieu récompense ceux qui le craignent."
+            "before": "27 Puis, le Jour de la Résurrection, Il les couvrira d'ignominie, et [leur] dira: «Où sont Mes associés pour lesquels vous combattiez?» - Ceux qui ont le savoir diront: «L'ignominie et le malheur tombent aujourd'hui sur les mécréants».\n28 Ceux à qui les Anges ôtent la vie, alors qu'ils sont injustes envers eux-mêmes, se soumettront humiliés, (et diront): «Nous ne faisions pas de mal!» - «Mais, en fait, Allah sait bien ce que vous faisiez».",
+            "after": "30 Et on dira à ceux qui étaient pieux: «Qu'a fait descendre votre Seigneur?» Ils diront: «Un bien». Ceux qui font les bonnes œuvres auront un bien ici-bas; mais la demeure de l'au-delà est certes meilleure. Combien agréable sera la demeure des pieux!\n31 Les jardins du séjour (éternel), où ils entreront et sous lesquels coulent les ruisseaux. Ils auront là ce qu'ils voudront; c'est ainsi qu'Allah récompense les pieux."
           }
         }
       ]

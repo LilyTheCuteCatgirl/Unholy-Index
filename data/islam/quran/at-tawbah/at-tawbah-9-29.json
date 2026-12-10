@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-29-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Commands fighting specified People of the Book until they pay jizya in submission.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:29)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:29",
-          "text": "Faites la guerre à ceux qui ne croient point en Dieu ni au jour dernier, qui ne regardent point comme défendu ce que Dieu et son apôtre ont défendu, et à ceux d’entre les hommes des Écritures qui ne professent pas la croyance de la vérité. Faites-leur la guerre jusqu’à ce qu’ils payent le tribut, tous sans exception, et qu’ils soient humiliés.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Combattez ceux qui ne croient ni en Allah ni au Jour dernier, qui n'interdisent pas ce qu'Allah et Son messager ont interdit et qui ne professent pas la religion de la vérité, parmi ceux qui ont reçu le Livre, jusqu'à ce qu'ils versent la capitation par leurs propres mains, après s'être humiliés.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:29",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/29?translations=31",
-              "label": "Muhammad Hamidullah · 9:29"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:29)",
           "context": {
-            "before": "27 Après cela, Dieu reviendra à ceux qu’il voudra, car il est indulgent et miséricordieux.\n28 O croyants ! Ceux qui associent (d’autres divinités à Dieu) sont immondes ; cette année expirée, ils ne doivent point s’approcher de l’oratoire sacré. Si vous craignez l’indigence, Dieu vous rendra riches par les trésors de sa grâce. Il est sage et savant.",
-            "after": "30 Les juifs disent : Ozaïr est fils de Dieu. Les chrétiens disent : Le Messie est fils de Dieu. Telles sont les paroles de leurs bouches, ils ressemblent en les disant aux infidèles d’autrefois. Que Dieu leur fasse la guerre. Qu’ils sont menteurs !\n31 Ils ont pris leurs docteurs et leurs moines, et le Messie fils de Marie, plutôt que Dieu, pour leurs seigneurs ; et cependant il ne leur a été ordonné que d’adorer un seul Dieu, hormis lequel il n’y a point d’autre dieu. Loin de sa gloire les divinités qu’ils lui associent !"
+            "before": "27 Après cela Allah, accueillera le repentir de qui Il veut, car Allah est Pardonneur et Miséricordieux.\n28 O vous qui croyez! Les associateurs ne sont qu'impureté: qu'ils ne s'approchent plus de la Mosquée sacrée, après cette année-ci. Et si vous redoutez une pénurie, Allah vous enrichira, s'Il veut, de par Sa grâce. Car Allah est Omniscient et Sage.",
+            "after": "30 Les Juifs disent: «'Uzayr est fils d'Allah» et les Chrétiens disent: «Le Christ est fils d'Allah». Telle est leur parole provenant de leurs bouches. Ils imitent le dire des mécréants avant eux. Qu'Allah les anéantisse! Comment s'écartent-ils (de la vérité)?\n31 Ils ont pris leurs rabbins et leurs moines, ainsi que le Christ fils de Marie, comme Seigneurs en dehors d'Allah, alors qu'on ne leur a commandé que d'adorer un Dieu unique. Pas de divinité à part Lui! Gloire à Lui! Il est au-dessus de ce qu'ils [Lui] associent."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-228-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights"],
+  "categories": [
+    "women-rights"
+  ],
   "description": "Describes reciprocal marital rights but assigns men a degree above women.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:228)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:228",
-          "text": "Les femmes répudiées laisseront écouler le temps de trois menstrues avant de se remarier. Elles ne doivent point cacher ce que Dieu a créé dans leur sein, si elles croient en Dieu et au jour dernier. Il est plus équitable que les maris-les reprennent quand elles sont dans cet état, s’ils désirent le bien. Les femmes à l’égard de leurs maris, et ceux-ci à l’égard de leurs femmes, doivent se conduire honnêtement. Les maris ont le pas sur leurs femmes. Dieu est puissant et sage.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et les femmes divorcées doivent observer un délai d'attente de trois menstrues; et il ne leur est pas permis de taire ce qu'Allah a créé dans leurs ventres, si elles croient en Allah et au Jour dernier. Et leurs époux seront plus en droit de les reprendre pendant cette période, s'ils veulent la réconciliation. Quant à elles, elles ont des droits équivalents à leurs obligations, conformément à la bienséance. Mais les hommes ont cependant une prédominance sur elles. Et Allah est Puissant et Sage.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:228",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/228?translations=31",
-              "label": "Muhammad Hamidullah · 2:228"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:228)",
           "context": {
-            "before": "226 Ceux qui s’abstiennent de leurs femmes auront un délai de quatre mois pour réfléchir et ne pas se séparer à la légère de leurs femmes. Si pendant ce temps-là ils reviennent à elles, Dieu est indulgent et miséricordieux.\n227 Si le divorce est fermement résolu, Dieu sait et entend tout.",
-            "after": "229 La répudiation peut se faire deux fois. Gardez-vous votre femme, traitez-la honnêtement ; la renvoyez-vous, renvoyez la avec générosité. Il ne vous est pas permis de vous approprier ce que vous leur avez donné, à moins que vous ne craigniez de ne point observer les limites de Dieu (en vivant avec elles). Si vous craignez de ne point les observer, il ne résultera aucun péché pour aucun de vous, de tout ce que la femme fera pour se racheter. Telles sont les limites posées par Dieu. Ne les franchissez pas ; car qui franchit les limites de Dieu est injuste.\n230 Si un mari répudie sa femme trois fois, il ne lui est permis de la reprendre que lorsqu’elle aura épousé un autre mari, et lorsque celui-ci l’aura répudiée à son tour. Il ne résultera aucun péché pour aucun des deux, s’ils se réconcilient, croyant pouvoir observer les limites de Dieu. Telles sont les limites que Dieu pose clairement aux hommes qui entendent."
+            "before": "226 Pour ceux qui font le serment de se priver de leurs femmes, il y a un délai d'attente de quatre mois. Et s'ils reviennent (de leur serment) celui-ci sera annulé, car Allah est certes Pardonneur et Miséricordieux!\n227 Mais s'ils se décident au divorce, (celui-ci devient exécutoire) car Allah est certes Audient et Omniscient.",
+            "after": "229 Le divorce est permis pour seulement deux fois. Alors, c'est soit la reprise conformément à la bienséance, ou la libération avec gentillesse. Et il ne vous est pas permis de reprendre quoi que ce soit de ce que vous leur aviez donné, - à moins que tous deux ne craignent de ne point pouvoir se conformer aux ordres imposés par Allah. Si donc vous craignez que tous deux ne puissent se conformer aux ordres d'Allah, alors ils ne commettent aucun péché si la femme se rachète avec quelque bien. Voilà les ordres d'Allah. Ne les transgressez donc pas. Et ceux qui transgressent les ordres d'Allah ceux-là sont les injustes.\n230 S'il divorce avec elle (la troisième fois) alors elle ne lui sera plus licite tant qu'elle n'aura pas épousé un autre. Et si ce (dernier) la répudie alors les deux ne commettent aucun péché en reprenant la vie commune, pourvu qu'ils pensent pouvoir tous deux se conformer aux ordres d'Allah. Voilà les ordres d'Allah, qu'Il expose aux gens qui comprennent."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-ya-sin-36-63-64-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Commands the condemned to enter hell because of disbelief.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Ya. sin. (36:63-64)",
           "book": "Ya. sin.",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 36:63-64",
-          "text": "63 Voilà la géhenne qu’on vous promettait.\n64 Aujourd’hui chauffez-vous à son feu, pour prix de vos œuvres.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "63 Voici l'Enfer qu'on vous promettait.\n64 Brûlez-y aujourd'hui, pour avoir mécru».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/36",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/36:63",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/36/63-64?translations=31",
-              "label": "Muhammad Hamidullah · 36:63–64"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ya-Sin (36:63-64)",
           "context": {
-            "before": "61 Adorez-moi, c’est le sentier droit.\n62 Il a séduit une grande partie d’entre vous. Ne l’avez-vous pas compris ?",
-            "after": "65 Aujourd’hui nous apposerons un sceau sur leurs lèvres ; leurs mains nous parleront seules, et leurs pieds témoigneront de leurs actions.\n66 Si nous voulions, nous leur ôterions la vue ; ils s’élanceraient alors précipitamment sur le chemin ; .mais comment le verront-ils ?"
+            "before": "61 et [ne vous ai-Je pas engagés] à M'adorer? Voilà un chemin bien droit.\n62 Et il a très certainement égaré un grand nombre d'entre vous. Ne raisonniez-vous donc pas?",
+            "after": "65 Ce jour-là, Nous scellerons leurs bouches, tandis que leurs mains Nous parleront et que leurs jambes témoigneront de ce qu'ils avaient accompli.\n66 Et si Nous voulions, Nous effacerions leurs yeux et ils courront vers le chemin. Mais comment alors pourront-ils voir?"
           }
         }
       ]

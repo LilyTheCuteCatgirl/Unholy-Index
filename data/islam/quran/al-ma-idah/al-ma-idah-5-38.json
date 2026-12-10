@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-idah-5-38-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["cruel-and-disproportionate-punishments"],
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
   "description": "Prescribes cutting off the hands of male and female thieves.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La Table (5:38)",
           "book": "La Table",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 5:42",
-          "text": "Quant à un voleur et à une voleuse, vous leur couperez les mains comme rétribution de l’œuvre de leurs mains ; comme châtiment venant de Dieu ; or Dieu est puissant et sage.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Le voleur et la voleuse, à tous deux coupez la main, en punition de ce qu'ils se sont acquis, et comme châtiment de la part d'Allah. Allah est Puissant et Sage.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:38",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/5/38?translations=31",
-              "label": "Muhammad Hamidullah · 5:38"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'idah (5:38)",
           "context": {
-            "before": "40 Quand les infidèles posséderaient deux fois autant de richesses que la terre en contient, et les offriraient pour se racheter du supplice au jour de la résurrection, leurs offres ne seraient point acceptées. Un châtiment cruel les attend.\n41 Ils voudraient sortir du feu, mais ils n’en sortiront jamais. Le châtiment qui leur est réservé est éternel,",
-            "after": "43 Quiconque se sera repenti de ses iniquités et se sera corrigé, Dieu accueillera son repentir ; car il est indulgent et miséricordieux.\n44 Ignores-tu que Dieu est le souverain des cieux et de la terre ? Il punit qui il veut, et pardonne à qui il veut ; Il est tout-puissant."
+            "before": "36 Si les mécréants possédaient tout ce qui est sur la terre et autant encore, pour se racheter du châtiment du Jour de la Résurrection, on ne l'accepterait pas d'eux. Et pour eux il y aura un châtiment douloureux.\n37 Ils voudront sortir du Feu, mais ils n'en sortiront point. Et ils auront un châtiment permanent.",
+            "after": "39 Mais quiconque se repent après son tort et se réforme, Allah accepte son repentir. Car, Allah est, certes, Pardonneur et Miséricordieux.\n40 Ne sais-tu pas qu'à Allah appartient la royauté des cieux et de la terre? Il châtie qui Il veut et pardonne à qui Il veut. Et Allah est Omnipotent."
           }
         }
       ]

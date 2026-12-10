@@ -2,7 +2,9 @@
   "id": "islam-quran-hud-11-106-107-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes the condemned groaning in fire as long as heaven and earth endure, except as God wills.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Houd (11:106-107)",
           "book": "Houd",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 11:108-109",
-          "text": "108 Les reprouvés seront précipitée dans le feu ; ils y pousseront des soupirs et des sanglots.\n109 Ils y demeureront tant que dureront les cieux et la terre, à moins que Dieu ne le veuille autrement. Ton Seigneur fait bien ce qu’il veut.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "106 Ceux qui sont damnés seront dans le Feu où ils ont des soupirs et des sanglots.\n107 Pour y demeurer éternellement tant que dureront les cieux et la terre - à moins que ton Seigneur en décide autrement - car ton Seigneur fait absolument tout ce qu'Il veut.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/11",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/11:106",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/11/106-107?translations=31",
-              "label": "Muhammad Hamidullah · 11:106–107"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Hud (11:106-107)",
           "context": {
-            "before": "106 Nous ne le différons qu’à un terme fixé d’avance.\n107 Ce jour-là, aucune âme n’élèvera la parole qu’avec la permission de Dieu. Parmi les hommes, tel sera reprouvé, tel autre bienheureux.",
-            "after": "110 Les bienheureux seront dans le paradis ; ils y séjourneront tant que dureront les cieux et la terre, sauf si ton Seigneur ne veut ajouter quelque bienfait qui ne saurait discontinuer.\n111 Ne sois point dans le doute sur ce qu’ils (les infidèles) adorent. Ces hommes adorent ce qu’adoraient avant eux leurs pères. Nous leur payerons leur part sans diminution aucune."
+            "before": "104 Et Nous ne le retardons que pour un terme bien déterminé.\n105 Le jour où cela arrivera, nulle âme ne parlera qu'avec Sa permission (celle d'Allah). Il y aura des damnés et des heureux.",
+            "after": "108 Et quant aux bienheureux, ils seront au Paradis, pour y demeurer éternellement tant que dureront les cieux et la terre - à moins que ton Seigneur n'en décide autrement - c'est là un don qui n'est jamais interrompu.\n109 Ne sois donc pas en doute au sujet de ce que ceux-là adorent. Ils n'adorent que comme leurs ancêtres adoraient auparavant. Et Nous leur donnerons la totalité de leur part, sans en rien retrancher."
           }
         }
       ]

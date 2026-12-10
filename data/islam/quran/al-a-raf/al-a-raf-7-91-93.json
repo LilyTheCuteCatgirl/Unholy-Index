@@ -2,7 +2,9 @@
   "id": "islam-quran-al-a-raf-7-91-93-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes an earthquake destroying the people who rejected Shuayb.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "El-araf (7:91-93)",
           "book": "El-araf",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 7:89-91",
-          "text": "89 Une commotion violente de la terre les surprit, et le lendemain on les trouva gisants, morts et la face contre terre dans leurs demeures.\n90 Ceux qui traitèrent Choaïb d’imposteur disparurent, comme s’ils n’avaient jamais habité ces pays-là ; ceux qui traitèrent Choaïb d’imposteur sont perdus.\n91 Choaïb s’éloigna en disant : O mon peuple ! Je vous prêchais les commandements de Dieu, et je vous donnais des conseils salutaires. Mais pourquoi m’affligerais-je du sort des infidèles ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "91 Alors le tremblement (de terre) les saisit; et les voilà étendus, gisant dans leurs demeures.\n92 Ceux qui traitaient Chu'aïb de menteur (disparurent) comme s'ils n'y avaient jamais vécu. Ceux qui traitaient Chu'aïb de menteur furent eux les perdants.\n93 Il se détourna d'eux et dit: «O mon peuple, je vous ai bien communiqué les messages de mon Seigneur et donné des conseils. Comment donc m'attristerais-je sur des gens mécréants?»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:91",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/7/91-93?translations=31",
-              "label": "Muhammad Hamidullah · 7:91–93"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-A'raf (7:91-93)",
           "context": {
-            "before": "87 Nous serions coupables d’avoir inventé des mensonges au sujet de Dieu, si nous revenions à votre religion après que Dieu nous en a délivrés une fois. Comment pourrions-nous revenir à elle autrement que par la volonté de Dieu, qui embrasse tout dans sa science ? Nous avons mis notre confiance en Dieu. Seigneur, décides entre nous, car tu es le plus habile parmi ceux qui décident.\n88 Les chefs d’entre ceux qui n’ont point cru dirent au peuple : Si vous suivez Choaïb, vous périrez.",
-            "after": "92 Nous n’avons jamais envoyé d’apôtres vers une ville sans frapper ses habitants d’adversité et de calamités, afin qu’ils s’humiliassent.\n93 Ensuite nous changeâmes le mal en bien (les malheurs en prospérité) en sorte qu’effaçant tout dans leur mémoire, ils se mirent à dire : Le bonheur et le malheur arrivaient aussi à nos pères. Puis soudain nous les saisîmes de châtiments au moment où ils n’y songeaient pas."
+            "before": "89 Certes, nous aurions forgé un mensonge contre Allah si nous revenions à votre religion après qu'Allah nous en a sauvés. Il ne nous appartient pas d'y retourner à moins qu'Allah notre Seigneur ne le veuille. Notre Seigneur embrasse toute chose de Sa science. C'est en Allah que nous plaçons notre confiance. O notre Seigneur, tranche par la vérité, entre nous et notre peuple car Tu es le meilleur des juges.»\n90 Et les notables de son peuple qui ne croyaient pas, dirent: «Si vous suivez Chu'aïb, vous serez assurément perdants».",
+            "after": "94 Nous n'avons envoyé aucun prophète dans une cité, sans que Nous n'ayons pris ses habitants ensuite par l'adversité et la détresse afin qu'ils implorent (le pardon).\n95 Puis Nous avons changé leur mauvaise condition en y substituant le bien, au point qu'ayant grandi en nombre et en richesse, ils dirent: «La détresse et l'aisance ont touché nos ancêtres aussi.» Eh bien, Nous les avons saisis soudain, sans qu'ils s'en rendent compte."
           }
         }
       ]

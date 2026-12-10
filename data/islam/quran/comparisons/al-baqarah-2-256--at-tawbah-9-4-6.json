@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-256--at-tawbah-9-4-6-contradiction",
   "type": "contradiction",
   "religion": "islam",
-  "categories": ["contextual-error"],
+  "categories": [
+    "contextual-error"
+  ],
   "description": "The prohibition of religious compulsion stands alongside commands to fight specified polytheists.",
   "explanation": "Al-Baqarah prohibits religious compulsion. At-Tawbah orders fighting polytheists after the sacred months, exempts treaty-keepers and requires protection for those seeking refuge.",
   "passages": [
@@ -52,46 +54,46 @@
           "reference": "La vache (2:256)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:257",
-          "text": "Point de contrainte en religion. La vraie route se distingue assez de l’erreur. Celui qui ne croira pas à Thagout et croira en Dieu aura saisi une anse solide et à l’abri de toute brisure. Dieu entend et connaît tout.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Nulle contrainte en religion! Car le bon chemin s'est distingué de l'égarement. Donc, quiconque mécroit au Rebelle tandis qu'il croit en Allah saisit l'anse la plus solide, qui ne peut se briser. Et Allah est Audient et Omniscient.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:256",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/256?translations=31",
-              "label": "Muhammad Hamidullah · 2:256"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:256)",
           "context": {
-            "before": "255 Ô croyants ! Donnez l’aumône des biens que nous vous avons départis, avant que le jour vienne où il n’y aura plus ni connais, ni amitié, ni intercession. Les infidèles sont les méchants.\n256 Dieu, est le seul Dieu ; il n’y a point d’autre Dieu que lui, le Vivant, l’immuable. Ni l’assoupissement ni le sommeil n’ont de prise sur lui. Tout ce qui est dans les cieux et sur la terre lui appartient. Qui peut intercéder auprès de lui sans sa permission ? Il connaît ce qui est devant eux et ce qui est derrière eux, et les hommes n’embrassent de sa science que ce qu’il a voulu leur apprendre. Son, trône s’étend sur les cieux et sur la terre, et leur garde ne lui coûte aucune peine. Il est le Très-Haut, le Grand.",
-            "after": "258 Dieu est le patron de ceux qui croient ; il les fera passer des ténèbres à la lumière.\n259 Quant aux infidèles, ils n’ont pas d’autres patrons que Thaghout. Il les conduira de la lumière dans les ténèbres ; ils seront voués aux flammes, où ils demeureront éternellement."
+            "before": "254 O les croyants! Dépensez de ce que Nous vous avons attribué, avant que vienne le jour où il n'y aura ni rançon ni amitié ni intercession. Et ce sont les mécréants qui sont les injustes.\n255 Allah! Point de divinité à part Lui, le Vivant, Celui qui subsiste par lui-même «Al-Qayyûm». Ni somnolence ni sommeil ne Le saisissent. A Lui appartient tout ce qui est dans les cieux et sur la terre. Qui peut intercéder auprès de Lui sans Sa permission? Il connaît leur passé et leur futur. Et, de Sa science, ils n'embrassent que ce qu'Il veut. Son Trône «Kursiy», déborde les cieux et la terre, dont la garde ne Lui coûte aucune peine. Et Il est le Très Haut, le Très Grand.",
+            "after": "257 Allah est le défenseur de ceux qui ont la foi: Il les fait sortir des ténèbres à la lumière. Quant à ceux qui ne croient pas, ils ont pour défenseurs les Tâghût, qui les font sortir de la lumière aux ténèbres. Voilà les gens du Feu, où ils demeurent éternellement.\n258 N'as-tu pas su (l'histoire de) celui qui, parce qu'Allah l'avait fait roi, argumenta contre Abraham au sujet de son Seigneur? Abraham ayant dit: «J'ai pour Seigneur Celui qui donne la vie et la mort», «Moi aussi, dit l'autre, je donne la vie et la mort.» Alors dit Abraham: «Puisqu'Allah fait venir le soleil du Levant, fais-le donc venir du Couchant.» Le mécréant resta alors confondu. Allah ne guide pas les gens injustes."
           }
         },
         {
           "reference": "L’immunité ou le repentir (9:4-6)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:4-6",
-          "text": "4 Cela toutefois ne concerne pas les idolâtres avec qui vous avez fait la paix, et qui ne l’ont point violée, ni prêté à personne aucun secours contre vous. Gardez fidèlement envers eux les engagements contractés pendant toute la durée de leur traité. Dieu aime ceux qui le craignent.\n5 Les mois sacrés expirés, tuez les idolâtres partout on vous les trouverez, faites-les prisonniers, assiégez-les et guettez-les à toute embuscade ; mais s’ils se convertissent, s’ils observent la prière, s’ils font l’aumône, alors laissez-les tranquilles, car Dieu est indulgent et miséricordieux.\n6 Si quelque idolâtre te demande un asile, accorde-le-lui, afin qu’il puisse entendre la parole de Dieu, puis fais-le reconduire à un lieu sûr. Ceci t’est prescrit, parce que ce sont des gens qui ne savent rien.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "4 A l'exception des associateurs avec lesquels vous avez conclu un pacte, puis ils ne vous ont manqué en rien, et n'ont soutenu personne [à lutter] contre vous: respectez pleinement le pacte conclu avec eux jusqu'au terme convenu. Allah aime les pieux.\n5 Après que les mois sacrés expirent, tuez les associateurs où que vous les trouviez. Capturez-les, assiégez-les et guettez-les dans toute embuscade. Si ensuite ils se repentent, accomplissent la Salât et acquittent la Zakât, alors laissez-leur la voie libre, car Allah est Pardonneur et Miséricordieux.\n6 Et si l'un des associateurs te demande asile, accorde-le lui, afin qu'il entende la parole d'Allah, puis fais-le parvenir à son lieu de sécurité. Car ce sont des gens qui ne savent pas.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:4",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/4-6?translations=31",
-              "label": "Muhammad Hamidullah · 9:4–6"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:4-6)",
           "context": {
-            "before": "2 Donc, nous les fidèles, voyagez dans le pays pendant quatre mois avec sécurité, et sachez que vous ne prévaudrez pas contre Dieu, mais que Dieu couvrira d’opprobre les infidèles.\n3 Voici la proclamation de la part de Dieu et de son prophète adressée aux hommes pour le jour du grand pèlerinage. Dieu est libre de tout engagement envers les idolâtres, ainsi que son apôtre. Si vous vous convertissez, cela vous sera plus avantageux ; si vous tournez le dos, sachez que vous ne prévaudrez pas contre Dieu. Annonce le châtiment douloureux a ceux qui ne croient pas.",
-            "after": "7 Comment pourrait-il y avoir quelque pacte entre Dieu. Son apôtre et les idolâtres, à moins que ce ne soit avec ceux avec qui vous l’avez contracté auprès de l’oratoire sacre ? Tant qu’ils agissent loyalement avec vous, agissez loyalement avec eux. Dieu aime ceux qui le craignent.\n8 Comment observeraient-ils cette alliance ? S’ils ont le dessus, ils n’auront aucun égard ni aux liens du sang ni à la foi jurés. Ils y consentent de leurs bouches, pendant que leurs cœurs s’y refusent. La plupart d’entre eux sont des criminels."
+            "before": "2 Parcourez la terre durant quatre mois; et sachez que vous ne réduirez pas Allah à l'impuissance et qu'Allah couvre d'ignominie les mécréants.»\n3 Et proclamation aux gens, de la part d'Allah et de Son messager, au jour du Grand Pèlerinage, qu'Allah et Son messager, désavouent les associateurs. Si vous vous repentez, ce sera mieux pour vous. Mais si vous vous détournez, sachez que vous ne réduirez pas Allah à l'impuissance. Et annonce un châtiment douloureux à ceux qui ne croient pas.",
+            "after": "7 Comment y aurait-il pour les associateurs un pacte admis par Allah et par Son messager? A l'exception de ceux avec lesquels vous avez conclu un pacte près de la Mosquée sacrée. Tant qu'ils sont droits envers vous, soyez droits envers eux. Car Allah aime les pieux.\n8 Comment donc! Quand ils triomphent de vous, ils ne respectent à votre égard, ni parenté ni pacte conclu. Ils vous satisfont de leurs bouches, tandis que leurs cœurs se refusent; et la plupart d'entre eux sont des pervers."
           }
         }
       ]

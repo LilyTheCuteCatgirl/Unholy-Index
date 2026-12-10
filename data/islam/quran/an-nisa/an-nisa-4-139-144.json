@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-139-144-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Warns believers against taking disbelievers as allies instead of believers.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:139-144)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:138-143",
-          "text": "138 À ces hypocrites qui cherchent leurs amis parmi les infidèles plutôt que parmi les croyants : Est-ce pour en acquérir de l’honneur ? L’honneur tout entier appartient à Dieu.\n139 On vous a déjà révélé dans le Koran que, lorsque vous êtes là pour écouter les signes de Dieu, on n’y croit pas ; on les prend en dérision. Gardez-vous donc de vous asseoir avec les infidèles, jusqu’à ce qu’ils parlent sur un autre sujet ; autrement vous deviendriez leurs semblables. Dieu réunira ensemble les hypocrites et les infidèles dans la géhenne.\n140 Ce sont ceux qui attendent les événements. Si Dieu vous accorde la victoire, ils disent : Ne sommes-nous pas avec vous ? Si ce sont les infidèles qui ont du succès, ils disent à ceux-ci : N’avions-nous pas le dessus, et ne vous avons-nous pas protégés contre les croyants ? Dieu jugera entre vous au jour de la résurrection. Il ne donnera pas aux infidèles l’avantage sur les croyants.\n141 Les hypocrites cherchent à tromper Dieu ; c’est Dieu qui les trompera le premier. Quand ils se disposent à faire la prière, ils le font avec nonchalance ; ils en font étalage devant les hommes, mais ils ne pensent que très-peu à Dieu,\n142 Flottant entre l’un et l’autre, n’appartenant ni à ceux-ci ni à ceux-là. Mais celui que Dieu égare ne trouvera pas la route.\n143 Ô croyants ! Ne prenez point d’amis parmi les infidèles plutôt que parmi les croyants. Voulez-vous fournir à Dieu un argument contre vous, un argument irréfragable ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "139 ceux qui prennent pour alliés des mécréants au lieu des croyants, est-ce la puissance qu'ils recherchent auprès d'eux? (En vérité) la puissance appartient entièrement à Allah.\n140 Dans le Livre, Il vous a déjà révélé ceci: lorsque vous entendez qu'on renie les versets (le Coran) d'Allah et qu'on s'en raille, ne vous asseyez point avec ceux-là jusqu'à ce qu'ils entreprennent une autre conversation. Sinon, vous serez comme eux. Allah rassemblera, certes, les hypocrites et les mécréants, tous, dans l'Enfer.\n141 Ils restent dans l'expectative à votre égard; si une victoire vous vient de la part d'Allah, ils disent: «N'étions-nous pas avec vous?» et s'il en revient un avantage aux mécréants, ils leur disent: «Est-ce que nous n'avons pas mis la main sur vous pour vous soustraire aux croyants?» Eh bien, Allah jugera entre vous au Jour de la Résurrection. Et jamais Allah ne donnera une voie aux mécréants contre les croyants.\n142 Les hypocrites cherchent à tromper Allah, mais Allah retourne leur tromperie (contre eux-mêmes). Et lorsqu'ils se lèvent pour la Salât, ils se lèvent avec paresse et par ostentation envers les gens. A peine invoquent-ils Allah.\n143 Ils sont indécis (entre les croyants et les mécréants,) n'appartenant ni aux uns ni aux autres. Or, quiconque Allah égare, jamais tu ne trouveras de chemin pour lui.\n144 O les croyants! Ne prenez pas pour alliés les mécréants au lieu des croyants. Voudriez-vous donner à Allah une preuve évidente contre vous?",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:139",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/139-144?translations=31",
-              "label": "Muhammad Hamidullah · 4:139–144"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:139-144)",
           "context": {
-            "before": "137 Annonce aux hypocrites un supplice douloureux ;",
-            "after": "144 Les hypocrites seront au plus bas degré du feu, et tu ne leur verras pas de protecteur."
+            "before": "138 Annonce aux hypocrites qu'il y a pour eux un châtiment douloureux,",
+            "after": "145 Les hypocrites seront, certes, au plus bas fond du Feu, et tu ne leur trouveras jamais de secoureur,"
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-yunus-10-88-89-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "God answers Moses' prayer to destroy Pharaoh's people's wealth and harden their hearts until punishment.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Jonas (10:88-89)",
           "book": "Jonas",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 10:88-89",
-          "text": "88 Seigneur ! S’écria Moïse, tu as donné à Pharaon et à ses grands les richesses et la splendeur dans ce monde, afin qu’ils s’éloignent de ton chemin ; ô Seigneur ! Détruis leurs richesses et endurcis leurs cœurs ; qu’ils ne croient point jusqu’à ce qu’ils éprouvent le châtiment terrible.\n89 Votre prière est exaucée, répondit Dieu ; marchez dans le sentier droit, et ne suivez point ceux qui ne savent rien.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "88 Et Moïse dit: «O notre Seigneur, Tu as accordé à Pharaon et ses notables des parures et des biens dans la vie présente, et voilà, O notre Seigneur, qu'avec cela ils égarent (les gens loin) de Ton sentier. O notre Seigneur, anéantis leurs biens et endurcis leurs cœurs, afin qu'ils ne croient pas, jusqu'à ce qu'ils aient vu le châtiment douloureux».\n89 Il dit: «Votre prière est exaucée. Restez tous deux sur le chemin droit, et ne suivez point le sentier de ceux qui ne savent pas».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/10",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/10:88",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/10/88-89?translations=31",
-              "label": "Muhammad Hamidullah · 10:88–89"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Yunus (10:88-89)",
           "context": {
-            "before": "86 Par ta miséricorde délivre-nous du peuple des infidèles.\n87 Nous fîmes entendre alors a Moïse et a son frère cette révélation : Disposez pour votre peuple des maisons en Égypte, et faites-en des maisons d’adoration. Observez exactement la prière, et faites entendre de joyeuses nouvelles aux croyants.",
-            "after": "90 Nous franchîmes la mer avec les enfants d’Israël. Pharaon et ses armées les poursuivirent avec ardeur et en ennemis, jusqu’au moment où, débordé par les flots, il s’écria : Je crois qu’il n’y a point d’autre dieu que celui en qui croient les enfants d’Israël. Je suis de ceux qui s’abandonnent à lui.\n91 Oui, à l’heure qu’il est ; mais naguère tu t’es montré rebelle, et tu étais du nombre des méchants."
+            "before": "86 Et délivre-nous, par Ta miséricorde, des gens mécréants».\n87 Et Nous révélâmes à Moïse et à son frère: «Prenez pour votre peuple des maisons en Egypte, faites de vos maisons un lieu de prière et soyez assidus dans la prière. Et fais la bonne annonce aux croyants».",
+            "after": "90 Et Nous fîmes traverser la mer aux Enfants d'Israël. Pharaon et ses armées les poursuivirent avec acharnement et inimitié. Puis, quand la noyade l'eut atteint, il dit: «Je crois qu'il n'y a d'autre divinité que Celui en qui ont cru les enfants d'Israël. Et je suis du nombre des soumis».\n91 [Allah dit]: Maintenant? Alors qu'auparavant tu as désobéi et que tu as été du nombre des corrupteurs!"
           }
         }
       ]

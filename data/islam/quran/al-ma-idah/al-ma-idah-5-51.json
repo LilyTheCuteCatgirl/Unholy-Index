@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-idah-5-51-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "The verse tells believers not to take Jews and Christians as friends and says that anyone who does so is one of them. Both editions quoted here use the word for friends.",
   "passages": [
     {
@@ -26,29 +28,29 @@
   ],
   "translations": {
     "fr": {
-      "description": "Le verset demande aux croyants de ne pas prendre pour amis les juifs et les chrétiens. Pickthall dit que celui qui les prend pour amis est l’un des leurs. Kazimirski écrit qu’il « finira par leur ressembler ».",
+      "description": "Demande aux croyants de ne pas prendre les juifs et les chrétiens pour alliés et présente ceux qui le font comme appartenant à leur groupe.",
       "passages": [
         {
           "reference": "La Table (5:51)",
           "book": "La Table",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 5:56",
-          "text": "Ô croyants ! Ne prenez point pour amis les juifs et les chrétiens ; ils sont amis les uns des autres. Celui qui les prendra pour amis finira par leur ressembler, et Dieu ne sera point le guide des pervers.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O les croyants! Ne prenez pas pour alliés les Juifs et les Chrétiens; ils sont alliés les uns des autres. Et celui d'entre vous qui les prend pour alliés, devient un des leurs. Allah ne guide certes pas les gens injustes.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:51",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/5/51?translations=31",
-              "label": "Muhammad Hamidullah · 5:51"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'idah (5:51)",
           "context": {
-            "before": "54 Prononce entre eux selon les commandements descendus d’en haut, n’écoute pas leurs vœux, et tiens-toi sur tes gardes, de peur qu’ils ne t’éloignent de certains commandements qui te furent donnés d’en haut. S’ils s’éloignent, sache que c’est pour quelques péchés que Dieu veut les punir ; et certes le nombre des pervers est considérable.\n55 Est-ce le jugement de l’ignorance qu’ils désirent ? Cependant, quel meilleur juge que Dieu peuvent trouver ceux qui croient fermement ?",
-            "after": "57 Tu verras ceux dont le cœur est atteint d’une infirmité courir à qui mieux-mieux auprès des infidèles, et leur dire : Nous craignons que les vicissitudes du sort ne nous atteignent. – Qu’en savent-ils ? Peut-être que Dieu viendra avec la victoire ou fera éclater quelque événement, et il se peut qu’alors ces hommes se repentent de leurs pensées secrètes.\n58 Les fidèles diront alors : Sont-ce là ceux qui juraient, par des serments solennels, qu’ils étaient de notre parti ? Leurs efforts n’auront abouti à rien, et ils périront."
+            "before": "49 Juge alors parmi eux d'après ce qu'Allah a fait descendre. Ne suis pas leurs passions, et prends garde qu'ils ne tentent de t'éloigner d'une partie de ce qu'Allah t'a révélé. Et puis, s'ils refusent (le jugement révélé) sache qu'Allah veut les affliger [ici-bas] pour une partie de leurs péchés. Beaucoup de gens, certes, sont des pervers.\n50 Est-ce donc le jugement du temps de l'Ignorance qu'ils cherchent? Qu'y a-t-il de meilleur qu'Allah, en matière de jugement pour des gens qui ont une foi ferme?",
+            "after": "52 Tu verras, d'ailleurs, que ceux qui ont la maladie au cœur se précipitent vers eux et disent: «Nous craignons qu'un revers de fortune ne nous frappe.» Mais peut-être qu'Allah fera venir la victoire ou un ordre émanant de Lui. Alors ceux-là regretteront leurs pensées secrètes.\n53 Et les croyants diront: «Est-ce là ceux qui juraient par Allah de toute leur force qu'ils étaient avec vous?» Mais leurs actions sont devenues vaines et ils sont devenus perdants."
           }
         }
       ]

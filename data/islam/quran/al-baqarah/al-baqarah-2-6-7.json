@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-6-7-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes God sealing disbelievers' hearts and hearing and assigns them severe punishment.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:6-7)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:5-6",
-          "text": "5 Pour les infidèles, il leur est égal que tu les avertisses ou non : ils ne croiront pas.\n6 Dieu a apposé un sceau sur leurs cœurs et sur leurs oreilles ; leurs yeux sont couverts d’un bandeau, et le châtiment cruel les attend.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "6 [Mais] certes les infidèles que tu les avertisses ou que tu ne les avertisses pas, ils ne croient pas.\n7 Allah a scellé leurs cœurs et leurs oreilles; et un voile épais leur couvre la vue; et pour eux il y aura un grand châtiment.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:6",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/6-7?translations=31",
-              "label": "Muhammad Hamidullah · 2:6–7"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:6-7)",
           "context": {
-            "before": "3 De ceux qui croient aux révélations envoyées d’en haut à toi et avant toi ; de ceux qui croient avec certitude à la vie future.\n4 Eux seuls seront conduits par leur Seigneur, eux seuls seront bienheureux.",
-            "after": "7 Il est des hommes qui disent : Nous croyons en Dieu et au jour dernier, et cependant ils ne sont pas du nombre des croyants.\n8 Ils cherchent à tromper Dieu et ceux qui croient, mais ils ne tromperont qu’eux-mêmes et ils ne le comprennent pas."
+            "before": "4 Ceux qui croient à ce qui t'a été descendu (révélé) et à ce qui a été descendu avant toi et qui croient fermement à la vie future.\n5 Ceux-là sont sur le bon chemin de leur Seigneur, et ce sont eux qui réussissent (dans cette vie et dans la vie future).",
+            "after": "8 Parmi les gens, il y a ceux qui disent: «Nous croyons en Allah et au Jour dernier!» tandis qu'en fait, ils n'y croient pas.\n9 Ils cherchent à tromper Allah et les croyants; mais ils ne trompent qu'eux-mêmes, et ils ne s'en rendent pas compte."
           }
         }
       ]

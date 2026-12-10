@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-12-14-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Commands fighting leaders who break oaths and attack the religion, promising punishment through believers' hands.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:12-14)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:12-14",
-          "text": "12 S’ils violent leurs serments après avoir contracté l’alliance et s’ils attaquent votre croyance, attaquez les chefs des infidèles (parce qu’il n’y a point de serments sacrés pour eux), afin qu’ils cessent leurs méfaits.\n13 Ne combattrez-vous pas contre un peuple qui a violé ses serments, qui s’efforce de chasser votre prophète ? Ce sont eux qui ont été les agresseurs. Les craindrez-vous ? Dieu mérite bien plus que vous le craigniez, si vous êtes croyants.\n14 Combattez-les, afin que Dieu les châtie par vos mains et les couvre d’opprobre, afin qu’il vous donne la victoire sur eux et guérisse les cœurs des fidèles ;",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "12 Et si, après le pacte, ils violent leurs serments et attaquent votre religion, combattez alors les chefs de la mécréance - car, ils ne tiennent aucun serment - peut-être cesseront-ils?\n13 Ne combattrez-vous pas des gens qui ont violé leurs serments, qui ont voulu bannir le Messager et alors que ce sont eux qui vous ont attaqués les premiers? Les redoutiez-vous? C'est Allah qui est plus digne de votre crainte si vous êtes croyants!\n14 Combattez-les. Allah, par vos mains, les châtiera, les couvrira d'ignominie, vous donnera la victoire sur eux et guérira les poitrines d'un peuple croyant.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:12",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/12-14?translations=31",
-              "label": "Muhammad Hamidullah · 9:12–14"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:12-14)",
           "context": {
-            "before": "10 Ils n’auront aucun égard aux liens du sang ni à la foi jurée dans leurs rapports avec les croyants, parce qu’ils sont injustes,\n11 Mais s’ils se convertissent, s’ils s’acquittent de la prière, s’ils font l’aumône, ils sont vos frères en religion. Nous expliquons distinctement nos enseignements à ceux qui comprennent.",
-            "after": "15 Afin qu’il anéantisse la colère dans les cœurs des infidèles. Dieu revient à celui qu’il veut, car il est savant et sage,\n16 Pensez-vous que vous serez abandonnés, comme si Dieu ne connaissait pas ceux d’entre vous qui combattent, et qui ne recherchent d’autre alliance que celle de Dieu, de son apôtre et des croyants ? Dieu est instruit de ce que vous faites."
+            "before": "10 Ils ne respectent, à l'égard d'un croyant, ni parenté ni pacte conclu. Et ceux-là sont les transgresseurs.\n11 Mais s'ils se repentent, accomplissent la Salât et acquittent la Zakat, ils deviendront vos frères en religion. Nous exposons intelligiblement les versets pour des gens qui savent.",
+            "after": "15 Et il fera partir la colère de leurs cœurs. Allah accueille le repentir de qui Il veut. Allah est Omniscient et Sage.\n16 Pensez-vous que vous serez délaissés, cependant qu'Allah n'a pas encore distingué ceux d'entre vous qui ont lutté et qui n'ont pas cherché des alliés en dehors d'Allah, de Son messager et des croyants? Et Allah est Parfaitement Connaisseur de ce que vous faites."
           }
         }
       ]

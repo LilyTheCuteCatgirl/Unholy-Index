@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-15-16-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["cruel-and-disproportionate-punishments"],
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
   "description": "Prescribes confinement or punishment for specified sexual misconduct, with repentance or further rulings affecting the penalties.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:15-16)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:19-20",
-          "text": "19 Si vos femmes commettent l’action infâme, appelez quatre témoins. Si leurs témoignages se réunissent contre elles » enfermez-les dans des maisons jusqu’à ce que la mort les enlève ou que Dieu leur procure quelque moyen de salut.\n20 Si deux individus parmi vous commettent une action infâme, faites-leur du mal à tous deux ; mais s’ils se repentent et se corrigent, laissez-les tranquilles, car Dieu aime à pardonner » il est miséricordieux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "15 Celles de vos femmes qui forniquent, faites témoigner à leur encontre quatre d'entre vous. S'ils témoignent, alors confinez ces femmes dans vos maisons jusqu'à ce que la mort les rappelle ou qu'Allah décrète un autre ordre à leur égard.\n16 Les deux d'entre vous qui l'ont commise [la fornication], sévissez contre eux. S'ils se repentent ensuite et se réforment, alors laissez-les en paix. Allah demeure Accueillant au repentir et Miséricordieux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:15",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/15-16?translations=31",
-              "label": "Muhammad Hamidullah · 4:15–16"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:15-16)",
           "context": {
-            "before": "17 Tels sont les commandements de Dieu. Ceux qui écouteront Dieu et son envoyé seront introduits dans les jardins arrosés par des courants d’eau ; ils y demeureront éternellement. C’est un bonheur immense.\n18 Celui qui désobéira à Dieu et à son envoyé » et qui transgressera les commandements de Dieu, sera précipité dans le feu, où il restera éternellement, livré à un châtiment ignominieux.",
-            "after": "21 Dieu lui-même se charge de revenir (de pardonner) à ceux qui ont péché par ignorance, et qui se repentent aussitôt » Dieu leur pardonne » car il est savant et sage.\n22 Le repentir n’est d’aucune utilité à celui qui commet constamment les mauvaises actions, et qui s’écrie, à rapproche de la mort : Je me repens. Il n’est d’aucune utilité à ceux qui meurent infidèles. Nous avons préparé pour ceux-ci un châtiment douloureux."
+            "before": "13 Tels sont les ordres d'Allah. Et quiconque obéit à Allah et à Son messager, Il le fera entrer dans les Jardins sous lesquels coulent les ruisseaux, pour y demeurer éternellement. Et voilà la grande réussite.\n14 Et quiconque désobéit à Allah et à Son messager, et transgresse Ses ordres, Il le fera entrer au Feu pour y demeurer éternellement. Et celui-là aura un châtiment avilissant.",
+            "after": "17 Allah accueille seulement le repentir de ceux qui font le mal par ignorance et qui aussitôt se repentent. Voilà ceux de qui Allah accueille le repentir. Et Allah est Omniscient et Sage.\n18 Mais l'absolution n'est point destinée à ceux qui font de mauvaises actions jusqu'au moment où la mort se présente à l'un d'eux, et qui s'écrie: «Certes, je me repens maintenant» - non plus pour ceux qui meurent mécréants. Et c'est pour eux que Nous avons préparé un châtiment douloureux."
           }
         }
       ]

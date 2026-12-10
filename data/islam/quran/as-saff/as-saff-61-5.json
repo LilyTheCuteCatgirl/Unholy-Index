@@ -2,7 +2,9 @@
   "id": "islam-quran-as-saff-61-5-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Says God caused people's hearts to deviate after they deviated.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Ordre de bataille (61:5)",
           "book": "Ordre de bataille",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 61:5",
-          "text": "Moïse disait à son peuple : O mon peuple ! pourquoi me causez-vous de la peine ? Je suis l’apôtre de Dieu envoyé vers vous, vous le savez bien. Mais, lorsqu’ils dévièrent de la droite voie, Dieu fit dévier leurs cœurs, car Dieu ne dirige pas les transgresseurs.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et quand Moïse dit à son peuple: «O mon peuple! Pourquoi me maltraitez-vous alors que vous savez que je suis vraiment le Messager d'Allah [envoyé] à vous?» Puis quand ils dévièrent, Allah fit dévier leurs cœurs, car Allah ne guide pas les gens pervers.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/61",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/61:5",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/61/5?translations=31",
-              "label": "Muhammad Hamidullah · 61:5"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "As-Saff (61:5)",
           "context": {
-            "before": "3 Grande est la haine de Dieu contre ceux qui disent ce qu’ils ne font pas.\n4 Il aime ceux qui combattent en ORDRE dans son sentier, et qui sont fermes comme un édifice solide.",
-            "after": "6 Jésus, fils de Marie, disait à son peuple : O enfants d’Israël je suis l’apôtre de Dieu envoyé vers vous, pour confirmer le Pentateuque qui vous a été donné avant moi, et pour vous annoncer la venue d’un apôtre après moi, dont le nom sera Ahmed. Et lorsqu’il (Jésus) leur fit voir des signes évidents, ils disaient : c’est de la magie manifeste.\n7 Et qui est plus impie que celui qui forge un mensonge sur le compte de Dieu, pendant qu’on l’appelle à l’islam (à se résigner à la volonté de Dieu) ? Dieu ne dirige pas les méchants."
+            "before": "3 C'est une grande abomination auprès d'Allah que de dire ce que vous ne faites pas.\n4 Allah aime ceux qui combattent dans Son chemin en rang serré pareils à un édifice renforcé.",
+            "after": "6 Et quand Jésus fils de Marie dit: «O Enfants d'Israël, je suis vraiment le Messager d'Allah [envoyé] à vous, confirmateur de ce qui, dans la Thora, est antérieur à moi, et annonciateur d'un Messager à venir après moi, dont le nom sera «Ahmad». Puis quand celui-ci vint à eux avec des preuves évidentes, ils dirent: «C'est là une magie manifeste».\n7 Et qui est plus injuste que celui qui invente un mensonge contre Allah, alors qu'il est appelé à l'Islam? Et Allah ne guide pas les gens injustes."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-39-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Assigns enduring fire to those who disbelieve and deny divine signs.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:39)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:37",
-          "text": "Mais ceux qui ne croiront pas, qui traiteront nos signes de mensonge, seront livrés au feu éternel.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et ceux qui ne croient pas (à nos messagers) et traitent de mensonge Nos révélations, ceux-là sont les gens du Feu où ils demeureront éternellement.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:39",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/39?translations=31",
-              "label": "Muhammad Hamidullah · 2:39"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:39)",
           "context": {
-            "before": "35 Adam apprit de son Seigneur des paroles de prière ; Dieu revint à lui ; il aime à revenir à l’homme qui se repent ; il est miséricordieux.\n36 Nous leur dîmes : Sortez du paradis tous tant que vous êtes ; un livre destiné à vous diriger vous viendra de ma part ; la crainte n’atteindra jamais ceux qui le suivront, et ils ne seront point affligés.",
-            "after": "38 Ô enfants d’Israël ! Souvenez-vous des bienfaits dont je vous ai comblés, soyez fidèles à mon alliance, et je serai fidèle à la vôtre ; Révérez-moi, et croyez au livre que j’ai envoyé pour corroborer vos Écritures ; ne soyez pas les premiers à lui refuser votre croyance ; n’allez point acheter avec mes signes un objet de nulle valeur. Craignez-moi.\n39 Ne revêtez pas la vérité de la robe du mensonge ; Ne cachez point la vérité quand vous la connaissez."
+            "before": "37 Puis Adam reçut de son Seigneur des paroles, et Allah agréa son repentir car c'est Lui certes, le Repentant, le Miséricordieux.\n38 - Nous dîmes: «Descendez d'ici, vous tous! Toutes les fois que Je vous enverrai un guide, ceux qui [le] suivront n'auront rien à craindre et ne seront point affligés».",
+            "after": "40 O enfants d'Israël, rappelez-vous Mon bienfait dont Je vous ai comblés. Si vous tenez vos engagements vis-à-vis de Moi, Je tiendrai les miens. Et c'est Moi que vous devez redouter.\n41 Et croyez à ce que J'ai fait descendre, en confirmation de ce qui était déjà avec vous; et ne soyez pas les premiers à le rejeter. Et n'échangez pas Mes révélations contre un vil prix. Et c'est Moi que vous devez craindre."
           }
         }
       ]

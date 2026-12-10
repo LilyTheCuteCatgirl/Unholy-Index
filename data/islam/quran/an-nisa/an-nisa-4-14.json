@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-14-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens enduring fire and humiliating punishment for violating God's and his messenger's limits.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:14)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:18",
-          "text": "Celui qui désobéira à Dieu et à son envoyé » et qui transgressera les commandements de Dieu, sera précipité dans le feu, où il restera éternellement, livré à un châtiment ignominieux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et quiconque désobéit à Allah et à Son messager, et transgresse Ses ordres, Il le fera entrer au Feu pour y demeurer éternellement. Et celui-là aura un châtiment avilissant.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/14?translations=31",
-              "label": "Muhammad Hamidullah · 4:14"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:14)",
           "context": {
-            "before": "16 Sans porter préjudice à qui que ce soit. C’est ce que Dieu vous recommande. Il est savant et clément.\n17 Tels sont les commandements de Dieu. Ceux qui écouteront Dieu et son envoyé seront introduits dans les jardins arrosés par des courants d’eau ; ils y demeureront éternellement. C’est un bonheur immense.",
-            "after": "19 Si vos femmes commettent l’action infâme, appelez quatre témoins. Si leurs témoignages se réunissent contre elles » enfermez-les dans des maisons jusqu’à ce que la mort les enlève ou que Dieu leur procure quelque moyen de salut.\n20 Si deux individus parmi vous commettent une action infâme, faites-leur du mal à tous deux ; mais s’ils se repentent et se corrigent, laissez-les tranquilles, car Dieu aime à pardonner » il est miséricordieux."
+            "before": "12 Et à vous la moitié de ce que laissent vos épouses, si elles n'ont pas d'enfants. Si elles ont un enfant, alors à vous le quart de ce qu'elles laissent, après exécution du testament qu'elles auraient fait ou paiement d'une dette. Et à elles un quart de ce que vous laissez, si vous n'avez pas d'enfant. Mais si vous avez un enfant, à elles alors le huitième de ce que vous laissez après exécution du testament que vous auriez fait ou paiement d'une dette. Et si un homme, ou une femme meurt sans héritier direct, cependant qu'il laisse un frère ou une sœur, à chacun de ceux-ci alors, un sixième. S'ils sont plus de deux, tous alors participeront au tiers, après exécution du testament ou paiement d'une dette, sans préjudice à quiconque. (Telle est l') Injonction d'Allah! Et Allah est Omniscient et Indulgent.\n13 Tels sont les ordres d'Allah. Et quiconque obéit à Allah et à Son messager, Il le fera entrer dans les Jardins sous lesquels coulent les ruisseaux, pour y demeurer éternellement. Et voilà la grande réussite.",
+            "after": "15 Celles de vos femmes qui forniquent, faites témoigner à leur encontre quatre d'entre vous. S'ils témoignent, alors confinez ces femmes dans vos maisons jusqu'à ce que la mort les rappelle ou qu'Allah décrète un autre ordre à leur égard.\n16 Les deux d'entre vous qui l'ont commise [la fornication], sévissez contre eux. S'ils se repentent ensuite et se réforment, alors laissez-les en paix. Allah demeure Accueillant au repentir et Miséricordieux."
           }
         }
       ]

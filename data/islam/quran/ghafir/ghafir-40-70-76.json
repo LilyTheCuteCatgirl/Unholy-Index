@@ -2,7 +2,9 @@
   "id": "islam-quran-ghafir-40-70-76-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes deniers dragged with shackles and chains through boiling water and burned in fire.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le croyant (40:70-76)",
           "book": "Le croyant",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 40:72-76",
-          "text": "72 Ceux qui traitent d’imposture le Livre et les autres révélations que nous avions confiées à nos envoyés connaîtront la vérité un jour.\n73 Alors les colliers aux cous et enchaînés, ils seront traînés dans l’enfer, puis livrés en pâture au feu.\n74 On leur criera alors : Et où sont ceux que vous associiez à Dieu ? Ils répondront : ils se sont égarés quelque part ; du reste, nous n’avons jamais rien invoqué. C’est ainsi que Dieu égare les infidèles.\n75 Voici la rétribution de votre injuste insolence sur la terre et de vos joies immodérées.\n76 Entrez dans les portes de la géhenne pour y rester éternellement. Quelle affreuse demeure que celle des orgueilleux !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "70 Ceux qui traitent de mensonge le Livre (le Coran) et ce avec quoi Nous avons envoyé Nos Messagers; ils sauront bientôt,\n71 quand, des carcans à leurs cous et avec des chaînes ils seront traînés\n72 dans l'eau bouillante; et qu'ensuite ils brûleront dans le Feu.\n73 Puis on leur dira: «Où sont ceux que vous associez\n74 à Allah?» «Ils se sont écartés de nous, diront-ils. Ou plutôt, nous n'invoquions rien, auparavant». Ainsi Allah égare-t-Il les mécréants.\n75 Voilà le prix de votre exultation sur terre, sans raison, ainsi que de votre joie immodérée.\n76 Franchissez les portes de l'Enfer pour y demeurer éternellement. Qu'il est mauvais le lieu de séjour des orgueilleux!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/40",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/40:70",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/40/70-76?translations=31",
-              "label": "Muhammad Hamidullah · 40:70–76"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ghafir (40:70-76)",
           "context": {
-            "before": "71 As-tu vu ceux qui disputaient au sujet des signes de Dieu ? que sont-ils devenus ?",
-            "after": "77 Prends patience, ô Mohammed ! Les promesses de Dieu sont la vérité même, et, soit que nous te fassions voir quelques-unes de ces peines dont nous les menaçons, soit que nous te recueillions chez nous avant ce terme, ils retourneront auprès de nous."
+            "before": "69 N'as-tu pas vu comment ceux qui discutent sur les versets d'Allah se laissent détourner?",
+            "after": "77 Endure donc. La promesse d'Allah est vraie. Que Nous te montrions une partie de ce dont Nous les menaçons ou que Nous te fassions mourir (avant cela)... c'est vers Nous qu'ils seront ramenés."
           }
         }
       ]

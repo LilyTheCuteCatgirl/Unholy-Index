@@ -2,7 +2,9 @@
   "id": "islam-quran-al-a-raf-7-40-41-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Denies paradise to arrogant rejecters and describes fire as their bedding and covering.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "El-araf (7:40-41)",
           "book": "El-araf",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 7:38-39",
-          "text": "38 Certes, ceux qui ont traite nos signes de mensonges et qui les ont dédaignés, les portes du ciel ne s’ouvriront point pour eux ; ils n’entreront au jardin que quand un chameau passera par le trou d’une aiguille C’est ainsi que nous récompenserons les criminels.\n39 La géhenne sera leur lit, et au-dessus d’eux des couches de feu les couvriront. C’est ainsi que nous récompensons les impies.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "40 Pour ceux qui traitent de mensonges Nos enseignements et qui s'en écartent par orgueil, les portes du ciel ne leur seront pas ouvertes, et ils n'entreront au Paradis que quand le chameau pénètre dans le chas de l'aiguille. Ainsi rétribuons-Nous les criminels.\n41 L'Enfer leur servira de lit et, comme couverture, ils auront des voiles de ténèbres. Ainsi rétribuons-Nous les injustes.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:40",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/7/40-41?translations=31",
-              "label": "Muhammad Hamidullah · 7:40–41"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-A'raf (7:40-41)",
           "context": {
-            "before": "36 Dieu leur dira : Entrez dans le feu pour rejoindre les générations des hommes et des génies qui ont disparu avant vous. Toutes les fois qu’une nouvelle génération y entre, elle maudit sa sœur jusqu’au moment ou elles seront toutes réunies ensemble ; la dernière dira alors en montrant la première : Seigneur, voilà ceux qui nous ont égarés, inflige-leur un double châtiment du feu ; et Dieu leur dira : Le double sera pour vous tous ; Mais vous l’ignorez.\n37 Et la première dira à la dernière : Quel avantage avez-vous sur nous ? Goûtez le châtiment que vous ont valu vos œuvres.",
-            "after": "40 Nous n’imposerons point à ceux qui auront cru et fait le bien des charges au-dessus de leurs forces. Ils seront en possession du jardin, où ils demeureront éternellement.\n41 Nous ôterons tout ressentiment de leurs cœurs. Les rivières couleront sous leurs pas, et ils s’écrieront : Gloire à Dieu qui nous a conduits en ces lieux ! Certes, nous nous serions égarés, si Dieu ne nous avait pas conduits. Les apôtres de notre Seigneur nous avaient bien annoncé vrai. Une voix leur fera entendre ces paroles : Voici le jardin que vous avez gagné par vos œuvres."
+            "before": "38 «Entrez dans le Feu», dira [Allah,] «parmi les djinns et les hommes des communautés qui vous ont précédés.» Chaque fois qu'une communauté entrera, elle maudira celle qui l'aura précédée. Puis, lorsque tous s'y retrouveront, la dernière fournée dira de la première: «O notre Seigneur! Voilà ceux qui nous ont égarés: donne-leur donc double châtiment du feu.» Il dira: «A chacun le double, mais vous ne savez pas».\n39 Et la première fournée dira à la dernière: «Mais vous n'avez sur nous aucun avantage. Goûtez donc au châtiment, pour ce que vous avez acquis».",
+            "after": "42 Et ceux qui croient et font de bonnes œuvres - Nous n'imposons aucune charge à personne que selon sa capacité - ceux-là seront les gens du Paradis: ils y demeureront éternellement.\n43 Et Nous enlèverons toute la rancune de leurs poitrines, sous eux couleront les ruisseaux, et ils diront: «Louange à Allah qui nous a guidés à ceci. Nous n'aurions pas été guidés, si Allah ne nous avait pas guidés. Les messagers de notre Seigneur sont venus avec la vérité.» Et on leur proclamera: «Voilà le Paradis qui vous a été donné en héritage pour ce que vous faisiez»."
           }
         }
       ]

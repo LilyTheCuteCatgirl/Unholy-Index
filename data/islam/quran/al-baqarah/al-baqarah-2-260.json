@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-260-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports Abraham receiving a demonstration of resurrection involving four birds.",
   "explanation": "Abraham is instructed to take four birds, place portions on hills and call them; the text says they will come to him swiftly.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "La vache (2:260)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:262",
-          "text": "Lorsque Abraham dit à Dieu : Seigneur, fais-moi voir comment tu ressuscites les morts, Dieu lui dit : Ne croîs-tu point encore ? — Je crois, reprit Abraham ; mais je voudrais que non cœur fut parfaitement rassuré. Dieu lut dit alors : Prends quatre oiseaux et coupe-les en morceaux ; disperse leurs membres sur la cime des montagnes, appelle-les ensuite : ils viendront à toi ; et sache que Dieu est puissant et sage ;",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et quand Abraham dit: «Seigneur! Montre-moi comment Tu ressuscites les morts», Allah dit: «Ne crois-tu pas encore?» «Si! dit Abraham; mais que mon cœur soit rassuré». «Prends donc, dit Allah, quatre oiseaux, apprivoise-les (et coupe-les) puis, sur des monts séparés, mets-en un fragment ensuite appelle-les: ils viendront à toi en toute hâte. Et sache qu'Allah est Puissant et sage.»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:260",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/260?translations=31",
-              "label": "Muhammad Hamidullah · 2:260"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:260)",
           "context": {
-            "before": "260 N’as tu rien entendu dire de celui qui disputa avec Abraham au sujet du Pieu qui lui donna la royauté ? Abraham avait dit : Mon Seigneur est celui qui donne la vie et la mort. — C’est moi, répondit l’autre, qui donne la vie et la mort. — Puisque Dieu, reprit Abraham, amène le soleil de l’orient ; fais-le venir de l’occident. L’infidèle resta confondu. Dieu ne dirige point les pervers.\n261 Ou bien n’as-tu pas entendu parler de celui qui, passant un jour près d’une ville ruinée et affaissée, s’écria : Comment Dieu fera-t-il revivre cette ville morte ? Dieu fit mourir cet homme, et il resta ainsi pendant cent ans ; puis il le ressuscita, et lui demanda, : Combien de temps as-tu demeuré ici ? — Un jour ou quelques heures seulement, répondit le voyageur. — Non, reprit Dieu, tu es resté ici durant cent ans. Regarde ta nourriture et ta boisson, elles ne sont pas encore gâtées ; et puis regarde ton âne, il n’en reste que les os. Nous avons voulu faire de lui un signe pour les hommes. Vois comment nous redressons les ossements et les couvrons ensuite de chair. À la vue de ce prodige, cet homme s’écria : Je reconnais que Dieu est tout-puissant.",
-            "after": "263 Ceux qui dépensent leurs richesses dans le sentier de Dieu ressemblent à un grain qui produit sept épis et dont chacun donne cent grains. Dieu donnera le double à celui qu’il veut, il est immense et savant.\n264 Ceux qui dépensent leurs richesses dans le sentier de Dieu, et qui ne font point suivre leurs largesses de reproches ni de mauvais procédés, auront une récompense auprès de leur Seigneur ; la crainte ne descendra point sur eux, et ils ne seront point affligés."
+            "before": "258 N'as-tu pas su (l'histoire de) celui qui, parce qu'Allah l'avait fait roi, argumenta contre Abraham au sujet de son Seigneur? Abraham ayant dit: «J'ai pour Seigneur Celui qui donne la vie et la mort», «Moi aussi, dit l'autre, je donne la vie et la mort.» Alors dit Abraham: «Puisqu'Allah fait venir le soleil du Levant, fais-le donc venir du Couchant.» Le mécréant resta alors confondu. Allah ne guide pas les gens injustes.\n259 Ou comme celui qui passait par un village désert et dévasté: «Comment Allah va-t-Il redonner la vie à celui-ci après sa mort?» dit-il. Allah donc le fit mourir et le garda ainsi pendant cent ans. Puis Il le ressuscita en disant: «Combien de temps as-tu demeuré ainsi?» «Je suis resté un jour, dit l'autre, ou une partie d'une journée.» «Non! dit Allah, tu es resté cent ans. Regarde donc ta nourriture et ta boisson: rien ne s'est gâté; mais regarde ton âne... Et pour faire de toi un signe pour les gens, et regarde ces ossements, comment Nous les assemblons et les revêtons de chair». Et devant l'évidence, il dit: «Je sais qu'Allah est Omnipotent».",
+            "after": "261 Ceux qui dépensent leurs biens dans le sentier d'Allah ressemblent à un grain d'où naissent sept épis, à cent grains l'épi. Car Allah multiplie la récompense à qui Il veut et la grâce d'Allah est immense, et Il est Omniscient.\n262 Ceux qui dépensent leurs biens dans le sentier d'Allah sans faire suivre leurs largesses ni d'un rappel ni d'un tort, auront leur récompense auprès de leur Seigneur. Nulle crainte pour eux, et ils ne seront point affligés."
           }
         }
       ]

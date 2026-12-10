@@ -2,7 +2,9 @@
   "id": "islam-quran-al-jinn-72-1-2-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports a group of jinn listening to the Quran and declaring belief in it.",
   "explanation": "A group of jinn hears the recitation, describes it as wondrous and guiding toward righteousness, and announces belief.",
   "passages": [
@@ -33,22 +35,22 @@
           "reference": "Les génies (72:1-2)",
           "book": "Les génies",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 72:1-2",
-          "text": "1 Dis : Il m’a été révélé que quelques GÉNIES s’étant mis à écouter la lecture du Koran, s’écrièrent : Nous avons entendu une lecture extraordinaire.\n2 Elle conduit à la vérité ; nous croyons en elle, et nous n’associerons plus aucun être à notre Seigneur.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 Dis: «Il m'a été révélé qu'un groupe de djinns prêtèrent l'oreille, puis dirent: «Nous avons certes entendu une Lecture [le Coran] merveilleuse,\n2 qui guide vers la droiture. Nous y avons cru, et nous n'associerons jamais personne à notre Seigneur.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/72",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/72:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/72/1-2?translations=31",
-              "label": "Muhammad Hamidullah · 72:1–2"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Jinn (72:1-2)",
           "context": {
-            "after": "3 Notre Seigneur (que sa majesté soit élevée !) n’a ni compagne ni enfant.\n4 Un d’entre-nous, insensé qu’il était, a proféré des extravagances au sujet de Dieu."
+            "after": "3 En vérité notre Seigneur - que Sa grandeur soit exaltée - ne S'est donné ni compagne, ni enfant!\n4 Notre insensé [Iblis] disait des extravagances contre Allah."
           }
         }
       ]

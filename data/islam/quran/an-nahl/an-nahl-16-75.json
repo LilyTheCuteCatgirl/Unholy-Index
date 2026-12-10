@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nahl-16-75-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["slavery"],
+  "categories": [
+    "slavery"
+  ],
   "description": "Uses the powerlessness of an owned slave as a contrast with a free person in a parable.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’abeille (16:75)",
           "book": "L’abeille",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 16:77",
-          "text": "Dieu vous propose pour objet. de comparaison un homme esclave qui ne dispose de rien, et un autre homme a qui nous avons accordé une ample subsistance, et qui en distribue une partie en aumônes publiquement et secrètement ; ces deux hommes sont-ils égaux ? Non, grâce à Dieu ; mais la plupart d’entre eux n’entendent rien.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Allah propose en parabole un esclave appartenant [à son maître], dépourvu de tout pouvoir, et un homme à qui Nous avons accordé de Notre part une bonne attribution dont il dépense en secret et en public. [Ces deux hommes] sont-ils égaux? Louange à Allah! Mais la plupart d'entre eux ne savent pas.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/16",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/16:75",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/16/75?translations=31",
-              "label": "Muhammad Hamidullah · 16:75"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nahl (16:75)",
           "context": {
-            "before": "75 Adoreront-ils à côté de Dieu des êtres qui ne peuvent leur procurer aucune nourriture du ciel ni de la terre, et qui ne peuvent rien ?\n76 Ne prenez point Dieu pour objet de vos comparaisons. Dieu sait tout, et vous ne savez rien.",
-            "after": "78 Dieu vous propose encore pour objet de comparaison deux hommes, dont l’un est muet de naissance. et qui ne peut rien entendre, et qui est un fardeau pour son maître ; quelque part qu’il l’envoie, celui-ci ne lui rapportera rien de bon : un tel homme peut-il aller de pair avec un homme qui commande selon toute justice et marche dans la droite voie ?\n79 Les secrets des cieux et de la terre appartiennent à Dieu. La venue de l’heure est comme un clin d’œil, ou peut-être plus proche encore, car Dieu est tout-puissant."
+            "before": "73 Et ils adorent, en dehors d'Allah, ce qui ne peut leur procurer aucune nourriture des cieux et de la terre et qui n'est capable de rien.\n74 N'attribuez donc pas à Allah des semblables. Car Allah sait, tandis que vous ne savez pas.",
+            "after": "76 Et Allah propose en parabole deux hommes: l'un d'eux est muet, dépourvu de tout pouvoir et totalement à la charge de son maître; Quelque lieu où celui-ci l'envoie, il ne rapporte rien de bon; serait-il l'égal de celui qui ordonne la justice et qui est sur le droit chemin?\n77 C'est à Allah qu'appartient l'inconnaissable des cieux et de la terre. Et l'ordre [concernant] l'Heure ne sera que comme un clin d'œil ou plus bref encore! Car Allah est, certes, Omnipotent."
           }
         }
       ]

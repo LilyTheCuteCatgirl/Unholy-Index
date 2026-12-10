@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-23-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Warns against taking fathers and brothers as allies if they prefer disbelief to faith.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:23)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:23",
-          "text": "O croyants ! N’ayez point pour amis vos pères et vos frères s’ils préfèrent l’infidélité à la foi. Ceux qui y désobéiraient seraient méchants.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui croyez! Ne prenez pas pour alliés, vos pères et vos frères s'ils préfèrent la mécréance à la foi. Et quiconque parmi vous les prend pour alliés... ceux-là sont les injustes.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:23",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/23?translations=31",
-              "label": "Muhammad Hamidullah · 9:23"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:23)",
           "context": {
-            "before": "21 Leur Seigneur leur annonce sa miséricorde, sa satisfaction, et les jardins ou ils goûteront des délices constantes.\n22 Ils y demeureront éternellement, à jamais ; car Dieu dispose d’immenses récompenses.",
-            "after": "24 Si vos pères et vos enfants, vos frères et vos femmes, vos parents, et les biens que vous avez acquis, et le commerce dont vous craignez la ruine et les habitations dans lesquelles vous vous complaisez, vous sont plus chers que Dieu, son apôtre et la guerre sainte, attendez-vous à voir Dieu venir accomplir lui-même son œuvre. Dieu ne dirige point les méchants.\n25 Dieu vous a secourus dans maintes occasions, à la journée de Honeïn où vous vous êtes complu dans votre grand nombre qui ne vous servit de rien : Quelque vaste qu’elle soit, la terre fut alors étroite pour vous, vous avez tourné le dos et pris la fuite."
+            "before": "21 Leur Seigneur leur annonce de Sa part, miséricorde et agrément, et des Jardins où il y aura pour eux un délice permanent\n22 où ils demeureront éternellement. Certes il y a auprès d'Allah une énorme récompense.",
+            "after": "24 Dis: «Si vos pères, vos enfants, vos frères, vos épouses, vos clans, les biens que vous gagnez, le négoce dont vous craignez le déclin et les demeures qui vous sont agréables, vous sont plus chers qu'Allah, Son messager et la lutte dans le sentier d'Allah, alors attendez qu'Allah fasse venir Son ordre. Et Allah ne guide pas les gens pervers».\n25 Allah vous a déjà secourus en maints endroits. Et [rappelez-vous] le jour de Hunayn, quand vous étiez fiers de votre grand nombre et que cela ne vous a servi à rien. La terre, malgré son étendue vous devint bien étroite; puis vous avez tourné le dos en fuyards."
           }
         }
       ]

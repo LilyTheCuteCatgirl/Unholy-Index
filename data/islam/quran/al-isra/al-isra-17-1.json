@@ -2,7 +2,9 @@
   "id": "islam-quran-al-isra-17-1-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports God's servant being transported between two sanctuaries in one night.",
   "explanation": "The passage glorifies God for taking his servant by night from the Sacred Mosque to the Farthest Mosque in order to show him signs.",
   "passages": [
@@ -33,22 +35,22 @@
           "reference": "Le voyage nocturne (17:1)",
           "book": "Le voyage nocturne",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 17:1",
-          "text": "Gloire à celui qui a transporté, pendant la nuit, son serviteur du temple sacré de la Mecque au temple éloigné de Jérusalem, dont nous avons béni l’enceinte, pour lui faire voir nos miracles. Dieu entend et voit tout.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Gloire et Pureté à Celui qui de nuit, fit voyager Son serviteur [Muhammad], de la Mosquée Al-Harâm à la Mosquée Al-Aqsâ dont Nous avons béni l'alentour, afin de lui faire voir certaines de Nos merveilles. C'est Lui, vraiment, qui est l'Audient, le Clairvoyant.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/17",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/17:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/17/1?translations=31",
-              "label": "Muhammad Hamidullah · 17:1"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Isra (17:1)",
           "context": {
-            "after": "2 Nous donnâmes à Moïse le Livre de la loi, et nous en avons fait un guide pour les enfants d’Israël. Ne prenez point, leur avons-nous dit, d’autre patron que moi.\n3 O postérité de ceux que nous avons portés dans l’arche avec Noé ! il était un serviteur reconnaissant."
+            "after": "2 Et Nous avions donné à Moïse le Livre dont Nous avions fait un guide pour les Enfants d'Israël: «Ne prenez pas de protecteur en dehors de Moi».\n3 [O vous], les descendants de ceux que Nous avons transportés dans l'arche avec Noé. Celui-ci était vraiment un serviteur fort reconnaissant."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-hud-11-67-68-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "A destructive blast kills those who wronged among Thamud.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Houd (11:67-68)",
           "book": "Houd",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 11:70-71",
-          "text": "70 Une tempête violente surprit les méchants ; le lendemain ils furent trouves gisants morts la face contre terre, dans leurs habitations,\n71 Comme s’ils n’y avaient jamais habité. Thémoud a été incrédule envers son Seigneur. Loin d’ici, Thémoud !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "67 Et le Cri saisit les injustes. Et les voilà foudroyés dans leurs demeures,\n68 comme s'ils n'y avaient jamais prospéré. En vérité, les Thamûd n'ont pas cru en leur Seigneur. Que périssent les Thamûd!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/11",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/11:67",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/11/67-68?translations=31",
-              "label": "Muhammad Hamidullah · 11:67–68"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Hud (11:67-68)",
           "context": {
-            "before": "68 Ils tuèrent la chamelle. Saleh leur dit alors : Attendez trois jours dans vos maisons. C’est une promesse qui ne sera point démentie.\n69 Et des que notre arrêt fut prononcé, nous sauvâmes, par l’effet de notre miséricorde, Saleh et ceux qui avaient cru avec lui, de l’opprobre de ce jour-là. Ton Seigneur est le Fort, le Puissant.",
-            "after": "72 Nos envoyés allèrent vers Abraham, porteurs d’une heureuse nouvelle. Ils lui dirent : Paix ! — Paix ! Répondit-il ; Et il ne fut pas longtemps à apporter un veau rôti.\n73 Et lorsqu’il vit que leurs mains ne touchaient pas même le mets préparé, cela lui déplut, et il conçut de la frayeur. — N’aie pas peur, lui dirent-ils ; nous sommes envoyés vers le peuple de Loth."
+            "before": "65 Ils la tuèrent. Alors, il leur dit: «Jouissez (de vos biens) dans vos demeures pendant trois jours (encore)! Voilà une promesse qui ne sera pas démentie».\n66 Puis, lorsque Notre ordre vint, Nous sauvâmes Sâlih et ceux qui avaient cru avec lui, - par une miséricorde venant de Nous - de l'ignominie de ce jour-là. En vérité, c'est ton Seigneur qui est le Fort, le Puissant.",
+            "after": "69 Et Nos émissaires sont, certes, venus à Abraham avec la bonne nouvelle, en disant: «Salâm!». Il dit: «Salâm!», et il ne tarda pas à apporter un veau rôti.\n70 Puis, lorsqu'il vit que leurs mains ne l'approchaient pas, il fut pris de suspicion à leur égard et ressentit de la peur vis-à-vis d'eux. Ils dirent: «N'aie pas peur, nous sommes envoyés au peuple de Lot»."
           }
         }
       ]

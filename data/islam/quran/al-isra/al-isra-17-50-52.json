@@ -2,7 +2,9 @@
   "id": "islam-quran-al-isra-17-50-52-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Describes resurrection even if people become stones or iron.",
   "explanation": "Those questioning resurrection are told to become stone, iron or something still harder; God will bring them back and call them forth.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "Le voyage nocturne (17:50-52)",
           "book": "Le voyage nocturne",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 17:53-54",
-          "text": "53 Dis-leur : Oui, quand même vous seriez pierre ou fer, ou telle autre chose de celles qui paraissent impossibles à votre esprit. Ils répondront : Et qui nous fera revenir à la vie ? Dis : Celui qui vous a créés la première fois. Alors ils secoueront la tête, et te demanderont : Quand cela aura-t-il lieu ? Dis : Il se peut que cela soit prochainement.\n54 Le jour ou Dieu vous appellera de vos tombeaux, vous lui répondrez en le louant ; il vous semblera n’y avoir demeuré que très-peu de temps.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "50 Dis: «Soyez pierre ou fer.\n51 ou toute autre créature que vous puissiez concevoir.» Ils diront alors: «Qui donc nous fera revenir?» - Dis: «Celui qui vous a créés la première fois». Ils secoueront vers toi leurs têtes et diront: «Quand cela?» Dis: «Il se peut que ce soit proche.\n52 Le jour où Il vous appellera, vous Lui répondrez en Le glorifiant. Vous penserez cependant que vous n'êtes restés [sur terre] que peu de temps!»",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/17",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/17:50",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/17/50-52?translations=31",
-              "label": "Muhammad Hamidullah · 17:50–52"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Isra (17:50-52)",
           "context": {
-            "before": "51 Vois à quoi ils te comparent ; mais ils sont dans l’égarement, et ne sauront retrouver le sentier.\n52 Ils disent : Est-ce que, lorsque nous serons devenus os et cendres, nous serons relevés sous une forme nouvelle ?",
-            "after": "55 Dis à mes serviteurs de ne parler qu’avec douceur, car Satan pourrait semer la discorde entre eux. Satan est l’ennemi déclaré de l’homme.\n56 Votre Seigneur vous connaît ; s’il le veut, il vous fera gouter sa miséricorde, s’il le veut, il vous punira. Nous ne t’avons pas envoyé, ô Mohammed ! pour être leur patron."
+            "before": "48 Vois ce à quoi ils te comparent! Ils s'égarent donc et sont incapables de trouver un chemin (vers la vérité).\n49 Et ils disent: «Quand nous serons ossements et poussière, serons-nous ressuscités en une nouvelle création?»",
+            "after": "53 Et dis à Mes serviteurs d'exprimer les meilleures paroles, car le Diable sème la discorde parmi eux. Le Diable est certes, pour l'homme, un ennemi déclaré.\n54 Votre Seigneur vous connaît mieux. S'Il veut, Il vous fera miséricorde, et s'Il veut, Il vous châtiera. Et Nous ne t'avons pas envoyé pour que tu sois leur protecteur."
           }
         }
       ]

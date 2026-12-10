@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nazi-at-79-37-39-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Assigns hell to those who transgress and prefer worldly life.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les anges qui arrachent les âmes (79:37-39)",
           "book": "Les anges qui arrachent les âmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 79:37-39",
-          "text": "37 Alors tout homme rebelle\n38 Qui a préféré la vie d’ici-bas\n39 Aura l’enfer pour demeure.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "37 Quant à celui qui aura dépassé les limites\n38 et aura préféré la vie présente,\n39 alors, l'Enfer sera son refuge...",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/79",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/79:37",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/79/37-39?translations=31",
-              "label": "Muhammad Hamidullah · 79:37–39"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nazi'at (79:37-39)",
           "context": {
-            "before": "35 Quand l’homme aura réfléchi sur ce qu’il avait fait,\n36 Quand le brasier de l’enfer se montrera à nu à quiconque voit,",
-            "after": "40 Mais celui qui tremblait devant la majesté du Seigneur, et maîtrisait son âme dans ses penchants,\n41 Celui-là aura le paradis pour demeure."
+            "before": "35 le jour où l'homme se rappellera à quoi il s'est efforcé,\n36 l'Enfer sera pleinement visible à celui qui regardera...",
+            "after": "40 Et pour celui qui aura redouté de comparaître devant son Seigneur, et préservé son âme de la passion,\n41 le Paradis sera alors son refuge."
           }
         }
       ]

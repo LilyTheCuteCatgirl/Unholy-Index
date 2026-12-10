@@ -2,7 +2,9 @@
   "id": "islam-quran-al-jathiyah-45-23-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes God leading a person astray and sealing hearing and heart.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’agenouillée (45:23)",
           "book": "L’agenouillée",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 45:22",
-          "text": "Qu’en penses-tu ? Celui qui a fait son dieu de ses passions ; celui que Dieu fait errer sciemment, sur l’ouïe et le cœur duquel il a appose le sceau, dont il a couvert la vue avec un bandeau, qui pourrait diriger un tel homme, après que Dieu l’a égaré ? N’y réfléchirez-vous pas ?",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Vois-tu celui qui prend sa passion pour sa propre divinité? Et Allah l'égare sciemment et scelle son ouïe et son cœur et étend un voile sur sa vue. Qui donc peut le guider après Allah? Ne vous rappelez-vous donc pas?",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/45",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/45:23",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/45/23?translations=31",
-              "label": "Muhammad Hamidullah · 45:23"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Jathiyah (45:23)",
           "context": {
-            "before": "20 Ceux qui font le mal pensent-ils que nous les traiterons à l’égal de ceux qui croient, qui pratiquent le bien, en sorte que la vie et la mort des uns et des autres soient les mêmes ? Qu’ils jugent mal !\n21 Dieu a créé les cieux et la terre en toute vérité ; IL récompensera tout homme selon ses œuvres, et personne ne sera lésé.",
-            "after": "23 Ils disent : Il n’y a point d’autre vie que la vie actuelle. Nous mourons et nous vivons, le temps seul nous anéantit. Ils n’en savent rien, ils ne forment que des suppositions.\n24 Lorsqu’on leur récite nos miracles évidents (nos versets clairs ), que disent-ils ? Ils disent : Faites donc revenir à la vie nos pères, si vous dites la vérité."
+            "before": "21 Ceux qui commettent des mauvaises actions comptent-ils que Nous allons les traiter comme ceux qui croient et accomplissent les bonnes œuvres, dans leur vie et dans leur mort? Comme ils jugent mal!\n22 Et Allah a créé les cieux et la terre en toute vérité et afin que chaque âme soit rétribuée selon ce qu'elle a acquis. Ils ne seront cependant pas lésés.",
+            "after": "24 Et ils dirent: «Il n'y a pour nous que la vie d'ici-bas: nous mourons et nous vivons et seul le temps nous fait périr». Ils n'ont de cela aucune connaissance: ils ne font qu'émettre des conjectures.\n25 Et quand on leur récite Nos versets bien clairs, leur seul argument est de dire: «Faites revenir nos ancêtres si vous êtes véridiques»."
           }
         }
       ]

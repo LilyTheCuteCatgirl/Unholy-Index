@@ -2,7 +2,9 @@
   "id": "islam-quran-maryam-19-2-9-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports Zachariah being promised a son despite his old age and his wife's infertility.",
   "explanation": "Zachariah describes his weakened bones, old age and barren wife. God promises him a son named Yahya and describes the feat as easy.",
   "passages": [
@@ -34,22 +36,23 @@
           "reference": "Marie (19:2-9)",
           "book": "Marie",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 19:1-10 · verset imprimé cité en entier",
-          "text": "1 Kaf. Ha. Ya. Aïn. Sad.. Voici le récit de la miséricorde de ton Seigneur envers son serviteur Zacharie.\n2 Le jour ou il invoqua son Seigneur d’une invocation secrète,\n3 Et dit : Seigneur, mes os affaiblis se dérobent sous moi, et ma tête s’allume de la flamme de la canitie.\n4 Je n’ai jamais été malheureux dans les vœux que je t’ai adressés.\n5 Je crains les miens qui me succéderont. Ma femme est stérile ; donne-moi un héritier qui vienne de toi,\n6 Qui hérite de moi, qui hérite de la famille de Jacob ; Et fais, Ô Seigneur ! qu’il te soit agréable.\n7 - Ô Zacharie ! Nous t’annonçons un fils. Son nom sera Iahia (Jean).\n8 Avant lui, personne n’a porté ce nom.\n9 Zacharie dit : Seigneur ! Comment aurai-je un fils ? Mon épouse est stérile, et moi je suis arrivé a l’âge de décrépitude.\n10 Dieu a dit : Il en sera ainsi. Ton Seigneur a dit : Ceci m’est facile. Je t’ai créé quand tu n’étais rien.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "2 C'est un récit de la miséricorde de ton Seigneur envers Son serviteur Zacharie.\n3 Lorsqu'il invoqua son Seigneur d'une invocation secrète,\n4 et dit: «O mon Seigneur, mes os sont affaiblis et ma tête s'est enflammée de cheveux blancs. [Cependant], je n'ai jamais été malheureux [déçu] en te priant, ô mon Seigneur.\n5 Je crains [le comportement] de mes héritiers, après moi. Et ma propre femme est stérile. Accorde-moi, de Ta part, un descendant\n6 qui hérite de moi et hérite de la famille de Jacob. Et fais qu'il te soit agréable, ô mon Seigneur».\n7 «O Zacharie, Nous t'annonçons la bonne nouvelle d'un fils. Son nom sera Yahya [Jean]. Nous ne lui avons pas donné auparavant d'homonyme».\n8 Et [Zacharie dit]: «O mon Seigneur, comment aurai-je un fils, quand ma femme est stérile et que je suis très avancé en vieillesse?»\n9 [Allah] lui dit: «Ainsi sera-t-il! Ton Seigneur a dit: «Ceci m'est facile. Et avant cela, Je t'ai créé alors que tu n'étais rien».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/19",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/19:2",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/19/2-9?translations=31",
-              "label": "Muhammad Hamidullah · 19:2–9"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Maryam (19:2-9)",
           "context": {
-            "after": "11 Seigneur, donne-moi un signe pour garant de ta promesse. — Ton signe sera celui-ci : Tu ne parleras pas aux hommes pendant trois nuits, quoique bien portant."
+            "before": "1 Kâf, Hâ', Yâ', 'Aîn, Sâd.",
+            "after": "10 «O mon Seigneur, dit [Zacharie], accorde-moi un signe». «Ton signe, dit [Allah,] sera que tu ne pourras pas parler aux gens pendant trois nuits tout en étant bien portant."
           }
         }
       ]

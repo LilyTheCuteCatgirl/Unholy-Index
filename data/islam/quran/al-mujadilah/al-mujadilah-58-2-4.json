@@ -2,7 +2,9 @@
   "id": "islam-quran-al-mujadilah-58-2-4-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["women-rights"],
+  "categories": [
+    "women-rights"
+  ],
   "description": "Regulates a husband's repudiation of his wife through the pre-Islamic zihar formula and prescribes expiation before resuming relations.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La plaideuse (58:2-4)",
           "book": "La plaideuse",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 58:2-5",
-          "text": "2 Ceux d’entre vous qui répudient leurs femmes en disant qu’ils les regarderont comme leurs mères (elles ne sont pas leurs mères ; leurs mères sont celles qui les ont enfantés), profèrent une parole blâmable et une fausseté.\n3 Certes, Dieu est porté au pardon et à l’indulgence,\n4 Ceux qui répudient leurs femmes avec la formule de séparation perpétuelle et reviennent ensuite sur leur parole, affranchiront un esclave avant qu’il y ait une nouvelle cohabitation entre les deux époux divorcés. C’est ainsi qu’on vous le prescrit, et Dieu est Instruit de ce que vous faites.\n5 Celui qui ne trouvera point de captif à racheter, jeûnera deux mois de suite avant qu’il y ait cohabitation entre les deux époux divorcés, et s’il ne peut supporter ce jeûne, il nourrira soixante pauvres. On vous le commande, afin que vous croyiez en Dieu et à son envoyé. Ce sont les commandements de Dieu. Un supplice douloureux est réservé aux infidèles.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "2 Ceux d'entre vous qui répudient leurs femmes, en déclarant qu'elles sont pour eux comme le dos de leurs mères. alors qu'elles ne sont nullement leurs mères, car ils n'ont pour mères que celles qui les ont enfantés. Ils prononcent certes une parole blâmable et mensongère. Allah cependant est Indulgent et Pardonneur.\n3 Ceux qui comparent leurs femmes au dos de leurs mères puis reviennent sur ce qu'ils ont dit, doivent affranchir un esclave avant d'avoir aucun contact [conjugal] avec leur femme. C'est ce dont on vous exhorte. Et Allah est Parfaitement Connaisseur de ce que vous faites\n4 Mais celui qui n'en trouve pas les moyens doit jeûner alors deux mois consécutifs avant d'avoir aucun contact [conjugal] avec sa femme. Mais s'il ne peut le faire non plus, alors qu'il nourrisse soixante pauvres. Cela, pour que vous croyiez en Allah et en Son messager. Voilà les limites imposées par Allah. Et les mécréants auront un châtiment douloureux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/58",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/58:2",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/58/2-4?translations=31",
-              "label": "Muhammad Hamidullah · 58:2–4"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mujadilah (58:2-4)",
           "context": {
-            "before": "1 Dieu a entendu les paroles de celle QUI A PLAIDÉ chez toi contre son mari et qui a élevé des plaintes vers Dieu. Il a entendu vos entretiens, car Dieu entend et voit tout.",
-            "after": "6 Ceux qui luttent contre Dieu et contre son envoyé seront culbutés comme ont été culbutés ceux qui les ont précédé. Or, nous avons déjà fait descendre des signes évidents de notre pouvoir et le supplice ignominieux est seul réservé aux infidèles,"
+            "before": "1 Allah a bien entendu la parole de celle qui discutait avec toi à propos de son époux et se plaignait à Allah. Et Allah entendait votre conversation, car Allah est Audient et Clairvoyant.",
+            "after": "5 Ceux qui s'opposent à Allah et à Son messager seront culbutés comme furent culbutés leurs devanciers. Nous avons déjà fait descendre des preuves explicites, et les mécréants auront un châtiment avilissant,\n6 le jour où Allah les ressuscitera tous, puis les informera de ce qu'ils ont fait Allah l'a dénombré et ils l'auront oublié. Allah est témoin de toute chose."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tur-52-11-16-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes deniers being driven into hell and told that patience will not change their punishment.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le mont Sinaï (52:11-16)",
           "book": "Le mont Sinaï",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 52:11-16",
-          "text": "11 Ce jour-là, malheur à ceux qui accusent les apôtres d’imposture.\n12 Qui sont plongés dans les choses vaines.\n13 Ce jour-là ils seront précipités dans le feu de la géhenne.\n14 C’est le feu que vous avez traité de mensonge, leur dira-t-on.\n15 Est-ce un enchantement ou bien ne voyez-vous rien ?\n16 Chauffez-vous à ce feu. Supportez-le patiemment ou ne le supportez pas, l’effet en sera égal pour vous. Vous êtes rétribués de ce que vous avez fait.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "11 Ce jour-là, malheur à ceux qui traitent (les signes d'Allah) de mensonges,\n12 ceux qui s'ébattent dans des discours frivoles\n13 le jour où ils seront brutalement poussés au feu de l'Enfer:\n14 Voilà le feu que vous traitiez de mensonge.\n15 Est-ce que cela est de la magie? Ou bien ne voyez-vous pas clair?\n16 Brûlez dedans! Supportez ou ne supportez pas, ce sera égal pour vous: vous n'êtes rétribués que selon ce que vous faisiez.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/52",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/52:11",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/52/11-16?translations=31",
-              "label": "Muhammad Hamidullah · 52:11–16"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tur (52:11-16)",
           "context": {
-            "before": "10 Les montagnes marcheront d’une marche réelle,",
-            "after": "17 Ceux qui craignaient Dieu seront dans les jardins et dans les délices,"
+            "before": "10 et les montagnes se mettront en marche.",
+            "after": "17 Les pieux seront dans des Jardins et dans des délices,"
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-a-raf-7-107-108-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports Moses's staff becoming a serpent and his hand becoming white before spectators.",
   "explanation": "Moses throws down his staff, which becomes a visible serpent. He then brings out his hand, which appears white to those watching.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "El-araf (7:107-108)",
           "book": "El-araf",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 7:104-105",
-          "text": "104 Moïse jeta sa baguette, et tout d’un coup elle se changea en serpent très distinctement.\n105 Moïse tira sa main de son sein, et la voilà toute blanche aux yeux des spectateurs.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "107 Il jeta son bâton et voilà que c'était un serpent évident.\n108 Et il sortit sa main et voilà qu'elle était blanche (éclatante), pour ceux qui regardaient.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:107",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/7/107-108?translations=31",
-              "label": "Muhammad Hamidullah · 7:107–108"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-A'raf (7:107-108)",
           "context": {
-            "before": "102 Moïse dit à Pharaon : Je suis l’envoyé de Dieu, maître de l’univers.\n103 Il est juste que je ne dise de Dieu que la pure vérité. Je viens chez vous pour opérer un prodige éclatant ; laissent partir avec moi les enfants d’Israël. — Puisque tu es venu, dit Pharaon, pour opérer un prodige, fais-nous le voir, si tu es véridique.",
-            "after": "106 Les grands du peuple de Pharaon s’écrièrent : C’est un magicien habile !\n107 Il veut vous faire sortir de votre pays, dit Pharaon : Que pensez -vous qu’il faille faire ?"
+            "before": "105 je ne dois dire sur Allah que la vérité. Je suis venu à vous avec une preuve de la part de votre Seigneur. Laisse donc partir avec moi les Enfants d'Israël.»\n106 «Si tu es venu avec un miracle, dit (Pharaon,) apporte-le donc, si tu es du nombre des véridiques.»",
+            "after": "109 Les notables du peuple de Pharaon dirent: «Voilà, certes, un magicien chevronné.\n110 Il veut vous expulser de votre pays.» - «Alors, que commandez-vous?»"
           }
         }
       ]

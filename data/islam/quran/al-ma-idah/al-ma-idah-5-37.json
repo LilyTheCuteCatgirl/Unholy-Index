@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-idah-5-37-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes lasting punishment in the Fire for those who disbelieve.",
   "passages": [
     {
@@ -28,20 +30,24 @@
           "reference": "La Table (5:37)",
           "book": "La Table",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 5:41",
-          "text": "Ils voudraient sortir du feu, mais ils n’en sortiront jamais. Le châtiment qui leur est réservé est éternel,",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ils voudront sortir du Feu, mais ils n'en sortiront point. Et ils auront un châtiment permanent.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
-              "label": "Kazimirski — Wikisource"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:37",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'idah (5:37)"
         }
       ],
-      "explanation": "Le verset précédent désigne ceux qui ne croient pas. L’édition française emploie une numérotation différente."
+      "explanation": "Le verset précédent désigne ceux qui ne croient pas."
     }
   },
-  "explanation": "The preceding verse identifies those who disbelieve. The French edition uses different verse numbering."
+  "explanation": "The preceding verse identifies those who disbelieve."
 }

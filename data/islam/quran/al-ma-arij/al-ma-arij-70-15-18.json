@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-arij-70-15-18-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes fire stripping skin and summoning those who turned away and hoarded wealth.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les degrés (70:15-18)",
           "book": "Les degrés",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 70:15-18",
-          "text": "15 Point du tout, — car le feu de l’enfer,\n16 Saisissant par les crânes,\n17 Revendiquera tout homme qui tournait le dos et s’en allait,\n18 Qui thésaurisait et se montrait avare.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "15 Mais rien [ne le sauvera]. [L'Enfer] est un brasier\n16 arrachant brutalement la peau du crâne.\n17 Il appellera celui qui tournait le dos et s'en allait,\n18 amassait et thésaurisait.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/70",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/70:15",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/70/15-18?translations=31",
-              "label": "Muhammad Hamidullah · 70:15–18"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'arij (70:15-18)",
           "context": {
-            "before": "14 Au prix de tous ceux qui sont sur la terre. Il désirera être sauvé.",
-            "after": "19 L’homme a été créé avide,"
+            "before": "14 et tout ce qui est sur la terre, tout, qui pourrait le sauver.",
+            "after": "19 Oui, l'homme a été créé instable [très inquiet];"
           }
         }
       ]

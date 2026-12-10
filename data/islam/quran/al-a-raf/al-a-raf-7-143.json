@@ -2,7 +2,9 @@
   "id": "islam-quran-al-a-raf-7-143-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports God manifesting himself to a mountain, causing it to crumble and Moses to faint.",
   "explanation": "Moses asks to see God. When God manifests himself to the mountain, the mountain crumbles and Moses falls unconscious.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "El-araf (7:143)",
           "book": "El-araf",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 7:139-140",
-          "text": "139 Lorsque Moïse arriva à l’heure convenue et que Dieu lui eut parlé, il dit à Dieu : Seigneur, montre-toi à moi, afin que je te contemple. — Tu ne me verras pas, reprit Dieu : regarde plutôt la montagne ; si elle reste immobile à sa place, tu me verras. Et lorsque Dieu se manifesta sur la montagne, il la réduisit en poussière. Moïse tomba évanoui la face contre terre.\n140 Revenu à lui, il s’écria : Gloire à toi ! Je retourne à toi pénétré de repentir, et je suis le premier des croyants.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et lorsque Moïse vint à Notre rendez-vous et que son Seigneur lui eut parlé, il dit: «O mon Seigneur, montre Toi à moi pour que je Te voie!» Il dit: «Tu ne Me verras pas; mais regarde le Mont: s'il tient en sa place, alors tu Me verras.» Mais lorsque son Seigneur Se manifesta au Mont, Il le pulvérisa, et Moïse s'effondra foudroyé. Lorsqu'il se fut remis, il dit: «Gloire à Toi! A Toi je me repens; et je suis le premier des croyants».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:143",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/7/143?translations=31",
-              "label": "Muhammad Hamidullah · 7:143"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-A'raf (7:143)",
           "context": {
-            "before": "137 Souvenez-vous que nous vous avons délivrés des gens de Pharaon, qui vous accablaient de maux ; qui tuaient vos enfants mâles et n’épargnaient que vos filles. C’était une dure épreuve de la part de votre Seigneur.\n138 Nous donnâmes à Moïse un rendez-vous pour trente nuits, et nous les complétâmes par dix autres nuits, en sorte que le temps de son entretien avec Dieu fut de quarante nuits. Moïse dit alors à son frère Aaron : Remplace-moi auprès de mon peuple, agis avec justice, et ne suis point le sentier des méchants.",
-            "after": "141 O Moïse ! Dit le Seigneur, je t’ai choisi de préférence à tous les hommes pour porter mes messages et ma parole. Prends ce que je te donne, et sois reconnaissant.\n142 Nous avons tracé pour lui, sur des tables, des commandements sur toutes les matières et des explications détaillées de toutes choses. Reçois-les avec fermeté, et commande à ton peuple de les observer de son mieux. Je vous montrerai le séjour des criminels."
+            "before": "141 (Rappelez-vous) le moment où Nous vous sauvâmes des gens de Pharaon qui vous infligeaient le pire châtiment. Ils massacraient vos fils et laissaient vivre vos femmes. C'était là une terrible épreuve de la part de votre Seigneur.\n142 Et Nous donnâmes à Moïse rendez-vous pendant trente nuits, et Nous les complétâmes par dix, de sorte que le temps fixé par son Seigneur se termina au bout de quarante nuits. Et Moïse dit à Aaron son frère: «Remplace-moi auprès de mon peuple, et agis en bien, et ne suis pas le sentier des corrupteurs».",
+            "after": "144 Et (Allah) dit: «O Moïse, Je t'ai préféré à tous les hommes, par Mes messages et par Ma parole. Prends donc ce que Je te donne, et sois du nombre des reconnaissants».\n145 Et Nous écrivîmes pour lui, sur les tablettes, une exhortation concernant toute chose, et un exposé détaillé de toute chose. «Prends-les donc fermement et commande à ton peuple d'en adopter le meilleur. Bientôt Je vous ferai voir la demeure des pervers."
           }
         }
       ]

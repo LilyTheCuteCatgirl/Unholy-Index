@@ -2,7 +2,9 @@
   "id": "islam-quran-saba-34-12-13-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["absurd-claim"],
+  "categories": [
+    "absurd-claim"
+  ],
   "description": "Reports wind transporting Solomon and jinn constructing objects under his authority.",
   "explanation": "The wind covers a month's journey in the morning and another in the evening. Jinn work for Solomon, making structures, statues and vessels.",
   "passages": [
@@ -34,23 +36,23 @@
           "reference": "Saba (34:12-13)",
           "book": "Saba",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 34:11-12",
-          "text": "11 Nous assujettîmes le vent à Salomon. Il soufflait un mois le matin et un mois le soir. Nous fîmes couler pour lui une fontaine d’airain. Les génies travaillaient sous ses yeux, par la permission du Seigneur, et quiconque s’écartait de nos ordres était livré au supplice du brasier ardent.\n12 Ils exécutaient pour lui tous les travaux qu’il voulait, des palais, des statues, des plateaux larges comme des bassins, des chaudrons solidement étayés. O famille de David ! rendez-nous des actions de grâces. Qu’il y a peu d’hommes reconnaissants parmi mes serviteurs !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "12 Et à Salomon (Nous avons assujetti) le vent, dont le parcours du matin équivaut à un mois (de marche) et le parcours du soir, un mois aussi. Et pour lui Nous avons fait couler la source de cuivre. Et parmi les djinns il y en a qui travaillaient sous ses ordres, par permission de son Seigneur. Quiconque d'entre eux, cependant, déviait de Notre ordre, Nous lui faisions goûter au châtiment de la fournaise.\n13 Ils exécutaient pour lui ce qu'il voulait: sanctuaires, statues, plateaux comme des bassins, et marmites bien ancrées. - «O famille de David, œuvrez par gratitude», alors qu'il y a eu peu de Mes serviteurs qui sont reconnaissants.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/34",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/34:12",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/34/12-13?translations=31",
-              "label": "Muhammad Hamidullah · 34:12–13"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Saba (34:12-13)",
           "context": {
-            "before": "9 Ne voient-ils pas ce qui est devant eux et derrière eux ? le ciel et la terre ? Si nous voulions, nous pourrions les faire engloutir par la terre entr’ouverte, ou faire tomber sur leurs têtes un fragment du ciel. Dans ceci il y a un signe pour tout serviteur de Dieu capable de se convertir.\n10 Nous avons accordé à David un don qui venait de nous (le talent de chanter). Nous dîmes : O montagnes et oiseaux ! alternez avec lui dans ses chants. Nous avons amolli le fer entre ses mains, et lui dîmes : Fais-en des cottes de mailles complètes, et observe bien la proportion des mailles. Faites le bien, car je vois vos actions.",
-            "after": "13 Et lorsque nous décrétâmes qu’il mourût, ce fut un reptile de la terre qui l’apprit le premier à tous : il avait rongé son bâton qui soutenait le cadavre ; et quand celui-ci tomba, les génies reconnurent que, s’ils avaient pénétré le mystère, ils ne seraient pas restés aussi longtemps dans cette peine avilissante\n14 Les habitants de SABA avaient, dans le pays qu’ils habitaient, un signe d’avertissement : deux jardins, à droite et à gauche. Nous leur dîmes : Mangez de la nourriture que vous donne votre Seigneur ; rendez-lui des actions de grâces. Vous avez une contrée charmante et un Seigneur indulgent."
+            "before": "10 Nous avons certes accordé une grâce à David de Notre part. O montagnes et oiseaux, répétez avec lui (les louanges d'Allah). Et pour lui, Nous avons amolli le fer,\n11 (en lui disant): «Fabrique des cottes de mailles complètes et mesure bien les mailles». Et faites le bien. Je suis Clairvoyant sur ce que vous faites.",
+            "after": "14 Puis, quand Nous décidâmes sa mort, il n'y eut pour les avertir de sa mort que la «bête de terre», qui rongea sa canne. Puis lorsqu'il s'écroula, il apparut de toute évidence aux djinns que s'ils savaient vraiment l'inconnu, ils ne seraient pas restés dans le supplice humiliant [de la servitude].\n15 Il y avait assurément, pour la tribu de Saba' un Signe dans leurs habitat: deux jardins, l'un à droite et l'autre à gauche. «Mangez de ce que votre Seigneur vous a attribué, et soyez-Lui reconnaissants: une bonne contrée et un Seigneur Pardonneur»."
           }
         }
       ]

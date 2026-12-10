@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nur-24-4-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["cruel-and-disproportionate-punishments"],
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
   "description": "Prescribes eighty lashes for accusing chaste women of sexual misconduct without producing four witnesses.",
   "passages": [
     {
@@ -32,23 +34,27 @@
           "reference": "La lumière (24:4)",
           "book": "La lumière",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 24:4",
-          "text": "Ceux qui portent des accusations contre des femmes honnêtes, sans pouvoir produire quatre témoins, seront punis de quatre-vingts coups de fouet ; au surplus, vous n’admettrez jamais leur témoignage en quoi que ce soit, car ce sont des méchants ;",
+          "version": "Muhammad Hamidullah · Tanzil (2011) / Quran.com (variantes fournies)",
+          "text": "Et ceux qui lancent des accusations contre des femmes chastes sans produire par la suite quatre témoins, fouettez-les de quatre-vingts coups de fouet, et n'acceptez plus jamais leur témoignage. Et ceux-là sont les pervers,",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/24",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/24:4",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/24/4?translations=31",
-              "label": "Muhammad Hamidullah · 24:4"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            },
+            {
+              "url": "https://quran.com/fr/24/2?translations=31",
+              "label": "Quran.com · Hamidullah 24:2 (texte fourni)"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nur (24:4)",
           "context": {
-            "before": "2 Vous infligerez à l’homme et à la femme adultères cent coups de fouet à chacun. Que la compassion ne vous entrave pas dans l’accomplissement de ce précepte de Dieu, si vous croyez en Dieu et au jour dernier. Que le supplice ait lieu en présence d’un certain nombre de croyants.\n3 Un homme adultère ne doit épouser qu’une femme adultère ou une idolâtre, et une femme adultère ne doit épouser qu’un homme adultère ou un idolâtre. Ces alliances sont interdites aux croyants.",
-            "after": "5 A moins qu’ils ne se repentent de leur méfait et ne se conduisent exemplairement ; car Dieu est indulgent et miséricordieux.\n6 Ceux qui accuseront leurs femmes et qui n’auront d’autres témoins à produire qu’eux-mêmes, jureront quatre fois devant Dieu qu’ils disent la vérité,"
+            "before": "2 La fornicatrice et le fornicateur, fouettez-les chacun de cent coups de fouet ! Et ne soyez point pris de pitié pour eux dans l’exécution de la loi d’Allah - si vous croyez en Allah et au Jour Dernier. Et qu’un groupe de croyants assiste à leur punition.\n3 Le fornicateur n'épousera qu'une fornicatrice ou une associatrice. Et la fornicatrice ne sera épousée que par un fornicateur ou un associateur; et cela a été interdit aux croyants.",
+            "after": "5 à l'exception de ceux qui, après cela, se repentent et se réforment, car Allah est Pardonneur et Miséricordieux.\n6 Et quant à ceux qui lancent des accusations contre leurs propres épouses, sans avoir d'autres témoins qu'eux-mêmes, le témoignage de l'un d'eux doit être une quadruple attestation par Allah qu'il est du nombre des véridiques,"
           }
         }
       ]

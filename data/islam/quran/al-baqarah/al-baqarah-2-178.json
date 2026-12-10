@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-178-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["slavery"],
+  "categories": [
+    "slavery"
+  ],
   "description": "The verse prescribes retaliation for murder and distinguishes free people, enslaved people and women. It also provides for payment when the victim’s family grants forgiveness.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:178)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:173-174",
-          "text": "173 Ô croyants ! la peine du talion vous est prescrite pour le meurtre. Un homme libre pour un homme libre, un esclave pour un esclave, et une femme pour une femme. Celui auquel une remise de cette peine (du talion) sera faite par son frère doit être traité avec humanité, et il doit à son tour s’acquitter généreusement envers celui qui lui fait une remise.\n174 C’est un adoucissement de la part de votre Seigneur et une faveur de sa miséricorde ; mais quiconque se rendra coupable encore une fois d’un crime pareil sera livré à un châtiment douloureux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O les croyants! On vous a prescrit le talion au sujet des tués: homme libre pour homme libre, esclave pour esclave, femme pour femme. Mais celui à qui son frère aura pardonné en quelque façon doit faire face à une requête convenable et doit payer des dommages de bonne grâce. Ceci est un allègement de la part de votre Seigneur, et une miséricorde. Donc, quiconque après cela transgresse, aura un châtiment douloureux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:178",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/178?translations=31",
-              "label": "Muhammad Hamidullah · 2:178"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:178)",
           "context": {
-            "before": "171 Ils y seront condamnés, parce que Dieu a envoyé un livre vrai, et que ceux qui disputent à son sujet forment une scission qui les met bien loin de la vérité.\n172 La piété ne consiste point à tourner vos visages du côté du levant ou du couchant. Pieux est celui qui croit en Dieu et au jour dernier, aux anges et au Livre, aux prophètes, qui, pour l’amour de Dieu donne de son avoir à ses proches, aux orphelins, aux pauvres, aux voyageurs et à ceux qui demandent ; qui rachète les captifs, qui observe la prière, qui fait l’aumône, remplit les engagements qu’il contracte, qui est patient dans l’adversité, dans les temps durs et dans les temps de violences. Ceux-là sont justes et craignent le Seigneur.",
-            "after": "175 Dans la loi du talion est votre vie, Ô hommes doués d’intelligence ! Peut-être finirez-vous par craindre Dieu.\n176 Il vous est prescrit que lorsqu’un d’entre vous est près de mourir, il doit laisser par testament quelque bien à ses père et mère et à ses proches d’une manière généreuse. C’est un devoir pour ceux qui craignent Dieu."
+            "before": "176 C'est ainsi, car c'est avec la vérité qu'Allah a fait descendre le Livre; et ceux qui s'opposent au sujet du Livre sont dans une profonde divergence.\n177 La bonté pieuse ne consiste pas à tourner vos visages vers le Levant ou le Couchant. Mais la bonté pieuse est de croire en Allah, au Jour dernier, aux Anges, au Livre et aux prophètes, de donner de son bien, quelqu'amour qu'on en ait, aux proches, aux orphelins, aux nécessiteux, aux voyageurs indigents et à ceux qui demandent l'aide et pour délier les jougs, d'accomplir la Salât et d'acquitter la Zakât. Et ceux qui remplissent leurs engagements lorsqu'ils se sont engagés, ceux qui sont endurants dans la misère, la maladie et quand les combats font rage, les voilà les véridiques et les voilà les vrais pieux!",
+            "after": "179 C'est dans le talion que vous aurez la préservation de la vie, ô vous doués d'intelligence, ainsi atteindrez-vous la piété.\n180 On vous a prescrit, quand la mort est proche de l'un de vous et s'il laisse des biens, de faire un testament en règle en faveur de ses père et mère et de ses plus proches. C'est un devoir pour les pieux."
           }
         }
       ]

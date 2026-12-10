@@ -2,7 +2,9 @@
   "id": "islam-quran-al-qasas-28-76-81-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "God causes the earth to swallow Qarun and his home after his arrogance.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’histoire ou les aventures (28:76-81)",
           "book": "L’histoire ou les aventures",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 28:76-81",
-          "text": "76 Karoun était du peuple de Moïse ; mais il agissait iniquement envers ses concitoyens. Nous lui avions donné tant de trésors, que leurs clefs auraient pu à peine être portées par une troupe d’hommes robustes. Ses concitoyens lui disaient ; Ne te glorifie pas de tes trésors, car Dieu n’aime point les glorieux.\n77 Cherche à gagner, avec les biens que Dieu t’a donnés, le séjour de l’autre monde ; n’oublie point ta quote-part dans ce monde, et sois bienfaisant envers les autres comme Dieu l’a été envers toi ; garde-toi de commettre des excès sur la terre, car Dieu n’aime point ceux qui commettent des excès.\n78 — Ce que j’ai, je l’ai obtenu par la science que je possède seul. — Ne savait-il pas que Dieu avait déjà détruit avant lui tant de générations d’hommes plus redoutables par leur force et plus considérables par leur nombre ?\n79 Karoun s’avançait vers le peuple avec pompe. Ceux qui n’ambitionnaient que les biens de ce monde disaient : Plût à Dieu que nous eussions des richesses comme Karoun ! Il a une fortune immense.\n80 Mais ceux qui avaient reçu la science leur disaient : Malheureux ! la récompense de Dieu est préférable pour celui qui croit et fait le bien ; mais ceux qui souffriront avec patience l’obtiendront seuls.\n81 Nous ordonnâmes que la terre l’engloutît, lui et son palais. La multitude de ses gens n’a pu le secourir contre Dieu, et il sera privé de tout secours.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "76 En vérité, Coré [Karoûn] était du peuple de Moïse mais il était empli de violence envers eux. Nous lui avions donné des trésors dont les clefs pesaient lourd à toute une bande de gens forts. Son peuple lui dit: «Ne te réjouis point. Car Allah n'aime pas les arrogants.\n77 Et recherche à travers ce qu'Allah t'a donné, la Demeure dernière. Et n'oublie pas ta part en cette vie. Et sois bienfaisant comme Allah a été bienfaisant envers toi. Et ne recherche pas la corruption sur terre. Car Allah n'aime point les corrupteurs».\n78 Il dit: «C'est par une science que je possède que ceci m'est venu». Ne savait-il pas qu'avant lui Allah avait fait périr des générations supérieures à lui en force et plus riches en biens? Et les criminels ne seront pas interrogés sur leurs péchés»!\n79 Il sortit à son peuple dans tout son apparat. Ceux qui aimaient la vie présente dirent: «Si seulement nous avions comme ce qui a été donné à Coré. Il a été doté, certes, d'une immense fortune».\n80 Tandis que ceux auxquels le savoir a été donné dirent: «Malheur à vous! La récompense d'Allah est meilleure pour celui qui croit et fait le bien». Mais elle ne sera reçue que par ceux qui endurent.\n81 Nous fîmes donc que la terre l'engloutît, lui et sa maison. Aucun clan en dehors d'Allah ne fut là pour le secourir, et il ne pût se secourir lui-même.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/28",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/28:76",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/28/76-81?translations=31",
-              "label": "Muhammad Hamidullah · 28:76–81"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Qasas (28:76-81)",
           "context": {
-            "before": "75 Nous ferons venir un témoin de chaque nation, et nous dirons : Apportez vos preuves. Et ils sauront que la vérité n’est qu’avec Dieu ; les dieux qu’ils avaient inventés disparaîtront.",
-            "after": "82 Ceux qui, la veille, désiraient être à sa place, disaient le lendemain : Dieu verse à pleines mains ses trésors à qui il veut, ou les départit dans une certaine mesure. Sans la faveur de Dieu, nous aurions été engloutis par la terre."
+            "before": "75 Cependant, Nous ferons sortir de chaque communauté un témoin, puis Nous dirons: «Apportez votre preuve décisive». Ils sauront alors que la Vérité est à Allah; et que ce qu'ils avaient inventé les a abandonnés.",
+            "after": "82 Et ceux qui, la veille, souhaitaient d'être à sa place, se mirent à dire: «Ah! Il est vrai qu'Allah augmente la part de qui Il veut, parmi Ses serviteurs, ou la restreint. Si Allah ne nous avait pas favorisés, Il nous aurait certainement fait engloutir. Ah! Il est vrai que ceux qui ne croient pas ne réussissent pas»."
           }
         }
       ]

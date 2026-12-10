@@ -2,7 +2,9 @@
   "id": "islam-quran-al-kahf-18-86-absurdity",
   "type": "absurdity",
   "religion": "islam",
-  "categories": ["scientific-error"],
+  "categories": [
+    "scientific-error"
+  ],
   "description": "Describes a traveler reaching the setting place of the sun and finding it setting in a spring.",
   "explanation": "The passage describes Dhul-Qarnayn finding the sun setting in a muddy or hot spring, depending on the reading. The sun is a star approximately 150 million kilometers from Earth and does not physically enter a terrestrial spring.",
   "sources": [
@@ -40,23 +42,23 @@
           "reference": "La caverne (18:86)",
           "book": "La caverne",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 18:84-85",
-          "text": "84 Il marcha jusqu’à ce qu’il fût arrivé au couchant du soleil ; il vit le soleil se coucher dans une fontaine boueuse ; auprès d’elle il trouva établis une peuplade.\n85 Nous lui dîmes : O Dhoul’Karneïn ! tu peux châtier ce peuple, ou le traiter avec générosité.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et quand il eut atteint le Couchant, il trouva que le soleil se couchait dans une source boueuse, et, auprès d'elle il trouva une peuplade [impie]. Nous dîmes: «O Dûl-Qarnayn! ou tu les châties, ou tu uses de bienveillance à leur égard».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/18",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/18:86",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/18/86?translations=31",
-              "label": "Muhammad Hamidullah · 18:86"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Kahf (18:86)",
           "context": {
-            "before": "82 On t’interrogera, ô Mohammed ! au sujet de Dhoul’Karneïn. Réponds : Je vais vous raconter son histoire.\n83 Nous affermîmes sa puissance sur la terre, et nous lui donnâmes les moyens d’accomplir tout ce qu’il désirait, et il suivit une route.",
-            "after": "86 — Nous châtierons répondit-il, tout homme impie ; ensuite nous le livrerons à Dieu, qui lui fera subir un supplice affreux.\n87 Mais quiconque aura cru et pratiqué le bien obtiendra une belle récompense, et nous ne lui donnerons que des ordres faciles à exécuter."
+            "before": "84 Vraiment, Nous avons affermi sa puissance sur terre, et Nous lui avons donné libre voie à toute chose.\n85 Il suivit donc une voie.",
+            "after": "87 Il dit: «Quant à celui qui est injuste, nous le châtierons; ensuite il sera ramené vers son Seigneur qui le punira d'un châtiment terrible.\n88 Et quant à celui qui croit et fait bonne œuvre, il aura, en retour, la plus belle récompense. Et nous lui donnerons des ordres faciles à exécuter»."
           }
         }
       ]

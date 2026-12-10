@@ -2,7 +2,10 @@
   "id": "islam-quran-as-sajdah-32-13-14-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty", "hell-and-eternal-punishment"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty",
+    "hell-and-eternal-punishment"
+  ],
   "description": "God could guide every soul but decrees filling hell with humans and jinn.",
   "passages": [
     {
@@ -32,23 +35,23 @@
           "reference": "L’adoration (32:13-14)",
           "book": "L’adoration",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 32:13-14",
-          "text": "13 Si nous avions voulu, nous aurions donné à toute âme la direction de son chemin ; mais ma parole immuable a été celle-ci : Je remplirai la géhenne d’hommes et de génies ensemble.\n14 Goûtez la récompense de votre oubli de la comparution de ce jour. Nous aussi nous vous avons oubliés. Goûtez le supplice éternel pour prix de vos actions.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "13 «Si Nous voulions, Nous apporterions à chaque âme sa guidée. Mais la parole venant de Moi doit être réalisée: «J'emplirai l'Enfer de djinns et d'hommes réunis».\n14 «Goûtez donc! Pour avoir oublié la rencontre de votre jour que voici. Nous aussi Nous vous avons oubliés. Goûtez au châtiment éternel pour ce que vous faisiez».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/32",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/32:13",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/32/13-14?translations=31",
-              "label": "Muhammad Hamidullah · 32:13–14"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "As-Sajdah (32:13-14)",
           "context": {
-            "before": "11 Dis-leur : L’ange de la mort, qui est chargé de vous, vous recueillera, puis vous retournerez à Dieu..\n12 Si tu pouvais voir comme les coupables baisseront leurs têtes devant leur Seigneur 1 Ils s’écrieront : Seigneur, nous avons vu et nous avons entendu. Laisse-nous retourner sur la terre, nous ferons le bien ; maintenant nous croyons fermement.",
-            "after": "15 Ceux-là croient à nos miracles qui, lorsqu’on en fait mention, se prosternent en signe d’ADORATION et chantent les louanges de leur Seigneur, exempts de tout orgueil ;\n16 Dont les flancs se dressent de leurs couches pour invoquer leur Seigneur, par crainte et par désir ; qui distribuent en aumônes les dons que nous leur avons accordés."
+            "before": "11 Dis: «L'Ange de la mort qui est chargé de vous, vous fera mourir. Ensuite, vous serez ramenés vers Votre Seigneur».\n12 Si tu voyais alors les criminels [comparaître], têtes basses devant leur Seigneur! «Notre Seigneur, Nous avons vu et entendu, renvoie-nous donc afin que nous puissions faire du bien; nous croyons [maintenant] avec certitude».",
+            "after": "15 Seuls croient en Nos versets ceux qui, lorsqu'on les leur rappelle, tombent prosternés et, par des louanges à leur Seigneur, célèbrent Sa gloire et ne s'enflent pas d'orgueil.\n16 Ils s'arrachent de leurs lits pour invoquer leur Seigneur, par crainte et espoir; et ils font largesse de ce que Nous leur attribuons."
           }
         }
       ]

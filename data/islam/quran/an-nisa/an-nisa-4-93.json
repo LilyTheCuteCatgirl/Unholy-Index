@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-93-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens enduring hell, divine anger and curse for intentionally killing a believer.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:93)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:95",
-          "text": "Celui qui tuera un croyant volontairement aura l’enfer pour récompense ; il y demeurera éternellement. Dieu, irrité contre lui, le maudira et le condamnera à un supplice terrible.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Quiconque tue intentionnellement un croyant, Sa rétribution alors sera l'Enfer, pour y demeurer éternellement. Allah l'a frappé de Sa colère, l'a maudit et lui a préparé un énorme châtiment.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:93",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/93?translations=31",
-              "label": "Muhammad Hamidullah · 4:93"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:93)",
           "context": {
-            "before": "93 Vous en trouverez d’autres qui chercheront à gagner également votre confiance et celle de leur nation. Chaque fois qu’ils retourneront au désordre, ils seront défaits. S’ils ne se mettent pas à l’écart, s’ils ne vous offrent pas la paix et ne s’abstiennent pas de vous combattre, saisissez-les et mettez-les à mort partout où vous les trouverez. Nous vous donnons sur eux un pouvoir absolu.\n94 Pourquoi un croyant tuerait-il un autre croyant, sauf si c’est involontairement ? Celui qui en tuera un involontairement sera tenu d’affranchir un esclave croyant et de payer à la famille du mort le prix du sang fixé par la loi, à moins que la famille ne fasse convertir cette somme en aumône. Pour la mort d’un croyant d’une nation ennemie, on donnera la liberté à un esclave croyant. Pour la mort d’un individu d’une nation alliée, on affranchira un esclave croyant, et on payera à la famille du mort la somme prescrite. Celui qui ne trouvera pas d’esclave à racheter jeûnera deux mois de suite. Voilà les expiations établies par Dieu le savant, le sage.",
-            "after": "96 Ô croyants ! Lorsque vous entrez en campagne pour la guerre sainte, informez-vous avec exactitude ; ne dites pas à celui que vous rencontrerez et qui tous adressera le salut : Tu n’es pas un croyant ; ne le dites pas par convoitise des biens accidentels de ce monde. Dieu possède des richesses infinies. Telle a été votre conduite passée. Le ciel vous l’a pardonnée. Informez-vous donc avec exactitude avant d’agir. Dieu est instruit de toutes vos actions.\n97 Les fidèles qui resteront dans leurs foyers sans y être contraints par la nécessité ne seront pas traités comme ceux qui combattront dans le sentier de Dieu, avec le sacrifice de leurs biens et de leurs personnes. Dieu a assigné à ceux-ci un rang plus élevé qu’à ceux-là ; il a fait de belles promesses à tous ; mais il a destiné aux combattants une récompense plus grande qu’à ceux qui restent dans leurs foyers ;"
+            "before": "91 Vous en trouverez d'autres qui cherchent à avoir votre confiance, et en même temps la confiance de leur propre tribu. Toutes les fois qu'on les pousse vers l'Association, (l'idolâtrie) ils y retombent en masse. (Par conséquent,) s'ils ne restent pas neutres à votre égard, ne vous offrent pas la paix et ne retiennent pas leurs mains (de vous combattre), alors, saisissez-les et tuez les où que vous les trouviez. Contre ceux-ci, Nous vous avons donné une autorité manifeste.\n92 Il n'appartient pas à un croyant de tuer un autre croyant, si ce n'est par erreur. Quiconque tue par erreur un croyant, qu'il affranchisse alors un esclave croyant et remette à sa famille le prix du sang, à moins que celle-ci n'y renonce par charité. Mais si [le tué] appartenait à un peuple ennemi à vous et qu'il soit croyant, qu'on affranchisse alors un esclave croyant. S'il appartenait à un peuple auquel vous êtes liés par un pacte, qu'on verse alors à sa famille le prix du sang et qu'on affranchisse un esclave croyant. Celui qui n'en trouve pas les moyens, qu'il jeûne deux mois d'affilée pour être pardonné par Allah. Allah est Omniscient et Sage.",
+            "after": "94 O les croyants! Lorsque vous sortez pour lutter dans le sentier d'Allah, voyez bien clair (ne vous hâtez pas) et ne dites pas à quiconque vous adresse le salut (de l'Islam): «Tu n'es pas croyant», convoitant les biens de la vie d'ici-bas. Or c'est auprès d'Allah qu'il y a beaucoup de butin. C'est ainsi que vous étiez auparavant; puis Allah vous a accordé Sa grâce. Voyez donc bien clair. Allah est, certes, Parfaitement Connaisseur de ce que vous faites.\n95 Ne sont pas égaux ceux des croyants qui restent chez eux - sauf ceux qui ont quelque infirmité - et ceux qui luttent corps et biens dans le sentier d'Allah. Allah donne à ceux qui luttent corps et biens un grade d'excellence sur ceux qui restent chez eux. Et à chacun Allah a promis la meilleure récompense; et Allah a mis les combattants au-dessus des non combattants en leur accordant une rétribution immense;"
           }
         }
       ]

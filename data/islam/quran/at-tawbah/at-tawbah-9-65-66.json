@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-65-66-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Treats mocking God, his revelations and messenger as disbelief after belief.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:65-66)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:66-67",
-          "text": "66 Si tu leur demandes la cause de leur rire, ils diront : Nous étions en conversation et nous plaisantions. Dis-leur : Vous moquerez-vous de Dieu, de ses miracles et de son apôtre ?\n67 Ne cherchez point à vous excuser : Vous êtes devenus infidèles après avoir cru. Si nous pardonnons à une partie d’entre vous, nous en châtierons une autre, et cela parce qu’ils sont criminels.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "65 Et si tu les interrogeais, ils diraient très certainement: «Vraiment, nous ne faisions que bavarder et jouer.» Dis: «Est-ce d'Allah, de Ses versets (le Coran) et de Son messager que vous vous moquiez?»\n66 Ne vous excusez pas: vous avez bel et bien rejeté la foi après avoir cru. Si Nous pardonnons à une partie des vôtres, Nous en châtierons une autre pour avoir été des criminels.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Page:Le_Koran_(traduction_de_Kazimirski).djvu/153",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:65",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/65-66?translations=31",
-              "label": "Muhammad Hamidullah · 9:65–66"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:65-66)",
           "context": {
-            "before": "64 Ne savent-ils pas que le feu est réservé à celui qui s’oppose à Dieu et à son apôtre ? Il y demeurera éternellement. C’est un grand opprobre.\n65 Les hypocrites craignent qu’une sourate ne descende d’en-haut et ne dévoile ce qui est dans leurs cœurs. Dis : Vous riez. Dieu fera sortir au grand jour ce que vous appréhendez.",
-            "after": "68 Les hommes et les femmes hypocrites s’excitent mutuellement au mal et se défendent mutuellement le bien, et ferment leurs mains pour ne pas donner l’aumône. Ils oublient Dieu, et Dieu les oubliera à son tour. Les hypocrites sont des impies.\n69 Dieu menace du feu de la géhenne les hypocrites, hommes et femmes, et les infidèles ; ils y resteront éternellement. C’est la portion qui leur est destinée. Dieu les a maudits, un supplice incessant leur est réservé."
+            "before": "63 Ne savent-ils pas qu'en vérité quiconque s'oppose à Allah et à Son messager, aura le feu de l'Enfer pour y demeurer éternellement? Et voilà l'immense opprobre.\n64 Les hypocrites craignent que l'on fasse descendre sur eux une Sourate leur dévoilant ce qu'il y a dans leurs cœurs. Dis: «Moquez-vous! Allah fera surgir ce que vous prenez la précaution (de cacher)».",
+            "after": "67 Les hypocrites, hommes et femmes, appartiennent les uns aux autres. Ils commandent le blâmable, interdisent le convenable, et replient leurs mains (d'avarice). Ils ont oublié Allah et Il les a alors oubliés. En vérité, les hypocrites sont les pervers.\n68 Aux hypocrites, hommes et femmes, et aux mécréants, Allah a promis le feu de l'Enfer pour qu'ils y demeurent éternellement. C'est suffisant pour eux. Allah les a maudits. Et pour eux, il y aura un châtiment permanent."
           }
         }
       ]

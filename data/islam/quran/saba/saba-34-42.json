@@ -2,7 +2,9 @@
   "id": "islam-quran-saba-34-42-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Tells wrongdoers to taste the fire they denied.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Saba (34:42)",
           "book": "Saba",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 34:41",
-          "text": "Ce jour-là aucun d’entre vous ne disposera en faveur de l’autre d’aucun bien ni d’aucun mal. Nous dirons aux infidèles : Goûtez le châtiment du feu que vous avez jadis traité de mensonge.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ce jour-là donc, vous n'aurez aucun moyen pour profiter ou nuire les uns aux autres, tandis que Nous dirons aux injustes: «Goûtez au châtiment du Feu que vous traitiez de mensonge».",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/34",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/34:42",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/34/42?translations=31",
-              "label": "Muhammad Hamidullah · 34:42"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Saba (34:42)",
           "context": {
-            "before": "39 Un jour il vous rassemblera tous, puis il demandera aux anges : Est-ce vous qu’ils adoraient ?\n40 Et les anges répondront : Par ta gloire ! tu es notre patron et non point eux. Ils adoraient plutôt les génies ; le plus grand nombre croient en eux.",
-            "after": "42 Lorsqu’on leur récite nos enseignements, ils disent : Cet homme ne veut que nous détourner des divinités qu’adoraient nos pères. Ils diront encore ; Le Koran n’est qu’un mensonge forgé récemment. Quand la vérité se fait clairement voir à eux, les incrédules disent : Ce n’est que de la magie manifeste.\n43 Avant toi nous ne leur avions donné aucun livre, ni envoyé aucun apôtre."
+            "before": "40 Et un jour Il les rassemblera tous. Puis Il dira aux Anges: «Est-ce vous que ces gens-là adoraient?»\n41 Ils diront: «Gloire à Toi! Tu es notre Allié en dehors d'eux. Ils adoraient plutôt les djinns, en qui la plupart d'entre eux croyaient.",
+            "after": "43 Et quand Nos versets édifiants leur sont récités, ils disent: Ce n'est là qu'un homme qui veut vous repousser de ce que vos ancêtres adoraient». Et ils disent: «Ceci (Le Coran) n'est qu'un mensonge inventé». Et ceux qui ne croient pas disent de la Vérité quand elle leur vient: «Ce n'est là qu'une magie évidente!»\n44 [Pourtant] Nous ne leur avons pas donné de livres à étudier. Et Nous ne leur avons envoyé avant toi aucun avertisseur."
           }
         }
       ]

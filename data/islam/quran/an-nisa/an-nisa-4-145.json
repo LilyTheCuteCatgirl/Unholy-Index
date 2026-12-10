@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nisa-4-145-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Assigns hypocrites to the lowest depth of the fire.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Les femmes (4:145)",
           "book": "Les femmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 4:144",
-          "text": "Les hypocrites seront au plus bas degré du feu, et tu ne leur verras pas de protecteur.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Les hypocrites seront, certes, au plus bas fond du Feu, et tu ne leur trouveras jamais de secoureur,",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:145",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/4/145?translations=31",
-              "label": "Muhammad Hamidullah · 4:145"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nisa (4:145)",
           "context": {
-            "before": "142 Flottant entre l’un et l’autre, n’appartenant ni à ceux-ci ni à ceux-là. Mais celui que Dieu égare ne trouvera pas la route.\n143 Ô croyants ! Ne prenez point d’amis parmi les infidèles plutôt que parmi les croyants. Voulez-vous fournir à Dieu un argument contre vous, un argument irréfragable ?",
-            "after": "145 Mais ceux qui se seront convertis.et corrigés, qui se seront fermement attachés à Dieu et montrés sincères dans leur foi, seront de nouveau avec les croyants. Or, Dieu décernera aux croyants une récompense magnifique.\n146 Pourquoi Dieu vous infligerait-il le châtiment, si vous êtes reconnaissants et si vous avez cru ? Dieu est reconnaissant et il sait tout."
+            "before": "143 Ils sont indécis (entre les croyants et les mécréants,) n'appartenant ni aux uns ni aux autres. Or, quiconque Allah égare, jamais tu ne trouveras de chemin pour lui.\n144 O les croyants! Ne prenez pas pour alliés les mécréants au lieu des croyants. Voudriez-vous donner à Allah une preuve évidente contre vous?",
+            "after": "146 sauf ceux qui se repentent, s'amendent, s'attachent fermement à Allah, et Lui vouent une foi exclusive. Ceux-là seront avec les croyants. Et Allah donnera aux croyants une énorme récompense.\n147 Pourquoi Allah vous infligerait-Il un châtiment si vous êtes reconnaissants et croyants? Allah est Reconnaissant et Omniscient."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-an-nur-24-2-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["cruel-and-disproportionate-punishments"],
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
   "description": "Pickthall speaks of an adulterer and an adulteress. The verse prescribes one hundred lashes for each and calls for believers to witness the punishment.",
   "passages": [
     {
@@ -26,29 +28,33 @@
   ],
   "translations": {
     "fr": {
-      "description": "Kazimirski parle d’un homme et d’une femme adultères. Le verset prescrit cent coups de fouet à chacun et demande que des croyants assistent au châtiment.",
+      "description": "Prescrit cent coups de fouet pour rapports sexuels illicites devant un groupe de croyants.",
       "passages": [
         {
           "reference": "La lumière (24:2)",
           "book": "La lumière",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 24:2",
-          "text": "Vous infligerez à l’homme et à la femme adultères cent coups de fouet à chacun. Que la compassion ne vous entrave pas dans l’accomplissement de ce précepte de Dieu, si vous croyez en Dieu et au jour dernier. Que le supplice ait lieu en présence d’un certain nombre de croyants.",
+          "version": "Muhammad Hamidullah · Tanzil (2011) / Quran.com (variantes fournies)",
+          "text": "La fornicatrice et le fornicateur, fouettez-les chacun de cent coups de fouet ! Et ne soyez point pris de pitié pour eux dans l’exécution de la loi d’Allah - si vous croyez en Allah et au Jour Dernier. Et qu’un groupe de croyants assiste à leur punition.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/24",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/24:2",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             },
             {
               "url": "https://quran.com/fr/24/2?translations=31",
-              "label": "Muhammad Hamidullah · autre traduction (lecture en ligne)"
+              "label": "Quran.com · Hamidullah 24:2 (texte fourni)"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nur (24:2)",
           "context": {
-            "before": "1 Voici une sourate que nous avons fait descendre, et nous l’avons rendue obligatoire ; dans cette sourate nous avons fait descendre des signes évidents (versets clairs), afin que vous réfléchissiez.",
-            "after": "3 Un homme adultère ne doit épouser qu’une femme adultère ou une idolâtre, et une femme adultère ne doit épouser qu’un homme adultère ou un idolâtre. Ces alliances sont interdites aux croyants.\n4 Ceux qui portent des accusations contre des femmes honnêtes, sans pouvoir produire quatre témoins, seront punis de quatre-vingts coups de fouet ; au surplus, vous n’admettrez jamais leur témoignage en quoi que ce soit, car ce sont des méchants ;"
+            "before": "1 Voici une Sourate que Nous avons fait descendre et que Nous avons imposée, et Nous y avons fait descendre des versets explicites afin que vous vous souveniez».",
+            "after": "3 Le fornicateur n'épousera qu'une fornicatrice ou une associatrice. Et la fornicatrice ne sera épousée que par un fornicateur ou un associateur; et cela a été interdit aux croyants.\n4 Et ceux qui lancent des accusations contre des femmes chastes sans produire par la suite quatre témoins, fouettez-les de quatre-vingts coups de fouet, et n'acceptez plus jamais leur témoignage. Et ceux-là sont les pervers,"
           }
         }
       ]

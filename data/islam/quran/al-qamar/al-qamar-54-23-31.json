@@ -2,7 +2,9 @@
   "id": "islam-quran-al-qamar-54-23-31-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["collective-punishment-and-divine-cruelty"],
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
   "description": "Describes destruction of Thamud by a single blast.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La lune (54:23-31)",
           "book": "La lune",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 54:23-31",
-          "text": "23 Les Thémoudites ont traité nos menaces de mensonges.\n24 Écouterons-nous un homme comme nous ? disaient-ils, en vérité, nous serions plongés dans l’égarement et dans la folie.\n25 Les avertissements du ciel lui seraient-ils donnés à lui seul d’entre nous ? Non, mais c’est un imposteur insolent.\n26 — Demain ils apprendront qui de nous était l’imposteur insolent.\n27 Nous leur enverrons ans femelle de chameau comme tentation ; nous épierons leurs démarches, et toi, Saleh, prends patience.\n28 Annonce-leur que l’eau de leurs citernes doit être partagée entre eux et la chamelle, et que leurs rations d’eau doivent se suivre alternativement.\n29 Les Thémoudites appelèrent un de leurs concitoyens ; il tira son sabre et tua la chamelle.\n30 Eh bien ! quels ont été notre châtiment et nos menaces ?\n31 Nous envoyâmes contre eux un seul cri de l’ange ; et ils devinrent comme des brin de paille sèche qu’on mêle à la boue.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "23 Les Thamûd ont traité de mensonges les avertissements.\n24 Ils dirent: «Allons-nous suivre un seul homme (Sâlih) d'entre nous-mêmes? Nous serions alors dans l'égarement et la folie.\n25 Est-ce que le message a été envoyé à Lui à l'exception de nous tous? C'est plutôt un grand menteur, plein de prétention et d'orgueil».\n26 Demain, ils sauront qui est le grand menteur plein de prétention et d'orgueil.\n27 Nous leur enverrons la chamelle, comme épreuve. Surveille-les donc et sois patient.\n28 Et informe-les que l'eau sera en partage entre eux [et la chamelle]; chacun boira à son tour.\n29 Puis ils appelèrent leur camarade qui prit [son épée] et [la] tua.\n30 Comment furent donc Mon châtiment et Mes avertissements?\n31 Nous lachâmes sur eux un seul Cri, et voilà qu'ils furent réduits à l'état de paille d'étable.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/54",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/54:23",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/54/23-31?translations=31",
-              "label": "Muhammad Hamidullah · 54:23–31"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Qamar (54:23-31)",
           "context": {
-            "before": "22 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?",
-            "after": "32 Nous avons rendu le Koran facile à entendre, propre à servir d’admonition. N’y a-t-il personne qui réfléchisse ?"
+            "before": "22 En effet, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir?",
+            "after": "32 Et vraiment, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir?"
           }
         }
       ]

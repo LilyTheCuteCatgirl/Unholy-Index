@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-24-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Warns disbelievers of a fire fueled by humans and stones.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La vache (2:24)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:22",
-          "text": "Mais si vous ne le faites pas, et à coup sûr vous ne le ferez pas, redoutez le feu préparé pour les infidèles, le feu dont les hommes et les pierres seront l’aliment.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Si vous n'y parvenez pas et, à coup sûr, vous n'y parviendrez jamais, parez-vous donc contre le feu qu'alimenteront les hommes et les pierres, lequel est réservé aux infidèles.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:24",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/24?translations=31",
-              "label": "Muhammad Hamidullah · 2:24"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:24)",
           "context": {
-            "before": "20 C’est Dieu qui vous a donné la terre pour lit et qui a élevé les cieux comme un édifice au-dessus de vos têtes ; C’est lui qui fait descendre l’eau des cieux, qui par elle fait germer les fruits destinés à vous nourrir. Ne donnez donc point d’associés à Dieu. Vous le savez.\n21 Si vous avez des doutes sur le livre que nous avons envoyé à notre serviteur, produisez un chapitre au moins pareil à ceux qu’il renferme, et appelez, si vous êtes sincères, vos témoins que vous invoquez à côté de Dieu.",
-            "after": "23 Annonce à ceux qui croient et qui pratiquent les bonnes œuvres, qu’ils auront pour demeure des jardins arrosés de courants d’eau. Chaque fois qu’ils prendront quelque nourriture des fruits de ces jardins, ils s’écrieront : Voilà les fruits dont nous nous nourrissions autrefois ; Mais ils n’en auront que l’apparence. Là, ils trouveront des femmes exemptes de toute souillure, et ils y demeureront éternellement.\n24 Dieu ne rougit pas d’offrir en parabole soit un moucheron soit quelque autre objet plus relevé. Les croyants savent que c’est la vérité qui leur vient de leur Seigneur : mais les infidèles disent : Qu’est-ce donc que Dieu a voulu nous dire en nous proposant cette parabole ? Par de telles paraboles, il égare les uns et dirige les autres. -Non, il n’y aura d’égarés que les méchants,"
+            "before": "22 C'est Lui qui vous a fait la terre pour lit, et le ciel pour toit; qui précipite la pluie du ciel et par elle fait surgir toutes sortes de fruits pour vous nourrir, ne Lui cherchez donc pas des égaux, alors que vous savez (tout cela).\n23 Si vous avez un doute sur ce que Nous avons révélé à Notre Serviteur, tâchez donc de produire une sourate semblable et appelez vos témoins, (les idoles) que vous adorez en dehors d'Allah, si vous êtes véridiques.",
+            "after": "25 Annonce à ceux qui croient et pratiquent de bonnes œuvres qu'ils auront pour demeures des jardins sous lesquels coulent les ruisseaux; chaque fois qu'ils seront gratifiés d'un fruit des jardins ils diront: «C'est bien là ce qui nous avait été servi auparavant». Or c'est quelque chose de semblable (seulement dans la forme); ils auront là des épouses pures, et là ils demeureront éternellement.\n26 Certes, Allah ne se gêne point de citer en exemple n'importe quoi: un moustique ou quoi que ce soit au-dessus; quant aux croyants, ils savent bien qu'il s'agit de la vérité venant de la part de leur Seigneur; quant aux infidèles, ils se demandent «Qu'a voulu dire Allah par un tel exemple?» Par cela, nombreux sont ceux qu'Il égare et nombreux sont ceux qu'Il guide; mais Il n'égare par cela que les pervers,"
           }
         }
       ]

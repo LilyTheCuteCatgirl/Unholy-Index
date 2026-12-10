@@ -2,7 +2,9 @@
   "id": "islam-quran-al-baqarah-2-29--an-nazi-at-79-27-33-contradiction",
   "type": "contradiction",
   "religion": "islam",
-  "categories": ["contextual-error"],
+  "categories": [
+    "contextual-error"
+  ],
   "description": "Earth's creation and preparation are placed differently relative to the heavens.",
   "explanation": "Al-Baqarah describes creating what is on Earth before forming the seven heavens. An-Nazi'at describes building heaven before spreading Earth and bringing forth its water and pasture.",
   "passages": [
@@ -52,46 +54,46 @@
           "reference": "La vache (2:29)",
           "book": "La vache",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 2:27",
-          "text": "C’est lui qui a créé pour vous tout ce qui est sur la terre ; Cette œuvre terminée, il se porta avec fermeté vers le ciel et en forma avec toute la perfection sept cieux, lui qui s’entend en toutes choses.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "C'est Lui qui a créé pour vous tout ce qui est sur la terre, puis Il a orienté Sa volonté vers le ciel et en fit sept cieux. Et Il est Omniscient.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/2",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:29",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/2/29?translations=31",
-              "label": "Muhammad Hamidullah · 2:29"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Baqarah (2:29)",
           "context": {
-            "before": "25 Les méchants, qui brisent le pacte du Seigneur conclu antérieurement, qui séparent ce que Dieu avait ordonné de conserver uni, qui commettent des désordres sur la terre : Ceux-là sont des malheureux.\n26 Comment pouvez-vous être ingrats envers Dieu, vous qui étiez morts et à qui il a rendu la vie, envers Dieu qui vous fera mourir, qui plus tard vous fera revivre de nouveau, et auprès duquel vous retournerez un jour ?",
-            "after": "28 Lorsque Dieu dit aux anges : Je vais établir un vicaire sur la terre, les anges répondirent : Vas-tu placer sur terre un être qui y commettra des désordres et répande le sang, pendant que nous célébrons tes louanges et te glorifions et proclamons sans cesse ta sainteté ? —Je sais, répondit le Seigneur, ce que vous ne savez pas.\n29 Dieu apprit à Adam les noms de tous les êtres, puis, les amenant devant les anges, il leur dit : Nommez-les-moi, si vous êtes sincères."
+            "before": "27 qui rompent le pacte qu'ils avaient fermement conclu avec Allah, coupent ce qu'Allah a ordonné d'unir, et sèment la corruption sur la terre. Ceux-là sont les vrais perdants.\n28 Comment pouvez-vous renier Allah alors qu'Il vous a donné la vie, quand vous en étiez privés? Puis Il vous fera mourir; puis Il vous fera revivre et enfin c'est à Lui que vous retournerez.",
+            "after": "30 Lorsque Ton Seigneur confia aux Anges: «Je vais établir sur la terre un vicaire «Khalifa». Ils dirent: «Vas-Tu y désigner un qui y mettra le désordre et répandra le sang, quand nous sommes là à Te sanctifier et à Te glorifier?» - Il dit: «En vérité, Je sais ce que vous ne savez pas!».\n31 Et Il apprit à Adam tous les noms (de toutes choses), puis Il les présenta aux Anges et dit: «Informez-Moi des noms de ceux-là, si vous êtes véridiques!» (dans votre prétention que vous êtes plus méritants qu'Adam)."
           }
         },
         {
           "reference": "Les anges qui arrachent les âmes (79:27-33)",
           "book": "Les anges qui arrachent les âmes",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 79:27-33",
-          "text": "27 Est-ce vous qu’il était plus difficile de créer, ou bien de bâtir le ciel ?\n28 C’est Dieu qui l’a construit ; il éleva haut son sommet, et lui donna une forme parfaite.\n29 Il a donné les ténèbres à sa nuit, et il fit luire son jour,\n30 Et puis il étendit la terre.\n31 Il en a fait jaillir ses eaux et germer ses pâturages.\n32 Il a amarré les montagnes,\n33 Tout pour votre jouissance et celle de vos troupeaux.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "27 Etes-vous plus durs à créer? ou le ciel, qu'Il a pourtant construit?\n28 Il a élevé bien haut sa voûte, puis l'a parfaitement ordonné;\n29 Il a assombri sa nuit et fait luire son jour.\n30 Et quant à la terre, après cela, Il l'a étendue:\n31 Il a fait sortir d'elle son eau et son pâturage,\n32 et quant aux montagnes, Il les a ancrées,\n33 pour votre jouissance, vous et vos bestiaux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/79",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/79:27",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/79/27-33?translations=31",
-              "label": "Muhammad Hamidullah · 79:27–33"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "An-Nazi'at (79:27-33)",
           "context": {
-            "before": "26 Il y a dans ceci un enseignement pour quiconque a de la crainte de Dieu.",
-            "after": "34 Et lorsque le grand bouleversement arrivera,"
+            "before": "26 Il y a certes là un sujet de réflexion pour celui qui craint.",
+            "after": "34 Puis quand viendra le grand cataclysme,"
           }
         }
       ]

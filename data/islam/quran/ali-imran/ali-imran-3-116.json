@@ -2,7 +2,9 @@
   "id": "islam-quran-ali-imran-3-116-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Assigns enduring fire to disbelievers.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La famille d’Imran (3:116)",
           "book": "La famille d’Imran",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 3:112",
-          "text": "Quant aux infidèles, leurs richesses et leurs enfants ne leur serviront nullement comme un équivalent de Dieu ; ils seront livrés au feu et y demeureront éternellement.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Quant à ceux qui ne croient pas, ni leurs biens, ni leurs enfants ne pourront jamais leur servir contre la punition d'Allah. Et ce sont les gens du Feu: ils y demeureront éternellement.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/3",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:116",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/3/116?translations=31",
-              "label": "Muhammad Hamidullah · 3:116"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ali 'Imran (3:116)",
           "context": {
-            "before": "110 Ils croient en Dieu et au jour dernier ; ils ordonnent le bien et défendent le mal ; ils courent vers les bonnes œuvres à l’envi les uns des autres, et ils sont vertueux.\n111 Quelque bien que vous fassiez, vous ne serez point frustrés de la récompense. Dieu connaît ceux qui le craignent.",
-            "after": "113 Les aumônes qu’ils font dans ce monde seront comme un vent glacial qui souffle sur les campagnes des injustes et les détruit. Ce n’est point Dieu qui les traitera iniquement, ils ont été iniques envers eux-mêmes.\n114 Ô croyants ! ne formez de liaisons intimes qu’entre vous ; les infidèles ne manqueraient pas de vous corrompre t ils désirent votre perte. Leur haine perce dans leurs paroles ; mais ce que leurs cœurs recèlent est pire encore. Nous vous en avons déjà fait voir des preuves évidentes, si toutefois vous savez comprendre."
+            "before": "114 Ils croient en Allah et au Jour dernier, ordonnent le convenable, interdisent le blâmable et concourent aux bonnes œuvres. Ceux-là sont parmi les gens de bien.\n115 Et quelque bien qu'ils fassent, il ne leur sera pas dénié. Car Allah connaît bien les pieux.",
+            "after": "117 Ce qu'ils dépensent dans la vie présente ressemble à un vent glacial qui s'abat sur un champ appartenant à des gens qui se sont lésés eux-mêmes, et le détruit. Car ce n'est pas Allah qui leur cause du mal, mais ils se font du mal à eux-mêmes.\n118 O les croyants, ne prenez pas de confidents en dehors de vous-mêmes: ils ne failliront pas à vous bouleverser. Ils souhaiteraient que vous soyez en difficulté. La haine certes s'est manifestée dans leurs bouches, mais ce que leurs poitrines cachent est encore plus énorme. Voilà que Nous vous exposons les signes. Si vous pouviez raisonner!"
           }
         }
       ]

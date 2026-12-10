@@ -2,7 +2,9 @@
   "id": "islam-quran-ad-dukhan-44-43-50-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Describes sinful people eating Zaqqum, being dragged into hell and having boiling water poured over them.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La fumée (44:43-50)",
           "book": "La fumée",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 44:43-50",
-          "text": "43 L’arbre de Zakkoum\n44 Sera la nourriture du coupable.\n45 Il bouillonnera dans leurs entrailles comme un métal fondu,\n46 Comme bouillonné l’eau bouillante.\n47 On criera aux exécuteurs des œuvres de Dieu : Saisissez le méchant, et précipitez-le au fond de l’enfer,\n48 El versez sur sa tête le tourment d’eau bouillante.\n49 Goûte ceci, lui dira-t-on, tu es le Puissant, l’Illustre.\n50 Voilà les tourments que vous révoquiez en doute.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "43 Certes l'arbre de Zakkûm\n44 sera la nourriture du grand pécheur.\n45 Comme du métal en fusion; il bouillonnera dans les ventres\n46 comme le bouillonnement de l'eau surchauffée.\n47 Qu'on le saisisse et qu'on l'emporte en plein dans la fournaise;\n48 qu'on verse ensuite sur sa tête de l'eau bouillante comme châtiment.\n49 Goûte! Toi [qui prétendait être] le puissant, le noble.\n50 Voilà ce dont vous doutiez.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/44",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/44:43",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/44/43-50?translations=31",
-              "label": "Muhammad Hamidullah · 44:43–50"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Ad-Dukhan (44:43-50)",
           "context": {
-            "before": "42 Le secours ne sera accordé qu’à ceux dont Dieu aura eu pitié. Il est puissant et miséricordieux.",
-            "after": "51 Les hommes pieux seront dans un lieu sûr,"
+            "before": "42 sauf celui à qui Allah fera miséricorde. Car c'est Lui, le Puissant, le Très Miséricordieux.",
+            "after": "51 Les pieux seront dans une demeure sûre,"
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-al-ma-idah-5-72-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Forbids paradise to those who associate partners with God and assigns them fire.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La Table (5:72)",
           "book": "La Table",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 5:76",
-          "text": "Infidèle est celui qui dit : Dieu, c’est le Messie, fils de Marie. Le Messie n’a-t-il pas dit lui-même : Ô enfants d’Israël, adorez Dieu qui est mon Seigneur et le vôtre ? Quiconque associe à Dieu d’autres dieux, Dieu lui interdira l’entrée du Jardin, et sa demeure sera le feu. Les pervers n’auront plus de secours à attendre.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ce sont, certes, des mécréants ceux qui disent: «En vérité, Allah c'est le Messie, fils de Marie.» Alors que le Messie a dit: «O enfants d'Israël, adorez Allah, mon Seigneur et votre Seigneur». Quiconque associe à Allah (d'autres divinités,) Allah lui interdit le Paradis; et son refuge sera le Feu. Et pour les injustes, pas de secoureurs!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/5",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:72",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/5/72?translations=31",
-              "label": "Muhammad Hamidullah · 5:72"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Ma'idah (5:72)",
           "context": {
-            "before": "74 Nous avons accepté l’alliance des enfants d’Israël, et nous leur avons envoyé des prophètes ; toutes les fois que les prophètes leur annonçaient les vérités que rejetaient leurs penchants, ils accusaient les uns d’imposture et assassinaient les autres.\n75 Ils ont pensé qu’il n’en surgira aucun mal ; Ils sont donc devenus aveugles et sourds. Le Seigneur leur a pardonné ; un grand nombre d’entre eux devinrent sourds et aveugles de nouveau ; Mais Dieu voit bien ce qu’ils font.",
-            "after": "77 Infidèle est celui qui dit : Dieu est un troisième de la trinité, pendant qu’il n’y a point de Dieu si ce n’est le Dieu unique. S’ils ne cessent pas… certes, un châtiment douloureux atteindra les infidèles.\n78 Ne retourneront-ils pas au Seigneur, n’imploreront-ils pas son pardon ? Il est indulgent et miséricordieux."
+            "before": "70 Certes, Nous avions déjà pris l'engagement des Enfants d'Israël, et Nous leur avions envoyé des messagers. Mais chaque fois qu'un Messager leur vient avec ce qu'ils ne désirent pas, ils en traitent certains de menteurs et ils en tuent d'autres.\n71 Comptant qu'il n'y aurait pas de tentation contre eux, ils étaient devenus aveugles et sourds. Puis Allah accueillit leur repentir. Ensuite, beaucoup d'entre eux redevinrent aveugles et sourds. Et Allah voit parfaitement ce qu'ils font.",
+            "after": "73 Ce sont certes des mécréants, ceux qui disent: «En vérité, Allah est le troisième de trois.» Alors qu'il n'y a de divinité qu'Une Divinité Unique! Et s'ils ne cessent de le dire, certes, un châtiment douloureux touchera les mécréants d'entre eux.\n74 Ne vont-ils donc pas se repentir à Allah et implorer Son pardon? Car Allah est Pardonneur et Miséricordieux."
           }
         }
       ]

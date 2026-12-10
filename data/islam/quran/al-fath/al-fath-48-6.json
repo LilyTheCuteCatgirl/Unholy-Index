@@ -2,7 +2,9 @@
   "id": "islam-quran-al-fath-48-6-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Threatens hypocrites and polytheists who think badly of God with curse and hell.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "La victoire (48:6)",
           "book": "La victoire",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 48:6",
-          "text": "Il punira les hypocrites, hommes et femmes, les idolâtres, hommes et femmes ; tous ceux qui pensent mal de Dieu. La roue du malheur tourne contre eux. Dieu est courroucé contre eux, et les maudit ; il a préparé pour eux la géhenne ; et quelle affreuse issue !",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et afin qu'Il châtie les hypocrites, hommes et femmes, et les associateurs et les associatrices, qui pensent du mal d'Allah. Qu'un mauvais sort tombe sur eux. Allah est courroucé contre eux, les a maudits, et leur a préparé l'Enfer. Quelle mauvaise destination!",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/48",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/48:6",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/48/6?translations=31",
-              "label": "Muhammad Hamidullah · 48:6"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Fath (48:6)",
           "context": {
-            "before": "4 C’est lui qui fait descendre la tranquillité dans les cœurs des fidèles, afin qu’ils augmentent sans cesse leur foi (les armées des cieux et de la terre sont à Dieu, plein de savoir et de sagesse) ;\n5 Afin que Dieu à son tour introduise les croyants, hommes et femmes, dans les jardins arrosés par des cours d’eau pour y rester éternellement ; afin qu’il efface leurs mauvaises actions. C’est un honneur immense que Dieu tient en réserve.",
-            "after": "7 Les armées des cieux et de la terre lui appartiennent ; il est puissant et sage.\n8 Nous t’avons envoyé, ô Mohammed ! comme un témoin qui déposera contre eux, comme un apôtre qui annonce et qui avertit,"
+            "before": "4 C'est Lui qui a fait descendre la quiétude dans les cœurs des croyants afin qu'ils ajoutent une foi à leur foi. A Allah appartiennent les armées des cieux et de la terre; et Allah est Omniscient et Sage\n5 afin qu'Il fasse entrer les croyants et les croyantes dans des Jardins sous lesquels coulent les ruisseaux où ils demeureront éternellement et afin de leur effacer leurs méfaits. Cela est auprès d'Allah un énorme succès.",
+            "after": "7 A Allah appartiennent les armées des cieux et de la terre; et Allah est Puissant et Sage.\n8 Nous t'avons envoyé en tant que témoin, annonciateur de la bonne nouvelle et avertisseur,"
           }
         }
       ]

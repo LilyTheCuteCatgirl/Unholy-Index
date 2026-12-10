@@ -2,7 +2,9 @@
   "id": "islam-quran-al-anfal-8-39-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Commands fighting until persecution or religious strife ends and religion is for God.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Le Butin (8:39)",
           "book": "Le Butin",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 8:40",
-          "text": "Combattez-les jusqu’à ce qu’il n’y ait plus de tentation et qu’il n’y ait plus d’autre culte que celui du Dieu unique ; s’ils mettent un terme à leurs impiétés, certes Dieu voit tout.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et combattez-les jusqu'à ce qu'il ne subsiste plus d'association, et que la religion soit entièrement à Allah. Puis, s'ils cessent (ils seront pardonnés car) Allah observe bien ce qu'ils œuvrent.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/8",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/8:39",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/8/39?translations=31",
-              "label": "Muhammad Hamidullah · 8:39"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Anfal (8:39)",
           "context": {
-            "before": "38 Dieu séparera le mauvais d’avec le bon ; il entassera le mauvais l’un sur l’autre, il en formera un faisceau et le mettra au feu de la géhenne. Ce sont les méchants qui seront alors perdus.\n39 Dis aux infidèles que, s’ils mettent fin à leur impiété, Dieu leur pardonnera le passé ; mais, s’ils y retombent, ils ont devant eux l’exemple des peuples d’autrefois.",
-            "after": "41 S’ils tournent le dos, sachez que Dieu est votre protecteur : Quel protecteur et quel défenseur !\n42 Sachez que, lorsque vous avez fait un butin, la cinquième part en revient à Dieu, au prophète, aux parents, aux orphelins, aux pauvres et aux voyageurs ; si vous croyez en Dieu, à ce que nous révélâmes à notre serviteur dans la journée de la Distinction, dans la journée où les deux armées se rencontrèrent. Dieu est tout-puissant."
+            "before": "37 afin qu'Allah distingue le mauvais du bon, et qu'Il place les mauvais les uns sur les autres, pour en faire un amoncellement qu'Il jettera dans l'Enfer. Ceux-là sont les perdants.\n38 Dis à ceux qui ne croient pas que, s'ils cessent, on leur pardonnera ce qui s'est passé. Et s'ils récidivent, (ils seront châtiés); à l'exemple de (leurs) devanciers.",
+            "after": "40 Et s'ils tournent le dos, sachez alors qu'Allah est votre Maître. Quel excellent Maître et quel excellent Protecteur!\n41 Et sachez que, de tout butin que vous avez ramassé, le cinquième appartient à Allah, au messager, à ses proches parents, aux orphelins, aux pauvres, et aux voyageurs (en détresse), si vous croyez en Allah et en ce que Nous avons fait descendre sur Notre serviteur, le jour du Discernement: le jour où les deux groupes s'étaient rencontrés, et Allah est Omnipotent."
           }
         }
       ]

@@ -2,7 +2,9 @@
   "id": "islam-quran-at-tawbah-9-123-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["warfare-genocide-and-mass-killing"],
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
   "description": "Commands fighting nearby disbelievers and showing firmness toward them.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "L’immunité ou le repentir (9:123)",
           "book": "L’immunité ou le repentir",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 9:124",
-          "text": "O croyants ! Combattez les infidèles qui vous avoisinent ; qu’ils trouvent toujours en vous un rude accueil. Sachez que Dieu est avec ceux qui le craignent.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui croyez! Combattez ceux des mécréants qui sont près de vous; et qu'ils trouvent de la dureté en vous. Et sachez qu'Allah est avec les pieux.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/9",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:123",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/9/123?translations=31",
-              "label": "Muhammad Hamidullah · 9:123"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "At-Tawbah (9:123)",
           "context": {
-            "before": "122 Ils ne feront pas une aumône petite ou grande, ils ne franchiront pas un torrent (en allant à la guerre), sans que tout soit inscrit, afin que Dieu leur accorde la plus magnifique récompense de leurs actions.\n123 Il ne faut pas que tous les croyants marchent à la fois à la guerre. Il vaut mieux qu’un certain nombre seulement de chaque tribu parte, et qu’ils s’instruisent dans la religion et enseignent à leurs concitoyens à leur retour, afin que ceux-ci se tiennent sur leurs gardes.",
-            "after": "125 Quand une nouvelle sourate (chapitre du Koran) descend d’en haut, il en est parmi eux qui disent : Cette nouvelle, sourate peut-elle accroître la foi d’aucun de vous ? Oui, elle augmente la foi des croyants, et ils s’en réjouissent.\n126 Mais, pour ceux dont les cœurs sont atteints d’une maladie, elle n’ajoute qu’abomination sur abomination, et ils meurent dans l’infidélité."
+            "before": "121 Ils ne supporteront aucune dépense, minime ou importante, ne traverseront aucune vallée, sans que (cela) ne soit inscrit à leur actif, en sorte qu'Allah les récompense pour le meilleur de ce qu'ils faisaient.\n122 Les croyants n'ont pas à quitter tous leurs foyers. Pourquoi de chaque clan quelques hommes ne viendraient-ils pas s'instruire dans la religion, pour pouvoir à leur retour, avertir leur peuple afin qu'ils soient sur leur garde.",
+            "after": "124 Et quand une Sourate est révélée, il en est parmi eux qui dit: «Quel est celui d'entre vous dont elle fait croître la foi?» Quant aux croyants, elle fait certes croître leur foi, et ils s'en réjouissent.\n125 Mais quant à ceux dont les cœurs sont malades, elle ajoute une souillure à leur souillure, et ils meurent dans la mécréance."
           }
         }
       ]

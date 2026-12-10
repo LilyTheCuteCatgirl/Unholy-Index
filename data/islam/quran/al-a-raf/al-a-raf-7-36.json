@@ -2,7 +2,9 @@
   "id": "islam-quran-al-a-raf-7-36-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["hell-and-eternal-punishment"],
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
   "description": "Assigns enduring fire to those who deny divine signs arrogantly.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "El-araf (7:36)",
           "book": "El-araf",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 7:34",
-          "text": "Ceux qui traitent mes signes de mensonges, ceux qui les dédaignent, seront livrés au feu et y demeureront éternellement.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et ceux qui traitent de mensonges Nos signes et s'en écartent avec orgueil, sont les gens du Feu et ils y demeureront éternellement.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/7",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:36",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/7/36?translations=31",
-              "label": "Muhammad Hamidullah · 7:36"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-A'raf (7:36)",
           "context": {
-            "before": "32 Chaque nation a son terme. Quand leur terme est arrivé, les hommes ne sauraient ni le reculer ni l’avancer.\n33 O enfants d’Adam ! Il s’élèvera au milieu de vous des apôtres, ils vous réciteront mes enseignements. Quiconque craint le Seigneur et fait le bien sera à l’abri de toute crainte et ne sera point attristé.",
-            "after": "35 Qui est plus impie que celui qui forge des mensonges sur le compte de Dieu, ou qui traite ses signes d’imposture ? À ces hommes une part des biens de ce monde, conformément au Livre éternel, sera accordée jusqu’au moment où nos envoyés, en les recueillant, leur demanderont : Ou sont les idoles que vous invoquiez à côté de Dieu ? Ils répondront : Elles ont disparu ; et ils témoigneront ainsi eux-mêmes qu’ils étaient infidèles.\n36 Dieu leur dira : Entrez dans le feu pour rejoindre les générations des hommes et des génies qui ont disparu avant vous. Toutes les fois qu’une nouvelle génération y entre, elle maudit sa sœur jusqu’au moment ou elles seront toutes réunies ensemble ; la dernière dira alors en montrant la première : Seigneur, voilà ceux qui nous ont égarés, inflige-leur un double châtiment du feu ; et Dieu leur dira : Le double sera pour vous tous ; Mais vous l’ignorez."
+            "before": "34 Pour chaque communauté il y a un terme. Quand leur terme vient, ils ne peuvent le retarder d'une heure et ils ne peuvent le hâter non plus.\n35 O enfants d'Adam! Si des messagers [choisis] parmi vous viennent pour vous exposer Mes signes, alors ceux qui acquièrent la piété et se réforment, n'auront aucune crainte et ne seront point affligés.",
+            "after": "37 Quel pire injuste, que celui qui invente un mensonge contre Allah, ou qui traite de mensonges Ses signes? Ceux là auront la part qui leur a été prescrite; jusqu'au moment où Nos Envoyés [Nos Anges] viennent à eux pour leur enlever l'âme, en leur disant: «Où sont ceux que vous invoquiez en dehors d'Allah?» - Ils répondront: «Nous ne les trouvons plus». Et ils témoigneront contre eux-mêmes qu'ils étaient mécréants.\n38 «Entrez dans le Feu», dira [Allah,] «parmi les djinns et les hommes des communautés qui vous ont précédés.» Chaque fois qu'une communauté entrera, elle maudira celle qui l'aura précédée. Puis, lorsque tous s'y retrouveront, la dernière fournée dira de la première: «O notre Seigneur! Voilà ceux qui nous ont égarés: donne-leur donc double châtiment du feu.» Il dira: «A chacun le double, mais vous ne savez pas»."
           }
         }
       ]

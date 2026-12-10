@@ -2,7 +2,9 @@
   "id": "islam-quran-al-mumtahanah-60-4-ethical-concern",
   "type": "ethical_concern",
   "religion": "islam",
-  "categories": ["religious-intolerance"],
+  "categories": [
+    "religious-intolerance"
+  ],
   "description": "Presents Abraham's rejection of his people's worship and enmity until they believe as exemplary.",
   "passages": [
     {
@@ -32,23 +34,23 @@
           "reference": "Mise à l’épreuve (60:4)",
           "book": "Mise à l’épreuve",
           "work": "Coran",
-          "version": "Kazimirski (1869) · numérotation de l’édition : 60:4",
-          "text": "Vous avez un bel exemple dans Abraham et dans ceux qui le suivaient, lorsqu’ils dirent à leurs concitoyens : Nous n’avons rien de commun avec vous, nous sommes innocents du culte des divinités que vous adorez à côté de Dieu. Nous vous renions, et l’inimitié et la haine s’élèvent entre nous pour toujours, à moins que vous ne croyiez au Dieu unique : sauf que nous n’imiterez pas le langage d’Abraham quand il dit à son père : J’implorerai le pardon de Dieu en ta faveur, mais je ne saurais rien obtenir de lui pour toi. Seigneur, nous mettons notre confiance en toi, nous revenons à toi ; le terme de tout est dans toi.",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Certes, vous avez eu un bel exemple [à suivre] en Abraham et en ceux qui étaient avec lui, quand ils dirent à leur peuple: «Nous vous désavouons, vous et ce que vous adorez en dehors d'Allah. Nous vous renions. Entre vous et nous, l'inimitié et la haine sont à jamais déclarées jusqu'à ce que vous croyiez en Allah, seul». Exception faite de la parole d'Abraham [adressée] à son père: «J'implorerai certes, le pardon [d'Allah] en ta faveur bien que je ne puisse rien pour toi auprès d'Allah». «Seigneur, c'est en Toi que nous mettons notre confiance et à Toi nous revenons [repentants]. Et vers Toi est le Devenir.",
           "sources": [
             {
-              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/60",
-              "label": "Kazimirski (1869)"
+              "url": "https://tanzil.net/#trans/fr.hamidullah/60:4",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
             },
             {
-              "url": "https://quran.com/fr/60/4?translations=31",
-              "label": "Muhammad Hamidullah · 60:4"
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
             }
           ],
-          "license": "Public domain",
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
           "originalReference": "Al-Mumtahanah (60:4)",
           "context": {
-            "before": "2 S’ils vous rencontraient seulement quelque part, ils feraient voir combien ils vous sont hostiles, ils étendraient sur vous leurs bras et leurs langues pour vous nuire ; ils désireraient vous rendre de nouveau infidèles.\n3 Au jour de la résurrection, vos parents ni vos enfants ne vous serviront de rien. Dieu vous séparera les uns des autres ; il voit vos actions.",
-            "after": "5 Seigneur, ne nous induis pas en tentation de ceux qui ne croient pas ; pardonne-nous, tu es puissant et sage. .\n6 Vous avez un bel exemple dans ceux-là (dans Abraham et dans les siens) ; c’est un bel exemple pour ceux qui espèrent en Dieu et croient au jour dernier. Mais quiconque tourne le dos, Dieu peut se passer de lui. Il est le Riche, le Glorieux."
+            "before": "2 S'ils vous dominent, ils seront des ennemis pour vous et étendront en mal leurs mains et leurs langues vers vous; et ils aimeraient que vous deveniez mécréants.\n3 Ni vos proches parents ni vos enfants ne vous seront d'aucune utilité le Jour de la Résurrection, Il [Allah] décidera entre vous, et Allah est Clairvoyant sur ce que vous faites.",
+            "after": "5 Seigneur, ne fais pas de nous [un sujet] de tentation pour ceux qui ont mécru; et pardonne-nous, Seigneur, car c'est Toi le Puissant, le Sage».\n6 Vous avez certes eu en eux un bel exemple [à suivre], pour celui qui espère en Allah et en le Jour dernier; mais quiconque se détourne... alors Allah Se suffit à Lui-même et est Digne de louange."
           }
         }
       ]
