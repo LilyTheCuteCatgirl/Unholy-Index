@@ -516,8 +516,7 @@ function passagePanel(e, original) {
     panel.append(link);
   }
 
-  if (p.license)
-    panel.append(el("div", "muted", `${tr("Translation license")}: ${tr(p.license)}`));
+  if (p.license) panel.append(el("div", "muted", `${tr("Translation license")}: ${tr(p.license)}`));
 
   panel.append(sourceList(p.sources, "Sources"), actionBar(e, p));
 

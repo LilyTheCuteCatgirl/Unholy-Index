@@ -171,11 +171,30 @@ const FR = {
   "Public Domain": "Domaine public",
   "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr] - Sefaria (Public Domain)":
     "Le Talmud de Jérusalem, traduit par Moïse Schwab, 1878-1890 [fr] - Sefaria (domaine public)",
+  "Sexual slavery forced marriage and sexual violence":
+    "Esclavage sexuel, mariages forcés et violences sexuelles",
+  "Warfare genocide and mass killing": "Guerres, génocides et massacres",
+  "Cruel and disproportionate punishments": "Châtiments cruels et disproportionnés",
+  "Collective punishment and divine cruelty": "Châtiments collectifs et cruauté divine",
+  "Hell and eternal punishment": "Enfer et châtiments éternels",
+  "Deception and moral double standards": "Tromperie et double morale",
+  "Other restrictions and discriminatory rules": "Autres restrictions et règles discriminatoires",
+  "Mathematical error": "Erreur mathématique",
+  "Contradictory account": "Récit contradictoire",
+  "Contextual error": "Erreur contextuelle",
+  "Absurd claim": "Affirmation absurde",
+  "Scientific error": "Erreur scientifique",
 };
 
 const EN = {
   footnote:
     "Descriptions reflect the editorial perspective of this index, not the beliefs of adherents. Interpretations and editions can differ. Check the linked sources. Stored texts are displayed without external requests; source links open third-party sites.",
+  "Women rights": "Women's rights",
+  "Children rights": "Children's rights",
+  "Lgbt discrimination": "LGBT discrimination",
+  "Sexual slavery forced marriage and sexual violence":
+    "Sexual slavery, forced marriage and sexual violence",
+  "Warfare genocide and mass killing": "Warfare, genocide and mass killing",
 };
 
 let LANG = "en";
