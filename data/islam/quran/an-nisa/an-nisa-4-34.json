@@ -31,14 +31,23 @@
           "reference": "Les femmes (4:34)",
           "book": "Les femmes",
           "work": "Coran",
-          "text": null,
+          "version": "Kazimirski (1869) · numérotation de l’édition : 4:38",
+          "text": "Les hommes sont supérieurs aux femmes à cause des qualités par lesquelles Dieu a élevé ceux-là au-dessus de celles-ci, et parce que les hommes emploient leurs biens pour doter les femmes. Les femmes vertueuses sont obéissantes et soumises : elles conservent soigneusement pendant l’absence de leurs maris ce que Dieu a ordonné de conserver intact. Vous réprimanderez celles dont vous aurez à craindre la désobéissance ; vous les reléguerez dans des lits à part, vous les battrez ; mais, dès qu’elles vous obéissent, ne leur cherchez point querelle. Dieu est élevé et grand.",
           "sources": [
             {
-              "url": "https://quran.com/fr/les-femmes/34",
-              "label": "Muhammad Hamidullah · lecture en ligne"
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/4",
+              "label": "Kazimirski (1869)"
+            },
+            {
+              "url": "https://quran.com/fr/4/34?translations=31",
+              "label": "Muhammad Hamidullah · autre traduction (lecture en ligne)"
             }
           ],
-          "originalReference": "An-Nisa (4:34)"
+          "license": "Public domain",
+          "originalReference": "An-Nisa (4:34)",
+          "context": {
+            "after": "39 Si vous craignez une scission entre les deux époux, appelez un arbitre de la famille du mari et un autre choisi dans celle de la femme. Si les deux époux désirent la réconciliation, Dieu les fera vivre en bonne intelligence, car il est savant et instruit de tout."
+          }
         }
       ]
     }

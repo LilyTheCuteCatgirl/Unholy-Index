@@ -36,14 +36,24 @@
           "reference": "Les confédérés (33:50)",
           "book": "Les confédérés",
           "work": "Coran",
-          "text": null,
+          "version": "Kazimirski (1869) · numérotation de l’édition : 33:49-50",
+          "text": "49 O prophète ! il t’est permis d’épouser les femmes que tu auras dotées, les captives que Dieu a fait tomber entre tes mains, les filles de tes oncles et de tes tantes maternels et paternels qui ont pris la fuite avec toi, et toute femme fidèle qui aura donné son âme (elle-même) au prophète, si le prophète veut l’épouser. C’est une prérogative que nous t’accordons sur les autres croyants.\n50 Nous savons ce que nous vous avons prescrit au sujet de vos épouses et de vos esclaves, afin qu’il n’y ait là aucun péché de ta part. Dieu est indulgent et miséricordieux.",
           "sources": [
             {
+              "url": "https://fr.wikisource.org/wiki/Le_Koran_(Traduction_de_Kazimirski)/33",
+              "label": "Kazimirski (1869)"
+            },
+            {
               "url": "https://quran.com/fr/33/50?translations=31",
-              "label": "Muhammad Hamidullah · lecture en ligne"
+              "label": "Muhammad Hamidullah · autre traduction (lecture en ligne)"
             }
           ],
-          "originalReference": "Al-Ahzab (33:50)"
+          "license": "Public domain",
+          "originalReference": "Al-Ahzab (33:50)",
+          "context": {
+            "before": "47 N’écoute ni les infidèles ni les hypocrites. Ne leur fais pas cependant de mal. Mets ta confiance en Dieu. Dieu te suffit comme patron.\n48 O croyants ! si vous répudiez une femme fidèle avant d’avoir eu commerce avec elle, ne la retenez point au delà du terme prescrit. Donnez-lui ce que la loi ordonne, et un congé honnête.",
+            "after": "51 Tu peux donner de l’espoir à celle que tu voudras, et recevoir dans ta couche celle que tu voudras, et celle que tu désires de nouveau après l’avoir négligée. Tu ne seras pas coupable en agissant ainsi. Il sera ainsi plus facile de les consoler. Qu’elles ne soient jamais affligées, que toutes soient satisfaites de ce que tu leur accordes. Dieu connaît ce qui est dans vos cœurs ; il est savant et humain.\n52 Il ne t’est pas permis de prendre d’autres femmes dorénavant, ni de les échanger contre d’autres, quand même leur beauté te charmerait, à l’exception des esclaves que tu peux acquérir. Or Dieu observe tout."
+          }
         }
       ]
     }
