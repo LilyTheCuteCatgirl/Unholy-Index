@@ -59,8 +59,8 @@ function title(e) {
 }
 
 function localizedBook(e, p) {
-  return (
-    translation(e).passages?.find((t) => t.originalReference === p.reference)?.book ?? tr(p.book)
+  return tr(
+    translation(e).passages?.find((t) => t.originalReference === p.reference)?.book ?? p.book,
   );
 }
 
@@ -355,7 +355,7 @@ function sourceList(sources, heading) {
 
   for (const s of sources) {
     const li = el("li"),
-      a = el("a", "", s.label ?? new URL(s.url).hostname);
+      a = el("a", "", tr(s.label ?? new URL(s.url).hostname));
 
     a.href = s.url;
     a.target = "_blank";
@@ -461,7 +461,7 @@ function passagePanel(e, original) {
 
   if (p.lang !== LANG) panel.append(el("div", "muted", tr("English fallback")));
 
-  if (p.version) panel.append(el("div", "muted", p.version));
+  if (p.version) panel.append(el("div", "muted", tr(p.version)));
 
   const verse = el("div", "verse");
 
@@ -516,7 +516,8 @@ function passagePanel(e, original) {
     panel.append(link);
   }
 
-  if (p.license) panel.append(el("div", "muted", `${tr("Translation license")}: ${p.license}`));
+  if (p.license)
+    panel.append(el("div", "muted", `${tr("Translation license")}: ${tr(p.license)}`));
 
   panel.append(sourceList(p.sources, "Sources"), actionBar(e, p));
 
