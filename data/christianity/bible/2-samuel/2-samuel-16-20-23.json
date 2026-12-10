@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-2-samuel-16-20-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["sexual-slavery-forced-marriage-and-sexual-violence"],
+  "description": "Ahithophel advises Absalom to have sex with his father’s concubines to make the political break public. Absalom follows his advice on the palace roof.",
+  "passages": [
+    {
+      "reference": "2 Samuel 16:20-23",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:20 Then Absalom said to Ahithophel, “Give your counsel what we shall do.”\n16:21 Ahithophel said to Absalom, “Go in to your father’s concubines that he has left to keep the house. Then all Israel will hear that you are abhorred by your father. Then the hands of all who are with you will be strong.”\n16:22 So they spread a tent for Absalom on the top of the house, and Absalom went in to his father’s concubines in the sight of all Israel.\n16:23 The counsel of Ahithophel, which he gave in those days, was as if a man inquired at the inner sanctuary of God. All the counsel of Ahithophel was like this both with David and with Absalom.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2SA16.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16:18 Hushai said to Absalom, “No; but whomever the LORD and this people and all the men of Israel have chosen, I will be his, and I will stay with him.\n16:19 Again, whom should I serve? Shouldn’t I serve in the presence of his son? As I have served in your father’s presence, so I will be in your presence.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Achitophel conseille à Absalom d’avoir des rapports avec les concubines de son père pour rendre leur rupture politique publique. Absalom suit ce conseil sur le toit du palais.",
+      "passages": [
+        {
+          "reference": "2 Samuel 16:20-23",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:20 Absalom dit à Achitophel: Consultez ensemble; qu’avons-nous à faire?\n16:21 Et Achitophel dit à Absalom: Va vers les concubines que ton père a laissées pour garder la maison; ainsi tout Israël saura que tu t’es rendu odieux à ton père, et les mains de tous ceux qui sont avec toi se fortifieront.\n16:22 On dressa pour Absalom une tente sur le toit, et Absalom alla vers les concubines de son père, aux yeux de tout Israël.\n16:23 Les conseils donnés en ce temps-là par Achitophel avaient autant d’autorité que si l’on eût consulté Dieu lui-même. Il en était ainsi de tous les conseils d’Achitophel, soit pour David, soit pour Absalom.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2SA16.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "16:18 Huschaï répondit à Absalom: C’est que je veux être à celui qu’ont choisi l’Éternel et tout ce peuple et tous les hommes d’Israël, et c’est avec lui que je veux rester.\n16:19 D’ailleurs, qui servirai-je? Ne sera-ce pas son fils? Comme j’ai servi ton père, ainsi je te servirai."
+          },
+          "originalReference": "2 Samuel 16:20-23"
+        }
+      ]
+    }
+  }
+}

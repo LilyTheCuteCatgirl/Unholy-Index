@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-romans-13-1-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["other-restrictions-and-discriminatory-rules"],
+  "description": "Paul calls for submission to governing authorities, describes the ruler as God’s servant who bears the sword, and directs readers to pay taxes and give honor where due.",
+  "passages": [
+    {
+      "reference": "Romans 13:1-7",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13:1 Let every soul be in subjection to the higher authorities, for there is no authority except from God, and those who exist are ordained by God.\n13:2 Therefore he who resists the authority withstands the ordinance of God; and those who withstand will receive to themselves judgment.\n13:3 For rulers are not a terror to the good work, but to the evil. Do you desire to have no fear of the authority? Do that which is good, and you will have praise from the authority,\n13:4 for he is a servant of God to you for good. But if you do that which is evil, be afraid, for he doesn’t bear the sword in vain; for he is a servant of God, an avenger for wrath to him who does evil.\n13:5 Therefore you need to be in subjection, not only because of the wrath, but also for conscience’ sake.\n13:6 For this reason you also pay taxes, for they are servants of God’s service, continually doing this very thing.\n13:7 Therefore give everyone what you owe: if you owe taxes, pay taxes; if customs, then customs; if respect, then respect; if honor, then honor.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ROM13.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "13:8 Owe no one anything, except to love one another; for he who loves his neighbor has fulfilled the law.\n13:9 For the commandments, “You shall not commit adultery,” “You shall not murder,” “You shall not steal,” “You shall not covet,” and whatever other commandments there are, are all summed up in this saying, namely, “You shall love your neighbor as yourself.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Paul demande de se soumettre aux autorités, présente le magistrat qui porte l’épée comme un serviteur de Dieu et enjoint de payer les impôts et de rendre les honneurs dus.",
+      "passages": [
+        {
+          "reference": "Romains 13:1-7",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13:1 Que toute personne soit soumise aux autorités supérieures; car il n’y a point d’autorité qui ne vienne de Dieu, et les autorités qui existent ont été instituées de Dieu.\n13:2 C’est pourquoi celui qui s’oppose à l’autorité résiste à l’ordre que Dieu a établi, et ceux qui résistent attireront une condamnation sur eux-mêmes.\n13:3 Ce n’est pas pour une bonne action, c’est pour une mauvaise, que les magistrats sont à redouter. Veux-tu ne pas craindre l’autorité? Fais le bien, et tu auras son approbation.\n13:4 Le magistrat est serviteur de Dieu pour ton bien. Mais si tu fais le mal, crains; car ce n’est pas en vain qu’il porte l’épée, étant serviteur de Dieu pour exercer la vengeance et punir celui qui fait le mal.\n13:5 Il est donc nécessaire d’être soumis, non seulement par crainte de la punition, mais encore par motif de conscience.\n13:6 C’est aussi pour cela que vous payez les impôts. Car les magistrats sont des ministres de Dieu entièrement appliqués à cette fonction.\n13:7 Rendez à tous ce qui leur est dû: l’impôt à qui vous devez l’impôt, le tribut à qui vous devez le tribut, la crainte à qui vous devez la crainte, l’honneur à qui vous devez l’honneur.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ROM13.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "after": "13:8 Ne devez rien à personne, si ce n’est de vous aimer les uns les autres; car celui qui aime les autres a accompli la loi.\n13:9 En effet, les commandements: Tu ne commettras point d’adultère, tu ne tueras point, tu ne déroberas point, tu ne convoiteras point, et ceux qu’il peut encore y avoir, se résument dans cette parole: Tu aimeras ton prochain comme toi-même."
+          },
+          "originalReference": "Romans 13:1-7"
+        }
+      ]
+    }
+  }
+}

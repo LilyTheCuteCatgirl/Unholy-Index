@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-luke-14-25-33-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["other-restrictions-and-discriminatory-rules"],
+  "description": "Addressing the crowd, Jesus makes discipleship conditional on hating even one’s family and one’s own life, bearing one’s cross, and giving up one’s possessions. Two illustrations ask listeners to count the cost.",
+  "passages": [
+    {
+      "reference": "Luke 14:25-33",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14:25 Now great multitudes were going with him. He turned and said to them,\n14:26 “If anyone comes to me, and doesn’t disregard his own father, mother, wife, children, brothers, and sisters, yes, and his own life also, he can’t be my disciple.\n14:27 Whoever doesn’t bear his own cross and come after me, can’t be my disciple.\n14:28 For which of you, desiring to build a tower, doesn’t first sit down and count the cost, to see if he has enough to complete it?\n14:29 Or perhaps, when he has laid a foundation and isn’t able to finish, everyone who sees begins to mock him,\n14:30 saying, ‘This man began to build and wasn’t able to finish.’\n14:31 Or what king, as he goes to encounter another king in war, will not sit down first and consider whether he is able with ten thousand to meet him who comes against him with twenty thousand?\n14:32 Or else, while the other is yet a great way off, he sends an envoy and asks for conditions of peace.\n14:33 So therefore, whoever of you who doesn’t renounce all that he has, he can’t be my disciple.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/LUK14.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:23 “The lord said to the servant, ‘Go out into the highways and hedges, and compel them to come in, that my house may be filled.\n14:24 For I tell you that none of those men who were invited will taste of my supper. For many are called, but few are chosen.’ ”",
+        "after": "14:34 “Salt is good, but if the salt becomes flat and tasteless, with what do you season it?\n14:35 It is fit neither for the soil nor for the manure pile. It is thrown out. He who has ears to hear, let him hear.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Devant la foule, Jésus déclare que son disciple doit haïr jusqu’à sa famille et sa propre vie, porter sa croix et renoncer à ses biens. Deux comparaisons invitent à en mesurer le coût.",
+      "passages": [
+        {
+          "reference": "Luc 14:25-33",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14:25 De grandes foules faisaient route avec Jésus. Il se retourna, et leur dit:\n14:26 Si quelqu’un vient à moi, et s’il ne hait pas son père, sa mère, sa femme, ses enfants, ses frères, et ses sœurs, et même sa propre vie, il ne peut être mon disciple.\n14:27 Et quiconque ne porte pas sa croix, et ne me suit pas, ne peut être mon disciple.\n14:28 Car, lequel de vous, s’il veut bâtir une tour, ne s’assied d’abord pour calculer la dépense et voir s’il a de quoi la terminer,\n14:29 de peur qu’après avoir posé les fondements, il ne puisse l’achever, et que tous ceux qui le verront ne se mettent à le railler,\n14:30 en disant: Cet homme a commencé à bâtir, et il n’a pu achever?\n14:31 Ou quel roi, s’il va faire la guerre à un autre roi, ne s’assied d’abord pour examiner s’il peut, avec dix mille hommes, marcher à la rencontre de celui qui vient l’attaquer avec vingt mille?\n14:32 S’il ne le peut, tandis que cet autre roi est encore loin, il lui envoie une ambassade pour demander la paix.\n14:33 Ainsi donc, quiconque d’entre vous ne renonce pas à tout ce qu’il possède ne peut être mon disciple.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/LUK14.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "14:23 Et le maître dit au serviteur: Va dans les chemins et le long des haies, et ceux que tu trouveras, contrains-les d’entrer, afin que ma maison soit remplie.\n14:24 Car, je vous le dis, aucun de ces hommes qui avaient été invités ne goûtera de mon souper.",
+            "after": "14:34 Le sel est une bonne chose; mais si le sel perd sa saveur, avec quoi l’assaisonnera-t-on?\n14:35 Il n’est bon ni pour la terre, ni pour le fumier; on le jette dehors. Que celui qui a des oreilles pour entendre entende."
+          },
+          "originalReference": "Luke 14:25-33"
+        }
+      ]
+    }
+  }
+}

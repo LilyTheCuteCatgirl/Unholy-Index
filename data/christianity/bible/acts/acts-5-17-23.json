@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-5-17-23-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Acts attributes the imprisoned apostles’ release to an angel. The guards later report finding the jail locked and empty.",
+  "passages": [
+    {
+      "reference": "Acts 5:17-23",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:17 But the high priest rose up, and all those who were with him (which is the sect of the Sadducees), and they were filled with jealousy\n5:18 and laid hands on the apostles, then put them in public custody.\n5:19 But an angel of the Lord opened the prison doors by night, and brought them out and said,\n5:20 “Go stand and speak in the temple to the people all the words of this life.”\n5:21 When they heard this, they entered into the temple about daybreak and taught. But the high priest and those who were with him came and called the council together, with all the senate of the children of Israel, and sent to the prison to have them brought.\n5:22 But the officers who came didn’t find them in the prison. They returned and reported,\n5:23 “We found the prison shut and locked, and the guards standing before the doors, but when we opened them, we found no one inside!”",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ACT05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:15 They even carried out the sick into the streets and laid them on cots and mattresses, so that as Peter came by, at least his shadow might overshadow some of them.\n5:16 The multitude also came together from the cities around Jerusalem, bringing sick people and those who were tormented by unclean spirits; and they were all healed.",
+        "after": "5:24 Now when the high priest, the captain of the temple, and the chief priests heard these words, they were very perplexed about them and what might become of this.\n5:25 One came and told them, “Behold, the men whom you put in prison are in the temple, standing and teaching the people.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Actes attribuent la libération des apôtres emprisonnés à un ange. Les gardes disent ensuite avoir trouvé la prison verrouillée et vide.",
+      "passages": [
+        {
+          "reference": "Actes 5:17-23",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:17 Cependant le souverain sacrificateur et tous ceux qui étaient avec lui, savoir le parti des sadducéens, se levèrent, remplis de jalousie,\n5:18 mirent les mains sur les apôtres, et les jetèrent dans la prison publique.\n5:19 Mais un ange du Seigneur, ayant ouvert pendant la nuit les portes de la prison, les fit sortir, et leur dit:\n5:20 Allez, tenez-vous dans le temple, et annoncez au peuple toutes les paroles de cette vie.\n5:21 Ayant entendu cela, ils entrèrent dès le matin dans le temple, et se mirent à enseigner. Le souverain sacrificateur et ceux qui étaient avec lui étant survenus, ils convoquèrent le sanhédrin et tous les anciens des fils d’Israël, et ils envoyèrent chercher les apôtres à la prison.\n5:22 Les huissiers, à leur arrivée, ne les trouvèrent point dans la prison. Ils s’en retournèrent, et firent leur rapport,\n5:23 en disant: Nous avons trouvé la prison soigneusement fermée, et les gardes qui étaient devant les portes; mais, après avoir ouvert, nous n’avons trouvé personne dedans.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ACT05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "5:15 en sorte qu’on apportait les malades dans les rues et qu’on les plaçait sur des lits et des couchettes, afin que, lorsque Pierre passerait, son ombre au moins couvrît quelqu’un d’eux.\n5:16 La multitude accourait aussi des villes voisines à Jérusalem, amenant des malades et des gens tourmentés par des esprits impurs; et tous étaient guéris.",
+            "after": "5:24 Lorsqu’ils eurent entendu ces paroles, le commandant du temple et les principaux sacrificateurs ne savaient que penser des apôtres et des suites de cette affaire.\n5:25 Quelqu’un vint leur dire: Voici, les hommes que vous avez mis en prison sont dans le temple, et ils enseignent le peuple."
+          },
+          "originalReference": "Acts 5:17-23"
+        }
+      ]
+    }
+  }
+}

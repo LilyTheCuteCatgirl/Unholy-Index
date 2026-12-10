@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-timothy-5-9-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "The letter restricts enrollment on the list of widows by age, marital history, and conduct. It directs younger widows to marry and places responsibility for dependent relatives on their families.",
+  "passages": [
+    {
+      "reference": "1 Timothy 5:9-16",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:9 Let no one be enrolled as a widow under sixty years old, having been the wife of one man,\n5:10 being approved by good works, if she has brought up children, if she has been hospitable to strangers, if she has washed the saints’ feet, if she has relieved the afflicted, and if she has diligently followed every good work.\n5:11 But refuse younger widows, for when they have grown wanton against Christ, they desire to marry,\n5:12 having condemnation, because they have rejected their first pledge.\n5:13 Besides, they also learn to be idle, going about from house to house. Not only idle, but also gossips and busybodies, saying things which they ought not.\n5:14 I desire therefore that the younger widows marry, bear children, rule the household, and give no occasion to the adversary for insulting.\n5:15 For already some have turned away after Satan.\n5:16 If any man or woman who believes has widows, let them relieve them, and don’t let the assembly be burdened, that it might relieve those who are widows indeed.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/1TI05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:7 Also command these things, that they may be without reproach.\n5:8 But if anyone doesn’t provide for his own, and especially his own household, he has denied the faith and is worse than an unbeliever.",
+        "after": "5:17 Let the elders who rule well be counted worthy of double honor, especially those who labor in the word and in teaching.\n5:18 For the Scripture says, “You shall not muzzle the ox when it treads out the grain.” And, “The laborer is worthy of his wages.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La lettre fixe des conditions d’âge, de vie conjugale et de conduite pour l’inscription sur la liste des veuves. Elle invite les plus jeunes à se marier et confie aux familles la charge de leurs veuves.",
+      "passages": [
+        {
+          "reference": "1 Timothée 5:9-16",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:9 Qu’une veuve, pour être inscrite sur le rôle, n’ait pas moins de soixante ans, qu’elle ait été femme d’un seul mari,\n5:10 qu’elle soit recommandable par de bonnes œuvres, ayant élevé des enfants, exercé l’hospitalité, lavé les pieds des saints, secouru les malheureux, pratiqué toute espèce de bonne œuvre.\n5:11 Mais refuse les jeunes veuves; car, lorsque la volupté les détache du Christ, elles veulent se marier,\n5:12 et se rendent coupables en ce qu’elles violent leur premier engagement.\n5:13 Avec cela, étant oisives, elles apprennent à aller de maison en maison; et non seulement elles sont oisives, mais encore causeuses et intrigantes, disant ce qu’il ne faut pas dire.\n5:14 Je veux donc que les jeunes se marient, qu’elles aient des enfants, qu’elles dirigent leur maison, qu’elles ne donnent à l’adversaire aucune occasion de médire;\n5:15 car déjà quelques-unes se sont détournées pour suivre Satan.\n5:16 Si quelque fidèle, homme ou femme, a des veuves, qu’il les assiste, et que l’Église n’en soit point chargée, afin qu’elle puisse assister celles qui sont véritablement veuves.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/1TI05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "5:7 Déclare-leur ces choses, afin qu’elles soient irréprochables.\n5:8 Si quelqu’un n’a pas soin des siens, et principalement de ceux de sa famille, il a renié la foi, et il est pire qu’un infidèle.",
+            "after": "5:17 Que les anciens qui dirigent bien soient jugés dignes d’un double honneur, surtout ceux qui travaillent à la prédication et à l’enseignement.\n5:18 Car l’Écriture dit: Tu n’emmuselleras point le bœuf quand il foule le grain. Et l’ouvrier mérite son salaire."
+          },
+          "originalReference": "1 Timothy 5:9-16"
+        }
+      ]
+    }
+  }
+}

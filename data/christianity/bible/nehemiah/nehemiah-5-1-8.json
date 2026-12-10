@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-nehemiah-5-1-8-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery", "children-rights"],
+  "description": "Families describe borrowing to pay royal taxes and losing their children to debt bondage. Nehemiah hears their complaints and confronts the nobles and officials.",
+  "passages": [
+    {
+      "reference": "Nehemiah 5:1-8",
+      "book": "Nehemiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:1 Then there arose a great cry of the people and of their wives against their brothers the Jews.\n5:2 For there were some who said, “We, our sons and our daughters, are many. Let us get grain, that we may eat and live.”\n5:3 There were also some who said, “We are mortgaging our fields, our vineyards, and our houses. Let us get grain, because of the famine.”\n5:4 There were also some who said, “We have borrowed money for the king’s tribute using our fields and our vineyards as collateral.\n5:5 Yet now our flesh is as the flesh of our brothers, our children as their children. Behold, we bring our sons and our daughters into bondage to be servants, and some of our daughters have been brought into bondage. It is also not in our power to help it, because other men have our fields and our vineyards.”\n5:6 I was very angry when I heard their cry and these words.\n5:7 Then I consulted with myself, and contended with the nobles and the rulers, and said to them, “You exact usury, everyone of his brother.” I held a great assembly against them.\n5:8 I said to them, “We, after our ability, have redeemed our brothers the Jews that were sold to the nations; and would you even sell your brothers, and should they be sold to us?” Then they held their peace, and found not a word to say.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/NEH05.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "5:9 Also I said, “The thing that you do is not good. Shouldn’t you walk in the fear of our God because of the reproach of the nations, our enemies?\n5:10 I likewise, my brothers and my servants, lend them money and grain. Please let us stop this usury."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Des familles racontent avoir emprunté pour payer le tribut du roi et livré leurs enfants en servitude. Néhémie écoute leurs plaintes et interpelle les grands et les magistrats.",
+      "passages": [
+        {
+          "reference": "Néhémie 5:1-8",
+          "book": "Néhémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:1 Il s’éleva de la part des gens du peuple et de leurs femmes de grandes plaintes contre leurs frères les Juifs.\n5:2 Les uns disaient: Nous, nos fils et nos filles, nous sommes nombreux; qu’on nous donne du blé, afin que nous mangions et que nous vivions.\n5:3 D’autres disaient: Nous engageons nos champs, nos vignes, et nos maisons, pour avoir du blé pendant la famine.\n5:4 D’autres disaient: Nous avons emprunté de l’argent sur nos champs et nos vignes pour le tribut du roi.\n5:5 Et pourtant notre chair est comme la chair de nos frères, nos enfants sont comme leurs enfants; et voici, nous soumettons à la servitude nos fils et nos filles, et plusieurs de nos filles y sont déjà réduites; nous sommes sans force, et nos champs et nos vignes sont à d’autres.\n5:6 Je fus très irrité lorsque j’entendis leurs plaintes et ces paroles-là.\n5:7 Je résolus de faire des réprimandes aux grands et aux magistrats, et je leur dis: Quoi! Vous prêtez à intérêt à vos frères! Et je rassemblai autour d’eux une grande foule,\n5:8 et je leur dis: Nous avons racheté selon notre pouvoir nos frères les Juifs vendus aux nations; et vous vendriez vous-mêmes vos frères, et c’est à nous qu’ils seraient vendus! Ils se turent, ne trouvant rien à répondre.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/NEH05.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "after": "5:9 Puis je dis: Ce que vous faites n’est pas bien. Ne devriez-vous pas marcher dans la crainte de notre Dieu, pour n’être pas insultés par les nations nos ennemies?\n5:10 Moi aussi, et mes frères et mes serviteurs, nous leur avons prêté de l’argent et du blé. Abandonnons ce qu’ils nous doivent!"
+          },
+          "originalReference": "Nehemiah 5:1-8"
+        }
+      ]
+    }
+  }
+}

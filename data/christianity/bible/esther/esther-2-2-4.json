@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-esther-2-2-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["women-rights"],
+  "description": "The king’s attendants propose gathering young virgins from across the provinces into royal custody so that he can choose a replacement for Vashti. The king approves.",
+  "passages": [
+    {
+      "reference": "Esther 2:2-4",
+      "book": "Esther",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:2 Then the king’s servants who served him said, “Let beautiful young virgins be sought for the king.\n2:3 Let the king appoint officers in all the provinces of his kingdom, that they may gather together all the beautiful young virgins to the citadel of Susa, to the women’s house, to the custody of Hegai the king’s eunuch, keeper of the women. Let cosmetics be given them;\n2:4 and let the maiden who pleases the king be queen instead of Vashti.” The thing pleased the king, and he did so.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/EST02.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:1 After these things, when the wrath of King Ahasuerus was pacified, he remembered Vashti, and what she had done, and what was decreed against her.",
+        "after": "2:5 There was a certain Jew in the citadel of Susa whose name was Mordecai, the son of Jair, the son of Shimei, the son of Kish, a Benjamite,\n2:6 who had been carried away from Jerusalem with the captives who had been carried away with Jeconiah king of Judah, whom Nebuchadnezzar the king of Babylon had carried away."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les serviteurs du roi proposent de rassembler sous garde de jeunes vierges de toutes les provinces pour que le roi choisisse celle qui remplacera Vasthi. Il approuve.",
+      "passages": [
+        {
+          "reference": "Esther 2:2-4",
+          "book": "Esther",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:2 Alors ceux qui servaient le roi dirent: Qu’on cherche pour le roi des jeunes filles, vierges et belles de figure;\n2:3 que le roi établisse dans toutes les provinces de son royaume des commissaires chargés de rassembler toutes les jeunes filles, vierges et belles de figure, à Suse, la capitale, dans la maison des femmes, sous la surveillance d’Hégué, eunuque du roi et gardien des femmes, qui leur donnera les choses nécessaires pour leur toilette;\n2:4 et que la jeune fille qui plaira au roi devienne reine à la place de Vasthi. Cet avis eut l’approbation du roi, et il fit ainsi.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/EST02.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "2:1 Après ces choses, lorsque la colère du roi Assuérus se fut calmée, il pensa à Vasthi, à ce qu’elle avait fait, et à la décision qui avait été prise à son sujet.",
+            "after": "2:5 Il y avait dans Suse, la capitale, un Juif nommé Mardochée, fils de Jaïr, fils de Schimeï, fils de Kis, homme de Benjamin,\n2:6 qui avait été emmené de Jérusalem parmi les captifs déportés avec Jeconia, roi de Juda, par Nebucadnetsar, roi de Babylone."
+          },
+          "originalReference": "Esther 2:2-4"
+        }
+      ]
+    }
+  }
+}

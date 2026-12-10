@@ -44,7 +44,7 @@
 - etical problem - **Gautama Dharmasutra 18.15-17**
 - etical problem - **Gautama Dharmasutra 18.20-23**
 - etical problem - **Gautama Dharmasutra 23.29-31**
-- etical problem - **Sahih al-Bukhari 5133**
+- etical problem - **Sahih al-Bukhari 5133** — French edition and redistribution rights for this exact narration pending.
 - etical problem - **Sunan an-Nasa'i 3255 [Sahih]**
 - etical problem - **Sahih al-Bukhari 304**
 - etical problem - **Sahih al-Bukhari 5193**
@@ -109,9 +109,7 @@
 - etical problem - **Genesis 29:21-30**
 - etical problem - **Genesis 30:1-8**
 - etical problem - **Genesis 31:14-16**
-- etical problem - **Genesis 37:23-28**
 - etical problem - **Genesis 38:11-26**
-- etical problem - **Exodus 1:8-14**
 - etical problem - **Exodus 5:6-19**
 - etical problem - **Exodus 11:4-7**
 - etical problem - **Exodus 22:16-17**
@@ -137,7 +135,6 @@
 - etical problem - **2 Samuel 3:13-16**
 - etical problem - **2 Samuel 4:9-12**
 - etical problem - **2 Samuel 11:14-17**
-- etical problem - **2 Samuel 16:20-23**
 - etical problem - **2 Samuel 20:16-22**
 - etical problem - **1 Kings 2:13-25**
 - etical problem - **1 Kings 2:36-46**
@@ -145,7 +142,6 @@
 - etical problem - **1 Kings 11:1-10**
 - etical problem - **1 Kings 12:12-16**
 - etical problem - **1 Kings 16:8-13**
-- etical problem - **1 Kings 21:7-16**
 - etical problem - **2 Kings 6:24-30**
 - etical problem - **2 Kings 9:30-37**
 - etical problem - **2 Kings 15:14-16**
@@ -156,10 +152,8 @@
 - etical problem - **2 Chronicles 24:20-22**
 - etical problem - **2 Chronicles 25:10-13**
 - etical problem - **Ezra 9:1-4**
-- etical problem - **Nehemiah 5:1-8**
 - etical problem - **Nehemiah 13:23-28**
 - etical problem - **Esther 1:16-22**
-- etical problem - **Esther 2:2-4**
 - etical problem - **Esther 8:9-14**
 - etical problem - **Esther 9:12-16**
 - etical problem - **Psalms 58:6-11**
@@ -175,7 +169,6 @@
 - etical problem - **Jeremiah 11:20-23**
 - etical problem - **Jeremiah 13:20-27**
 - etical problem - **Jeremiah 16:1-7**
-- etical problem - **Jeremiah 18:19-23**
 - etical problem - **Lamentations 2:19-22**
 - etical problem - **Lamentations 4:9-11**
 - etical problem - **Lamentations 5:11-13**
@@ -214,19 +207,16 @@
 - etical problem - **Mark 3:28-30**
 - etical problem - **Mark 4:10-12**
 - etical problem - **Luke 9:57-62**
-- etical problem - **Luke 14:25-33**
 - etical problem - **Luke 19:20-27**
 - etical problem - **John 8:42-47**
 - etical problem - **John 15:5-6**
 - etical problem - **Acts 8:18-24**
 - etical problem - **Romans 9:15-23**
-- etical problem - **Romans 13:1-7**
 - etical problem - **1 Corinthians 5:1-5**
 - etical problem - **1 Corinthians 5:9-13**
 - etical problem - **1 Corinthians 7:3-5**
 - etical problem - **1 Corinthians 11:27-32**
 - etical problem - **2 Thessalonians 3:10-15**
-- etical problem - **1 Timothy 5:9-16**
 - etical problem - **1 Timothy 5:19-21**
 - etical problem - **Titus 1:10-14**
 - etical problem - **Hebrews 10:26-31**

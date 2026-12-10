@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-37-23-28-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": ["slavery"],
+  "description": "Joseph’s brothers discuss selling him instead of killing him. The narrative gives his sale price as twenty pieces of silver.",
+  "passages": [
+    {
+      "reference": "Genesis 37:23-28",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "37:23 When Joseph came to his brothers, they stripped Joseph of his tunic, the tunic of many colors that was on him;\n37:24 and they took him, and threw him into the pit. The pit was empty. There was no water in it.\n37:25 They sat down to eat bread, and they lifted up their eyes and looked, and saw a caravan of Ishmaelites coming from Gilead, with their camels bearing spices and balm and myrrh, going to carry it down to Egypt.\n37:26 Judah said to his brothers, “What profit is it if we kill our brother and conceal his blood?\n37:27 Come, and let’s sell him to the Ishmaelites, and not let our hand be on him; for he is our brother, our flesh.” His brothers listened to him.\n37:28 Midianites who were merchants passed by, and they drew and lifted up Joseph out of the pit, and sold Joseph to the Ishmaelites for twenty pieces of silver. The merchants brought Joseph into Egypt.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/GEN37.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "37:21 Reuben heard it, and delivered him out of their hand, and said, “Let’s not take his life.”\n37:22 Reuben said to them, “Shed no blood. Throw him into this pit that is in the wilderness, but lay no hand on him”—that he might deliver him out of their hand, to restore him to his father.",
+        "after": "37:29 Reuben returned to the pit, and saw that Joseph wasn’t in the pit; and he tore his clothes.\n37:30 He returned to his brothers, and said, “The child is no more; and I, where will I go?”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les frères de Joseph proposent de le vendre au lieu de le tuer. Le récit fixe le prix de la vente à vingt pièces d’argent.",
+      "passages": [
+        {
+          "reference": "Genèse 37:23-28",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "37:23 Lorsque Joseph fut arrivé auprès de ses frères, ils le dépouillèrent de sa tunique, de la tunique de plusieurs couleurs, qu’il avait sur lui.\n37:24 Ils le prirent, et le jetèrent dans la citerne. Cette citerne était vide; il n’y avait point d’eau.\n37:25 Ils s’assirent ensuite pour manger. Ayant levé les yeux, ils virent une caravane d’Ismaélites venant de Galaad; leurs chameaux étaient chargés d’aromates, de baume et de myrrhe, qu’ils transportaient en Égypte.\n37:26 Alors Juda dit à ses frères: Que gagnerons-nous à tuer notre frère et à cacher son sang?\n37:27 Venez, vendons-le aux Ismaélites, et ne mettons pas la main sur lui, car il est notre frère, notre chair. Et ses frères l’écoutèrent.\n37:28 Au passage des marchands madianites, ils tirèrent et firent remonter Joseph hors de la citerne; et ils le vendirent pour vingt sicles d’argent aux Ismaélites, qui l’emmenèrent en Égypte.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/GEN37.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "37:21 Ruben entendit cela, et il le délivra de leurs mains. Il dit: Ne lui ôtons pas la vie.\n37:22 Ruben leur dit: Ne répandez point de sang; jetez-le dans cette citerne qui est au désert, et ne mettez pas la main sur lui. Il avait dessein de le délivrer de leurs mains pour le faire retourner vers son père.",
+            "after": "37:29 Ruben revint à la citerne; et voici, Joseph n’était plus dans la citerne. Il déchira ses vêtements,\n37:30 retourna vers ses frères, et dit: L’enfant n’y est plus! Et moi, où irai-je?"
+          },
+          "originalReference": "Genesis 37:23-28"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-13-6-12-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Paul tells Elymas that he will temporarily lose his sight. The narrator describes an immediate darkness and says the proconsul believed after witnessing the event.",
+  "passages": [
+    {
+      "reference": "Acts 13:6-12",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13:6 When they had gone through the island to Paphos, they found a certain sorcerer, a false prophet, a Jew whose name was Bar Jesus,\n13:7 who was with the proconsul, Sergius Paulus, a man of understanding. This man summoned Barnabas and Saul, and sought to hear the word of God.\n13:8 But Elymas the sorcerer (for so is his name by interpretation) withstood them, seeking to turn the proconsul away from the faith.\n13:9 But Saul, who is also called Paul, filled with the Holy Spirit, fastened his eyes on him\n13:10 and said, “You son of the devil, full of all deceit and all cunning, you enemy of all righteousness, will you not cease to pervert the right ways of the Lord?\n13:11 Now, behold, the hand of the Lord is on you, and you will be blind, not seeing the sun for a season!” Immediately a mist and darkness fell on him. He went around seeking someone to lead him by the hand.\n13:12 Then the proconsul, when he saw what was done, believed, being astonished at the teaching of the Lord.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/ACT13.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13:4 So, being sent out by the Holy Spirit, they went down to Seleucia. From there they sailed to Cyprus.\n13:5 When they were at Salamis, they proclaimed God’s word in the Jewish synagogues. They also had John as their attendant.",
+        "after": "13:13 Now Paul and his company set sail from Paphos and came to Perga in Pamphylia. John departed from them and returned to Jerusalem.\n13:14 But they, passing on from Perga, came to Antioch of Pisidia. They went into the synagogue on the Sabbath day and sat down."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Paul annonce à Élymas qu’il perdra la vue pour un temps. Le récit décrit une obscurité immédiate et dit que le proconsul crut après avoir vu ce qui était arrivé.",
+      "passages": [
+        {
+          "reference": "Actes 13:6-12",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13:6 Ayant ensuite traversé toute l’île jusqu’à Paphos, ils trouvèrent un certain magicien, faux prophète juif, nommé Bar-Jésus,\n13:7 qui était avec le proconsul Sergius Paulus, homme intelligent. Ce dernier fit appeler Barnabas et Saul, et manifesta le désir d’entendre la parole de Dieu.\n13:8 Mais Élymas, le magicien, car c’est ce que signifie son nom, leur faisait opposition, cherchant à détourner de la foi le proconsul.\n13:9 Alors Saul, appelé aussi Paul, rempli du Saint-Esprit, fixa les regards sur lui, et dit:\n13:10 Homme plein de toute espèce de ruse et de fraude, fils du diable, ennemi de toute justice, ne cesseras-tu point de pervertir les voies droites du Seigneur?\n13:11 Maintenant voici, la main du Seigneur est sur toi, tu seras aveugle, et pour un temps tu ne verras pas le soleil. Aussitôt l’obscurité et les ténèbres tombèrent sur lui, et il cherchait, en tâtonnant, des personnes pour le guider.\n13:12 Alors le proconsul, voyant ce qui était arrivé, crut, étant frappé de la doctrine du Seigneur.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/ACT13.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "13:4 Barnabas et Saul, envoyés par le Saint-Esprit, descendirent à Séleucie, et de là ils s’embarquèrent pour l’île de Chypre.\n13:5 Arrivés à Salamine, ils annoncèrent la parole de Dieu dans les synagogues des Juifs. Ils avaient Jean pour aide.",
+            "after": "13:13 Paul et ses compagnons, s’étant embarqués à Paphos, se rendirent à Perge en Pamphylie. Jean se sépara d’eux, et retourna à Jérusalem.\n13:14 De Perge ils poursuivirent leur route, et arrivèrent à Antioche de Pisidie. Étant entrés dans la synagogue le jour du sabbat, ils s’assirent."
+          },
+          "originalReference": "Acts 13:6-12"
+        }
+      ]
+    }
+  }
+}

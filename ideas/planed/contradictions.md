@@ -28,9 +28,7 @@
 - contradiction - **Mark 14:12-17 + John 18:28**
 - contradiction - **Luke 23:39-43 + Mark 15:29-32**
 - contradiction - **Acts 9:7 + Acts 22:9**
-- contradiction - **2 Kings 25:27 + Jeremiah 52:31**
 - contradiction - **2 Chronicles 16:1 + 1 Kings 15:28-33**
 - contradiction - **John 3:13 + 2 Kings 2:9-12**
-- contradiction - **Mark 2:25-26 + 1 Samuel 21:1-6**
 - contradiction - **Genesis 50:12-13 + Acts 7:15-16**
 - contradiction - **Jacob 2:23-30 + Doctrine and Covenants 132:37-39**

@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-2-kings-25-27--jeremiah-52-31-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contradictory-account"],
+  "description": "Two accounts date the release of Jehoiachin to different days of the same month.",
+  "passages": [
+    {
+      "reference": "2 Kings 25:27",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "In the thirty-seventh year of the captivity of Jehoiachin king of Judah, in the twelfth month, on the twenty-seventh day of the month, Evilmerodach king of Babylon, in the year that he began to reign, released Jehoiachin king of Judah out of prison,",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/2KI25.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25:25 But in the seventh month, Ishmael the son of Nethaniah, the son of Elishama, of the royal offspring came, and ten men with him, and struck Gedaliah so that he died, with the Jews and the Chaldeans that were with him at Mizpah.\n25:26 All the people, both small and great, and the captains of the forces arose and came to Egypt; for they were afraid of the Chaldeans.",
+        "after": "25:28 and he spoke kindly to him and set his throne above the throne of the kings who were with him in Babylon,\n25:29 and changed his prison garments. Jehoiachin ate bread before him continually all the days of his life;"
+      }
+    },
+    {
+      "reference": "Jeremiah 52:31",
+      "book": "Jeremiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "In the thirty-seventh year of the captivity of Jehoiachin king of Judah, in the twelfth month, in the twenty-fifth day of the month, Evilmerodach king of Babylon, in the first year of his reign, lifted up the head of Jehoiachin king of Judah, and released him from prison.",
+      "sources": [
+        {
+          "url": "https://ebible.org/engwebp/JER52.htm",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "52:29 in the eighteenth year of Nebuchadnezzar, he carried away captive from Jerusalem eight hundred thirty-two persons;\n52:30 in the twenty-third year of Nebuchadnezzar, Nebuzaradan the captain of the guard carried away captive of the Jews seven hundred forty-five people. All the people numbered four thousand six hundred.",
+        "after": "52:32 He spoke kindly to him, and set his throne above the throne of the kings who were with him in Babylon,\n52:33 and changed his prison garments. Jehoiachin ate bread before him continually all the days of his life."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Deux récits situent la libération de Jojakin à des jours différents du même mois.",
+      "passages": [
+        {
+          "reference": "2 Rois 25:27",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "La trente-septième année de la captivité de Jojakin, roi de Juda, le vingt-septième jour du douzième mois, Évil-Merodac, roi de Babylone, dans la première année de son règne, releva la tête de Jojakin, roi de Juda, et le tira de prison.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/2KI25.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "25:25 Mais au septième mois, Ismaël, fils de Nethania, fils d’Élischama, de la race royale, vint, accompagné de dix hommes, et ils frappèrent mortellement Guedalia, ainsi que les Juifs et les Chaldéens qui étaient avec lui à Mitspa.\n25:26 Alors tout le peuple, depuis le plus petit jusqu’au plus grand, et les chefs des troupes, se levèrent et s’en allèrent en Égypte, parce qu’ils avaient peur des Chaldéens.",
+            "after": "25:28 Il lui parla avec bonté, et il mit son trône au-dessus du trône des rois qui étaient avec lui à Babylone.\n25:29 Il lui fit changer ses vêtements de prison, et Jojakin mangea toujours à sa table tout le temps de sa vie."
+          },
+          "originalReference": "2 Kings 25:27"
+        },
+        {
+          "reference": "Jérémie 52:31",
+          "book": "Jérémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "La trente-septième année de la captivité de Jojakin, roi de Juda, le vingt-cinquième jour du douzième mois, Évil-Merodac, roi de Babylone, dans la première année de son règne, releva la tête de Jojakin, roi de Juda, et le fit sortir de prison.",
+          "sources": [
+            {
+              "url": "https://ebible.org/fraLSG/JER52.htm",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "52:29 la dix-huitième année de Nebucadnetsar, il emmena de Jérusalem huit cent trente-deux personnes;\n52:30 la vingt-troisième année de Nebucadnetsar, Nebuzaradan, chef des gardes, emmena sept cent quarante-cinq Juifs; en tout quatre mille six cents personnes.",
+            "after": "52:32 Il lui parla avec bonté, et il mit son trône au-dessus du trône des rois qui étaient avec lui à Babylone.\n52:33 Il lui fit changer ses vêtements de prison, et Jojakin mangea toujours à sa table tout le temps de sa vie."
+          },
+          "originalReference": "Jeremiah 52:31"
+        }
+      ],
+      "explanation": "Les deux récits indiquent la trente-septième année de captivité et le douzième mois. Les Rois donnent le vingt-septième jour et Jérémie le vingt-cinquième."
+    }
+  },
+  "explanation": "Both accounts specify the thirty-seventh year of exile and the twelfth month. Kings gives day twenty-seven and Jeremiah day twenty-five."
+}
