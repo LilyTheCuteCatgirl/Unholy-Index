@@ -1082,3 +1082,43 @@ mark {
     column-gap: 0.5em;
   }
 }
+
+/* Editorial distinction for selected entries. */
+.entry-title {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+}
+.entry-title > strong {
+  min-width: 0;
+}
+.horror-crown {
+  display: block;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.crown-stat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 6px;
+  color: #e5b94c;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.crown-stat .horror-crown {
+  width: 18px;
+  height: 18px;
+}
+.crown-stat-empty {
+  color: var(--muted);
+}
+.crown-stat-empty .horror-crown {
+  opacity: 0.5;
+  filter: grayscale(1);
+}

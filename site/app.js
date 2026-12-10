@@ -377,6 +377,24 @@ function overviewCard(items, religion = "", maxCount = 1) {
 
   b.append(heading);
 
+  const crownedCount = items.filter((e) => e.crowned === true).length;
+  const crownStat = el("div", `crown-stat${crownedCount ? "" : " crown-stat-empty"}`);
+  const crown = el("img", "horror-crown");
+
+  crown.src = "icons/horror-crown.svg";
+  crown.alt = "";
+
+  crownStat.append(
+    crown,
+    el(
+      "span",
+      "",
+      `${new Intl.NumberFormat(LANG).format(crownedCount)} ${tr(crownedCount === 1 ? "Crown of Horror" : "Crowns of Horror")}`,
+    ),
+  );
+
+  b.append(crownStat);
+
   if (!religion && stats.length) {
     const layout = el("div", "distribution-layout");
     const donut = el("button", "theme-donut");
@@ -697,7 +715,22 @@ function entryCard(e) {
 
   highlight(ref, title(e));
   highlight(desc, description(e));
-  summary.append(ref, desc);
+
+  if (e.crowned === true) {
+    const heading = el("span", "entry-title");
+    const crown = el("img", "horror-crown");
+
+    crown.src = "icons/horror-crown.svg";
+    crown.alt = tr("Crown of Horror");
+    crown.title = crown.alt;
+
+    heading.append(ref, crown);
+    summary.append(heading);
+  } else {
+    summary.append(ref);
+  }
+
+  summary.append(desc);
 
   if (LANG !== "en" && !translation(e).description)
     summary.append(el("span", "muted", tr("English fallback")));

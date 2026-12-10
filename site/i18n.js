@@ -3,6 +3,8 @@
 const LANGUAGES = { en: "English", fr: "Français" };
 
 const FR = {
+  "Crown of Horror": "Couronne de l’horreur",
+  "Crowns of Horror": "Couronnes de l’horreur",
   "Browse all passages": "Parcourir tous les passages",
   "Random passage": "Passage aléatoire",
   "Clear filters": "Effacer les filtres",

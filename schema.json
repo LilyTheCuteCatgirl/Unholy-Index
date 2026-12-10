@@ -8,6 +8,7 @@
     "id": { "$ref": "#/$defs/slug" },
     "type": { "enum": ["ethical_concern", "contradiction", "absurdity"] },
     "religion": { "$ref": "#/$defs/slug" },
+    "crowned": { "type": "boolean" },
     "categories": {
       "type": "array",
       "minItems": 1,
