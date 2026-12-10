@@ -1,0 +1,245 @@
+- absurdity - **Genesis 2:4-9**
+- absurdity - **Genesis 3:22-24**
+- absurdity - **Genesis 5:21-24**
+- absurdity - **Genesis 8:1-5**
+- absurdity - **Genesis 11:1-9**
+- absurdity - **Genesis 18:9-15**
+- absurdity - **Genesis 28:10-17**
+- absurdity - **Genesis 40:9-22**
+- absurdity - **Genesis 41:17-32**
+- absurdity - **Exodus 8:16-19**
+- absurdity - **Exodus 9:22-26**
+- absurdity - **Exodus 10:21-23**
+- absurdity - **Exodus 13:20-22**
+- absurdity - **Exodus 15:22-25**
+- absurdity - **Exodus 17:8-13**
+- absurdity - **Exodus 19:16-20**
+- absurdity - **Exodus 24:9-11**
+- absurdity - **Exodus 34:29-35**
+- absurdity - **Exodus 40:34-38**
+- absurdity - **Leviticus 9:22-24**
+- absurdity - **Leviticus 14:33-45**
+- absurdity - **Leviticus 16:20-22**
+- absurdity - **Leviticus 25:18-22**
+- absurdity - **Numbers 9:15-23**
+- absurdity - **Numbers 11:24-30**
+- absurdity - **Numbers 12:4-15**
+- absurdity - **Numbers 20:7-13**
+- absurdity - **Deuteronomy 8:2-4**
+- absurdity - **Deuteronomy 34:5-8**
+- absurdity - **Joshua 3:14-17**
+- absurdity - **Joshua 5:10-15**
+- absurdity - **Judges 6:19-24**
+- absurdity - **Judges 7:9-15**
+- absurdity - **Judges 13:15-22**
+- absurdity - **Judges 15:14-19**
+- absurdity - **Judges 16:25-30**
+- absurdity - **1 Samuel 3:2-11**
+- absurdity - **1 Samuel 5:1-7**
+- absurdity - **1 Samuel 6:7-16**
+- absurdity - **1 Samuel 10:5-12**
+- absurdity - **1 Samuel 12:16-19**
+- absurdity - **1 Samuel 14:6-15**
+- absurdity - **1 Samuel 19:19-24**
+- absurdity - **1 Samuel 28:7-20**
+- absurdity - **2 Samuel 5:22-25**
+- absurdity - **2 Samuel 22:7-16**
+- absurdity - **1 Kings 8:10-13**
+- absurdity - **1 Kings 13:1-6**
+- absurdity - **1 Kings 13:23-28**
+- absurdity - **1 Kings 18:41-46**
+- absurdity - **1 Kings 19:4-8**
+- absurdity - **2 Kings 1:9-15**
+- absurdity - **2 Kings 2:19-22**
+- absurdity - **2 Kings 3:15-20**
+- absurdity - **2 Kings 4:38-44**
+- absurdity - **2 Kings 5:9-14**
+- absurdity - **2 Kings 6:15-23**
+- absurdity - **2 Kings 7:3-8**
+- absurdity - **2 Kings 19:32-36**
+- absurdity - **2 Chronicles 5:11-14**
+- absurdity - **2 Chronicles 7:1-3**
+- absurdity - **2 Chronicles 20:20-24**
+- absurdity - **2 Chronicles 26:16-21**
+- absurdity - **Daniel 2:26-36**
+- absurdity - **Daniel 4:28-37**
+- absurdity - **Daniel 8:1-12**
+- absurdity - **Daniel 10:4-13**
+- absurdity - **Job 38:19-24**
+- absurdity - **Job 40:15-24**
+- absurdity - **Job 41:18-24**
+- absurdity - **Jonah 2:8-10**
+- absurdity - **Jonah 4:5-11**
+- absurdity - **Isaiah 6:1-8**
+- absurdity - **Isaiah 11:6-9**
+- absurdity - **Isaiah 38:7-8**
+- absurdity - **Isaiah 65:17-25**
+- absurdity - **Ezekiel 1:15-25**
+- absurdity - **Ezekiel 3:1-3**
+- absurdity - **Ezekiel 3:12-15**
+- absurdity - **Ezekiel 8:1-4**
+- absurdity - **Ezekiel 10:9-17**
+- absurdity - **Ezekiel 37:1-14**
+- absurdity - **Ezekiel 47:6-12**
+- absurdity - **Zechariah 3:1-7**
+- absurdity - **Zechariah 5:1-4**
+- absurdity - **Zechariah 5:5-11**
+- absurdity - **Zechariah 6:1-8**
+- absurdity - **Zechariah 14:4-8**
+- absurdity - **Tobit 3:16-17**
+- absurdity - **Tobit 12:11-22**
+- absurdity - **Wisdom of Solomon 16:17-23**
+- absurdity - **Wisdom of Solomon 19:18-21**
+- absurdity - **Sirach 48:1-11**
+- absurdity - **2 Maccabees 2:4-8**
+- absurdity - **2 Maccabees 3:22-30**
+- absurdity - **2 Maccabees 10:27-31**
+- absurdity - **2 Maccabees 11:6-11**
+- absurdity - **2 Maccabees 15:11-16**
+- absurdity - **Matthew 2:1-12**
+- absurdity - **Matthew 3:13-17**
+- absurdity - **Matthew 9:27-31**
+- absurdity - **Matthew 17:1-8**
+- absurdity - **Mark 1:21-28**
+- absurdity - **Mark 4:35-41**
+- absurdity - **Mark 5:25-34**
+- absurdity - **Mark 7:31-37**
+- absurdity - **Mark 8:22-26**
+- absurdity - **Mark 9:14-29**
+- absurdity - **Mark 16:14-20**
+- absurdity - **Luke 1:18-22**
+- absurdity - **Luke 1:39-45**
+- absurdity - **Luke 5:1-11**
+- absurdity - **Luke 13:10-17**
+- absurdity - **Luke 17:11-19**
+- absurdity - **Luke 22:49-51**
+- absurdity - **Luke 24:28-35**
+- absurdity - **Luke 24:36-43**
+- absurdity - **John 1:47-51**
+- absurdity - **John 4:46-54**
+- absurdity - **John 5:2-9**
+- absurdity - **John 6:16-21**
+- absurdity - **John 20:24-29**
+- absurdity - **John 21:4-11**
+- absurdity - **Acts 3:1-10**
+- absurdity - **Acts 5:12-16**
+- absurdity - **Acts 5:17-23**
+- absurdity - **Acts 9:3-9**
+- absurdity - **Acts 9:32-35**
+- absurdity - **Acts 10:9-16**
+- absurdity - **Acts 13:6-12**
+- absurdity - **Acts 16:16-18**
+- absurdity - **Acts 16:25-29**
+- absurdity - **Acts 19:11-16**
+- absurdity - **Acts 20:7-12**
+- absurdity - **Acts 28:3-9**
+- absurdity - **1 Corinthians 15:50-54**
+- absurdity - **2 Corinthians 12:1-7**
+- absurdity - **1 Thessalonians 4:13-18**
+- absurdity - **Revelation 4:6-11**
+- absurdity - **Revelation 6:12-17**
+- absurdity - **Revelation 8:8-12**
+- absurdity - **Revelation 9:1-11**
+- absurdity - **Revelation 10:8-11**
+- absurdity - **Revelation 11:7-13**
+- absurdity - **Revelation 12:1-9**
+- absurdity - **Revelation 13:11-17**
+- absurdity - **Revelation 16:12-16**
+- absurdity - **Revelation 19:17-21**
+- absurdity - **Revelation 20:1-7**
+- absurdity - **Revelation 21:15-23**
+- absurdity - **Revelation 22:1-5**
+- absurdity - **Al-Baqarah (2:55-56)**
+- absurdity - **Al-Baqarah (2:102)**
+- absurdity - **Al-Baqarah (2:243)**
+- absurdity - **Ali 'Imran (3:35-37)**
+- absurdity - **Ali 'Imran (3:38-41)**
+- absurdity - **Al-Ma'idah (5:110)**
+- absurdity - **Al-Ma'idah (5:112-115)**
+- absurdity - **Al-A'raf (7:117-122)**
+- absurdity - **Yunus (10:90-92)**
+- absurdity - **Hud (11:69-73)**
+- absurdity - **Yusuf (12:93-96)**
+- absurdity - **Al-Hijr (15:16-18)**
+- absurdity - **Al-Kahf (18:9-18)**
+- absurdity - **Al-Kahf (18:60-65)**
+- absurdity - **Al-Kahf (18:93-99)**
+- absurdity - **Ta-Ha (20:17-23)**
+- absurdity - **Ta-Ha (20:85-91)**
+- absurdity - **Al-Anbiya (21:87-88)**
+- absurdity - **Al-Hajj (22:65)**
+- absurdity - **An-Nur (24:41)**
+- absurdity - **Al-Furqan (25:53)**
+- absurdity - **Luqman (31:10)**
+- absurdity - **Al-Ahzab (33:9)**
+- absurdity - **Ya-Sin (36:37-40)**
+- absurdity - **Ya-Sin (36:78-83)**
+- absurdity - **As-Saffat (37:6-10)**
+- absurdity - **Sad (38:17-20)**
+- absurdity - **Sad (38:35-40)**
+- absurdity - **Az-Zumar (39:68)**
+- absurdity - **Ad-Dukhan (44:10-16)**
+- absurdity - **Qaf (50:16-18)**
+- absurdity - **Adh-Dhariyat (51:24-30)**
+- absurdity - **Ar-Rahman (55:19-22)**
+- absurdity - **Al-Waqiah (56:1-6)**
+- absurdity - **At-Talaq (65:12)**
+- absurdity - **Al-Qalam (68:17-33)**
+- absurdity - **Al-Haqqah (69:13-18)**
+- absurdity - **Nuh (71:15-18)**
+- absurdity - **Al-Jinn (72:8-10)**
+- absurdity - **Al-Qiyamah (75:6-12)**
+- absurdity - **Al-Mursalat (77:8-11)**
+- absurdity - **An-Naba (78:6-13)**
+- absurdity - **At-Takwir (81:1-14)**
+- absurdity - **Al-Infitar (82:1-5)**
+- absurdity - **Al-Inshiqaq (84:1-5)**
+- absurdity - **Az-Zalzalah (99:1-8)**
+- absurdity - **1 Nephi 11:1-6**
+- absurdity - **1 Nephi 16:9-16**
+- absurdity - **1 Nephi 16:26-31**
+- absurdity - **1 Nephi 17:7-10**
+- absurdity - **1 Nephi 17:48-55**
+- absurdity - **1 Nephi 18:11-22**
+- absurdity - **Jacob 7:13-20**
+- absurdity - **Mosiah 3:1-5**
+- absurdity - **Mosiah 13:2-6**
+- absurdity - **Mosiah 24:10-17**
+- absurdity - **Mosiah 27:11-19**
+- absurdity - **Alma 14:25-29**
+- absurdity - **Alma 18:40-43**
+- absurdity - **Alma 19:5-14**
+- absurdity - **Alma 22:17-23**
+- absurdity - **Alma 37:38-46**
+- absurdity - **Helaman 5:21-34**
+- absurdity - **Helaman 10:4-11**
+- absurdity - **Helaman 12:13-17**
+- absurdity - **Helaman 14:2-7**
+- absurdity - **3 Nephi 1:15-21**
+- absurdity - **3 Nephi 8:19-23**
+- absurdity - **3 Nephi 11:8-17**
+- absurdity - **3 Nephi 17:21-25**
+- absurdity - **3 Nephi 19:13-16**
+- absurdity - **3 Nephi 28:19-23**
+- absurdity - **Ether 2:16-25**
+- absurdity - **Ether 3:4-13**
+- absurdity - **Ether 6:5-12**
+- absurdity - **Ether 15:29-32**
+- absurdity - **Mormon 8:24**
+- absurdity - **Moroni 10:9-16**
+- absurdity - **Manusmriti 1.5-13**
+- absurdity - **Manusmriti 1.63-73**
+- absurdity - **Manusmriti 1.78-80**
+- absurdity - **Manusmriti 3.267-272**
+- absurdity - **Manusmriti 11.48-53**
+- absurdity - **Manusmriti 12.54-60**
+- absurdity - **Manusmriti 12.61-69**
+- absurdity - **Manusmriti 12.70-74**
+- absurdity - **Digha Nikaya 11:4.1-5.7**
+- absurdity - **Digha Nikaya 14:1.7.1-1.7.7**
+- absurdity - **Digha Nikaya 16:3.13.1-3.20.3**
+- absurdity - **Digha Nikaya 20:1.1-1.3**
+- absurdity - **Digha Nikaya 26:19.1-19.11**
+- absurdity - **Digha Nikaya 27:10.1-12.9**
+- absurdity - **Digha Nikaya 30:1.1.7-1.3.1**
+- absurdity - **Majjhima Nikaya 123:20.1-20.3**

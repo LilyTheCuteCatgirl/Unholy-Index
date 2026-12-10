@@ -105,3 +105,176 @@
 - etical problem - **Vendidad 8.31-32**
 - etical problem - **Vendidad 14.5-6**
 - etical problem - **Vendidad 18.70-73**
+- etical problem - **Genesis 21:9-14**
+- etical problem - **Genesis 29:21-30**
+- etical problem - **Genesis 30:1-8**
+- etical problem - **Genesis 31:14-16**
+- etical problem - **Genesis 37:23-28**
+- etical problem - **Genesis 38:11-26**
+- etical problem - **Exodus 1:8-14**
+- etical problem - **Exodus 5:6-19**
+- etical problem - **Exodus 11:4-7**
+- etical problem - **Exodus 22:16-17**
+- etical problem - **Leviticus 22:10-13**
+- etical problem - **Numbers 5:1-4**
+- etical problem - **Numbers 18:1-7**
+- etical problem - **Deuteronomy 15:1-3**
+- etical problem - **Deuteronomy 23:19-20**
+- etical problem - **Joshua 24:19-21**
+- etical problem - **Judges 8:13-17**
+- etical problem - **Judges 9:1-6**
+- etical problem - **Judges 12:4-6**
+- etical problem - **Judges 14:15-20**
+- etical problem - **Judges 16:18-22**
+- etical problem - **1 Samuel 2:12-17**
+- etical problem - **1 Samuel 8:10-18**
+- etical problem - **1 Samuel 14:24-30**
+- etical problem - **1 Samuel 14:43-45**
+- etical problem - **1 Samuel 18:20-27**
+- etical problem - **1 Samuel 22:16-19**
+- etical problem - **1 Samuel 25:37-39**
+- etical problem - **1 Samuel 27:8-12**
+- etical problem - **2 Samuel 3:13-16**
+- etical problem - **2 Samuel 4:9-12**
+- etical problem - **2 Samuel 11:14-17**
+- etical problem - **2 Samuel 16:20-23**
+- etical problem - **2 Samuel 20:16-22**
+- etical problem - **1 Kings 2:13-25**
+- etical problem - **1 Kings 2:36-46**
+- etical problem - **1 Kings 5:13-18**
+- etical problem - **1 Kings 11:1-10**
+- etical problem - **1 Kings 12:12-16**
+- etical problem - **1 Kings 16:8-13**
+- etical problem - **1 Kings 21:7-16**
+- etical problem - **2 Kings 6:24-30**
+- etical problem - **2 Kings 9:30-37**
+- etical problem - **2 Kings 15:14-16**
+- etical problem - **2 Kings 17:24-28**
+- etical problem - **2 Kings 23:4-7**
+- etical problem - **2 Kings 24:13-16**
+- etical problem - **2 Chronicles 21:12-19**
+- etical problem - **2 Chronicles 24:20-22**
+- etical problem - **2 Chronicles 25:10-13**
+- etical problem - **Ezra 9:1-4**
+- etical problem - **Nehemiah 5:1-8**
+- etical problem - **Nehemiah 13:23-28**
+- etical problem - **Esther 1:16-22**
+- etical problem - **Esther 2:2-4**
+- etical problem - **Esther 8:9-14**
+- etical problem - **Esther 9:12-16**
+- etical problem - **Psalms 58:6-11**
+- etical problem - **Psalms 69:22-28**
+- etical problem - **Psalms 79:6-12**
+- etical problem - **Psalms 83:13-18**
+- etical problem - **Psalms 109:6-15**
+- etical problem - **Proverbs 20:30**
+- etical problem - **Ecclesiastes 7:26-29**
+- etical problem - **Isaiah 3:16-26**
+- etical problem - **Isaiah 49:22-26**
+- etical problem - **Isaiah 63:1-6**
+- etical problem - **Jeremiah 11:20-23**
+- etical problem - **Jeremiah 13:20-27**
+- etical problem - **Jeremiah 16:1-7**
+- etical problem - **Jeremiah 18:19-23**
+- etical problem - **Lamentations 2:19-22**
+- etical problem - **Lamentations 4:9-11**
+- etical problem - **Lamentations 5:11-13**
+- etical problem - **Ezekiel 4:9-15**
+- etical problem - **Ezekiel 14:12-21**
+- etical problem - **Ezekiel 16:35-42**
+- etical problem - **Ezekiel 20:23-26**
+- etical problem - **Ezekiel 23:22-30**
+- etical problem - **Hosea 2:2-5**
+- etical problem - **Hosea 9:11-16**
+- etical problem - **Nahum 3:4-7**
+- etical problem - **Malachi 2:1-4**
+- etical problem - **Sirach 7:23-26**
+- etical problem - **Sirach 22:3-5**
+- etical problem - **Sirach 23:22-26**
+- etical problem - **Sirach 25:13-26**
+- etical problem - **Sirach 26:10-12**
+- etical problem - **Sirach 30:1-13**
+- etical problem - **Sirach 33:25-33**
+- etical problem - **Sirach 42:9-14**
+- etical problem - **1 Maccabees 1:41-53**
+- etical problem - **1 Maccabees 2:23-28**
+- etical problem - **1 Maccabees 2:44-48**
+- etical problem - **1 Maccabees 5:48-51**
+- etical problem - **1 Maccabees 13:43-48**
+- etical problem - **2 Maccabees 6:8-11**
+- etical problem - **2 Maccabees 7:1-6**
+- etical problem - **2 Maccabees 12:39-45**
+- etical problem - **Matthew 8:18-22**
+- etical problem - **Matthew 15:21-28**
+- etical problem - **Matthew 18:23-35**
+- etical problem - **Matthew 19:10-12**
+- etical problem - **Matthew 22:8-14**
+- etical problem - **Matthew 24:45-51**
+- etical problem - **Matthew 25:24-30**
+- etical problem - **Mark 3:28-30**
+- etical problem - **Mark 4:10-12**
+- etical problem - **Luke 9:57-62**
+- etical problem - **Luke 14:25-33**
+- etical problem - **Luke 19:20-27**
+- etical problem - **John 8:42-47**
+- etical problem - **John 15:5-6**
+- etical problem - **Acts 8:18-24**
+- etical problem - **Romans 9:15-23**
+- etical problem - **Romans 13:1-7**
+- etical problem - **1 Corinthians 5:1-5**
+- etical problem - **1 Corinthians 5:9-13**
+- etical problem - **1 Corinthians 7:3-5**
+- etical problem - **1 Corinthians 11:27-32**
+- etical problem - **2 Thessalonians 3:10-15**
+- etical problem - **1 Timothy 5:9-16**
+- etical problem - **1 Timothy 5:19-21**
+- etical problem - **Titus 1:10-14**
+- etical problem - **Hebrews 10:26-31**
+- etical problem - **Revelation 2:20-23**
+- etical problem - **Revelation 18:4-8**
+- etical problem - **2 Nephi 1:17-18**
+- etical problem - **2 Nephi 26:19-22**
+- etical problem - **Mosiah 17:11-20**
+- etical problem - **Mosiah 19:9-14**
+- etical problem - **Alma 1:12-15**
+- etical problem - **Alma 51:15-21**
+- etical problem - **Alma 62:9-11**
+- etical problem - **Moroni 9:7-12**
+- etical problem - **Manusmriti 2.31-32**
+- etical problem - **Manusmriti 2.66-67**
+- etical problem - **Manusmriti 3.7-10**
+- etical problem - **Manusmriti 3.12-19**
+- etical problem - **Manusmriti 3.150-153**
+- etical problem - **Manusmriti 3.239-242**
+- etical problem - **Manusmriti 4.79-81**
+- etical problem - **Manusmriti 4.99-101**
+- etical problem - **Manusmriti 8.62-68**
+- etical problem - **Manusmriti 8.337-338**
+- etical problem - **Manusmriti 9.148-155**
+- etical problem - **Manusmriti 9.201-203**
+- etical problem - **Manusmriti 10.8-12**
+- etical problem - **Manusmriti 10.96-100**
+- etical problem - **Manusmriti 10.121-125**
+- etical problem - **Manusmriti 11.24-26**
+- etical problem - **Manusmriti 11.35-37**
+- etical problem - **Manusmriti 11.127-132**
+- etical problem - **Manusmriti 11.181-189**
+- etical problem - **Manusmriti 12.40-44**
+- etical problem - **Mishnah Bava Kamma 4:3**
+- etical problem - **Mishnah Bava Kamma 8:3**
+- etical problem - **Mishnah Berakhot 3:3**
+- etical problem - **Mishnah Gittin 9:10**
+- etical problem - **Mishnah Horayot 3:7**
+- etical problem - **Mishnah Horayot 3:8**
+- etical problem - **Mishnah Ketubot 3:1**
+- etical problem - **Mishnah Ketubot 3:4**
+- etical problem - **Mishnah Ketubot 4:6**
+- etical problem - **Mishnah Ketubot 5:5**
+- etical problem - **Mishnah Ketubot 5:7**
+- etical problem - **Mishnah Ketubot 7:6**
+- etical problem - **Mishnah Kiddushin 1:1**
+- etical problem - **Mishnah Kiddushin 1:7**
+- etical problem - **Mishnah Kiddushin 3:12**
+- etical problem - **Mishnah Kiddushin 3:13**
+- etical problem - **Mishnah Sotah 3:8**
+- etical problem - **Mishnah Yevamot 6:6**
