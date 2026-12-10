@@ -37,7 +37,7 @@ let searchSession = false;
 let searchTimer;
 const searchCache = new Map();
 
-const filters = { religion: "", book: "", theme: "" };
+const filters = { religion: "", book: "", theme: "", crowned: "" };
 const drawer = $("drawer");
 const current = () => entries.filter((e) => e.type === section);
 const unique = (values) => [...new Set(values)];
@@ -179,10 +179,11 @@ function updateFilters() {
   );
 
   $("theme-label").textContent = tr(themes ? "Theme" : "Type");
+  $("crowned").checked = filters.crowned === "1";
 }
 
 function resetFilters() {
-  Object.assign(filters, { religion: "", book: "", theme: "" });
+  Object.assign(filters, { religion: "", book: "", theme: "", crowned: "" });
 
   $("search").value = "";
 }
@@ -214,6 +215,7 @@ function routeURL() {
     "book",
     "collection",
     "theme",
+    "crowned",
     "q",
     "view",
     "scope",
@@ -1114,7 +1116,12 @@ function renderToolbar(items) {
   $("filter-row").hidden = !selected.length && !$("search").value.trim();
 
   for (const [name, value] of selected) {
-    const text = name === "book" ? $("book").selectedOptions[0]?.textContent : label(value);
+    const text =
+      name === "crowned"
+        ? tr("Crowned passages only")
+        : name === "book"
+          ? $("book").selectedOptions[0]?.textContent
+          : label(value);
     const chip = el("button", "filter-chip");
 
     chip.append(el("span", "", text ?? value), icon("close"));
@@ -1165,6 +1172,7 @@ function render(preserve = true, restored = null) {
         (!filters.religion || e.religion === filters.religion) &&
         (!filters.book || bookKeys(e).includes(filters.book)) &&
         (!filters.theme || e.categories.includes(filters.theme)) &&
+        (!filters.crowned || e.crowned === true) &&
         matches(e, terms),
     );
 
@@ -1190,6 +1198,8 @@ function readRoute() {
   resetFilters();
 
   for (const name of Object.keys(filters)) filters[name] = params.get(name) ?? "";
+
+  filters.crowned = filters.crowned === "1" ? "1" : "";
 
   $("search").value = params.get("q") ?? "";
 
@@ -1252,7 +1262,7 @@ $("home").onclick = goHome;
 
 $("drawer-clear").onclick = () =>
   navigate(() => {
-    Object.assign(filters, { religion: "", book: "", theme: "" });
+    Object.assign(filters, { religion: "", book: "", theme: "", crowned: "" });
   });
 
 $("random").onclick = () => openRandom(visibleItems);
@@ -1276,6 +1286,15 @@ for (const name of ["religion", "book", "theme"])
       view = "list";
     });
   };
+
+$("crowned").onchange = () => {
+  const checked = $("crowned").checked;
+
+  navigate(() => {
+    filters.crowned = checked ? "1" : "";
+    view = "list";
+  });
+};
 
 $("search").addEventListener("input", () => {
   clearTimeout(searchTimer);
