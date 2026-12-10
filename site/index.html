@@ -8,28 +8,40 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
+    <header id="site-header">
       <div class="header-inner">
+        <h1><button id="home" class="brand" aria-label="Home">Unholy Index</button></h1>
+        <div class="header-actions">
+          <div class="language-switch" role="group" aria-label="Language">
+            <button type="button" data-language="en" lang="en" aria-label="English">EN</button>
+            <button type="button" data-language="fr" lang="fr" aria-label="Français">FR</button>
+          </div>
+        </div>
+      </div>
+      <div class="search-bar" role="search">
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 4 4" /></svg>
+          <input
+            id="search"
+            type="search"
+            aria-label="Search passages"
+            placeholder="Search passages"
+            autocomplete="off"
+          />
+        </div>
         <button
           id="menu"
-          class="icon-button"
+          class="filter-button"
           aria-label="Open filters"
           aria-controls="drawer"
           aria-expanded="false"
         >
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16M8 4v4m8 2v4m-6 2v4" /></svg>
+          <span data-i18n="Filters">Filters</span>
+          <span id="filter-count" class="filter-count" hidden></span>
         </button>
-        <h1>Unholy Index</h1>
       </div>
-      <div class="search-bar" role="search">
-        <input
-          id="search"
-          type="search"
-          aria-label="Search passages"
-          placeholder="Search references or keywords..."
-          autocomplete="off"
-        />
-      </div>
+      <nav id="section-nav" class="section-nav" aria-label="Sections"></nav>
     </header>
     <dialog id="drawer" aria-labelledby="drawer-title">
       <div class="drawer-header">
@@ -39,35 +51,29 @@
         </button>
       </div>
       <div class="drawer-content">
-        <button id="home" class="home-button" data-i18n="Home">Home</button>
-        <label
-          ><span data-i18n="Section">Section</span
-          ><select id="section-select"></select
-        ></label>
-        <label
-          ><span data-i18n="Religion">Religion</span
-          ><select id="religion"></select
-        ></label>
-        <label
-          ><span data-i18n="Book">Book</span
-          ><select id="book"></select
-        ></label>
-        <label
-          ><span id="theme-label" data-i18n="Theme">Theme</span
-          ><select id="theme"></select
-        ></label>
-        <label
-          ><span data-i18n="Language">Language</span
-          ><select id="language">
-            <option value="en">English</option>
-            <option value="fr">Français</option>
-          </select></label
-        >
+        <label><span data-i18n="Religion">Religion</span><select id="religion"></select></label>
+        <label><span data-i18n="Book">Book</span><select id="book"></select></label>
+        <label><span id="theme-label" data-i18n="Theme">Theme</span><select id="theme"></select></label>
+        <div class="drawer-actions">
+          <button id="drawer-clear" data-i18n="Clear filters">Clear filters</button>
+          <button id="drawer-done" class="primary-button" data-i18n="Show results">Show results</button>
+        </div>
       </div>
     </dialog>
-    <nav id="section-nav" class="section-nav" aria-label="Sections"></nav>
-    <div class="page-meta muted">
-      <span id="count" aria-live="polite">Loading…</span><span id="active-filters"></span>
+    <div class="page-meta" id="page-meta">
+      <div class="results-toolbar">
+        <div>
+          <h2 id="results-title" hidden></h2>
+          <span id="count" class="muted" aria-live="polite">Loading…</span>
+        </div>
+        <div class="results-actions">
+          <button id="random" class="compact-button" hidden></button>
+        </div>
+      </div>
+      <div class="active-filters-row" id="filter-row" hidden>
+        <div id="active-filters"></div>
+        <button id="clear-filters" class="text-button" data-i18n="Clear all">Clear all</button>
+      </div>
     </div>
     <main id="results"></main>
     <footer class="muted">
@@ -76,6 +82,15 @@
         <p id="footnote" data-i18n="footnote"></p>
       </details>
     </footer>
+    <button
+      id="back-top"
+      class="icon-button floating-top"
+      aria-label="Back to top"
+      title="Back to top"
+      hidden
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" /></svg>
+    </button>
     <script src="i18n.js"></script>
     <script src="app.js"></script>
   </body>

@@ -31,6 +31,12 @@ let entries = [];
 let section = "ethical_concern";
 let view = "home";
 let loaded = false;
+let activeEntry = "";
+let visibleItems = [];
+let searchSession = false;
+let searchTimer;
+const searchCache = new Map();
+
 const filters = { religion: "", book: "", theme: "" };
 const drawer = $("drawer");
 const current = () => entries.filter((e) => e.type === section);
@@ -39,6 +45,32 @@ const sortLabels = (values) =>
   [...values].sort((a, b) => a.localeCompare(b, LANG, { numeric: true }));
 const key = (...parts) => JSON.stringify(parts);
 const translation = (e) => (LANG === "en" ? {} : (e.translations?.[LANG] ?? {}));
+
+const ICONS = {
+  chevron: "m9 6 6 6-6 6",
+  close: "m6 6 12 12M18 6 6 18",
+  copy: "M8 8h12v12H8zM16 8V4H4v12h4",
+  link: "M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2m3 5a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2",
+  shuffle: "M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c5 0 7-12 12-12h3m-4-4 4 4-4 4",
+  book: "M3 5h7l2 2 2-2h7v14h-7l-2 2-2-2H3zM12 7v14",
+  external: "M13 4h7v7m0-7-10 10M10 4H4v16h16v-6",
+};
+
+function icon(name) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("aria-hidden", "true");
+  path.setAttribute("d", ICONS[name]);
+  svg.append(path);
+
+  return svg;
+}
+
+function buttonContent(button, name, text) {
+  button.replaceChildren(icon(name), el("span", "", text));
+}
 
 function localizedPassage(e, p) {
   const translated = translation(e).passages?.find((t) => t.originalReference === p.reference);
@@ -87,12 +119,6 @@ function options(select, values, active) {
 }
 
 function updateFilters() {
-  options(
-    $("section-select"),
-    Object.entries(SECTIONS).map(([v, t]) => [v, tr(t)]),
-    section,
-  );
-
   filters.religion = options(
     $("religion"),
     [
@@ -111,7 +137,10 @@ function updateFilters() {
 
       if (!groups.has(k)) groups.set(k, { religion: e.religion, work: p.work, books: new Map() });
 
-      groups.get(k).books.set(key(e.religion, p.work, p.book), localizedBook(e, p));
+      groups.get(k).books.set(key(e.religion, p.work, p.book), {
+        title: localizedBook(e, p),
+        order: passageOrder(p),
+      });
     }
 
   $("book").replaceChildren(option("", tr("All books")));
@@ -123,10 +152,11 @@ function updateFilters() {
 
     group.append(option(k, tr(g.work)));
 
-    for (const [b, name] of [...g.books].sort((a, b) =>
-      a[1].localeCompare(b[1], LANG, { numeric: true }),
+    for (const [b, book] of [...g.books].sort(
+      (a, b) =>
+        a[1].order - b[1].order || a[1].title.localeCompare(b[1].title, LANG, { numeric: true }),
     ))
-      group.append(option(b, name));
+      group.append(option(b, book.title));
 
     $("book").append(group);
   }
@@ -138,17 +168,18 @@ function updateFilters() {
   filters.book = $("book").value;
 
   const bookEntries = relevant.filter((e) => !filters.book || bookKeys(e).includes(filters.book));
+  const themes = section === "ethical_concern";
 
   filters.theme = options(
     $("theme"),
     [
-      ["", tr(section === "ethical_concern" ? "All themes" : "All types")],
+      ["", tr(themes ? "All themes" : "All types")],
       ...sortLabels(unique(bookEntries.flatMap((e) => e.categories))).map((c) => [c, label(c)]),
     ],
     filters.theme,
   );
 
-  $("theme-label").textContent = tr(section === "ethical_concern" ? "Theme" : "Type");
+  $("theme-label").textContent = tr(themes ? "Theme" : "Type");
 }
 
 function resetFilters() {
@@ -163,7 +194,6 @@ function renderNav() {
       const b = el("button", "section-tab", tr(t));
 
       b.setAttribute("aria-pressed", String(section === v));
-
       b.onclick = () => switchSection(v);
 
       return b;
@@ -171,50 +201,118 @@ function renderNav() {
   );
 }
 
-function clearLink() {
+function routeURL() {
   const url = new URL(location.href);
 
-  for (const k of ["id", "ref", "reference", "religion", "section", "lang", "book", "collection"])
-    url.searchParams.delete(k);
+  for (const name of [
+    "id",
+    "ref",
+    "reference",
+    "religion",
+    "section",
+    "lang",
+    "book",
+    "collection",
+    "theme",
+    "q",
+    "view",
+    "scope",
+  ])
+    url.searchParams.delete(name);
 
-  history.replaceState(null, "", url);
+  url.hash = "";
+  url.searchParams.set("section", section);
+  url.searchParams.set("lang", LANG);
+
+  if (view !== "home") url.searchParams.set("view", view);
+
+  for (const [name, value] of Object.entries(filters)) if (value) url.searchParams.set(name, value);
+
+  if ($("search").value.trim()) url.searchParams.set("q", $("search").value);
+
+  if (activeEntry) url.searchParams.set("id", activeEntry);
+
+  return url;
+}
+
+function snapshot() {
+  return {
+    scroll: window.scrollY,
+    openEntries: [...document.querySelectorAll("details[data-entry-id][open]")].map(
+      (n) => n.dataset.entryId,
+    ),
+  };
+}
+
+function navigate(change, { replace = false, scroll = true } = {}) {
+  if (!loaded) return;
+
+  clearTimeout(searchTimer);
+  searchTimer = null;
+
+  if (!replace) history.replaceState(snapshot(), "", location.href);
+
+  activeEntry = "";
+  searchSession = false;
+  change();
+  render(false);
+
+  if (replace) history.replaceState({}, "", routeURL());
+  else history.pushState({}, "", routeURL());
+
+  if (scroll) window.scrollTo(0, 0);
 }
 
 function switchSection(value) {
   if (!Object.hasOwn(SECTIONS, value)) return;
 
-  section = value;
+  searchSession = false;
+  navigate(() => {
+    const query = $("search").value;
+    const searching = Boolean(query.trim());
 
-  resetFilters();
-
-  view = "home";
-
-  clearLink();
-  render();
+    section = value;
+    resetFilters();
+    view = searching ? "list" : "home";
+    $("search").value = query;
+  });
 }
 
-function showList(religion = "") {
-  resetFilters();
+function goHome() {
+  searchSession = false;
+  navigate(() => {
+    resetFilters();
+    view = "home";
+  });
+}
 
-  filters.religion = religion;
-  view = "list";
-
-  clearLink();
-  render();
+function showList(religion = "", theme = "") {
+  searchSession = false;
+  navigate(() => {
+    resetFilters();
+    filters.religion = religion;
+    filters.theme = theme;
+    view = "list";
+  });
 }
 
 function localize() {
   document.documentElement.lang = LANG;
-
   document.querySelectorAll("[data-i18n]").forEach((n) => (n.textContent = tr(n.dataset.i18n)));
+  document.querySelectorAll("[data-language]").forEach((n) =>
+    n.setAttribute("aria-pressed", String(n.dataset.language === LANG)),
+  );
 
-  $("language").value = LANG;
-  $("search").placeholder = tr("Search references or keywords...");
-
+  $("search").placeholder = tr("Search passages");
+  $("search").title = tr("Search references or keywords...");
   $("search").setAttribute("aria-label", tr("Search passages"));
+  $("home").setAttribute("aria-label", tr("Home"));
   $("menu").setAttribute("aria-label", tr("Open filters"));
   $("close-menu").setAttribute("aria-label", tr("Close filters"));
   $("section-nav").setAttribute("aria-label", tr("Sections"));
+  $("back-top").setAttribute("aria-label", tr("Back to top"));
+  $("back-top").title = tr("Back to top");
+  document.querySelector(".language-switch").setAttribute("aria-label", tr("Language"));
 }
 
 function themeStats(items) {
@@ -225,48 +323,73 @@ function themeStats(items) {
   return [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 }
 
-const COLORS = ["#f4d03f", "#f29b38", "#e34b45", "#7ca4cf", "#9d83c6", "#68b1a3", "#d68db4"];
+const CATEGORY_COLORS = {
+  "hell-and-eternal-punishment": "#e34b45",
+  "collective-punishment-and-divine-cruelty": "#f29b38",
+  "warfare-genocide-and-mass-killing": "#f4d03f",
+  "women-rights": "#d68db4",
+  "religious-intolerance": "#7ca4cf",
+  "cruel-and-disproportionate-punishments": "#9d83c6",
+  slavery: "#68b1a3",
+  "children-rights": "#a7b86c",
+  "sexual-slavery-forced-marriage-and-sexual-violence": "#cf718f",
+  "lgbt-discrimination": "#8fa2e1",
+  "other-restrictions-and-discriminatory-rules": "#d9997b",
+  "caste-discrimination": "#9b7959",
+  "deception-and-moral-double-standards": "#84bfc3",
+  "sexual-ethics": "#d7c3e8",
+  "animal-cruelty": "#b3c9eb",
+  "mathematical-error": "#eac55b",
+  "contradictory-account": "#648ecb",
+  "contextual-error": "#db6262",
+  "absurd-claim": "#eb883e",
+  "scientific-error": "#57bba0",
+};
 
 function overviewCard(items, religion = "", maxCount = 1) {
-  const b = el("button", `religion-card${religion ? "" : " all-religions-card"}`);
+  const b = el("section", `religion-card${religion ? "" : " all-religions-card"}`);
+  const heading = el("button", "overview-heading");
+  const stats = themeStats(items);
 
-    b.append(el("span", "overview-title", religion ? label(religion) : tr("All religions")));
+  heading.append(el("span", "overview-title", religion ? label(religion) : tr("All religions")));
 
-    const stats = themeStats(items);
+  if (religion || !stats.length)
+    heading.append(el("span", "overview-count", countLabel(items.length)));
 
-    if (religion || !stats.length)
-      b.append(el("span", "overview-count", countLabel(items.length)));
+  heading.append(icon("chevron"));
+  heading.onclick = () => showList(religion);
+  b.append(heading);
 
   if (!religion && stats.length) {
-    const layout = el("span", "distribution-layout"),
-      donut = el("span", "theme-donut"),
-      center = el("span", "donut-center");
+    const layout = el("div", "distribution-layout");
+    const donut = el("button", "theme-donut");
+    const center = el("span", "donut-center");
 
     center.append(
       el("span", "donut-total", String(items.length)),
-      el("span", "muted", tr("entries")),
+      el("span", "muted", tr(items.length === 1 ? "entry" : "entries")),
     );
-
     donut.append(center);
+    donut.setAttribute("aria-label", `${tr("Browse all passages")} (${countLabel(items.length)})`);
+    donut.onclick = () => showList();
 
     const total = stats.reduce((n, [, v]) => n + v, 0);
     let start = 0;
-    const legend = el("span", "theme-legend"),
-      stops = [];
+    const legend = el("div", "theme-legend");
+    const stops = [];
 
-    stats.forEach(([c, n], i) => {
-      const end = start + (n / total) * 100,
-        color = COLORS[i % COLORS.length];
+    stats.forEach(([c, n]) => {
+      const end = start + (n / total) * 100;
+      const hash = [...c].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) >>> 0, 0);
+      const color = CATEGORY_COLORS[c] ?? `hsl(${hash % 360} 45% 60%)`;
 
       stops.push(`${color} ${start}% ${end}%`);
-
       start = end;
 
-      const row = el("span", "legend-row"),
-        swatch = el("span", "legend-swatch");
+      const row = el("button", "legend-row");
+      const swatch = el("span", "legend-swatch");
 
       swatch.style.backgroundColor = color;
-
       row.append(
         swatch,
         el("span", "legend-label", label(c)),
@@ -275,49 +398,53 @@ function overviewCard(items, religion = "", maxCount = 1) {
           "legend-value",
           `${n} · ${new Intl.NumberFormat(LANG, { style: "percent", maximumFractionDigits: 1 }).format(n / total)}`,
         ),
+        icon("chevron"),
       );
-
+      row.onclick = () => showList("", c);
       legend.append(row);
     });
 
     donut.style.background = `conic-gradient(${stops.join(",")})`;
-
     layout.append(donut, legend);
-
     b.append(
       layout,
       el("span", "muted distribution-note", tr("Percentages are shares of category assignments.")),
     );
   } else if (stats.length) {
-    const chart = el("span", "overview-chart");
+    const chart = el("div", "overview-chart");
 
     for (const [c, n] of stats.slice(0, 5)) {
-      const row = el("span", "theme-stat"),
-        heading = el("span", "theme-stat-label"),
-        track = el("span", "theme-track"),
-        bar = el("span", "theme-bar");
+      const row = el("button", "theme-stat");
+      const heading = el("span", "theme-stat-label");
+      const track = el("span", "theme-track");
+      const bar = el("span", "theme-bar");
+      const end = el("span", "theme-stat-end");
 
-      heading.append(el("span", "", label(c)), el("span", "theme-count", String(n)));
-
+      end.append(el("span", "theme-count", String(n)), icon("chevron"));
+      heading.append(el("span", "", label(c)), end);
       bar.style.clipPath = `inset(0 ${100 - (100 * n) / maxCount}% 0 0 round 3px)`;
-
       track.append(bar);
       row.append(heading, track);
+      row.onclick = () => showList(religion, c);
       chart.append(row);
     }
 
     b.append(chart);
   }
 
-  b.onclick = () => showList(religion);
-
   return b;
 }
 
 function renderHome(target, items) {
   const intro = el("div", "overview-intro");
+  const introText = el("div");
+  const random = el("button", "compact-button");
 
-  intro.append(el("h2", "", tr(SECTIONS[section])), el("p", "muted", tr(INTRO[section])));
+  introText.append(el("h2", "", tr(SECTIONS[section])), el("p", "muted", tr(INTRO[section])));
+  buttonContent(random, "shuffle", tr("Random passage"));
+  random.disabled = !items.length;
+  random.onclick = () => openRandom(items);
+  intro.append(introText, random);
 
   const grid = el("div", "overview-grid");
 
@@ -325,7 +452,7 @@ function renderHome(target, items) {
     r,
     items.filter((e) => e.religion === r),
   ]);
-  const maxCount = Math.max(1, ...groups.map(([, group]) => themeStats(group)[0][1]));
+  const maxCount = Math.max(1, ...groups.map(([, group]) => themeStats(group)[0]?.[1] ?? 0));
 
   grid.append(overviewCard(items));
 
@@ -359,6 +486,7 @@ function sourceList(sources, heading) {
     a.target = "_blank";
     a.rel = "noopener noreferrer";
 
+    a.prepend(icon("external"));
     li.append(a);
     ul.append(li);
   }
@@ -375,9 +503,17 @@ function verseText(target, text) {
     if (match) {
       const row = el("div", "verse-line");
 
-      row.append(el("span", "verse-number", match[1]), el("span", "", match[2]));
+      const words = el("span");
+
+      highlight(words, match[2]);
+      row.append(el("span", "verse-number", match[1]), words);
       target.append(row);
-    } else target.append(el("div", "", line));
+    } else {
+      const words = el("div");
+
+      highlight(words, line);
+      target.append(words);
+    }
   }
 }
 
@@ -420,7 +556,7 @@ async function copyText(value) {
   return ok;
 }
 
-function actionBar(e, p = null) {
+function actionBar(e, p = null, includeLink = true) {
   const bar = el("div", "passage-actions"),
     share = el("button", "", tr("Copy link")),
     status = el("span", "muted");
@@ -431,13 +567,15 @@ function actionBar(e, p = null) {
     status.textContent = tr((await copyText(value)) ? "Copied!" : "Copy failed");
   }
 
+  buttonContent(share, "link", tr("Copy link"));
   share.onclick = () => copy(shareURL(e));
 
-  bar.append(share);
+  if (includeLink) bar.append(share);
 
   if (p) {
     const button = el("button", "", tr("Copy passage"));
 
+    buttonContent(button, "copy", tr("Copy passage"));
     button.disabled = p.text === null;
 
     button.onclick = () =>
@@ -453,13 +591,11 @@ function actionBar(e, p = null) {
   return bar;
 }
 
-function passagePanel(e, original) {
+function passagePanel(e, original, includeLink = true) {
   const p = localizedPassage(e, original),
     panel = el("div", "expanded");
 
   if (p.lang !== LANG) panel.append(el("div", "muted", tr("English fallback")));
-
-  if (p.version) panel.append(el("div", "muted", tr(p.version)));
 
   const verse = el("div", "verse");
 
@@ -468,16 +604,24 @@ function passagePanel(e, original) {
   if (p.text === null) verse.textContent = tr("Passage text unavailable. See the sources below.");
   else verseText(verse, p.text);
 
-  panel.append(verse);
+  const quote = el("div", "quote-block");
+
+  quote.append(verse);
+
+  const edition = [p.version && tr(p.version), p.license && tr(p.license)].filter(Boolean);
+
+  if (edition.length) quote.append(el("div", "muted edition", edition.join(" · ")));
+
+  panel.append(quote);
 
   if (p.context) {
-    const b = el("button", "", tr("Hide surrounding context")),
+    const b = el("button", "context-button"),
       context = el("div", "context-panel");
 
-    verse.hidden = true;
+    context.hidden = true;
     context.lang = p.lang;
-
-    b.setAttribute("aria-expanded", "true");
+    buttonContent(b, "book", tr("Show surrounding context"));
+    b.setAttribute("aria-expanded", "false");
 
     for (const [value, selected] of [
       [p.context.before, false],
@@ -496,27 +640,23 @@ function passagePanel(e, original) {
 
     b.onclick = () => {
       context.hidden = !context.hidden;
-      verse.hidden = !context.hidden;
+      quote.hidden = !context.hidden;
 
       b.setAttribute("aria-expanded", String(!context.hidden));
 
-      b.textContent = tr(context.hidden ? "Show surrounding context" : "Hide surrounding context");
+      buttonContent(
+        b,
+        "book",
+        tr(context.hidden ? "Show surrounding context" : "Hide surrounding context"),
+      );
     };
 
+    if (edition.length) context.append(el("div", "muted edition", edition.join(" · ")));
+
     panel.append(b, context);
-  } else {
-    const link = el("a", "muted", tr("Read full source"));
-
-    link.href = p.sources[0].url;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-
-    panel.append(link);
   }
 
-  if (p.license) panel.append(el("div", "muted", `${tr("Translation license")}: ${tr(p.license)}`));
-
-  panel.append(sourceList(p.sources, "Sources"), actionBar(e, p));
+  panel.append(sourceList(p.sources, "Sources"), actionBar(e, p, includeLink));
 
   return panel;
 }
@@ -529,12 +669,26 @@ function entryCard(e) {
 
   const summary = el("summary");
 
-  summary.append(el("strong", "", title(e)), el("span", "description", description(e)));
+  const ref = el("strong");
+  const desc = el("span", "description");
+
+  highlight(ref, title(e));
+  highlight(desc, description(e));
+  summary.append(ref, desc);
 
   if (LANG !== "en" && !translation(e).description)
     summary.append(el("span", "muted", tr("English fallback")));
 
   card.append(summary);
+  card.addEventListener("toggle", () => {
+    if (card.open && !card.querySelector(":scope > .expanded")) fillEntry(card, e, multi);
+  });
+
+  return card;
+}
+
+function fillEntry(card, e, multi = e.passages.length > 1) {
+  if (card.querySelector(":scope > .expanded")) return;
 
   const panel = multi ? el("div", "expanded") : passagePanel(e, e.passages[0]);
   const explanation = translation(e).explanation ?? e.explanation;
@@ -567,7 +721,7 @@ function entryCard(e) {
         s = el("summary");
 
       s.append(el("strong", "", localizedPassage(e, p).reference));
-      child.append(s, passagePanel(e, p));
+      child.append(s, passagePanel(e, p, false));
 
       child.open = true;
 
@@ -577,10 +731,27 @@ function entryCard(e) {
     panel.append(grid, actionBar(e));
   }
 
+  const tags = el("div", "entry-tags");
+
+  for (const c of e.categories) {
+    const tag = el("button", "filter-chip", label(c));
+
+    tag.onclick = () => {
+      searchSession = false;
+      navigate(() => {
+        resetFilters();
+        section = e.type;
+        view = "list";
+        filters.religion = e.religion;
+        filters.theme = c;
+      });
+    };
+    tags.append(tag);
+  }
+
+  panel.prepend(tags);
   panel.append(sourceList(e.sources ?? [], "Further reading"));
   card.append(panel);
-
-  return card;
 }
 
 function normalize(text) {
@@ -590,7 +761,68 @@ function normalize(text) {
     .toLowerCase();
 }
 
+function searchTerms() {
+  return normalize($("search").value).trim().split(/\s+/).filter(Boolean);
+}
+
+function highlight(target, value) {
+  const terms = searchTerms().filter((term) => term.length > 1);
+
+  if (!terms.length) {
+    target.textContent = value;
+
+    return;
+  }
+
+  const plain = normalize(value);
+  const ranges = [];
+
+  for (const term of terms) {
+    let start = plain.indexOf(term);
+
+    while (start !== -1) {
+      ranges.push([start, start + term.length]);
+      start = plain.indexOf(term, start + term.length);
+    }
+  }
+
+  const positions = [];
+  let offset = 0;
+
+  for (const ch of value) {
+    for (let i = 0; i < normalize(ch).length; i++) positions.push(offset);
+
+    offset += ch.length;
+  }
+
+  positions.push(value.length);
+  ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+  let cursor = 0;
+
+  for (const [a, b] of ranges) {
+    const start = positions[a];
+    const end = positions[b];
+
+    if (start < cursor || end <= start) continue;
+
+    target.append(
+      document.createTextNode(value.slice(cursor, start)),
+      el("mark", "", value.slice(start, end)),
+    );
+    cursor = end;
+  }
+
+  target.append(document.createTextNode(value.slice(cursor)));
+}
+
 function matches(e, terms) {
+  if (!terms.length) return true;
+
+  const cacheKey = `${LANG}:${e.id}`;
+  const cached = searchCache.get(cacheKey);
+
+  if (cached !== undefined) return terms.every((t) => cached.includes(t));
+
   const fields = [
     e.id,
     e.religion,
@@ -610,12 +842,95 @@ function matches(e, terms) {
 
   const text = normalize(fields.join(" "));
 
+  searchCache.set(cacheKey, text);
+
   return terms.every((t) => text.includes(t));
 }
 
-function renderList(target, items) {
+const BIBLE_ORDER = [
+  "Genesis",
+  "Exodus",
+  "Leviticus",
+  "Numbers",
+  "Deuteronomy",
+  "Joshua",
+  "Judges",
+  "Ruth",
+  "1 Samuel",
+  "2 Samuel",
+  "1 Kings",
+  "2 Kings",
+  "1 Chronicles",
+  "2 Chronicles",
+  "Ezra",
+  "Nehemiah",
+  "Esther",
+  "Job",
+  "Psalms",
+  "Proverbs",
+  "Ecclesiastes",
+  "Song of Solomon",
+  "Isaiah",
+  "Jeremiah",
+  "Lamentations",
+  "Ezekiel",
+  "Daniel",
+  "Hosea",
+  "Joel",
+  "Amos",
+  "Obadiah",
+  "Jonah",
+  "Micah",
+  "Nahum",
+  "Habakkuk",
+  "Zephaniah",
+  "Haggai",
+  "Zechariah",
+  "Malachi",
+  "Matthew",
+  "Mark",
+  "Luke",
+  "John",
+  "Acts",
+  "Romans",
+  "1 Corinthians",
+  "2 Corinthians",
+  "Galatians",
+  "Ephesians",
+  "Philippians",
+  "Colossians",
+  "1 Thessalonians",
+  "2 Thessalonians",
+  "1 Timothy",
+  "2 Timothy",
+  "Titus",
+  "Philemon",
+  "Hebrews",
+  "James",
+  "1 Peter",
+  "2 Peter",
+  "1 John",
+  "2 John",
+  "3 John",
+  "Jude",
+  "Revelation",
+];
+
+function passageOrder(p) {
+  if (p.work === "Bible" || p.work === "Torah") {
+    const index = BIBLE_ORDER.indexOf(p.book);
+
+    return index === -1 ? 999 : index;
+  }
+
+  if (p.work === "Quran") return Number(/\((\d+):/.exec(p.reference)?.[1] ?? 999);
+
+  return 999;
+}
+
+function renderList(target, items, previous) {
   if (!items.length) {
-    target.append(el("p", "muted", tr("No matching entries.")));
+    target.append(el("p", "empty-state", tr("No matching entries.")));
 
     return;
   }
@@ -623,55 +938,70 @@ function renderList(target, items) {
   const religions = new Map();
 
   for (const e of items) {
-    const work = e.passages[0].work,
-      book =
-        e.passages.length > 1 && unique(e.passages.map((p) => p.book)).length > 1
-          ? "Passage comparisons"
-          : localizedBook(e, e.passages[0]);
-    const workTitle = tr(work) + (e.tradition ? " · " + tr(e.tradition) : "");
+    const p = e.passages[0];
+    const comparison = e.passages.length > 1 && unique(e.passages.map((p) => p.book)).length > 1;
+    const book = comparison ? "Passage comparisons" : p.book;
+    const workKey = key(p.work, e.tradition ?? "");
+    const workTitle = tr(p.work) + (e.tradition ? " · " + tr(e.tradition) : "");
 
     if (!religions.has(e.religion)) religions.set(e.religion, new Map());
 
     const works = religions.get(e.religion);
 
-    if (!works.has(workTitle)) works.set(workTitle, new Map());
+    if (!works.has(workKey)) works.set(workKey, { title: workTitle, books: new Map() });
 
-    const books = works.get(workTitle);
+    const books = works.get(workKey).books;
 
-    if (!books.has(book)) books.set(book, []);
+    if (!books.has(book))
+      books.set(book, {
+        title: comparison ? tr(book) : localizedBook(e, p),
+        order: comparison ? 1000 : passageOrder(p),
+        items: [],
+      });
 
-    books.get(book).push(e);
+    books.get(book).items.push(e);
   }
 
   for (const r of sortLabels(religions.keys())) {
-    const group = el("section", "religion-group"),
-      heading = el("div", "religion-title");
+    const group = el("section", "religion-group");
+    const heading = el("div", "religion-title");
 
     heading.append(
       el("h2", "", label(r)),
       el("span", "muted", countLabel(items.filter((e) => e.religion === r).length)),
     );
-
     group.append(heading);
 
     const works = religions.get(r);
 
-    for (const w of sortLabels(works.keys())) {
+    for (const [, work] of [...works].sort((a, b) => a[1].title.localeCompare(b[1].title, LANG))) {
       const collection = el("section", "collection-group");
 
-      collection.append(el("h3", "", w));
+      collection.append(el("h3", "", work.title));
 
-      const books = works.get(w);
-
-      for (const b of sortLabels(books.keys())) {
+      for (const [, book] of [...work.books].sort(
+        (a, b) =>
+          a[1].order - b[1].order || a[1].title.localeCompare(b[1].title, LANG, { numeric: true }),
+      )) {
         const bg = el("section", "book-group");
+        const heading = el("h4", "book-heading", book.title);
 
-        bg.append(el("h4", "", tr(b)));
+        bg.append(heading);
 
-        for (const e of books
-          .get(b)
-          .sort((a, b) => title(a).localeCompare(title(b), LANG, { numeric: true })))
-          bg.append(entryCard(e));
+        for (const e of book.items.sort(
+          (a, b) =>
+            passageOrder(a.passages[0]) - passageOrder(b.passages[0]) ||
+            a.passages[0].reference.localeCompare(b.passages[0].reference, "en", { numeric: true }),
+        )) {
+          const card = entryCard(e);
+
+          if (previous?.openEntries?.includes(e.id) || e.id === activeEntry) {
+            card.open = true;
+            fillEntry(card, e);
+          }
+
+          bg.append(card);
+        }
 
         collection.append(bg);
       }
@@ -683,27 +1013,91 @@ function renderList(target, items) {
   }
 }
 
-function render() {
+function openEntry(id) {
+  const node = [...$("results").querySelectorAll("details[data-entry-id]")].find(
+    (n) => n.dataset.entryId === id,
+  );
+
+  if (!node) return;
+
+  node.open = true;
+  fillEntry(node, entries.find((e) => e.id === id));
+  requestAnimationFrame(() => node.scrollIntoView({ block: "start" }));
+}
+
+function openRandom(items) {
+  if (!items.length) return;
+
+  const choices = items.length > 1 ? items.filter((e) => e.id !== activeEntry) : items;
+  const entry = choices[Math.floor(Math.random() * choices.length)];
+
+  navigate(() => {
+    activeEntry = entry.id;
+
+    if (view === "home") {
+      view = "list";
+      filters.religion = entry.religion;
+    }
+  }, { scroll: false });
+  openEntry(entry.id);
+}
+
+function renderToolbar(items) {
+  const home = view === "home";
+  const selected = Object.entries(filters).filter(([, value]) => value);
+
+  $("page-meta").hidden = home;
+  $("filter-count").hidden = !selected.length;
+  $("filter-count").textContent = String(selected.length);
+  $("results-title").hidden = home;
+  $("results-title").textContent = tr(SECTIONS[section]);
+  $("count").textContent = countLabel(items.length);
+  $("random").hidden = home || !items.length;
+  buttonContent($("random"), "shuffle", tr("Random passage"));
+  $("active-filters").replaceChildren();
+  $("filter-row").hidden = !selected.length && !$("search").value.trim();
+
+  for (const [name, value] of selected) {
+    const text = name === "book" ? $("book").selectedOptions[0]?.textContent : label(value);
+    const chip = el("button", "filter-chip");
+
+    chip.append(el("span", "", text ?? value), icon("close"));
+    chip.setAttribute("aria-label", `${tr("Remove filter")}: ${text ?? value}`);
+    chip.onclick = () => navigate(() => {
+      filters[name] = "";
+
+      if (name === "religion") filters.book = "";
+    });
+    $("active-filters").append(chip);
+  }
+
+  if ($("search").value.trim()) {
+    const chip = el("button", "filter-chip");
+
+    chip.append(el("span", "", $("search").value), icon("close"));
+    chip.setAttribute("aria-label", tr("Clear search"));
+    chip.onclick = () => navigate(() => ($("search").value = ""));
+    $("active-filters").append(chip);
+  }
+}
+
+function render(preserve = true, restored = null) {
   if (!loaded) return;
 
-  const openIds = new Set(
-    [...document.querySelectorAll("details[data-entry-id][open]")].map((n) => n.dataset.entryId),
-  );
+  const previous = restored ?? (preserve ? snapshot() : null);
 
   localize();
   renderNav();
   updateFilters();
 
   const target = $("results");
+  let items = current();
 
   target.replaceChildren();
 
-  let items = current();
-
-  if (view === "home") {
-    renderHome(target, items);
-  } else {
-    const terms = normalize($("search").value).trim().split(/\s+/).filter(Boolean);
+  if (view === "home") renderHome(target, items);
+  else {
+    const terms = searchTerms();
 
     items = items.filter(
       (e) =>
@@ -712,90 +1106,175 @@ function render() {
         (!filters.theme || e.categories.includes(filters.theme)) &&
         matches(e, terms),
     );
-
-    renderList(target, items);
-
-    for (const node of target.querySelectorAll("details[data-entry-id]"))
-      if (openIds.has(node.dataset.entryId)) node.open = true;
+    renderList(target, items, previous);
   }
 
-    $("count").textContent = countLabel(items.length);
-    $("count").parentElement.hidden = view === "home";
+  visibleItems = items;
+  renderToolbar(items);
+}
 
-  $("active-filters").textContent = [
-    filters.religion && label(filters.religion),
-    filters.book && $("book").selectedOptions[0]?.textContent,
-    filters.theme && label(filters.theme),
-  ]
-    .filter(Boolean)
-    .join(" · ");
+function readRoute() {
+  const params = new URLSearchParams(location.search);
+  const lang = params.get("lang");
+  const requested = OLD_SECTIONS[params.get("section")] ?? params.get("section");
+
+  if (Object.hasOwn(LANGUAGES, lang)) LANG = lang;
+
+  section = Object.hasOwn(SECTIONS, requested) ? requested : "ethical_concern";
+  view = params.get("view") === "list" ? "list" : "home";
+  activeEntry = "";
+  resetFilters();
+
+  for (const name of Object.keys(filters)) filters[name] = params.get(name) ?? "";
+
+  $("search").value = params.get("q") ?? "";
+
+  const id = params.get("id");
+  const ref = params.get("ref") ?? params.get("reference");
+  const found = id
+    ? entries.find((e) => e.id === id)
+    : ref
+      ? entries.find(
+          (e) => e.type === section && e.passages.map((p) => p.reference).join(" + ") === ref,
+        )
+      : null;
+
+  if (found) {
+    activeEntry = found.id;
+
+    if (!params.has("view") || view !== "list" || section !== found.type) {
+      resetFilters();
+
+      section = found.type;
+      view = "list";
+      filters.religion = found.religion;
+    }
+  }
+
+  if (view === "home" && (Object.values(filters).some(Boolean) || $("search").value.trim()))
+    view = "list";
+
+  return { found, missing: Boolean((id || ref) && !found) };
 }
 
 $("menu").onclick = () => {
   drawer.showModal();
   $("menu").setAttribute("aria-expanded", "true");
 };
-
 $("close-menu").onclick = () => drawer.close();
+$("drawer-done").onclick = () => {
+  if (view === "home") navigate(() => (view = "list"));
+
+  drawer.close();
+};
 
 drawer.addEventListener("close", () => {
   $("menu").setAttribute("aria-expanded", "false");
   $("menu").focus();
 });
-
 drawer.addEventListener("click", (e) => {
-  if (e.target === drawer) {
-    const r = drawer.getBoundingClientRect();
+  if (e.target !== drawer) return;
 
-    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)
-      drawer.close();
-  }
+  const r = drawer.getBoundingClientRect();
+
+  if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)
+    drawer.close();
 });
 
-$("home").onclick = () => {
-  switchSection(section);
-  drawer.close();
-};
+$("home").onclick = goHome;
+function clearFilters(includeSearch) {
+  navigate(() => {
+    Object.assign(filters, { religion: "", book: "", theme: "" });
 
-$("section-select").onchange = (e) => switchSection(e.target.value);
+    if (includeSearch) $("search").value = "";
+  });
+}
+
+$("clear-filters").onclick = () => clearFilters(true);
+$("drawer-clear").onclick = () => clearFilters(false);
+$("random").onclick = () => openRandom(visibleItems);
 
 for (const name of ["religion", "book", "theme"])
   $(name).onchange = (e) => {
-    filters[name] = e.target.value;
+    const value = e.target.value;
 
-    if (name === "religion") {
-      filters.book = "";
-      filters.theme = "";
-    }
+    searchSession = false;
+    navigate(() => {
+      filters[name] = value;
 
-    if (name === "book") filters.theme = "";
+      if (name === "religion") {
+        filters.book = "";
+        filters.theme = "";
+      }
 
-    view = "list";
+      if (name === "book") filters.theme = "";
 
-    clearLink();
-    render();
+      view = "list";
+    });
   };
 
 $("search").addEventListener("input", () => {
-  view = "list";
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => {
+    searchTimer = null;
+    const first = !searchSession;
 
-  clearLink();
-  render();
+    navigate(() => {
+      view = "list";
+    }, { replace: !first });
+    searchSession = document.activeElement === $("search");
+  }, 140);
+});
+$("search").addEventListener("blur", () => {
+  if (!searchTimer) searchSession = false;
 });
 
-$("language").onchange = (e) => {
-  LANG = e.target.value;
+for (const button of document.querySelectorAll("[data-language]"))
+  button.onclick = () => {
+    LANG = button.dataset.language;
 
-  try {
-    localStorage.setItem("unholy-language", LANG);
-  } catch {}
+    try {
+      localStorage.setItem("unholy-language", LANG);
+    } catch {}
 
-  render();
-};
+    render();
+    history.replaceState(snapshot(), "", routeURL());
+  };
+
+window.addEventListener("popstate", (event) => {
+  if (!loaded) return;
+
+  clearTimeout(searchTimer);
+  searchTimer = null;
+  searchSession = false;
+
+  if (drawer.open) drawer.close();
+
+  const route = readRoute();
+
+  render(false, event.state);
+
+  if (route.found && !event.state?.openEntries) openEntry(route.found.id);
+  else requestAnimationFrame(() => window.scrollTo(0, event.state?.scroll ?? 0));
+});
+
+history.scrollRestoration = "manual";
+$("back-top").onclick = () =>
+  window.scrollTo({
+    top: 0,
+    behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+  });
+window.addEventListener("scroll", () => ($("back-top").hidden = window.scrollY < 600), {
+  passive: true,
+});
+
+if ("ResizeObserver" in window)
+  new ResizeObserver(() =>
+    document.documentElement.style.setProperty("--header-height", `${$("site-header").offsetHeight}px`),
+  ).observe($("site-header"));
 
 async function init() {
   localize();
-
   $("count").textContent = tr("Loading…");
 
   try {
@@ -807,49 +1286,17 @@ async function init() {
 
     if (!Array.isArray(entries)) throw Error("Invalid database");
 
-    const params = new URLSearchParams(location.search),
-      lang = params.get("lang");
-
-    if (Object.hasOwn(LANGUAGES, lang)) LANG = lang;
-
-    const requested = OLD_SECTIONS[params.get("section")] ?? params.get("section");
-
-    if (Object.hasOwn(SECTIONS, requested)) section = requested;
-
-    const id = params.get("id"),
-      ref = params.get("ref") ?? params.get("reference");
-    const found = id
-      ? entries.find((e) => e.id === id)
-      : ref
-        ? entries.find(
-            (e) => e.type === section && e.passages.map((p) => p.reference).join(" + ") === ref,
-          )
-        : null;
-
-    if (found) {
-      section = found.type;
-      view = "list";
-      filters.religion = found.religion;
-    }
+    const route = readRoute();
 
     loaded = true;
+    render(false);
+    history.replaceState(snapshot(), "", routeURL());
 
-    render();
-
-    if (found) {
-      const node = [...$("results").querySelectorAll("details[data-entry-id]")].find(
-        (n) => n.dataset.entryId === found.id,
-      );
-
-      if (node) {
-        node.open = true;
-
-        node.scrollIntoView({ block: "start" });
-      }
-    } else if (id || ref) $("results").prepend(el("p", "muted", tr("Entry not found.")));
+    if (route.found) openEntry(route.found.id);
+    else if (route.missing) $("results").prepend(el("p", "muted", tr("Entry not found.")));
   } catch (error) {
     console.error(error);
-
+    $("page-meta").hidden = false;
     $("count").textContent = tr(
       "Could not load the database. Run the local server or check the build.",
     );
