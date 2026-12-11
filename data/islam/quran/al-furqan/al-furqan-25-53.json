@@ -1,0 +1,60 @@
+{
+  "id": "islam-quran-al-furqan-25-53-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim",
+    "scientific-error"
+  ],
+  "description": "The passage describes sweet and salty waters meeting with a barrier between them. If understood as a claim of an impermeable separation, it conflicts with the mixing of fresh and salt water in estuaries; a reading referring to natural gradients rather than an absolute barrier is possible.",
+  "passages": [
+    {
+      "reference": "Al-Furqan (25:53)",
+      "book": "Al-Furqan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And He it is Who hath given independence to the two seas (though they meet); one palatable, sweet, and the other saltish, bitter; and hath set a bar and a forbidding ban between them",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "51 If We willed, We could raise up a warner in every village\n52 So obey not the disbelievers, but strive against them herewith with a great endeavour",
+        "after": "54 And He it is Who hath created man from water, and hath appointed for him kindred by blood and kindred by marriage; for thy Lord is ever Powerful\n55 Yet they worship instead of Allah that which can neither benefit them nor hurt them. The disbeliever was ever a partisan against his Lord"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage décrit la rencontre d'eaux douces et salées avec une barrière entre elles. Compris comme une séparation imperméable, il contredit le mélange de l'eau douce et salée dans les estuaires ; une lecture renvoyant aux gradients naturels plutôt qu'à une barrière absolue reste possible.",
+      "passages": [
+        {
+          "reference": "Alforkan ou distinction (25:53)",
+          "book": "Alforkan ou distinction",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et c'est Lui qui donne libre cours aux deux mers: l'une douce, rafraîchissante, l'autre salée, amère. Et Il assigne entre les deux une zone intermédiaire et un barrage infranchissable.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/25:53",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "51 Or, si Nous avions voulu, Nous aurions certes envoyé dans chaque cité un avertisseur.\n52 N'obéis donc pas aux infidèles; et avec ceci (le Coran), lutte contre eux vigoureusement.",
+            "after": "54 Et c'est Lui qui de l'eau a créé une espèce humaine qu'Il unit par les liens de la parenté et de l'alliance. Et ton Seigneur demeure Omnipotent.\n55 Mais ils adorent en dehors d'Allah, ce qui ne leur profite point, ni ne leur nuit! Et l'infidèle sera toujours l'allié des ennemis de son Seigneur!"
+          },
+          "originalReference": "Al-Furqan (25:53)"
+        }
+      ]
+    }
+  }
+}

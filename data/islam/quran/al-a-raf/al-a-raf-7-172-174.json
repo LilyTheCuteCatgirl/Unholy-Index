@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-a-raf-7-172-174-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The text portrays God drawing descendants from the children of Adam and obtaining their testimony that he is their Lord, so that they cannot plead ignorance. A literal reading posits a pre-earthly or primordial encounter without an independently verifiable memory; allegorical readings also exist.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:172-174)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "172 And (remember) when thy Lord brought forth from the Children of Adam, from their reins, their seed, and made them testify of themselves, (saying): Am I not your Lord? They said: Yea, verily. We testify. (That was) lest ye should say at the Day of Resurrection: Lo! of this we were unaware\n173 Or lest ye should say: (It is) only (that) our fathers ascribed partners to Allah of old and we were (their) seed after them. Wilt Thou destroy us on account of that which those who follow falsehood did\n174 Thus we detail the revelations, that haply they may return",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "170 And as for those who make (men) keep the Scripture, and establish worship - lo! We squander not the wages of reformers\n171 And when We shook the Mount above them as it were a covering, and they supposed that it was going to fall upon them (and We said): Hold fast that which We have given you, and remember that which is therein, that ye may ward off (evil)",
+        "after": "175 Recite unto them the tale of him to whom We gave Our revelations, but he sloughed them off, so Satan overtook him and he became of those who lead astray\n176 And had We willed We could have raised him by their means, but he clung to the earth and followed his own lust. Therefor his likeness is as the likeness of a dog: if thou attackest him he panteth with his tongue out, and if thou leavest him he panteth with his tongue out. Such is the likeness of the people who deny Our revelations. Narrate unto them the history (of the men of old), that haply they may take thought"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte présente Dieu tirant la descendance des enfants d'Adam et obtenant leur témoignage selon lequel il est leur Seigneur, afin qu'ils ne puissent invoquer l'ignorance. Une lecture littérale suppose une rencontre primordiale sans souvenir indépendamment vérifiable ; des lectures allégoriques existent également.",
+      "passages": [
+        {
+          "reference": "El-araf (7:172-174)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "172 Et quand ton Seigneur tira une descendance des reins des fils d'Adam et les fit témoigner sur eux-mêmes: «Ne suis-Je pas votre Seigneur?» Ils répondirent: «Mais si, nous en témoignons...» - afin que vous ne disiez point, au Jour de la Résurrection: «Vraiment, nous n'y avons pas fait attention»,\n173 ou que vous auriez dit (tout simplement): «Nos ancêtres autrefois donnaient des associés à Allah, et nous sommes leurs descendants, après eux. Vas-Tu nous détruire pour ce qu'ont fait les imposteurs?»\n174 Et c'est ainsi que Nous expliquons intelligemment les signes. Peut-être reviendront-ils!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:172",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "170 Et ceux qui se conforment au Livre et accomplissent laSalât, [en vérité], Nous ne laissons pas perdre la récompense de ceux qui s'amendent.\n171 Et lorsque Nous avons brandi au-dessus d'eux le Mont, comme si c'eût été une ombrelle. Ils pensaient qu'il allait tomber sur eux. «Tenez fermement à ce que Nous vous donnons et rappelez-vous son contenu. Peut-être craindrez vous Allah».",
+            "after": "175 Et raconte-leur l'histoire de celui à qui Nous avions donné Nos signes et qui s'en écarta. Le Diable, donc, l'entraîna dans sa suite et il devint ainsi du nombre des égarés.\n176 Et si Nous avions voulu, Nous l'aurions élevé par ces mêmes enseignements, mais il s'inclina vers la terre et suivit sa propre passion. Il est semblable à un chien qui halète si tu l'attaques, et qui halète aussi si tu le laisses. Tel est l'exemple des gens qui traitent de mensonges Nos signes. Eh bien, raconte le récit. Peut-être réfléchiront-ils!"
+          },
+          "originalReference": "Al-A'raf (7:172-174)"
+        }
+      ]
+    }
+  }
+}

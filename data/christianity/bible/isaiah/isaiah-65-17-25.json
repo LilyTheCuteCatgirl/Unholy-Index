@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-isaiah-65-17-25-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The prophecy depicts new heavens and earth, people for whom death at one hundred is considered young, and extraordinary peace in nature. Its distinctive claims concern the transformed world and extended lifespans, not merely the animal imagery also found in Isaiah 11.",
+  "passages": [
+    {
+      "reference": "Isaiah 65:17-25",
+      "book": "Isaiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "65:17 “For, behold, I create new heavens and a new earth; and the former things will not be remembered, nor come into mind.\n65:18 But be glad and rejoice forever in that which I create; for, behold, I create Jerusalem to be a delight, and her people a joy.\n65:19 I will rejoice in Jerusalem, and delight in my people; and the voice of weeping and the voice of crying will be heard in her no more.\n65:20 “No more will there be an infant who only lives a few days, nor an old man who has not filled his days; for the child will die one hundred years old, and the sinner being one hundred years old will be accursed.\n65:21 They will build houses and inhabit them. They will plant vineyards and eat their fruit.\n65:22 They will not build and another inhabit. They will not plant and another eat; for the days of my people will be like the days of a tree, and my chosen will long enjoy the work of their hands.\n65:23 They will not labor in vain nor give birth for calamity; for they are the offspring of the LORD’s blessed and their descendants with them.\n65:24 It will happen that before they call, I will answer; and while they are yet speaking, I will hear.\n65:25 The wolf and the lamb will feed together. The lion will eat straw like the ox. Dust will be the serpent’s food. They will not hurt nor destroy in all my holy mountain,” says the LORD.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Isa.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "65:15 You will leave your name for a curse to my chosen, and the Lord GOD will kill you. He will call his servants by another name,\n65:16 so that he who blesses himself in the earth will bless himself in the God of truth; and he who swears in the earth will swear by the God of truth; because the former troubles are forgotten, and because they are hidden from my eyes."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La prophétie décrit de nouveaux cieux et une nouvelle terre, des personnes pour lesquelles mourir à cent ans revient à mourir jeune, et une paix extraordinaire dans la nature. Ses affirmations propres concernent le monde transformé et la longévité, non seulement l'imagerie animale également présente en Ésaïe 11.",
+      "passages": [
+        {
+          "reference": "Ésaïe 65:17-25",
+          "book": "Ésaïe",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "65:17 Car je vais créer de nouveaux cieux Et une nouvelle terre; On ne se rappellera plus les choses passées, Elles ne reviendront plus à l'esprit.\n65:18 Réjouissez-vous plutôt et soyez à toujours dans l'allégresse, A cause de ce que je vais créer; Car je vais créer Jérusalem pour l'allégresse, Et son peuple pour la joie.\n65:19 Je ferai de Jérusalem mon allégresse, Et de mon peuple ma joie; On n'y entendra plus Le bruit des pleurs et le bruit des cris.\n65:20 Il n'y aura plus ni enfants ni vieillards Qui n'accomplissent leurs jours; Car celui qui mourra à cent ans sera jeune, Et le pécheur âgé de cent ans sera maudit.\n65:21 Ils bâtiront des maisons et les habiteront; Ils planteront des vignes et en mangeront le fruit.\n65:22 Ils ne bâtiront pas des maisons pour qu'un autre les habite, Ils ne planteront pas des vignes pour qu'un autre en mange le fruit; Car les jours de mon peuple seront comme les jours des arbres, Et mes élus jouiront de l'oeuvre de leurs mains.\n65:23 Ils ne travailleront pas en vain, Et ils n'auront pas des enfants pour les voir périr; Car ils formeront une race bénie de l'Eternel, Et leurs enfants seront avec eux.\n65:24 Avant qu'ils m'invoquent, je répondrai; Avant qu'ils aient cessé de parler, j'exaucerai.\n65:25 Le loup et l'agneau paîtront ensemble, Le lion, comme le boeuf, mangera de la paille, Et le serpent aura la poussière pour nourriture. Il ne se fera ni tort ni dommage Sur toute ma montagne sainte, Dit l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Isa.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "65:15 Vous laisserez votre nom en imprécation à mes élus; Le Seigneur, l'Eternel, vous fera mourir, Et il donnera à ses serviteurs un autre nom.\n65:16 Celui qui voudra être béni dans le pays Voudra l'être par le Dieu de vérité, Et celui qui jurera dans le pays Jurera par le Dieu de vérité; Car les anciennes souffrances seront oubliées, Elles seront cachées à mes yeux."
+          },
+          "originalReference": "Isaiah 65:17-25"
+        }
+      ]
+    }
+  }
+}

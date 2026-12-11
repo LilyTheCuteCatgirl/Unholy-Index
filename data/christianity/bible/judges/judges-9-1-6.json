@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-judges-9-1-6-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
+  "description": "Abimelech obtains support from his maternal relatives, hires followers and kills his brothers to seize royal power. The narrative recounts this wrongdoing rather than prescribing it; Jotham escapes and subsequently challenges the people.",
+  "passages": [
+    {
+      "reference": "Judges 9:1-6",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:1 Abimelech the son of Jerubbaal went to Shechem to his mother’s brothers, and spoke with them and with all the family of the house of his mother’s father, saying,\n9:2 “Please speak in the ears of all the men of Shechem, ‘Is it better for you that all the sons of Jerubbaal, who are seventy persons, rule over you, or that one rule over you?’ Remember also that I am your bone and your flesh.”\n9:3 His mother’s brothers spoke of him in the ears of all the men of Shechem all these words. Their hearts inclined to follow Abimelech; for they said, “He is our brother.”\n9:4 They gave him seventy pieces of silver out of the house of Baal Berith, with which Abimelech hired vain and reckless fellows who followed him.\n9:5 He went to his father’s house at Ophrah, and killed his brothers the sons of Jerubbaal, being seventy persons, on one stone; but Jotham the youngest son of Jerubbaal was left, for he hid himself.\n9:6 All the men of Shechem assembled themselves together with all the house of Millo, and went and made Abimelech king by the oak of the pillar that was in Shechem.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Judg.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "9:7 When they told it to Jotham, he went and stood on the top of Mount Gerizim and lifted up his voice, cried out, and said to them, “Listen to me, you men of Shechem, that God may listen to you.\n9:8 The trees set out to anoint a king over themselves. They said to the olive tree, ‘Reign over us.’"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Abimélec obtient le soutien de ses parents maternels, recrute des partisans et tue ses frères pour s'emparer du pouvoir royal. Le récit relate cette faute plutôt que de la prescrire ; Jotham s'échappe et interpelle ensuite le peuple.",
+      "passages": [
+        {
+          "reference": "Juges 9:1-6",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:1 Abimélec, fils de Jerubbaal, se rendit à Sichem vers les frères de sa mère, et voici comment il leur parla, ainsi qu'à toute la famille de la maison du père de sa mère:\n9:2 Dites, je vous prie, aux oreilles de tous les habitants de Sichem: Vaut-il mieux pour vous que soixante-dix hommes, tous fils de Jerubbaal, dominent sur vous, ou qu'un seul homme domine sur vous? Et souvenez-vous que je suis votre os et votre chair.\n9:3 Les frères de sa mère répétèrent pour lui toutes ces paroles aux oreilles de tous les habitants de Sichem, et leur coeur inclina en faveur d'Abimélec, car ils se disaient: C'est notre frère.\n9:4 Ils lui donnèrent soixante-dix sicles d'argent, qu'ils enlevèrent de la maison de Baal-Berith. Abimélec s'en servit pour acheter des misérables et des turbulents, qui allèrent après lui.\n9:5 Il vint dans la maison de son père à Ophra, et il tua ses frères, fils de Jerubbaal, soixante-dix hommes, sur une même pierre. Il n'échappa que Jotham, le plus jeune fils de Jerubbaal, car il s'était caché.\n9:6 Tous les habitants de Sichem et toute la maison de Millo se rassemblèrent; ils vinrent, et proclamèrent roi Abimélec, près du chêne planté dans Sichem.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Judg.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "after": "9:7 Jotham en fut informé. Il alla se placer sur le sommet de la montagne de Garizim, et voici ce qu'il leur cria à haute voix: Ecoutez-moi, habitants de Sichem, et que Dieu vous écoute!\n9:8 Les arbres partirent pour aller oindre un roi et le mettre à leur tête. Ils dirent à l'olivier: Règne sur nous."
+          },
+          "originalReference": "Judges 9:1-6"
+        }
+      ]
+    }
+  }
+}

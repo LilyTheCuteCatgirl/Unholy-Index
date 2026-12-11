@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-1-samuel-18-20-27-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "warfare-genocide-and-mass-killing",
+    "women-rights"
+  ],
+  "description": "Saul uses his daughter's proposed marriage as a trap for David and requires proof of killing and mutilating Philistines as the bride price. David kills twice the number demanded and marries Michal. The narrative describes violence and manipulation as part of royal marriage politics.",
+  "passages": [
+    {
+      "reference": "1 Samuel 18:20-27",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18:20 Michal, Saul’s daughter, loved David; and they told Saul, and the thing pleased him.\n18:21 Saul said, I will give her to him, that she may be a snare to him and that the hand of the Philistines may be against him. Therefore Saul said to David a second time, “You shall today be my son-in-law.”\n18:22 Saul commanded his servants, “Talk with David secretly, and say, ‘Behold, the king has delight in you, and all his servants love you. Now therefore be the king’s son-in-law.’”\n18:23 Saul’s servants spoke those words in the ears of David. David said, “Does it seem to you a light thing to be the king’s son-in-law, since I am a poor man and little known?”\n18:24 The servants of Saul told him, saying, “David spoke like this.”\n18:25 Saul said, “Tell David, ‘The king desires no dowry except one hundred foreskins of the Philistines, to be avenged of the king’s enemies.’” Now Saul thought he would make David fall by the hand of the Philistines.\n18:26 When his servants told David these words, it pleased David well to be the king’s son-in-law. Before the deadline,\n18:27 David arose and went, he and his men, and killed two hundred men of the Philistines. Then David brought their foreskins, and they gave them in full number to the king, that he might be the king’s son-in-law. Then Saul gave him Michal his daughter as wife.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18:18 David said to Saul, “Who am I, and what is my life, or my father’s family in Israel, that I should be son-in-law to the king?”\n18:19 But at the time when Merab, Saul’s daughter, should have been given to David, she was given to Adriel the Meholathite as wife.",
+        "after": "18:28 Saul saw and knew that the LORD was with David; and Michal, Saul’s daughter, loved him.\n18:29 Saul was even more afraid of David; and Saul was David’s enemy continually."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Saül utilise le mariage envisagé de sa fille comme piège pour David et exige comme prix de la fiancée la preuve de la mise à mort et de la mutilation de Philistins. David tue le double du nombre demandé et épouse Mical. Le récit décrit la violence et la manipulation dans la politique matrimoniale royale.",
+      "passages": [
+        {
+          "reference": "1 Samuel 18:20-27",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18:20 Mical, fille de Saül, aima David. On en informa Saül, et la chose lui convint.\n18:21 Il se disait: Je la lui donnerai, afin qu'elle soit un piège pour lui, et qu'il tombe sous la main des Philistins. Et Saül dit à David pour la seconde fois: Tu vas aujourd'hui devenir mon gendre.\n18:22 Saül donna cet ordre à ses serviteurs: Parlez en confidence à David, et dites-lui: Voici, le roi est bien disposé pour toi, et tous ses serviteurs t'aiment; sois maintenant le gendre du roi.\n18:23 Les serviteurs de Saül répétèrent ces paroles aux oreilles de David. Et David répondit: Croyez-vous qu'il soit facile de devenir le gendre du roi? Moi, je suis un homme pauvre et de peu d'importance.\n18:24 Les serviteurs de Saül lui rapportèrent ce qu'avait répondu David.\n18:25 Saül dit: Vous parlerez ainsi à David: Le roi ne demande point de dot; mais il désire cent prépuces de Philistins, pour être vengé de ses ennemis. Saül avait le dessein de faire tomber David entre les mains des Philistins.\n18:26 Les serviteurs de Saül rapportèrent ces paroles à David, et David agréa ce qui lui était demandé pour qu'il devînt gendre du roi. Avant le terme fixé,\n18:27 David se leva, partit avec ses gens, et tua deux cents hommes parmi les Philistins; il apporta leurs prépuces, et en livra au roi le nombre complet, afin de devenir gendre du roi. Alors Saül lui donna pour femme Mical, sa fille.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "18:18 David répondit à Saül: Qui suis-je, et qu'est-ce que ma vie, qu'est-ce que la famille de mon père en Israël, pour que je devienne le gendre du roi?\n18:19 Lorsque arriva le temps où Mérab, fille de Saül, devait être donnée à David, elle fut donnée pour femme à Adriel, de Mehola.",
+            "after": "18:28 Saül vit et comprit que l'Eternel était avec David; et Mical, sa fille, aimait David.\n18:29 Saül craignit de plus en plus David, et il fut toute sa vie son ennemi."
+          },
+          "originalReference": "1 Samuel 18:20-27"
+        }
+      ]
+    }
+  }
+}

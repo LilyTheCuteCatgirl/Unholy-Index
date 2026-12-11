@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-a-raf-7-117-122-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "During the contest with the magicians, Moses's staff is said to swallow their deceptive display, leading them to profess belief. This episode is distinct from the earlier presentation of the staff and hand before Pharaoh.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:117-122)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "117 And We inspired Moses (saying): Throw thy staff! And lo! it swallowed up their lying show\n118 Thus was the Truth vindicated and that which they were doing was made vain\n119 Thus were they there defeated and brought low\n120 And the wizards fell down prostrate\n121 Crying: We believe in the Lord of the Worlds\n122 The Lord of Moses and Aaron",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "115 They said: O Moses! Either throw (first) or let us be the first throwers\n116 He said: Throw! And when they threw they cast a spell upon the people's eyes, and overawed them, and produced a mighty spell",
+        "after": "123 Pharaoh said: Ye believe in Him before I give you leave! Lo! this is the plot that ye have plotted in the city that ye may drive its people hence. But ye shall come to know\n124 Surely I shall have your hands and feet cut off upon alternate sides. Then I shall crucify you every one"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Lors de la confrontation avec les magiciens, le bâton de Moïse est présenté comme engloutissant leur spectacle trompeur, ce qui les conduit à professer leur foi. Cet épisode se distingue de la présentation antérieure du bâton et de la main devant Pharaon.",
+      "passages": [
+        {
+          "reference": "El-araf (7:117-122)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "117 Et Nous révélâmes à Moïse: «Jette ton bâton». Et voilà que celui-ci se mit à engloutir ce qu'ils avaient fabriqué.\n118 Ainsi la vérité se manifesta et ce qu'ils firent fût vain.\n119 Ainsi ils furent battus et se trouvèrent humiliés.\n120 Et les magiciens se jetèrent prosternés.\n121 Ils dirent: «Nous croyons au Seigneur de l'Univers,\n122 au Seigneur de Moïse et d'Aaron.»",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:117",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "115 Ils dirent: «O Moïse, ou bien tu jetteras (le premier), ou bien nous serons les premiers à jeter».\n116 «Jetez» dit-il. Puis lorsqu'ils eurent jeté, ils ensorcelèrent les yeux des gens et les épouvantèrent, et vinrent avec une puissante magie.",
+            "after": "123 «Y avez-vous cru avant que je ne vous (le) permette? dit Pharaon. C'est bien un stratagème que vous avez manigancé dans la ville, afin d'en faire partir ses habitants. Vous saurez bientôt...\n124 Je vais vous couper la main et la jambe opposées, et puis, je vous crucifierai tous.»"
+          },
+          "originalReference": "Al-A'raf (7:117-122)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-ezekiel-47-6-12-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Ezekiel's vision describes waters flowing from the sanctuary, healing a sea and nourishing trees whose fruit never fails and whose leaves heal. This is visionary imagery of restoration; the extraordinary properties would require evidence if understood literally.",
+  "passages": [
+    {
+      "reference": "Ezekiel 47:6-12",
+      "book": "Ezekiel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "47:6 He said to me, “Son of man, have you seen this?” Then he brought me and caused me to return to the bank of the river.\n47:7 Now when I had returned, behold, on the bank of the river were very many trees on the one side and on the other.\n47:8 Then he said to me, “These waters flow out toward the eastern region and will go down into the Arabah. Then they will go toward the sea and flow into the sea which will be made to flow out; and the waters will be healed.\n47:9 It will happen that every living creature which swarms, in every place where the rivers come, will live. Then there will be a very great multitude of fish; for these waters have come there, and the waters of the sea will be healed, and everything will live wherever the river comes.\n47:10 It will happen that fishermen will stand by it. From En Gedi even to En Eglaim will be a place for the spreading of nets. Their fish will be after their kinds, as the fish of the great sea, exceedingly many.\n47:11 But its swamps and marshes will not be healed. They will be given up to salt.\n47:12 By the river banks, on both sides, will grow every tree for food, whose leaf won’t wither, neither will its fruit fail. It will produce new fruit every month, because its waters issue out of the sanctuary. Its fruit will be for food, and its leaf for healing.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ezek.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "47:4 Again he measured one thousand, and caused me to pass through the waters, waters that were to the knees. Again he measured one thousand, and caused me to pass through waters that were to the waist.\n47:5 Afterward he measured one thousand; and it was a river that I could not pass through, for the waters had risen, waters to swim in, a river that could not be walked through.",
+        "after": "47:13 The Lord GOD says: “This shall be the border by which you shall divide the land for inheritance according to the twelve tribes of Israel. Joseph shall have two portions.\n47:14 You shall inherit it, one as well as another; for I swore to give it to your fathers. This land will fall to you for inheritance."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La vision d'Ezéchiel décrit des eaux sortant du sanctuaire, assainissant une mer et nourrissant des arbres dont les fruits ne manquent jamais et dont les feuilles guérissent. Il s'agit d'une imagerie visionnaire de restauration ; ces propriétés extraordinaires exigeraient des preuves si elles étaient comprises littéralement.",
+      "passages": [
+        {
+          "reference": "Ézéchiel 47:6-12",
+          "book": "Ézéchiel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "47:6 Il me dit: As-tu vu, fils de l'homme? Et il me ramena au bord du torrent.\n47:7 Quand il m'eut ramené, voici, il y avait sur le bord du torrent beaucoup d'arbres de chaque côté.\n47:8 Il me dit: Cette eau coulera vers le district oriental, descendra dans la plaine, et entrera dans la mer; lorsqu'elle se sera jetée dans la mer, les eaux de la mer deviendront saines.\n47:9 Tout être vivant qui se meut vivra partout où le torrent coulera, et il y aura une grande quantité de poissons; car là où cette eau arrivera, les eaux deviendront saines, et tout vivra partout où parviendra le torrent.\n47:10 Des pêcheurs se tiendront sur ses bords; depuis En-Guédi jusqu'à En-Eglaïm, on étendra les filets; il y aura des poissons de diverses espèces, comme les poissons de la grande mer, et ils seront très nombreux.\n47:11 Ses marais et ses fosses ne seront point assainis, ils seront abandonnés au sel.\n47:12 Sur le torrent, sur ses bords de chaque côté, croîtront toutes sortes d'arbres fruitiers. Leur feuillage ne se flétrira point, et leurs fruits n'auront point de fin, ils mûriront tous les mois, parce que les eaux sortiront du sanctuaire. Leurs fruits serviront de nourriture, et leurs feuilles de remède.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ezek.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "47:4 Il mesura encore mille coudées, et me fit traverser l'eau, et j'avais de l'eau jusqu'aux genoux. Il mesura encore mille coudées, et me fit traverser, et j'avais de l'eau jusqu'aux reins.\n47:5 Il mesura encore mille coudées; c'était un torrent que je ne pouvais traverser, car l'eau était si profonde qu'il fallait y nager; c'était un torrent qu'on ne pouvait traverser.",
+            "after": "47:13 Ainsi parle le Seigneur, l'Eternel: Voici les limites du pays que vous distribuerez en héritage aux douze tribus d'Israël. Joseph aura deux parts.\n47:14 Vous en aurez la possession l'un comme l'autre; car j'ai juré, la main levée, de le donner à vos pères. Ce pays vous tombera donc en partage."
+          },
+          "originalReference": "Ezekiel 47:6-12"
+        }
+      ]
+    }
+  }
+}

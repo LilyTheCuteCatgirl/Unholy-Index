@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-isaiah-6-1-8-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Isaiah's vision describes six-winged seraphim and a burning coal touching his lips to remove his guilt. The episode is presented as a prophetic vision and symbolic purification.",
+  "passages": [
+    {
+      "reference": "Isaiah 6:1-8",
+      "book": "Isaiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:1 In the year that King Uzziah died, I saw the Lord sitting on a throne, high and lifted up; and his train filled the temple.\n6:2 Above him stood the seraphim. Each one had six wings. With two he covered his face. With two he covered his feet. With two he flew.\n6:3 One called to another, and said, “Holy, holy, holy, is the LORD of Armies! The whole earth is full of his glory!”\n6:4 The foundations of the thresholds shook at the voice of him who called, and the house was filled with smoke.\n6:5 Then I said, “Woe is me! For I am undone, because I am a man of unclean lips and I live among a people of unclean lips, for my eyes have seen the King, the LORD of Armies!”\n6:6 Then one of the seraphim flew to me, having a live coal in his hand, which he had taken with the tongs from off the altar.\n6:7 He touched my mouth with it, and said, “Behold, this has touched your lips; and your iniquity is taken away, and your sin forgiven.”\n6:8 I heard the Lord’s voice, saying, “Whom shall I send, and who will go for us?” Then I said, “Here I am. Send me!”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Isa.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "6:9 He said, “Go, and tell this people, ‘You hear indeed, but don’t understand. You see indeed, but don’t perceive.’\n6:10 Make the heart of this people fat. Make their ears heavy, and shut their eyes; lest they see with their eyes, hear with their ears, understand with their heart, and turn again, and be healed.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La vision d'Ésaïe décrit des séraphins à six ailes et une pierre ardente touchant ses lèvres pour ôter sa faute. L'épisode est présenté comme une vision prophétique et une purification symbolique.",
+      "passages": [
+        {
+          "reference": "Ésaïe 6:1-8",
+          "book": "Ésaïe",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:1 L'année de la mort du roi Ozias, je vis le Seigneur assis sur un trône très élevé, et les pans de sa robe remplissaient le temple.\n6:2 Des séraphins se tenaient au-dessus de lui; ils avaient chacun six ailes; deux dont ils se couvraient la face, deux dont ils se couvraient les pieds, et deux dont ils se servaient pour voler.\n6:3 Ils criaient l'un à l'autre, et disaient: Saint, saint, saint est l'Eternel des armées! toute la terre est pleine de sa gloire!\n6:4 Les portes furent ébranlées dans leurs fondements par la voix qui retentissait, et la maison se remplit de fumée.\n6:5 Alors je dis: Malheur à moi! je suis perdu, car je suis un homme dont les lèvres sont impures, j'habite au milieu d'un peuple dont les lèvres sont impures, et mes yeux ont vu le Roi, l'Eternel des armées.\n6:6 Mais l'un des séraphins vola vers moi, tenant à la main une pierre ardente, qu'il avait prise sur l'autel avec des pincettes.\n6:7 Il en toucha ma bouche, et dit: Ceci a touché tes lèvres; ton iniquité est enlevée, et ton péché est expié.\n6:8 J'entendis la voix du Seigneur, disant: Qui enverrai-je, et qui marchera pour nous? Je répondis: Me voici, envoie-moi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Isa.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "after": "6:9 Il dit alors: Va, et dis à ce peuple: Vous entendrez, et vous ne comprendrez point; Vous verrez, et vous ne saisirez point.\n6:10 Rends insensible le coeur de ce peuple, Endurcis ses oreilles, et bouche-lui les yeux, Pour qu'il ne voie point de ses yeux, n'entende point de ses oreilles, Ne comprenne point de son coeur, Ne se convertisse point et ne soit point guéri."
+          },
+          "originalReference": "Isaiah 6:1-8"
+        }
+      ]
+    }
+  }
+}

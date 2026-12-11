@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-az-zumar-39-68-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "In the depiction of the Resurrection, a trumpet blast causes those in heaven and earth to fall unconscious or die, apart from divine exceptions, and a second blast leaves them standing. The text presents an eschatological event, not an ordinary acoustic effect.",
+  "passages": [
+    {
+      "reference": "Az-Zumar (39:68)",
+      "book": "Az-Zumar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And the trumpet is blown, and all who are in the heavens and all who are in the earth swoon away, save him whom Allah willeth. Then it is blown a second time, and behold them standing waiting",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "66 Nay, but Allah must thou serve, and be among the thankful\n67 And they esteem not Allah as He hath the right to be esteemed, when the whole earth is His handful on the Day of Resurrection, and the heavens are rolled in His right hand. Glorified is He and High Exalted from all that they ascribe as partner (unto Him)",
+        "after": "69 And the earth shineth with the light of her Lord, and the Book is set up, and the prophets and the witnesses are brought, and it is judged between them with truth, and they are not wronged\n70 And each soul is paid in full for what it did. And He is Best Aware of what they do"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dans la représentation de la Résurrection, un son de trompette fait tomber les êtres des cieux et de la terre, sauf exception divine, et un deuxième les fait se tenir debout. Le texte présente un événement eschatologique, non un effet acoustique ordinaire.",
+      "passages": [
+        {
+          "reference": "Troupes (39:68)",
+          "book": "Troupes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et on soufflera dans la Trompe, et voilà que ceux qui seront dans les cieux et ceux qui seront sur la terre seront foudroyés, sauf ceux qu'Allah voudra [épargner]. Puis on y soufflera de nouveau, et les voilà debout à regarder.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/39:68",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "66 Tout au contraire, adore Allah seul et sois du nombre des reconnaissants».\n67 Ils n'ont pas estimé Allah comme Il devrait l'être alors qu'au Jour de la Résurrection, Il fera de la terre entière une poignée, et les cieux seront pliés dans Sa [main] droite. Gloire à Lui! Il est au-dessus de ce qu'ils Lui associent.",
+            "after": "69 Et la terre resplendira de la lumière de son Seigneur; le Livre sera déposé et on fera venir les prophètes et les témoins; on décidera parmi eux en toute équité et ils ne seront point lésés;\n70 et chaque âme sera pleinement rétribuée pour ce qu'elle aura œuvré. Il [Allah] connaît mieux ce qu'ils font."
+          },
+          "originalReference": "Az-Zumar (39:68)"
+        }
+      ]
+    }
+  }
+}

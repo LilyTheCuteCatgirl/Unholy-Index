@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-anbiya-21-30-33-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The passage presents heaven and earth as initially joined and then separated, and includes mountains placed to prevent shaking and a protected sky described as a roof. A literal cosmology should be distinguished from figurative readings; the text does not provide a quantitative scientific account of cosmic origins.",
+  "passages": [
+    {
+      "reference": "Al-Anbiya (21:30-33)",
+      "book": "Al-Anbiya",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "30 Have not those who disbelieve known that the heavens and the earth were of one piece, then We parted them, and we made every living thing of water? Will they not then believe\n31 And We have placed in the earth firm hills lest it quake with them, and We have placed therein ravines as roads that haply they may find their way\n32 And we have made the sky a roof withheld (from them). Yet they turn away from its portents\n33 And He it is Who created the night and the day, and the sun and the moon. They float, each in an orbit",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "28 He knoweth what is before them and what is behind them, and they cannot intercede except for him whom He accepteth, and they quake for awe of Him\n29 And one of them who should say: Lo! I am a god beside Him, that one We should repay with hell. Thus We Repay wrong-doers",
+        "after": "34 We appointed immortality for no mortal before thee. What! if thou diest, can they be immortal\n35 Every soul must taste of death, and We try you with evil and with good, for ordeal. And unto Us ye will be returned"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage présente le ciel et la terre comme initialement joints puis séparés, ainsi que des montagnes placées pour empêcher les secousses et un ciel protégé décrit comme un toit. Une cosmologie littérale doit être distinguée des lectures figurées ; le texte ne fournit pas de description scientifique quantitative des origines cosmiques.",
+      "passages": [
+        {
+          "reference": "Les prophètes (21:30-33)",
+          "book": "Les prophètes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "30 Ceux qui ont mécru, n'ont-ils pas vu que les cieux et la terre formaient une masse compacte? Ensuite Nous les avons séparés et fait de l'eau toute chose vivante. Ne croiront-ils donc pas?\n31 Et Nous avons placé des montagnes fermes dans la terre, afin qu'elle ne s'ébranle pas en les [entraînant]. Et Nous y avons placé des défilés servant de chemins afin qu'ils se guident.\n32 Et Nous avons fait du ciel un toit protégé. Et cependant ils se détournent de ses merveilles.\n33 Et c'est Lui qui a créé la nuit et le jour, le soleil et la lune; chacun voguant dans une orbite.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/21:30",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "28 Il sait ce qui est devant eux et ce qui derrière eux. Et ils n'intercèdent qu'en faveur de ceux qu'Il a agréés [tout en étant] pénétrés de Sa crainte.\n29 Et quiconque d'entre eux dirait: «Je suis une divinité en dehors de Lui». Nous le rétribuerons de l'Enfer. C'est ainsi que Nous rétribuons les injustes.",
+            "after": "34 Et Nous n'avons attribué l'immortalité à nul homme avant toi. Est-ce que si tu meurs, toi, ils seront, eux, éternels?\n35 Toute âme doit goûter la mort. Nous vous éprouverons par le mal et par le bien [à titre] de tentation. Et c'est à Nous que vous serez ramenés."
+          },
+          "originalReference": "Al-Anbiya (21:30-33)"
+        }
+      ]
+    }
+  }
+}

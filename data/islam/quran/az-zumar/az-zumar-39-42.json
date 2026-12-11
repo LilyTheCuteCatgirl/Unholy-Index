@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-az-zumar-39-42-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The text explains death and sleep through God taking souls, retaining those destined to die and releasing the others for a fixed term. This is a metaphysical account, not an empirically established physiological explanation of sleep.",
+  "passages": [
+    {
+      "reference": "Az-Zumar (39:42)",
+      "book": "Az-Zumar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Allah receiveth (men's) souls at the time of their death, and that (soul) which dieth not (yet) in its sleep. He keepeth that (soul) for which He hath ordained death and dismisseth the rest till an appointed term. Lo! herein verily are portents for people who take thought",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "40 Who it is unto whom cometh a doom that will abase him, and on whom there falleth everlasting doom\n41 Lo! We have revealed unto thee (Muhammad) the Scripture for mankind with truth. Then whosoever goeth right it is for his soul, and whosoever strayeth, strayeth only to its hurt. And thou art not a warder over them",
+        "after": "43 Or choose they intercessors other than Allah? Say: What! Even though they have power over nothing and have no intelligence\n44 Say: Unto Allah belongeth all intercession. His is the Sovereignty of the heavens and the earth. And afterward unto Him ye will be brought back"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte explique la mort et le sommeil par la prise des âmes par Dieu, qui retient celles destinées à mourir et renvoie les autres pour un terme fixé. Il s'agit d'un récit métaphysique, non d'une explication physiologique du sommeil établie empiriquement.",
+      "passages": [
+        {
+          "reference": "Troupes (39:42)",
+          "book": "Troupes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Allah reçoit les âmes au moment de leur mort ainsi que celles qui ne meurent pas au cours de leur sommeil. Il retient celles à qui Il a décrété la mort, tandis qu'Il renvoie les autres jusqu'à un terme fixé. Il y a certainement là des preuves pour des gens qui réfléchissent.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/39:42",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "40 sur qui s'abattra un châtiment qui l'avilira; et sur qui se justifiera un châtiment durable».\n41 Nous t'avons fait descendre le Livre, pour les hommes, en toute vérité. Quiconque se guide [le fait] pour son propre bien; et quiconque s'égare, s'égare à son détriment. Tu n'es nullement responsable [de leurs propres affaires].",
+            "after": "43 Ont-ils adopté, en dehors d'Allah, des intercesseurs? Dis: «Quoi! Même s'ils ne détiennent rien et sont dépourvus de raison?\n44 Dis: «L'intercession toute entière appartient à Allah. A Lui la royauté des cieux et de la terre. Puis c'est vers Lui que vous serez ramenés»."
+          },
+          "originalReference": "Az-Zumar (39:42)"
+        }
+      ]
+    }
+  }
+}

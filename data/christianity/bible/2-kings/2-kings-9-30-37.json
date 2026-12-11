@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-kings-9-30-37-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "Jehu orders Jezebel thrown from a window, tramples her and later interprets the consumption of her remains by dogs as fulfillment of a divine prophecy. The concern is the narrative's association of extreme degradation of a dead person with prophetic justice.",
+  "passages": [
+    {
+      "reference": "2 Kings 9:30-37",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:30 When Jehu had come to Jezreel, Jezebel heard of it; and she painted her eyes, and adorned her head, and looked out at the window.\n9:31 As Jehu entered in at the gate, she said, “Do you come in peace, Zimri, you murderer of your master?”\n9:32 He lifted up his face to the window, and said, “Who is on my side? Who?” Two or three eunuchs looked out at him.\n9:33 He said, “Throw her down!” So they threw her down; and some of her blood was sprinkled on the wall, and on the horses. Then he trampled her under foot.\n9:34 When he had come in, he ate and drank. Then he said, “See now to this cursed woman, and bury her; for she is a king’s daughter.”\n9:35 They went to bury her, but they found no more of her than the skull, the feet, and the palms of her hands.\n9:36 Therefore they came back, and told him. He said, “This is the LORD’s word, which he spoke by his servant Elijah the Tishbite, saying, ‘The dogs will eat the flesh of Jezebel on the plot of Jezreel,\n9:37 and the body of Jezebel will be as dung on the surface of the field on Jezreel’s land, so that they won’t say, “This is Jezebel.”’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:28 His servants carried him in a chariot to Jerusalem, and buried him in his tomb with his fathers in David’s city.\n9:29 In the eleventh year of Joram the son of Ahab, Ahaziah began to reign over Judah."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jéhu ordonne de jeter Jézabel par une fenêtre, la foule aux pieds et interprète ensuite la consommation de ses restes par des chiens comme l'accomplissement d'une prophétie divine. La critique porte sur l'association, dans le récit, de l'humiliation extrême d'une personne morte à la justice prophétique.",
+      "passages": [
+        {
+          "reference": "2 Rois 9:30-37",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:30 Jéhu entra dans Jizreel. Jézabel, l'ayant appris, mit du fard à ses yeux, se para la tête, et regarda par la fenêtre.\n9:31 Comme Jéhu franchissait la porte, elle dit: Est-ce la paix, nouveau Zimri, assassin de son maître?\n9:32 Il leva le visage vers la fenêtre, et dit: Qui est pour moi? qui? Et deux ou trois eunuques le regardèrent en s'approchant de la fenêtre.\n9:33 Il dit: Jetez-la en bas! Ils la jetèrent, et il rejaillit de son sang sur la muraille et sur les chevaux. Jéhu la foula aux pieds;\n9:34 puis il entra, mangea et but, et il dit: Allez voir cette maudite, et enterrez-la, car elle est fille de roi.\n9:35 Ils allèrent pour l'enterrer; mais ils ne trouvèrent d'elle que le crâne, les pieds et les paumes des mains.\n9:36 Ils retournèrent l'annoncer à Jéhu, qui dit: C'est ce qu'avait déclaré l'Eternel par son serviteur Elie, le Thischbite, en disant: Les chiens mangeront la chair de Jézabel dans le champ de Jizreel;\n9:37 et le cadavre de Jézabel sera comme du fumier sur la face des champs, dans le champ de Jizreel, de sorte qu'on ne pourra dire: C'est Jézabel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "9:28 Ses serviteurs le transportèrent sur un char à Jérusalem, et ils l'enterrèrent dans son sépulcre avec ses pères, dans la ville de David.\n9:29 Achazia était devenu roi de Juda la onzième année de Joram, fils d'Achab."
+          },
+          "originalReference": "2 Kings 9:30-37"
+        }
+      ]
+    }
+  }
+}

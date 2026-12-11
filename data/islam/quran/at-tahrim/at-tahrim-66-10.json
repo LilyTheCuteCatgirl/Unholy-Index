@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-at-tahrim-66-10-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
+  "description": "The wives of Noah and Lot are held up as examples of disbelief and told to enter the Fire. The passage does not specify the nature of their betrayal; it raises the ethical question of punishment in the afterlife for the conduct and unbelief attributed to them.",
+  "passages": [
+    {
+      "reference": "At-Tahrim (66:10)",
+      "book": "At-Tahrim",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Allah citeth an example for those who disbelieve: the wife of Noah and the wife of Lot, who were under two of Our righteous slaves yet betrayed them so that they (the husbands) availed them naught against Allah and it was said (unto them): Enter the Fire along with those who enter",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8 O ye who believe! Turn unto Allah in sincere repentance! It may be that your Lord will remit from you your evil deeds and bring you into Gardens underneath which rivers flow, on the day when Allah will not abase the Prophet and those who believe with him. Their light will run before them and on their right hands; they will say: Our Lord! Perfect our light for us, and forgive us! Lo! Thou art Able to do all things\n9 O Prophet! Strive against the disbelievers and the hypocrites, and be stern with them. Hell will be their home, a hapless journey's end",
+        "after": "11 And Allah citeth an example for those who believe: the wife of Pharaoh when she said: My Lord! Build for me a home with thee in the Garden, and deliver me from Pharaoh and his work, and deliver me from evil-doing folk\n12 And Mary, daughter of 'Imran, whose body was chaste, therefor We breathed therein something of Our Spirit. And she put faith in the words of her Lord and His scriptures, and was of the obedient"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les épouses de Noé et de Lot sont présentées comme des exemples d'incroyance et sommées d'entrer dans le Feu. Le passage ne précise pas la nature de leur trahison ; il soulève la question éthique du châtiment dans l'au-delà pour la conduite et l'incroyance qui leur sont attribuées.",
+      "passages": [
+        {
+          "reference": "La défense (66:10)",
+          "book": "La défense",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Allah a cité en parabole pour ceux qui ont mécru la femme de Noé et la femme de Lot. Elles étaient sous l'autorité de deux vertueux de Nos serviteurs. Toutes deux les trahirent et ils ne furent d'aucune aide pour [ces deux femmes] vis-à-vis d'Allah. Et il [leur] fut dit: «Entrez au Feu toutes les deux, avec ceux qui y entrent»,",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/66:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "8 O vous qui avez cru! Repentez-vous à Allah d'un repentir sincère. Il se peut que votre Seigneur vous efface vos fautes et qu'Il vous fasse entrer dans des Jardins sous lesquels coulent les ruisseaux, le jour où Allah épargnera l'ignominie au Prophète et à ceux qui croient avec lui. Leur lumière courra devant eux et à leur droite; ils diront: «Seigneur, parfais-nous notre lumière et pardonne-nous. Car Tu es Omnipotent».\n9 O Prophète! Mène la lutte contre les mécréants et les hypocrites et sois rude à leur égard. Leur refuge sera l'Enfer, et quelle mauvaise destination!",
+            "after": "11 et Allah a cité en parabole pour ceux qui croient, la femme de Pharaon, quand elle dit «Seigneur, construis-moi auprès de Toi une maison dans le Paradis, et sauve-moi de Pharaon et de son œuvre; et sauve-moi des gens injustes».\n12 De même, Marie, la fille d''Imran qui avait préservé sa virginité; Nous y insufflâmes alors de Notre Esprit. Elle avait déclaré véridiques les paroles de son Seigneur ainsi que Ses Livres: elle fut parmi les dévoués."
+          },
+          "originalReference": "At-Tahrim (66:10)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-genesis-29-21-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "women-rights",
+    "deception-and-moral-double-standards"
+  ],
+  "description": "Laban substitutes Leah for Rachel on Jacob's wedding night without Jacob's knowledge, then offers Rachel in return for further labor. The narrative exposes the deception and treats the daughters' marriages as transactions controlled by their father.",
+  "passages": [
+    {
+      "reference": "Genesis 29:21-30",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "29:21 Jacob said to Laban, “Give me my wife, for my days are fulfilled, that I may go in to her.”\n29:22 Laban gathered together all the men of the place, and made a feast.\n29:23 In the evening, he took Leah his daughter, and brought her to Jacob. He went in to her.\n29:24 Laban gave Zilpah his servant to his daughter Leah for a servant.\n29:25 In the morning, behold, it was Leah! He said to Laban, “What is this you have done to me? Didn’t I serve with you for Rachel? Why then have you deceived me?”\n29:26 Laban said, “It is not done so in our place, to give the younger before the firstborn.\n29:27 Fulfill the week of this one, and we will give you the other also for the service which you will serve with me for seven more years.”\n29:28 Jacob did so, and fulfilled her week. He gave him Rachel his daughter as wife.\n29:29 Laban gave Bilhah, his servant, to his daughter Rachel to be her servant.\n29:30 He went in also to Rachel, and he loved also Rachel more than Leah, and served with him seven more years.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "29:19 Laban said, “It is better that I give her to you, than that I should give her to another man. Stay with me.”\n29:20 Jacob served seven years for Rachel. They seemed to him but a few days, for the love he had for her.",
+        "after": "29:31 The LORD saw that Leah was hated, and he opened her womb, but Rachel was barren.\n29:32 Leah conceived, and bore a son, and she named him Reuben. For she said, “Because the LORD has looked at my affliction; for now my husband will love me.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Laban substitue Léa à Rachel lors de la nuit de noces de Jacob à son insu, puis propose Rachel en échange d'un travail supplémentaire. Le récit met en évidence la tromperie et traite les mariages des filles comme des transactions contrôlées par leur père.",
+      "passages": [
+        {
+          "reference": "Genèse 29:21-30",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "29:21 Ensuite Jacob dit à Laban: Donne-moi ma femme, car mon temps est accompli: et j'irai vers elle.\n29:22 Laban réunit tous les gens du lieu, et fit un festin.\n29:23 Le soir, il prit Léa, sa fille, et l'amena vers Jacob, qui s'approcha d'elle.\n29:24 Et Laban donna pour servante à Léa, sa fille, Zilpa, sa servante.\n29:25 Le lendemain matin, voilà que c'était Léa. Alors Jacob dit à Laban: Qu'est-ce que tu m'as fait? N'est-ce pas pour Rachel que j'ai servi chez toi? Pourquoi m'as-tu trompé?\n29:26 Laban dit: Ce n'est point la coutume dans ce lieu de donner la cadette avant l'aînée.\n29:27 Achève la semaine avec celle-ci, et nous te donnerons aussi l'autre pour le service que tu feras encore chez moi pendant sept nouvelles années.\n29:28 Jacob fit ainsi, et il acheva la semaine avec Léa; puis Laban lui donna pour femme Rachel, sa fille.\n29:29 Et Laban donna pour servante à Rachel, sa fille, Bilha, sa servante.\n29:30 Jacob alla aussi vers Rachel, qu'il aimait plus que Léa; et il servit encore chez Laban pendant sept nouvelles années.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "29:19 Et Laban dit: J'aime mieux te la donner que de la donner à un autre homme. Reste chez moi!\n29:20 Ainsi Jacob servit sept années pour Rachel: et elles furent à ses yeux comme quelques jours, parce qu'il l'aimait.",
+            "after": "29:31 L'Eternel vit que Léa n'était pas aimée; et il la rendit féconde, tandis que Rachel était stérile.\n29:32 Léa devint enceinte, et enfanta un fils, à qui elle donna le nom de Ruben; car elle dit: L'Eternel a vu mon humiliation, et maintenant mon mari m'aimera."
+          },
+          "originalReference": "Genesis 29:21-30"
+        }
+      ]
+    }
+  }
+}

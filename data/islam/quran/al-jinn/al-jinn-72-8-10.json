@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-jinn-72-8-10-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Speaking in the voice of jinn, the passage describes attempts to listen in heaven, now guarded by meteors and waiting flames. It adds a narrated account of the jinn's experience rather than merely repeating the assertion that heavenly lights serve as missiles.",
+  "passages": [
+    {
+      "reference": "Al-Jinn (72:8-10)",
+      "book": "Al-Jinn",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "8 And (the Jinn who had listened to the Qur'an said): We had sought the heaven but had found it filled with strong warders and meteors\n9 And we used to sit on places (high) therein to listen. But he who listeneth now findeth a flame in wait for him\n10 And we know not whether harm is boded unto all who are in the earth, or whether their Lord intendeth guidance for them",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6 And indeed (O Muhammad) individuals of humankind used to invoke the protection of individuals of the jinn, so that they increased them in revolt against Allah\n7 And indeed they supposed, even as ye suppose, that Allah would not raise anyone (from the dead)",
+        "after": "11 And among us there are righteous folk and among us there are far from that. We are sects having different rules\n12 And we know that we cannot escape from Allah in the earth, nor can we escape by flight"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "S'exprimant par la voix des djinns, le passage décrit des tentatives d'écoute dans le ciel, désormais gardé par des météores et des flammes à l'affût. Il ajoute un récit de l'expérience des djinns plutôt que de répéter simplement l'affirmation selon laquelle les luminaires célestes servent de projectiles.",
+      "passages": [
+        {
+          "reference": "Les génies (72:8-10)",
+          "book": "Les génies",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "8 Nous avions frôlé le ciel et nous l'avions trouvé plein d'une forte garde et de bolides.\n9 Nous y prenions place pour écouter. Mais quiconque prête l'oreille maintenant, trouve contre lui un bolide aux aguets.\n10 Nous ne savons pas si on veut du mal aux habitants de la terre ou si leur Seigneur veut les mettre sur le droit chemin.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/72:8",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "6 Or, il y avait parmi les humains, des mâles qui cherchaient protection auprès des mâles parmi les djinns mais cela ne fit qu'accroître leur détresse.\n7 Et ils avaient pensé comme vous avez pensé qu'Allah ne ressusciterait jamais personne.",
+            "after": "11 Il y a parmi nous des vertueux et [d'autres] qui le sont moins: nous étions divisés en différentes sectes.\n12 Nous pensions bien que nous ne saurions jamais réduire Allah à l'impuissance sur la terre et que nous ne saurions jamais le réduire à l'impuissance en nous enfuyant."
+          },
+          "originalReference": "Al-Jinn (72:8-10)"
+        }
+      ]
+    }
+  }
+}

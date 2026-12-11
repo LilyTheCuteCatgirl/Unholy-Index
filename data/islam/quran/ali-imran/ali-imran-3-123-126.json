@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-ali-imran-3-123-126-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The passage recalls victory at Badr and describes promised aid through thousands of angels, with the larger number conditional on perseverance, piety, and attack. It asserts supernatural military support; it does not state that the full conditional number necessarily appeared.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:123-126)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "123 Allah had already given you the victory at Badr, when ye were contemptible. So observe your duty to Allah in order that ye may be thankful\n124 When thou didst say unto the believers: Is it not sufficient for you that your Lord should support you with three thousand angels sent down (to your help)\n125 Nay, but if ye persevere, and keep from evil, and (the enemy) attack you suddenly, your Lord will help you with five thousand angels sweeping on\n126 Allah ordained this only as a message of good cheer for you, and that thereby your hearts might be at rest - Victory cometh only from Allah, the Mighty, the Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "121 And when thou settedst forth at daybreak from thy housefolk to assign to the believers their positions for the battle, Allah was Hearer, Knower\n122 When two parties of you almost fell away, and Allah was their Protecting Friend. In Allah let believers put their trust",
+        "after": "127 That He may cut off a part of those who disbelieve, or overwhelm them so that they retire, frustrated\n128 It is no concern at all of thee (Muhammad) whether He relent toward them or punish them; for they are evil-doers"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage rappelle la victoire de Badr et décrit une aide promise par des milliers d'anges, le nombre le plus élevé étant conditionné à la persévérance, à la piété et à l'attaque. Il affirme un soutien militaire surnaturel ; il ne dit pas que le nombre conditionnel maximal est nécessairement apparu.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:123-126)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "123 Allah vous a donné la victoire, à Badr, alors que vous étiez humiliés. Craignez Allah donc. Afin que vous soyez reconnaissants!\n124 (Allah vous a bien donné la victoire) lorsque tu disais aux croyants; «Ne vous suffit-il pas que votre Seigneur vous fasse descendre en aide trois milliers d'Anges?»\n125 Mais oui! Si vous êtes endurants et pieux, et qu'ils [les ennemis] vous assaillent immédiatement, votre Seigneur vous enverra en renfort cinq mille Anges marqués distinctement.\n126 Et Allah ne le fit que (pour vous annoncer) une bonne nouvelle, et pour que vos cœurs s'en rassurent. La victoire ne peut venir que d'Allah, le Puissant, le Sage;",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:123",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "121 Lorsqu'un matin, tu (Muhammad) quittas ta famille, pour assigner aux croyants les postes de combat et Allah est Audient et Omniscient.\n122 Quand deux de vos groupes songèrent à fléchir! Alors qu'Allah est leur allié à tous deux! Car, c'est en Allah que les croyants doivent placer leur confiance.",
+            "after": "127 pour anéantir une partie des mécréants ou pour les humilier (par la défaite) et qu'ils en retournent donc déçus.\n128 - Tu n'as (Muhammad) aucune part dans l'ordre (divin) - qu'Il (Allah) accepte leur repentir (en embrassant l'Islam) ou qu'Il les châtie, car ils sont bien des injustes."
+          },
+          "originalReference": "Ali 'Imran (3:123-126)"
+        }
+      ]
+    }
+  }
+}

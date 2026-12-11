@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-isaiah-38-7-8-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The narrative presents the reversal of a sundial shadow as a divine sign of Hezekiah's recovery. A local optical phenomenon is conceivable, but the text presents the sun's apparent reversal as miraculous rather than an ordinary event.",
+  "passages": [
+    {
+      "reference": "Isaiah 38:7-8",
+      "book": "Isaiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "38:7 This shall be the sign to you from the LORD, that the LORD will do this thing that he has spoken.\n38:8 Behold, I will cause the shadow on the sundial, which has gone down on the sundial of Ahaz with the sun, to return backward ten steps.”’” So the sun returned ten steps on the sundial on which it had gone down.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Isa.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "38:5 “Go, and tell Hezekiah, ‘The LORD, the God of David your father, says, “I have heard your prayer. I have seen your tears. Behold, I will add fifteen years to your life.\n38:6 I will deliver you and this city out of the hand of the king of Assyria, and I will defend this city.",
+        "after": "38:9 The writing of Hezekiah king of Judah, when he had been sick, and had recovered of his sickness:\n38:10 I said, “In the middle of my life I go into the gates of Sheol. I am deprived of the residue of my years.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le récit présente le recul de l'ombre sur un cadran solaire comme un signe divin de la guérison d'Ezéchias. Un phénomène optique local est concevable, mais le texte présente le recul apparent du soleil comme miraculeux plutôt que comme un événement ordinaire.",
+      "passages": [
+        {
+          "reference": "Ésaïe 38:7-8",
+          "book": "Ésaïe",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "38:7 Et voici, de la part de l'Eternel, le signe auquel tu connaîtras que l'Eternel accomplira la parole qu'il a prononcée.\n38:8 Je ferai reculer de dix degrés en arrière avec le soleil l'ombre des degrés qui est descendue sur les degrés d'Achaz. Et le soleil recula de dix degrés sur les degrés où il était descendu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Isa.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "38:5 Va, et dis à Ezéchias: Ainsi parle l'Eternel, le Dieu de David, ton père: J'ai entendu ta prière, j'ai vu tes larmes. Voici, j'ajouterai à tes jours quinze années.\n38:6 Je te délivrerai, toi et cette ville, de la main du roi d'Assyrie; je protégerai cette ville.",
+            "after": "38:9 Cantique d'Ezéchias, roi de Juda, sur sa maladie et sur son rétablissement.\n38:10 Je disais: Quand mes jours sont en repos, je dois m'en aller Aux portes du séjour des morts. Je suis privé du reste de mes années!"
+          },
+          "originalReference": "Isaiah 38:7-8"
+        }
+      ]
+    }
+  }
+}

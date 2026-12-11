@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-1-samuel-6-7-16-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The Philistines use the direction taken by cows pulling the ark and golden offerings as a test of whether their calamity came from God or chance. The cows proceed to Beth Shemesh, an outcome interpreted within the narrative as a sign rather than an independently established demonstration of supernatural causation.",
+  "passages": [
+    {
+      "reference": "1 Samuel 6:7-16",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:7 “Now therefore take and prepare yourselves a new cart and two milk cows on which there has come no yoke; and tie the cows to the cart, and bring their calves home from them;\n6:8 and take the LORD’s ark and lay it on the cart. Put the jewels of gold, which you return him for a trespass offering, in a box by its side; and send it away, that it may go.\n6:9 Behold, if it goes up by the way of its own border to Beth Shemesh, then he has done us this great evil; but if not, then we shall know that it is not his hand that struck us. It was a chance that happened to us.”\n6:10 The men did so, and took two milk cows and tied them to the cart, and shut up their calves at home.\n6:11 They put the LORD’s ark on the cart, and the box with the golden mice and the images of their tumors.\n6:12 The cows took the straight way by the way to Beth Shemesh. They went along the highway, lowing as they went, and didn’t turn away to the right hand or to the left; and the lords of the Philistines went after them to the border of Beth Shemesh.\n6:13 The people of Beth Shemesh were reaping their wheat harvest in the valley; and they lifted up their eyes and saw the ark, and rejoiced to see it.\n6:14 The cart came into the field of Joshua of Beth Shemesh, and stood there, where there was a great stone. Then they split the wood of the cart and offered up the cows for a burnt offering to the LORD.\n6:15 The Levites took down the LORD’s ark and the box that was with it, in which the jewels of gold were, and put them on the great stone; and the men of Beth Shemesh offered burnt offerings and sacrificed sacrifices the same day to the LORD.\n6:16 When the five lords of the Philistines had seen it, they returned to Ekron the same day.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:5 Therefore you shall make images of your tumors and images of your mice that mar the land; and you shall give glory to the God of Israel. Perhaps he will release his hand from you, from your gods, and from your land.\n6:6 Why then do you harden your hearts as the Egyptians and Pharaoh hardened their hearts? When he had worked wonderfully among them, didn’t they let the people go, and they departed?",
+        "after": "6:17 These are the golden tumors which the Philistines returned for a trespass offering to the LORD: for Ashdod one, for Gaza one, for Ashkelon one, for Gath one, for Ekron one;\n6:18 and the golden mice, according to the number of all the cities of the Philistines belonging to the five lords, both of fortified cities and of country villages, even to the great stone on which they set down the LORD’s ark. That stone remains to this day in the field of Joshua of Beth Shemesh."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Philistins utilisent la direction prise par les vaches tirant l'arche et les offrandes d'or pour déterminer si leur malheur vient de Dieu ou du hasard. Les vaches se dirigent vers Beth-Schémesch, résultat interprété dans le récit comme un signe plutôt que comme une démonstration indépendante d'une causalité surnaturelle.",
+      "passages": [
+        {
+          "reference": "1 Samuel 6:7-16",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:7 Maintenant, faites un char tout neuf, et prenez deux vaches qui allaitent et qui n'aient point porté le joug; attelez les vaches au char, et ramenez à la maison leurs petits qui sont derrière elles.\n6:8 Vous prendrez l'arche de l'Eternel, et vous la mettrez sur le char; vous placerez à côté d'elle, dans un coffre, les objets d'or que vous donnez à l'Eternel en offrande pour le péché; puis vous la renverrez, et elle partira.\n6:9 Suivez-la du regard: si elle monte par le chemin de sa frontière vers Beth-Schémesch, c'est l'Eternel qui nous a fait ce grand mal; sinon, nous saurons que ce n'est pas sa main qui nous a frappés, mais que cela nous est arrivé par hasard.\n6:10 Ces gens firent ainsi. Ils prirent deux vaches qui allaitaient et les attelèrent au char, et ils enfermèrent les petits dans la maison.\n6:11 Ils mirent sur le char l'arche de l'Eternel, et le coffre avec les souris d'or et les figures de leurs tumeurs.\n6:12 Les vaches prirent directement le chemin de Beth-Schémesch; elles suivirent toujours la même route en mugissant, et elles ne se détournèrent, ni à droite ni à gauche. Les princes des Philistins allèrent derrière elles jusqu'à la frontière de Beth-Schémesch.\n6:13 Les habitants de Beth-Schémesch moissonnaient les blés dans la vallée; ils levèrent les yeux, aperçurent l'arche, et se réjouirent en la voyant.\n6:14 Le char arriva dans le champ de Josué de Beth-Schémesch, et s'y arrêta. Il y avait là une grande pierre. On fendit le bois du char, et l'on offrit les vaches en holocauste à l'Eternel.\n6:15 Les Lévites descendirent l'arche de l'Eternel, et le coffre qui était à côté d'elle et qui contenait les objets d'or; et ils posèrent le tout sur la grande pierre. Les gens de Beth-Schémesch offrirent en ce jour des holocaustes et des sacrifices à l'Eternel.\n6:16 Les cinq princes des Philistins, après avoir vu cela, retournèrent à Ekron le même jour.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "6:5 Faites des figures de vos tumeurs et des figures de vos souris qui ravagent le pays, et donnez gloire au Dieu d'Israël: peut-être cessera-t-il d'appesantir sa main sur vous, sur vos dieux, et sur votre pays.\n6:6 Pourquoi endurciriez-vous votre coeur, comme les Egyptiens et Pharaon ont endurci leur coeur? N'exerça-t-il pas ses châtiments sur eux, et ne laissèrent-ils pas alors partir les enfants d'Israël?",
+            "after": "6:17 Voici les tumeurs d'or que les Philistins donnèrent à l'Eternel en offrande pour le péché: une pour Asdod, une pour Gaza, une pour Askalon, une pour Gath, une pour Ekron.\n6:18 Il y avait aussi des souris d'or selon le nombre de toutes les villes des Philistins, appartenant aux cinq chefs, tant des villes fortifiées que des villages sans murailles. C'est ce qu'atteste la grande pierre sur laquelle on déposa l'arche de l'Eternel, et qui est encore aujourd'hui dans le champ de Josué de Beth-Schémesch."
+          },
+          "originalReference": "1 Samuel 6:7-16"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-2-kings-17-24-28-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance",
+    "collective-punishment-and-divine-cruelty"
+  ],
+  "description": "The narrator attributes deadly lion attacks on resettled populations in Samaria to their failure to fear God, before a priest is sent to teach them how to worship him.",
+  "passages": [
+    {
+      "reference": "2 Kings 17:24-28",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17:24 The king of Assyria brought people from Babylon, from Cuthah, from Avva, and from Hamath and Sepharvaim, and placed them in the cities of Samaria instead of the children of Israel; and they possessed Samaria and lived in its cities.\n17:25 So it was, at the beginning of their dwelling there, that they didn’t fear the LORD. Therefore the LORD sent lions among them, which killed some of them.\n17:26 Therefore they spoke to the king of Assyria, saying, “The nations which you have carried away and placed in the cities of Samaria don’t know the law of the god of the land. Therefore he has sent lions among them; and behold, they kill them, because they don’t know the law of the god of the land.”\n17:27 Then the king of Assyria commanded, saying, “Carry there one of the priests whom you brought from there; and let him go and dwell there, and let him teach them the law of the god of the land.”\n17:28 So one of the priests whom they had carried away from Samaria came and lived in Bethel, and taught them how they should fear the LORD.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "17:22 The children of Israel walked in all the sins of Jeroboam which he did; they didn’t depart from them\n17:23 until the LORD removed Israel out of his sight, as he said by all his servants the prophets. So Israel was carried away out of their own land to Assyria to this day.",
+        "after": "17:29 However every nation made gods of their own, and put them in the houses of the high places which the Samaritans had made, every nation in their cities in which they lived.\n17:30 The men of Babylon made Succoth Benoth, and the men of Cuth made Nergal, and the men of Hamath made Ashima,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le narrateur attribue des attaques mortelles de lions contre les populations réinstallées en Samarie au fait qu'elles ne craignaient pas Dieu, avant qu'un prêtre soit envoyé pour leur apprendre à le servir.",
+      "passages": [
+        {
+          "reference": "2 Rois 17:24-28",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17:24 Le roi d'Assyrie fit venir des gens de Babylone, de Cutha, d'Avva, de Hamath et de Sepharvaïm, et les établit dans les villes de Samarie à la place des enfants d'Israël. Ils prirent possession de Samarie, et ils habitèrent dans ses villes.\n17:25 Lorsqu'ils commencèrent à y habiter, ils ne craignaient pas l'Eternel, et l'Eternel envoya contre eux des lions qui les tuaient.\n17:26 On dit au roi d'Assyrie: Les nations que tu as transportées et établies dans les villes de Samarie ne connaissent pas la manière de servir le dieu du pays, et il a envoyé contre elles des lions qui les font mourir, parce qu'elles ne connaissent pas la manière de servir le dieu du pays.\n17:27 Le roi d'Assyrie donna cet ordre: Faites-y aller l'un des prêtres que vous avez emmenés de là en captivité; qu'il parte pour s'y établir, et qu'il leur enseigne la manière de servir le dieu du pays.\n17:28 Un des prêtres qui avaient été emmenés captifs de Samarie vint s'établir à Béthel, et leur enseigna comment ils devaient craindre l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "17:22 Les enfants d'Israël s'étaient livrés à tous les péchés que Jéroboam avait commis; ils ne s'en détournèrent point,\n17:23 jusqu'à ce que l'Eternel eût chassé Israël loin de sa face, comme il l'avait annoncé par tous ses serviteurs les prophètes. Et Israël a été emmené captif loin de son pays en Assyrie, où il est resté jusqu'à ce jour.",
+            "after": "17:29 Mais les nations firent chacune leurs dieux dans les villes qu'elles habitaient, et les placèrent dans les maisons des hauts lieux bâties par les Samaritains.\n17:30 Les gens de Babylone firent Succoth-Benoth, les gens de Cuth firent Nergal, les gens de Hamath firent Aschima,"
+          },
+          "originalReference": "2 Kings 17:24-28"
+        }
+      ]
+    }
+  }
+}

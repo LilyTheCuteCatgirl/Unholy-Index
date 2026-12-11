@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-hosea-9-11-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
+  "description": "The prophecy portrays infertility, miscarriage and the loss of children as consequences of Ephraim's wrongdoing, including a divine declaration that surviving offspring will be killed.",
+  "passages": [
+    {
+      "reference": "Hosea 9:11-16",
+      "book": "Hosea",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:11 As for Ephraim, their glory will fly away like a bird. There will be no birth, no one with child, and no conception.\n9:12 Though they bring up their children, yet I will bereave them, so that not a man shall be left. Indeed, woe also to them when I depart from them!\n9:13 I have seen Ephraim, like Tyre, planted in a pleasant place; but Ephraim will bring out his children to the murderer.\n9:14 Give them—LORD what will you give? Give them a miscarrying womb and dry breasts.\n9:15 “All their wickedness is in Gilgal; for there I hated them. Because of the wickedness of their deeds, I will drive them out of my house! I will love them no more. All their princes are rebels.\n9:16 Ephraim is struck. Their root has dried up. They will bear no fruit. Even though they give birth, yet I will kill the beloved ones of their womb.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Hos.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:9 They have deeply corrupted themselves, as in the days of Gibeah. He will remember their iniquity. He will punish them for their sins.\n9:10 I found Israel like grapes in the wilderness. I saw your fathers as the first ripe in the fig tree at its first season; but they came to Baal Peor, and consecrated themselves to the shameful thing, and became abominable like that which they loved.",
+        "after": "9:17 My God will cast them away, because they didn’t listen to him; and they will be wanderers among the nations."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La prophétie présente la stérilité, les fausses couches et la perte des enfants comme les conséquences des fautes d'Éphraïm, avec notamment une déclaration divine annonçant la mort des enfants qui naîtraient malgré tout.",
+      "passages": [
+        {
+          "reference": "Osée 9:11-16",
+          "book": "Osée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:11 La gloire d'Ephraïm s'envolera comme un oiseau: Plus de naissance, plus de grossesse, plus de conception.\n9:12 S'ils élèvent leurs enfants, Je les en priverai avant qu'ils soient des hommes; Et malheur à eux, quand je les abandonnerai!\n9:13 Ephraïm, aussi loin que portent mes regards du côté de Tyr, Est planté dans un lieu agréable; Mais Ephraïm mènera ses enfants vers celui qui les tuera.\n9:14 Donne-leur, ô Eternel!... Que leur donneras-tu?... Donne-leur un sein qui avorte et des mamelles desséchées!\n9:15 Toute leur méchanceté se montre à Guilgal; C'est là que je les ai pris en aversion. A cause de la malice de leurs oeuvres, Je les chasserai de ma maison. Je ne les aimerai plus; Tous leurs chefs sont des rebelles.\n9:16 Ephraïm est frappé, sa racine est devenue sèche; Ils ne porteront plus de fruit; Et s'ils ont des enfants, Je ferai périr les objets de leur tendresse.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Hos.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "9:9 Ils sont plongés dans la corruption, comme aux jours de Guibea; L'Eternel se souviendra de leur iniquité, Il punira leurs péchés.\n9:10 J'ai trouvé Israël comme des raisins dans le désert, J'ai vu vos pères comme les premiers fruits d'un figuier; Mais ils sont allés vers Baal-Peor, Ils se sont consacrés à l'infâme idole, Et ils sont devenus abominables comme l'objet de leur amour.",
+            "after": "9:17 Mon Dieu les rejettera, parce qu'ils ne l'ont pas écouté, Et ils seront errants parmi les nations."
+          },
+          "originalReference": "Hosea 9:11-16"
+        }
+      ]
+    }
+  }
+}

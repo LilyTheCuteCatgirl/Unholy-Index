@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-ad-dukhan-44-10-16-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The text announces smoke covering people as a painful torment, temporarily lifted before a greater punishment. Interpretations differ on whether it refers to a historical hardship or a future sign; the criticism concerns the attribution of the sequence to divine punishment.",
+  "passages": [
+    {
+      "reference": "Ad-Dukhan (44:10-16)",
+      "book": "Ad-Dukhan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "10 But watch thou (O Muhammad) for the day when the sky will produce visible smoke\n11 That will envelop the people. This will be a painful torment\n12 (Then they will say): Our Lord relieve us of the torment. Lo! we are believers\n13 How can there be remembrance for them, when a messenger making plain (the Truth) had already come unto them\n14 And they had turned away from him and said: One taught (by others), a madman\n15 Lo! We withdraw the torment a little. Lo! ye return (to disbelief)\n16 On the day when We shall seize them with the greater seizure, (then) in truth We shall punish",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8 There is no Allah save Him. He quickeneth and giveth death; your Lord and Lord of your forefathers\n9 Nay, but they play in doubt",
+        "after": "17 And verily We tried before them Pharaoh's folk, when there came unto them a noble messenger\n18 Saying: Give up to me the slaves of Allah. Lo! I am a faithful messenger unto you"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte annonce une fumée enveloppant les gens comme un châtiment douloureux, temporairement levé avant une punition plus grande. Les interprétations divergent entre une épreuve historique et un signe futur ; la critique porte sur l'attribution de cette succession à un châtiment divin.",
+      "passages": [
+        {
+          "reference": "La fumée (44:10-16)",
+          "book": "La fumée",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "10 Eh bien, attends le jour où le ciel apportera une fumée visible\n11 qui couvrira les gens. Ce sera un châtiment douloureux.\n12 «Seigneur, éloigne de nous le châtiment. Car, [à présent] nous croyons».\n13 D'où leur vient cette prise de conscience alors qu'un Messager explicite leur est déjà venu,\n14 Puis ils s'en détournèrent en disant: «C'est un homme instruit [par d'autres], un possédé».\n15 Nous dissiperons le châtiment pour peu de temps; car vous récidiverez.\n16 Le jour où Nous userons de la plus grande violence et Nous Nous vengerons.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/44:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "8 Point de divinité à part Lui. Il donne la vie et donne la mort, et Il est votre Seigneur et le Seigneur de vos premiers ancêtres.\n9 Mais ces gens-là, dans le doute, s'amusent.",
+            "after": "17 Et avant eux Nous avons déjà éprouvé le peuple de Pharaon, quand un noble Messager leur était venu,\n18 [leur disant]: «Livrez-moi les serviteurs d'Allah! Je suis pour vous un Messager digne de confiance."
+          },
+          "originalReference": "Ad-Dukhan (44:10-16)"
+        }
+      ]
+    }
+  }
+}

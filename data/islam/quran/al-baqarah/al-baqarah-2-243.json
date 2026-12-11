@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-baqarah-2-243-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The passage reports that thousands who fled their homes fearing death were ordered by God to die and were then brought back to life. This is a collective resurrection narrative.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:243)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Bethink thee (O Muhammad) of those of old, who went forth from their habitations in their thousands, fearing death, and Allah said unto them: Die; and then He brought them back to life. Lo! Allah is a Lord of Kindness to mankind, but most of mankind give not thanks",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "241 For divorced women a provision in kindness: a duty for those who ward off (evil)\n242 Thus Allah expoundeth unto you His revelations so that ye may understand",
+        "after": "244 Fight in the way of Allah, and know that Allah is Hearer, Knower\n245 Who is it that will lend unto Allah a goodly loan, so that He may give it increase manifold? Allah straiteneth and enlargeth. Unto Him ye will return"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage rapporte que des milliers de personnes ayant fui leurs demeures par crainte de mourir reçurent de Dieu l'ordre de mourir, puis furent ramenées à la vie. Il s'agit d'un récit de résurrection collective.",
+      "passages": [
+        {
+          "reference": "La vache (2:243)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "N'as-tu pas vu ceux qui sortirent de leurs demeures, - il y en avait des milliers -, par crainte de la mort? Puis Allah leur dit: «Mourez». Après quoi Il les rendit à la vie. Certes, Allah est Détenteur de la Faveur, envers les gens; mais la plupart des gens ne sont pas reconnaissants.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:243",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "241 Les divorcées ont droit à la jouissance d'une allocation convenable, [constituant] un devoir pour les pieux.\n242 C'est ainsi qu'Allah vous explique Ses versets, afin que vous raisonniez!",
+            "after": "244 Et combattez dans le sentier d'Allah. Et sachez qu'Allah est Audient et Omniscient.\n245 Quiconque prête à Allah de bonne grâce, Il le lui rendra multiplié plusieurs fois. Allah restreint ou étend (Ses faveurs.) Et c'est à Lui que vous retournerez."
+          },
+          "originalReference": "Al-Baqarah (2:243)"
+        }
+      ]
+    }
+  }
+}

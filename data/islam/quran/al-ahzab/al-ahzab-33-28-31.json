@@ -1,0 +1,60 @@
+{
+  "id": "islam-quran-al-ahzab-33-28-31-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "islam",
+  "categories": [
+    "women-rights",
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "The Prophet's wives are offered separation with provision or continued marriage oriented toward God and the Hereafter. The text then specifies double punishment for manifest misconduct and double reward for obedience and good deeds, raising a question of unequal standards based on marital status.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:28-31)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "28 O Prophet! Say unto thy wives: If ye desire the world's life and its adornment, come! I will content you and will release you with a fair release\n29 But if ye desire Allah and His messenger and the abode of the Hereafter, then lo! Allah hath prepared for the good among you an immense reward\n30 O ye wives of the Prophet! Whosoever of you committeth manifest lewdness, the punishment for her will be doubled, and that is easy for Allah\n31 And whosoever of you is submissive unto Allah and His messenger and doeth right, We shall give her her reward twice over, and We have prepared for her a rich provision",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "26 And He brought those of the People of the Scripture who supported them down from their strongholds, and cast panic into their hearts. Some ye slew, and ye made captive some\n27 And He caused you to inherit their land and their houses and their wealth, and land ye have not trodden. Allah is ever Able to do all things",
+        "after": "32 O ye wives of the Prophet! Ye are not like any other women. If ye keep your duty (to Allah), then be not soft of speech, lest he in whose heart is a disease aspire (to you), but utter customary speech\n33 And stay in your houses. Bedizen not yourselves with the bedizenment of the Time of Ignorance. Be regular in prayer, and pay the poor-due, and obey Allah and His messenger. Allah's wish is but to remove uncleanness far from you, O Folk of the Household, and cleanse you with a thorough cleansing"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les épouses du Prophète se voient proposer une séparation avec compensation ou la poursuite du mariage orientée vers Dieu et l'au-delà. Le texte prévoit ensuite un châtiment double pour une faute manifeste et une récompense double pour l'obéissance et les bonnes actions, soulevant la question de critères inégaux selon le statut conjugal.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:28-31)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "28 O Prophète! Dis à tes épouses: «Si c'est la vie présente que vous désirez et sa parure, alors venez! Je vous donnerai [les moyens] d'en jouir et vous libérerai [par un divorce] sans préjudice.\n29 Mais si c'est Allah que vous voulez et Son messager ainsi que la Demeure dernière, Allah a préparé pour les bienfaisantes parmi vous une énorme récompense.\n30 O femmes du Prophète! Celle d'entre vous qui commettra une turpitude prouvée, le châtiment lui sera doublé par deux fois! Et ceci est facile pour Allah.\n31 Et celle d'entre vous qui est entièrement soumise à Allah et à Son messager et qui fait le bien, Nous lui accorderons deux fois sa récompense, et Nous avons préparé pour elle une généreuse attribution.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:28",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "26 Et Il a fait descendre de leurs forteresses ceux des gens du Livre qui les avaient soutenus [les coalisés], et Il a jeté l'effroi dans leurs cœurs; un groupe d'entre eux vous tuiez, et un groupe vous faisiez prisonniers.\n27 Et Il vous a fait hériter leur terre, leurs demeures, leurs biens, et aussi une terre que vous n'aviez point foulée. Et Allah est Omnipotent.",
+            "after": "32 O femmes du Prophète! Vous n'êtes comparables à aucune autre femme. Si vous êtes pieuses, ne soyez pas trop complaisantes dans votre langage, afin que celui dont le cœur est malade [l'hypocrite] ne vous convoite pas. Et tenez un langage décent.\n33 Restez dans vos foyers; et ne vous exhibez pas à la manière des femmes d'avant l'Islam (Jâhiliyah). Accomplissez la Salât, acquittez la Zakât et obéissez à Allah et à Son messager. Allah ne veut que vous débarrasser de toute souillure, ô gens de la maison [du prophète], et veut vous purifier pleinement."
+          },
+          "originalReference": "Al-Ahzab (33:28-31)"
+        }
+      ]
+    }
+  }
+}

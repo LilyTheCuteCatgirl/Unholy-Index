@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-psalms-58-6-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "The psalm asks God to break the teeth of the wicked and depicts the righteous rejoicing at vengeance, washing their feet in their enemies' blood. It is an imprecatory poem, not a legal command; the criticism concerns its portrayal of righteous joy in violent retribution.",
+  "passages": [
+    {
+      "reference": "Psalms 58:6-11",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "58:6 Break their teeth, God, in their mouth. Break out the great teeth of the young lions, LORD.\n58:7 Let them vanish like water that flows away. When they draw the bow, let their arrows be made blunt.\n58:8 Let them be like a snail which melts and passes away, like the stillborn child, who has not seen the sun.\n58:9 Before your pots can feel the heat of the thorns, he will sweep away the green and the burning alike.\n58:10 The righteous shall rejoice when he sees the vengeance. He shall wash his feet in the blood of the wicked,\n58:11 so that men shall say, “Most certainly there is a reward for the righteous. Most certainly there is a God who judges the earth.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ps.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "58:4 Their poison is like the poison of a snake, like a deaf cobra that stops its ear,\n58:5 which doesn’t listen to the voice of charmers, no matter how skillful the charmer may be."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le psaume demande à Dieu de briser les dents des méchants et présente les justes se réjouissant de la vengeance, baignant leurs pieds dans le sang de leurs ennemis. Il s'agit d'un poème imprécatoire, non d'un commandement juridique ; la critique porte sur la joie des justes devant la rétribution violente.",
+      "passages": [
+        {
+          "reference": "Psaumes 58:6-11",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "58:6 O Dieu, brise-leur les dents dans la bouche! Eternel, arrache les mâchoires des lionceaux!\n58:7 Qu'ils se dissipent comme des eaux qui s'écoulent! Qu'ils ne lancent que des traits émoussés!\n58:8 Qu'ils périssent en se fondant, comme un limaçon; Sans voir le soleil, comme l'avorton d'une femme!\n58:9 Avant que vos chaudières sentent l'épine, Verte ou enflammée, le tourbillon l'emportera.\n58:10 Le juste sera dans la joie, à la vue de la vengeance; Il baignera ses pieds dans le sang des méchants.\n58:11 Et les hommes diront: Oui, il est une récompense pour le juste; Oui, il est un Dieu qui juge sur la terre.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ps.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "58:4 Ils ont un venin pareil au venin d'un serpent, D'un aspic sourd qui ferme son oreille,\n58:5 Qui n'entend pas la voix des enchanteurs, Du magicien le plus habile."
+          },
+          "originalReference": "Psalms 58:6-11"
+        }
+      ]
+    }
+  }
+}

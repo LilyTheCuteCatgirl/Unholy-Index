@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-psalms-109-6-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "children-rights",
+    "collective-punishment-and-divine-cruelty"
+  ],
+  "description": "These verses voice curses seeking an enemy's early death, the destitution of his children and the extinction of his descendants. Some interpreters understand the curses as quoted speech from the psalmist's adversaries; either way, they depict punishment extending to innocent family members rather than individual wrongdoing alone.",
+  "passages": [
+    {
+      "reference": "Psalms 109:6-15",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "109:6 Set a wicked man over him. Let an adversary stand at his right hand.\n109:7 When he is judged, let him come out guilty. Let his prayer be turned into sin.\n109:8 Let his days be few. Let another take his office.\n109:9 Let his children be fatherless, and his wife a widow.\n109:10 Let his children be wandering beggars. Let them be sought from their ruins.\n109:11 Let the creditor seize all that he has. Let strangers plunder the fruit of his labor.\n109:12 Let there be no one to extend kindness to him, neither let there be anyone to have pity on his fatherless children.\n109:13 Let his posterity be cut off. In the generation following let their name be blotted out.\n109:14 Let the iniquity of his fathers be remembered by the LORD. Don’t let the sin of his mother be blotted out.\n109:15 Let them be before the LORD continually, that he may cut off their memory from the earth;",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ps.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "109:4 In return for my love, they are my adversaries; but I am in prayer.\n109:5 They have rewarded me evil for good, and hatred for my love.",
+        "after": "109:16 because he didn’t remember to show kindness, but persecuted the poor and needy man, the broken in heart, to kill them.\n109:17 Yes, he loved cursing, and it came to him. He didn’t delight in blessing, and it was far from him."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ces versets expriment des malédictions souhaitant la mort prématurée d'un ennemi, la misère de ses enfants et l'extinction de sa descendance. Certains interprètes comprennent ces malédictions comme des paroles rapportées des adversaires du psalmiste ; dans les deux cas, elles dépeignent un châtiment qui s'étend à des proches innocents plutôt qu'aux seules fautes individuelles.",
+      "passages": [
+        {
+          "reference": "Psaumes 109:6-15",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "109:6 Place-le sous l'autorité d'un méchant, Et qu'un accusateur se tienne à sa droite!\n109:7 Quand on le jugera, qu'il soit déclaré coupable, Et que sa prière passe pour un péché!\n109:8 Que ses jours soient peu nombreux, Qu'un autre prenne sa charge!\n109:9 Que ses enfants deviennent orphelins, Et sa femme veuve!\n109:10 Que ses enfants soient vagabonds et qu'ils mendient, Qu'ils cherchent du pain loin de leur demeure en ruines!\n109:11 Que le créancier s'empare de tout ce qui est à lui, Et que les étrangers pillent le fruit de son travail!\n109:12 Que nul ne conserve pour lui de l'affection, Et que personne n'ait pitié de ses orphelins!\n109:13 Que ses descendants soient exterminés, Et que leur nom s'éteigne dans la génération suivante!\n109:14 Que l'iniquité de ses pères reste en souvenir devant l'Eternel, Et que le péché de sa mère ne soit point effacé!\n109:15 Qu'ils soient toujours présents devant l'Eternel, Et qu'il retranche de la terre leur mémoire,",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ps.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "109:4 Tandis que je les aime, ils sont mes adversaires; Mais moi je recours à la prière.\n109:5 Ils me rendent le mal pour le bien, Et de la haine pour mon amour.",
+            "after": "109:16 Parce qu'il ne s'est pas souvenu d'exercer la miséricorde, Parce qu'il a persécuté le malheureux et l'indigent, Jusqu'à faire mourir l'homme au coeur brisé!\n109:17 Il aimait la malédiction: qu'elle tombe sur lui! Il ne se plaisait pas à la bénédiction: qu'elle s'éloigne de lui!"
+          },
+          "originalReference": "Psalms 109:6-15"
+        }
+      ]
+    }
+  }
+}

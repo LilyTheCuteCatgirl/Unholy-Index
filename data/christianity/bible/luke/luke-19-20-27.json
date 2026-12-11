@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-luke-19-20-27-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments",
+    "warfare-genocide-and-mass-killing"
+  ],
+  "description": "In the parable of the minas, a ruler takes the money of a fearful servant and orders the killing of opponents who rejected his rule. The words belong to a character in Jesus' parable rather than a direct command to disciples. The ethical question concerns the violent imagery used to convey the consequences of rejecting authority.",
+  "passages": [
+    {
+      "reference": "Luke 19:20-27",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:20 Another came, saying, ‘Lord, behold, your mina, which I kept laid away in a handkerchief,\n19:21 for I feared you, because you are an exacting man. You take up that which you didn’t lay down, and reap that which you didn’t sow.’\n19:22 “He said to him, ‘Out of your own mouth I will judge you, you wicked servant! You knew that I am an exacting man, taking up that which I didn’t lay down and reaping that which I didn’t sow.\n19:23 Then why didn’t you deposit my money in the bank, and at my coming, I might have earned interest on it?’\n19:24 He said to those who stood by, ‘Take the mina away from him and give it to him who has the ten minas.’\n19:25 “They said to him, ‘Lord, he has ten minas!’\n19:26 ‘For I tell you that to everyone who has, will more be given; but from him who doesn’t have, even that which he has will be taken away from him.\n19:27 But bring those enemies of mine who didn’t want me to reign over them here, and kill them before me.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:18 “The second came, saying, ‘Your mina, Lord, has made five minas.’\n19:19 “So he said to him, ‘And you are to be over five cities.’",
+        "after": "19:28 Having said these things, he went on ahead, going up to Jerusalem.\n19:29 When he came near to Bethsphage and Bethany, at the mountain that is called Olivet, he sent two of his disciples,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dans la parabole des mines, un souverain retire son argent à un serviteur craintif et ordonne la mise à mort de ceux qui ont refusé son règne. Ces paroles appartiennent à un personnage de la parabole de Jésus et ne constituent pas un ordre direct aux disciples. La question éthique concerne l'imagerie violente utilisée pour illustrer les conséquences du rejet de l'autorité.",
+      "passages": [
+        {
+          "reference": "Luc 19:20-27",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:20 Un autre vint, et dit: Seigneur, voici ta mine, que j'ai gardée dans un linge;\n19:21 car j'avais peur de toi, parce que tu es un homme sévère; tu prends ce que tu n'as pas déposé, et tu moissonnes ce que tu n'as pas semé.\n19:22 Il lui dit: Je te juge sur tes paroles, méchant serviteur; tu savais que je suis un homme sévère, prenant ce que je n'ai pas déposé, et moissonnant ce que je n'ai pas semé;\n19:23 pourquoi donc n'as-tu pas mis mon argent dans une banque, afin qu'à mon retour je le retirasse avec un intérêt?\n19:24 Puis il dit à ceux qui étaient là: Otez-lui la mine, et donnez-la à celui qui a les dix mines.\n19:25 Ils lui dirent: Seigneur, il a dix mines. -\n19:26 Je vous le dis, on donnera à celui qui a, mais à celui qui n'a pas on ôtera même ce qu'il a.\n19:27 Au reste, amenez ici mes ennemis, qui n'ont pas voulu que je régnasse sur eux, et tuez-les en ma présence.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "19:18 Le second vint, et dit: Seigneur, ta mine a produit cinq mines.\n19:19 Il lui dit: Toi aussi, sois établi sur cinq villes.",
+            "after": "19:28 Après avoir ainsi parlé, Jésus marcha devant la foule, pour monter à Jérusalem.\n19:29 Lorsqu'il approcha de Bethphagé et de Béthanie, vers la montagne appelée montagne des oliviers, Jésus envoya deux de ses disciples,"
+          },
+          "originalReference": "Luke 19:20-27"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-ezekiel-4-9-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
+  "description": "God orders Ezekiel to enact the siege of Jerusalem through restricted rations and bread baked over human dung, permitting cow dung as fuel after the prophet objects. The symbolic act anticipates the deprivation and displacement of the population.",
+  "passages": [
+    {
+      "reference": "Ezekiel 4:9-15",
+      "book": "Ezekiel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:9 “Take for yourself also wheat, barley, beans, lentils, millet, and spelt, and put them in one vessel. Make bread of it. According to the number of the days that you will lie on your side, even three hundred ninety days, you shall eat of it.\n4:10 Your food which you shall eat shall be by weight, twenty shekels a day. From time to time you shall eat it.\n4:11 You shall drink water by measure, the sixth part of a hin. From time to time you shall drink.\n4:12 You shall eat it as barley cakes, and you shall bake it in their sight with dung that comes out of man.”\n4:13 The LORD said, “Even thus will the children of Israel eat their bread unclean, among the nations where I will drive them.”\n4:14 Then I said, “Ah Lord GOD! Behold, my soul has not been polluted; for from my youth up even until now I have not eaten of that which dies of itself, or is torn of animals. No abominable meat has come into my mouth!”\n4:15 Then he said to me, “Behold, I have given you cow’s dung for man’s dung, and you shall prepare your bread on it.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ezek.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:7 You shall set your face toward the siege of Jerusalem, with your arm uncovered; and you shall prophesy against it.\n4:8 Behold, I put ropes on you, and you shall not turn yourself from one side to the other, until you have accomplished the days of your siege.",
+        "after": "4:16 Moreover he said to me, “Son of man, behold, I will break the staff of bread in Jerusalem. They will eat bread by weight, and with fearfulness. They will drink water by measure, and in dismay;\n4:17 that they may lack bread and water, be dismayed one with another, and pine away in their iniquity."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu ordonne à Ézéchiel de représenter le siège de Jérusalem par des rations limitées et du pain cuit sur des excréments humains, puis autorise la bouse de vache comme combustible après l'objection du prophète. Cet acte symbolique annonce les privations et le déplacement de la population.",
+      "passages": [
+        {
+          "reference": "Ézéchiel 4:9-15",
+          "book": "Ézéchiel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:9 Prends du froment, de l'orge, des fèves, des lentilles, du millet et de l'épeautre, mets-les dans un vase, et fais-en du pain autant de jours que tu seras couché sur le côté; tu en mangeras pendant trois cent quatre-vingt-dix jours.\n4:10 La nourriture que tu mangeras sera du poids de vingt sicles par jour; tu en mangeras de temps à autre.\n4:11 L'eau que tu boiras aura la mesure d'un sixième de hin; tu boiras de temps à autre.\n4:12 Tu mangeras des gâteaux d'orge, que tu feras cuire en leur présence avec des excréments humains.\n4:13 Et l'Eternel dit: C'est ainsi que les enfants d'Israël mangeront leur pain souillé, parmi les nations vers lesquelles je les chasserai.\n4:14 Je dis: Ah! Seigneur Eternel, voici, mon âme n'a point été souillée; depuis ma jeunesse jusqu'à présent, je n'ai pas mangé d'une bête morte ou déchirée, et aucune chair impure n'est entrée dans ma bouche.\n4:15 Il me répondit: Voici, je te donne des excréments de boeuf au lieu d'excréments humains, et tu feras ton pain dessus.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ezek.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "4:7 Tu tourneras ta face et ton bras nu vers Jérusalem assiégée, et tu prophétiseras contre elle.\n4:8 Et voici, je mettrai des cordes sur toi, afin que tu ne puisses pas te tourner d'un côté sur l'autre, jusqu'à ce que tu aies accompli les jours de ton siège.",
+            "after": "4:16 Il me dit encore: Fils de l'homme, je vais briser le bâton du pain à Jérusalem; ils mangeront du pain au poids et avec angoisse, et ils boiront de l'eau à la mesure et avec épouvante.\n4:17 Ils manqueront de pain et d'eau, ils seront stupéfaits les uns et les autres, et frappés de langueur pour leur iniquité."
+          },
+          "originalReference": "Ezekiel 4:9-15"
+        }
+      ]
+    }
+  }
+}

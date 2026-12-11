@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-yusuf-12-93-96-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Joseph directs his brothers to place his shirt on his father's face, predicting restored sight. Jacob also perceives Joseph's presence or scent before the messenger arrives; the narrative treats the restoration of sight as an extraordinary sign.",
+  "passages": [
+    {
+      "reference": "Yusuf (12:93-96)",
+      "book": "Yusuf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "93 Go with this shirt of mine and lay it on my father's face, he will become (again) a seer; and come to me with all your folk\n94 When the caravan departed their father had said: Truly I am conscious of the breath of Joseph, though ye call me dotard\n95 (Those around him) said: By Allah, lo! thou art in thine old aberration\n96 Then, when the bearer of glad tidings came, he laid it on his face and he became a seer once more. He said: Said I not unto you that I know from Allah that which ye know not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "91 They said: By Allah, verily Allah hath preferred thee above us, and we were indeed sinful\n92 He said: Have no fear this day! May Allah forgive you, and He is the Most Merciful of those who show mercy",
+        "after": "97 They said: O our father! Ask forgiveness of our sins for us, for lo! we were sinful\n98 He said: I shall ask forgiveness for you of my Lord. Lo! He is the Forgiving, the Merciful"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Joseph ordonne à ses frères de poser sa chemise sur le visage de son père, prédisant le retour de sa vue. Jacob perçoit également la présence ou l'odeur de Joseph avant l'arrivée du messager ; le récit présente le retour de la vue comme un signe extraordinaire.",
+      "passages": [
+        {
+          "reference": "Joseph (12:93-96)",
+          "book": "Joseph",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "93 Emportez ma tunique que voici, et appliquez-la sur le visage de mon père: il recouvrera [aussitôt] la vue. Et amenez-moi toute votre famille».\n94 - Et dès que la caravane franchit la frontière [de Canâan], leur père dit: «Je décèle, certes, l'odeur de Joseph, même si vous dites que je radote».\n95 Ils Lui dirent: «Par Allah te voilà bien dans ton ancien égarement».\n96 Puis quand arriva le porteur de bonne annonce, il l'appliqua [la tunique] sur le visage de Jacob. Celui-ci recouvra [aussitôt] la vue, et dit: «Ne vous ai-je pas dit que je sais, par Allah, ce que vous ne savez pas?»",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/12:93",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "91 - Ils dirent: «Par Allah! Vraiment Allah t'a préféré à nous et nous avons été fautifs».\n92 - Il dit: «Pas de récrimination contre vous aujourd'hui! Qu'Allah vous pardonne. C'est Lui Le plus Miséricordieux des miséricordieux.",
+            "after": "97 - Ils dirent: «O notre père, implore pour nous la rémission de nos péchés. Nous étions vraiment fautifs».\n98 - Il dit: «J'implorerai pour vous le pardon de mon Seigneur. Car c'est Lui le Pardonneur, le Très Miséricordieux»."
+          },
+          "originalReference": "Yusuf (12:93-96)"
+        }
+      ]
+    }
+  }
+}

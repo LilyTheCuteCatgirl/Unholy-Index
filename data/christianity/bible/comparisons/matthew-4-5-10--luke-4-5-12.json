@@ -1,0 +1,94 @@
+{
+  "id": "christianity-bible-matthew-4-5-10--luke-4-5-12-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "contradictory-account"
+  ],
+  "description": "Matthew places the temple temptation before the offer of the kingdoms, while Luke places the kingdoms before the temple.",
+  "passages": [
+    {
+      "reference": "Matthew 4:5-10",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:5 Then the devil took him into the holy city. He set him on the pinnacle of the temple,\n4:6 and said to him, “If you are the Son of God, throw yourself down, for it is written, ‘He will command his angels concerning you,’ and, ‘On their hands they will bear you up, so that you don’t dash your foot against a stone.’”\n4:7 Jesus said to him, “Again, it is written, ‘You shall not test the Lord, your God.’”\n4:8 Again, the devil took him to an exceedingly high mountain, and showed him all the kingdoms of the world and their glory.\n4:9 He said to him, “I will give you all of these things, if you will fall down and worship me.”\n4:10 Then Jesus said to him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:3 The tempter came and said to him, “If you are the Son of God, command that these stones become bread.”\n4:4 But he answered, “It is written, ‘Man shall not live by bread alone, but by every word that proceeds out of God’s mouth.’”",
+        "after": "4:11 Then the devil left him, and behold, angels came and served him.\n4:12 Now when Jesus heard that John was delivered up, he withdrew into Galilee."
+      }
+    },
+    {
+      "reference": "Luke 4:5-12",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:5 The devil, leading him up on a high mountain, showed him all the kingdoms of the world in a moment of time.\n4:6 The devil said to him, “I will give you all this authority and their glory, for it has been delivered to me, and I give it to whomever I want.\n4:7 If you therefore will worship before me, it will all be yours.”\n4:8 Jesus answered him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’”\n4:9 He led him to Jerusalem and set him on the pinnacle of the temple, and said to him, “If you are the Son of God, cast yourself down from here,\n4:10 for it is written, ‘He will put his angels in charge of you, to guard you;’\n4:11 and, ‘On their hands they will bear you up, lest perhaps you dash your foot against a stone.’”\n4:12 Jesus answering, said to him, “It has been said, ‘You shall not tempt the Lord your God.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:3 The devil said to him, “If you are the Son of God, command this stone to become bread.”\n4:4 Jesus answered him, saying, “It is written, ‘Man shall not live by bread alone, but by every word of God.’”",
+        "after": "4:13 When the devil had completed every temptation, he departed from him until another time.\n4:14 Jesus returned in the power of the Spirit into Galilee, and news about him spread through all the surrounding area."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Matthieu place la tentation au temple avant l'offre des royaumes, tandis que Luc place les royaumes avant le temple.",
+      "passages": [
+        {
+          "reference": "Matthieu 4:5-10",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:5 Le diable le transporta dans la ville sainte, le plaça sur le haut du temple,\n4:6 et lui dit: Si tu es Fils de Dieu, jette-toi en bas; car il est écrit: Il donnera des ordres à ses anges à ton sujet; Et ils te porteront sur les mains, De peur que ton pied ne heurte contre une pierre.\n4:7 Jésus lui dit: Il est aussi écrit: Tu ne tenteras point le Seigneur, ton Dieu.\n4:8 Le diable le transporta encore sur une montagne très élevée, lui montra tous les royaumes du monde et leur gloire,\n4:9 et lui dit: Je te donnerai toutes ces choses, si tu te prosternes et m'adores.\n4:10 Jésus lui dit: Retire-toi, Satan! Car il est écrit: Tu adoreras le Seigneur, ton Dieu, et tu le serviras lui seul.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "4:3 Le tentateur, s'étant approché, lui dit: Si tu es Fils de Dieu, ordonne que ces pierres deviennent des pains.\n4:4 Jésus répondit: Il est écrit: L'homme ne vivra pas de pain seulement, mais de toute parole qui sort de la bouche de Dieu.",
+            "after": "4:11 Alors le diable le laissa. Et voici, des anges vinrent auprès de Jésus, et le servaient.\n4:12 Jésus, ayant appris que Jean avait été livré, se retira dans la Galilée."
+          },
+          "originalReference": "Matthew 4:5-10"
+        },
+        {
+          "reference": "Luc 4:5-12",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:5 Le diable, l'ayant élevé, lui montra en un instant tous les royaumes de la terre,\n4:6 et lui dit: Je te donnerai toute cette puissance, et la gloire de ces royaumes; car elle m'a été donnée, et je la donne à qui je veux.\n4:7 Si donc tu te prosternes devant moi, elle sera toute à toi.\n4:8 Jésus lui répondit: Il est écrit: Tu adoreras le Seigneur, ton Dieu, et tu le serviras lui seul.\n4:9 Le diable le conduisit encore à Jérusalem, le plaça sur le haut du temple, et lui dit: Si tu es Fils de Dieu, jette-toi d'ici en bas;\n4:10 car il est écrit: Il donnera des ordres à ses anges à ton sujet, Afin qu'ils te gardent;\n4:11 et: Ils te porteront sur les mains, De peur que ton pied ne heurte contre une pierre.\n4:12 Jésus lui répondit: Il est dit: Tu ne tenteras point le Seigneur, ton Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "4:3 Le diable lui dit: Si tu es Fils de Dieu, ordonne à cette pierre qu'elle devienne du pain.\n4:4 Jésus lui répondit: Il est écrit: L'Homme ne vivra pas de pain seulement.",
+            "after": "4:13 Après l'avoir tenté de toutes ces manières, le diable s'éloigna de lui jusqu'à un moment favorable.\n4:14 Jésus, revêtu de la puissance de l'Esprit, retourna en Galilée, et sa renommée se répandit dans tout le pays d'alentour."
+          },
+          "originalReference": "Luke 4:5-12"
+        }
+      ],
+      "explanation": "Les deux récits comprennent les mêmes deux tentations après celle concernant le pain, mais inversent leur ordre. Une conciliation courante consiste à supposer qu'un auteur organise les événements de manière thématique plutôt que chronologique, par exemple pour terminer le récit de Luc à Jérusalem. Si les deux suites se veulent chronologiques, leur ordre diffère."
+    }
+  },
+  "explanation": "Both narratives include the same two temptations after the temptation involving bread, but reverse their order. A common reconciliation is that one author arranges the material thematically rather than chronologically, for example to end Luke's account in Jerusalem. If both sequences are intended chronologically, their order differs."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-psalms-79-6-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty",
+    "religious-intolerance"
+  ],
+  "description": "In the context of devastation and bloodshed, the psalm asks God to pour wrath upon nations that do not know him and repay neighboring peoples sevenfold. It raises a concern about collective and disproportionate retribution while also pleading for the release of prisoners.",
+  "passages": [
+    {
+      "reference": "Psalms 79:6-12",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "79:6 Pour out your wrath on the nations that don’t know you, on the kingdoms that don’t call on your name,\n79:7 for they have devoured Jacob, and destroyed his homeland.\n79:8 Don’t hold the iniquities of our forefathers against us. Let your tender mercies speedily meet us, for we are in desperate need.\n79:9 Help us, God of our salvation, for the glory of your name. Deliver us, and forgive our sins, for your name’s sake.\n79:10 Why should the nations say, “Where is their God?” Let it be known among the nations, before our eyes, that vengeance for your servants’ blood is being poured out.\n79:11 Let the sighing of the prisoner come before you. According to the greatness of your power, preserve those who are sentenced to death.\n79:12 Pay back to our neighbors seven times into their bosom their reproach with which they have reproached you, Lord.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ps.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "79:4 We have become a reproach to our neighbors, a scoffing and derision to those who are around us.\n79:5 How long, LORD? Will you be angry forever? Will your jealousy burn like fire?",
+        "after": "79:13 So we, your people and sheep of your pasture, will give you thanks forever. We will praise you forever, to all generations."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dans un contexte de dévastation et d'effusion de sang, le psaume demande à Dieu de répandre sa fureur sur les nations qui ne le connaissent pas et de rendre aux peuples voisins sept fois leurs outrages. Il soulève la question d'une rétribution collective et disproportionnée, tout en implorant la délivrance des captifs.",
+      "passages": [
+        {
+          "reference": "Psaumes 79:6-12",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "79:6 Répands ta fureur sur les nations qui ne te connaissent pas, Et sur les royaumes qui n'invoquent pas ton nom!\n79:7 Car on a dévoré Jacob, Et ravagé sa demeure.\n79:8 Ne te souviens plus de nos iniquités passées! Que tes compassions viennent en hâte au-devant de nous! Car nous sommes bien malheureux.\n79:9 Secours-nous, Dieu de notre salut, pour la gloire de ton nom! Délivre-nous, et pardonne nos péchés, à cause de ton nom!\n79:10 Pourquoi les nations diraient-elles: Où est leur Dieu? Qu'on sache, en notre présence, parmi les nations, Que tu venges le sang de tes serviteurs, le sang répandu!\n79:11 Que les gémissements des captifs parviennent jusqu'à toi! Par ton bras puissant sauve ceux qui vont périr!\n79:12 Rends à nos voisins sept fois dans leur sein Les outrages qu'ils t'ont faits, Seigneur!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ps.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "79:4 Nous sommes devenus un objet d'opprobre pour nos voisins, De moquerie et de risée pour ceux qui nous entourent.\n79:5 Jusques à quand, Eternel! t'irriteras-tu sans cesse, Et ta colère s'embrasera-t-elle comme le feu?",
+            "after": "79:13 Et nous, ton peuple, le troupeau de ton pâturage, Nous te célébrerons éternellement; De génération en génération nous publierons tes louanges."
+          },
+          "originalReference": "Psalms 79:6-12"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-an-najm-53-13-18-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The passage describes a second visionary encounter near the lote-tree at the utmost boundary and the Garden of Abode. Its wording asserts extraordinary revelations; the identity of the figure seen and the nature of the encounter are matters of interpretation.",
+  "passages": [
+    {
+      "reference": "An-Najm (53:13-18)",
+      "book": "An-Najm",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "13 And verily he saw him yet another time\n14 By the lote-tree of the utmost boundary\n15 Nigh unto which is the Garden of Abode\n16 When that which shroudeth did enshroud the lote-tree\n17 The eye turned not aside nor yet was overbold\n18 Verily he saw one of the greater revelations of his Lord",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11 The heart lied not (in seeing) what it saw\n12 Will ye then dispute with him concerning what he seeth",
+        "after": "19 Have ye thought upon Al-Lat and Al-'Uzza\n20 And Manat, the third, the other"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage décrit une seconde rencontre visionnaire près du lotus de la limite extrême et du Jardin du séjour. Son texte affirme des révélations extraordinaires ; l'identité de la figure aperçue et la nature de la rencontre relèvent de l'interprétation.",
+      "passages": [
+        {
+          "reference": "L'étoile (53:13-18)",
+          "book": "L'étoile",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "13 Il l'a pourtant vu, lors d'une autre descente,\n14 près de la Sidrat-ul-Muntahâ,\n15 près d'elle se trouve le jardin de Ma'w?:\n16 au moment où le lotus était couvert de ce qui le couvrait.\n17 la vue n'a nullement dévié ni outrepassé la mesure.\n18 Il a bien vu certaines des grandes merveilles de son Seigneur.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/53:13",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "11 Le cœur n'a pas menti en ce qu'il a vu.\n12 Lui contestez-vous donc ce qu'il voit?",
+            "after": "19 Que vous en semble [des divinités], Lât et Uuzzâ\n20 ainsi que Manât, cette troisième autre?"
+          },
+          "originalReference": "An-Najm (53:13-18)"
+        }
+      ]
+    }
+  }
+}

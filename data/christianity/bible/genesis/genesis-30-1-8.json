@@ -1,0 +1,54 @@
+{
+  "id": "christianity-bible-genesis-30-1-8-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "slavery",
+    "sexual-slavery-forced-marriage-and-sexual-violence"
+  ],
+  "description": "Rachel gives her servant Bilhah to Jacob as a wife to obtain children through her. Bilhah's own agreement is not recorded, raising concerns about the reproductive autonomy of a servant used in a rivalry between her mistress and Leah.",
+  "passages": [
+    {
+      "reference": "Genesis 30:1-8",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "30:1 When Rachel saw that she bore Jacob no children, Rachel envied her sister. She said to Jacob, “Give me children, or else I will die.”\n30:2 Jacob’s anger burned against Rachel, and he said, “Am I in God’s place, who has withheld from you the fruit of the womb?”\n30:3 She said, “Behold, my maid Bilhah. Go in to her, that she may bear on my knees, and I also may obtain children by her.”\n30:4 She gave him Bilhah her servant as wife, and Jacob went in to her.\n30:5 Bilhah conceived, and bore Jacob a son.\n30:6 Rachel said, “God has judged me, and has also heard my voice, and has given me a son.” Therefore she called his name Dan.\n30:7 Bilhah, Rachel’s servant, conceived again, and bore Jacob a second son.\n30:8 Rachel said, “I have wrestled with my sister with mighty wrestlings, and have prevailed.” She named him Naphtali.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "30:9 When Leah saw that she had finished bearing, she took Zilpah, her servant, and gave her to Jacob as a wife.\n30:10 Zilpah, Leah’s servant, bore Jacob a son."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rachel donne sa servante Bilha à Jacob pour femme afin d'obtenir des enfants par elle. Le consentement de Bilha n'est pas rapporté, ce qui soulève la question de l'autonomie reproductive d'une servante utilisée dans une rivalité entre sa maîtresse et Léa.",
+      "passages": [
+        {
+          "reference": "Genèse 30:1-8",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "30:1 Lorsque Rachel vit qu'elle ne donnait point d'enfants à Jacob, elle porta envie à sa soeur, et elle dit à Jacob: Donne-moi des enfants, ou je meurs!\n30:2 La colère de Jacob s'enflamma contre Rachel, et il dit: Suis-je à la place de Dieu, qui t'empêche d'être féconde?\n30:3 Elle dit: Voici ma servante Bilha; va vers elle; qu'elle enfante sur mes genoux, et que par elle j'aie aussi des fils.\n30:4 Et elle lui donna pour femme Bilha, sa servante; et Jacob alla vers elle.\n30:5 Bilha devint enceinte, et enfanta un fils à Jacob.\n30:6 Rachel dit: Dieu m'a rendu justice, il a entendu ma voix, et il m'a donné un fils. C'est pourquoi elle l'appela du nom de Dan.\n30:7 Bilha, servante de Rachel, devint encore enceinte, et enfanta un second fils à Jacob.\n30:8 Rachel dit: J'ai lutté divinement contre ma soeur, et j'ai vaincu. Et elle l'appela du nom de Nephthali.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "after": "30:9 Léa voyant qu'elle avait cessé d'enfanter, prit Zilpa, sa servante, et la donna pour femme à Jacob.\n30:10 Zilpa, servante de Léa, enfanta un fils à Jacob."
+          },
+          "originalReference": "Genesis 30:1-8"
+        }
+      ]
+    }
+  }
+}

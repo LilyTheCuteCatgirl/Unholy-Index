@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-haqqah-69-13-18-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The Judgment scene describes the earth and mountains being crushed together, heaven splitting, and eight bearing God's throne. The passage is eschatological imagery rather than a description of a presently observable physical structure.",
+  "passages": [
+    {
+      "reference": "Al-Haqqah (69:13-18)",
+      "book": "Al-Haqqah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "13 And when the trumpet shall sound one blast\n14 And the earth with the mountains shall be lifted up and crushed with one crash\n15 Then, on that day will the Event befall\n16 And the heaven will split asunder, for that day it will be frail\n17 And the angels will be on the sides thereof, and eight will uphold the Throne of thy Lord that day, above them\n18 On that day ye will be exposed; not a secret of you will be hidden",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11 Lo! when the waters rose, We carried you upon the ship\n12 That We might make it a memorial for you, and that remembering ears (that heard the story) might remember",
+        "after": "19 Then, as for him who is given his record in his right hand, he will say: Take, read my book\n20 Surely I knew that I should have to meet my reckoning"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La scène du Jugement décrit la terre et les montagnes broyées ensemble, le ciel se fendant et huit êtres portant le trône de Dieu. Le passage relève de l'imagerie eschatologique plutôt que de la description d'une structure physique actuellement observable.",
+      "passages": [
+        {
+          "reference": "Al-Haqqah (69:13-18)",
+          "book": "Al-Haqqah",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "13 Puis, quand d'un seul souffle, on soufflera dans la Trompe,\n14 et que la terre et les montagnes seront soulevées puis tassées d'un seul coup;\n15 ce jour-là alors, l'Evénement se produira,\n16 et le ciel se fendra et sera fragile, ce jour-là.\n17 Et sur ses côtés [se tiendront] les Anges, tandis que huit, ce jour-là, porteront au-dessus d'eux le Trône de ton Seigneur.\n18 Ce jour-là vous serez exposés; et rien de vous ne sera caché.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/69:13",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "11 C'est Nous qui, quand l'eau déborda, vous avons chargés sur l'Arche\n12 afin d'en faire pour vous un rappel que toute oreille fidèle conserve.",
+            "after": "19 Quant à celui à qui on aura remis le Livre en sa main droite, il dira: «Tenez! lisez mon livre.\n20 J'étais sûr d'y trouver mon compte»."
+          },
+          "originalReference": "Al-Haqqah (69:13-18)"
+        }
+      ]
+    }
+  }
+}

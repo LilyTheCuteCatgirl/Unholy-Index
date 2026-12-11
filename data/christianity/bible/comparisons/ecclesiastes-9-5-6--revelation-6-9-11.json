@@ -1,0 +1,94 @@
+{
+  "id": "christianity-bible-ecclesiastes-9-5-6--revelation-6-9-11-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "contradictory-account"
+  ],
+  "description": "Ecclesiastes says the dead know nothing, whereas Revelation portrays the souls of slain witnesses speaking and awaiting justice.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 9:5-6",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:5 For the living know that they will die, but the dead don’t know anything, neither do they have any more a reward; for their memory is forgotten.\n9:6 Also their love, their hatred, and their envy has perished long ago; neither do they any longer have a portion forever in anything that is done under the sun.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:3 This is an evil in all that is done under the sun, that there is one event to all. Yes also, the heart of the sons of men is full of evil, and madness is in their heart while they live, and after that they go to the dead.\n9:4 For to him who is joined with all the living there is hope; for a living dog is better than a dead lion.",
+        "after": "9:7 Go your way—eat your bread with joy, and drink your wine with a merry heart; for God has already accepted your works.\n9:8 Let your garments be always white, and don’t let your head lack oil."
+      }
+    },
+    {
+      "reference": "Revelation 6:9-11",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:9 When he opened the fifth seal, I saw underneath the altar the souls of those who had been killed for the Word of God, and for the testimony of the Lamb which they had.\n6:10 They cried with a loud voice, saying, “How long, Master, the holy and true, until you judge and avenge our blood on those who dwell on the earth?”\n6:11 A long white robe was given to each of them. They were told that they should rest yet for a while, until their fellow servants and their brothers, who would also be killed even as they were, should complete their course.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:7 When he opened the fourth seal, I heard the fourth living creature saying, “Come and see!”\n6:8 And behold, a pale horse, and the name of he who sat on it was Death. Hades followed with him. Authority over one fourth of the earth, to kill with the sword, with famine, with death, and by the wild animals of the earth was given to him.",
+        "after": "6:12 I saw when he opened the sixth seal, and there was a great earthquake. The sun became black as sackcloth made of hair, and the whole moon became as blood.\n6:13 The stars of the sky fell to the earth, like a fig tree dropping its unripe figs when it is shaken by a great wind."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L'Ecclésiaste affirme que les morts ne savent rien, tandis que l'Apocalypse représente les âmes de témoins mis à mort parlant et attendant justice.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 9:5-6",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:5 Les vivants, en effet, savent qu'ils mourront; mais les morts ne savent rien, et il n'y a pour eux plus de salaire, puisque leur mémoire est oubliée.\n9:6 Et leur amour, et leur haine, et leur envie, ont déjà péri; et ils n'auront plus jamais aucune part à tout ce qui se fait sous le soleil.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "9:3 Ceci est un mal parmi tout ce qui se fait sous le soleil, c'est qu'il y a pour tous un même sort; aussi le coeur des fils de l'homme est-il plein de méchanceté, et la folie est dans leur coeur pendant leur vie; après quoi, ils vont chez les morts. Car, qui est excepté?\n9:4 Pour tous ceux qui vivent il y a de l'espérance; et même un chien vivant vaut mieux qu'un lion mort.",
+            "after": "9:7 Va, mange avec joie ton pain, et bois gaiement ton vin; car dès longtemps Dieu prend plaisir à ce que tu fais.\n9:8 Qu'en tout temps tes vêtements soient blancs, et que l'huile ne manque point sur ta tête."
+          },
+          "originalReference": "Ecclesiastes 9:5-6"
+        },
+        {
+          "reference": "Apocalypse 6:9-11",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:9 Quand il ouvrit le cinquième sceau, je vis sous l'autel les âmes de ceux qui avaient été immolés à cause de la parole de Dieu et à cause du témoignage qu'ils avaient rendu.\n6:10 Ils crièrent d'une voix forte, en disant: Jusques à quand, Maître saint et véritable, tardes-tu à juger, et à tirer vengeance de notre sang sur les habitants de la terre?\n6:11 Une robe blanche fut donnée à chacun d'eux; et il leur fut dit de se tenir en repos quelque temps encore, jusqu'à ce que fût complet le nombre de leurs compagnons de service et de leurs frères qui devaient être mis à mort comme eux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "6:7 Quand il ouvrit le quatrième sceau, j'entendis la voix du quatrième être vivant qui disait: Viens.\n6:8 Je regardai, et voici, parut un cheval d'une couleur pâle. Celui qui le montait se nommait la mort, et le séjour des morts l'accompagnait. Le pouvoir leur fut donné sur le quart de la terre, pour faire périr les hommes par l'épée, par la famine, par la mortalité, et par les bêtes sauvages de la terre.",
+            "after": "6:12 Je regardai, quand il ouvrit le sixième sceau; et il y eut un grand tremblement de terre, le soleil devint noir comme un sac de crin, la lune entière devint comme du sang,\n6:13 et les étoiles du ciel tombèrent sur la terre, comme lorsqu'un figuier secoué par un vent violent jette ses figues vertes."
+          },
+          "originalReference": "Revelation 6:9-11"
+        }
+      ],
+      "explanation": "L'Ecclésiaste décrit les morts comme dépourvus de connaissance et n'ayant plus de part à ce qui se passe sous le soleil. La vision de l'Apocalypse présente les martyrs morts comme conscients de leur mort et parlant à Dieu. Une conciliation consiste à limiter l'Ecclésiaste aux affaires terrestres et à lire l'Apocalypse comme symbolique ou comme une description d'un autre mode d'existence. La tension apparente porte sur la disparition totale ou non de la conscience à la mort."
+    }
+  },
+  "explanation": "Ecclesiastes describes the dead as having no knowledge or further share in what happens under the sun. Revelation's vision presents the dead martyrs as conscious of their deaths and speaking to God. A reconciliation reads Ecclesiastes as restricted to earthly affairs and Revelation as symbolic or as a description of a different mode of existence. The apparent tension concerns whether death eliminates awareness altogether."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-qalam-68-17-33-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "A moral narrative attributes the overnight destruction of a garden to a visitation from God after its owners resolve to harvest without allowing the needy to enter. The extraordinary claim is the divine punitive agency, not the physical impossibility of crop loss.",
+  "passages": [
+    {
+      "reference": "Al-Qalam (68:17-33)",
+      "book": "Al-Qalam",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "17 Lo! We have tried them as We tried the owners of the garden when they vowed that they would pluck its fruit next morning\n18 And made no exception (for the Will of Allah)\n19 Then a visitation from thy Lord came upon it while they slept\n20 And in the morning it was as if plucked\n21 And they cried out one unto another in the morning\n22 Saying: Run unto your field if ye would pluck (the fruit)\n23 So they went off, saying one unto another in low tones\n24 No needy man shall enter it to-day against you\n25 They went betimes, strong in (this) purpose\n26 But when they saw it, they said: Lo! we are in error\n27 Nay, but we are desolate\n28 The best among them said: Said I not unto you: Why glorify ye not (Allah)\n29 They said: Glorified be our Lord! Lo! we have been wrong-doers\n30 Then some of them drew near unto others, self-reproaching\n31 They said: Alas for us! In truth we were outrageous\n32 It may be that our Lord will give us better than this in place thereof. Lo! we beseech our Lord\n33 Such was the punishment. And verily the punishment of the Hereafter is greater if they did but know",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15 That, when Our revelations are recited unto him, he saith: Mere fables of the men of old\n16 We shall brand him on the nose",
+        "after": "34 Lo! for those who keep from evil are gardens of bliss with their Lord\n35 Shall We then treat those who have surrendered as We treat the guilty"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un récit moral attribue la destruction nocturne d'un jardin à une visitation divine après que ses propriétaires ont décidé de récolter sans laisser entrer les nécessiteux. L'affirmation extraordinaire concerne l'intervention punitive divine, non l'impossibilité physique de la perte d'une récolte.",
+      "passages": [
+        {
+          "reference": "La plume (68:17-33)",
+          "book": "La plume",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "17 Nous les avons éprouvés comme Nous avons éprouvé les propriétaires du verger qui avaient juré d'en faire la récolte au matin,\n18 sans dire: «Si Allah le veut».\n19 Une calamité de la part de ton Seigneur tomba dessus pendant qu'ils dormaient,\n20 et le matin, ce fut comme si tout avait été rasé.\n21 Le [lendemain] matin, ils s'appelèrent les uns les autres:\n22 «Partez tôt à votre champ si vous voulez le récolter».\n23 Ils allèrent donc, tout en parlant entre eux à voix basse:\n24 «Ne laissez aucun pauvre y entrer aujourd'hui».\n25 Ils partirent de bonne heure décidés à user d'avarice [envers les pauvres], convaincus que cela était en leur pouvoir.\n26 Puis, quand ils le virent [le jardin], ils dirent: «vraiment, nous avons perdu notre chemin.\n27 Ou plutôt nous sommes frustrés».\n28 Le plus juste d'entre eux dit: «Ne vous avais-je pas dit: Si seulement vous avez rendu gloire à Allah!»\n29 Ils dirent: «Gloire à notre Seigneur! Oui, nous avons été des injustes».\n30 Puis ils s'adressèrent les uns aux autres, se faisant des reproches.\n31 Ils dirent: «Malheur à nous! Nous avons été des rebelles.\n32 Nous souhaitons que notre Seigneur nous le remplace par quelque chose de meilleur. Nous désirons nous rapprocher de notre Seigneur».\n33 Tel fut le châtiment; et le châtiment de l'au-delà est plus grand encore, si seulement ils savaient!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/68:17",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "15 Quand Nos versets lui sont récités, il dit: «Des contes d'anciens».\n16 Nous le marquerons sur le museau [nez].",
+            "after": "34 Les pieux auront auprès de leur Seigneur les Jardins du délice.\n35 Traiterons-Nous les soumis [à Allah] à la manière des criminels?"
+          },
+          "originalReference": "Al-Qalam (68:17-33)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-kahf-18-93-99-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Dhu'l-Qarneyn constructs a barrier of iron and molten copper against Gog and Magog, who cannot scale or penetrate it. The narrative connects its future destruction with a divine promise and the trumpet of judgment. The construction alone is not claimed to be physically impossible; the extraordinary eschatological identification is the issue.",
+  "passages": [
+    {
+      "reference": "Al-Kahf (18:93-99)",
+      "book": "Al-Kahf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "93 Till, when he came between the two mountains, he found upon their hither side a folk that scarce could understand a saying\n94 They said: O Dhu'l-Qarneyn! Lo! Gog and Magog are spoiling the land. So may we pay thee tribute on condition that thou set a barrier between us and them\n95 He said: That wherein my Lord hath established me is better (than your tribute). Do but help me with strength (of men), I will set between you and them a bank\n96 Give me pieces of iron - till, when he had levelled up (the gap) between the cliffs, he said: Blow! - till, when he had made it a fire, he said: Bring me molten copper to pour thereon\n97 And (Gog and Magog) were not able to surmount, nor could they pierce (it)\n98 He said: This is a mercy from my Lord; but when the promise of my Lord cometh to pass, He will lay it low, for the promise of my Lord is true\n99 And on that day we shall let some of them surge against others, and the Trumpet will be blown. Then We shall gather them together in one gathering",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "91 So (it was). And We knew all concerning him\n92 Then he followed a road",
+        "after": "100 On that day we shall present hell to the disbelievers, plain to view\n101 Those whose eyes were hoodwinked from My reminder, and who could not bear to hear"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dhul-Qarnayn construit une barrière de fer et de cuivre fondu contre Gog et Magog, qui ne peuvent ni la franchir ni la percer. Le récit relie sa destruction future à une promesse divine et à la trompette du jugement. La construction seule n'est pas déclarée physiquement impossible ; c'est l'identification eschatologique extraordinaire qui est en cause.",
+      "passages": [
+        {
+          "reference": "La caverne (18:93-99)",
+          "book": "La caverne",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "93 Et quand il eut atteint un endroit situé entre les Deux Barrières (montagnes), il trouva derrière elles une peuplade qui ne comprenait presque aucun langage.\n94 Ils dirent: «O Dûl-Qarnayn, les Yâ jûj et les Mâ jûj commettent du désordre sur terre. Est-ce que nous pourrons t'accorder un tribut pour construire une barrière entre eux et nous?»\n95 Il dit: «Ce que Mon Seigneur m'a conféré vaut mieux (que vos dons). Aidez-moi donc avec votre force et je construirai un remblai entre vous et eux.\n96 Apportez-moi des blocs de fer». Puis, lorsqu'il en eut comblé l'espace entre les deux montagnes, il dit: «Soufflez!» Puis, lorsqu'il l'eut rendu une fournaise, il dit: «Apportez-moi du cuivre fondu, que je le déverse dessus».\n97 Ainsi, ils ne purent guère l'escalader ni l'ébrécher non plus.\n98 Il dit: «C'est une miséricorde de la part de mon Seigneur. Mais, lorsque la promesse de mon Seigneur viendra, Il le nivellera. Et la promesse de mon Seigneur est vérité».\n99 Nous les laisserons, ce jour-là, déferler comme les flots les uns sur les autres, et on soufflera dans la Trompe et Nous les rassemblerons tous.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/18:93",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "91 Il en fut ainsi et Nous embrassons de Notre Science ce qu'il détenait.\n92 Puis, il suivit (une autre) voie.",
+            "after": "100 Et ce jour-là Nous présenterons de près l'Enfer aux mécréants,\n101 dont les yeux étaient couverts d'un voile qui les empêchait de penser à Moi, et ils ne pouvaient rien entendre non plus."
+          },
+          "originalReference": "Al-Kahf (18:93-99)"
+        }
+      ]
+    }
+  }
+}

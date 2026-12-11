@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-1-samuel-14-24-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "other-restrictions-and-discriminatory-rules"
+  ],
+  "description": "Saul imposes a curse on anyone who eats before evening and his vengeance, leaving his soldiers exhausted. Jonathan unknowingly violates the oath and criticizes the harm it causes. The restriction is the king's decision, not a universal divine command.",
+  "passages": [
+    {
+      "reference": "1 Samuel 14:24-30",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14:24 The men of Israel were distressed that day; for Saul had adjured the people, saying, “Cursed is the man who eats any food until it is evening, and I am avenged of my enemies.” So none of the people tasted food.\n14:25 All the people came into the forest; and there was honey on the ground.\n14:26 When the people had come to the forest, behold, honey was dripping, but no one put his hand to his mouth, for the people feared the oath.\n14:27 But Jonathan didn’t hear when his father commanded the people with the oath. Therefore he put out the end of the rod that was in his hand and dipped it in the honeycomb, and put his hand to his mouth; and his eyes brightened.\n14:28 Then one of the people answered, and said, “Your father directly commanded the people with an oath, saying, ‘Cursed is the man who eats food today.’” So the people were faint.\n14:29 Then Jonathan said, “My father has troubled the land. Please look how my eyes have brightened because I tasted a little of this honey.\n14:30 How much more, if perhaps the people had eaten freely today of the plunder of their enemies which they found? For now there has been no great slaughter among the Philistines.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:22 Likewise all the men of Israel who had hidden themselves in the hill country of Ephraim, when they heard that the Philistines fled, even they also followed hard after them in the battle.\n14:23 So the LORD saved Israel that day; and the battle passed over by Beth Aven.",
+        "after": "14:31 They struck the Philistines that day from Michmash to Aijalon. The people were very faint;\n14:32 and the people pounced on the plunder, and took sheep, cattle, and calves, and killed them on the ground; and the people ate them with the blood."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Saül impose une malédiction à quiconque mange avant le soir et sa vengeance, laissant ses soldats épuisés. Jonathan enfreint le serment sans le savoir et critique le mal qu'il cause. La restriction est une décision du roi, non un commandement divin universel.",
+      "passages": [
+        {
+          "reference": "1 Samuel 14:24-30",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14:24 La journée fut fatigante pour les hommes d'Israël. Saül avait fait jurer le peuple, en disant: Maudit soit l'homme qui prendra de la nourriture avant le soir, avant que je me sois vengé de mes ennemis! Et personne n'avait pris de nourriture.\n14:25 Tout le peuple était arrivé dans une forêt, où il y avait du miel à la surface du sol.\n14:26 Lorsque le peuple entra dans la forêt, il vit du miel qui coulait; mais nul ne porta la main à la bouche, car le peuple respectait le serment.\n14:27 Jonathan ignorait le serment que son père avait fait faire au peuple; il avança le bout du bâton qu'il avait à la main, le plongea dans un rayon de miel, et ramena la main à la bouche; et ses yeux furent éclaircis.\n14:28 Alors quelqu'un du peuple, lui adressant la parole, dit: Ton père a fait jurer le peuple, en disant: Maudit soit l'homme qui prendra de la nourriture aujourd'hui! Or le peuple était épuisé.\n14:29 Et Jonathan dit: Mon père trouble le peuple; voyez donc comme mes yeux se sont éclaircis, parce que j'ai goûté un peu de ce miel.\n14:30 Certes, si le peuple avait aujourd'hui mangé du butin qu'il a trouvé chez ses ennemis, la défaite des Philistins n'aurait-elle pas été plus grande?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "14:22 Tous les hommes d'Israël qui s'étaient cachés dans la montagne d'Ephraïm, apprenant que les Philistins fuyaient, se mirent aussi à les poursuivre dans la bataille.\n14:23 L'Eternel délivra Israël ce jour-là, et le combat se prolongea jusqu'au delà de Beth-Aven.",
+            "after": "14:31 Ils battirent ce jour-là les Philistins depuis Micmasch jusqu'à Ajalon. Le peuple était très fatigué,\n14:32 et il se jeta sur le butin. Il prit des brebis, des boeufs et des veaux, il les égorgea sur la terre, et il en mangea avec le sang."
+          },
+          "originalReference": "1 Samuel 14:24-30"
+        }
+      ]
+    }
+  }
+}

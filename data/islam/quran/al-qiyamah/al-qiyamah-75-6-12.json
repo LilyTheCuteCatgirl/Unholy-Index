@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-qiyamah-75-6-12-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The passage depicts the Day of Resurrection with an eclipsed moon and the sun and moon brought together, leaving humanity without refuge. This is apocalyptic imagery; a literal astronomical interpretation is not an established prediction.",
+  "passages": [
+    {
+      "reference": "Al-Qiyamah (75:6-12)",
+      "book": "Al-Qiyamah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "6 He asketh: When will be this Day of Resurrection\n7 But when sight is confounded\n8 And the moon is eclipsed\n9 And sun and moon are united\n10 On that day man will cry: Whither to flee\n11 Alas! No refuge\n12 Unto thy Lord is the recourse that day",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4 Yea, verily. We are Able to restore his very fingers\n5 But man would fain deny what is before him",
+        "after": "13 On that day man is told the tale of that which he hath sent before and left behind\n14 Oh, but man is a telling witness against himself"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage représente le Jour de la Résurrection avec une lune éclipsée et le soleil et la lune réunis, sans refuge pour l'humanité. Il s'agit d'une imagerie apocalyptique ; une interprétation astronomique littérale n'est pas une prédiction établie.",
+      "passages": [
+        {
+          "reference": "La résurrection (75:6-12)",
+          "book": "La résurrection",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "6 Il interroge: «A quand, le Jour de la Résurrection?»\n7 Lorsque la vue sera éblouie,\n8 et que la lune s'éclipsera,\n9 et que le soleil et la lune seront réunis,\n10 l'homme, ce jour-là, dira: «Où fuir?»\n11 Non! Point de refuge!\n12 Vers ton Seigneur sera, ce jour-là, le retour.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/75:6",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "4 Mais si! Nous sommes Capable de remettre à leur place les extrémités de ses doigts.\n5 L'homme voudrait plutôt continuer à vivre en libertin.",
+            "after": "13 L'homme sera informé ce jour-là de ce qu'il aura avancé et de ce qu'il aura remis à plus tard.\n14 Mais l'homme sera un témoin perspicace contre lui-même,"
+          },
+          "originalReference": "Al-Qiyamah (75:6-12)"
+        }
+      ]
+    }
+  }
+}

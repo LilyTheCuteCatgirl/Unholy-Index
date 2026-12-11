@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-daniel-10-4-13-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Daniel recounts a vision of a man with a lightning-like face and fiery eyes. The messenger says that the prince of Persia delayed him for twenty-one days until Michael came to help; the account is explicitly visionary.",
+  "passages": [
+    {
+      "reference": "Daniel 10:4-13",
+      "book": "Daniel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:4 In the twenty-fourth day of the first month, as I was by the side of the great river, which is Hiddekel,\n10:5 I lifted up my eyes and looked, and behold, there was a man clothed in linen, whose waist was adorned with pure gold of Uphaz.\n10:6 His body also was like beryl, and his face as the appearance of lightning, and his eyes as flaming torches. His arms and his feet were like burnished bronze. The voice of his words was like the voice of a multitude.\n10:7 I, Daniel, alone saw the vision, for the men who were with me didn’t see the vision, but a great quaking fell on them, and they fled to hide themselves.\n10:8 So I was left alone and saw this great vision. No strength remained in me; for my face grew deathly pale, and I retained no strength.\n10:9 Yet I heard the voice of his words. When I heard the voice of his words, then I fell into a deep sleep on my face, with my face toward the ground.\n10:10 Behold, a hand touched me, which set me on my knees and on the palms of my hands.\n10:11 He said to me, “Daniel, you greatly beloved man, understand the words that I speak to you, and stand upright, for I have been sent to you, now.” When he had spoken this word to me, I stood trembling.\n10:12 Then he said to me, “Don’t be afraid, Daniel; for from the first day that you set your heart to understand, and to humble yourself before your God, your words were heard. I have come for your words’ sake.\n10:13 But the prince of the kingdom of Persia withstood me twenty-one days; but, behold, Michael, one of the chief princes, came to help me because I remained there with the kings of Persia.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Dan.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:2 In those days I, Daniel, was mourning three whole weeks.\n10:3 I ate no pleasant food. No meat or wine came into my mouth. I didn’t anoint myself at all, until three whole weeks were fulfilled.",
+        "after": "10:14 Now I have come to make you understand what will happen to your people in the latter days, for the vision is yet for many days.”\n10:15 When he had spoken these words to me, I set my face toward the ground and was mute."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Daniel rapporte la vision d'un homme au visage semblable à l'éclair et aux yeux de feu. Le messager affirme que le chef de la Perse lui a résisté pendant vingt et un jours jusqu'à l'intervention de Micaël ; le récit relève explicitement d'une vision.",
+      "passages": [
+        {
+          "reference": "Daniel 10:4-13",
+          "book": "Daniel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:4 Le vingt-quatrième jour du premier mois, j'étais au bord du grand fleuve qui est Hiddékel.\n10:5 Je levai les yeux, je regardai, et voici, il y avait un homme vêtu de lin, et ayant sur les reins une ceinture d'or d'Uphaz.\n10:6 Son corps était comme de chrysolithe, son visage brillait comme l'éclair, ses yeux étaient comme des flammes de feu, ses bras et ses pieds ressemblaient à de l'airain poli, et le son de sa voix était comme le bruit d'une multitude.\n10:7 Moi, Daniel, je vis seul la vision, et les hommes qui étaient avec moi ne la virent point, mais ils furent saisis d'une grande frayeur, et ils prirent la fuite pour se cacher.\n10:8 Je restai seul, et je vis cette grande vision; les forces me manquèrent, mon visage changea de couleur et fut décomposé, et je perdis toute vigueur.\n10:9 J'entendis le son de ses paroles; et comme j'entendais le son de ses paroles, je tombai frappé d'étourdissement, la face contre terre.\n10:10 Et voici, une main me toucha, et secoua mes genoux et mes mains.\n10:11 Puis il me dit: Daniel, homme bien-aimé, sois attentif aux paroles que je vais te dire, et tiens-toi debout à la place où tu es; car je suis maintenant envoyé vers toi. Lorsqu'il m'eut ainsi parlé, je me tins debout en tremblant.\n10:12 Il me dit: Daniel, ne crains rien; car dès le premier jour où tu as eu à coeur de comprendre, et de t'humilier devant ton Dieu, tes paroles ont été entendues, et c'est à cause de tes paroles que je viens.\n10:13 Le chef du royaume de Perse m'a résisté vingt et un jours; mais voici, Micaël, l'un des principaux chefs, est venu à mon secours, et je suis demeuré là auprès des rois de Perse.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Dan.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "10:2 En ce temps-là, moi, Daniel, je fus trois semaines dans le deuil.\n10:3 Je ne mangeai aucun mets délicat, il n'entra ni viande ni vin dans ma bouche, et je ne m'oignis point jusqu'à ce que les trois semaines fussent accomplies.",
+            "after": "10:14 Je viens maintenant pour te faire connaître ce qui doit arriver à ton peuple dans la suite des temps; car la vision concerne encore ces temps-là.\n10:15 Tandis qu'il m'adressait ces paroles, je dirigeai mes regards vers la terre, et je gardai le silence."
+          },
+          "originalReference": "Daniel 10:4-13"
+        }
+      ]
+    }
+  }
+}

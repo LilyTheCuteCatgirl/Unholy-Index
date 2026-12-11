@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-yusuf-12-4-6-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Joseph reports a dream in which eleven celestial bodies, the sun, and the moon prostrate before him, and his father connects his future to divinely granted interpretation. The scene is explicitly a dream; the supernatural claim concerns its prophetic significance, not astronomical bodies physically bowing.",
+  "passages": [
+    {
+      "reference": "Yusuf (12:4-6)",
+      "book": "Yusuf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "4 When Joseph said unto his father: O my father! Lo! I saw in a dream eleven planets and the sun and the moon, I saw them prostrating themselves unto me\n5 He said: O my dear son! Tell not thy brethren of thy vision, lest they plot a plot against thee. Lo! Satan is for man an open foe\n6 Thus thy Lord will prefer thee and will teach thee the interpretation of events, and will perfect His grace upon thee and upon the family of Jacob as He perfected it upon thy forefathers, Abraham and Isaac. Lo! thy Lord is Knower, Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2 Lo! We have revealed it, a Lecture in Arabic, that ye may understand\n3 We narrate unto thee (Muhammad) the best of narratives in that We have inspired in thee this Qur'an, though aforetime thou wast of the heedless",
+        "after": "7 Verily in Joseph and his brethren are signs (of Allah's Sovereignty) for the inquiring\n8 When they said: Verily Joseph and his brother are dearer to our father than we are, many though we be. Lo! our father is in plain aberration"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Joseph rapporte un rêve dans lequel onze astres, le soleil et la lune se prosternent devant lui, et son père relie son avenir à une interprétation accordée par Dieu. La scène est explicitement un rêve ; l'affirmation surnaturelle concerne sa portée prophétique, non des astres se prosternant physiquement.",
+      "passages": [
+        {
+          "reference": "Joseph (12:4-6)",
+          "book": "Joseph",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "4 Quand Joseph dit à son père: «O mon père, j'ai vu [en songe], onze étoiles, et aussi le soleil et la lune; je les ai vus prosternés devant moi».\n5 «O mon fils, dit-il, ne raconte pas ta vision à tes frères car ils monteraient un complot contre toi; le Diable est certainement pour l'homme un ennemi déclaré.\n6 Ainsi ton Seigneur te choisira et t'enseignera l'interprétation des rêves, et Il parfera Son bienfait sur toi et sur la famille de Jacob, tout comme Il l'a parfait auparavant sur tes deux ancêtres, Abraham et Isaac, car ton Seigneur est Omniscient et Sage.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/12:4",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "2 Nous l'avons fait descendre, un Coran en [langue] arabe, afin que vous raisonniez.\n3 Nous te racontons le meilleur récit, grâce à la révélation que Nous te faisons dans ce Coran même si tu étais auparavant du nombre des inattentifs (à ces récits).",
+            "after": "7 Il y avait certainement, en Joseph et ses frères, des exhortations pour ceux qui interrogent,\n8 quand ceux-ci dirent: «Joseph et son frère sont plus aimés de notre père que nous, alors que nous sommes un groupe bien fort. Notre père est vraiment dans un tort évident."
+          },
+          "originalReference": "Yusuf (12:4-6)"
+        }
+      ]
+    }
+  }
+}

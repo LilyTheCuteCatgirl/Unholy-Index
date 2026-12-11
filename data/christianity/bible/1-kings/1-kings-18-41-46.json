@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-kings-18-41-46-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Elijah predicts the coming rain, which follows after his servant's repeated observations. The narrator then attributes to divine power Elijah running ahead of Ahab's chariot to Jezreel.",
+  "passages": [
+    {
+      "reference": "1 Kings 18:41-46",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18:41 Elijah said to Ahab, “Get up, eat and drink; for there is the sound of abundance of rain.”\n18:42 So Ahab went up to eat and to drink. Elijah went up to the top of Carmel; and he bowed himself down on the earth, and put his face between his knees.\n18:43 He said to his servant, “Go up now and look toward the sea.” He went up and looked, then said, “There is nothing.” He said, “Go again” seven times.\n18:44 On the seventh time, he said, “Behold, a small cloud, like a man’s hand, is rising out of the sea.” He said, “Go up, tell Ahab, ‘Get ready and go down, so that the rain doesn’t stop you.’”\n18:45 In a little while, the sky grew black with clouds and wind, and there was a great rain. Ahab rode, and went to Jezreel.\n18:46 The LORD’s hand was on Elijah; and he tucked his cloak into his belt and ran before Ahab to the entrance of Jezreel.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18:39 When all the people saw it, they fell on their faces. They said, “The LORD, he is God! The LORD, he is God!”\n18:40 Elijah said to them, “Seize the prophets of Baal! Don’t let one of them escape!” They seized them; and Elijah brought them down to the brook Kishon, and killed them there."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Élie annonce la pluie, qui survient après les observations répétées de son serviteur. Le narrateur attribue ensuite à la puissance divine le fait qu'Élie court devant le char d'Achab jusqu'à Jizreel.",
+      "passages": [
+        {
+          "reference": "1 Rois 18:41-46",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18:41 Et Elie dit à Achab: Monte, mange et bois; car il se fait un bruit qui annonce la pluie.\n18:42 Achab monta pour manger et pour boire. Mais Elie monta au sommet du Carmel; et, se penchant contre terre, il mit son visage entre ses genoux,\n18:43 et dit à son serviteur: Monte, regarde du côté de la mer. Le serviteur monta, il regarda, et dit: Il n'y a rien. Elie dit sept fois: Retourne.\n18:44 A la septième fois, il dit: Voici un petit nuage qui s'élève de la mer, et qui est comme la paume de la main d'un homme. Elie dit: Monte, et dis à Achab: Attelle et descends, afin que la pluie ne t'arrête pas.\n18:45 En peu d'instants, le ciel s'obscurcit par les nuages, le vent s'établit, et il y eut une forte pluie. Achab monta sur son char, et partit pour Jizreel.\n18:46 Et la main de l'Eternel fut sur Elie, qui se ceignit les reins et courut devant Achab jusqu'à l'entrée de Jizreel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "18:39 Quand tout le peuple vit cela, ils tombèrent sur leur visage et dirent: C'est l'Eternel qui est Dieu! C'est l'Eternel qui est Dieu!\n18:40 Saisissez les prophètes de Baal, leur dit Elie; qu'aucun d'eux n'échappe! Et ils les saisirent. Elie les fit descendre au torrent de Kison, où il les égorgea."
+          },
+          "originalReference": "1 Kings 18:41-46"
+        }
+      ]
+    }
+  }
+}

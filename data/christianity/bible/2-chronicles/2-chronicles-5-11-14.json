@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-chronicles-5-11-14-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "During the temple dedication, a cloud fills the sanctuary so that the priests cannot continue their service. The narrative identifies it with divine glory; a cloud itself is possible, but the supernatural interpretation is not established by the description alone.",
+  "passages": [
+    {
+      "reference": "2 Chronicles 5:11-14",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:11 When the priests had come out of the holy place (for all the priests who were present had sanctified themselves, and didn’t keep their divisions;\n5:12 also the Levites who were the singers, all of them, even Asaph, Heman, Jeduthun, and their sons and their brothers, arrayed in fine linen, with cymbals and stringed instruments and harps, stood at the east end of the altar, and with them one hundred twenty priests sounding with trumpets);\n5:13 when the trumpeters and singers were as one, to make one sound to be heard in praising and thanking the LORD; and when they lifted up their voice with the trumpets and cymbals and instruments of music, and praised the LORD, saying, “For he is good, for his loving kindness endures forever!” then the house was filled with a cloud, even the LORD’s house,\n5:14 so that the priests could not stand to minister by reason of the cloud; for the LORD’s glory filled God’s house.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:9 The poles were so long that the ends of the poles were seen from the ark in front of the inner sanctuary, but they were not seen outside; and it is there to this day.\n5:10 There was nothing in the ark except the two tablets which Moses put there at Horeb, when the LORD made a covenant with the children of Israel, when they came out of Egypt."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Lors de la dédicace du temple, une nuée remplit le sanctuaire au point que les sacrificateurs ne peuvent poursuivre leur service. Le récit l'identifie à la gloire divine ; une nuée est possible en elle-même, mais la description seule n'établit pas cette interprétation surnaturelle.",
+      "passages": [
+        {
+          "reference": "2 Chroniques 5:11-14",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:11 Au moment où les sacrificateurs sortirent du lieu saint, -car tous les sacrificateurs présents s'étaient sanctifiés sans observer l'ordre des classes,\n5:12 et tous les Lévites qui étaient chantres, Asaph, Héman, Jeduthun, leurs fils et leurs frères, revêtus de byssus, se tenaient à l'orient de l'autel avec des cymbales, des luths et des harpes, et avaient auprès d'eux cent vingt sacrificateurs sonnant des trompettes,\n5:13 et lorsque ceux qui sonnaient des trompettes et ceux qui chantaient, s'unissant d'un même accord pour célébrer et pour louer l'Eternel, firent retentir les trompettes, les cymbales et les autres instruments, et célébrèrent l'Eternel par ces paroles: Car il est bon, car sa miséricorde dure à toujours! en ce moment, la maison, la maison de l'Eternel fut remplie d'une nuée.\n5:14 Les sacrificateurs ne purent pas y rester pour faire le service, à cause de la nuée; car la gloire de l'Eternel remplissait la maison de Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "5:9 On avait donné aux barres une longueur telle que leurs extrémités se voyaient à distance de l'arche devant le sanctuaire, mais ne se voyaient point du dehors. L'arche a été là jusqu'à ce jour.\n5:10 Il n'y avait dans l'arche que les deux tables que Moïse y plaça en Horeb, lorsque l'Eternel fit alliance avec les enfants d'Israël, à leur sortie d'Egypte."
+          },
+          "originalReference": "2 Chronicles 5:11-14"
+        }
+      ]
+    }
+  }
+}

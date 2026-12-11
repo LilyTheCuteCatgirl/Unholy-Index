@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-job-41-18-24-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The poetic description of Leviathan depicts flames, sparks and smoke emerging from its mouth and nostrils. These extraordinary features may be interpreted as mythic imagery rather than ordinary animal anatomy.",
+  "passages": [
+    {
+      "reference": "Job 41:18-24",
+      "book": "Job",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "41:18 His sneezing flashes out light. His eyes are like the eyelids of the morning.\n41:19 Out of his mouth go burning torches. Sparks of fire leap out.\n41:20 Out of his nostrils a smoke goes, as of a boiling pot over a fire of reeds.\n41:21 His breath kindles coals. A flame goes out of his mouth.\n41:22 There is strength in his neck. Terror dances before him.\n41:23 The flakes of his flesh are joined together. They are firm on him. They can’t be moved.\n41:24 His heart is as firm as a stone, yes, firm as the lower millstone.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Job.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "41:16 One is so near to another, that no air can come between them.\n41:17 They are joined to one another. They stick together, so that they can’t be pulled apart.",
+        "after": "41:25 When he raises himself up, the mighty are afraid. They retreat before his thrashing.\n41:26 If one attacks him with the sword, it can’t prevail; nor the spear, the dart, nor the pointed shaft."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La description poétique du Léviathan dépeint des flammes, des étincelles et de la fumée sortant de sa bouche et de ses narines. Ces caractéristiques extraordinaires peuvent être comprises comme une imagerie mythique plutôt que comme l'anatomie d'un animal ordinaire.",
+      "passages": [
+        {
+          "reference": "Job 41:18-24",
+          "book": "Job",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "41:18 Ses éternuements font briller la lumière; Ses yeux sont comme les paupières de l'aurore.\n41:19 Des flammes jaillissent de sa bouche, Des étincelles de feu s'en échappent.\n41:20 Une fumée sort de ses narines, Comme d'un vase qui bout, d'une chaudière ardente.\n41:21 Son souffle allume les charbons, Sa gueule lance la flamme.\n41:22 La force a son cou pour demeure, Et l'effroi bondit au-devant de lui.\n41:23 Ses parties charnues tiennent ensemble, Fondues sur lui, inébranlables.\n41:24 Son coeur est dur comme la pierre, Dur comme la meule inférieure.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Job.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "41:16 Ils se serrent l'un contre l'autre, Et l'air ne passerait pas entre eux;\n41:17 Ce sont des frères qui s'embrassent, Se saisissent, demeurent inséparables.",
+            "after": "41:25 Quand il se lève, les plus vaillants ont peur, Et l'épouvante les fait fuir.\n41:26 C'est en vain qu'on l'attaque avec l'épée; La lance, le javelot, la cuirasse, ne servent à rien."
+          },
+          "originalReference": "Job 41:18-24"
+        }
+      ]
+    }
+  }
+}

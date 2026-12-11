@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-an-naml-27-82-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The passage foretells a beast brought forth from the earth to speak to people when the divine word is fulfilled. It is a supernatural future sign, not an account of an observed talking animal.",
+  "passages": [
+    {
+      "reference": "An-Naml (27:82)",
+      "book": "An-Naml",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when the word is fulfilled concerning them, We shall bring forth a beast of the earth to speak unto them because mankind had not faith in Our revelations",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "80 Lo! thou canst not make the dead to hear, nor canst thou make the deaf to hear the call when they have turned to flee\n81 Nor canst thou lead the blind out of their error. Thou canst make none to hear, save those who believe Our revelations and who have surrendered",
+        "after": "83 And (remind them of) the Day when We shall gather out of every nation a host of those who denied Our revelations, and they will be set in array\n84 Till, when they come (before their Lord), He will say: Did ye deny My revelations when ye could not compass them in knowledge, or what was it that ye did"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage annonce une bête tirée de la terre qui parlera aux gens lorsque la parole divine s'accomplira. Il s'agit d'un signe futur surnaturel, non du récit d'un animal parlant observé.",
+      "passages": [
+        {
+          "reference": "La fourmi (27:82)",
+          "book": "La fourmi",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et quand la Parole tombera sur eux, Nous leur ferons sortir de terre une bête qui leur parlera; les gens n'étaient nullement convaincus de la vérité de Nos signes [ou versets].",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/27:82",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "80 Tu ne peux faire entendre les morts ni faire entendre l'appel aux sourds quand ils s'enfuient en tournant le dos.\n81 Et tu ne peux non plus guider les aveugles hors de leur égarement. Tu ne feras entendre que ceux qui croient en Nos versets et se soumettent.",
+            "after": "83 Et le jour où Nous rassemblerons, de chaque communauté, une foule de ceux qui démentaient Nos révélations, et qu'ils seront placés en rangs.\n84 puis, quand ils seront arrivés, [Allah] dira: «Avez-vous traité de mensonges Mes signes sans les avoir embrassés de votre savoir? Ou que faisiez-vous donc?»"
+          },
+          "originalReference": "An-Naml (27:82)"
+        }
+      ]
+    }
+  }
+}

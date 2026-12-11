@@ -1,0 +1,51 @@
+{
+  "id": "islam-quran-az-zalzalah-99-1-8-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The earth is depicted as giving an account of its events after a final earthquake, under divine inspiration, and every deed is shown. This is a personified or supernatural witness in an eschatological setting.",
+  "passages": [
+    {
+      "reference": "Az-Zalzalah (99:1-8)",
+      "book": "Az-Zalzalah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 When Earth is shaken with her (final) earthquake\n2 And Earth yieldeth up her burdens\n3 And man saith: What aileth her\n4 That day she will relate her chronicles\n5 Because thy Lord inspireth her\n6 That day mankind will issue forth in scattered groups to be shown their deeds\n7 And whoso doeth good an atom's weight will see it then\n8 And whoso doeth ill an atom's weight will see it then",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La terre est présentée comme racontant ses événements après un dernier tremblement de terre, sous l'inspiration divine, et chaque acte est montré. Il s'agit d'un témoin personnifié ou surnaturel dans un cadre eschatologique.",
+      "passages": [
+        {
+          "reference": "La secousse (99:1-8)",
+          "book": "La secousse",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 Quand la terre tremblera d'un violent tremblement,\n2 et que la terre fera sortir ses fardeaux,\n3 et que l'homme dira: «Qu'a-t-elle?»\n4 ce jour-là, elle contera son histoire,\n5 selon ce que ton Seigneur lui aura révélé [ordonné].\n6 Ce jour-là, les gens sortiront séparément pour que leur soient montrées leurs œuvres.\n7 Quiconque fait un bien fût-ce du poids d'un atome, le verra,\n8 et quiconque fait un mal fût-ce du poids d'un atome, le verra.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/99:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Az-Zalzalah (99:1-8)"
+        }
+      ]
+    }
+  }
+}

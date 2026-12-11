@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-1-samuel-8-10-18-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "slavery",
+    "other-restrictions-and-discriminatory-rules"
+  ],
+  "description": "Samuel warns that a king will appropriate sons and daughters for service, seize property and impose forced labor, and that God will not answer the people's subsequent cries. The speech warns against royal oppression rather than approving it.",
+  "passages": [
+    {
+      "reference": "1 Samuel 8:10-18",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:10 Samuel told all the LORD’s words to the people who asked him for a king.\n8:11 He said, “This will be the way of the king who shall reign over you: he will take your sons and appoint them as his servants, for his chariots and to be his horsemen; and they will run before his chariots.\n8:12 He will appoint them to him for captains of thousands and captains of fifties; and he will assign some to plow his ground and to reap his harvest; and to make his instruments of war and the instruments of his chariots.\n8:13 He will take your daughters to be perfumers, to be cooks, and to be bakers.\n8:14 He will take your fields, your vineyards, and your olive groves, even your best, and give them to his servants.\n8:15 He will take one tenth of your seed and of your vineyards, and give it to his officers and to his servants.\n8:16 He will take your male servants, your female servants, your best young men, and your donkeys, and assign them to his own work.\n8:17 He will take one tenth of your flocks; and you will be his servants.\n8:18 You will cry out in that day because of your king whom you will have chosen for yourselves; and the LORD will not answer you in that day.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:8 According to all the works which they have done since the day that I brought them up out of Egypt even to this day, in that they have forsaken me and served other gods, so they also do to you.\n8:9 Now therefore, listen to their voice. However, you shall protest solemnly to them, and shall show them the way of the king who will reign over them.”",
+        "after": "8:19 But the people refused to listen to the voice of Samuel; and they said, “No, but we will have a king over us,\n8:20 that we also may be like all the nations; and that our king may judge us, and go out before us, and fight our battles.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Samuel avertit qu'un roi réquisitionnera les fils et les filles pour son service, saisira les biens et imposera le travail forcé, et que Dieu ne répondra pas aux cris ultérieurs du peuple. Le discours met en garde contre l'oppression royale plutôt que de l'approuver.",
+      "passages": [
+        {
+          "reference": "1 Samuel 8:10-18",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:10 Samuel rapporta toutes les paroles de l'Eternel au peuple qui lui demandait un roi.\n8:11 Il dit: Voici quel sera le droit du roi qui régnera sur vous. Il prendra vos fils, et il les mettra sur ses chars et parmi ses cavaliers, afin qu'ils courent devant son char;\n8:12 il s'en fera des chefs de mille et des chefs de cinquante, et il les emploiera à labourer ses terres, à récolter ses moissons, à fabriquer ses armes de guerre et l'attirail de ses chars.\n8:13 Il prendra vos filles, pour en faire des parfumeuses, des cuisinières et des boulangères.\n8:14 Il prendra la meilleure partie de vos champs, de vos vignes et de vos oliviers, et la donnera à ses serviteurs.\n8:15 Il prendra la dîme du produit de vos semences et de vos vignes, et la donnera à ses serviteurs.\n8:16 Il prendra vos serviteurs et vos servantes, vos meilleurs boeufs et vos ânes, et s'en servira pour ses travaux.\n8:17 Il prendra la dîme de vos troupeaux, et vous-mêmes serez ses esclaves.\n8:18 Et alors vous crierez contre votre roi que vous vous serez choisi, mais l'Eternel ne vous exaucera point.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "8:8 Ils agissent à ton égard comme ils ont toujours agi depuis que je les ai fait monter d'Egypte jusqu'à ce jour; ils m'ont abandonné, pour servir d'autres dieux.\n8:9 Ecoute donc leur voix; mais donne-leur des avertissements, et fais-leur connaître le droit du roi qui régnera sur eux.",
+            "after": "8:19 Le peuple refusa d'écouter la voix de Samuel. Non! dirent-ils, mais il y aura un roi sur nous,\n8:20 et nous aussi nous serons comme toutes les nations; notre roi nous jugera il marchera à notre tête et conduira nos guerres."
+          },
+          "originalReference": "1 Samuel 8:10-18"
+        }
+      ]
+    }
+  }
+}

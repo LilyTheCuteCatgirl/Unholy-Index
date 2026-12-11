@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-talaq-65-12-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The verse describes seven heavens and an earthly counterpart, with divine commands descending among them. It is a cosmological theological statement whose literal physical interpretation is not established by observation; the nature of the earthly counterpart is not specified in detail.",
+  "passages": [
+    {
+      "reference": "At-Talaq (65:12)",
+      "book": "At-Talaq",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Allah it is who hath created seven heavens, and of the earth the like thereof. The commandment cometh down among them slowly, that ye may know that Allah is Able to do all things, and that Allah surroundeth all things in knowledge",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10 Allah hath prepared for them stern punishment; so keep your duty to Allah, O men of understanding! O ye who believe! Now Allah hath sent down unto you a reminder\n11 A messenger reciting unto you the revelations of Allah made plain, that He may bring forth those who believe and do good works from darkness unto light. And whosoever believeth in Allah and doeth right, He will bring him into Gardens underneath which rivers flow, therein to abide for ever. Allah hath made good provision for him"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le verset décrit sept cieux et un équivalent terrestre, entre lesquels descend le commandement divin. Il s'agit d'un énoncé cosmologique théologique dont l'interprétation physique littérale n'est pas établie par l'observation ; la nature de l'équivalent terrestre n'est pas précisée en détail.",
+      "passages": [
+        {
+          "reference": "Le divorce (65:12)",
+          "book": "Le divorce",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Allah qui a créé sept cieux et autant de terres. Entre eux [Son] commandement descend, afin que vous sachiez qu'Allah est en vérité Omnipotent et qu'Allah a embrassé toute chose de [Son] savoir.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/65:12",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "10 Allah a préparé pour eux un dur châtiment. Craignez Allah donc, ô vous qui êtes doués d'intelligence, vous qui avez la foi. Certes, Allah a fait descendre vers vous un rappel,\n11 un Messager qui vous récite les versets d'Allah comme preuves claires, afin de faire sortir ceux qui croient et accomplissent les bonnes œuvres des ténèbres à la lumière. Et quiconque croit en Allah et fait le bien, Il le fait entrer aux Jardins sous lesquels coulent les ruisseaux, pour y demeurer éternellement. Allah lui a fait une belle attribution."
+          },
+          "originalReference": "At-Talaq (65:12)"
+        }
+      ]
+    }
+  }
+}

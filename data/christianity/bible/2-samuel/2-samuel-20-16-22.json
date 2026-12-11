@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-2-samuel-20-16-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "During Joab's siege, a woman negotiates the city's survival by promising the head of Sheba, a rebel against David. The inhabitants kill him and the siege ends; the account presents this as a solution to the threat against the city.",
+  "passages": [
+    {
+      "reference": "2 Samuel 20:16-22",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:16 Then a wise woman cried out of the city, “Hear, hear! Please say to Joab, ‘Come near here, that I may speak with you.’”\n20:17 He came near to her; and the woman said, “Are you Joab?” He answered, “I am.” Then she said to him, “Hear the words of your servant.” He answered, “I’m listening.”\n20:18 Then she spoke, saying, “They used to say in old times, ‘They shall surely ask counsel at Abel,’ and so they settled a matter.\n20:19 I am among those who are peaceable and faithful in Israel. You seek to destroy a city and a mother in Israel. Why will you swallow up the LORD’s inheritance?”\n20:20 Joab answered, “Far be it, far be it from me, that I should swallow up or destroy.\n20:21 The matter is not so. But a man of the hill country of Ephraim, Sheba the son of Bichri by name, has lifted up his hand against the king, even against David. Just deliver him, and I will depart from the city.” The woman said to Joab, “Behold, his head will be thrown to you over the wall.”\n20:22 Then the woman went to all the people in her wisdom. They cut off the head of Sheba the son of Bichri, and threw it out to Joab. He blew the trumpet, and they were dispersed from the city, every man to his tent. Then Joab returned to Jerusalem to the king.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:14 He went through all the tribes of Israel to Abel, to Beth Maacah, and all the Berites. They were gathered together, and went also after him.\n20:15 They came and besieged him in Abel of Beth Maacah, and they cast up a mound against the city, and it stood against the rampart; and all the people who were with Joab battered the wall to throw it down.",
+        "after": "20:23 Now Joab was over all the army of Israel, Benaiah the son of Jehoiada was over the Cherethites and over the Pelethites,\n20:24 Adoram was over the men subject to forced labor, Jehoshaphat the son of Ahilud was the recorder,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Pendant le siège de Joab, une femme négocie la survie de la ville en promettant la tête de Schéba, un rebelle contre David. Les habitants le tuent et le siège prend fin ; le récit présente cet acte comme une solution à la menace pesant sur la ville.",
+      "passages": [
+        {
+          "reference": "2 Samuel 20:16-22",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:16 Alors une femme habile se mit à crier de la ville: Ecoutez, écoutez! Dites, je vous prie, à Joab: Approche jusqu'ici, je veux te parler!\n20:17 Il s'approcha d'elle, et la femme dit: Es-tu Joab? Il répondit: Je le suis. Et elle lui dit: Ecoute les paroles de ta servante. Il répondit: J'écoute.\n20:18 Et elle dit: Autrefois on avait coutume de dire: Que l'on consulte Abel! Et tout se terminait ainsi.\n20:19 Je suis une des villes paisibles et fidèles en Israël; et tu cherches à faire périr une ville qui est une mère en Israël! Pourquoi détruirais-tu l'héritage de l'Eternel?\n20:20 Joab répondit: Loin, loin de moi la pensée de détruire et de ruiner!\n20:21 La chose n'est pas ainsi. Mais un homme de la montagne d'Ephraïm, nommé Schéba, fils de Bicri, a levé la main contre le roi David; livrez-le, lui seul, et je m'éloignerai de la ville. La femme dit à Joab: Voici, sa tête te sera jetée par la muraille.\n20:22 Et la femme alla vers tout le peuple avec sa sagesse; et ils coupèrent la tête à Schéba, fils de Bicri, et la jetèrent à Joab. Joab sonna de la trompette; on se dispersa loin de la ville, et chacun s'en alla dans sa tente. Et Joab retourna à Jérusalem, vers le roi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "20:14 Joab traversa toutes les tribus d'Israël dans la direction d'Abel-Beth-Maaca, et tous les hommes d'élite se rassemblèrent et le suivirent.\n20:15 Ils vinrent assiéger Schéba dans Abel-Beth-Maaca, et ils élevèrent contre la ville une terrasse qui atteignait le rempart. Tout le peuple qui était avec Joab sapait la muraille pour la faire tomber.",
+            "after": "20:23 Joab commandait toute l'armée d'Israël; Benaja, fils de Jehojada, était à la tête des Kéréthiens et des Péléthiens;\n20:24 Adoram était préposé aux impôts; Josaphat, fils d'Achilud, était archiviste;"
+          },
+          "originalReference": "2 Samuel 20:16-22"
+        }
+      ]
+    }
+  }
+}

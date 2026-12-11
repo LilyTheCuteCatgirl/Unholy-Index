@@ -1,0 +1,51 @@
+{
+  "id": "islam-quran-al-qadr-97-1-5-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The Night of Power is said to be better than a thousand months, with angels and the Spirit descending by divine permission. The claim concerns a supernatural event and religious valuation, not a claim that the night literally lasts a thousand months.",
+  "passages": [
+    {
+      "reference": "Al-Qadr (97:1-5)",
+      "book": "Al-Qadr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 Lo! We revealed it on the Night of Predestination\n2 Ah, what will convey unto thee what the Night of Power is\n3 The Night of Power is better than a thousand months\n4 The angels and the Spirit descend therein, by the permission of their Lord, with all decrees\n5 (The night is) Peace until the rising of the dawn",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La Nuit du Destin est présentée comme meilleure que mille mois, avec la descente des anges et de l'Esprit par permission divine. L'affirmation concerne un événement surnaturel et une valeur religieuse, non une durée littérale de mille mois.",
+      "passages": [
+        {
+          "reference": "La destinée (97:1-5)",
+          "book": "La destinée",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 Nous l'avons certes, fait descendre (le Coran) pendant la nuit d'Al-Qadr.\n2 Et qui te dira ce qu'est la nuit d'Al-Qadr?\n3 La nuit d'Al-Qadr est meilleure que mille mois.\n4 Durant celle-ci descendent les Anges ainsi que l'Esprit, par permission de leur Seigneur pour tout ordre.\n5 Elle est paix et salut jusqu'à l'apparition de l'aube.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/97:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Qadr (97:1-5)"
+        }
+      ]
+    }
+  }
+}

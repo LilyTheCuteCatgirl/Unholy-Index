@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-at-takwir-81-1-14-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The judgment scene includes the sun being overthrown, stars falling, seas rising, the reunification of souls, and records laid open. These are eschatological images, not ordinary astronomical or geological processes. The questioning of the buried girl condemns her killing rather than endorsing it.",
+  "passages": [
+    {
+      "reference": "At-Takwir (81:1-14)",
+      "book": "At-Takwir",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 When the sun is overthrown\n2 And when the stars fall\n3 And when the hills are moved\n4 And when the camels big with young are abandoned\n5 And when the wild beasts are herded together\n6 And when the seas rise\n7 And when souls are reunited\n8 And when the girl-child that was buried alive is asked\n9 For what sin she was slain\n10 And when the pages are laid open\n11 And when the sky is torn away\n12 And when hell is lighted\n13 And when the Garden is brought nigh\n14 (Then) every soul will know what it hath made ready",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "15 Oh, but I call to witness the planets\n16 The stars which rise and set"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La scène du jugement comprend le renversement du soleil, la chute des étoiles, le soulèvement des mers, la réunion des âmes et l'ouverture des registres. Ce sont des images eschatologiques, non des processus astronomiques ou géologiques ordinaires. L'interrogation de la fillette enterrée condamne sa mise à mort plutôt que de l'approuver.",
+      "passages": [
+        {
+          "reference": "L'obscurcissement (81:1-14)",
+          "book": "L'obscurcissement",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 Quand le soleil sera obscurci,\n2 et que les étoiles deviendront ternes,\n3 et les montagnes mises en marche,\n4 et les chamelles à terme, négligées,\n5 et les bêtes farouches, rassemblées,\n6 et les mers allumées,\n7 et les âmes accouplées\n8 et qu'on demandera à la fillette enterrée vivante\n9 pour quel péché elle a été tuée.\n10 Et quand les feuilles seront déployées,\n11 et le ciel écorché\n12 et la fournaise attisée,\n13 et le Paradis rapproché,\n14 chaque âme saura ce qu'elle a présenté.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/81:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "after": "15 Non!... Je jure par les planètes qui gravitent\n16 qui courent et disparaissent"
+          },
+          "originalReference": "At-Takwir (81:1-14)"
+        }
+      ]
+    }
+  }
+}

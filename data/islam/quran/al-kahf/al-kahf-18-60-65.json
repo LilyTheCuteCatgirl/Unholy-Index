@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-kahf-18-60-65-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "During Moses's journey, the fish intended for food takes its way into the water in a manner described as marvelous, and the servant attributes his forgetting to Satan. The text does not explicitly say the fish was dead, so the claim is not presented here as an unequivocal resurrection.",
+  "passages": [
+    {
+      "reference": "Al-Kahf (18:60-65)",
+      "book": "Al-Kahf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "60 And when Moses said unto his servant: I will not give up until I reach the point where the two rivers meet, though I march on for ages\n61 And when they reached the point where the two met, they forgot their fish, and it took its way into the waters, being free\n62 And when they had gone further, he said unto his servant: Bring us our breakfast. Verily we have found fatigue in this our journey\n63 He said: Didst thou see, when we took refuge on the rock, and I forgot the fish - and none but Satan caused me to forget to mention it - it took its way into the waters by a marvel\n64 He said: This is that which we have been seeking. So they retraced their steps again\n65 Then found they one of Our slaves, unto whom We had given mercy from Us, and had taught him knowledge from Our presence",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "58 Thy Lord is the Forgiver, Full of Mercy. If He took them to task (now) for what they earn, He would hasten on the doom for them; but theirs is an appointed term from which they will find no escape\n59 And (all) those townships! We destroyed them when they did wrong, and We appointed a fixed time for their destruction",
+        "after": "66 Moses said unto him: May I follow thee, to the end that thou mayst teach me right conduct of that which thou hast been taught\n67 He said: Lo! thou canst not bear with me"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Au cours du voyage de Moïse, le poisson destiné au repas prend un chemin dans l'eau d'une manière décrite comme merveilleuse, et le serviteur attribue son oubli à Satan. Le texte ne dit pas explicitement que le poisson était mort ; il ne s'agit donc pas ici d'une résurrection affirmée sans ambiguïté.",
+      "passages": [
+        {
+          "reference": "La caverne (18:60-65)",
+          "book": "La caverne",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "60 (Rappelle-toi) quand Moïse dit à son valet: «Je n'arrêterai pas avant d'avoir atteint le confluent des deux mers, dussé-je marcher de longues années».\n61 Puis, lorsque tous deux eurent atteint le confluent, Ils oublièrent leur poisson qui prit alors librement son chemin dans la mer.\n62 Puis, lorsque tous deux eurent dépassé [cet endroit,] il dit à son valet: «Apporte-nous notre déjeuner: nous avons rencontré de la fatigue dans notre présent voyage».\n63 [Le valet lui] dit: «Quand nous avons pris refuge près du rocher, vois-tu, j'ai oublié le poisson - le Diable seul m'a fait oublier de (te) le rappeler - et il a curieusement pris son chemin dans la mer».\n64 [Moïse] dit: «Voilà ce que nous cherchions». Puis, ils retournèrent sur leurs pas, suivant leurs traces.\n65 Ils trouvèrent l'un de Nos serviteurs à qui Nous avions donné une grâce, de Notre part, et à qui Nous avions enseigné une science émanant de Nous.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/18:60",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "58 Et ton Seigneur est le Pardonneur, le Détenteur de la miséricorde. S'Il s'en prenait à eux pour ce qu'ils ont acquis, Il leur hâterait certes le châtiment. Mais il y a pour eux un terme fixé (pour l'accomplissement des menaces) contre lequel ils ne trouveront aucun refuge.\n59 Et voilà les villes que Nous avons fait périr quand leurs peuples commirent des injustices et Nous avons fixé un rendez-vous pour leur destruction.",
+            "after": "66 Moïse lui dit: «Puis-je te suivre, à la condition que tu m'apprennes de ce qu'on t'a appris concernant une bonne direction?»\n67 [L'autre] dit: «Vraiment, tu ne pourras jamais être patient avec moi."
+          },
+          "originalReference": "Al-Kahf (18:60-65)"
+        }
+      ]
+    }
+  }
+}

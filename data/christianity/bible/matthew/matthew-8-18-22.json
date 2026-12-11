@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-matthew-8-18-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "deception-and-moral-double-standards"
+  ],
+  "description": "Jesus tells a disciple to follow him instead of first burying his father. Even if the saying is hyperbolic or the burial is not imminent, it raises a concern about prioritizing religious allegiance over family responsibilities.",
+  "passages": [
+    {
+      "reference": "Matthew 8:18-22",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:18 Now when Jesus saw great multitudes around him, he gave the order to depart to the other side.\n8:19 A scribe came and said to him, “Teacher, I will follow you wherever you go.”\n8:20 Jesus said to him, “The foxes have holes and the birds of the sky have nests, but the Son of Man has nowhere to lay his head.”\n8:21 Another of his disciples said to him, “Lord, allow me first to go and bury my father.”\n8:22 But Jesus said to him, “Follow me, and leave the dead to bury their own dead.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:16 When evening came, they brought to him many possessed with demons. He cast out the spirits with a word, and healed all who were sick,\n8:17 that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”",
+        "after": "8:23 When he got into a boat, his disciples followed him.\n8:24 Behold, a violent storm came up on the sea, so much that the boat was covered with the waves; but he was asleep."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus demande à un disciple de le suivre plutôt que d'aller d'abord ensevelir son père. Même si la formule est hyperbolique ou si l'enterrement n'est pas imminent, elle soulève la question de la priorité donnée à l'engagement religieux sur les responsabilités familiales.",
+      "passages": [
+        {
+          "reference": "Matthieu 8:18-22",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:18 Jésus, voyant une grande foule autour de lui, donna l'ordre de passer à l'autre bord.\n8:19 Un scribe s'approcha, et lui dit: Maître, je te suivrai partout où tu iras.\n8:20 Jésus lui répondit: Les renards ont des tanières, et les oiseaux du ciel ont des nids; mais le Fils de l'homme n'a pas où reposer sa tête.\n8:21 Un autre, d'entre les disciples, lui dit: Seigneur, permets-moi d'aller d'abord ensevelir mon père.\n8:22 Mais Jésus lui répondit: Suis-moi, et laisse les morts ensevelir leurs morts.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "8:16 Le soir, on amena auprès de Jésus plusieurs démoniaques. Il chassa les esprits par sa parole, et il guérit tous les malades,\n8:17 afin que s'accomplît ce qui avait été annoncé par Esaïe, le prophète: Il a pris nos infirmités, et il s'est chargé de nos maladies.",
+            "after": "8:23 Il monta dans la barque, et ses disciples le suivirent.\n8:24 Et voici, il s'éleva sur la mer une si grande tempête que la barque était couverte par les flots. Et lui, il dormait."
+          },
+          "originalReference": "Matthew 8:18-22"
+        }
+      ]
+    }
+  }
+}

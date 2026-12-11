@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-insan-76-12-21-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The promised Garden includes silver vessels resembling glass, immortal youths serving its inhabitants, and divine provision of drink. These are supernatural descriptions of the afterlife, not claims about an ordinary earthly garden.",
+  "passages": [
+    {
+      "reference": "Al-Insan (76:12-21)",
+      "book": "Al-Insan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "12 And hath awarded them for all that they endured, a Garden and silk attire\n13 Reclining therein upon couches, they will find there neither (heat of) a sun nor bitter cold\n14 The shade thereof is close upon them and the clustered fruits thereof bow down\n15 Goblets of silver are brought round for them, and beakers (as) of glass\n16 (Bright as) glass but (made) of silver, which they (themselves) have measured to the measure (of their deeds)\n17 There are they watered with a cup whereof the mixture is of Zanjabil\n18 (The water of) a spring therein, named Salsabil\n19 There wait on them immortal youths, whom, when thou seest, thou wouldst take for scattered pearls\n20 When thou seest, thou wilt see there bliss and high estate\n21 Their raiment will be fine green silk and gold embroidery. Bracelets of silver will they wear. Their Lord will slake their thirst with a pure drink",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10 Lo! we fear from our Lord a day of frowning and of fate\n11 Therefor Allah hath warded off from them the evil of that day, and hath made them find brightness and joy",
+        "after": "22 (And it will be said unto them): Lo! this is a reward for you. Your endeavour (upon earth) hath found acceptance\n23 Lo! We, even We, have revealed unto thee the Qur'an, a revelation"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le Jardin promis comprend des récipients d'argent semblables au verre, des jeunes gens immortels servant ses habitants et une boisson fournie par Dieu. Il s'agit de descriptions surnaturelles de l'au-delà, non d'affirmations concernant un jardin terrestre ordinaire.",
+      "passages": [
+        {
+          "reference": "L’homme (76:12-21)",
+          "book": "L’homme",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "12 et les rétribuera pour ce qu'ils auront enduré, en leur donnant le Paradis et des [vêtements] de soie,\n13 ils y seront accoudés sur des divans, n'y voyant ni soleil ni froid glacial.\n14 Ses ombrages les couvriront de près, et ses fruits inclinés bien bas [à portée de leurs mains].\n15 Et l'on fera circuler parmi eux des récipients d'argent et des coupes cristallines,\n16 en cristal d'argent, dont le contenu a été savamment dosé.\n17 Et là, ils seront abreuvés d'une coupe dont le mélange sera de gingembre,\n18 puisé là-dedans à une source qui s'appelle Salsabîl.\n19 Et parmi eux, circuleront des garçons éternellement jeunes. Quand tu les verras, tu les prendras pour des perles éparpillées.\n20 Et quand tu regarderas là-bas, tu verras un délice et un vaste royaume.\n21 Ils porteront des vêtements verts de satin et de brocart. Et ils seront parés de bracelets d'argent. Et leur Seigneur les abreuvera d'une boisson très pure.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/76:12",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "10 Nous redoutons, de notre Seigneur, un jour terrible et catastrophique».\n11 Allah les protègera donc du mal de ce jour-là, et leur fera rencontrer la splendeur et la joie,",
+            "after": "22 Cela sera pour vous une récompense, et votre effort sera reconnu.\n23 En vérité c'est Nous qui avons fait descendre sur toi le Coran graduellement."
+          },
+          "originalReference": "Al-Insan (76:12-21)"
+        }
+      ]
+    }
+  }
+}

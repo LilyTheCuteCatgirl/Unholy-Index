@@ -1,0 +1,54 @@
+{
+  "id": "christianity-bible-numbers-18-1-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments",
+    "other-restrictions-and-discriminatory-rules"
+  ],
+  "description": "God reserves the priestly service of the altar for Aaron and his sons, restricts even other Levites from approaching sacred vessels and prescribes death for unauthorized approach. The restriction concerns priestly status rather than simply foreign nationality.",
+  "passages": [
+    {
+      "reference": "Numbers 18:1-7",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18:1 The LORD said to Aaron, “You and your sons and your fathers’ house with you shall bear the iniquity of the sanctuary; and you and your sons with you shall bear the iniquity of your priesthood.\n18:2 Bring your brothers also, the tribe of Levi, the tribe of your father, near with you, that they may be joined to you, and minister to you; but you and your sons with you shall be before the Tent of the Testimony.\n18:3 They shall keep your commands and the duty of the whole Tent; only they shall not come near to the vessels of the sanctuary and to the altar, that they not die, neither they nor you.\n18:4 They shall be joined to you and keep the responsibility of the Tent of Meeting, for all the service of the Tent. A stranger shall not come near to you.\n18:5 “You shall perform the duty of the sanctuary and the duty of the altar, that there be no more wrath on the children of Israel.\n18:6 Behold, I myself have taken your brothers the Levites from among the children of Israel. They are a gift to you, dedicated to the LORD, to do the service of the Tent of Meeting.\n18:7 You and your sons with you shall keep your priesthood for everything of the altar, and for that within the veil. You shall serve. I give you the service of the priesthood as a gift. The stranger who comes near shall be put to death.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "18:8 The LORD spoke to Aaron, “Behold, I myself have given you the command of my wave offerings, even all the holy things of the children of Israel. I have given them to you by reason of the anointing, and to your sons, as a portion forever.\n18:9 This shall be yours of the most holy things from the fire: every offering of theirs, even every meal offering of theirs, and every sin offering of theirs, and every trespass offering of theirs, which they shall give to me, shall be most holy for you and for your sons."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu réserve le service sacerdotal de l'autel à Aaron et à ses fils, interdit même aux autres Lévites l'accès aux ustensiles sacrés et prescrit la mort en cas d'approche non autorisée. La restriction concerne le statut sacerdotal plutôt que la seule nationalité étrangère.",
+      "passages": [
+        {
+          "reference": "Nombres 18:1-7",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18:1 L'Eternel dit à Aaron: Toi et tes fils, et la maison de ton père avec toi, vous porterez la peine des iniquités commises dans le sanctuaire; toi et tes fils avec toi, vous porterez la peine des iniquités commises dans l'exercice de votre sacerdoce.\n18:2 Fais aussi approcher de toi tes frères, la tribu de Lévi, la tribu de ton père, afin qu'ils te soient attachés et qu'ils te servent, lorsque toi, et tes fils avec toi, vous serez devant la tente du témoignage.\n18:3 Ils observeront ce que tu leur ordonneras et ce qui concerne toute la tente; mais ils ne s'approcheront ni des ustensiles du sanctuaire, ni de l'autel, de peur que vous ne mouriez, eux et vous.\n18:4 Ils te seront attachés, et ils observeront ce qui concerne la tente d'assignation pour tout le service de la tente. Aucun étranger n'approchera de vous.\n18:5 Vous observerez ce qui concerne le sanctuaire et l'autel, afin qu'il n'y ait plus de colère contre les enfants d'Israël.\n18:6 Voici, j'ai pris vos frères les Lévites du milieu des enfants d'Israël: donnés à l'Eternel, ils vous sont remis en don pour faire le service de la tente d'assignation.\n18:7 Toi, et tes fils avec toi, vous observerez les fonctions de votre sacerdoce pour tout ce qui concerne l'autel et pour ce qui est en dedans du voile: c'est le service que vous ferez. Je vous accorde en pur don l'exercice du sacerdoce. L'étranger qui approchera sera mis à mort.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "after": "18:8 L'Eternel dit à Aaron: Voici, de toutes les choses que consacrent les enfants d'Israël, je te donne celles qui me sont offertes par élévation; je te les donne, à toi et à tes fils, comme droit d'onction, par une loi perpétuelle.\n18:9 Voici ce qui t'appartiendra parmi les choses très saintes qui ne sont pas consumées par le feu: toutes leurs offrandes, tous leurs dons, tous leurs sacrifices d'expiation, et tous les sacrifices de culpabilité qu'ils m'offriront; ces choses très saintes seront pour toi et pour tes fils."
+          },
+          "originalReference": "Numbers 18:1-7"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "christianity-bible-psalms-83-13-18-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments",
+    "religious-intolerance"
+  ],
+  "description": "The psalm asks that hostile peoples be pursued like chaff or burning forests, shamed into seeking God's name, and made to perish. The imagery belongs to an imprecatory prayer against threatened conquest rather than a standing command against other religions.",
+  "passages": [
+    {
+      "reference": "Psalms 83:13-18",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "83:13 My God, make them like tumbleweed, like chaff before the wind.\n83:14 As the fire that burns the forest, as the flame that sets the mountains on fire,\n83:15 so pursue them with your tempest, and terrify them with your storm.\n83:16 Fill their faces with confusion, that they may seek your name, LORD.\n83:17 Let them be disappointed and dismayed forever. Yes, let them be confounded and perish;\n83:18 that they may know that you alone, whose name is the LORD, are the Most High over all the earth.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ps.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "83:11 Make their nobles like Oreb and Zeeb, yes, all their princes like Zebah and Zalmunna,\n83:12 who said, “Let’s take possession of God’s pasture lands.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le psaume demande que des peuples hostiles soient poursuivis comme le chaume ou des forêts en feu, couverts de honte afin qu'ils cherchent le nom de Dieu, et amenés à périr. Cette imagerie appartient à une prière imprécatoire contre une menace de conquête plutôt qu'à un ordre permanent contre d'autres religions.",
+      "passages": [
+        {
+          "reference": "Psaumes 83:13-18",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "83:13 Mon Dieu! rends-les semblables au tourbillon, Au chaume qu'emporte le vent,\n83:14 Au feu qui brûle la forêt, A la flamme qui embrase les montagnes!\n83:15 Poursuis-les ainsi de ta tempête, Et fais-les trembler par ton ouragan!\n83:16 Couvre leur face d'ignominie, Afin qu'ils cherchent ton nom, ô Eternel!\n83:17 Qu'ils soient confus et épouvantés pour toujours, Qu'ils soient honteux et qu'ils périssent!\n83:18 Qu'ils sachent que toi seul, dont le nom est l'Eternel, Tu es le Très-Haut sur toute la terre!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ps.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "83:11 Traite leurs chefs comme Oreb et Zeeb, Et tous leurs princes comme Zébach et Tsalmunna!\n83:12 Car ils disent: Emparons-nous Des demeures de Dieu!"
+          },
+          "originalReference": "Psalms 83:13-18"
+        }
+      ]
+    }
+  }
+}

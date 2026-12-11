@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-1-samuel-10-5-12-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Samuel predicts that God's spirit will come upon Saul and transform him, and the narrative describes the prediction being fulfilled as Saul prophesies with a group of prophets. This is the earlier anointing episode, distinct from Saul's later pursuit of David.",
+  "passages": [
+    {
+      "reference": "1 Samuel 10:5-12",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:5 “After that you will come to the hill of God, where the garrison of the Philistines is; and it will happen, when you have come there to the city, that you will meet a band of prophets coming down from the high place with a lute, a tambourine, a pipe, and a harp before them; and they will be prophesying.\n10:6 Then the LORD’s Spirit will come mightily on you, then you will prophesy with them and will be turned into another man.\n10:7 Let it be, when these signs have come to you, that you do what is appropriate for the occasion; for God is with you.\n10:8 “Go down ahead of me to Gilgal; and behold, I will come down to you to offer burnt offerings and to sacrifice sacrifices of peace offerings. Wait seven days, until I come to you and show you what you are to do.”\n10:9 It was so, that when he had turned his back to go from Samuel, God gave him another heart; and all those signs happened that day.\n10:10 When they came there to the hill, behold, a band of prophets met him; and the Spirit of God came mightily on him, and he prophesied among them.\n10:11 When all who knew him before saw that, behold, he prophesied with the prophets, then the people said to one another, “What is this that has come to the son of Kish? Is Saul also among the prophets?”\n10:12 One from the same place answered, “Who is their father?” Therefore it became a proverb, “Is Saul also among the prophets?”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:3 “Then you will go on forward from there, and you will come to the oak of Tabor. Three men will meet you there going up to God to Bethel: one carrying three young goats, and another carrying three loaves of bread, and another carrying a container of wine.\n10:4 They will greet you and give you two loaves of bread, which you shall receive from their hand.",
+        "after": "10:13 When he had finished prophesying, he came to the high place.\n10:14 Saul’s uncle said to him and to his servant, “Where did you go?” He said, “To seek the donkeys. When we saw that they were not found, we came to Samuel.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Samuel prédit que l'esprit de Dieu saisira Saül et le transformera, et le récit décrit l'accomplissement de cette prédiction lorsque Saül prophétise avec un groupe de prophètes. Il s'agit de l'épisode antérieur de l'onction, distinct de la poursuite ultérieure de David.",
+      "passages": [
+        {
+          "reference": "1 Samuel 10:5-12",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:5 Après cela, tu arriveras à Guibea-Elohim, où se trouve une garnison de Philistins. En entrant dans la ville, tu rencontreras une troupe de prophètes descendant du haut lieu, précédés du luth, du tambourin, de la flûte et de la harpe, et prophétisant eux-mêmes.\n10:6 L'esprit de l'Eternel te saisira, tu prophétiseras avec eux, et tu seras changé en un autre homme.\n10:7 Lorsque ces signes auront eu pour toi leur accomplissement, fais ce que tu trouveras à faire, car Dieu est avec toi.\n10:8 Puis tu descendras avant moi à Guilgal; et voici, je descendrai vers toi, pour offrir des holocaustes et des sacrifices d'actions de grâces. Tu attendras sept jours, jusqu'à ce que j'arrive auprès de toi et que je te dise ce que tu dois faire.\n10:9 Dès que Saül eut tourné le dos pour se séparer de Samuel, Dieu lui donna un autre coeur, et tous ces signes s'accomplirent le même jour.\n10:10 Lorsqu'ils arrivèrent à Guibea, voici, une troupe de prophètes vint à sa rencontre. L'esprit de Dieu le saisit, et il prophétisa au milieu d'eux.\n10:11 Tous ceux qui l'avaient connu auparavant virent qu'il prophétisait avec les prophètes, et l'on se disait l'un à l'autre dans le peuple: Qu'est-il arrivé au fils de Kis? Saül est-il aussi parmi les prophètes?\n10:12 Quelqu'un de Guibea répondit: Et qui est leur père? -De là le proverbe: Saül est-il aussi parmi les prophètes?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "10:3 De là tu iras plus loin, et tu arriveras au chêne de Thabor, où tu seras rencontré par trois hommes montant vers Dieu à Béthel, et portant l'un trois chevreaux, l'autre trois gâteaux de pain, et l'autre une outre de vin.\n10:4 Ils te demanderont comment tu te portes, et ils te donneront deux pains, que tu recevras de leur main.",
+            "after": "10:13 Lorsqu'il eut fini de prophétiser, il se rendit au haut lieu.\n10:14 L'oncle de Saül dit à Saül et à son serviteur: Où êtes-vous allés? Saül répondit: Chercher les ânesses; mais nous ne les avons pas aperçues, et nous sommes allés vers Samuel."
+          },
+          "originalReference": "1 Samuel 10:5-12"
+        }
+      ]
+    }
+  }
+}

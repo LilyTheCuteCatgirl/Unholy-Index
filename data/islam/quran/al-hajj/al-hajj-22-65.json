@@ -1,0 +1,60 @@
+{
+  "id": "islam-quran-al-hajj-22-65-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim",
+    "scientific-error"
+  ],
+  "description": "The verse depicts God holding back heaven from falling upon the earth. If taken as a physical description of a supported sky, it does not match modern astronomy; a figurative reading as divine protection avoids that literal claim.",
+  "passages": [
+    {
+      "reference": "Al-Hajj (22:65)",
+      "book": "Al-Hajj",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Hast thou not seen how Allah hath made all that is in the earth subservient unto you? And the ship runneth upon the sea by His command, and He holdeth back the heaven from falling on the earth unless by His leave. Lo! Allah is, for mankind, Full of Pity, Merciful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "63 Seest thou not how Allah sendeth down water from the sky and then the earth becometh green upon the morrow? Lo! Allah is Subtile, Aware\n64 Unto Him belongeth all that is in the heavens and all that is in the earth. Lo! Allah, He verily is the Absolute, the Owner of Praise",
+        "after": "66 And He it is Who gave you life, then He will cause you to die, and then will give you life (again). Lo! man is verily an ingrate\n67 Unto each nation have We given sacred rites which they are to perform; so let them not dispute with thee of the matter, but summon thou unto thy Lord. Lo! thou indeed followest right guidance"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le verset présente Dieu retenant le ciel pour qu'il ne tombe pas sur la terre. Pris comme une description physique d'un ciel soutenu, il ne correspond pas à l'astronomie moderne ; une lecture figurée en termes de protection divine évite cette affirmation littérale.",
+      "passages": [
+        {
+          "reference": "Le pèlerinage de La Mecque (22:65)",
+          "book": "Le pèlerinage de La Mecque",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "N'as-tu pas vu qu'Allah vous a soumis tout ce qui est sur la terre ainsi que le vaisseau qui vogue sur la mer par Son ordre? Il retient le ciel de tomber sur la terre, sauf quand Il le permettra. Car Allah est Plein de bonté et de miséricorde envers les hommes.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/22:65",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "63 N'as-tu pas vu qu'Allah fait descendre l'eau du ciel, et la terre devient alors verte? Allah est Plein de bonté et Parfaitement Connaisseur.\n64 A Lui appartient ce qui est dans les cieux et sur la terre. Allah est le seul qui se suffit à Lui-Même et qui est Le Digne de louange!",
+            "after": "66 C'est Lui qui vous donne la vie puis vous donne la mort, puis vous fait revivre. Vraiment l'homme est très ingrat!\n67 A chaque communauté, Nous avons assigné un culte à suivre. Qu'ils ne disputent donc point avec toi l'ordre reçu! Et appelle à ton Seigneur. Tu es certes sur une voie droite."
+          },
+          "originalReference": "Al-Hajj (22:65)"
+        }
+      ]
+    }
+  }
+}

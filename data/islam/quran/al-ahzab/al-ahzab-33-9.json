@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-al-ahzab-33-9-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The verse attributes aid against enemy forces to a wind sent by God and unseen hosts. The extraordinary element is the assertion of invisible military assistance, not the occurrence of wind itself.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:9)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Remember Allah's favour unto you when there came against you hosts, and We sent against them a great wind and hosts ye could not see. And Allah is ever Seer of what ye do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7 And when We exacted a covenant from the prophets, and from thee (O Muhammad) and from Noah and Abraham and Moses and Jesus son of Mary. We took from them a solemn covenant\n8 That He may ask the loyal of their loyalty. And He hath prepared a painful doom for the unfaithful",
+        "after": "10 When they came upon you from above you and from below you, and when eyes grew wild and hearts reached to the throats, and ye were imagining vain thoughts concerning Allah\n11 There were the believers sorely tried, and shaken with a mighty shock"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le verset attribue l'aide contre les forces ennemies à un vent envoyé par Dieu et à des armées invisibles. L'élément extraordinaire est l'affirmation d'une assistance militaire invisible, non la survenue du vent elle-même.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:9)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui croyez! Rappelez-vous le bienfait d'Allah sur vous, quand des troupes vous sont venues et que Nous avons envoyé contre elles un vent et des troupes que vous n'avez pas vues. Allah demeure Clairvoyant sur ce que vous faites.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:9",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "7 Lorsque Nous prîmes des prophètes leur engagement, de même que de toi, de Noé, d'Abraham, de Moïse, et de Jésus fils de Marie: et Nous avons pris d'eux un engagement solennel,\n8 afin [qu'Allah] interroge les véridiques sur leur sincérité. Et Il a préparé aux infidèles un châtiment douloureux.",
+            "after": "10 Quand ils vous vinrent d'en haut et d'en bas [de toutes parts], et que les regards étaient troublés, et les cœurs remontaient aux gorges, et vous faisiez sur Allah toutes sortes de suppositions...\n11 Les croyants furent alors éprouvés et secoués d'une dure secousse."
+          },
+          "originalReference": "Al-Ahzab (33:9)"
+        }
+      ]
+    }
+  }
+}

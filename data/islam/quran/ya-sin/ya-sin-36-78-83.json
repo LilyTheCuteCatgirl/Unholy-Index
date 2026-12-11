@@ -1,0 +1,57 @@
+{
+  "id": "islam-quran-ya-sin-36-78-83-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The passage answers a challenge about decayed bones by asserting that their creator can revive them, and that God's command brings intended things into being. It is an argument for supernatural resurrection, not evidence that decayed bodies can biologically reassemble.",
+  "passages": [
+    {
+      "reference": "Ya-Sin (36:78-83)",
+      "book": "Ya-Sin",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "78 And he hath coined for Us a similitude, and hath forgotten the fact of his creation, saying: Who will revive these bones when they have rotted away\n79 Say: He will revive them Who produced them at the first, for He is Knower of every creation\n80 Who hath appointed for you fire from the green tree, and behold! ye kindle from it\n81 Is not He Who created the heavens and the earth Able to create the like of them? Aye, that He is! for He is the All-Wise Creator\n82 But His command, when He intendeth a thing, is only that He saith unto it: Be! and it is\n83 Therefor Glory be to Him in Whose hand is the dominion over all things! Unto Him ye will be brought back",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "76 So let not their speech grieve thee (O Muhammad). Lo! We know what they conceal and what proclaim\n77 Hath not man seen that We have created him from a drop of seed? Yet lo! he is an open opponent"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage répond à une objection concernant des ossements décomposés en affirmant que leur créateur peut les faire revivre et que l'ordre de Dieu réalise ce qu'il veut. Il s'agit d'un argument en faveur d'une résurrection surnaturelle, non d'une preuve que des corps décomposés peuvent biologiquement se reconstituer.",
+      "passages": [
+        {
+          "reference": "Ya. sin. (36:78-83)",
+          "book": "Ya. sin.",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "78 Il cite pour Nous un exemple, tandis qu'il oublie sa propre création; il dit: «Qui va redonner la vie à des ossements une fois réduits en poussière?»\n79 Dis: «Celui qui les a créés une première fois, leur redonnera la vie. Il Se connaît parfaitement à toute création.\n80 c'est Lui qui, de l'arbre vert, a fait pour vous du feu, et voilà que de cela vous allumez.\n81 Celui qui a créé les cieux et la terre ne sera-t-Il pas capable de créer leur pareil? Oh que si! et Il est le grand Créateur, l'Omniscient.\n82 Quand Il veut une chose, Son commandement consiste à dire: «Sois», et c'est.\n83 Louange donc, à Celui qui détient en Sa main la royauté sur toute chose! Et c'est vers Lui que vous serez ramenés.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/36:78",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "76 Que leurs paroles ne t'affligent donc pas! Nous savons ce qu'ils cachent et ce qu'ils divulguent.\n77 L'homme ne voit-il pas que Nous l'avons créé d'une goutte de sperme? Et le voilà [devenu] un adversaire déclaré!"
+          },
+          "originalReference": "Ya-Sin (36:78-83)"
+        }
+      ]
+    }
+  }
+}

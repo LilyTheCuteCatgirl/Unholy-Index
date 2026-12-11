@@ -1,0 +1,54 @@
+{
+  "id": "christianity-bible-1-samuel-27-8-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "warfare-genocide-and-mass-killing",
+    "deception-and-moral-double-standards"
+  ],
+  "description": "David raids neighboring populations, kills men and women to prevent witnesses from revealing his actions, and misleads Achish about the targets of the raids. This is narrated conduct, not a command.",
+  "passages": [
+    {
+      "reference": "1 Samuel 27:8-12",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27:8 David and his men went up and raided the Geshurites, the Girzites, and the Amalekites; for those were the inhabitants of the land who were of old, on the way to Shur, even to the land of Egypt.\n27:9 David struck the land, and saved no man or woman alive, and took away the sheep, the cattle, the donkeys, the camels, and the clothing. Then he returned, and came to Achish.\n27:10 Achish said, “Against whom have you made a raid today?” David said, “Against the South of Judah, against the South of the Jerahmeelites, and against the South of the Kenites.”\n27:11 David saved neither man nor woman alive to bring them to Gath, saying, “Lest they should tell about us, saying, ‘David did this, and this has been his way all the time he has lived in the country of the Philistines.’”\n27:12 Achish believed David, saying, “He has made his people Israel utterly to abhor him. Therefore he will be my servant forever.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "27:6 Then Achish gave him Ziklag that day: therefore Ziklag belongs to the kings of Judah to this day.\n27:7 The number of the days that David lived in the country of the Philistines was a full year and four months."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "David mène des raids contre des populations voisines, tue les hommes et les femmes pour empêcher des témoins de révéler ses actes, et trompe Akisch sur les cibles des raids. Il s'agit d'une conduite rapportée, non d'un ordre.",
+      "passages": [
+        {
+          "reference": "1 Samuel 27:8-12",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27:8 David et ses gens montaient et faisaient des incursions chez les Gueschuriens, les Guirziens et les Amalécites; car ces nations habitaient dès les temps anciens la contrée, du côté de Schur et jusqu'au pays d'Egypte.\n27:9 David ravageait cette contrée; il ne laissait en vie ni homme ni femme, et il enlevait les brebis, les boeufs, les ânes, les chameaux, les vêtements, puis s'en retournait et allait chez Akisch.\n27:10 Akisch disait: Où avez-vous fait aujourd'hui vos courses? Et David répondait: Vers le midi de Juda, vers le midi des Jerachmeélites et vers le midi des Kéniens.\n27:11 David ne laissait en vie ni homme ni femme, pour les amener à Gath; car, pensait-il, ils pourraient parler contre nous et dire: Ainsi a fait David. Et ce fut là sa manière d'agir tout le temps qu'il demeura dans le pays des Philistins.\n27:12 Akisch se fiait à David, et il disait: Il se rend odieux à Israël, son peuple, et il sera mon serviteur à jamais.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "27:6 Et ce même jour Akisch lui donna Tsiklag. C'est pourquoi Tsiklag a appartenu aux rois de Juda jusqu'à ce jour.\n27:7 Le temps que David demeura dans le pays des Philistins fut d'un an et quatre mois."
+          },
+          "originalReference": "1 Samuel 27:8-12"
+        }
+      ]
+    }
+  }
+}

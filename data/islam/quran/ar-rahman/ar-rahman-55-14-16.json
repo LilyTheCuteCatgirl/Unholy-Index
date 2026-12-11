@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-ar-rahman-55-14-16-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The passage attributes human creation to clay like pottery and the creation of jinn to smokeless fire. A literal biological or physical reading is not established by evidence; theological readings need not interpret the clay as a scientific mechanism.",
+  "passages": [
+    {
+      "reference": "Ar-Rahman (55:14-16)",
+      "book": "Ar-Rahman",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "14 He created man of clay like the potter's\n15 And the jinn did He create of smokeless fire\n16 Which is it, of the favours of your Lord, that ye deny",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12 Husked grain and scented herb\n13 Which is it, of the favours of your Lord, that ye deny",
+        "after": "17 Lord of the two Easts, and Lord of the two Wests\n18 Which is it, of the favours of your Lord, that ye deny"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage attribue la création de l'homme à une argile semblable à la poterie et celle des djinns à un feu sans fumée. Une lecture biologique ou physique littérale n'est pas établie par les preuves ; les lectures théologiques ne doivent pas nécessairement interpréter l'argile comme un mécanisme scientifique.",
+      "passages": [
+        {
+          "reference": "Le miséricordieux (55:14-16)",
+          "book": "Le miséricordieux",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "14 Il a crée l'homme d'argile sonnante comme la poterie;\n15 et Il a créé les djinns de la flamme d'un feu sans fumée.\n16 Lequel donc des bienfaits de votre Seigneur nierez-vous?",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/55:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "12 tout comme les grains dans leurs balles, et les plantes aromatiques.\n13 Lequel donc des bienfaits de votre Seigneur nierez-vous?",
+            "after": "17 Seigneur des deux Levants et Seigneur des deux Couchants!\n18 Lequel donc des bienfaits de votre Seigneur nierez-vous?"
+          },
+          "originalReference": "Ar-Rahman (55:14-16)"
+        }
+      ]
+    }
+  }
+}

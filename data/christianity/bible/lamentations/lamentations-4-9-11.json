@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-lamentations-4-9-11-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "children-rights",
+    "collective-punishment-and-divine-cruelty"
+  ],
+  "description": "The lament depicts famine so severe that mothers consume their own children, then attributes Zion's destruction to the Lord's fierce wrath. The passage mourns these horrors rather than prescribing them; the concern is the association of civilian suffering with divine punishment.",
+  "passages": [
+    {
+      "reference": "Lamentations 4:9-11",
+      "book": "Lamentations",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:9 Those who are killed with the sword are better than those who are killed with hunger; for these pine away, stricken through, for lack of the fruits of the field.\n4:10 The hands of the pitiful women have boiled their own children. They were their food in the destruction of the daughter of my people.\n4:11 The LORD has accomplished his wrath. He has poured out his fierce anger. He has kindled a fire in Zion, which has devoured its foundations.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:7 Her nobles were purer than snow. They were whiter than milk. They were more ruddy in body than rubies. Their polishing was like sapphire.\n4:8 Their appearance is blacker than a coal. They are not known in the streets. Their skin clings to their bones. It is withered. It has become like wood.",
+        "after": "4:12 The kings of the earth didn’t believe, neither did all the inhabitants of the world, that the adversary and the enemy would enter into the gates of Jerusalem.\n4:13 It is because of the sins of her prophets and the iniquities of her priests, that have shed the blood of the just in the middle of her."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La lamentation dépeint une famine si grave que des mères consomment leurs propres enfants, puis attribue la destruction de Sion à l'ardente colère de l'Eternel. Le passage déplore ces horreurs plutôt que de les prescrire ; la critique porte sur l'association de la souffrance des civils à un châtiment divin.",
+      "passages": [
+        {
+          "reference": "Lamentations 4:9-11",
+          "book": "Lamentations",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:9 Ceux qui périssent par l'épée sont plus heureux Que ceux qui périssent par la faim, Qui tombent exténués, Privés du fruit des champs.\n4:10 Les femmes, malgré leur tendresse, Font cuire leurs enfants; Ils leur servent de nourriture, Au milieu du désastre de la fille de mon peuple.\n4:11 L'Eternel a épuisé sa fureur, Il a répandu son ardente colère; Il a allumé dans Sion un feu Qui en dévore les fondements.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "4:7 Ses princes étaient plus éclatants que la neige, Plus blancs que le lait; Ils avaient le teint plus vermeil que le corail; Leur figure était comme le saphir.\n4:8 Leur aspect est plus sombre que le noir; On ne les reconnaît pas dans les rues; Ils ont la peau collée sur les os, Sèche comme du bois.",
+            "after": "4:12 Les rois de la terre n'auraient pas cru, Aucun des habitants du monde n'aurait cru Que l'adversaire, que l'ennemi entrerait Dans les portes de Jérusalem.\n4:13 Voilà le fruit des péchés de ses prophètes, Des iniquités de ses sacrificateurs, Qui ont répandu dans son sein Le sang des justes!"
+          },
+          "originalReference": "Lamentations 4:9-11"
+        }
+      ]
+    }
+  }
+}

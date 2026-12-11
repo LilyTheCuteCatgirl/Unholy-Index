@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-qaf-50-16-18-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The passage depicts two receivers seated to the right and left and a watcher recording every utterance, alongside God's knowledge of inner thoughts. This is a claim of supernatural observation rather than a demonstrated recording mechanism.",
+  "passages": [
+    {
+      "reference": "Qaf (50:16-18)",
+      "book": "Qaf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "16 We verily created man and We know what his soul whispereth to him, and We are nearer to him than his jugular vein\n17 When the two Receivers receive (him), seated on the right hand and on the left\n18 He uttereth no word but there is with him an observer ready",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14 And the dwellers in the wood, and the folk of Tubb'a: every one denied their messengers, therefor My threat took effect\n15 Were We then worn out by the first creation? Yet they are in doubt about a new creation",
+        "after": "19 And the agony of death cometh in truth. (And it is said unto him): This is that which thou wast wont to shun\n20 And the trumpet is blown. This is the threatened Day"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage décrit deux récepteurs assis à droite et à gauche et un observateur de chaque parole, en plus de la connaissance divine des pensées intérieures. Il s'agit d'une affirmation de surveillance surnaturelle plutôt que d'un mécanisme d'enregistrement démontré.",
+      "passages": [
+        {
+          "reference": "Kaf (50:16-18)",
+          "book": "Kaf",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "16 Nous avons effectivement créé l'homme et Nous savons ce que son âme lui suggère et Nous sommes plus près de lui que sa veine jugulaire\n17 quand les deux recueillants, assis à droite et à gauche, recueillent.\n18 Il ne prononce pas une parole sans avoir auprès de lui un observateur prêt à l'inscrire.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/50:16",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "14 et les gens d'Al-Aykah et le peuple de Tubba'. Tous traitèrent les Messagers de menteurs. C'est ainsi que Ma menace se justifia.\n15 Quoi? Avons-Nous été fatigué par la première création? Mais ils sont dans la confusion [au sujet] d'une création nouvelle.",
+            "after": "19 L'agonie de la mort fait apparaître la vérité: «Voilà ce dont tu t'écartais».\n20 Et l'on soufflera dans la Trompe: Voilà le jour de la Menace."
+          },
+          "originalReference": "Qaf (50:16-18)"
+        }
+      ]
+    }
+  }
+}

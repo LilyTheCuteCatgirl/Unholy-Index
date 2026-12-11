@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-hud-11-69-73-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Abraham's visitors do not reach for the meal he serves, and his elderly wife receives news that she will bear Isaac. The narrative explains the extraordinary announcement through divine agency.",
+  "passages": [
+    {
+      "reference": "Hud (11:69-73)",
+      "book": "Hud",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "69 And Our messengers cam unto Abraham with good news. They said: Peace! He answered: Peace! and delayed not to bring a roasted calf\n70 And when he saw their hands reached not to it, he mistrusted them and conceived a fear of them. They said: Fear not! Lo! we are sent unto the folk of Lot\n71 And his wife, standing by laughed when We gave her good tidings (of the birth) of Isaac, and, after Isaac, of Jacob\n72 She said: Oh woe is me! Shall I bear a child when I am an old woman, and this my husband is an old man? Lo! this is a strange thing\n73 They said: Wonderest thou at the commandment of Allah? The mercy of Allah and His blessings be upon you, O people of the house! Lo! He is Owner of Praise, Owner of Glory",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "67 And the (awful) Cry overtook those who did wrong, so that morning found them prostrate in their dwellings\n68 As though they had not dwelt there. Lo! Thamud disbelieved in their Lord. A far removal for Thamud",
+        "after": "74 And when the awe departed from Abraham, and the glad news reached him, he pleaded with Us on behalf of the folk of Lot\n75 Lo! Abraham was mild, imploring, penitent"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les visiteurs d'Abraham ne touchent pas au repas qu'il leur sert, et son épouse âgée reçoit l'annonce qu'elle enfantera Isaac. Le récit explique cette annonce extraordinaire par l'intervention divine.",
+      "passages": [
+        {
+          "reference": "Houd (11:69-73)",
+          "book": "Houd",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "69 Et Nos émissaires sont, certes, venus à Abraham avec la bonne nouvelle, en disant: «Salâm!». Il dit: «Salâm!», et il ne tarda pas à apporter un veau rôti.\n70 Puis, lorsqu'il vit que leurs mains ne l'approchaient pas, il fut pris de suspicion à leur égard et ressentit de la peur vis-à-vis d'eux. Ils dirent: «N'aie pas peur, nous sommes envoyés au peuple de Lot».\n71 Sa femme était debout, et elle rit alors; Nous lui annonçâmes donc (la naissance d') Isaac, et après Isaac, Jacob.\n72 Elle dit: «Malheur à moi! Vais-je enfanter alors que je suis vieille et que mon mari, que voici, est un vieillard? C'est là vraiment une chose étrange!»\n73 Ils dirent: «T'étonnes-tu de l'ordre d'Allah? Que la miséricorde d'Allah et Ses bénédictions soient sur vous, gens de cette maison! Il est vraiment, digne de louange et de glorification!»",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/11:69",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "67 Et le Cri saisit les injustes. Et les voilà foudroyés dans leurs demeures,\n68 comme s'ils n'y avaient jamais prospéré. En vérité, les Thamûd n'ont pas cru en leur Seigneur. Que périssent les Thamûd!",
+            "after": "74 Lorsque l'effroi eut quitté Abraham et que la bonne nouvelle l'eut atteint, voilà qu'il discuta avec Nous (en faveur) du peuple de Lot.\n75 Abraham était, certes, longanime, très implorant et repentant."
+          },
+          "originalReference": "Hud (11:69-73)"
+        }
+      ]
+    }
+  }
+}

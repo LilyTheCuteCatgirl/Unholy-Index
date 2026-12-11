@@ -1,0 +1,59 @@
+{
+  "id": "islam-quran-sad-38-17-20-absurdity",
+  "type": "absurdity",
+  "religion": "islam",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The passage says the hills were subjected to hymn God's praise with David and that birds gathered in devotion. This could be read as personification or as a miraculous event; it is not presented as an ordinary geological process.",
+  "passages": [
+    {
+      "reference": "Sad (38:17-20)",
+      "book": "Sad",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "17 Bear with what they say, and remember Our bondman David, lord of might, Lo! he was ever turning in repentance (toward Allah)\n18 Lo! We subdued the hills to hymn the praises (of their Lord) with him at nightfall and sunrise\n19 And the birds assembled; all were turning unto Him\n20 We made his kingdom strong and gave him wisdom and decisive speech",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15 These wait for but one Shout, there will be no second thereto\n16 They say: Our Lord! Hasten on for us our fate before the Day of Reckoning",
+        "after": "21 And hath the story of the litigants come unto thee? How they climbed the wall into the royal chamber\n22 How they burst in upon David, and he was afraid of them. They said: Be not afraid! (We are) two litigants, one of whom hath wronged the other, therefor judge aright between us; be not unjust; and show us the fair way"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage affirme que les montagnes furent soumises pour louer Dieu avec David et que les oiseaux se rassemblèrent dans la dévotion. Il peut s'agir d'une personnification ou d'un événement miraculeux ; ce n'est pas présenté comme un processus géologique ordinaire.",
+      "passages": [
+        {
+          "reference": "Sad (38:17-20)",
+          "book": "Sad",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "17 Endure ce qu'ils disent; et rappelle-toi David, Notre serviteur, doué de force [dans l'adoration] et plein de repentir [à Allah].\n18 Nous soumîmes les montagnes à glorifier Allah, soir et matin, en sa compagnie,\n19 de même que les oiseaux assemblés en masse, tous ne faisant qu'obéir à lui [Allah].\n20 Et Nous renforçâmes son royaume et lui donnâmes la sagesse et la faculté de bien juger.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/38:17",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "context": {
+            "before": "15 Ceux-ci n'attendant qu'un seul Cri, sans répétition.\n16 Et ils disent: «Seigneur, hâte-nous notre part avant le jour des Comptes».",
+            "after": "21 Et t'est-elle parvenue la nouvelle des disputeurs quand ils grimpèrent au mur du sanctuaire!\n22 Quand ils entrèrent auprès de David, il en fut effrayé. Ils dirent: «N'aie pas peur! Nous sommes tous deux en dispute; l'un de nous a fait du tort à l'autre. Juge donc en toute équité entre nous, ne sois pas injuste et guide-nous vers le chemin droit."
+          },
+          "originalReference": "Sad (38:17-20)"
+        }
+      ]
+    }
+  }
+}

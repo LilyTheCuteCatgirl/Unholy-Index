@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-psalms-69-22-28-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "The suffering speaker asks that persecutors be blinded, their homes desolated and their names erased from the book of life. This is a prayer of vengeance arising from suffering, not a general instruction to inflict those punishments.",
+  "passages": [
+    {
+      "reference": "Psalms 69:22-28",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "69:22 Let their table before them become a snare. May it become a retribution and a trap.\n69:23 Let their eyes be darkened, so that they can’t see. Let their backs be continually bent.\n69:24 Pour out your indignation on them. Let the fierceness of your anger overtake them.\n69:25 Let their habitation be desolate. Let no one dwell in their tents.\n69:26 For they persecute him whom you have wounded. They tell of the sorrow of those whom you have hurt.\n69:27 Charge them with crime upon crime. Don’t let them come into your righteousness.\n69:28 Let them be blotted out of the book of life, and not be written with the righteous.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ps.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "69:20 Reproach has broken my heart, and I am full of heaviness. I looked for some to take pity, but there was none; for comforters, but I found none.\n69:21 They also gave me poison for my food. In my thirst, they gave me vinegar to drink.",
+        "after": "69:29 But I am in pain and distress. Let your salvation, God, protect me.\n69:30 I will praise the name of God with a song, and will magnify him with thanksgiving."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le locuteur souffrant demande que ses persécuteurs soient aveuglés, que leurs demeures soient dévastées et que leurs noms soient effacés du livre de vie. Il s'agit d'une prière de vengeance née de la souffrance, non d'une instruction générale d'infliger ces châtiments.",
+      "passages": [
+        {
+          "reference": "Psaumes 69:22-28",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "69:22 Que leur table soit pour eux un piège, Et un filet au sein de leur sécurité!\n69:23 Que leurs yeux s'obscurcissent et ne voient plus, Et fais continuellement chanceler leurs reins!\n69:24 Répands sur eux ta colère, Et que ton ardente fureur les atteigne!\n69:25 Que leur demeure soit dévastée, Qu'il n'y ait plus d'habitants dans leurs tentes!\n69:26 Car ils persécutent celui que tu frappes, Ils racontent les souffrances de ceux que tu blesses.\n69:27 Ajoute des iniquités à leurs iniquités, Et qu'ils n'aient point part à ta miséricorde!\n69:28 Qu'ils soient effacés du livre de vie, Et qu'ils ne soient point inscrits avec les justes!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ps.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "context": {
+            "before": "69:20 L'opprobre me brise le coeur, et je suis malade; J'attends de la pitié, mais en vain, Des consolateurs, et je n'en trouve aucun.\n69:21 Ils mettent du fiel dans ma nourriture, Et, pour apaiser ma soif, ils m'abreuvent de vinaigre.",
+            "after": "69:29 Moi, je suis malheureux et souffrant: O Dieu, que ton secours me relève!\n69:30 Je célébrerai le nom de Dieu par des cantiques, Je l'exalterai par des louanges."
+          },
+          "originalReference": "Psalms 69:22-28"
+        }
+      ]
+    }
+  }
+}
