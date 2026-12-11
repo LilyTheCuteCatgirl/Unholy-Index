@@ -33,7 +33,7 @@
           "book": "Luc",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "1:18 Zacharie dit à l''ange: A quoi reconnaîtrai-je cela? Car je suis vieux, et ma femme est avancée en âge.\n1:19 L''ange lui répondit: Je suis Gabriel, je me tiens devant Dieu; j''ai été envoyé pour te parler, et pour t''annoncer cette bonne nouvelle.\n1:20 Et voici, tu seras muet, et tu ne pourras parler jusqu''au jour où ces choses arriveront, parce que tu n''as pas cru à mes paroles, qui s''accompliront en leur temps.\n1:21 Cependant, le peuple attendait Zacharie, s''étonnant de ce qu''il restait si longtemps dans le temple.\n1:22 Quand il sortit, il ne put leur parler, et ils comprirent qu''il avait eu une vision dans le temple; il leur faisait des signes, et il resta muet.",
+          "text": "1:18 Zacharie dit à l'ange: A quoi reconnaîtrai-je cela? Car je suis vieux, et ma femme est avancée en âge.\n1:19 L'ange lui répondit: Je suis Gabriel, je me tiens devant Dieu; j'ai été envoyé pour te parler, et pour t'annoncer cette bonne nouvelle.\n1:20 Et voici, tu seras muet, et tu ne pourras parler jusqu'au jour où ces choses arriveront, parce que tu n'as pas cru à mes paroles, qui s'accompliront en leur temps.\n1:21 Cependant, le peuple attendait Zacharie, s'étonnant de ce qu'il restait si longtemps dans le temple.\n1:22 Quand il sortit, il ne put leur parler, et ils comprirent qu'il avait eu une vision dans le temple; il leur faisait des signes, et il resta muet.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Luke.json",
@@ -43,8 +43,8 @@
           "license": "Public domain",
           "originalReference": "Luke 1:18-22",
           "context": {
-            "before": "1:17 il marchera devant Dieu avec l''esprit et la puissance d''Elie, pour ramener les coeurs des pères vers les enfants, et les rebelles à la sagesse des justes, afin de préparer au Seigneur un peuple bien disposé.",
-            "after": "1:23 Lorsque ses jours de service furent écoulés, il s''en alla chez lui."
+            "before": "1:17 il marchera devant Dieu avec l'esprit et la puissance d'Elie, pour ramener les coeurs des pères vers les enfants, et les rebelles à la sagesse des justes, afin de préparer au Seigneur un peuple bien disposé.",
+            "after": "1:23 Lorsque ses jours de service furent écoulés, il s'en alla chez lui."
           }
         }
       ]

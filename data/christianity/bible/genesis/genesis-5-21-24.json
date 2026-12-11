@@ -33,7 +33,7 @@
           "book": "Genèse",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "5:21 Hénoc, âgé de soixante-cinq ans, engendra Metuschélah.\n5:22 Hénoc, après la naissance de Metuschélah, marcha avec Dieu trois cents ans; et il engendra des fils et des filles.\n5:23 Tous les jours d''Hénoc furent de trois cent soixante-cinq ans.\n5:24 Hénoc marcha avec Dieu; puis il ne fut plus, parce que Dieu le prit.",
+          "text": "5:21 Hénoc, âgé de soixante-cinq ans, engendra Metuschélah.\n5:22 Hénoc, après la naissance de Metuschélah, marcha avec Dieu trois cents ans; et il engendra des fils et des filles.\n5:23 Tous les jours d'Hénoc furent de trois cent soixante-cinq ans.\n5:24 Hénoc marcha avec Dieu; puis il ne fut plus, parce que Dieu le prit.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Gen.json",
@@ -43,7 +43,7 @@
           "license": "Public domain",
           "originalReference": "Genesis 5:21-24",
           "context": {
-            "before": "5:19 Jéred vécut, après la naissance d''Hénoc, huit cents ans; et il engendra des fils et des filles.\n5:20 Tous les jours de Jéred furent de neuf cent soixante-deux ans; puis il mourut.",
+            "before": "5:19 Jéred vécut, après la naissance d'Hénoc, huit cents ans; et il engendra des fils et des filles.\n5:20 Tous les jours de Jéred furent de neuf cent soixante-deux ans; puis il mourut.",
             "after": "5:25 Metuschélah, âgé de cent quatre-vingt-sept ans, engendra Lémec.\n5:26 Metuschélah vécut, après la naissance de Lémec, sept cent quatre-vingt deux ans; et il engendra des fils et des filles."
           }
         }

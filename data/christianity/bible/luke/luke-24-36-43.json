@@ -33,7 +33,7 @@
           "book": "Luc",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "24:36 Tandis qu''ils parlaient de la sorte, lui-même se présenta au milieu d''eux, et leur dit: La paix soit avec vous!\n24:37 Saisis de frayeur et d''épouvante, ils croyaient voir un esprit.\n24:38 Mais il leur dit: Pourquoi êtes-vous troublés, et pourquoi pareilles pensées s''élèvent-elles dans vos coeurs?\n24:39 Voyez mes mains et mes pieds, c''est bien moi; touchez-moi et voyez: un esprit n''a ni chair ni os, comme vous voyez que j''ai.\n24:40 Et en disant cela, il leur montra ses mains et ses pieds.\n24:41 Comme, dans leur joie, ils ne croyaient point encore, et qu''ils étaient dans l''étonnement, il leur dit: Avez-vous ici quelque chose à manger?\n24:42 Ils lui présentèrent du poisson rôti et un rayon de miel.\n24:43 Il en prit, et il mangea devant eux.",
+          "text": "24:36 Tandis qu'ils parlaient de la sorte, lui-même se présenta au milieu d'eux, et leur dit: La paix soit avec vous!\n24:37 Saisis de frayeur et d'épouvante, ils croyaient voir un esprit.\n24:38 Mais il leur dit: Pourquoi êtes-vous troublés, et pourquoi pareilles pensées s'élèvent-elles dans vos coeurs?\n24:39 Voyez mes mains et mes pieds, c'est bien moi; touchez-moi et voyez: un esprit n'a ni chair ni os, comme vous voyez que j'ai.\n24:40 Et en disant cela, il leur montra ses mains et ses pieds.\n24:41 Comme, dans leur joie, ils ne croyaient point encore, et qu'ils étaient dans l'étonnement, il leur dit: Avez-vous ici quelque chose à manger?\n24:42 Ils lui présentèrent du poisson rôti et un rayon de miel.\n24:43 Il en prit, et il mangea devant eux.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Luke.json",
@@ -43,8 +43,8 @@
           "license": "Public domain",
           "originalReference": "Luke 24:36-43",
           "context": {
-            "before": "24:35 Et ils racontèrent ce qui leur était arrivé en chemin, et comment ils l''avaient reconnu au moment où il rompit le pain.",
-            "after": "24:44 Puis il leur dit: C''est là ce que je vous disais lorsque j''étais encore avec vous, qu''il fallait que s''accomplît tout ce qui est écrit de moi dans la loi de Moïse, dans les prophètes, et dans les psaumes."
+            "before": "24:35 Et ils racontèrent ce qui leur était arrivé en chemin, et comment ils l'avaient reconnu au moment où il rompit le pain.",
+            "after": "24:44 Puis il leur dit: C'est là ce que je vous disais lorsque j'étais encore avec vous, qu'il fallait que s'accomplît tout ce qui est écrit de moi dans la loi de Moïse, dans les prophètes, et dans les psaumes."
           }
         }
       ]

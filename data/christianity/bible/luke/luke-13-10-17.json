@@ -33,7 +33,7 @@
           "book": "Luc",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "13:10 Jésus enseignait dans une des synagogues, le jour du sabbat.\n13:11 Et voici, il y avait là une femme possédée d''un esprit qui la rendait infirme depuis dix-huit ans; elle était courbée, et ne pouvait pas du tout se redresser.\n13:12 Lorsqu''il la vit, Jésus lui adressa la parole, et lui dit: Femme, tu es délivrée de ton infirmité.\n13:13 Et il lui imposa les mains. A l''instant elle se redressa, et glorifia Dieu.\n13:14 Mais le chef de la synagogue, indigné de ce que Jésus avait opéré cette guérison un jour de sabbat, dit à la foule: Il y a six jours pour travailler; venez donc vous faire guérir ces jours-là, et non pas le jour du sabbat.\n13:15 Hypocrites! lui répondit le Seigneur, est-ce que chacun de vous, le jour du sabbat, ne détache pas de la crèche son boeuf ou son âne, pour le mener boire?\n13:16 Et cette femme, qui est une fille d''Abraham, et que Satan tenait liée depuis dix-huit ans, ne fallait-il pas la délivrer de cette chaîne le jour du sabbat?\n13:17 Tandis qu''il parlait ainsi, tous ses adversaires étaient confus, et la foule se réjouissait de toutes les choses glorieuses qu''il faisait.",
+          "text": "13:10 Jésus enseignait dans une des synagogues, le jour du sabbat.\n13:11 Et voici, il y avait là une femme possédée d'un esprit qui la rendait infirme depuis dix-huit ans; elle était courbée, et ne pouvait pas du tout se redresser.\n13:12 Lorsqu'il la vit, Jésus lui adressa la parole, et lui dit: Femme, tu es délivrée de ton infirmité.\n13:13 Et il lui imposa les mains. A l'instant elle se redressa, et glorifia Dieu.\n13:14 Mais le chef de la synagogue, indigné de ce que Jésus avait opéré cette guérison un jour de sabbat, dit à la foule: Il y a six jours pour travailler; venez donc vous faire guérir ces jours-là, et non pas le jour du sabbat.\n13:15 Hypocrites! lui répondit le Seigneur, est-ce que chacun de vous, le jour du sabbat, ne détache pas de la crèche son boeuf ou son âne, pour le mener boire?\n13:16 Et cette femme, qui est une fille d'Abraham, et que Satan tenait liée depuis dix-huit ans, ne fallait-il pas la délivrer de cette chaîne le jour du sabbat?\n13:17 Tandis qu'il parlait ainsi, tous ses adversaires étaient confus, et la foule se réjouissait de toutes les choses glorieuses qu'il faisait.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Luke.json",
@@ -43,7 +43,7 @@
           "license": "Public domain",
           "originalReference": "Luke 13:10-17",
           "context": {
-            "before": "13:9 Peut-être à l''avenir donnera-t-il du fruit; sinon, tu le couperas.",
+            "before": "13:9 Peut-être à l'avenir donnera-t-il du fruit; sinon, tu le couperas.",
             "after": "13:18 Il dit encore: A quoi le royaume de Dieu est-il semblable, et à quoi le comparerai-je?"
           }
         }

@@ -53,7 +53,7 @@
           "book": "Actes",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "Les hommes qui l''accompagnaient demeurèrent stupéfaits; ils entendaient bien la voix, mais ils ne voyaient personne.",
+          "text": "Les hommes qui l'accompagnaient demeurèrent stupéfaits; ils entendaient bien la voix, mais ils ne voyaient personne.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
@@ -63,7 +63,7 @@
           "license": "Public domain",
           "originalReference": "Acts 9:7",
           "context": {
-            "before": "9:5 Il répondit: Qui es-tu, Seigneur? Et le Seigneur dit: Je suis Jésus que tu persécutes. Il te serait dur de regimber contre les aiguillons.\n9:6 Tremblant et saisi d''effroi, il dit: Seigneur, que veux-tu que je fasse? Et le Seigneur lui dit: Lève-toi, entre dans la ville, et on te dira ce que tu dois faire.",
+            "before": "9:5 Il répondit: Qui es-tu, Seigneur? Et le Seigneur dit: Je suis Jésus que tu persécutes. Il te serait dur de regimber contre les aiguillons.\n9:6 Tremblant et saisi d'effroi, il dit: Seigneur, que veux-tu que je fasse? Et le Seigneur lui dit: Lève-toi, entre dans la ville, et on te dira ce que tu dois faire.",
             "after": "9:8 Saul se releva de terre, et, quoique ses yeux fussent ouverts, il ne voyait rien; on le prit par la main, et on le conduisit à Damas.\n9:9 Il resta trois jours sans voir, et il ne mangea ni ne but."
           }
         },
@@ -72,7 +72,7 @@
           "book": "Actes",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "Ceux qui étaient avec moi virent bien la lumière, mais ils n''entendirent pas la voix de celui qui parlait.",
+          "text": "Ceux qui étaient avec moi virent bien la lumière, mais ils n'entendirent pas la voix de celui qui parlait.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
@@ -82,8 +82,8 @@
           "license": "Public domain",
           "originalReference": "Acts 22:9",
           "context": {
-            "before": "22:7 Je tombai par terre, et j''entendis une voix qui me disait: Saul, Saul, pourquoi me persécutes-tu?\n22:8 Je répondis: Qui es-tu, Seigneur? Et il me dit: Je suis Jésus de Nazareth, que tu persécutes.",
-            "after": "22:10 Alors je dis: Que ferai-je, Seigneur? Et le Seigneur me dit: Lève-toi, va à Damas, et là on te dira tout ce que tu dois faire.\n22:11 Comme je ne voyais rien, à cause de l''éclat de cette lumière, ceux qui étaient avec moi me prirent par la main, et j''arrivai à Damas."
+            "before": "22:7 Je tombai par terre, et j'entendis une voix qui me disait: Saul, Saul, pourquoi me persécutes-tu?\n22:8 Je répondis: Qui es-tu, Seigneur? Et il me dit: Je suis Jésus de Nazareth, que tu persécutes.",
+            "after": "22:10 Alors je dis: Que ferai-je, Seigneur? Et le Seigneur me dit: Lève-toi, va à Damas, et là on te dira tout ce que tu dois faire.\n22:11 Comme je ne voyais rien, à cause de l'éclat de cette lumière, ceux qui étaient avec moi me prirent par la main, et j'arrivai à Damas."
           }
         }
       ]

@@ -33,7 +33,7 @@
           "book": "1 Rois",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "8:10 Au moment où les sacrificateurs sortirent du lieu saint, la nuée remplit la maison de l''Eternel.\n8:11 Les sacrificateurs ne purent pas y rester pour faire le service, à cause de la nuée; car la gloire de l''Eternel remplissait la maison de l''Eternel.\n8:12 Alors Salomon dit: L''Eternel veut habiter dans l''obscurité!\n8:13 J''ai bâti une maison qui sera ta demeure, un lieu où tu résideras éternellement!",
+          "text": "8:10 Au moment où les sacrificateurs sortirent du lieu saint, la nuée remplit la maison de l'Eternel.\n8:11 Les sacrificateurs ne purent pas y rester pour faire le service, à cause de la nuée; car la gloire de l'Eternel remplissait la maison de l'Eternel.\n8:12 Alors Salomon dit: L'Eternel veut habiter dans l'obscurité!\n8:13 J'ai bâti une maison qui sera ta demeure, un lieu où tu résideras éternellement!",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/1Kgs.json",
@@ -43,8 +43,8 @@
           "license": "Public domain",
           "originalReference": "1 Kings 8:10-13",
           "context": {
-            "before": "8:9 Il n''y avait dans l''arche que les deux tables de pierre, que Moïse y déposa en Horeb, lorsque l''Eternel fit alliance avec les enfants d''Israël, à leur sortie du pays d''Egypte.",
-            "after": "8:14 Le roi tourna son visage, et bénit toute l''assemblée d''Israël; et toute l''assemblée d''Israël était debout."
+            "before": "8:9 Il n'y avait dans l'arche que les deux tables de pierre, que Moïse y déposa en Horeb, lorsque l'Eternel fit alliance avec les enfants d'Israël, à leur sortie du pays d'Egypte.",
+            "after": "8:14 Le roi tourna son visage, et bénit toute l'assemblée d'Israël; et toute l'assemblée d'Israël était debout."
           }
         }
       ]

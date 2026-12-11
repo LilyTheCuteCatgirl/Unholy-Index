@@ -33,7 +33,7 @@
           "book": "Ésaïe",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "11:6 Le loup habitera avec l''agneau, Et la panthère se couchera avec le chevreau; Le veau, le lionceau, et le bétail qu''on engraisse, seront ensemble, Et un petit enfant les conduira.\n11:7 La vache et l''ourse auront un même pâturage, Leurs petits un même gîte; Et le lion, comme le boeuf, mangera de la paille.\n11:8 Le nourrisson s''ébattra sur l''antre de la vipère, Et l''enfant sevré mettra sa main dans la caverne du basilic.\n11:9 Il ne se fera ni tort ni dommage Sur toute ma montagne sainte; Car la terre sera remplie de la connaissance de l''Eternel, Comme le fond de la mer par les eaux qui le couvrent.",
+          "text": "11:6 Le loup habitera avec l'agneau, Et la panthère se couchera avec le chevreau; Le veau, le lionceau, et le bétail qu'on engraisse, seront ensemble, Et un petit enfant les conduira.\n11:7 La vache et l'ourse auront un même pâturage, Leurs petits un même gîte; Et le lion, comme le boeuf, mangera de la paille.\n11:8 Le nourrisson s'ébattra sur l'antre de la vipère, Et l'enfant sevré mettra sa main dans la caverne du basilic.\n11:9 Il ne se fera ni tort ni dommage Sur toute ma montagne sainte; Car la terre sera remplie de la connaissance de l'Eternel, Comme le fond de la mer par les eaux qui le couvrent.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Isa.json",
@@ -44,7 +44,7 @@
           "originalReference": "Isaiah 11:6-9",
           "context": {
             "before": "11:5 La justice sera la ceinture de ses flancs, Et la fidélité la ceinture de ses reins.",
-            "after": "11:10 En ce jour, le rejeton d''Isaï Sera là comme une bannière pour les peuples; Les nations se tourneront vers lui, Et la gloire sera sa demeure."
+            "after": "11:10 En ce jour, le rejeton d'Isaï Sera là comme une bannière pour les peuples; Les nations se tourneront vers lui, Et la gloire sera sa demeure."
           }
         }
       ]

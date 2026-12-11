@@ -32,7 +32,7 @@
           "book": "Ézéchiel",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "3:1 Il me dit: Fils de l''homme, mange ce que tu trouves, mange ce rouleau, et va, parle à la maison d''Israël!\n3:2 J''ouvris la bouche, et il me fit manger ce rouleau.\n3:3 Il me dit: Fils de l''homme, nourris ton ventre et remplis tes entrailles de ce rouleau que je te donne! Je le mangeai, et il fut dans ma bouche doux comme du miel.",
+          "text": "3:1 Il me dit: Fils de l'homme, mange ce que tu trouves, mange ce rouleau, et va, parle à la maison d'Israël!\n3:2 J'ouvris la bouche, et il me fit manger ce rouleau.\n3:3 Il me dit: Fils de l'homme, nourris ton ventre et remplis tes entrailles de ce rouleau que je te donne! Je le mangeai, et il fut dans ma bouche doux comme du miel.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Ezek.json",
@@ -42,7 +42,7 @@
           "license": "Public domain",
           "originalReference": "Ezekiel 3:1-3",
           "context": {
-            "after": "3:4 Il me dit: Fils de l''homme, va vers la maison d''Israël, et dis-leur mes paroles!"
+            "after": "3:4 Il me dit: Fils de l'homme, va vers la maison d'Israël, et dis-leur mes paroles!"
           }
         }
       ]

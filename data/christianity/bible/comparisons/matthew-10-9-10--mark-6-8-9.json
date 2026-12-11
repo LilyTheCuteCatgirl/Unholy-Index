@@ -53,7 +53,7 @@
           "book": "Matthieu",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "10:9 Ne prenez ni or, ni argent, ni monnaie, dans vos ceintures;\n10:10 ni sac pour le voyage, ni deux tuniques, ni souliers, ni bâton; car l''ouvrier mérite sa nourriture.",
+          "text": "10:9 Ne prenez ni or, ni argent, ni monnaie, dans vos ceintures;\n10:10 ni sac pour le voyage, ni deux tuniques, ni souliers, ni bâton; car l'ouvrier mérite sa nourriture.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Matt.json",
@@ -64,7 +64,7 @@
           "originalReference": "Matthew 10:9-10",
           "context": {
             "before": "10:7 Allez, prêchez, et dites: Le royaume des cieux est proche.\n10:8 Guérissez les malades, ressuscitez les morts, purifiez les lépreux, chassez les démons. Vous avez reçu gratuitement, donnez gratuitement.",
-            "after": "10:11 Dans quelque ville ou village que vous entriez, informez-vous s''il s''y trouve quelque homme digne de vous recevoir; et demeurez chez lui jusqu''à ce que vous partiez.\n10:12 En entrant dans la maison, saluez-la;"
+            "after": "10:11 Dans quelque ville ou village que vous entriez, informez-vous s'il s'y trouve quelque homme digne de vous recevoir; et demeurez chez lui jusqu'à ce que vous partiez.\n10:12 En entrant dans la maison, saluez-la;"
           }
         },
         {
@@ -72,7 +72,7 @@
           "book": "Marc",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "6:8 Il leur prescrivit de ne rien prendre pour le voyage, si ce n''est un bâton; de n''avoir ni pain, ni sac, ni monnaie dans la ceinture;\n6:9 de chausser des sandales, et de ne pas revêtir deux tuniques.",
+          "text": "6:8 Il leur prescrivit de ne rien prendre pour le voyage, si ce n'est un bâton; de n'avoir ni pain, ni sac, ni monnaie dans la ceinture;\n6:9 de chausser des sandales, et de ne pas revêtir deux tuniques.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Mark.json",
@@ -82,8 +82,8 @@
           "license": "Public domain",
           "originalReference": "Mark 6:8-9",
           "context": {
-            "before": "6:6 Et il s''étonnait de leur incrédulité. Jésus parcourait les villages d''alentour, en enseignant.\n6:7 Alors il appela les douze, et il commença à les envoyer deux à deux, en leur donnant pouvoir sur les esprits impurs.",
-            "after": "6:10 Puis il leur dit: Dans quelque maison que vous entriez, restez-y jusqu''à ce que vous partiez de ce lieu.\n6:11 Et, s''il y a quelque part des gens qui ne vous reçoivent ni ne vous écoutent, retirez-vous de là, et secouez la poussière de vos pieds, afin que cela leur serve de témoignage."
+            "before": "6:6 Et il s'étonnait de leur incrédulité. Jésus parcourait les villages d'alentour, en enseignant.\n6:7 Alors il appela les douze, et il commença à les envoyer deux à deux, en leur donnant pouvoir sur les esprits impurs.",
+            "after": "6:10 Puis il leur dit: Dans quelque maison que vous entriez, restez-y jusqu'à ce que vous partiez de ce lieu.\n6:11 Et, s'il y a quelque part des gens qui ne vous reçoivent ni ne vous écoutent, retirez-vous de là, et secouez la poussière de vos pieds, afin que cela leur serve de témoignage."
           }
         }
       ]

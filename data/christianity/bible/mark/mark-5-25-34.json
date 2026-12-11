@@ -33,7 +33,7 @@
           "book": "Marc",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "5:25 Or, il y avait une femme atteinte d''une perte de sang depuis douze ans.\n5:26 Elle avait beaucoup souffert entre les mains de plusieurs médecins, elle avait dépensé tout ce qu''elle possédait, et elle n''avait éprouvé aucun soulagement, mais était allée plutôt en empirant.\n5:27 Ayant entendu parler de Jésus, elle vint dans la foule par derrière, et toucha son vêtement.\n5:28 Car elle disait: Si je puis seulement toucher ses vêtements, je serai guérie.\n5:29 Au même instant la perte de sang s''arrêta, et elle sentit dans son corps qu''elle était guérie de son mal.\n5:30 Jésus connut aussitôt en lui-même qu''une force était sortie de lui; et, se retournant au milieu de la foule, il dit: Qui a touché mes vêtements?\n5:31 Ses disciples lui dirent: Tu vois la foule qui te presse, et tu dis: Qui m''a touché?\n5:32 Et il regardait autour de lui, pour voir celle qui avait fait cela.\n5:33 La femme, effrayée et tremblante, sachant ce qui s''était passé en elle, vint se jeter à ses pieds, et lui dit toute la vérité.\n5:34 Mais Jésus lui dit: Ma fille, ta foi t''a sauvée; va en paix, et sois guérie de ton mal.",
+          "text": "5:25 Or, il y avait une femme atteinte d'une perte de sang depuis douze ans.\n5:26 Elle avait beaucoup souffert entre les mains de plusieurs médecins, elle avait dépensé tout ce qu'elle possédait, et elle n'avait éprouvé aucun soulagement, mais était allée plutôt en empirant.\n5:27 Ayant entendu parler de Jésus, elle vint dans la foule par derrière, et toucha son vêtement.\n5:28 Car elle disait: Si je puis seulement toucher ses vêtements, je serai guérie.\n5:29 Au même instant la perte de sang s'arrêta, et elle sentit dans son corps qu'elle était guérie de son mal.\n5:30 Jésus connut aussitôt en lui-même qu'une force était sortie de lui; et, se retournant au milieu de la foule, il dit: Qui a touché mes vêtements?\n5:31 Ses disciples lui dirent: Tu vois la foule qui te presse, et tu dis: Qui m'a touché?\n5:32 Et il regardait autour de lui, pour voir celle qui avait fait cela.\n5:33 La femme, effrayée et tremblante, sachant ce qui s'était passé en elle, vint se jeter à ses pieds, et lui dit toute la vérité.\n5:34 Mais Jésus lui dit: Ma fille, ta foi t'a sauvée; va en paix, et sois guérie de ton mal.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Mark.json",
@@ -43,7 +43,7 @@
           "license": "Public domain",
           "originalReference": "Mark 5:25-34",
           "context": {
-            "before": "5:24 Jésus s''en alla avec lui. Et une grande foule le suivait et le pressait.",
+            "before": "5:24 Jésus s'en alla avec lui. Et une grande foule le suivait et le pressait.",
             "after": "5:35 Comme il parlait encore, survinrent de chez le chef de la synagogue des gens qui dirent: Ta fille est morte; pourquoi importuner davantage le maître?"
           }
         }

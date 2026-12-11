@@ -33,7 +33,7 @@
           "book": "Actes",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "16:16 Comme nous allions au lieu de prière, une servante qui avait un esprit de Python, et qui, en devinant, procurait un grand profit à ses maîtres, vint au-devant de nous,\n16:17 et se mit à nous suivre, Paul et nous. Elle criait: Ces hommes sont les serviteurs du Dieu Très-Haut, et ils vous annoncent la voie du salut.\n16:18 Elle fit cela pendant plusieurs jours. Paul fatigué se retourna, et dit à l''esprit: Je t''ordonne, au nom de Jésus-Christ, de sortir d''elle. Et il sortit à l''heure même.",
+          "text": "16:16 Comme nous allions au lieu de prière, une servante qui avait un esprit de Python, et qui, en devinant, procurait un grand profit à ses maîtres, vint au-devant de nous,\n16:17 et se mit à nous suivre, Paul et nous. Elle criait: Ces hommes sont les serviteurs du Dieu Très-Haut, et ils vous annoncent la voie du salut.\n16:18 Elle fit cela pendant plusieurs jours. Paul fatigué se retourna, et dit à l'esprit: Je t'ordonne, au nom de Jésus-Christ, de sortir d'elle. Et il sortit à l'heure même.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
@@ -43,8 +43,8 @@
           "license": "Public domain",
           "originalReference": "Acts 16:16-18",
           "context": {
-            "before": "16:15 Lorsqu''elle eut été baptisée, avec sa famille, elle nous fit cette demande: Si vous me jugez fidèle au Seigneur, entrez dans ma maison, et demeurez-y. Et elle nous pressa par ses instances.",
-            "after": "16:19 Les maîtres de la servante, voyant disparaître l''espoir de leur gain, se saisirent de Paul et de Silas, et les traînèrent sur la place publique devant les magistrats."
+            "before": "16:15 Lorsqu'elle eut été baptisée, avec sa famille, elle nous fit cette demande: Si vous me jugez fidèle au Seigneur, entrez dans ma maison, et demeurez-y. Et elle nous pressa par ses instances.",
+            "after": "16:19 Les maîtres de la servante, voyant disparaître l'espoir de leur gain, se saisirent de Paul et de Silas, et les traînèrent sur la place publique devant les magistrats."
           }
         }
       ]

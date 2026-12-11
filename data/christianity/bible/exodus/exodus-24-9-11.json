@@ -33,7 +33,7 @@
           "book": "Exode",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "24:9 Moïse monta avec Aaron, Nadab et Abihu, et soixante-dix anciens d''Israël.\n24:10 Ils virent le Dieu d''Israël; sous ses pieds, c''était comme un ouvrage de saphir transparent, comme le ciel lui-même dans sa pureté.\n24:11 Il n''étendit point sa main sur l''élite des enfants d''Israël. Ils virent Dieu, et ils mangèrent et burent.",
+          "text": "24:9 Moïse monta avec Aaron, Nadab et Abihu, et soixante-dix anciens d'Israël.\n24:10 Ils virent le Dieu d'Israël; sous ses pieds, c'était comme un ouvrage de saphir transparent, comme le ciel lui-même dans sa pureté.\n24:11 Il n'étendit point sa main sur l'élite des enfants d'Israël. Ils virent Dieu, et ils mangèrent et burent.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Exod.json",
@@ -43,8 +43,8 @@
           "license": "Public domain",
           "originalReference": "Exodus 24:9-11",
           "context": {
-            "before": "24:7 Il prit le livre de l''alliance, et le lut en présence du peuple; ils dirent: Nous ferons tout ce que l''Eternel a dit, et nous obéirons.\n24:8 Moïse prit le sang, et il le répandit sur le peuple, en disant: Voici le sang de l''alliance que l''Eternel a faite avec vous selon toutes ces paroles.",
-            "after": "24:12 L''Eternel dit à Moïse: Monte vers moi sur la montagne, et reste là; je te donnerai des tables de pierre, la loi et les ordonnances que j''ai écrites pour leur instruction.\n24:13 Moïse se leva, avec Josué qui le servait, et Moïse monta sur la montagne de Dieu."
+            "before": "24:7 Il prit le livre de l'alliance, et le lut en présence du peuple; ils dirent: Nous ferons tout ce que l'Eternel a dit, et nous obéirons.\n24:8 Moïse prit le sang, et il le répandit sur le peuple, en disant: Voici le sang de l'alliance que l'Eternel a faite avec vous selon toutes ces paroles.",
+            "after": "24:12 L'Eternel dit à Moïse: Monte vers moi sur la montagne, et reste là; je te donnerai des tables de pierre, la loi et les ordonnances que j'ai écrites pour leur instruction.\n24:13 Moïse se leva, avec Josué qui le servait, et Moïse monta sur la montagne de Dieu."
           }
         }
       ]

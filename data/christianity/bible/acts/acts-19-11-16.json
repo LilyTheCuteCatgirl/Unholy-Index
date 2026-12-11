@@ -33,7 +33,7 @@
           "book": "Actes",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "19:11 Et Dieu faisait des miracles extraordinaires par les mains de Paul,\n19:12 au point qu''on appliquait sur les malades des linges ou des mouchoirs qui avaient touché son corps, et les maladies les quittaient, et les esprits malins sortaient.\n19:13 Quelques exorcistes juifs ambulants essayèrent d''invoquer sur ceux qui avaient des esprits malins le nom du Seigneur Jésus, en disant: Je vous conjure par Jésus que Paul prêche!\n19:14 Ceux qui faisaient cela étaient sept fils de Scéva, Juif, l''un des principaux sacrificateurs.\n19:15 L''esprit malin leur répondit: Je connais Jésus, et je sais qui est Paul; mais vous, qui êtes-vous?\n19:16 Et l''homme dans lequel était l''esprit malin s''élança sur eux, se rendit maître de tous deux, et les maltraita de telle sorte qu''ils s''enfuirent de cette maison nus et blessés.",
+          "text": "19:11 Et Dieu faisait des miracles extraordinaires par les mains de Paul,\n19:12 au point qu'on appliquait sur les malades des linges ou des mouchoirs qui avaient touché son corps, et les maladies les quittaient, et les esprits malins sortaient.\n19:13 Quelques exorcistes juifs ambulants essayèrent d'invoquer sur ceux qui avaient des esprits malins le nom du Seigneur Jésus, en disant: Je vous conjure par Jésus que Paul prêche!\n19:14 Ceux qui faisaient cela étaient sept fils de Scéva, Juif, l'un des principaux sacrificateurs.\n19:15 L'esprit malin leur répondit: Je connais Jésus, et je sais qui est Paul; mais vous, qui êtes-vous?\n19:16 Et l'homme dans lequel était l'esprit malin s'élança sur eux, se rendit maître de tous deux, et les maltraita de telle sorte qu'ils s'enfuirent de cette maison nus et blessés.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
@@ -43,8 +43,8 @@
           "license": "Public domain",
           "originalReference": "Acts 19:11-16",
           "context": {
-            "before": "19:10 Cela dura deux ans, de sorte que tous ceux qui habitaient l''Asie, Juifs et Grecs, entendirent la parole du Seigneur.",
-            "after": "19:17 Cela fut connu de tous les Juifs et de tous les Grecs qui demeuraient à Ephèse, et la crainte s''empara d''eux tous, et le nom du Seigneur Jésus était glorifié."
+            "before": "19:10 Cela dura deux ans, de sorte que tous ceux qui habitaient l'Asie, Juifs et Grecs, entendirent la parole du Seigneur.",
+            "after": "19:17 Cela fut connu de tous les Juifs et de tous les Grecs qui demeuraient à Ephèse, et la crainte s'empara d'eux tous, et le nom du Seigneur Jésus était glorifié."
           }
         }
       ]

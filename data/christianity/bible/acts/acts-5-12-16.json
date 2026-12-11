@@ -33,7 +33,7 @@
           "book": "Actes",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "5:12 Beaucoup de miracles et de prodiges se faisaient au milieu du peuple par les mains des apôtres. Ils se tenaient tous ensemble au portique de Salomon,\n5:13 et aucun des autres n''osait se joindre à eux; mais le peuple les louait hautement.\n5:14 Le nombre de ceux qui croyaient au Seigneur, hommes et femmes, s''augmentait de plus en plus;\n5:15 en sorte qu''on apportait les malades dans les rues et qu''on les plaçait sur des lits et des couchettes, afin que, lorsque Pierre passerait, son ombre au moins couvrît quelqu''un d''eux.\n5:16 La multitude accourait aussi des villes voisines à Jérusalem, amenant des malades et des gens tourmentés par des esprits impurs; et tous étaient guéris.",
+          "text": "5:12 Beaucoup de miracles et de prodiges se faisaient au milieu du peuple par les mains des apôtres. Ils se tenaient tous ensemble au portique de Salomon,\n5:13 et aucun des autres n'osait se joindre à eux; mais le peuple les louait hautement.\n5:14 Le nombre de ceux qui croyaient au Seigneur, hommes et femmes, s'augmentait de plus en plus;\n5:15 en sorte qu'on apportait les malades dans les rues et qu'on les plaçait sur des lits et des couchettes, afin que, lorsque Pierre passerait, son ombre au moins couvrît quelqu'un d'eux.\n5:16 La multitude accourait aussi des villes voisines à Jérusalem, amenant des malades et des gens tourmentés par des esprits impurs; et tous étaient guéris.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
@@ -43,7 +43,7 @@
           "license": "Public domain",
           "originalReference": "Acts 5:12-16",
           "context": {
-            "before": "5:11 Une grande crainte s''empara de toute l''assemblée et de tous ceux qui apprirent ces choses.",
+            "before": "5:11 Une grande crainte s'empara de toute l'assemblée et de tous ceux qui apprirent ces choses.",
             "after": "5:17 Cependant le souverain sacrificateur et tous ceux qui étaient avec lui, savoir le parti des sadducéens, se levèrent, remplis de jalousie,"
           }
         }

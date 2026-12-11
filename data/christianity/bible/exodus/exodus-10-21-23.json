@@ -33,7 +33,7 @@
           "book": "Exode",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "10:21 L''Eternel dit à Moïse: Etends ta main vers le ciel, et qu''il y ait des ténèbres sur le pays d''Egypte, et que l''on puisse les toucher.\n10:22 Moïse étendit sa main vers le ciel; et il y eut d''épaisses ténèbres dans tout le pays d''Egypte, pendant trois jours.\n10:23 On ne se voyait pas les uns les autres, et personne ne se leva de sa place pendant trois jours. Mais il y avait de la lumière dans les lieux où habitaient tous les enfants d''Israël.",
+          "text": "10:21 L'Eternel dit à Moïse: Etends ta main vers le ciel, et qu'il y ait des ténèbres sur le pays d'Egypte, et que l'on puisse les toucher.\n10:22 Moïse étendit sa main vers le ciel; et il y eut d'épaisses ténèbres dans tout le pays d'Egypte, pendant trois jours.\n10:23 On ne se voyait pas les uns les autres, et personne ne se leva de sa place pendant trois jours. Mais il y avait de la lumière dans les lieux où habitaient tous les enfants d'Israël.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Exod.json",
@@ -43,8 +43,8 @@
           "license": "Public domain",
           "originalReference": "Exodus 10:21-23",
           "context": {
-            "before": "10:19 L''Eternel fit souffler un vent d''occident très fort, qui emporta les sauterelles, et les précipita dans la mer Rouge; il ne resta pas une seule sauterelle dans toute l''étendue de l''Egypte.\n10:20 L''Eternel endurcit le coeur de Pharaon, et Pharaon ne laissa point aller les enfants d''Israël.",
-            "after": "10:24 Pharaon appela Moïse, et dit: Allez, servez l''Eternel. Il n''y aura que vos brebis et vos boeufs qui resteront, et vos enfants pourront aller avec vous.\n10:25 Moïse répondit: Tu mettras toi-même entre nos mains de quoi faire les sacrifices et les holocaustes que nous offrirons à l''Eternel, notre Dieu."
+            "before": "10:19 L'Eternel fit souffler un vent d'occident très fort, qui emporta les sauterelles, et les précipita dans la mer Rouge; il ne resta pas une seule sauterelle dans toute l'étendue de l'Egypte.\n10:20 L'Eternel endurcit le coeur de Pharaon, et Pharaon ne laissa point aller les enfants d'Israël.",
+            "after": "10:24 Pharaon appela Moïse, et dit: Allez, servez l'Eternel. Il n'y aura que vos brebis et vos boeufs qui resteront, et vos enfants pourront aller avec vous.\n10:25 Moïse répondit: Tu mettras toi-même entre nos mains de quoi faire les sacrifices et les holocaustes que nous offrirons à l'Eternel, notre Dieu."
           }
         }
       ]

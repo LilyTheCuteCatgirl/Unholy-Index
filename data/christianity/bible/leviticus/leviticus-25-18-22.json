@@ -33,7 +33,7 @@
           "book": "Lévitique",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "25:18 Mettez mes lois en pratique, observez mes ordonnances et mettez-les en pratique; et vous habiterez en sécurité dans le pays.\n25:19 Le pays donnera ses fruits, vous mangerez à satiété, et vous y habiterez en sécurité.\n25:20 Si vous dites: Que mangerons-nous la septième année, puisque nous ne sèmerons point et ne ferons point nos récoltes?\n25:21 je vous accorderai ma bénédiction la sixième année, et elle donnera des produits pour trois ans.\n25:22 Vous sèmerez la huitième année, et vous mangerez de l''ancienne récolte; jusqu''à la neuvième année, jusqu''à la nouvelle récolte, vous mangerez de l''ancienne.",
+          "text": "25:18 Mettez mes lois en pratique, observez mes ordonnances et mettez-les en pratique; et vous habiterez en sécurité dans le pays.\n25:19 Le pays donnera ses fruits, vous mangerez à satiété, et vous y habiterez en sécurité.\n25:20 Si vous dites: Que mangerons-nous la septième année, puisque nous ne sèmerons point et ne ferons point nos récoltes?\n25:21 je vous accorderai ma bénédiction la sixième année, et elle donnera des produits pour trois ans.\n25:22 Vous sèmerez la huitième année, et vous mangerez de l'ancienne récolte; jusqu'à la neuvième année, jusqu'à la nouvelle récolte, vous mangerez de l'ancienne.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Lev.json",
@@ -43,7 +43,7 @@
           "license": "Public domain",
           "originalReference": "Leviticus 25:18-22",
           "context": {
-            "before": "25:16 Plus il y aura d''années, plus tu élèveras le prix; et moins il y aura d''années, plus tu le réduiras; car c''est le nombre des récoltes qu''il te vend.\n25:17 Aucun de vous ne trompera son prochain, et tu craindras ton Dieu; car je suis l''Eternel, votre Dieu.",
+            "before": "25:16 Plus il y aura d'années, plus tu élèveras le prix; et moins il y aura d'années, plus tu le réduiras; car c'est le nombre des récoltes qu'il te vend.\n25:17 Aucun de vous ne trompera son prochain, et tu craindras ton Dieu; car je suis l'Eternel, votre Dieu.",
             "after": "25:23 Les terres ne se vendront point à perpétuité; car le pays est à moi, car vous êtes chez moi comme étrangers et comme habitants.\n25:24 Dans tout le pays dont vous aurez la possession, vous établirez le droit de rachat pour les terres."
           }
         }

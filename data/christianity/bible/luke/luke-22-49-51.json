@@ -33,7 +33,7 @@
           "book": "Luc",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "22:49 Ceux qui étaient avec Jésus, voyant ce qui allait arriver, dirent: Seigneur, frapperons-nous de l''épée?\n22:50 Et l''un d''eux frappa le serviteur du souverain sacrificateur, et lui emporta l''oreille droite.\n22:51 Mais Jésus, prenant la parole, dit: Laissez, arrêtez! Et, ayant touché l''oreille de cet homme, il le guérit.",
+          "text": "22:49 Ceux qui étaient avec Jésus, voyant ce qui allait arriver, dirent: Seigneur, frapperons-nous de l'épée?\n22:50 Et l'un d'eux frappa le serviteur du souverain sacrificateur, et lui emporta l'oreille droite.\n22:51 Mais Jésus, prenant la parole, dit: Laissez, arrêtez! Et, ayant touché l'oreille de cet homme, il le guérit.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Luke.json",
@@ -43,7 +43,7 @@
           "license": "Public domain",
           "originalReference": "Luke 22:49-51",
           "context": {
-            "before": "22:48 Et Jésus lui dit: Judas, c''est par un baiser que tu livres le Fils de l''homme!",
+            "before": "22:48 Et Jésus lui dit: Judas, c'est par un baiser que tu livres le Fils de l'homme!",
             "after": "22:52 Jésus dit ensuite aux principaux sacrificateurs, aux chefs des gardes du temple, et aux anciens, qui étaient venus contre lui: Vous êtes venus, comme après un brigand, avec des épées et des bâtons."
           }
         }

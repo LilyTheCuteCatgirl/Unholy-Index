@@ -33,7 +33,7 @@
           "book": "Deutéronome",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "8:2 Souviens-toi de tout le chemin que l''Eternel, ton Dieu, t''a fait faire pendant ces quarante années dans le désert, afin de t''humilier et de t''éprouver, pour savoir quelles étaient les dispositions de ton coeur et si tu garderais ou non ses commandements.\n8:3 Il t''a humilié, il t''a fait souffrir de la faim, et il t''a nourri de la manne, que tu ne connaissais pas et que n''avaient pas connue tes pères, afin de t''apprendre que l''homme ne vit pas de pain seulement, mais que l''homme vit de tout ce qui sort de la bouche de l''Eternel.\n8:4 Ton vêtement ne s''est point usé sur toi, et ton pied ne s''est point enflé, pendant ces quarante années.",
+          "text": "8:2 Souviens-toi de tout le chemin que l'Eternel, ton Dieu, t'a fait faire pendant ces quarante années dans le désert, afin de t'humilier et de t'éprouver, pour savoir quelles étaient les dispositions de ton coeur et si tu garderais ou non ses commandements.\n8:3 Il t'a humilié, il t'a fait souffrir de la faim, et il t'a nourri de la manne, que tu ne connaissais pas et que n'avaient pas connue tes pères, afin de t'apprendre que l'homme ne vit pas de pain seulement, mais que l'homme vit de tout ce qui sort de la bouche de l'Eternel.\n8:4 Ton vêtement ne s'est point usé sur toi, et ton pied ne s'est point enflé, pendant ces quarante années.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Deut.json",
@@ -43,8 +43,8 @@
           "license": "Public domain",
           "originalReference": "Deuteronomy 8:2-4",
           "context": {
-            "before": "8:1 Vous observerez et vous mettrez en pratique tous les commandements que je vous prescris aujourd''hui, afin que vous viviez, que vous multipliiez, et que vous entriez en possession du pays que l''Eternel a juré de donner à vos pères.",
-            "after": "8:5 Reconnais en ton coeur que l''Eternel, ton Dieu, te châtie comme un homme châtie son enfant.\n8:6 Tu observeras les commandements de l''Eternel, ton Dieu, pour marcher dans ses voies et pour le craindre."
+            "before": "8:1 Vous observerez et vous mettrez en pratique tous les commandements que je vous prescris aujourd'hui, afin que vous viviez, que vous multipliiez, et que vous entriez en possession du pays que l'Eternel a juré de donner à vos pères.",
+            "after": "8:5 Reconnais en ton coeur que l'Eternel, ton Dieu, te châtie comme un homme châtie son enfant.\n8:6 Tu observeras les commandements de l'Eternel, ton Dieu, pour marcher dans ses voies et pour le craindre."
           }
         }
       ]

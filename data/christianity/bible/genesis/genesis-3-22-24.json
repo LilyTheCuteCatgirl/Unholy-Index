@@ -32,7 +32,7 @@
           "book": "Genèse",
           "work": "Bible",
           "version": "LSG 1910",
-          "text": "3:22 L''Eternel Dieu dit: Voici, l''homme est devenu comme l''un de nous, pour la connaissance du bien et du mal. Empêchons-le maintenant d''avancer sa main, de prendre de l''arbre de vie, d''en manger, et de vivre éternellement.\n3:23 Et l''Eternel Dieu le chassa du jardin d''Eden, pour qu''il cultivât la terre, d''où il avait été pris.\n3:24 C''est ainsi qu''il chassa Adam; et il mit à l''orient du jardin d''Eden les chérubins qui agitent une épée flamboyante, pour garder le chemin de l''arbre de vie.",
+          "text": "3:22 L'Eternel Dieu dit: Voici, l'homme est devenu comme l'un de nous, pour la connaissance du bien et du mal. Empêchons-le maintenant d'avancer sa main, de prendre de l'arbre de vie, d'en manger, et de vivre éternellement.\n3:23 Et l'Eternel Dieu le chassa du jardin d'Eden, pour qu'il cultivât la terre, d'où il avait été pris.\n3:24 C'est ainsi qu'il chassa Adam; et il mit à l'orient du jardin d'Eden les chérubins qui agitent une épée flamboyante, pour garder le chemin de l'arbre de vie.",
           "sources": [
             {
               "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Gen.json",
@@ -42,7 +42,7 @@
           "license": "Public domain",
           "originalReference": "Genesis 3:22-24",
           "context": {
-            "before": "3:20 Adam donna à sa femme le nom d''Eve: car elle a été la mère de tous les vivants.\n3:21 L''Eternel Dieu fit à Adam et à sa femme des habits de peau, et il les en revêtit."
+            "before": "3:20 Adam donna à sa femme le nom d'Eve: car elle a été la mère de tous les vivants.\n3:21 L'Eternel Dieu fit à Adam et à sa femme des habits de peau, et il les en revêtit."
           }
         }
       ]
