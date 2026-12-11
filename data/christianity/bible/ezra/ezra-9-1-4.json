@@ -1,0 +1,54 @@
+{
+  "id": "christianity-bible-ezra-9-1-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance",
+    "other-restrictions-and-discriminatory-rules"
+  ],
+  "description": "Officials describe marriage with surrounding peoples as a transgression that mixes the holy seed with other peoples; Ezra responds with mourning. The concern is the denunciation of intermarriage in this passage.",
+  "passages": [
+    {
+      "reference": "Ezra 9:1-4",
+      "book": "Ezra",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:1 Now when these things were done, the princes came near to me, saying, “The people of Israel, the priests, and the Levites have not separated themselves from the peoples of the lands, following their abominations, even those of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites.\n9:2 For they have taken of their daughters for themselves and for their sons, so that the holy offspring have mixed themselves with the peoples of the lands. Yes, the hand of the princes and rulers has been chief in this trespass.”\n9:3 When I heard this thing, I tore my garment and my robe, and pulled the hair out of my head and of my beard, and sat down confounded.\n9:4 Then everyone who trembled at the words of the God of Israel were assembled to me because of the trespass of the exiles; and I sat confounded until the evening offering.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ezra.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "9:5 At the evening offering I rose up from my humiliation, even with my garment and my robe torn; and I fell on my knees, and spread out my hands to the LORD my God;\n9:6 and I said, “My God, I am ashamed and blush to lift up my face to you, my God, for our iniquities have increased over our head, and our guiltiness has grown up to the heavens."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Des responsables présentent les mariages avec les peuples voisins comme une faute mêlant la race sainte aux autres peuples ; Esdras réagit par le deuil. Le problème est ici la dénonciation des mariages mixtes.",
+      "passages": [
+        {
+          "reference": "Esdras 9:1-4",
+          "book": "Esdras",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:1 Après que cela fut terminé, les chefs s'approchèrent de moi, en disant: Le peuple d'Israël, les sacrificateurs et les Lévites ne se sont point séparés des peuples de ces pays, et ils imitent leurs abominations, celles des Cananéens, des Héthiens, des Phéréziens, des Jébusiens, des Ammonites, des Moabites, des Egyptiens et des Amoréens.\n9:2 Car ils ont pris de leurs filles pour eux et pour leurs fils, et ont mêlé la race sainte avec les peuples de ces pays; et les chefs et les magistrats ont été les premiers à commettre ce péché.\n9:3 Lorsque j'entendis cela, je déchirai mes vêtements et mon manteau, je m'arrachai les cheveux de la tête et les poils de la barbe, et je m'assis désolé.\n9:4 Auprès de moi s'assemblèrent tous ceux que faisaient trembler les paroles du Dieu d'Israël, à cause du péché des fils de la captivité; et moi, je restai assis et désolé, jusqu'à l'offrande du soir.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ezra.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezra 9:1-4",
+          "context": {
+            "after": "9:5 Puis, au moment de l'offrande du soir, je me levai du sein de mon humiliation, avec mes vêtements et mon manteau déchirés, je tombai à genoux, j'étendis les mains vers l'Eternel, mon Dieu,\n9:6 et je dis: Mon Dieu, je suis dans la confusion, et j'ai honte, ô mon Dieu, de lever ma face vers toi; car nos iniquités se sont multipliées par-dessus nos têtes, et nos fautes ont atteint jusqu'aux cieux."
+          }
+        }
+      ]
+    }
+  }
+}

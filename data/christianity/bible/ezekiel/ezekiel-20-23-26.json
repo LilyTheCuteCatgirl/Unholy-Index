@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-ezekiel-20-23-26-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty",
+    "children-rights"
+  ],
+  "description": "The prophetic speech attributes to God the giving of bad statutes and the defilement of the people through offerings involving firstborn children. Some readings understand this as God handing the people over to their own practices rather than commanding child sacrifice.",
+  "passages": [
+    {
+      "reference": "Ezekiel 20:23-26",
+      "book": "Ezekiel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:23 Moreover I swore to them in the wilderness, that I would scatter them among the nations and disperse them through the countries,\n20:24 because they had not executed my ordinances, but had rejected my statutes, and had profaned my Sabbaths, and their eyes were after their fathers’ idols.\n20:25 Moreover also I gave them statutes that were not good, and ordinances in which they couldn’t live.\n20:26 I polluted them in their own gifts, in that they caused all that opens the womb to pass through the fire, that I might make them desolate, to the end that they might know that I am the LORD.”’",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ezek.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:21 “‘“But the children rebelled against me. They didn’t walk in my statutes, and didn’t keep my ordinances to do them, which if a man does, he shall live in them. They profaned my Sabbaths. Then I said I would pour out my wrath on them, to accomplish my anger against them in the wilderness.\n20:22 Nevertheless I withdrew my hand and worked for my name’s sake, that it should not be profaned in the sight of the nations, in whose sight I brought them out.",
+        "after": "20:27 “Therefore, son of man, speak to the house of Israel, and tell them, ‘The Lord GOD says: “Moreover, in this your fathers have blasphemed me, in that they have committed a trespass against me.\n20:28 For when I had brought them into the land which I swore to give to them, then they saw every high hill and every thick tree, and they offered there their sacrifices, and there they presented the provocation of their offering. There they also made their pleasant aroma, and there they poured out their drink offerings."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le discours prophétique attribue à Dieu le don de mauvais préceptes et la souillure du peuple par des offrandes impliquant les premiers-nés. Certaines lectures y voient l'abandon du peuple à ses propres pratiques plutôt qu'un ordre de sacrifier les enfants.",
+      "passages": [
+        {
+          "reference": "Ézéchiel 20:23-26",
+          "book": "Ézéchiel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:23 Dans le désert, je levai encore ma main vers eux, pour les disperser parmi les nations et les répandre en divers pays,\n20:24 parce qu'ils ne mirent pas en pratique mes ordonnances, parce qu'ils rejetèrent mes préceptes, profanèrent mes sabbats, et tournèrent leurs yeux vers les idoles de leurs pères.\n20:25 Je leur donnai aussi des préceptes qui n'étaient pas bons, et des ordonnances par lesquelles ils ne pouvaient vivre.\n20:26 Je les souillai par leurs offrandes, quand ils faisaient passer par le feu tous leurs premiers-nés; je voulus ainsi les punir, et leur faire connaître que je suis l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ezek.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezekiel 20:23-26",
+          "context": {
+            "before": "20:21 Et les fils se révoltèrent contre moi. Ils ne suivirent point mes préceptes, ils n'observèrent point et n'exécutèrent point mes ordonnances, que l'homme doit mettre en pratique, afin de vivre par elles, et ils profanèrent mes sabbats. J'eus la pensée de répandre sur eux ma fureur, d'épuiser contre eux ma colère dans le désert.\n20:22 Néanmoins j'ai retiré ma main, et j'ai agi par égard pour mon nom, afin qu'il ne fût pas profané aux yeux des nations en présence desquelles je les avais fait sortir d'Egypte.",
+            "after": "20:27 C'est pourquoi parle à la maison d'Israël, fils de l'homme, et dis-leur: Ainsi parle le Seigneur, l'Eternel: Vos pères m'ont encore outragé, en se montrant infidèles à mon égard.\n20:28 Je les ai conduits dans le pays que j'avais juré de leur donner, et ils ont jeté les yeux sur toute colline élevée et sur tout arbre touffu; là ils ont fait leurs sacrifices, ils ont présenté leurs offrandes qui m'irritaient, ils ont brûlé leurs parfums d'une agréable odeur, et ils ont répandu leurs libations."
+          }
+        }
+      ]
+    }
+  }
+}

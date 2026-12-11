@@ -1,0 +1,94 @@
+{
+  "id": "christianity-bible-1-kings-15-14--2-chronicles-14-2-5-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "contradictory-account"
+  ],
+  "description": "Kings says Asa did not remove the high places, while Chronicles says he removed high places from the cities of Judah.",
+  "passages": [
+    {
+      "reference": "1 Kings 15:14",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "But the high places were not taken away. Nevertheless the heart of Asa was perfect with the LORD all his days.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:12 He put away the sodomites out of the land, and removed all the idols that his fathers had made.\n15:13 He also removed Maacah his mother from being queen, because she had made an abominable image for an Asherah. Asa cut down her image and burned it at the brook Kidron.",
+        "after": "15:15 He brought into the LORD’s house the things that his father had dedicated, and the things that he himself had dedicated: silver, gold, and utensils.\n15:16 There was war between Asa and Baasha king of Israel all their days."
+      }
+    },
+    {
+      "reference": "2 Chronicles 14:2-5",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14:2 Asa did that which was good and right in the LORD his God’s eyes,\n14:3 for he took away the foreign altars and the high places, broke down the pillars, cut down the Asherah poles,\n14:4 and commanded Judah to seek the LORD, the God of their fathers, and to obey his law and command.\n14:5 Also he took away out of all the cities of Judah the high places and the sun images; and the kingdom was quiet before him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:1 So Abijah slept with his fathers, and they buried him in David’s city; and Asa his son reigned in his place. In his days, the land was quiet ten years.",
+        "after": "14:6 He built fortified cities in Judah; for the land was quiet, and he had no war in those years, because the LORD had given him rest.\n14:7 For he said to Judah, “Let’s build these cities and make walls around them, with towers, gates, and bars. The land is yet before us, because we have sought the LORD our God. We have sought him, and he has given us rest on every side.” So they built and prospered."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Rois disent qu'Asa ne fit pas disparaître les hauts lieux, tandis que les Chroniques affirment qu'il les supprima des villes de Juda.",
+      "passages": [
+        {
+          "reference": "1 Rois 15:14",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Mais les hauts lieux ne disparurent point, quoique le coeur d'Asa fût en entier à l'Eternel pendant toute sa vie.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 15:14",
+          "context": {
+            "before": "15:12 Il ôta du pays les prostitués, et il fit disparaître toutes les idoles que ses pères avaient faites.\n15:13 Et même il enleva la dignité de reine à Maaca, sa mère, parce qu'elle avait fait une idole pour Astarté. Asa abattit son idole, et la brûla au torrent de Cédron.",
+            "after": "15:15 Il mit dans la maison de l'Eternel les choses consacrées par son père et par lui-même, de l'argent, de l'or et des vases.\n15:16 Il y eut guerre entre Asa et Baescha, roi d'Israël, pendant toute leur vie."
+          }
+        },
+        {
+          "reference": "2 Chroniques 14:2-5",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14:2 Asa fit ce qui est bien et droit aux yeux de l'Eternel, son Dieu.\n14:3 Il fit disparaître les autels de l'étranger et les hauts lieux, il brisa les statues et abattit les idoles.\n14:4 Il ordonna à Juda de rechercher l'Eternel, le Dieu de ses pères, et de pratiquer la loi et les commandements.\n14:5 Il fit disparaître de toutes les villes de Juda les hauts lieux et les statues consacrées au soleil. Et le royaume fut en repos devant lui.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 14:2-5",
+          "context": {
+            "before": "14:1 Abija se coucha avec ses pères, et on l'enterra dans la ville de David. Et Asa, son fils, régna à sa place. De son temps, le pays fut en repos pendant dix ans.",
+            "after": "14:6 Il bâtit des villes fortes en Juda; car le pays fut tranquille et il n'y eut pas de guerre contre lui pendant ces années-là, parce que l'Eternel lui donna du repos.\n14:7 Il dit à Juda: Bâtissons ces villes, et entourons-les de murs, de tours, de portes et de barres; le pays est encore devant nous, car nous avons recherché l'Eternel, notre Dieu, nous l'avons recherché, et il nous a donné du repos de tous côtés. Ils bâtirent donc, et réussirent."
+          }
+        }
+      ],
+      "explanation": "Les récits peuvent distinguer les autels étrangers des autres hauts lieux, différer par leur portée géographique ou décrire des étapes différentes du règne. Ils semblent néanmoins diverger si on les lit comme des affirmations générales sur les réformes d'Asa."
+    }
+  },
+  "explanation": "The accounts may distinguish foreign altars from other high places, differ in geographic scope, or describe different stages of the reign. They nevertheless appear to disagree when read as general statements about Asa's reforms."
+}

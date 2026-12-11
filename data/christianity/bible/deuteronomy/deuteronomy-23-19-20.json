@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-deuteronomy-23-19-20-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "other-restrictions-and-discriminatory-rules"
+  ],
+  "description": "The law prohibits charging interest to a fellow Israelite but expressly permits charging it to a foreigner.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 23:19-20",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23:19 You shall not lend on interest to your brother: interest of money, interest of food, interest of anything that is lent on interest.\n23:20 You may charge a foreigner interest; but you shall not charge your brother interest, that the LORD your God may bless you in all that you put your hand to, in the land where you go in to possess it.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "23:17 There shall be no prostitute of the daughters of Israel, neither shall there be a sodomite of the sons of Israel.\n23:18 You shall not bring the hire of a prostitute, or the wages of a male prostitute, into the house of the LORD your God for any vow; for both of these are an abomination to the LORD your God.",
+        "after": "23:21 When you vow a vow to the LORD your God, you shall not be slack to pay it, for the LORD your God will surely require it of you; and it would be sin in you.\n23:22 But if you refrain from making a vow, it shall be no sin in you."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La loi interdit de prélever des intérêts auprès d'un compatriote israélite, mais l'autorise expressément auprès d'un étranger.",
+      "passages": [
+        {
+          "reference": "Deutéronome 23:19-20",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23:19 Tu n'exigeras de ton frère aucun intérêt ni pour argent, ni pour vivres, ni pour rien de ce qui se prête à intérêt.\n23:20 Tu pourras tirer un intérêt de l'étranger, mais tu n'en tireras point de ton frère, afin que l'Eternel, ton Dieu, te bénisse dans tout ce que tu entreprendras au pays dont tu vas entrer en possession.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 23:19-20",
+          "context": {
+            "before": "23:17 Il n'y aura aucune prostituée parmi les filles d'Israël, et il n'y aura aucun prostitué parmi les fils d'Israël.\n23:18 Tu n'apporteras point dans la maison de l'Eternel, ton Dieu, le salaire d'une prostituée ni le prix d'un chien, pour l'accomplissement d'un voeu quelconque; car l'un et l'autre sont en abomination à l'Eternel, ton Dieu.",
+            "after": "23:21 Si tu fais un voeu à l'Eternel, ton Dieu, tu ne tarderas point à l'accomplir: car l'Eternel, ton Dieu, t'en demanderait compte, et tu te chargerais d'un péché.\n23:22 Si tu t'abstiens de faire un voeu, tu ne commettras pas un péché."
+          }
+        }
+      ]
+    }
+  }
+}

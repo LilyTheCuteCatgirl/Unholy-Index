@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-mark-3-28-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "hell-and-eternal-punishment"
+  ],
+  "description": "Jesus identifies blasphemy against the Holy Spirit as an exception to forgiveness, describing eternal condemnation in WEB and an eternal sin in LSG. The immediate context concerns attributing his actions to an unclean spirit.",
+  "passages": [
+    {
+      "reference": "Mark 3:28-30",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:28 “Most certainly I tell you, all sins of the descendants of man will be forgiven, including their blasphemies with which they may blaspheme;\n3:29 but whoever may blaspheme against the Holy Spirit never has forgiveness, but is subject to eternal condemnation.”\n3:30 —because they said, “He has an unclean spirit.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Mark.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:26 If Satan has risen up against himself, and is divided, he can’t stand, but has an end.\n3:27 But no one can enter into the house of the strong man to plunder unless he first binds the strong man; then he will plunder his house.",
+        "after": "3:31 His mother and his brothers came, and standing outside, they sent to him, calling him.\n3:32 A multitude was sitting around him, and they told him, “Behold, your mother, your brothers, and your sisters are outside looking for you.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus présente le blasphème contre le Saint-Esprit comme une exception au pardon, parlant de condamnation éternelle dans la WEB et de péché éternel dans la LSG. Le contexte immédiat concerne l'attribution de ses actes à un esprit impur.",
+      "passages": [
+        {
+          "reference": "Marc 3:28-30",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:28 Je vous le dis en vérité, tous les péchés seront pardonnés aux fils des hommes, et les blasphèmes qu'ils auront proférés;\n3:29 mais quiconque blasphémera contre le Saint-Esprit n'obtiendra jamais de pardon: il est coupable d'un péché éternel.\n3:30 Jésus parla ainsi parce qu'ils disaient: Il est possédé d'un esprit impur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Mark.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 3:28-30",
+          "context": {
+            "before": "3:26 Si donc Satan se révolte contre lui-même, il est divisé, et il ne peut subsister, mais c'en est fait de lui.\n3:27 Personne ne peut entrer dans la maison d'un homme fort et piller ses biens, sans avoir auparavant lié cet homme fort; alors il pillera sa maison.",
+            "after": "3:31 Survinrent sa mère et ses frères, qui, se tenant dehors, l'envoyèrent appeler.\n3:32 La foule était assise autour de lui, et on lui dit: Voici, ta mère et tes frères sont dehors et te demandent."
+          }
+        }
+      ]
+    }
+  }
+}

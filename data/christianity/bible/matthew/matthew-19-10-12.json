@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-matthew-19-10-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "sexual-ethics"
+  ],
+  "description": "Jesus describes people who become eunuchs for the sake of the kingdom of heaven. The saying is often understood as a metaphor for voluntary celibacy rather than an instruction to physically harm oneself.",
+  "passages": [
+    {
+      "reference": "Matthew 19:10-12",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:10 His disciples said to him, “If this is the case of the man with his wife, it is not expedient to marry.”\n19:11 But he said to them, “Not all men can receive this saying, but those to whom it is given.\n19:12 For there are eunuchs who were born that way from their mother’s womb, and there are eunuchs who were made eunuchs by men; and there are eunuchs who made themselves eunuchs for the Kingdom of Heaven’s sake. He who is able to receive it, let him receive it.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:8 He said to them, “Moses, because of the hardness of your hearts, allowed you to divorce your wives, but from the beginning it has not been so.\n19:9 I tell you that whoever divorces his wife, except for sexual immorality, and marries another, commits adultery; and he who marries her when she is divorced commits adultery.”",
+        "after": "19:13 Then little children were brought to him that he should lay his hands on them and pray; and the disciples rebuked them.\n19:14 But Jesus said, “Allow the little children, and don’t forbid them to come to me; for the Kingdom of Heaven belongs to ones like these.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus évoque les personnes qui se font eunuques à cause du royaume des cieux. Cette parole est souvent comprise comme une métaphore du célibat volontaire plutôt que comme un ordre de se mutiler.",
+      "passages": [
+        {
+          "reference": "Matthieu 19:10-12",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:10 Ses disciples lui dirent: Si telle est la condition de l'homme à l'égard de la femme, il n'est pas avantageux de se marier.\n19:11 Il leur répondit: Tous ne comprennent pas cette parole, mais seulement ceux à qui cela est donné.\n19:12 Car il y a des eunuques qui le sont dès le ventre de leur mère; il y en a qui le sont devenus par les hommes; et il y en a qui se sont rendus tels eux-mêmes, à cause du royaume des cieux. Que celui qui peut comprendre comprenne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 19:10-12",
+          "context": {
+            "before": "19:8 Il leur répondit: C'est à cause de la dureté de votre coeur que Moïse vous a permis de répudier vos femmes; au commencement, il n'en était pas ainsi.\n19:9 Mais je vous dis que celui qui répudie sa femme, sauf pour infidélité, et qui en épouse une autre, commet un adultère.",
+            "after": "19:13 Alors on lui amena des petits enfants, afin qu'il leur imposât les mains et priât pour eux. Mais les disciples les repoussèrent.\n19:14 Et Jésus dit: Laissez les petits enfants, et ne les empêchez pas de venir à moi; car le royaume des cieux est pour ceux qui leur ressemblent."
+          }
+        }
+      ]
+    }
+  }
+}

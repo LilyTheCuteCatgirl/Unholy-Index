@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-revelation-20-1-7-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The apocalyptic vision depicts an angel binding Satan in an abyss for a thousand years, a first resurrection and a thousand-year reign with Christ before Satan is released. Interpretations differ over whether the millennium is literal or symbolic.",
+  "passages": [
+    {
+      "reference": "Revelation 20:1-7",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:1 I saw an angel coming down out of heaven, having the key of the abyss and a great chain in his hand.\n20:2 He seized the dragon, the old serpent, who is the devil and Satan, who deceives the whole inhabited earth, and bound him for a thousand years,\n20:3 and cast him into the abyss, and shut it and sealed it over him, that he should deceive the nations no more until the thousand years were finished. After this, he must be freed for a short time.\n20:4 I saw thrones, and they sat on them, and judgment was given to them. I saw the souls of those who had been beheaded for the testimony of Jesus and for the word of God, and such as didn’t worship the beast nor his image, and didn’t receive the mark on their forehead and on their hand. They lived and reigned with Christ for a thousand years.\n20:5 The rest of the dead didn’t live until the thousand years were finished. This is the first resurrection.\n20:6 Blessed and holy is he who has part in the first resurrection. Over these, the second death has no power, but they will be priests of God and of Christ, and will reign with him one thousand years.\n20:7 And after the thousand years, Satan will be released from his prison",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "20:8 and he will come out to deceive the nations which are in the four corners of the earth, Gog and Magog, to gather them together to the war, whose number is as the sand of the sea.\n20:9 They went up over the width of the earth and surrounded the camp of the saints and the beloved city. Fire came down out of heaven from God and devoured them."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La vision apocalyptique dépeint un ange enchaînant Satan dans un abîme pour mille ans, une première résurrection et un règne de mille ans avec le Christ avant la libération de Satan. Les interprétations divergent sur le caractère littéral ou symbolique du millénium.",
+      "passages": [
+        {
+          "reference": "Apocalypse 20:1-7",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:1 Puis je vis descendre du ciel un ange, qui avait la clef de l'abîme et une grande chaîne dans sa main.\n20:2 Il saisit le dragon, le serpent ancien, qui est le diable et Satan, et il le lia pour mille ans.\n20:3 Il le jeta dans l'abîme, ferma et scella l'entrée au-dessus de lui, afin qu'il ne séduisît plus les nations, jusqu'à ce que les mille ans fussent accomplis. Après cela, il faut qu'il soit délié pour un peu de temps.\n20:4 Et je vis des trônes; et à ceux qui s'y assirent fut donné le pouvoir de juger. Et je vis les âmes de ceux qui avaient été décapités à cause du témoignage de Jésus et à cause de la parole de Dieu, et de ceux qui n'avaient pas adoré la bête ni son image, et qui n'avaient pas reçu la marque sur leur front et sur leur main. Ils revinrent à la vie, et ils régnèrent avec Christ pendant mille ans.\n20:5 Les autres morts ne revinrent point à la vie jusqu'à ce que les mille ans fussent accomplis. C'est la première résurrection.\n20:6 Heureux et saints ceux qui ont part à la première résurrection! La seconde mort n'a point de pouvoir sur eux; mais ils seront sacrificateurs de Dieu et de Christ, et ils régneront avec lui pendant mille ans.\n20:7 Quand les mille ans seront accomplis, Satan sera relâché de sa prison.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 20:1-7",
+          "context": {
+            "after": "20:8 Et il sortira pour séduire les nations qui sont aux quatre coins de la terre, Gog et Magog, afin de les rassembler pour la guerre; leur nombre est comme le sable de la mer.\n20:9 Et ils montèrent sur la surface de la terre, et ils investirent le camp des saints et la ville bien-aimée. Mais un feu descendit du ciel, et les dévora."
+          }
+        }
+      ]
+    }
+  }
+}

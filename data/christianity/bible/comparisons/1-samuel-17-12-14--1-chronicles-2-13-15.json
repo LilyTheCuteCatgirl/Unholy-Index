@@ -1,0 +1,94 @@
+{
+  "id": "christianity-bible-1-samuel-17-12-14--1-chronicles-2-13-15-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "mathematical-error"
+  ],
+  "description": "Samuel describes Jesse as having eight sons with David the youngest; Chronicles lists David as the seventh son.",
+  "passages": [
+    {
+      "reference": "1 Samuel 17:12-14",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17:12 Now David was the son of that Ephrathite of Bethlehem Judah, whose name was Jesse; and he had eight sons. The man was an elderly old man in the days of Saul.\n17:13 The three oldest sons of Jesse had gone after Saul to the battle; and the names of his three sons who went to the battle were Eliab the firstborn, and next to him Abinadab, and the third Shammah.\n17:14 David was the youngest; and the three oldest followed Saul.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "17:10 The Philistine said, “I defy the armies of Israel today! Give me a man, that we may fight together!”\n17:11 When Saul and all Israel heard those words of the Philistine, they were dismayed and greatly afraid.",
+        "after": "17:15 Now David went back and forth from Saul to feed his father’s sheep at Bethlehem.\n17:16 The Philistine came near morning and evening, and presented himself forty days."
+      }
+    },
+    {
+      "reference": "1 Chronicles 2:13-15",
+      "book": "1 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:13 and Jesse became the father of his firstborn Eliab, Abinadab the second, Shimea the third,\n2:14 Nethanel the fourth, Raddai the fifth,\n2:15 Ozem the sixth, and David the seventh;",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:11 and Nahshon became the father of Salma, and Salma became the father of Boaz,\n2:12 and Boaz became the father of Obed, and Obed became the father of Jesse;",
+        "after": "2:16 and their sisters were Zeruiah and Abigail. The sons of Zeruiah: Abishai, Joab, and Asahel, three.\n2:17 Abigail bore Amasa; and the father of Amasa was Jether the Ishmaelite."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Samuel attribue huit fils à Isaï, dont David est le plus jeune ; les Chroniques présentent David comme le septième fils.",
+      "passages": [
+        {
+          "reference": "1 Samuel 17:12-14",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17:12 Or David était fils de cet Ephratien de Bethléhem de Juda, nommé Isaï, qui avait huit fils, et qui, du temps de Saül, était vieux, avancé en âge.\n17:13 Les trois fils aînés d'Isaï avaient suivi Saül à la guerre; le premier-né de ses trois fils qui étaient partis pour la guerre s'appelait Eliab, le second Abinadab, et le troisième Schamma.\n17:14 David était le plus jeune. Et lorsque les trois aînés eurent suivi Saül,",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Samuel 17:12-14",
+          "context": {
+            "before": "17:10 Le Philistin dit encore: Je jette en ce jour un défi à l'armée d'Israël! Donnez-moi un homme, et nous nous battrons ensemble.\n17:11 Saül et tout Israël entendirent ces paroles du Philistin, et ils furent effrayés et saisis d'une grande crainte.",
+            "after": "17:15 David s'en alla de chez Saül et revint à Bethléhem pour faire paître les brebis de son père.\n17:16 Le Philistin s'avançait matin et soir, et il se présenta pendant quarante jours."
+          }
+        },
+        {
+          "reference": "1 Chroniques 2:13-15",
+          "book": "1 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:13 Isaï engendra Eliab, son premier-né, Abinadab le second, Schimea le troisième,\n2:14 Nethaneel le quatrième, Raddaï le cinquième,\n2:15 Otsem le sixième, David le septième.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Chronicles 2:13-15",
+          "context": {
+            "before": "2:11 Nachschon engendra Salma. Salma engendra Boaz.\n2:12 Boaz engendra Obed. Obed engendra Isaï.",
+            "after": "2:16 Leurs soeurs étaient: Tseruja et Abigaïl. Fils de Tseruja: Abischaï, Joab et Asaël, trois.\n2:17 Abigaïl enfanta Amasa; le père d'Amasa fut Jéther, l'Ismaélite."
+          }
+        }
+      ],
+      "explanation": "Un frère omis, éventuellement mort sans descendance, pourrait expliquer une généalogie plus courte. Les textes ne donnent pas explicitement cette explication, de sorte que l'énumération reste apparemment divergente."
+    }
+  },
+  "explanation": "An omitted sibling, possibly one who died without descendants, could account for a shorter genealogy. The texts do not explicitly give that explanation, so the enumeration remains an apparent discrepancy."
+}

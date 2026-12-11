@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-joshua-24-19-21-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance",
+    "collective-punishment-and-divine-cruelty"
+  ],
+  "description": "Joshua warns the people that God will bring harm upon them and consume them if they abandon him to worship other gods.",
+  "passages": [
+    {
+      "reference": "Joshua 24:19-21",
+      "book": "Joshua",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24:19 Joshua said to the people, “You can’t serve the LORD, for he is a holy God. He is a jealous God. He will not forgive your disobedience nor your sins.\n24:20 If you forsake the LORD, and serve foreign gods, then he will turn and do you evil, and consume you, after he has done you good.”\n24:21 The people said to Joshua, “No, but we will serve the LORD.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Josh.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24:17 for it is the LORD our God who brought us and our fathers up out of the land of Egypt, from the house of bondage, and who did those great signs in our sight, and preserved us in all the way in which we went, and among all the peoples through the middle of whom we passed.\n24:18 The LORD drove out from before us all the peoples, even the Amorites who lived in the land. Therefore we also will serve the LORD; for he is our God.”",
+        "after": "24:22 Joshua said to the people, “You are witnesses against yourselves that you have chosen the LORD yourselves, to serve him.” They said, “We are witnesses.”\n24:23 “Now therefore put away the foreign gods which are among you, and incline your heart to the LORD, the God of Israel.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Josué avertit le peuple que Dieu lui fera du mal et le consumera s'il l'abandonne pour servir d'autres dieux.",
+      "passages": [
+        {
+          "reference": "Josué 24:19-21",
+          "book": "Josué",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24:19 Josué dit au peuple: Vous n'aurez pas la force de servir l'Eternel, car c'est un Dieu saint, c'est un Dieu jaloux; il ne pardonnera point vos transgressions et vos péchés.\n24:20 Lorsque vous abandonnerez l'Eternel et que vous servirez des dieux étrangers, il reviendra vous faire du mal, et il vous consumera après vous avoir fait du bien.\n24:21 Le peuple dit à Josué: Non! car nous servirons l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Josh.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Joshua 24:19-21",
+          "context": {
+            "before": "24:17 Car l'Eternel est notre Dieu; c'est lui qui nous a fait sortir du pays d'Egypte, de la maison de servitude, nous et nos pères; c'est lui qui a opéré sous nos yeux ces grands prodiges, et qui nous a gardés pendant toute la route que nous avons suivie et parmi tous les peuples au milieu desquels nous avons passé.\n24:18 Il a chassé devant nous tous les peuples, et les Amoréens qui habitaient ce pays. Nous aussi, nous servirons l'Eternel, car il est notre Dieu.",
+            "after": "24:22 Josué dit au peuple: Vous êtes témoins contre vous-mêmes que c'est vous qui avez choisi l'Eternel pour le servir. Ils répondirent: Nous en sommes témoins.\n24:23 Otez donc les dieux étrangers qui sont au milieu de vous, et tournez votre coeur vers l'Eternel, le Dieu d'Israël."
+          }
+        }
+      ]
+    }
+  }
+}

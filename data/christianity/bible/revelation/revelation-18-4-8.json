@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-revelation-18-4-8-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
+  "description": "An apocalyptic voice calls for Babylon to be repaid double and depicts divine judgment involving torment, famine and fire. Babylon is a personified city in a vision, not a literal woman to be harmed.",
+  "passages": [
+    {
+      "reference": "Revelation 18:4-8",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18:4 I heard another voice from heaven, saying, “Come out of her, my people, that you have no participation in her sins, and that you don’t receive of her plagues,\n18:5 for her sins have reached to the sky, and God has remembered her iniquities.\n18:6 Return to her just as she returned, and repay her double as she did, and according to her works. In the cup which she mixed, mix to her double.\n18:7 However much she glorified herself and grew wanton, so much give her of torment and mourning. For she says in her heart, ‘I sit a queen, and am no widow, and will in no way see mourning.’\n18:8 Therefore in one day her plagues will come: death, mourning, and famine; and she will be utterly burned with fire, for the Lord God who has judged her is strong.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18:2 He cried with a mighty voice, saying, “Fallen, fallen is Babylon the great, and she has become a habitation of demons, a prison of every unclean spirit, and a prison of every unclean and hated bird!\n18:3 For all the nations have drunk of the wine of the wrath of her sexual immorality, the kings of the earth committed sexual immorality with her, and the merchants of the earth grew rich from the abundance of her luxury.”",
+        "after": "18:9 The kings of the earth who committed sexual immorality and lived wantonly with her will weep and wail over her, when they look at the smoke of her burning,\n18:10 standing far away for the fear of her torment, saying, ‘Woe, woe, the great city, Babylon, the strong city! For your judgment has come in one hour.’"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une voix apocalyptique appelle à rendre à Babylone le double de ses actes et dépeint un jugement divin marqué par les tourments, la famine et le feu. Babylone est une ville personnifiée dans une vision, non une femme réelle à laquelle faire du mal.",
+      "passages": [
+        {
+          "reference": "Apocalypse 18:4-8",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18:4 Et j'entendis du ciel une autre voix qui disait: Sortez du milieu d'elle, mon peuple, afin que vous ne participiez point à ses péchés, et que vous n'ayez point de part à ses fléaux.\n18:5 Car ses péchés se sont accumulés jusqu'au ciel, et Dieu s'est souvenu de ses iniquités.\n18:6 Payez-la comme elle a payé, et rendez-lui au double selon ses oeuvres. Dans la coupe où elle a versé, versez-lui au double.\n18:7 Autant elle s'est glorifiée et plongée dans le luxe, autant donnez-lui de tourment et de deuil. Parce qu'elle dit en son coeur: Je suis assise en reine, je ne suis point veuve, et je ne verrai point de deuil!\n18:8 A cause de cela, en un même jour, ses fléaux arriveront, la mort, le deuil et la famine, et elle sera consumée par le feu. Car il est puissant, le Seigneur Dieu qui l'a jugée.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 18:4-8",
+          "context": {
+            "before": "18:2 Il cria d'une voix forte, disant: Elle est tombée, elle est tombée, Babylone la grande! Elle est devenue une habitation de démons, un repaire de tout esprit impur, un repaire de tout oiseau impur et odieux,\n18:3 parce que toutes les nations ont bu du vin de la fureur de son impudicité, et que les rois de la terre se sont livrés avec elle à l'impudicité, et que les marchands de la terre se sont enrichis par la puissance de son luxe.",
+            "after": "18:9 Et tous les rois de la terre, qui se sont livrés avec elle à l'impudicité et au luxe, pleureront et se lamenteront à cause d'elle, quand ils verront la fumée de son embrasement.\n18:10 Se tenant éloignés, dans la crainte de son tourment, ils diront: Malheur! malheur! La grande ville, Babylone, la ville puissante! En une seule heure est venu ton jugement!"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-mark-4-10-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "deception-and-moral-double-standards"
+  ],
+  "description": "Jesus explains that the mystery of the kingdom is given to insiders, while outsiders receive parables in terms that connect their lack of understanding with not turning and receiving forgiveness. Interpretations differ on whether this describes an intended result or a prophetic consequence.",
+  "passages": [
+    {
+      "reference": "Mark 4:10-12",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:10 When he was alone, those who were around him with the twelve asked him about the parables.\n4:11 He said to them, “To you is given the mystery of God’s Kingdom, but to those who are outside, all things are done in parables,\n4:12 that ‘seeing they may see and not perceive, and hearing they may hear and not understand, lest perhaps they should turn again, and their sins should be forgiven them.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Mark.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:8 Others fell into the good ground and yielded fruit, growing up and increasing. Some produced thirty times, some sixty times, and some one hundred times as much.”\n4:9 He said, “Whoever has ears to hear, let him hear.”",
+        "after": "4:13 He said to them, “Don’t you understand this parable? How will you understand all of the parables?\n4:14 The farmer sows the word."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus explique que le mystère du royaume est donné aux initiés, tandis que les autres reçoivent des paraboles dont l'incompréhension est associée à l'absence de conversion et de pardon. Les interprétations divergent sur la question de savoir s'il s'agit d'un but recherché ou d'une conséquence prophétique.",
+      "passages": [
+        {
+          "reference": "Marc 4:10-12",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:10 Lorsqu'il fut en particulier, ceux qui l'entouraient avec les douze l'interrogèrent sur les paraboles.\n4:11 Il leur dit: C'est à vous qu'a été donné le mystère du royaume de Dieu; mais pour ceux qui sont dehors tout se passe en paraboles,\n4:12 afin qu'en voyant ils voient et n'aperçoivent point, et qu'en entendant ils entendent et ne comprennent point, de peur qu'ils ne se convertissent, et que les péchés ne leur soient pardonnés.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Mark.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 4:10-12",
+          "context": {
+            "before": "4:8 Une autre partie tomba dans la bonne terre: elle donna du fruit qui montait et croissait, et elle rapporta trente, soixante, et cent pour un.\n4:9 Puis il dit: Que celui qui a des oreilles pour entendre entende.",
+            "after": "4:13 Il leur dit encore: Vous ne comprenez pas cette parabole? Comment donc comprendrez-vous toutes les paraboles?\n4:14 Le semeur sème la parole."
+          }
+        }
+      ]
+    }
+  }
+}

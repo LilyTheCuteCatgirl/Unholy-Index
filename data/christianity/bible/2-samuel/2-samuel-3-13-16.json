@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-2-samuel-3-13-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "women-rights",
+    "sexual-slavery-forced-marriage-and-sexual-violence"
+  ],
+  "description": "David demands Michal's return as part of a political agreement; she is taken from her husband, who follows weeping. Her own wishes are not recorded.",
+  "passages": [
+    {
+      "reference": "2 Samuel 3:13-16",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:13 David said, “Good. I will make a treaty with you, but one thing I require of you. That is, you will not see my face unless you first bring Michal, Saul’s daughter, when you come to see my face.”\n3:14 David sent messengers to Ishbosheth, Saul’s son, saying, “Deliver me my wife Michal, whom I was given to marry for one hundred foreskins of the Philistines.”\n3:15 Ishbosheth sent and took her from her husband, Paltiel the son of Laish.\n3:16 Her husband went with her, weeping as he went, and followed her to Bahurim. Then Abner said to him, “Go! Return!” and he returned.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:11 He could not answer Abner another word, because he was afraid of him.\n3:12 Abner sent messengers to David on his behalf, saying, “Whose is the land?” and saying, “Make your alliance with me, and behold, my hand will be with you to bring all Israel around to you.”",
+        "after": "3:17 Abner had communication with the elders of Israel, saying, “In times past, you sought for David to be king over you.\n3:18 Now then do it! For the LORD has spoken of David, saying, ‘By the hand of my servant David, I will save my people Israel out of the hand of the Philistines, and out of the hand of all their enemies.’”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "David exige le retour de Mical dans le cadre d'un accord politique ; elle est enlevée à son mari, qui la suit en pleurant. Ses propres souhaits ne sont pas rapportés.",
+      "passages": [
+        {
+          "reference": "2 Samuel 3:13-16",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:13 Il répondit: Bien! je ferai alliance avec toi; mais je te demande une chose, c'est que tu ne voies point ma face, à moins que tu n'amènes d'abord Mical, fille de Saül, en venant auprès de moi.\n3:14 Et David envoya des messagers à Isch-Boscheth, fils de Saül, pour lui dire: Donne-moi ma femme Mical, que j'ai fiancée pour cent prépuces de Philistins.\n3:15 Isch-Boscheth la fit prendre chez son mari Palthiel, fils de Laïsch.\n3:16 Et son mari la suivit en pleurant jusqu'à Bachurim. Alors Abner lui dit: Va, retourne-t'en! Et il s'en retourna.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 3:13-16",
+          "context": {
+            "before": "3:11 Isch-Boscheth n'osa pas répliquer un seul mot à Abner, parce qu'il le craignait.\n3:12 Abner envoya des messagers à David pour lui dire de sa part: A qui est le pays? Fais alliance avec moi, et voici, ma main t'aidera pour tourner vers toi tout Israël.",
+            "after": "3:17 Abner eut un entretien avec les anciens d'Israël, et leur dit: Vous désiriez autrefois d'avoir David pour roi;\n3:18 tablissez-le maintenant, car l'Eternel a dit de lui: C'est par David, mon serviteur, que je délivrerai mon peuple d'Israël de la main des Philistins et de la main de tous ses ennemis."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "christianity-bible-genesis-50-12-13--acts-7-15-16-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "contradictory-account"
+  ],
+  "description": "Genesis places Jacob's burial in Abraham's cave at Machpelah, whereas Stephen's speech speaks of burial at Shechem in a tomb purchased from Hamor's sons.",
+  "passages": [
+    {
+      "reference": "Genesis 50:12-13",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "50:12 His sons did to him just as he commanded them,\n50:13 for his sons carried him into the land of Canaan, and buried him in the cave of the field of Machpelah, which Abraham bought with the field, as a possession for a burial site, from Ephron the Hittite, near Mamre.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "50:10 They came to the threshing floor of Atad, which is beyond the Jordan, and there they lamented with a very great and severe lamentation. He mourned for his father seven days.\n50:11 When the inhabitants of the land, the Canaanites, saw the mourning in the floor of Atad, they said, “This is a grievous mourning by the Egyptians.” Therefore its name was called Abel Mizraim, which is beyond the Jordan.",
+        "after": "50:14 Joseph returned into Egypt—he, and his brothers, and all that went up with him to bury his father, after he had buried his father.\n50:15 When Joseph’s brothers saw that their father was dead, they said, “It may be that Joseph will hate us, and will fully pay us back for all the evil which we did to him.”"
+      }
+    },
+    {
+      "reference": "Acts 7:15-16",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:15 Jacob went down into Egypt and he died, himself and our fathers;\n7:16 and they were brought back to Shechem and laid in the tomb that Abraham bought for a price in silver from the children of Hamor of Shechem.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:13 On the second time Joseph was made known to his brothers, and Joseph’s family was revealed to Pharaoh.\n7:14 Joseph sent and summoned Jacob his father and all his relatives, seventy-five souls.",
+        "after": "7:17 “But as the time of the promise came close which God had sworn to Abraham, the people grew and multiplied in Egypt,\n7:18 until there arose a different king who didn’t know Joseph."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La Genèse situe la sépulture de Jacob dans la caverne d'Abraham à Macpéla, tandis que le discours d'Étienne évoque une sépulture à Sichem dans un tombeau acheté aux fils d'Hémor.",
+      "passages": [
+        {
+          "reference": "Genèse 50:12-13",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "50:12 C'est ainsi que les fils de Jacob exécutèrent les ordres de leur père.\n50:13 Ils le transportèrent au pays de Canaan, et l'enterrèrent dans la caverne du champ de Macpéla, qu'Abraham avait achetée d'Ephron, le Héthien, comme propriété sépulcrale, et qui est vis-à-vis de Mamré.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 50:12-13",
+          "context": {
+            "before": "50:10 Arrivés à l'aire d'Athad, qui est au delà du Jourdain, ils firent entendre de grandes et profondes lamentations; et Joseph fit en l'honneur de son père un deuil de sept jours.\n50:11 Les habitants du pays, les Cananéens, furent témoins de ce deuil dans l'aire d'Athad, et ils dirent: Voilà un grand deuil parmi les Egyptiens! C'est pourquoi l'on a donné le nom d'Abel-Mitsraïm à cette aire qui est au delà du Jourdain.",
+            "after": "50:14 Joseph, après avoir enterré son père, retourna en Egypte, avec ses frères et tous ceux qui étaient montés avec lui pour enterrer son père.\n50:15 Quand les frères de Joseph virent que leur père était mort, ils dirent: Si Joseph nous prenait en haine, et nous rendait tout le mal que nous lui avons fait!"
+          }
+        },
+        {
+          "reference": "Actes 7:15-16",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:15 Jacob descendit en Egypte, où il mourut, ainsi que nos pères;\n7:16 et ils furent transportés à Sichem, et déposés dans le sépulcre qu'Abraham avait acheté, à prix d'argent, des fils d'Hémor, père de Sichem.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 7:15-16",
+          "context": {
+            "before": "7:13 Et la seconde fois, Joseph fut reconnu par ses frères, et Pharaon sut de quelle famille il était.\n7:14 Puis Joseph envoya chercher son père Jacob, et toute sa famille, composée de soixante-quinze personnes.",
+            "after": "7:17 Le temps approchait où devait s'accomplir la promesse que Dieu avait faite à Abraham, et le peuple s'accrut et se multiplia en Egypte,\n7:18 jusqu'à ce que parut un autre roi, qui n'avait pas connu Joseph."
+          }
+        }
+      ],
+      "explanation": "Le pluriel des Actes pourrait viser surtout les patriarches autres que Jacob, ou condenser plusieurs traditions funéraires ; la Genèse nomme explicitement le lieu et le vendeur du tombeau de Jacob. Si le discours inclut Jacob, il diverge du récit de la Genèse."
+    }
+  },
+  "explanation": "The plural in Acts might refer chiefly to the ancestors other than Jacob, or compress separate burial traditions; Genesis explicitly names the location and seller for Jacob's tomb. Read as including Jacob, the speech conflicts with the Genesis account."
+}

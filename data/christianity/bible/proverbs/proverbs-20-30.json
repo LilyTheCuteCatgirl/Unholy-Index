@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-proverbs-20-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "The proverb depicts painful blows and wounds as cleansing wrongdoing, using corporal punishment as a positive image of moral correction.",
+  "passages": [
+    {
+      "reference": "Proverbs 20:30",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "Wounding blows cleanse away evil, and beatings purge the innermost parts.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:28 Love and faithfulness keep the king safe. His throne is sustained by love.\n20:29 The glory of young men is their strength. The splendor of old men is their gray hair."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le proverbe présente les coups douloureux et les blessures comme purifiant du mal, faisant du châtiment corporel une image positive de la correction morale.",
+      "passages": [
+        {
+          "reference": "Proverbes 20:30",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Les plaies d'une blessure sont un remède pour le méchant; De même les coups qui pénètrent jusqu'au fond des entrailles.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Proverbs 20:30",
+          "context": {
+            "before": "20:28 La bonté et la fidélité gardent le roi, Et il soutient son trône par la bonté.\n20:29 La force est la gloire des jeunes gens, Et les cheveux blancs sont l'ornement des vieillards."
+          }
+        }
+      ]
+    }
+  }
+}

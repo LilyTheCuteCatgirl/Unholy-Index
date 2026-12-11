@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-1-samuel-25-37-39-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
+  "description": "The narrative attributes Nabal's death to God, and David praises God for vindicating him against Nabal's insults before proposing marriage to Abigail.",
+  "passages": [
+    {
+      "reference": "1 Samuel 25:37-39",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25:37 In the morning, when the wine had gone out of Nabal, his wife told him these things; and his heart died within him, and he became as a stone.\n25:38 About ten days later, the LORD struck Nabal, so that he died.\n25:39 When David heard that Nabal was dead, he said, “Blessed is the LORD, who has pleaded the cause of my reproach from the hand of Nabal, and has kept back his servant from evil. The LORD has returned the evildoing of Nabal on his own head.” David sent and spoke concerning Abigail, to take her to himself as wife.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25:35 So David received from her hand that which she had brought him. Then he said to her, “Go up in peace to your house. Behold, I have listened to your voice and have granted your request.”\n25:36 Abigail came to Nabal; and behold, he held a feast in his house like the feast of a king. Nabal’s heart was merry within him, for he was very drunk. Therefore she told him nothing until the morning light.",
+        "after": "25:40 When David’s servants had come to Abigail to Carmel, they spoke to her, saying, “David has sent us to you, to take you to him as wife.”\n25:41 She arose and bowed herself with her face to the earth, and said, “Behold, your servant is a servant to wash the feet of the servants of my lord.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le récit attribue la mort de Nabal à Dieu, et David bénit Dieu pour l'avoir vengé des outrages de Nabal avant de proposer le mariage à Abigaïl.",
+      "passages": [
+        {
+          "reference": "1 Samuel 25:37-39",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25:37 Mais le matin, l'ivresse de Nabal s'étant dissipée, sa femme lui raconta ce qui s'était passé. Le coeur de Nabal reçut un coup mortel, et devint comme une pierre.\n25:38 Environ dix jours après, l'Eternel frappa Nabal, et il mourut.\n25:39 David apprit que Nabal était mort, et il dit: Béni soit l'Eternel, qui a défendu ma cause dans l'outrage que m'a fait Nabal, et qui a empêché son serviteur de faire le mal! L'Eternel a fait retomber la méchanceté de Nabal sur sa tête. David envoya proposer à Abigaïl de devenir sa femme.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Samuel 25:37-39",
+          "context": {
+            "before": "25:35 Et David prit de la main d'Abigaïl ce qu'elle lui avait apporté, et lui dit: Monte en paix dans ta maison; vois, j'ai écouté ta voix, et je t'ai favorablement accueillie.\n25:36 Abigaïl arriva auprès de Nabal. Et voici, il faisait dans sa maison un festin comme un festin de roi; il avait le coeur joyeux, et il était complètement dans l'ivresse. Elle ne lui dit aucune chose, petite ou grande, jusqu'à la lumière du matin.",
+            "after": "25:40 Les serviteurs de David arrivèrent chez Abigaïl à Carmel, et lui parlèrent ainsi: David nous a envoyés vers toi, afin de te prendre pour sa femme.\n25:41 Elle se leva, se prosterna le visage contre terre, et dit: Voici, ta servante sera une esclave pour laver les pieds des serviteurs de mon seigneur."
+          }
+        }
+      ]
+    }
+  }
+}

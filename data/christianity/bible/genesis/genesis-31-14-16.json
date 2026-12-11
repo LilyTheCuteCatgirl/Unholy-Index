@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-genesis-31-14-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "women-rights"
+  ],
+  "description": "Rachel and Leah describe their father as having sold them and consumed their money, illustrating the treatment of daughters as economic assets. They themselves criticize his conduct.",
+  "passages": [
+    {
+      "reference": "Genesis 31:14-16",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "31:14 Rachel and Leah answered him, “Is there yet any portion or inheritance for us in our father’s house?\n31:15 Aren’t we considered as foreigners by him? For he has sold us, and has also used up our money.\n31:16 For all the riches which God has taken away from our father are ours and our children’s. Now then, whatever God has said to you, do.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "31:12 He said, ‘Now lift up your eyes, and behold, all the male goats which leap on the flock are streaked, speckled, and grizzled, for I have seen all that Laban does to you.\n31:13 I am the God of Bethel, where you anointed a pillar, where you vowed a vow to me. Now arise, get out from this land, and return to the land of your birth.’”",
+        "after": "31:17 Then Jacob rose up, and set his sons and his wives on the camels,\n31:18 and he took away all his livestock, and all his possessions which he had gathered, including the livestock which he had gained in Paddan Aram, to go to Isaac his father, to the land of Canaan."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rachel et Léa déclarent que leur père les a vendues et a dépensé leur argent, illustrant le traitement des filles comme des biens économiques. Elles dénoncent elles-mêmes sa conduite.",
+      "passages": [
+        {
+          "reference": "Genèse 31:14-16",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "31:14 Rachel et Léa répondirent, et lui dirent: Avons-nous encore une part et un héritage dans la maison de notre père?\n31:15 Ne sommes-nous pas regardées par lui comme des étrangères, puisqu'il nous a vendues, et qu'il a mangé notre argent?\n31:16 Toute la richesse que Dieu a ôtée à notre père appartient à nous et à nos enfants. Fais maintenant tout ce que Dieu t'a dit.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 31:14-16",
+          "context": {
+            "before": "31:12 Il dit: Lève les yeux, et regarde: tous les boucs qui couvrent les brebis sont rayés, tachetés et marquetés; car j'ai vu tout ce que te fait Laban.\n31:13 Je suis le Dieu de Béthel, où tu as oint un monument, où tu m'as fait un voeu. Maintenant, lève-toi, sors de ce pays, et retourne au pays de ta naissance.",
+            "after": "31:17 Jacob se leva, et il fit monter ses enfants et ses femmes sur les chameaux.\n31:18 Il emmena tout son troupeau et tous les biens qu'il possédait, le troupeau qui lui appartenait, qu'il avait acquis à Paddan-Aram; et il s'en alla vers Isaac, son père, au pays de Canaan."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "christianity-bible-2-samuel-8-13-14--1-chronicles-18-12-13-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "contradictory-account"
+  ],
+  "description": "Samuel credits David with a victory in the Valley of Salt, while Chronicles credits Abishai; WEB also differs on the identity of the defeated people.",
+  "passages": [
+    {
+      "reference": "2 Samuel 8:13-14",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:13 David earned a reputation when he returned from striking down eighteen thousand men of the Syrians in the Valley of Salt.\n8:14 He put garrisons in Edom. Throughout all Edom, he put garrisons, and all the Edomites became servants to David. The LORD gave victory to David wherever he went.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:11 King David also dedicated these to the LORD, with the silver and gold that he dedicated of all the nations which he subdued—\n8:12 of Syria, of Moab, of the children of Ammon, of the Philistines, of Amalek, and of the plunder of Hadadezer, son of Rehob, king of Zobah.",
+        "after": "8:15 David reigned over all Israel; and David executed justice and righteousness for all his people.\n8:16 Joab the son of Zeruiah was over the army, Jehoshaphat the son of Ahilud was recorder,"
+      }
+    },
+    {
+      "reference": "1 Chronicles 18:12-13",
+      "book": "1 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18:12 Moreover Abishai the son of Zeruiah struck eighteen thousand of the Edomites in the Valley of Salt.\n18:13 He put garrisons in Edom; and all the Edomites became servants to David. The LORD gave victory to David wherever he went.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18:10 he sent Hadoram his son to King David to greet him and to bless him, because he had fought against Hadadezer and struck him (for Hadadezer had wars with Tou); and he had with him all kinds of vessels of gold and silver and bronze.\n18:11 King David also dedicated these to the LORD, with the silver and the gold that he carried away from all the nations: from Edom, from Moab, from the children of Ammon, from the Philistines, and from Amalek.",
+        "after": "18:14 David reigned over all Israel; and he executed justice and righteousness for all his people.\n18:15 Joab the son of Zeruiah was over the army; Jehoshaphat the son of Ahilud was recorder;"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Samuel attribue à David une victoire dans la vallée du sel, tandis que les Chroniques l'attribuent à Abischaï ; la WEB diverge également sur l'identité du peuple vaincu.",
+      "passages": [
+        {
+          "reference": "2 Samuel 8:13-14",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:13 Au retour de sa victoire sur les Syriens, David se fit encore un nom, en battant dans la vallée du sel dix-huit mille Edomites.\n8:14 Il mit des garnisons dans Edom, il mit des garnisons dans tout Edom. Et tout Edom fut assujetti à David. L'Eternel protégeait David partout où il allait.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 8:13-14",
+          "context": {
+            "before": "8:11 Le roi David les consacra à l'Eternel, comme il avait déjà consacré l'argent et l'or pris sur toutes les nations qu'il avait vaincues,\n8:12 sur la Syrie, sur Moab, sur les fils d'Ammon, sur les Philistins, sur Amalek, et sur le butin d'Hadadézer, fils de Rehob, roi de Tsoba.",
+            "after": "8:15 David régna sur Israël, et il faisait droit et justice à tout son peuple.\n8:16 Joab, fils de Tseruja, commandait l'armée; Josaphat, fils d'Achilud, était archiviste;"
+          }
+        },
+        {
+          "reference": "1 Chroniques 18:12-13",
+          "book": "1 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18:12 Abischaï, fils de Tseruja, battit dans la vallée du sel dix-huit mille Edomites.\n18:13 Il mit des garnisons dans Edom, et tout Edom fut assujetti à David. L'Eternel protégeait David partout où il allait.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Chronicles 18:12-13",
+          "context": {
+            "before": "18:10 et il envoya Hadoram, son fils, vers le roi David, pour le saluer, et pour le féliciter d'avoir attaqué Hadarézer et de l'avoir battu. Car Thohu était en guerre avec Hadarézer. Il envoya aussi toutes sortes de vases d'or, d'argent et d'airain.\n18:11 Le roi David les consacra à l'Eternel, avec l'argent et l'or qu'il avait pris sur toutes les nations, sur Edom, sur Moab, sur les fils d'Ammon, sur les Philistins et sur Amalek.",
+            "after": "18:14 David régna sur tout Israël, et il faisait droit et justice à tout son peuple.\n18:15 Joab, fils de Tseruja, commandait l'armée; Josaphat, fils d'Achilud, était archiviste;"
+          }
+        }
+      ],
+      "explanation": "Un roi peut être crédité de la victoire de son général. Dans la WEB, Samuel nomme les Syriens et les Chroniques les Édomites ; dans la LSG, Samuel nomme aussi les Édomites pour cette bataille, après une victoire sur les Syriens. La divergence ethnique dépend donc de la version, et l'attribution peut plausiblement être conciliée."
+    }
+  },
+  "explanation": "A king may be credited with his general's victory. WEB Samuel names Syrians, whereas WEB Chronicles names Edomites; LSG Samuel names Edomites for this battle too, after a victory over Syrians. The ethnic discrepancy is therefore translation-sensitive, and the attribution can plausibly be harmonized."
+}

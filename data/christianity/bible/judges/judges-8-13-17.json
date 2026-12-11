@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-judges-8-13-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments",
+    "warfare-genocide-and-mass-killing"
+  ],
+  "description": "Gideon retaliates against Succoth for refusing supplies and destroys Penuel's tower, killing the city's men. The account narrates the retaliation rather than issuing a general command.",
+  "passages": [
+    {
+      "reference": "Judges 8:13-17",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:13 Gideon the son of Joash returned from the battle from the ascent of Heres.\n8:14 He caught a young man of the men of Succoth, and inquired of him; and he described for him the princes of Succoth, and its elders, seventy-seven men.\n8:15 He came to the men of Succoth, and said, “See Zebah and Zalmunna, concerning whom you taunted me, saying, ‘Are the hands of Zebah and Zalmunna now in your hand, that we should give bread to your men who are weary?’”\n8:16 He took the elders of the city, and thorns of the wilderness and briers, and with them he taught the men of Succoth.\n8:17 He broke down the tower of Penuel, and killed the men of the city.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Judg.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:11 Gideon went up by the way of those who lived in tents on the east of Nobah and Jogbehah, and struck the army; for the army felt secure.\n8:12 Zebah and Zalmunna fled and he pursued them. He took the two kings of Midian, Zebah and Zalmunna, and confused all the army.",
+        "after": "8:18 Then he said to Zebah and Zalmunna, “What kind of men were they whom you killed at Tabor?” They answered, “They were like you. They all resembled the children of a king.”\n8:19 He said, “They were my brothers, the sons of my mother. As the LORD lives, if you had saved them alive, I would not kill you.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Gédéon se venge de Succoth pour son refus de ravitaillement et détruit la tour de Penuel, tuant les hommes de la ville. Le récit relate ces représailles sans en faire un ordre général.",
+      "passages": [
+        {
+          "reference": "Juges 8:13-17",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:13 Gédéon, fils de Joas, revint de la bataille par la montée de Hérès.\n8:14 Il saisit d'entre les gens de Succoth un jeune homme qu'il interrogea, et qui lui mit par écrit les noms des chefs et des anciens de Succoth, soixante-dix-sept hommes.\n8:15 Puis il vint auprès des gens de Succoth, et dit: Voici Zébach et Tsalmunna, au sujet desquels vous m'avez insulté, en disant: La main de Zébach et de Tsalmunna est-elle déjà en ton pouvoir, pour que nous donnions du pain à tes hommes fatigués?\n8:16 Et il prit les anciens de la ville, et châtia les gens de Succoth avec des épines du désert et avec des chardons.\n8:17 Il renversa aussi la tour de Penuel, et tua les gens de la ville.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Judg.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 8:13-17",
+          "context": {
+            "before": "8:11 Gédéon monta par le chemin de ceux qui habitent sous les tentes, à l'orient de Nobach et de Jogbeha, et il battit l'armée qui se croyait en sûreté.\n8:12 Zébach et Tsalmunna prirent la fuite; Gédéon les poursuivit, il s'empara des deux rois de Madian, Zébach et Tsalmunna, et il mit en déroute toute l'armée.",
+            "after": "8:18 Il dit à Zébach et à Tsalmunna: Comment étaient les hommes que vous avez tués au Thabor? Ils répondirent: Ils étaient comme toi, chacun avait l'air d'un fils de roi.\n8:19 Il dit: C'étaient mes frères, fils de ma mère. L'Eternel est vivant! si vous les eussiez laissés vivre, je ne vous tuerais pas."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-8-1-5-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The flood narrative describes the closing of the fountains of the deep and windows of the sky, followed by the waters covering even mountain peaks gradually receding.",
+  "passages": [
+    {
+      "reference": "Genesis 8:1-5",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:1 God remembered Noah, all the animals, and all the livestock that were with him in the ship; and God made a wind to pass over the earth. The waters subsided.\n8:2 The deep’s fountains and the sky’s windows were also stopped, and the rain from the sky was restrained.\n8:3 The waters continually receded from the earth. After the end of one hundred fifty days the waters receded.\n8:4 The ship rested in the seventh month, on the seventeenth day of the month, on Ararat’s mountains.\n8:5 The waters receded continually until the tenth month. In the tenth month, on the first day of the month, the tops of the mountains were visible.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "8:6 At the end of forty days, Noah opened the window of the ship which he had made,\n8:7 and he sent out a raven. It went back and forth, until the waters were dried up from the earth."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le récit du déluge décrit la fermeture des sources de l'abîme et des écluses du ciel, puis le retrait progressif des eaux qui recouvraient même les sommets.",
+      "passages": [
+        {
+          "reference": "Genèse 8:1-5",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:1 Dieu se souvint de Noé, de tous les animaux et de tout le bétail qui étaient avec lui dans l'arche; et Dieu fit passer un vent sur la terre, et les eaux s'apaisèrent.\n8:2 Les sources de l'abîme et les écluses des cieux furent fermées, et la pluie ne tomba plus du ciel.\n8:3 Les eaux se retirèrent de dessus la terre, s'en allant et s'éloignant, et les eaux diminuèrent au bout de cent cinquante jours.\n8:4 Le septième mois, le dix-septième jour du mois, l'arche s'arrêta sur les montagnes d'Ararat.\n8:5 Les eaux allèrent en diminuant jusqu'au dixième mois. Le dixième mois, le premier jour du mois, apparurent les sommets des montagnes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 8:1-5",
+          "context": {
+            "after": "8:6 Au bout de quarante jours, Noé ouvrit la fenêtre qu'il avait faite à l'arche.\n8:7 Il lâcha le corbeau, qui sortit, partant et revenant, jusqu'à ce que les eaux eussent séché sur la terre."
+          }
+        }
+      ]
+    }
+  }
+}

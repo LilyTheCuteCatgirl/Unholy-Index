@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-1-kings-16-8-13-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty",
+    "warfare-genocide-and-mass-killing"
+  ],
+  "description": "Zimri destroys Baasha's household, including relatives and friends, and the narrator links this collective retaliation to a divine prophecy concerning the rulers' sins.",
+  "passages": [
+    {
+      "reference": "1 Kings 16:8-13",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:8 In the twenty-sixth year of Asa king of Judah, Elah the son of Baasha began to reign over Israel in Tirzah for two years.\n16:9 His servant Zimri, captain of half his chariots, conspired against him. Now he was in Tirzah, drinking himself drunk in the house of Arza, who was over the household in Tirzah;\n16:10 and Zimri went in and struck him and killed him in the twenty-seventh year of Asa king of Judah, and reigned in his place.\n16:11 When he began to reign, as soon as he sat on his throne, he attacked all the house of Baasha. He didn’t leave him a single one who urinates on a wall among his relatives or his friends.\n16:12 Thus Zimri destroyed all the house of Baasha, according to the LORD’s word which he spoke against Baasha by Jehu the prophet,\n16:13 for all the sins of Baasha, and the sins of Elah his son, which they sinned and with which they made Israel to sin, to provoke the LORD, the God of Israel, to anger with their vanities.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16:6 Baasha slept with his fathers, and was buried in Tirzah; and Elah his son reigned in his place.\n16:7 Moreover the LORD’s word came by the prophet Jehu the son of Hanani against Baasha and against his house, both because of all the evil that he did in the LORD’s sight, to provoke him to anger with the work of his hands, in being like the house of Jeroboam, and because he struck him.",
+        "after": "16:14 Now the rest of the acts of Elah, and all that he did, aren’t they written in the book of the chronicles of the kings of Israel?\n16:15 In the twenty-seventh year of Asa king of Judah, Zimri reigned seven days in Tirzah. Now the people were encamped against Gibbethon, which belonged to the Philistines."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Zimri détruit la maison de Baescha, y compris ses proches et amis, et le narrateur relie ces représailles collectives à une prophétie divine concernant les péchés des dirigeants.",
+      "passages": [
+        {
+          "reference": "1 Rois 16:8-13",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:8 La vingt-sixième année d'Asa, roi de Juda, Ela, fils de Baescha, régna sur Israël à Thirtsa. Il régna deux ans.\n16:9 Son serviteur Zimri, chef de la moitié des chars, conspira contre lui. Ela était à Thirtsa, buvant et s'enivrant dans la maison d'Artsa, chef de la maison du roi à Thirtsa.\n16:10 Zimri entra, le frappa et le tua, la vingt-septième année d'Asa, roi de Juda, et il régna à sa place.\n16:11 Lorsqu'il fut roi et qu'il fut assis sur son trône, il frappa toute la maison de Baescha, il ne laissa échapper personne qui lui appartînt, ni parent ni ami.\n16:12 Zimri détruisit toute la maison de Baescha, selon la parole que l'Eternel avait dite contre Baescha par Jéhu, le prophète,\n16:13 cause de tous les péchés que Baescha et Ela, son fils, avaient commis et qu'ils avaient fait commettre à Israël, irritant par leurs idoles l'Eternel, le Dieu d'Israël.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 16:8-13",
+          "context": {
+            "before": "16:6 Baescha se coucha avec ses pères, et il fut enterré à Thirtsa. Et Ela, son fils, régna à sa place.\n16:7 La parole de l'Eternel s'était manifestée par le prophète Jéhu, fils de Hanani, contre Baescha et contre sa maison, soit à cause de tout le mal qu'il avait fait sous les yeux de l'Eternel, en l'irritant par l'oeuvre de ses mains et en devenant semblable à la maison de Jéroboam, soit parce qu'il avait frappé la maison de Jéroboam.",
+            "after": "16:14 Le reste des actions d'Ela, et tout ce qu'il a fait, cela n'est-il pas écrit dans le livre des Chroniques des rois d'Israël?\n16:15 La vingt-septième année d'Asa, roi de Juda, Zimri régna sept jours à Thirtsa. Le peuple campait contre Guibbethon, qui appartenait aux Philistins."
+          }
+        }
+      ]
+    }
+  }
+}

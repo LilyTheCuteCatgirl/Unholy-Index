@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-revelation-2-20-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty",
+    "children-rights"
+  ],
+  "description": "In the message to Thyatira, the speaker threatens the woman called Jezebel and her associates with suffering and threatens to kill her children. The children may symbolize her followers, but the punishment imagery remains severe.",
+  "passages": [
+    {
+      "reference": "Revelation 2:20-23",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:20 But I have this against you, that you tolerate your woman Jezebel, who calls herself a prophetess. She teaches and seduces my servants to commit sexual immorality and to eat things sacrificed to idols.\n2:21 I gave her time to repent, but she refuses to repent of her sexual immorality.\n2:22 Behold, I will throw her and those who commit adultery with her into a bed of great oppression, unless they repent of her works.\n2:23 I will kill her children with Death, and all the assemblies will know that I am he who searches the minds and hearts. I will give to each one of you according to your deeds.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:18 “To the angel of the assembly in Thyatira write: “The Son of God, who has his eyes like a flame of fire, and his feet are like burnished brass, says these things:\n2:19 “I know your works, your love, faith, service, patient endurance, and that your last works are more than the first.",
+        "after": "2:24 But to you I say, to the rest who are in Thyatira—as many as don’t have this teaching, who don’t know what some call ‘the deep things of Satan’—to you I say, I am not putting any other burden on you.\n2:25 Nevertheless, hold that which you have firmly until I come."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dans le message à Thyatire, le locuteur menace de souffrance la femme appelée Jézabel et ses associés et menace de tuer ses enfants. Ceux-ci peuvent symboliser ses disciples, mais l'image du châtiment reste sévère.",
+      "passages": [
+        {
+          "reference": "Apocalypse 2:20-23",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:20 Mais ce que j'ai contre toi, c'est que tu laisses la femme Jézabel, qui se dit prophétesse, enseigner et séduire mes serviteurs, pour qu'ils se livrent à l'impudicité et qu'ils mangent des viandes sacrifiées aux idoles.\n2:21 Je lui ai donné du temps, afin qu'elle se repentît, et elle ne veut pas se repentir de son impudicité.\n2:22 Voici, je vais la jeter sur un lit, et envoyer une grande tribulation à ceux qui commettent adultère avec elle, à moins qu'ils ne se repentent de leurs oeuvres.\n2:23 Je ferai mourir de mort ses enfants; et toutes les Eglises connaîtront que je suis celui qui sonde les reins et les coeurs, et je vous rendrai à chacun selon vos oeuvres.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 2:20-23",
+          "context": {
+            "before": "2:18 Ecris à l'ange de l'Eglise de Thyatire: Voici ce que dit le Fils de Dieu, celui qui a les yeux comme une flamme de feu, et dont les pieds sont semblables à de l'airain ardent:\n2:19 Je connais tes oeuvres, ton amour, ta foi, ton fidèle service, ta constance, et tes dernières oeuvres plus nombreuses que les premières.",
+            "after": "2:24 A vous, à tous les autres de Thyatire, qui ne reçoivent pas cette doctrine, et qui n'ont pas connu les profondeurs de Satan, comme ils les appellent, je vous dis: Je ne mets pas sur vous d'autre fardeau;\n2:25 seulement, ce que vous avez, retenez-le jusqu'à ce que je vienne."
+          }
+        }
+      ]
+    }
+  }
+}

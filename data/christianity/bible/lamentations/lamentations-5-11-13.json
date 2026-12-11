@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-lamentations-5-11-13-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "sexual-slavery-forced-marriage-and-sexual-violence",
+    "children-rights"
+  ],
+  "description": "The lament describes sexual violence against women, humiliation of leaders and children staggering under heavy burdens. These acts are depicted as suffering inflicted by oppressors, not religious instructions.",
+  "passages": [
+    {
+      "reference": "Lamentations 5:11-13",
+      "book": "Lamentations",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:11 They ravished the women in Zion, the virgins in the cities of Judah.\n5:12 Princes were hanged up by their hands. The faces of elders were not honored.\n5:13 The young men carry millstones. The children stumbled under loads of wood.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:9 We get our bread at the peril of our lives, because of the sword in the wilderness.\n5:10 Our skin is black like an oven, because of the burning heat of famine.",
+        "after": "5:14 The elders have ceased from the gate, and the young men from their music.\n5:15 The joy of our heart has ceased. Our dance is turned into mourning."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La lamentation décrit des violences sexuelles contre les femmes, l'humiliation des chefs et des enfants chancelant sous de lourds fardeaux. Ces actes sont présentés comme des souffrances infligées par les oppresseurs, non comme des prescriptions religieuses.",
+      "passages": [
+        {
+          "reference": "Lamentations 5:11-13",
+          "book": "Lamentations",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:11 Ils ont déshonoré les femmes dans Sion, Les vierges dans les villes de Juda.\n5:12 Des chefs ont été pendus par leurs mains; La personne des vieillards n'a pas été respectée.\n5:13 Les jeunes hommes ont porté la meule, Les enfants chancelaient sous des fardeaux de bois.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Lamentations 5:11-13",
+          "context": {
+            "before": "5:9 Nous cherchons notre pain au péril de notre vie, Devant l'épée du désert.\n5:10 Notre peau est brûlante comme un four, Par l'ardeur de la faim.",
+            "after": "5:14 Les vieillards ne vont plus à la porte, Les jeunes hommes ont cessé leurs chants.\n5:15 La joie a disparu de nos coeurs, Le deuil a remplacé nos danses."
+          }
+        }
+      ]
+    }
+  }
+}

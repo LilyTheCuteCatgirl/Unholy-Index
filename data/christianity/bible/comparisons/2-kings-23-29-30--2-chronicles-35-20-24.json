@@ -1,0 +1,94 @@
+{
+  "id": "christianity-bible-2-kings-23-29-30--2-chronicles-35-20-24-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "contradictory-account"
+  ],
+  "description": "Kings describes Josiah being killed at Megiddo and transported dead to Jerusalem; Chronicles describes his being wounded, taken to Jerusalem and dying.",
+  "passages": [
+    {
+      "reference": "2 Kings 23:29-30",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23:29 In his days Pharaoh Necoh king of Egypt went up against the king of Assyria to the river Euphrates; and King Josiah went against him, but Pharaoh Necoh killed him at Megiddo when he saw him.\n23:30 His servants carried him dead in a chariot from Megiddo, brought him to Jerusalem, and buried him in his own tomb. The people of the land took Jehoahaz the son of Josiah, and anointed him, and made him king in his father’s place.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "23:27 The LORD said, “I will also remove Judah out of my sight, as I have removed Israel; and I will cast off this city which I have chosen, even Jerusalem, and the house of which I said, ‘My name shall be there.’”\n23:28 Now the rest of the acts of Josiah, and all that he did, aren’t they written in the book of the chronicles of the kings of Judah?",
+        "after": "23:31 Jehoahaz was twenty-three years old when he began to reign; and he reigned three months in Jerusalem. His mother’s name was Hamutal the daughter of Jeremiah of Libnah.\n23:32 He did that which was evil in the LORD’s sight, according to all that his fathers had done."
+      }
+    },
+    {
+      "reference": "2 Chronicles 35:20-24",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "35:20 After all this, when Josiah had prepared the temple, Neco king of Egypt went up to fight against Carchemish by the Euphrates, and Josiah went out against him.\n35:21 But he sent ambassadors to him, saying, “What have I to do with you, you king of Judah? I come not against you today, but against the house with which I have war. God has commanded me to make haste. Beware that it is God who is with me, that he not destroy you.”\n35:22 Nevertheless Josiah would not turn his face from him, but disguised himself, that he might fight with him, and didn’t listen to the words of Neco from the mouth of God, and came to fight in the valley of Megiddo.\n35:23 The archers shot at King Josiah; and the king said to his servants, “Take me away, because I am seriously wounded!”\n35:24 So his servants took him out of the chariot, and put him in the second chariot that he had, and brought him to Jerusalem; and he died, and was buried in the tombs of his fathers. All Judah and Jerusalem mourned for Josiah.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "35:18 There was no Passover like that kept in Israel from the days of Samuel the prophet, nor did any of the kings of Israel keep such a Passover as Josiah kept—with the priests, the Levites, and all Judah and Israel who were present, and the inhabitants of Jerusalem.\n35:19 This Passover was kept in the eighteenth year of the reign of Josiah.",
+        "after": "35:25 Jeremiah lamented for Josiah, and all the singing men and singing women spoke of Josiah in their lamentations to this day; and they made them an ordinance in Israel. Behold, they are written in the lamentations.\n35:26 Now the rest of the acts of Josiah and his good deeds, according to that which is written in the LORD’s law,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Rois décrivent Josias tué à Meguiddo et transporté mort à Jérusalem ; les Chroniques le décrivent blessé, conduit à Jérusalem puis mourant.",
+      "passages": [
+        {
+          "reference": "2 Rois 23:29-30",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23:29 De son temps, Pharaon Néco, roi d'Egypte, monta contre le roi d'Assyrie, vers le fleuve de l'Euphrate. Le roi Josias marcha à sa rencontre; et Pharaon le tua à Meguiddo, dès qu'il le vit.\n23:30 Ses serviteurs l'emportèrent mort sur un char; ils l'amenèrent de Meguiddo à Jérusalem, et ils l'enterrèrent dans son sépulcre. Et le peuple du pays prit Joachaz, fils de Josias; ils l'oignirent, et le firent roi à la place de son père.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 23:29-30",
+          "context": {
+            "before": "23:27 Et l'Eternel dit: J'ôterai aussi Juda de devant ma face comme j'ai ôté Israël, et je rejetterai cette ville de Jérusalem que j'avais choisie, et la maison de laquelle j'avais dit: Là sera mon nom.\n23:28 Le reste des actions de Josias, et tout ce qu'il a fait, cela n'est-il pas écrit dans le livre des Chroniques des rois de Juda?",
+            "after": "23:31 Joachaz avait vingt-trois ans lorsqu'il devint roi, et il régna trois mois à Jérusalem. Sa mère s'appelait Hamuthal, fille de Jérémie, de Libna.\n23:32 Il fit ce qui est mal aux yeux de l'Eternel, entièrement comme avaient fait ses pères."
+          }
+        },
+        {
+          "reference": "2 Chroniques 35:20-24",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "35:20 Après tout cela, après que Josias eut réparé la maison de l'Eternel, Néco, roi d'Egypte, monta pour combattre à Carkemisch sur l'Euphrate. Josias marcha à sa rencontre;\n35:21 et Néco lui envoya des messagers pour dire: Qu'y a-t-il entre moi et toi, roi de Juda? Ce n'est pas contre toi que je viens aujourd'hui; c'est contre une maison avec laquelle je suis en guerre. Et Dieu m'a dit de me hâter. Ne t'oppose pas à Dieu, qui est avec moi, de peur qu'il ne te détruise.\n35:22 Mais Josias ne se détourna point de lui, et il se déguisa pour l'attaquer, sans écouter les paroles de Néco, qui venaient de la bouche de Dieu. Il s'avança pour combattre dans la vallée de Meguiddo.\n35:23 Les archers tirèrent sur le roi Josias, et le roi dit à ses serviteurs: Emportez-moi, car je suis gravement blessé.\n35:24 Ses serviteurs l'emportèrent du char, le mirent dans un second char qui était à lui, et l'amenèrent à Jérusalem. Il mourut, et fut enterré dans le sépulcre de ses pères. Tout Juda et Jérusalem pleurèrent Josias.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 35:20-24",
+          "context": {
+            "before": "35:18 Aucune Pâque pareille à celle-là n'avait été célébrée en Israël depuis les jours de Samuel le prophète; et aucun des rois d'Israël n'avait célébré une Pâque pareille à celle que célébrèrent Josias, les sacrificateurs et les Lévites, tout Juda et Israël qui s'y trouvaient, et les habitants de Jérusalem.\n35:19 Ce fut la dix-huitième année du règne de Josias que cette Pâque fut célébrée.",
+            "after": "35:25 Jérémie fit une complainte sur Josias; tous les chanteurs et toutes les chanteuses ont parlé de Josias dans leurs complaintes jusqu'à ce jour, et en ont établi la coutume en Israël. Ces chants sont écrits dans les Complaintes.\n35:26 Le reste des actions de Josias, et ses oeuvres de piété, telles que les prescrit la loi de l'Eternel,"
+          }
+        }
+      ],
+      "explanation": "Les Rois pourraient résumer la bataille fatale plutôt que préciser l'instant exact de la mort. Leur affirmation selon laquelle les serviteurs le transportèrent mort depuis Meguiddo crée néanmoins une tension chronologique avec les Chroniques."
+    }
+  },
+  "explanation": "Kings could be summarizing the fatal battle rather than specifying the exact instant of death. Its statement that the servants carried him dead from Megiddo nonetheless creates a chronological tension with Chronicles."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "christianity-bible-judges-14-15-20-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "warfare-genocide-and-mass-killing",
+    "women-rights"
+  ],
+  "description": "Samson's wife is threatened to obtain a riddle's answer; Samson then kills men for their clothing after the spirit of God comes upon him, and his wife is given to another man.",
+  "passages": [
+    {
+      "reference": "Judges 14:15-20",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14:15 On the seventh day, they said to Samson’s wife, “Entice your husband, that he may declare to us the riddle, lest we burn you and your father’s house with fire. Have you called us to impoverish us? Isn’t that so?”\n14:16 Samson’s wife wept before him, and said, “You just hate me, and don’t love me. You’ve told a riddle to the children of my people, and haven’t told it to me.” He said to her, “Behold, I haven’t told my father or my mother, so why should I tell you?”\n14:17 She wept before him the seven days, while their feast lasted; and on the seventh day, he told her, because she pressed him severely; and she told the riddle to the children of her people.\n14:18 The men of the city said to him on the seventh day before the sun went down, “What is sweeter than honey? What is stronger than a lion?” He said to them, “If you hadn’t plowed with my heifer, you wouldn’t have found out my riddle.”\n14:19 The LORD’s Spirit came mightily on him, and he went down to Ashkelon and struck thirty men of them. He took their plunder, then gave the changes of clothing to those who declared the riddle. His anger burned, and he went up to his father’s house.\n14:20 But Samson’s wife was given to his companion, who had been his friend.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Judg.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "14:13 but if you can’t tell me the answer, then you shall give me thirty linen garments and thirty changes of clothing.” They said to him, “Tell us your riddle, that we may hear it.”\n14:14 He said to them, “Out of the eater came out food. Out of the strong came out sweetness.” They couldn’t in three days declare the riddle."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La femme de Samson est menacée afin d'obtenir la réponse à une énigme ; Samson tue ensuite des hommes pour leurs vêtements après avoir reçu l'esprit de Dieu, et sa femme est donnée à un autre homme.",
+      "passages": [
+        {
+          "reference": "Juges 14:15-20",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14:15 Le septième jour, ils dirent à la femme de Samson: Persuade à ton mari de nous expliquer l'énigme; sinon, nous te brûlerons, toi et la maison de ton père. C'est pour nous dépouiller que vous nous avez invités, n'est-ce pas?\n14:16 La femme de Samson pleurait auprès de lui, et disait: Tu n'as pour moi que de la haine, et tu ne m'aimes pas; tu as proposé une énigme aux enfants de mon peuple, et tu ne me l'as point expliquée! Et il lui répondait: Je ne l'ai expliquée ni à mon père ni à ma mère; est-ce à toi que je l'expliquerais?\n14:17 Elle pleura auprès de lui pendant les sept jours que dura leur festin; et le septième jour, il la lui expliqua, car elle le tourmentait. Et elle donna l'explication de l'énigme aux enfants de son peuple.\n14:18 Les gens de la ville dirent à Samson le septième jour, avant le coucher du soleil: Quoi de plus doux que le miel, et quoi de plus fort que le lion? Et il leur dit: Si vous n'aviez pas labouré avec ma génisse, vous n'auriez pas découvert mon énigme.\n14:19 L'esprit de l'Eternel le saisit, et il descendit à Askalon. Il y tua trente hommes, prit leurs dépouilles, et donna les vêtements de rechange à ceux qui avaient expliqué l'énigme. Il était enflammé de colère, et il monta à la maison de son père.\n14:20 Sa femme fut donnée à l'un de ses compagnons, avec lequel il était lié.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Judg.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 14:15-20",
+          "context": {
+            "before": "14:13 Mais si vous ne pouvez pas me l'expliquer, ce sera vous qui me donnerez trente chemises et trente vêtements de rechange. Ils lui dirent: Propose ton énigme, et nous l'écouterons.\n14:14 Et il leur dit: De celui qui mange est sorti ce qui se mange, et du fort est sorti le doux. Pendant trois jours, ils ne purent expliquer l'énigme."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-1-kings-5-16--2-chronicles-2-17-18-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "mathematical-error"
+  ],
+  "description": "Kings gives 3,300 supervisors for Solomon's work, while Chronicles gives 3,600 overseers.",
+  "passages": [
+    {
+      "reference": "1 Kings 5:16",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "besides Solomon’s chief officers who were over the work: three thousand three hundred who ruled over the people who labored in the work.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:14 He sent them to Lebanon, ten thousand a month by courses: for a month they were in Lebanon, and two months at home; and Adoniram was over the men subject to forced labor.\n5:15 Solomon had seventy thousand who bore burdens, and eighty thousand who were stone cutters in the mountains,",
+        "after": "5:17 The king commanded, and they cut out large stones, costly stones, to lay the foundation of the house with worked stone.\n5:18 Solomon’s builders and Hiram’s builders and the Gebalites cut them, and prepared the timber and the stones to build the house."
+      }
+    },
+    {
+      "reference": "2 Chronicles 2:17-18",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:17 Solomon counted all the foreigners who were in the land of Israel, after the census with which David his father had counted them; and they found one hundred fifty-three thousand six hundred.\n2:18 He set seventy thousand of them to bear burdens, eighty thousand who were stone cutters in the mountains, and three thousand six hundred overseers to assign the people their work.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:15 “Now therefore, the wheat, the barley, the oil, and the wine which my lord has spoken of, let him send to his servants;\n2:16 and we will cut wood out of Lebanon, as much as you need. We will bring it to you in rafts by sea to Joppa; then you shall carry it up to Jerusalem.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Rois indiquent 3 300 surveillants des travaux de Salomon, tandis que les Chroniques en indiquent 3 600.",
+      "passages": [
+        {
+          "reference": "1 Rois 5:16",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "sans compter les chefs, au nombre de trois mille trois cents, préposés par Salomon sur les travaux et chargés de surveiller les ouvriers.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 5:16",
+          "context": {
+            "before": "5:14 Il les envoya au Liban, dix mille par mois alternativement; ils étaient un mois au Liban, et deux mois chez eux. Adoniram était préposé sur les hommes de corvée.\n5:15 Salomon avait encore soixante-dix mille hommes qui portaient les fardeaux et quatre-vingt mille qui taillaient les pierres dans la montagne,",
+            "after": "5:17 Le roi ordonna d'extraire de grandes et magnifiques pierres de taille pour les fondements de la maison.\n5:18 Les ouvriers de Salomon, ceux de Hiram, et les Guibliens, les taillèrent, et ils préparèrent les bois et les pierres pour bâtir la maison."
+          }
+        },
+        {
+          "reference": "2 Chroniques 2:17-18",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:17 Salomon compta tous les étrangers qui étaient dans le pays d'Israël, et dont le dénombrement avait été fait par David, son père. On en trouva cent cinquante-trois mille six cents.\n2:18 Et il en prit soixante-dix mille pour porter les fardeaux, quatre-vingt mille pour tailler les pierres dans la montagne, et trois mille six cents pour surveiller et faire travailler le peuple.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 2:17-18",
+          "context": {
+            "before": "2:15 Maintenant, que mon seigneur envoie à ses serviteurs le froment, l'orge, l'huile et le vin dont il a parlé.\n2:16 Et nous, nous couperons des bois du Liban autant que tu en auras besoin; nous te les expédierons par mer en radeaux jusqu'à Japho, et tu les feras monter à Jérusalem."
+          }
+        }
+      ],
+      "explanation": "Les chiffres diffèrent de 300. En les additionnant aux nombres distincts de chefs de 1 Rois 9:23 et 2 Chroniques 8:10, on obtient 3 850 dans les deux récits ; des classifications différentes des surveillants constituent donc une conciliation plausible."
+    }
+  },
+  "explanation": "The counts differ by 300. Combining these figures with the separate chief-officer counts in 1 Kings 9:23 and 2 Chronicles 8:10 yields 3,850 in each account, so different classifications of supervisors are a plausible reconciliation."
+}

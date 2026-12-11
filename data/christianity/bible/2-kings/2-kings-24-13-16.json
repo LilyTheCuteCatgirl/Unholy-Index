@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-2-kings-24-13-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "warfare-genocide-and-mass-killing"
+  ],
+  "description": "The Babylonian conquest is described as involving confiscation of treasures and forced deportation of Jerusalem's inhabitants. This is a narrative of conquest, not a general command to deport people.",
+  "passages": [
+    {
+      "reference": "2 Kings 24:13-16",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24:13 He carried out from there all the treasures of the LORD’s house and the treasures of the king’s house, and cut in pieces all the vessels of gold which Solomon king of Israel had made in the LORD’s temple, as the LORD had said.\n24:14 He carried away all Jerusalem, and all the princes, and all the mighty men of valor, even ten thousand captives, and all the craftsmen and the smiths. No one remained except the poorest people of the land.\n24:15 He carried away Jehoiachin to Babylon, with the king’s mother, the king’s wives, his officers, and the chief men of the land. He carried them into captivity from Jerusalem to Babylon.\n24:16 All the men of might, even seven thousand, and the craftsmen and the smiths one thousand, all of them strong and fit for war, even them the king of Babylon brought captive to Babylon.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24:11 Nebuchadnezzar king of Babylon came to the city while his servants were besieging it,\n24:12 and Jehoiachin the king of Judah went out to the king of Babylon—he, his mother, his servants, his princes, and his officers; and the king of Babylon captured him in the eighth year of his reign.",
+        "after": "24:17 The king of Babylon made Mattaniah, Jehoiachin’s father’s brother, king in his place, and changed his name to Zedekiah.\n24:18 Zedekiah was twenty-one years old when he began to reign, and he reigned eleven years in Jerusalem. His mother’s name was Hamutal the daughter of Jeremiah of Libnah."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La conquête babylonienne est décrite comme entraînant la confiscation des trésors et la déportation forcée d'habitants de Jérusalem. Il s'agit d'un récit de conquête, non d'un ordre général de déporter des personnes.",
+      "passages": [
+        {
+          "reference": "2 Rois 24:13-16",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24:13 Il tira de là tous les trésors de la maison de l'Eternel et les trésors de la maison du roi; et il brisa tous les ustensiles d'or que Salomon, roi d'Israël, avait faits dans le temple de l'Eternel, comme l'Eternel l'avait prononcé.\n24:14 Il emmena en captivité tout Jérusalem, tous les chefs et tous les hommes vaillants, au nombre de dix mille exilés, avec tous les charpentiers et les serruriers: il ne resta que le peuple pauvre du pays.\n24:15 Il transporta Jojakin à Babylone; et il emmena captifs de Jérusalem à Babylone la mère du roi, les femmes du roi et ses eunuques, et les grands du pays,\n24:16 tous les guerriers au nombre de sept mille, et les charpentiers et les serruriers au nombre de mille, tous hommes vaillants et propres à la guerre. Le roi de Babylone les emmena captifs à Babylone.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 24:13-16",
+          "context": {
+            "before": "24:11 Nebucadnetsar, roi de Babylone, arriva devant la ville pendant que ses serviteurs l'assiégeaient.\n24:12 Alors Jojakin, roi de Juda, se rendit auprès du roi de Babylone, avec sa mère, ses serviteurs, ses chefs et ses eunuques. Et le roi de Babylone le fit prisonnier, la huitième année de son règne.",
+            "after": "24:17 Et le roi de Babylone établit roi, à la place de Jojakin, Matthania, son oncle, dont il changea le nom en celui de Sédécias.\n24:18 Sédécias avait vingt et un ans lorsqu'il devint roi, et il régna onze ans à Jérusalem. Sa mère s'appelait Hamuthal, fille de Jérémie, de Libna."
+          }
+        }
+      ]
+    }
+  }
+}

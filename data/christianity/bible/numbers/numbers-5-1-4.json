@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-numbers-5-1-4-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "other-restrictions-and-discriminatory-rules"
+  ],
+  "description": "A divine command excludes people with skin disease, bodily discharges or corpse-related ritual impurity from the camp because God's dwelling must not be defiled. Some exclusions may have served hygienic purposes, but the stated rationale is ritual purity.",
+  "passages": [
+    {
+      "reference": "Numbers 5:1-4",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:1 The LORD spoke to Moses, saying,\n5:2 “Command the children of Israel that they put out of the camp every leper, everyone who has a discharge, and whoever is unclean by a corpse.\n5:3 You shall put both male and female outside of the camp so that they don’t defile their camp, in the midst of which I dwell.”\n5:4 The children of Israel did so, and put them outside of the camp; as the LORD spoke to Moses, so the children of Israel did.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "5:5 The LORD spoke to Moses, saying,\n5:6 “Speak to the children of Israel: ‘When a man or woman commits any sin that men commit, so as to trespass against the LORD, and that soul is guilty,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un ordre divin exclut du camp les personnes atteintes de maladies cutanées, d'écoulements ou d'impureté liée à un mort, afin de ne pas souiller la demeure de Dieu. Certaines exclusions pouvaient avoir une fonction sanitaire, mais le motif explicite est la pureté rituelle.",
+      "passages": [
+        {
+          "reference": "Nombres 5:1-4",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:1 L'Eternel parla à Moïse, et dit:\n5:2 Ordonne aux enfants d'Israël de renvoyer du camp tout lépreux, et quiconque a une gonorrhée ou est souillé par un mort.\n5:3 Hommes ou femmes, vous les renverrez, vous les renverrez hors du camp, afin qu'ils ne souillent pas le camp au milieu duquel j'ai ma demeure.\n5:4 Les enfants d'Israël firent ainsi, et ils les renvoyèrent hors du camp; comme l'Eternel l'avait ordonné à Moïse, ainsi firent les enfants d'Israël.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 5:1-4",
+          "context": {
+            "after": "5:5 L'Eternel parla à Moïse, et dit:\n5:6 Parle aux enfants d'Israël: Lorsqu'un homme ou une femme péchera contre son prochain en commettant une infidélité à l'égard de l'Eternel, et qu'il se rendra ainsi coupable,"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-titus-1-10-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance",
+    "other-restrictions-and-discriminatory-rules"
+  ],
+  "description": "The letter endorses a sweeping negative statement about Cretans and urges sharp rebuke of opponents, including teachers associated with Jewish practices. The concern is the text's stereotyping and suppression of rival teaching, not the people targeted by it.",
+  "passages": [
+    {
+      "reference": "Titus 1:10-14",
+      "book": "Titus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:10 For there are also many unruly men, vain talkers and deceivers, especially those of the circumcision,\n1:11 whose mouths must be stopped: men who overthrow whole houses, teaching things which they ought not, for dishonest gain’s sake.\n1:12 One of them, a prophet of their own, said, “Cretans are always liars, evil beasts, and idle gluttons.”\n1:13 This testimony is true. For this cause, reprove them sharply, that they may be sound in the faith,\n1:14 not paying attention to Jewish fables and commandments of men who turn away from the truth.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Titus.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:8 but given to hospitality, a lover of good, sober minded, fair, holy, self-controlled,\n1:9 holding to the faithful word which is according to the teaching, that he may be able to exhort in the sound doctrine, and to convict those who contradict him.",
+        "after": "1:15 To the pure, all things are pure, but to those who are defiled and unbelieving, nothing is pure; but both their mind and their conscience are defiled.\n1:16 They profess that they know God, but by their deeds they deny him, being abominable, disobedient, and unfit for any good work."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La lettre approuve une généralisation négative sur les Crétois et appelle à réprimander sévèrement les adversaires, notamment les enseignants associés aux pratiques juives. La question concerne les stéréotypes du texte et la suppression d'enseignements rivaux, non les personnes qu'il vise.",
+      "passages": [
+        {
+          "reference": "Tite 1:10-14",
+          "book": "Tite",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:10 Il y a, en effet, surtout parmi les circoncis, beaucoup de gens rebelles, de vains discoureurs et de séducteurs,\n1:11 auxquels il faut fermer la bouche. Ils bouleversent des familles entières, enseignant pour un gain honteux ce qu'on ne doit pas enseigner.\n1:12 L'un d'entre eux, leur propre prophète, a dit: Crétois toujours menteurs, méchantes bêtes, ventres paresseux.\n1:13 Ce témoignage est vrai. C'est pourquoi reprends-les sévèrement, afin qu'ils aient une foi saine,\n1:14 et qu'ils ne s'attachent pas à des fables judaïques et à des commandements d'hommes qui se détournent de la vérité.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Titus.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Titus 1:10-14",
+          "context": {
+            "before": "1:8 mais qu'il soit hospitalier, ami des gens de bien, modéré, juste, saint, tempérant,\n1:9 attaché à la vraie parole telle qu'elle a été enseignée, afin d'être capable d'exhorter selon la saine doctrine et de réfuter les contradicteurs.",
+            "after": "1:15 Tout est pur pour ceux qui sont purs; mais rien n'est pur pour ceux qui sont souillés et incrédules, leur intelligence et leur conscience sont souillées.\n1:16 Ils font profession de connaître Dieu, mais ils le renient par leurs oeuvres, étant abominables, rebelles, et incapables d'aucune bonne oeuvre."
+          }
+        }
+      ]
+    }
+  }
+}

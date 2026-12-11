@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-esther-1-16-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "women-rights"
+  ],
+  "description": "Persian officials treat Vashti's refusal to obey the king as a threat to male authority and obtain a decree making men masters of their households. This is the conduct of the court, not a divine command.",
+  "passages": [
+    {
+      "reference": "Esther 1:16-22",
+      "book": "Esther",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:16 Memucan answered before the king and the princes, “Vashti the queen has not done wrong to just the king, but also to all the princes, and to all the people who are in all the provinces of the King Ahasuerus.\n1:17 For this deed of the queen will become known to all women, causing them to show contempt for their husbands when it is reported, ‘King Ahasuerus commanded Vashti the queen to be brought in before him, but she didn’t come.’\n1:18 Today, the princesses of Persia and Media who have heard of the queen’s deed will tell all the king’s princes. This will cause much contempt and wrath.\n1:19 “If it pleases the king, let a royal commandment go from him, and let it be written among the laws of the Persians and the Medes, so that it cannot be altered, that Vashti may never again come before King Ahasuerus; and let the king give her royal estate to another who is better than she.\n1:20 When the king’s decree which he shall make is published throughout all his kingdom (for it is great), all the wives will give their husbands honor, both great and small.”\n1:21 This advice pleased the king and the princes, and the king did according to the word of Memucan:\n1:22 for he sent letters into all the king’s provinces, into every province according to its writing, and to every people in their language, that every man should rule his own house, speaking in the language of his own people.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Esth.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:14 and next to him were Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, and Memucan, the seven princes of Persia and Media, who saw the king’s face, and sat first in the kingdom),\n1:15 “What shall we do to Queen Vashti according to law, because she has not done the bidding of the King Ahasuerus by the eunuchs?”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Des responsables perses considèrent le refus de Vasthi d'obéir au roi comme une menace pour l'autorité masculine et obtiennent un décret faisant des hommes les maîtres de leur maison. Il s'agit de la conduite de la cour, non d'un ordre divin.",
+      "passages": [
+        {
+          "reference": "Esther 1:16-22",
+          "book": "Esther",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:16 Memucan répondit devant le roi et les princes: Ce n'est pas seulement à l'égard du roi que la reine Vasthi a mal agi; c'est aussi envers tous les princes et tous les peuples qui sont dans toutes les provinces du roi Assuérus.\n1:17 Car l'action de la reine parviendra à la connaissance de toutes les femmes, et les portera à mépriser leurs maris; elles diront: Le roi Assuérus avait ordonné qu'on amenât en sa présence la reine Vasthi, et elle n'y est pas allée.\n1:18 Et dès ce jour les princesses de Perse et de Médie qui auront appris l'action de la reine la rapporteront à tous les chefs du roi; de là beaucoup de mépris et de colère.\n1:19 Si le roi le trouve bon, qu'on publie de sa part et qu'on inscrive parmi les lois des Perses et des Mèdes, avec défense de la transgresser, une ordonnance royale d'après laquelle Vasthi ne paraîtra plus devant le roi Assuérus et le roi donnera la dignité de reine à une autre qui soit meilleure qu'elle.\n1:20 L'édit du roi sera connu dans tout son royaume, quelque grand qu'il soit, et toutes les femmes rendront honneur à leurs maris, depuis le plus grand jusqu'au plus petit.\n1:21 Cet avis fut approuvé du roi et des princes, et le roi agit d'après la parole de Memucan.\n1:22 Il envoya des lettres à toutes les provinces du royaume, à chaque province selon son écriture et à chaque peuple selon sa langue; elles portaient que tout homme devait être le maître dans sa maison, et qu'il parlerait la langue de son peuple.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Esth.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Esther 1:16-22",
+          "context": {
+            "before": "1:14 Il avait auprès de lui Carschena, Schéthar, Admatha, Tarsis, Mérès, Marsena, Memucan, sept princes de Perse et de Médie, qui voyaient la face du roi et qui occupaient le premier rang dans le royaume.\n1:15 Quelle loi, dit-il, faut-il appliquer à la reine Vasthi, pour n'avoir point exécuté ce que le roi Assuérus lui a ordonné par les eunuques?"
+          }
+        }
+      ]
+    }
+  }
+}

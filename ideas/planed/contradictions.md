@@ -1,7 +1,5 @@
 - contradiction - **Genesis 1:20-27 + Genesis 2:7-22**
-- contradiction - **Genesis 6:19-20 + Genesis 7:2-3**
 - contradiction - **Genesis 10:31-32 + Genesis 11:1-9**
-- contradiction - **Genesis 15:7 + Exodus 6:2-3**
 - contradiction - **Exodus 20:4-5 + Numbers 21:8-9**
 - contradiction - **Exodus 24:9-11 + 1 Timothy 6:15-16**
 - contradiction - **Numbers 20:22-29 + Deuteronomy 10:6**
@@ -9,13 +7,6 @@
 - contradiction - **Joshua 11:21-23 + Joshua 13:1-6**
 - contradiction - **Joshua 15:63 + Judges 1:8**
 - contradiction - **1 Samuel 16:19-23 + 1 Samuel 17:55-58**
-- contradiction - **1 Samuel 17:12-14 + 1 Chronicles 2:13-15**
-- contradiction - **2 Samuel 8:13-14 + 1 Chronicles 18:12-13**
-- contradiction - **1 Kings 5:16 + 2 Chronicles 2:17-18**
-- contradiction - **1 Kings 9:22-23 + 2 Chronicles 8:9-10**
-- contradiction - **1 Kings 15:14 + 2 Chronicles 14:2-5**
-- contradiction - **2 Kings 9:27-28 + 2 Chronicles 22:8-9**
-- contradiction - **2 Kings 23:29-30 + 2 Chronicles 35:20-24**
 - contradiction - **Ecclesiastes 9:5-6 + Revelation 6:9-11**
 - contradiction - **Jeremiah 7:21-23 + Exodus 29:38-42**
 - contradiction - **Matthew 4:5-10 + Luke 4:5-12**
@@ -23,7 +14,5 @@
 - contradiction - **Mark 11:15-19 + John 2:13-22**
 - contradiction - **Mark 14:12-17 + John 18:28**
 - contradiction - **Luke 23:39-43 + Mark 15:29-32**
-- contradiction - **2 Chronicles 16:1 + 1 Kings 15:28-33**
 - contradiction - **John 3:13 + 2 Kings 2:9-12**
-- contradiction - **Genesis 50:12-13 + Acts 7:15-16**
 - contradiction - **Jacob 2:23-30 + Doctrine and Covenants 132:37-39**

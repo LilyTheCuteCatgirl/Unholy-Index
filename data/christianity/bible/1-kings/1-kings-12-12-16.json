@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-1-kings-12-12-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "Rehoboam threatens the people with harsher burdens and punishment instead of granting relief; the narrator attributes the turn of events to God fulfilling a prophecy.",
+  "passages": [
+    {
+      "reference": "1 Kings 12:12-16",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:12 So Jeroboam and all the people came to Rehoboam the third day, as the king asked, saying, “Come to me again the third day.”\n12:13 The king answered the people roughly, and abandoned the counsel of the old men which they had given him,\n12:14 and spoke to them according to the counsel of the young men, saying, “My father made your yoke heavy, but I will add to your yoke. My father chastised you with whips, but I will chastise you with scorpions.”\n12:15 So the king didn’t listen to the people; for it was a thing brought about from the LORD, that he might establish his word, which the LORD spoke by Ahijah the Shilonite to Jeroboam the son of Nebat.\n12:16 When all Israel saw that the king didn’t listen to them, the people answered the king, saying, “What portion have we in David? We don’t have an inheritance in the son of Jesse. To your tents, Israel! Now see to your own house, David.” So Israel departed to their tents.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:10 The young men who had grown up with him said to him, “Tell these people who spoke to you, saying, ‘Your father made our yoke heavy, but make it lighter to us’—tell them, ‘My little finger is thicker than my father’s waist.\n12:11 Now my father burdened you with a heavy yoke, but I will add to your yoke. My father chastised you with whips, but I will chastise you with scorpions.’”",
+        "after": "12:17 But as for the children of Israel who lived in the cities of Judah, Rehoboam reigned over them.\n12:18 Then King Rehoboam sent Adoram, who was over the men subject to forced labor; and all Israel stoned him to death with stones. King Rehoboam hurried to get himself up to his chariot, to flee to Jerusalem."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Roboam menace le peuple de charges et de châtiments plus sévères au lieu de l'en soulager ; le narrateur attribue ce tournant à Dieu, qui accomplit une prophétie.",
+      "passages": [
+        {
+          "reference": "1 Rois 12:12-16",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:12 Jéroboam et tout le peuple vinrent à Roboam le troisième jour, suivant ce qu'avait dit le roi: Revenez vers moi dans trois jours.\n12:13 Le roi répondit durement au peuple. Il laissa le conseil que lui avaient donné les vieillards,\n12:14 et il leur parla ainsi d'après le conseil des jeunes gens: Mon père a rendu votre joug pesant, et moi je vous le rendrai plus pesant; mon père vous a châtiés avec des fouets, et moi je vous châtierai avec des scorpions.\n12:15 Ainsi le roi n'écouta point le peuple; car cela fut dirigé par l'Eternel, en vue de l'accomplissement de la parole que l'Eternel avait dite par Achija de Silo à Jéroboam, fils de Nebath.\n12:16 Lorsque tout Israël vit que le roi ne l'écoutait pas, le peuple répondit au roi: Quelle part avons-nous avec David? Nous n'avons point d'héritage avec le fils d'Isaï! A tes tentes, Israël! Maintenant, pourvois à ta maison, David! Et Israël s'en alla dans ses tentes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 12:12-16",
+          "context": {
+            "before": "12:10 Et voici ce que lui dirent les jeunes gens qui avaient grandi avec lui: Tu parleras ainsi à ce peuple qui t'a tenu ce langage: Ton père a rendu notre joug pesant, et toi, allège-le-nous! tu leur parleras ainsi: Mon petit doigt est plus gros que les reins de mon père.\n12:11 Maintenant, mon père vous a chargés d'un joug pesant, et moi je vous le rendrai plus pesant; mon père vous a châtiés avec des fouets, et moi je vous châtierai avec des scorpions.",
+            "after": "12:17 Les enfants d'Israël qui habitaient les villes de Juda furent les seuls sur qui régna Roboam.\n12:18 Alors le roi Roboam envoya Adoram, qui était préposé aux impôts. Mais Adoram fut lapidé par tout Israël, et il mourut. Et le roi Roboam se hâta de monter sur un char, pour s'enfuir à Jérusalem."
+          }
+        }
+      ]
+    }
+  }
+}

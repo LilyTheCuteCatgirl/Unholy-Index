@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-3-1-10-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Peter is reported to heal a man unable to walk since birth by invoking Jesus's name and helping him up; the man's feet and ankles immediately gain strength.",
+  "passages": [
+    {
+      "reference": "Acts 3:1-10",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:1 Peter and John were going up into the temple at the hour of prayer, the ninth hour.\n3:2 A certain man who was lame from his mother’s womb was being carried, whom they laid daily at the door of the temple which is called Beautiful, to ask gifts for the needy of those who entered into the temple.\n3:3 Seeing Peter and John about to go into the temple, he asked to receive gifts for the needy.\n3:4 Peter, fastening his eyes on him, with John, said, “Look at us.”\n3:5 He listened to them, expecting to receive something from them.\n3:6 But Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!”\n3:7 He took him by the right hand and raised him up. Immediately his feet and his ankle bones received strength.\n3:8 Leaping up, he stood and began to walk. He entered with them into the temple, walking, leaping, and praising God.\n3:9 All the people saw him walking and praising God.\n3:10 They recognized him, that it was he who used to sit begging for gifts for the needy at the Beautiful Gate of the temple. They were filled with wonder and amazement at what had happened to him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "3:11 As the lame man who was healed held on to Peter and John, all the people ran together to them in the porch that is called Solomon’s, greatly wondering.\n3:12 When Peter saw it, he responded to the people, “You men of Israel, why do you marvel at this man? Why do you fasten your eyes on us, as though by our own power or godliness we had made him walk?"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Pierre est présenté comme guérissant un homme incapable de marcher depuis sa naissance en invoquant le nom de Jésus et en l'aidant à se lever ; ses pieds et ses chevilles deviennent aussitôt fermes.",
+      "passages": [
+        {
+          "reference": "Actes 3:1-10",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:1 Pierre et Jean montaient ensemble au temple, à l'heure de la prière: c'était la neuvième heure.\n3:2 Il y avait un homme boiteux de naissance, qu'on portait et qu'on plaçait tous les jours à la porte du temple appelée la Belle, pour qu'il demandât l'aumône à ceux qui entraient dans le temple.\n3:3 Cet homme, voyant Pierre et Jean qui allaient y entrer, leur demanda l'aumône.\n3:4 Pierre, de même que Jean, fixa les yeux sur lui, et dit: Regarde-nous.\n3:5 Et il les regardait attentivement, s'attendant à recevoir d'eux quelque chose.\n3:6 Alors Pierre lui dit: Je n'ai ni argent, ni or; mais ce que j'ai, je te le donne: au nom de Jésus-Christ de Nazareth, lève-toi et marche.\n3:7 Et le prenant par la main droite, il le fit lever. Au même instant, ses pieds et ses chevilles devinrent fermes;\n3:8 d'un saut il fut debout, et il se mit à marcher. Il entra avec eux dans le temple, marchant, sautant, et louant Dieu.\n3:9 Tout le monde le vit marchant et louant Dieu.\n3:10 Ils reconnaissaient que c'était celui qui était assis à la Belle porte du temple pour demander l'aumône, et ils furent remplis d'étonnement et de surprise au sujet de ce qui lui était arrivé.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 3:1-10",
+          "context": {
+            "after": "3:11 Comme il ne quittait pas Pierre et Jean, tout le peuple étonné accourut vers eux, au portique dit de Salomon.\n3:12 Pierre, voyant cela, dit au peuple: Hommes Israélites, pourquoi vous étonnez-vous de cela? Pourquoi avez-vous les regards fixés sur nous, comme si c'était par notre propre puissance ou par notre piété que nous eussions fait marcher cet homme?"
+          }
+        }
+      ]
+    }
+  }
+}

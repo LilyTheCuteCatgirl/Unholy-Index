@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-genesis-18-9-15-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "God promises a child to Sarah despite her having passed the age of childbearing; the narrative explicitly presents this as possible through divine power.",
+  "passages": [
+    {
+      "reference": "Genesis 18:9-15",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18:9 They asked him, “Where is Sarah, your wife?” He said, “There, in the tent.”\n18:10 He said, “I will certainly return to you at about this time next year; and behold, Sarah your wife will have a son.” Sarah heard in the tent door, which was behind him.\n18:11 Now Abraham and Sarah were old, well advanced in age. Sarah had passed the age of childbearing.\n18:12 Sarah laughed within herself, saying, “After I have grown old will I have pleasure, my lord being old also?”\n18:13 The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Will I really bear a child when I am old?’\n18:14 Is anything too hard for the LORD? At the set time I will return to you, when the season comes around, and Sarah will have a son.”\n18:15 Then Sarah denied it, saying, “I didn’t laugh,” for she was afraid. He said, “No, but you did laugh.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "18:7 Abraham ran to the herd, and fetched a tender and good calf, and gave it to the servant. He hurried to dress it.\n18:8 He took butter, milk, and the calf which he had dressed, and set it before them. He stood by them under the tree, and they ate.",
+        "after": "18:16 The men rose up from there, and looked toward Sodom. Abraham went with them to see them on their way.\n18:17 The LORD said, “Will I hide from Abraham what I do,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu promet un enfant à Sara alors qu'elle a dépassé l'âge de procréer ; le récit présente explicitement cela comme possible grâce à la puissance divine.",
+      "passages": [
+        {
+          "reference": "Genèse 18:9-15",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18:9 Alors ils lui dirent: Où est Sara, ta femme? Il répondit: Elle est là, dans la tente.\n18:10 L'un d'entre eux dit: Je reviendrai vers toi à cette même époque; et voici, Sara, ta femme, aura un fils. Sara écoutait à l'entrée de la tente, qui était derrière lui.\n18:11 Abraham et Sara étaient vieux, avancés en âge: et Sara ne pouvait plus espérer avoir des enfants.\n18:12 Elle rit en elle-même, en disant: Maintenant que je suis vieille, aurais-je encore des désirs? Mon seigneur aussi est vieux.\n18:13 L'Eternel dit à Abraham: Pourquoi donc Sara a-t-elle ri, en disant: Est-ce que vraiment j'aurais un enfant, moi qui suis vieille?\n18:14 Y a-t-il rien qui soit étonnant de la part de l'Eternel? Au temps fixé je reviendrai vers toi, à cette même époque; et Sara aura un fils.\n18:15 Sara mentit, en disant: Je n'ai pas ri. Car elle eut peur. Mais il dit: Au contraire, tu as ri.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 18:9-15",
+          "context": {
+            "before": "18:7 Et Abraham courut à son troupeau, prit un veau tendre et bon, et le donna à un serviteur, qui se hâta de l'apprêter.\n18:8 Il prit encore de la crème et du lait, avec le veau qu'on avait apprêté, et il les mit devant eux. Il se tint lui-même à leurs côtés, sous l'arbre. Et ils mangèrent.",
+            "after": "18:16 Ces hommes se levèrent pour partir, et ils regardèrent du côté de Sodome. Abraham alla avec eux, pour les accompagner.\n18:17 Alors l'Eternel dit: Cacherai-je à Abraham ce que je vais faire?..."
+          }
+        }
+      ]
+    }
+  }
+}

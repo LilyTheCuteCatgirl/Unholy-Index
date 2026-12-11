@@ -1,0 +1,54 @@
+{
+  "id": "christianity-bible-jeremiah-11-20-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty",
+    "children-rights"
+  ],
+  "description": "God's announced retaliation against the people of Anathoth for threatening Jeremiah includes famine deaths of their sons and daughters and the absence of survivors. The punishment extends beyond the people making the threat.",
+  "passages": [
+    {
+      "reference": "Jeremiah 11:20-23",
+      "book": "Jeremiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11:20 But, LORD of Armies, who judges righteously, who tests the heart and the mind, I will see your vengeance on them; for to you I have revealed my cause.\n11:21 “Therefore the LORD says concerning the men of Anathoth, who seek your life, saying, ‘You shall not prophesy in the LORD’s name, that you not die by our hand’—\n11:22 therefore the LORD of Armies says, ‘Behold, I will punish them. The young men will die by the sword. Their sons and their daughters will die by famine.\n11:23 There will be no remnant to them, for I will bring evil on the men of Anathoth, even the year of their visitation.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jer.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11:18 The LORD gave me knowledge of it, and I knew it. Then you showed me their doings.\n11:19 But I was like a gentle lamb that is led to the slaughter. I didn’t know that they had devised plans against me, saying, “Let’s destroy the tree with its fruit, and let’s cut him off from the land of the living, that his name may be no more remembered.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les représailles annoncées par Dieu contre les gens d'Anathoth pour avoir menacé Jérémie comprennent la mort par famine de leurs fils et filles et l'absence de survivants. Le châtiment dépasse les personnes qui profèrent la menace.",
+      "passages": [
+        {
+          "reference": "Jérémie 11:20-23",
+          "book": "Jérémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11:20 Mais l'Eternel des armées est un juste juge, Qui sonde les reins et les coeurs. Je verrai ta vengeance s'exercer contre eux, Car c'est à toi que je confie ma cause.\n11:21 C'est pourquoi ainsi parle l'Eternel contre les gens d'Anathoth, Qui en veulent à ta vie, et qui disent: Ne prophétise pas au nom de l'Eternel, Ou tu mourras de notre main!\n11:22 C'est pourquoi ainsi parle l'Eternel des armées: Voici, je vais les châtier; Les jeunes hommes mourront par l'épée, Leurs fils et leurs filles mourront par la famine.\n11:23 Aucun d'eux n'échappera; Car je ferai venir le malheur sur les gens d'Anathoth, L'année où je les châtierai.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jer.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Jeremiah 11:20-23",
+          "context": {
+            "before": "11:18 L'Eternel m'en a informé, et je l'ai su; Alors tu m'as fait voir leurs oeuvres.\n11:19 J'étais comme un agneau familier qu'on mène à la boucherie, Et j'ignorais les mauvais desseins qu'ils méditaient contre moi: Détruisons l'arbre avec son fruit! Retranchons-le de la terre des vivants, Et qu'on ne se souvienne plus de son nom! -"
+          }
+        }
+      ]
+    }
+  }
+}

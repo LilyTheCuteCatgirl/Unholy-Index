@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-ecclesiastes-7-26-29-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "women-rights"
+  ],
+  "description": "The speaker portrays a particular kind of woman as more bitter than death and says he has found one man among a thousand but no woman in his search for understanding. The gendered contrast is the concern; this is the speaker's reported conclusion.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 7:26-29",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:26 I find more bitter than death the woman whose heart is snares and traps, whose hands are chains. Whoever pleases God shall escape from her; but the sinner will be ensnared by her.\n7:27 “Behold, I have found this,” says the Preacher, “to one another, to find an explanation\n7:28 which my soul still seeks, but I have not found. I have found one man among a thousand, but I have not found a woman among all those.\n7:29 Behold, I have only found this: that God made mankind upright; but they search for many inventions.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:24 That which is, is far off and exceedingly deep. Who can find it out?\n7:25 I turned around, and my heart sought to know and to search out, and to seek wisdom and the scheme of things, and to know that wickedness is stupidity, and that foolishness is madness."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le locuteur présente un certain type de femme comme plus amer que la mort et dit avoir trouvé un homme sur mille, mais aucune femme, dans sa quête de compréhension. La question concerne le contraste entre les sexes ; il s'agit de la conclusion rapportée du locuteur.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 7:26-29",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:26 Et j'ai trouvé plus amère que la mort la femme dont le coeur est un piège et un filet, et dont les mains sont des liens; celui qui est agréable à Dieu lui échappe, mais le pécheur est pris par elle.\n7:27 Voici ce que j'ai trouvé, dit l'Ecclésiaste, en examinant les choses une à une pour en saisir la raison;\n7:28 voici ce que mon âme cherche encore, et que je n'ai point trouvé. J'ai trouvé un homme entre mille; mais je n'ai pas trouvé une femme entre elles toutes.\n7:29 Seulement, voici ce que j'ai trouvé, c'est que Dieu a fait les hommes droits; mais ils ont cherché beaucoup de détours.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ecclesiastes 7:26-29",
+          "context": {
+            "before": "7:24 Ce qui est loin, ce qui est profond, profond, qui peut l'atteindre?\n7:25 Je me suis appliqué dans mon coeur à connaître, à sonder, et à chercher la sagesse et la raison des choses, et à connaître la folie de la méchanceté et la stupidité de la sottise."
+          }
+        }
+      ]
+    }
+  }
+}

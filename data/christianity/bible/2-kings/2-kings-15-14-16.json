@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-2-kings-15-14-16-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "warfare-genocide-and-mass-killing",
+    "women-rights"
+  ],
+  "description": "Menahem seizes the throne and inflicts brutal violence on a town, including pregnant women, because it did not open its gates. The narrative reports these atrocities, rather than prescribing them.",
+  "passages": [
+    {
+      "reference": "2 Kings 15:14-16",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15:14 Menahem the son of Gadi went up from Tirzah, came to Samaria, struck Shallum the son of Jabesh in Samaria, killed him, and reigned in his place.\n15:15 Now the rest of the acts of Shallum, and his conspiracy which he made, behold, they are written in the book of the chronicles of the kings of Israel.\n15:16 Then Menahem attacked Tiphsah and all who were in it and its border areas, from Tirzah. He attacked it because they didn’t open their gates to him, and he ripped up all their women who were with child.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:12 This was the LORD’s word which he spoke to Jehu, saying, “Your sons to the fourth generation shall sit on the throne of Israel.” So it came to pass.\n15:13 Shallum the son of Jabesh began to reign in the thirty-ninth year of Uzziah king of Judah, and he reigned for a month in Samaria.",
+        "after": "15:17 In the thirty ninth year of Azariah king of Judah, Menahem the son of Gadi began to reign over Israel for ten years in Samaria.\n15:18 He did that which was evil in the LORD’s sight. He didn’t depart all his days from the sins of Jeroboam the son of Nebat, with which he made Israel to sin."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Menahem s'empare du trône et inflige des violences brutales à une ville, notamment aux femmes enceintes, parce qu'elle n'a pas ouvert ses portes. Le récit rapporte ces atrocités sans les prescrire.",
+      "passages": [
+        {
+          "reference": "2 Rois 15:14-16",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15:14 Menahem, fils de Gadi, monta de Thirtsa et vint à Samarie, frappa dans Samarie Schallum, fils de Jabesch, et le fit mourir; et il régna à sa place.\n15:15 Le reste des actions de Schallum, et la conspiration qu'il forma, cela est écrit dans le livre des Chroniques des rois d'Israël.\n15:16 Alors Menahem frappa Thiphsach et tous ceux qui y étaient, avec son territoire depuis Thirtsa; il la frappa parce qu'elle n'avait pas ouvert ses portes, et il fendit le ventre de toutes les femmes enceintes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 15:14-16",
+          "context": {
+            "before": "15:12 Ainsi s'accomplit ce que l'Eternel avait déclaré à Jéhu, en disant: Tes fils jusqu'à la quatrième génération seront assis sur le trône d'Israël.\n15:13 Schallum, fils de Jabesch, régna la trente-neuvième année d'Ozias, roi de Juda. Il régna pendant un mois à Samarie.",
+            "after": "15:17 La trente-neuvième année d'Azaria, roi de Juda, Menahem, fils de Gadi, régna sur Israël. Il régna dix ans à Samarie.\n15:18 Il fit ce qui est mal aux yeux de l'Eternel; il ne se détourna point, tant qu'il vécut, des péchés de Jéroboam, fils de Nebath, qui avait fait pécher Israël."
+          }
+        }
+      ]
+    }
+  }
+}

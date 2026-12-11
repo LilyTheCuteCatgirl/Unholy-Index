@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-1-corinthians-11-27-32-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
+  "description": "Paul links unworthy participation in the Lord's supper to divine judgment, attributing illness and deaths in the congregation to it and presenting the punishment as corrective discipline.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 11:27-32",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11:27 Therefore whoever eats this bread or drinks the Lord’s cup in a way unworthy of the Lord will be guilty of the body and the blood of the Lord.\n11:28 But let a man examine himself, and so let him eat of the bread and drink of the cup.\n11:29 For he who eats and drinks in an unworthy way eats and drinks judgment to himself if he doesn’t discern the Lord’s body.\n11:30 For this cause many among you are weak and sickly, and not a few sleep.\n11:31 For if we discerned ourselves, we wouldn’t be judged.\n11:32 But when we are judged, we are disciplined by the Lord, that we may not be condemned with the world.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11:25 In the same way he also took the cup after supper, saying, “This cup is the new covenant in my blood. Do this, as often as you drink, in memory of me.”\n11:26 For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until he comes.",
+        "after": "11:33 Therefore, my brothers, when you come together to eat, wait for one another.\n11:34 But if anyone is hungry, let him eat at home, lest your coming together be for judgment. The rest I will set in order whenever I come."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Paul relie la participation indigne au repas du Seigneur au jugement divin, lui attribuant des maladies et des décès dans l'assemblée et présentant le châtiment comme une discipline corrective.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 11:27-32",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11:27 C'est pourquoi celui qui mangera le pain ou boira la coupe du Seigneur indignement, sera coupable envers le corps et le sang du Seigneur.\n11:28 Que chacun donc s'éprouve soi-même, et qu'ainsi il mange du pain et boive de la coupe;\n11:29 car celui qui mange et boit sans discerner le corps du Seigneur, mange et boit un jugement contre lui-même.\n11:30 C'est pour cela qu'il y a parmi vous beaucoup d'infirmes et de malades, et qu'un grand nombre sont morts.\n11:31 Si nous nous jugions nous-mêmes, nous ne serions pas jugés.\n11:32 Mais quand nous sommes jugés, nous sommes châtiés par le Seigneur, afin que nous ne soyons pas condamnés avec le monde.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Corinthians 11:27-32",
+          "context": {
+            "before": "11:25 De même, après avoir soupé, il prit la coupe, et dit: Cette coupe est la nouvelle alliance en mon sang; faites ceci en mémoire de moi toutes les fois que vous en boirez.\n11:26 Car toutes les fois que vous mangez ce pain et que vous buvez cette coupe, vous annoncez la mort du Seigneur, jusqu'à ce qu'il vienne.",
+            "after": "11:33 Ainsi, mes frères, lorsque vous vous réunissez pour le repas, attendez-vous les uns les autres.\n11:34 Si quelqu'un a faim, qu'il mange chez lui, afin que vous ne vous réunissiez pas pour attirer un jugement sur vous. Je réglerai les autres choses quand je serai arrivé."
+          }
+        }
+      ]
+    }
+  }
+}

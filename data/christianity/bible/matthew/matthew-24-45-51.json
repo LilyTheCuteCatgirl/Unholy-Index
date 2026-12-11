@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-matthew-24-45-51-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "A parable of readiness depicts a master cutting an abusive servant in pieces and assigning him a place with hypocrites. It uses severe punishment as an image of judgment.",
+  "passages": [
+    {
+      "reference": "Matthew 24:45-51",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24:45 “Who then is the faithful and wise servant, whom his lord has set over his household, to give them their food in due season?\n24:46 Blessed is that servant whom his lord finds doing so when he comes.\n24:47 Most certainly I tell you that he will set him over all that he has.\n24:48 But if that evil servant should say in his heart, ‘My lord is delaying his coming,’\n24:49 and begins to beat his fellow servants, and eat and drink with the drunkards,\n24:50 the lord of that servant will come in a day when he doesn’t expect it and in an hour when he doesn’t know it,\n24:51 and will cut him in pieces and appoint his portion with the hypocrites. That is where the weeping and grinding of teeth will be.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24:43 But know this, that if the master of the house had known in what watch of the night the thief was coming, he would have watched, and would not have allowed his house to be broken into.\n24:44 Therefore also be ready, for in an hour that you don’t expect, the Son of Man will come."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une parabole sur la vigilance dépeint un maître mettant en pièces un serviteur violent et lui attribuant une place parmi les hypocrites. Elle utilise un châtiment sévère comme image du jugement.",
+      "passages": [
+        {
+          "reference": "Matthieu 24:45-51",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24:45 Quel est donc le serviteur fidèle et prudent, que son maître a établi sur ses gens, pour leur donner la nourriture au temps convenable?\n24:46 Heureux ce serviteur, que son maître, à son arrivée, trouvera faisant ainsi!\n24:47 Je vous le dis en vérité, il l'établira sur tous ses biens.\n24:48 Mais, si c'est un méchant serviteur, qui dise en lui-même: Mon maître tarde à venir,\n24:49 s'il se met à battre ses compagnons, s'il mange et boit avec les ivrognes,\n24:50 le maître de ce serviteur viendra le jour où il ne s'y attend pas et à l'heure qu'il ne connaît pas,\n24:51 il le mettra en pièces, et lui donnera sa part avec les hypocrites: c'est là qu'il y aura des pleurs et des grincements de dents.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 24:45-51",
+          "context": {
+            "before": "24:43 Sachez-le bien, si le maître de la maison savait à quelle veille de la nuit le voleur doit venir, il veillerait et ne laisserait pas percer sa maison.\n24:44 C'est pourquoi, vous aussi, tenez-vous prêts, car le Fils de l'homme viendra à l'heure où vous n'y penserez pas."
+          }
+        }
+      ]
+    }
+  }
+}

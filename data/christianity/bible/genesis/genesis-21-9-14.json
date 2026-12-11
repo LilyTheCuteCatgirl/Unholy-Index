@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-genesis-21-9-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "children-rights",
+    "slavery"
+  ],
+  "description": "At Sarah's request, God tells Abraham to send Hagar and her son away, although he promises a future nation for the boy. The vulnerable pair are left to wander in the wilderness.",
+  "passages": [
+    {
+      "reference": "Genesis 21:9-14",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21:9 Sarah saw the son of Hagar the Egyptian, whom she had borne to Abraham, mocking.\n21:10 Therefore she said to Abraham, “Cast out this servant and her son! For the son of this servant will not be heir with my son, Isaac.”\n21:11 The thing was very grievous in Abraham’s sight on account of his son.\n21:12 God said to Abraham, “Don’t let it be grievous in your sight because of the boy, and because of your servant. In all that Sarah says to you, listen to her voice. For your offspring will be named through Isaac.\n21:13 I will also make a nation of the son of the servant, because he is your child.”\n21:14 Abraham rose up early in the morning, and took bread and a container of water, and gave it to Hagar, putting it on her shoulder; and gave her the child, and sent her away. She departed, and wandered in the wilderness of Beersheba.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "21:7 She said, “Who would have said to Abraham that Sarah would nurse children? For I have borne him a son in his old age.”\n21:8 The child grew and was weaned. Abraham made a great feast on the day that Isaac was weaned.",
+        "after": "21:15 The water in the container was spent, and she put the child under one of the shrubs.\n21:16 She went and sat down opposite him, a good way off, about a bow shot away. For she said, “Don’t let me see the death of the child.” She sat opposite him, and lifted up her voice, and wept."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "À la demande de Sara, Dieu dit à Abraham de renvoyer Agar et son fils, tout en promettant une nation à ce dernier. La mère et l'enfant, vulnérables, errent dans le désert.",
+      "passages": [
+        {
+          "reference": "Genèse 21:9-14",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21:9 Sara vit rire le fils qu'Agar, l'Egyptienne, avait enfanté à Abraham;\n21:10 et elle dit à Abraham: Chasse cette servante et son fils, car le fils de cette servante n'héritera pas avec mon fils, avec Isaac.\n21:11 Cette parole déplut fort aux yeux d'Abraham, à cause de son fils.\n21:12 Mais Dieu dit à Abraham: Que cela ne déplaise pas à tes yeux, à cause de l'enfant et de ta servante. Accorde à Sara tout ce qu'elle te demandera; car c'est d'Isaac que sortira une postérité qui te sera propre.\n21:13 Je ferai aussi une nation du fils de ta servante; car il est ta postérité.\n21:14 Abraham se leva de bon matin; il prit du pain et une outre d'eau, qu'il donna à Agar et plaça sur son épaule; il lui remit aussi l'enfant, et la renvoya. Elle s'en alla, et s'égara dans le désert de Beer-Schéba.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 21:9-14",
+          "context": {
+            "before": "21:7 Elle ajouta: Qui aurait dit à Abraham: Sara allaitera des enfants? Cependant je lui ai enfanté un fils dans sa vieillesse.\n21:8 L'enfant grandit, et fut sevré; et Abraham fit un grand festin le jour où Isaac fut sevré.",
+            "after": "21:15 Quand l'eau de l'outre fut épuisée, elle laissa l'enfant sous un des arbrisseaux,\n21:16 et alla s'asseoir vis-à-vis, à une portée d'arc; car elle disait: Que je ne voie pas mourir mon enfant! Elle s'assit donc vis-à-vis de lui, éleva la voix et pleura."
+          }
+        }
+      ]
+    }
+  }
+}

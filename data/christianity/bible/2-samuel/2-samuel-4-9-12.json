@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-samuel-4-9-12-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "David orders the execution of Ish-bosheth's killers and the mutilation and public display of their bodies. He presents the punishment as justice for murder.",
+  "passages": [
+    {
+      "reference": "2 Samuel 4:9-12",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:9 David answered Rechab and Baanah his brother, the sons of Rimmon the Beerothite, and said to them, “As the LORD lives, who has redeemed my soul out of all adversity,\n4:10 when someone told me, ‘Behold, Saul is dead,’ thinking that he brought good news, I seized him and killed him in Ziklag, which was the reward I gave him for his news.\n4:11 How much more, when wicked men have slain a righteous person in his own house on his bed, should I not now require his blood from your hand, and rid the earth of you?”\n4:12 David commanded his young men, and they killed them, cut off their hands and their feet, and hanged them up beside the pool in Hebron. But they took the head of Ishbosheth and buried it in Abner’s grave in Hebron.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:7 Now when they came into the house as he lay on his bed in his bedroom, they struck him, killed him, beheaded him, and took his head, and went by the way of the Arabah all night.\n4:8 They brought the head of Ishbosheth to David to Hebron, and said to the king, “Behold, the head of Ishbosheth, the son of Saul, your enemy, who sought your life! The LORD has avenged my lord the king today of Saul and of his offspring.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "David ordonne l'exécution des meurtriers d'Isch-Boscheth, ainsi que la mutilation et l'exposition publique de leurs corps. Il présente le châtiment comme une sanction du meurtre.",
+      "passages": [
+        {
+          "reference": "2 Samuel 4:9-12",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:9 David répondit à Récab et à Baana, son frère, fils de Rimmon de Beéroth: L'Eternel qui m'a délivré de tout péril est vivant!\n4:10 celui qui est venu me dire: Voici, Saül est mort, et qui croyait m'annoncer une bonne nouvelle, je l'ai fait saisir et tuer à Tsiklag, pour lui donner le salaire de son message;\n4:11 et quand des méchants ont assassiné un homme juste dans sa maison et sur sa couche, combien plus ne redemanderai-je pas son sang de vos mains et ne vous exterminerai-je pas de la terre?\n4:12 Et David ordonna à ses gens de les tuer; ils leur coupèrent les mains et les pieds, et les pendirent au bord de l'étang d'Hébron. Ils prirent ensuite la tête d'Isch-Boscheth, et l'enterrèrent dans le sépulcre d'Abner à Hébron.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 4:9-12",
+          "context": {
+            "before": "4:7 Ils entrèrent donc dans la maison pendant qu'il reposait sur son lit dans sa chambre à coucher, ils le frappèrent et le firent mourir, et ils lui coupèrent la tête. Ils prirent sa tête, et ils marchèrent toute la nuit au travers de la plaine.\n4:8 Ils apportèrent la tête d'Isch-Boscheth à David dans Hébron, et ils dirent au roi: Voici la tête d'Isch-Boscheth, fils de Saül, ton ennemi, qui en voulait à ta vie; l'Eternel venge aujourd'hui le roi mon seigneur de Saül et de sa race."
+          }
+        }
+      ]
+    }
+  }
+}

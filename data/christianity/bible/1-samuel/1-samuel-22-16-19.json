@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-1-samuel-22-16-19-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "warfare-genocide-and-mass-killing",
+    "children-rights"
+  ],
+  "description": "Saul orders the killing of the priests of Nob; Doeg carries it out after the king's servants refuse. The narrative extends the slaughter to the inhabitants and animals of the city.",
+  "passages": [
+    {
+      "reference": "1 Samuel 22:16-19",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:16 The king said, “You shall surely die, Ahimelech, you and all your father’s house.”\n22:17 The king said to the guard who stood about him, “Turn and kill the priests of the LORD, because their hand also is with David, and because they knew that he fled and didn’t disclose it to me.” But the servants of the king wouldn’t put out their hand to fall on the priests of the LORD.\n22:18 The king said to Doeg, “Turn and attack the priests!” Doeg the Edomite turned, and he attacked the priests, and he killed on that day eighty-five people who wore a linen ephod.\n22:19 He struck Nob, the city of the priests, with the edge of the sword—both men and women, children and nursing babies, and cattle, donkeys, and sheep, with the edge of the sword.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22:14 Then Ahimelech answered the king, and said, “Who among all your servants is so faithful as David, who is the king’s son-in-law, captain of your body guard, and honored in your house?\n22:15 Have I today begun to inquire of God for him? Be it far from me! Don’t let the king impute anything to his servant, nor to all the house of my father; for your servant knew nothing of all this, less or more.”",
+        "after": "22:20 One of the sons of Ahimelech the son of Ahitub, named Abiathar, escaped and fled after David.\n22:21 Abiathar told David that Saul had slain the LORD’s priests."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Saül ordonne la mise à mort des prêtres de Nob ; Doëg exécute cet ordre après le refus des serviteurs du roi. Le récit étend le massacre aux habitants et aux animaux de la ville.",
+      "passages": [
+        {
+          "reference": "1 Samuel 22:16-19",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:16 Le roi dit: Tu mourras, Achimélec, toi et toute la maison de ton père.\n22:17 Et le roi dit aux coureurs qui se tenaient près de lui: Tournez-vous, et mettez à mort les sacrificateurs de l'Eternel; car ils sont d'accord avec David, ils ont bien su qu'il s'enfuyait, et ils ne m'ont point averti. Mais les serviteurs du roi ne voulurent pas avancer la main pour frapper les sacrificateurs de l'Eternel.\n22:18 Alors le roi dit à Doëg: Tourne-toi, et frappe les sacrificateurs. Et Doëg, l'Edomite, se tourna, et ce fut lui qui frappa les sacrificateurs; il fit mourir en ce jour quatre-vingt-cinq hommes portant l'éphod de lin.\n22:19 Saül frappa encore du tranchant de l'épée Nob, ville sacerdotale; hommes et femmes, enfants et nourrissons, boeufs, ânes, et brebis, tombèrent sous le tranchant de l'épée.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Samuel 22:16-19",
+          "context": {
+            "before": "22:14 Achimélec répondit au roi: Lequel d'entre tous tes serviteurs peut être comparé au fidèle David, gendre du roi, dévoué à ses ordres, et honoré dans ta maison?\n22:15 Est-ce aujourd'hui que j'ai commencé à consulter Dieu pour lui? Loin de moi! Que le roi ne mette rien à la charge de son serviteur ni de personne de la maison de mon père, car ton serviteur ne connaît de tout ceci aucune chose, petite ou grande.",
+            "after": "22:20 Un fils d'Achimélec, fils d'Achithub, échappa. Son nom était Abiathar. Il s'enfuit auprès de David,\n22:21 et lui rapporta que Saül avait tué les sacrificateurs de l'Eternel."
+          }
+        }
+      ]
+    }
+  }
+}

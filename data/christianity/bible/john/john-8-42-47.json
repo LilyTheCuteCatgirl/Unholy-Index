@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-john-8-42-47-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance"
+  ],
+  "description": "In a dispute, Jesus tells his interlocutors that their father is the devil and associates their refusal to believe him with not belonging to God. The passage concerns the interlocutors in the narrative, not Jewish people as a whole.",
+  "passages": [
+    {
+      "reference": "John 8:42-47",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:42 Therefore Jesus said to them, “If God were your father, you would love me, for I came out and have come from God. For I haven’t come of myself, but he sent me.\n8:43 Why don’t you understand my speech? Because you can’t hear my word.\n8:44 You are of your father the devil, and you want to do the desires of your father. He was a murderer from the beginning, and doesn’t stand in the truth, because there is no truth in him. When he speaks a lie, he speaks on his own; for he is a liar, and the father of lies.\n8:45 But because I tell the truth, you don’t believe me.\n8:46 Which of you convicts me of sin? If I tell the truth, why do you not believe me?\n8:47 He who is of God hears the words of God. For this cause you don’t hear, because you are not of God.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/John.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:40 But now you seek to kill me, a man who has told you the truth which I heard from God. Abraham didn’t do this.\n8:41 You do the works of your father.” They said to him, “We were not born of sexual immorality. We have one Father, God.”",
+        "after": "8:48 Then the Jews answered him, “Don’t we say well that you are a Samaritan, and have a demon?”\n8:49 Jesus answered, “I don’t have a demon, but I honor my Father and you dishonor me."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Lors d'une dispute, Jésus dit à ses interlocuteurs que leur père est le diable et associe leur refus de le croire au fait de ne pas être de Dieu. Le passage concerne les interlocuteurs du récit, non l'ensemble des personnes juives.",
+      "passages": [
+        {
+          "reference": "Jean 8:42-47",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:42 Jésus leur dit: Si Dieu était votre Père, vous m'aimeriez, car c'est de Dieu que je suis sorti et que je viens; je ne suis pas venu de moi-même, mais c'est lui qui m'a envoyé.\n8:43 Pourquoi ne comprenez-vous pas mon langage? Parce que vous ne pouvez écouter ma parole.\n8:44 Vous avez pour père le diable, et vous voulez accomplir les désirs de votre père. Il a été meurtrier dès le commencement, et il ne se tient pas dans la vérité, parce qu'il n'y a pas de vérité en lui. Lorsqu'il profère le mensonge, il parle de son propre fonds; car il est menteur et le père du mensonge.\n8:45 Et moi, parce que je dis la vérité, vous ne me croyez pas.\n8:46 Qui de vous me convaincra de péché? Si je dis la vérité, pourquoi ne me croyez-vous pas?\n8:47 Celui qui est de Dieu, écoute les paroles de Dieu; vous n'écoutez pas, parce que vous n'êtes pas de Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/John.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 8:42-47",
+          "context": {
+            "before": "8:40 Mais maintenant vous cherchez à me faire mourir, moi qui vous ai dit la vérité que j'ai entendue de Dieu. Cela, Abraham ne l'a point fait.\n8:41 Vous faites les oeuvres de votre père. Ils lui dirent: Nous ne sommes pas des enfants illégitimes; nous avons un seul Père, Dieu.",
+            "after": "8:48 Les Juifs lui répondirent: N'avons-nous pas raison de dire que tu es un Samaritain, et que tu as un démon?\n8:49 Jésus répliqua: Je n'ai point de démon; mais j'honore mon Père, et vous m'outragez."
+          }
+        }
+      ]
+    }
+  }
+}

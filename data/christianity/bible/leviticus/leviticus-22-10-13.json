@@ -1,0 +1,57 @@
+{
+  "id": "christianity-bible-leviticus-22-10-13-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "slavery",
+    "other-restrictions-and-discriminatory-rules",
+    "women-rights"
+  ],
+  "description": "Rules for priestly food distinguish purchased slaves and household-born dependents from hired workers and outsiders, and condition a priest's daughter's access on marriage and family status.",
+  "passages": [
+    {
+      "reference": "Leviticus 22:10-13",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:10 “‘No stranger shall eat of the holy thing: a foreigner living with the priests, or a hired servant, shall not eat of the holy thing.\n22:11 But if a priest buys a slave, purchased by his money, he shall eat of it; and those who are born in his house shall eat of his bread.\n22:12 If a priest’s daughter is married to an outsider, she shall not eat of the heave offering of the holy things.\n22:13 But if a priest’s daughter is a widow, or divorced, and has no child, and has returned to her father’s house as in her youth, she may eat of her father’s bread; but no stranger shall eat any of it.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22:8 He shall not eat that which dies of itself or is torn by animals, defiling himself by it. I am the LORD.\n22:9 “‘They shall therefore follow my commandment, lest they bear sin for it and die in it, if they profane it. I am the LORD who sanctifies them.",
+        "after": "22:14 “‘If a man eats something holy unwittingly, then he shall add the fifth part of its value to it, and shall give the holy thing to the priest.\n22:15 The priests shall not profane the holy things of the children of Israel, which they offer to the LORD,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les règles relatives aux aliments sacerdotaux distinguent les esclaves achetés et les personnes nées dans la maison des salariés et des étrangers, et conditionnent l'accès de la fille du prêtre à son statut matrimonial et familial.",
+      "passages": [
+        {
+          "reference": "Lévitique 22:10-13",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:10 Aucun étranger ne mangera des choses saintes; celui qui demeure chez un sacrificateur et le mercenaire ne mangeront point des choses saintes.\n22:11 Mais un esclave acheté par le sacrificateur à prix d'argent pourra en manger, de même que celui qui est né dans sa maison; ils mangeront de sa nourriture.\n22:12 La fille d'un sacrificateur, mariée à un étranger, ne mangera point des choses saintes offertes par élévation.\n22:13 Mais la fille d'un sacrificateur qui sera veuve ou répudiée, sans avoir d'enfants, et qui retournera dans la maison de son père comme dans sa jeunesse, pourra manger de la nourriture de son père. Aucun étranger n'en mangera.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 22:10-13",
+          "context": {
+            "before": "22:8 Il ne mangera point d'une bête morte ou déchirée, afin de ne pas se souiller par elle. Je suis l'Eternel.\n22:9 Ils observeront mes commandements, de peur qu'ils ne portent la peine de leur péché et qu'ils ne meurent, pour avoir profané les choses saintes. Je suis l'Eternel, qui les sanctifie.",
+            "after": "22:14 Si un homme mange involontairement d'une chose sainte, il donnera au sacrificateur la valeur de la chose sainte, en y ajoutant un cinquième.\n22:15 Les sacrificateurs ne profaneront point les choses saintes qui sont présentées par les enfants d'Israël, et qu'ils ont offertes par élévation à l'Eternel;"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-hebrews-10-26-31-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "hell-and-eternal-punishment",
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "The author warns that deliberate sin after receiving the truth leaves no further sacrifice and invokes a punishment worse than death for repudiating the Son of God. This is a theological warning of judgment, not a command for believers to execute it.",
+  "passages": [
+    {
+      "reference": "Hebrews 10:26-31",
+      "book": "Hebrews",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:26 For if we sin willfully after we have received the knowledge of the truth, there remains no more a sacrifice for sins,\n10:27 but a certain fearful expectation of judgment, and a fierceness of fire which will devour the adversaries.\n10:28 A man who disregards Moses’ law dies without compassion on the word of two or three witnesses.\n10:29 How much worse punishment do you think he will be judged worthy of who has trodden under foot the Son of God, and has counted the blood of the covenant with which he was sanctified an unholy thing, and has insulted the Spirit of grace?\n10:30 For we know him who said, “Vengeance belongs to me. I will repay,” says the Lord. Again, “The Lord will judge his people.”\n10:31 It is a fearful thing to fall into the hands of the living God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Heb.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:24 Let’s consider how to provoke one another to love and good works,\n10:25 not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching.",
+        "after": "10:32 But remember the former days, in which, after you were enlightened, you endured a great struggle with sufferings:\n10:33 partly, being exposed to both reproaches and oppressions, and partly, becoming partakers with those who were treated so."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L'auteur avertit que le péché volontaire après la connaissance de la vérité ne laisse plus de sacrifice et évoque un châtiment pire que la mort pour le rejet du Fils de Dieu. Il s'agit d'un avertissement théologique de jugement, non d'un ordre donné aux croyants de l'exécuter.",
+      "passages": [
+        {
+          "reference": "Hébreux 10:26-31",
+          "book": "Hébreux",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:26 Car, si nous péchons volontairement après avoir reçu la connaissance de la vérité, il ne reste plus de sacrifice pour les péchés,\n10:27 mais une attente terrible du jugement et l'ardeur d'un feu qui dévorera les rebelles.\n10:28 Celui qui a violé la loi de Moïse meurt sans miséricorde, sur la déposition de deux ou de trois témoins;\n10:29 de quel pire châtiment pensez-vous que sera jugé digne celui qui aura foulé aux pieds le Fils de Dieu, qui aura tenu pour profane le sang de l'alliance, par lequel il a été sanctifié, et qui aura outragé l'Esprit de la grâce?\n10:30 Car nous connaissons celui qui a dit: A moi la vengeance, à moi la rétribution! et encore: Le Seigneur jugera son peuple.\n10:31 C'est une chose terrible que de tomber entre les mains du Dieu vivant.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Heb.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Hebrews 10:26-31",
+          "context": {
+            "before": "10:24 Veillons les uns sur les autres, pour nous exciter à la charité et aux bonnes oeuvres.\n10:25 N'abandonnons pas notre assemblée, comme c'est la coutume de quelques-uns; mais exhortons-nous réciproquement, et cela d'autant plus que vous voyez s'approcher le jour.",
+            "after": "10:32 Souvenez-vous de ces premiers jours, où, après avoir été éclairés, vous avez soutenu un grand combat au milieu des souffrances,\n10:33 d'une part, exposés comme en spectacle aux opprobres et aux tribulations, et de l'autre, vous associant à ceux dont la position était la même."
+          }
+        }
+      ]
+    }
+  }
+}

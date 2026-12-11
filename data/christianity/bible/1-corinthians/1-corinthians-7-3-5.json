@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-1-corinthians-7-3-5-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "sexual-ethics"
+  ],
+  "description": "Paul describes spouses as having mutual authority over each other's bodies and urges them not to abstain except by mutual agreement for a time. Although the rule is reciprocal, it raises a concern about individual bodily autonomy and consent.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 7:3-5",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:3 Let the husband give his wife the affection owed her, and likewise also the wife her husband.\n7:4 The wife doesn’t have authority over her own body, but the husband does. Likewise also the husband doesn’t have authority over his own body, but the wife does.\n7:5 Don’t deprive one another, unless it is by consent for a season, that you may give yourselves to fasting and prayer, and may be together again, that Satan doesn’t tempt you because of your lack of self-control.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:1 Now concerning the things about which you wrote to me: it is good for a man not to touch a woman.\n7:2 But, because of sexual immoralities, let each man have his own wife, and let each woman have her own husband.",
+        "after": "7:6 But this I say by way of concession, not of commandment.\n7:7 Yet I wish that all men were like me. However, each man has his own gift from God, one of this kind, and another of that kind."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Paul présente les époux comme ayant une autorité réciproque sur leurs corps et les exhorte à ne s'abstenir que temporairement, d'un commun accord. Bien que la règle soit réciproque, elle soulève une question d'autonomie corporelle et de consentement individuel.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 7:3-5",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:3 Que le mari rende à sa femme ce qu'il lui doit, et que la femme agisse de même envers son mari.\n7:4 La femme n'a pas autorité sur son propre corps, mais c'est le mari; et pareillement, le mari n'a pas autorité sur son propre corps, mais c'est la femme.\n7:5 Ne vous privez point l'un de l'autre, si ce n'est d'un commun accord pour un temps, afin de vaquer à la prière; puis retournez ensemble, de peur que Satan ne vous tente par votre incontinence.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Corinthians 7:3-5",
+          "context": {
+            "before": "7:1 Pour ce qui concerne les choses dont vous m'avez écrit, je pense qu'il est bon pour l'homme de ne point toucher de femme.\n7:2 Toutefois, pour éviter l'impudicité, que chacun ait sa femme, et que chaque femme ait son mari.",
+            "after": "7:6 Je dis cela par condescendance, je n'en fais pas un ordre.\n7:7 Je voudrais que tous les hommes fussent comme moi; mais chacun tient de Dieu un don particulier, l'un d'une manière, l'autre d'une autre."
+          }
+        }
+      ]
+    }
+  }
+}

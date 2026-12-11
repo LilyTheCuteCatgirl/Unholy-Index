@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-jeremiah-16-1-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
+  "description": "God tells Jeremiah not to marry or have children in the place and forbids him from joining mourning there, in anticipation of widespread deaths and withdrawal of divine mercy. The command to the prophet is specific to the announced calamity.",
+  "passages": [
+    {
+      "reference": "Jeremiah 16:1-7",
+      "book": "Jeremiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:1 Then the LORD’s word came to me, saying,\n16:2 “You shall not take a wife, neither shall you have sons or daughters, in this place.”\n16:3 For the LORD says concerning the sons and concerning the daughters who are born in this place, and concerning their mothers who bore them, and concerning their fathers who became their father in this land:\n16:4 “They will die grievous deaths. They will not be lamented, neither will they be buried. They will be as dung on the surface of the ground. They will be consumed by the sword and by famine. Their dead bodies will be food for the birds of the sky and for the animals of the earth.”\n16:5 For the LORD says, “Don’t enter into the house of mourning. Don’t go to lament. Don’t bemoan them, for I have taken away my peace from this people,” says the LORD, “even loving kindness and tender mercies.\n16:6 Both great and small will die in this land. They will not be buried. Men won’t lament for them, cut themselves, or make themselves bald for them.\n16:7 Men won’t break bread for them in mourning, to comfort them for the dead. Men won’t give them the cup of consolation to drink for their father or for their mother.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jer.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "16:8 “You shall not go into the house of feasting to sit with them, to eat and to drink.”\n16:9 For the LORD of Armies, the God of Israel says: “Behold, I will cause to cease out of this place, before your eyes and in your days, the voice of mirth and the voice of gladness, the voice of the bridegroom and the voice of the bride."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu ordonne à Jérémie de ne pas se marier ni avoir d'enfants en ce lieu et lui interdit de participer au deuil, en prévision de morts nombreuses et du retrait de la miséricorde divine. L'ordre au prophète est propre à la calamité annoncée.",
+      "passages": [
+        {
+          "reference": "Jérémie 16:1-7",
+          "book": "Jérémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:1 La parole de l'Eternel me fut adressée, en ces mots:\n16:2 Tu ne prendras point de femme, Et tu n'auras dans ce lieu ni fils ni filles.\n16:3 Car ainsi parle l'Eternel sur les fils et les filles Qui naîtront en ce lieu, Sur leurs mères qui les auront enfantés, Et sur leurs pères qui les auront engendrés dans ce pays:\n16:4 Ils mourront consumés par la maladie; On ne leur donnera ni larmes ni sépulture; Ils seront comme du fumier sur la terre; Ils périront par l'épée et par la famine; Et leurs cadavres serviront de pâture Aux oiseaux du ciel et aux bêtes de la terre.\n16:5 Car ainsi parle l'Eternel: N'entre pas dans une maison de deuil, N'y va pas pleurer, te lamenter avec eux; Car j'ai retiré à ce peuple ma paix, dit l'Eternel, Ma bonté et ma miséricorde.\n16:6 Grands et petits mourront dans ce pays; On ne leur donnera point de sépulture; On ne les pleurera point, On ne se fera point d'incision, Et l'on ne se rasera pas pour eux.\n16:7 On ne rompra pas le pain dans le deuil Pour consoler quelqu'un au sujet d'un mort, Et l'on n'offrira pas la coupe de consolation Pour un père ou pour une mère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jer.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Jeremiah 16:1-7",
+          "context": {
+            "after": "16:8 N'entre pas non plus dans une maison de festin, Pour t'asseoir avec eux, Pour manger et pour boire.\n16:9 Car ainsi parle l'Eternel des armées, le Dieu d'Israël: Voici, je ferai cesser dans ce lieu, sous vos yeux et de vos jours, Les cris de réjouissance et les cris d'allégresse, Les chants du fiancé et les chants de la fiancée."
+          }
+        }
+      ]
+    }
+  }
+}

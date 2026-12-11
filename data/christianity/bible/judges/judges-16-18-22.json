@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-judges-16-18-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments",
+    "slavery"
+  ],
+  "description": "The account describes Samson's betrayal, blinding, imprisonment and forced labor at the hands of his captors, not a command approving those acts.",
+  "passages": [
+    {
+      "reference": "Judges 16:18-22",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:18 When Delilah saw that he had told her all his heart, she sent and called for the lords of the Philistines, saying, “Come up this once, for he has told me all his heart.” Then the lords of the Philistines came up to her and brought the money in their hand.\n16:19 She made him sleep on her knees; and she called for a man and shaved off the seven locks of his head; and she began to afflict him, and his strength went from him.\n16:20 She said, “The Philistines are upon you, Samson!” He awoke out of his sleep, and said, “I will go out as at other times, and shake myself free.” But he didn’t know that the LORD had departed from him.\n16:21 The Philistines laid hold on him and put out his eyes; and they brought him down to Gaza and bound him with fetters of bronze; and he ground at the mill in the prison.\n16:22 However, the hair of his head began to grow again after he was shaved.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Judg.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16:16 When she pressed him daily with her words and urged him, his soul was troubled to death.\n16:17 He told her all his heart and said to her, “No razor has ever come on my head; for I have been a Nazirite to God from my mother’s womb. If I am shaved, then my strength will go from me and I will become weak, and be like any other man.”",
+        "after": "16:23 The lords of the Philistines gathered together to offer a great sacrifice to Dagon their god, and to rejoice; for they said, “Our god has delivered Samson our enemy into our hand.”\n16:24 When the people saw him, they praised their god; for they said, “Our god has delivered our enemy and the destroyer of our country, who has slain many of us, into our hand.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le récit décrit la trahison, l'aveuglement, l'emprisonnement et le travail forcé de Samson aux mains de ses ravisseurs, sans donner d'ordre approuvant ces actes.",
+      "passages": [
+        {
+          "reference": "Juges 16:18-22",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:18 Delila, voyant qu'il lui avait ouvert tout son coeur, envoya appeler les princes des Philistins, et leur fit dire: Montez cette fois, car il m'a ouvert tout son coeur. Et les princes des Philistins montèrent vers elle, et apportèrent l'argent dans leurs mains.\n16:19 Elle l'endormit sur ses genoux. Et ayant appelé un homme, elle rasa les sept tresses de la tête de Samson, et commença ainsi à le dompter. Il perdit sa force.\n16:20 Elle dit alors: Les Philistins sont sur toi, Samson! Et il se réveilla de son sommeil, et dit: Je m'en tirerai comme les autres fois, et je me dégagerai. Il ne savait pas que l'Eternel s'était retiré de lui.\n16:21 Les Philistins le saisirent, et lui crevèrent les yeux; ils le firent descendre à Gaza, et le lièrent avec des chaînes d'airain. Il tournait la meule dans la prison.\n16:22 Cependant les cheveux de sa tête recommençaient à croître, depuis qu'il avait été rasé.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Judg.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 16:18-22",
+          "context": {
+            "before": "16:16 Comme elle était chaque jour à le tourmenter et à l'importuner par ses instances, son âme s'impatienta à la mort,\n16:17 il lui ouvrit tout son coeur, et lui dit: Le rasoir n'a point passé sur ma tête, parce que je suis consacré à Dieu dès le ventre de ma mère. Si j'étais rasé, ma force m'abandonnerait, je deviendrais faible, et je serais comme tout autre homme.",
+            "after": "16:23 Or les princes des Philistins s'assemblèrent pour offrir un grand sacrifice à Dagon, leur dieu, et pour se réjouir. Ils disaient: Notre dieu a livré entre nos mains Samson, notre ennemi.\n16:24 Et quand le peuple le vit, ils célébrèrent leur dieu, en disant: Notre dieu a livré entre nos mains notre ennemi, celui qui ravageait notre pays, et qui multipliait nos morts."
+          }
+        }
+      ]
+    }
+  }
+}

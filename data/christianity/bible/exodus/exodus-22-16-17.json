@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-exodus-22-16-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "women-rights",
+    "sexual-slavery-forced-marriage-and-sexual-violence"
+  ],
+  "description": "The law requires a man who seduces an unbetrothed virgin to pay a bride-price and marry her unless her father refuses; it does not explicitly give the woman the same right of refusal.",
+  "passages": [
+    {
+      "reference": "Exodus 22:16-17",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:16 “If a man entices a virgin who isn’t pledged to be married, and lies with her, he shall surely pay a dowry for her to be his wife.\n22:17 If her father utterly refuses to give her to him, he shall pay money according to the dowry of virgins.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22:14 “If a man borrows anything of his neighbor’s, and it is injured, or dies, its owner not being with it, he shall surely make restitution.\n22:15 If its owner is with it, he shall not make it good. If it is a leased thing, it came for its lease.",
+        "after": "22:18 “You shall not allow a sorceress to live.\n22:19 “Whoever has sex with an animal shall surely be put to death."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La loi impose à l'homme qui séduit une vierge non fiancée de payer une dot et de l'épouser, sauf refus du père ; elle n'accorde pas explicitement à la femme le même droit de refus.",
+      "passages": [
+        {
+          "reference": "Exode 22:16-17",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:16 Si un homme séduit une vierge qui n'est point fiancée, et qu'il couche avec elle, il paiera sa dot et la prendra pour femme.\n22:17 Si le père refuse de la lui accorder, il paiera en argent la valeur de la dot des vierges.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 22:16-17",
+          "context": {
+            "before": "22:14 Si un homme emprunte à un autre un animal, et que l'animal se casse un membre ou qu'il meure, en l'absence de son maître, il y aura lieu à restitution.\n22:15 Si le maître est présent, il n'y aura pas lieu à restitution. Si l'animal a été loué, le prix du louage suffira.",
+            "after": "22:18 Tu ne laisseras point vivre la magicienne.\n22:19 Quiconque couche avec une bête sera puni de mort."
+          }
+        }
+      ]
+    }
+  }
+}

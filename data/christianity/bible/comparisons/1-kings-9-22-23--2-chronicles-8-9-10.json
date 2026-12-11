@@ -1,0 +1,94 @@
+{
+  "id": "christianity-bible-1-kings-9-22-23--2-chronicles-8-9-10-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "mathematical-error"
+  ],
+  "description": "Kings counts 550 chief officers over Solomon's workers, while Chronicles counts 250.",
+  "passages": [
+    {
+      "reference": "1 Kings 9:22-23",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:22 But of the children of Israel Solomon made no bondservants; but they were the men of war, his servants, his princes, his captains, and rulers of his chariots and of his horsemen.\n9:23 These were the five hundred fifty chief officers who were over Solomon’s work, who ruled over the people who labored in the work.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:20 As for all the people who were left of the Amorites, the Hittites, the Perizzites, the Hivites, and the Jebusites, who were not of the children of Israel—\n9:21 their children who were left after them in the land, whom the children of Israel were not able utterly to destroy—of them Solomon raised a levy of bondservants to this day.",
+        "after": "9:24 But Pharaoh’s daughter came up out of David’s city to her house which Solomon had built for her. Then he built Millo.\n9:25 Solomon offered burnt offerings and peace offerings on the altar which he built to the LORD three times per year, burning incense with them on the altar that was before the LORD. So he finished the house."
+      }
+    },
+    {
+      "reference": "2 Chronicles 8:9-10",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:9 But of the children of Israel, Solomon made no servants for his work, but they were men of war, chief of his captains, and rulers of his chariots and of his horsemen.\n8:10 These were the chief officers of King Solomon, even two-hundred fifty, who ruled over the people.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:7 As for all the people who were left of the Hittites, the Amorites, the Perizzites, the Hivites, and the Jebusites, who were not of Israel—\n8:8 of their children who were left after them in the land, whom the children of Israel didn’t consume—of them Solomon conscripted forced labor to this day.",
+        "after": "8:11 Solomon brought up Pharaoh’s daughter out of David’s city to the house that he had built for her; for he said, “My wife shall not dwell in the house of David king of Israel, because the places where the LORD’s ark has come are holy.”\n8:12 Then Solomon offered burnt offerings to the LORD on the LORD’s altar which he had built before the porch,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Rois comptent 550 chefs des ouvriers de Salomon, tandis que les Chroniques en comptent 250.",
+      "passages": [
+        {
+          "reference": "1 Rois 9:22-23",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:22 Mais Salomon n'employa point comme esclaves les enfants d'Israël; car ils étaient des hommes de guerre, ses serviteurs, ses chefs, ses officiers, les commandants de ses chars et de sa cavalerie.\n9:23 Les chefs préposés par Salomon sur les travaux étaient au nombre de cinq cent cinquante, chargés de surveiller les ouvriers.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 9:22-23",
+          "context": {
+            "before": "9:20 Tout le peuple qui était resté des Amoréens, des Héthiens, des Phéréziens, des Héviens et des Jébusiens, ne faisant point partie des enfants d'Israël,\n9:21 leurs descendants qui étaient restés après eux dans le pays et que les enfants d'Israël n'avaient pu dévouer par interdit, Salomon les leva comme esclaves de corvée, ce qu'ils ont été jusqu'à ce jour.",
+            "after": "9:24 La fille de Pharaon monta de la cité de David dans sa maison que Salomon lui avait construite. Ce fut alors qu'il bâtit Millo.\n9:25 Salomon offrit trois fois dans l'année des holocaustes et des sacrifices d'actions de grâces sur l'autel qu'il avait bâti à l'Eternel, et il brûla des parfums sur celui qui était devant l'Eternel. Et il acheva la maison."
+          }
+        },
+        {
+          "reference": "2 Chroniques 8:9-10",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:9 Salomon n'employa comme esclave pour ses travaux aucun des enfants d'Israël; car ils étaient des hommes de guerre, ses chefs, ses officiers, les commandants de ses chars et de sa cavalerie.\n8:10 Les chefs placés par le roi Salomon à la tête du peuple, et chargés de le surveiller, étaient au nombre de deux cent cinquante.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 8:9-10",
+          "context": {
+            "before": "8:7 Tout le peuple qui était resté des Héthiens, des Amoréens, des Phéréziens, des Héviens et des Jébusiens, ne faisant point partie d'Israël,\n8:8 leurs descendants qui étaient restés après eux dans le pays et que les enfants d'Israël n'avaient pas détruits, Salomon les leva comme gens de corvée, ce qu'ils ont été jusqu'à ce jour.",
+            "after": "8:11 Salomon fit monter la fille de Pharaon de la cité de David dans la maison qu'il lui avait bâtie; car il dit: Ma femme n'habitera pas dans la maison de David, roi d'Israël, parce que les lieux où est entrée l'arche de l'Eternel sont saints.\n8:12 Alors Salomon offrit des holocaustes à l'Eternel sur l'autel de l'Eternel, qu'il avait construit devant le portique."
+          }
+        }
+      ],
+      "explanation": "La différence de 300 chefs compense la différence inverse entre 1 Rois 5:16 et 2 Chroniques 2:18. Les deux totaux combinés sont de 3 850. Des grades ou regroupements administratifs différents pourraient expliquer cet écart ; cette comparaison concerne précisément le nombre de chefs."
+    }
+  },
+  "explanation": "The 300-officer difference offsets the opposite difference between 1 Kings 5:16 and 2 Chronicles 2:18. Both combined totals are 3,850. Different ranks or administrative groupings could explain the discrepancy; this comparison concerns the chief-officer count specifically."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-matthew-22-8-14-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "In a parable about the kingdom of heaven, a king orders a wedding guest without the appropriate clothing to be bound and cast into outer darkness. The concern is the severity of the judgment imagery, not a literal dress-code law.",
+  "passages": [
+    {
+      "reference": "Matthew 22:8-14",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:8 “Then he said to his servants, ‘The wedding is ready, but those who were invited weren’t worthy.\n22:9 Go therefore to the intersections of the highways, and as many as you may find, invite to the wedding feast.’\n22:10 Those servants went out into the highways and gathered together as many as they found, both bad and good. The wedding was filled with guests.\n22:11 “But when the king came in to see the guests, he saw there a man who didn’t have on wedding clothing,\n22:12 and he said to him, ‘Friend, how did you come in here not wearing wedding clothing?’ He was speechless.\n22:13 Then the king said to the servants, ‘Bind him hand and foot, take him away, and throw him into the outer darkness. That is where the weeping and grinding of teeth will be.’\n22:14 For many are called, but few chosen.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22:6 and the rest grabbed his servants, treated them shamefully, and killed them.\n22:7 When the king heard that, he was angry, and sent his armies, destroyed those murderers, and burned their city.",
+        "after": "22:15 Then the Pharisees went and took counsel how they might entrap him in his talk.\n22:16 They sent their disciples to him, along with the Herodians, saying, “Teacher, we know that you are honest, and teach the way of God in truth, no matter whom you teach; for you aren’t partial to anyone."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dans une parabole sur le royaume des cieux, un roi ordonne qu'un invité sans habit de noces soit ligoté et jeté dans les ténèbres du dehors. La question concerne la sévérité de l'image du jugement, non une loi vestimentaire littérale.",
+      "passages": [
+        {
+          "reference": "Matthieu 22:8-14",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:8 Alors il dit à ses serviteurs: Les noces sont prêtes; mais les conviés n'en étaient pas dignes.\n22:9 Allez donc dans les carrefours, et appelez aux noces tous ceux que vous trouverez.\n22:10 Ces serviteurs allèrent dans les chemins, rassemblèrent tous ceux qu'ils trouvèrent, méchants et bons, et la salle des noces fut pleine de convives.\n22:11 Le roi entra pour voir ceux qui étaient à table, et il aperçut là un homme qui n'avait pas revêtu un habit de noces.\n22:12 Il lui dit: Mon ami, comment es-tu entré ici sans avoir un habit de noces? Cet homme eut la bouche fermée.\n22:13 Alors le roi dit aux serviteurs: Liez-lui les pieds et les mains, et jetez-le dans les ténèbres du dehors, où il y aura des pleurs et des grincements de dents.\n22:14 Car il y a beaucoup d'appelés, mais peu d'élus.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 22:8-14",
+          "context": {
+            "before": "22:6 et les autres se saisirent des serviteurs, les outragèrent et les tuèrent.\n22:7 Le roi fut irrité; il envoya ses troupes, fit périr ces meurtriers, et brûla leur ville.",
+            "after": "22:15 Alors les pharisiens allèrent se consulter sur les moyens de surprendre Jésus par ses propres paroles.\n22:16 Ils envoyèrent auprès de lui leurs disciples avec les hérodiens, qui dirent: Maître, nous savons que tu es vrai, et que tu enseignes la voie de Dieu selon la vérité, sans t'inquiéter de personne, car tu ne regardes pas à l'apparence des hommes."
+          }
+        }
+      ]
+    }
+  }
+}

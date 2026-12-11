@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-acts-8-18-24-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "Peter rebukes Simon for offering money for spiritual authority, wishing his money to perish with him and urging repentance. The narrative condemns buying religious power; the severity of Peter's language is the concern.",
+  "passages": [
+    {
+      "reference": "Acts 8:18-24",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:18 Now when Simon saw that the Holy Spirit was given through the laying on of the apostles’ hands, he offered them money,\n8:19 saying, “Give me also this power, that whomever I lay my hands on may receive the Holy Spirit.”\n8:20 But Peter said to him, “May your silver perish with you, because you thought you could obtain the gift of God with money!\n8:21 You have neither part nor lot in this matter, for your heart isn’t right before God.\n8:22 Repent therefore of this, your wickedness, and ask God if perhaps the thought of your heart may be forgiven you.\n8:23 For I see that you are in the poison of bitterness and in the bondage of iniquity.”\n8:24 Simon answered, “Pray for me to the Lord, that none of the things which you have spoken happen to me.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:16 for as yet he had fallen on none of them. They had only been baptized in the name of Christ Jesus.\n8:17 Then they laid their hands on them, and they received the Holy Spirit.",
+        "after": "8:25 They therefore, when they had testified and spoken the word of the Lord, returned to Jerusalem, and preached the Good News to many villages of the Samaritans.\n8:26 Then an angel of the Lord spoke to Philip, saying, “Arise, and go toward the south to the way that goes down from Jerusalem to Gaza. This is a desert.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Pierre réprimande Simon pour avoir offert de l'argent en échange d'un pouvoir spirituel, souhaite que son argent périsse avec lui et l'appelle au repentir. Le récit condamne l'achat du pouvoir religieux ; la question porte sur la sévérité des paroles de Pierre.",
+      "passages": [
+        {
+          "reference": "Actes 8:18-24",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:18 Lorsque Simon vit que le Saint-Esprit était donné par l'imposition des mains des apôtres, il leur offrit de l'argent,\n8:19 en disant: Accordez-moi aussi ce pouvoir, afin que celui à qui j'imposerai les mains reçoive le Saint-Esprit.\n8:20 Mais Pierre lui dit: Que ton argent périsse avec toi, puisque tu as cru que le don de Dieu s'acquérait à prix d'argent!\n8:21 Il n'y a pour toi ni part ni lot dans cette affaire, car ton coeur n'est pas droit devant Dieu.\n8:22 Repens-toi donc de ta méchanceté, et prie le Seigneur pour que la pensée de ton coeur te soit pardonnée, s'il est possible;\n8:23 car je vois que tu es dans un fiel amer et dans les liens de l'iniquité.\n8:24 Simon répondit: Priez vous-mêmes le Seigneur pour moi, afin qu'il ne m'arrive rien de ce que vous avez dit.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 8:18-24",
+          "context": {
+            "before": "8:16 Car il n'était encore descendu sur aucun d'eux; ils avaient seulement été baptisés au nom du Seigneur Jésus.\n8:17 Alors Pierre et Jean leur imposèrent les mains, et ils reçurent le Saint-Esprit.",
+            "after": "8:25 Après avoir rendu témoignage à la parole du Seigneur, et après l'avoir prêchée, Pierre et Jean retournèrent à Jérusalem, en annonçant la bonne nouvelle dans plusieurs villages des Samaritains.\n8:26 Un ange du Seigneur, s'adressant à Philippe, lui dit: Lève-toi, et va du côté du midi, sur le chemin qui descend de Jérusalem à Gaza, celui qui est désert."
+          }
+        }
+      ]
+    }
+  }
+}

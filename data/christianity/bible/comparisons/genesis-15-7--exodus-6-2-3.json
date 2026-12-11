@@ -1,0 +1,94 @@
+{
+  "id": "christianity-bible-genesis-15-7--exodus-6-2-3-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "contradictory-account"
+  ],
+  "description": "God identifies himself to Abram by the name rendered LORD in Genesis, while Exodus says the patriarchs did not know him by that name.",
+  "passages": [
+    {
+      "reference": "Genesis 15:7",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "He said to Abram, “I am the LORD who brought you out of Ur of the Chaldees, to give you this land to inherit it.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:5 The LORD brought him outside, and said, “Look now toward the sky, and count the stars, if you are able to count them.” He said to Abram, “So your offspring will be.”\n15:6 He believed in the LORD, who credited it to him for righteousness.",
+        "after": "15:8 He said, “Lord GOD, how will I know that I will inherit it?”\n15:9 He said to him, “Bring me a heifer three years old, a female goat three years old, a ram three years old, a turtledove, and a young pigeon.”"
+      }
+    },
+    {
+      "reference": "Exodus 6:2-3",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:2 God spoke to Moses, and said to him, “I am the LORD.\n6:3 I appeared to Abraham, to Isaac, and to Jacob, as God Almighty; but by my name the LORD I was not known to them.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:1 The LORD said to Moses, “Now you shall see what I will do to Pharaoh, for by a strong hand he shall let them go, and by a strong hand he shall drive them out of his land.”",
+        "after": "6:4 I have also established my covenant with them, to give them the land of Canaan, the land of their travels, in which they lived as aliens.\n6:5 Moreover I have heard the groaning of the children of Israel, whom the Egyptians keep in bondage, and I have remembered my covenant."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu se présente à Abram par le nom rendu par l'Éternel dans la Genèse, tandis que l'Exode affirme que les patriarches ne le connaissaient pas sous ce nom.",
+      "passages": [
+        {
+          "reference": "Genèse 15:7",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "L'Eternel lui dit encore: Je suis l'Eternel, qui t'ai fait sortir d'Ur en Chaldée, pour te donner en possession ce pays.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 15:7",
+          "context": {
+            "before": "15:5 Et après l'avoir conduit dehors, il dit: Regarde vers le ciel, et compte les étoiles, si tu peux les compter. Et il lui dit: Telle sera ta postérité.\n15:6 Abram eut confiance en l'Eternel, qui le lui imputa à justice.",
+            "after": "15:8 Abram répondit: Seigneur Eternel, à quoi connaîtrai-je que je le posséderai?\n15:9 Et l'Eternel lui dit: Prends une génisse de trois ans, une chèvre de trois ans, un bélier de trois ans, une tourterelle et une jeune colombe."
+          }
+        },
+        {
+          "reference": "Exode 6:2-3",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:2 Dieu parla encore à Moïse, et lui dit: Je suis l'Eternel.\n6:3 Je suis apparu à Abraham, à Isaac et à Jacob, comme le Dieu tout-puissant; mais je n'ai pas été connu d'eux sous mon nom, l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 6:2-3",
+          "context": {
+            "before": "6:1 L'Eternel dit à Moïse: Tu verras maintenant ce que je ferai à Pharaon; une main puissante le forcera à les laisser aller, une main puissante le forcera à les chasser de son pays.",
+            "after": "6:4 J'ai aussi établi mon alliance avec eux, pour leur donner le pays de Canaan, le pays de leurs pèlerinages, dans lequel ils ont séjourné.\n6:5 J'ai entendu les gémissements des enfants d'Israël, que les Egyptiens tiennent dans la servitude, et je me suis souvenu de mon alliance."
+          }
+        }
+      ],
+      "explanation": "Une conciliation possible distingue la connaissance d'un nom de l'expérience de sa signification, ou considère que la Genèse emploie rétrospectivement un nom ultérieur. Néanmoins, le discours direct de la Genèse est en tension avec l'affirmation de l'Exode."
+    }
+  },
+  "explanation": "A possible reconciliation distinguishes knowing a name from experiencing its significance, or treats Genesis as using a later name retrospectively. Nevertheless the direct speech in Genesis is in tension with the statement in Exodus."
+}

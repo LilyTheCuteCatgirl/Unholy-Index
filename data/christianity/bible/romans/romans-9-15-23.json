@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-romans-9-15-23-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty"
+  ],
+  "description": "Paul argues that divine mercy and hardening depend on God's will and uses a potter's authority over clay to answer objections about human accountability and vessels prepared for destruction.",
+  "passages": [
+    {
+      "reference": "Romans 9:15-23",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:15 For he said to Moses, “I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion.”\n9:16 So then it is not of him who wills, nor of him who runs, but of God who has mercy.\n9:17 For the Scripture says to Pharaoh, “For this very purpose I caused you to be raised up, that I might show in you my power, and that my name might be proclaimed in all the earth.”\n9:18 So then, he has mercy on whom he desires, and he hardens whom he desires.\n9:19 You will say then to me, “Why does he still find fault? For who withstands his will?”\n9:20 But indeed, O man, who are you to reply against God? Will the thing formed ask him who formed it, “Why did you make me like this?”\n9:21 Or hasn’t the potter a right over the clay, from the same lump to make one part a vessel for honor, and another for dishonor?\n9:22 What if God, willing to show his wrath and to make his power known, endured with much patience vessels of wrath prepared for destruction,\n9:23 and that he might make known the riches of his glory on vessels of mercy, which he prepared beforehand for glory—",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:13 Even as it is written, “Jacob I loved, but Esau I hated.”\n9:14 What shall we say then? Is there unrighteousness with God? May it never be!",
+        "after": "9:24 us, whom he also called, not from the Jews only, but also from the Gentiles?\n9:25 As he says also in Hosea, “I will call them ‘my people,’ which were not my people; and her ‘beloved,’ who was not beloved.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Paul soutient que la miséricorde et l'endurcissement divins dépendent de la volonté de Dieu et invoque l'autorité du potier sur l'argile pour répondre aux objections sur la responsabilité humaine et les vases préparés pour la perdition.",
+      "passages": [
+        {
+          "reference": "Romains 9:15-23",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:15 Car il dit à Moïse: Je ferai miséricorde à qui je fais miséricorde, et j'aurai compassion de qui j'ai compassion.\n9:16 Ainsi donc, cela ne dépend ni de celui qui veut, ni de celui qui court, mais de Dieu qui fait miséricorde.\n9:17 Car l'Ecriture dit à Pharaon: Je t'ai suscité à dessein pour montrer en toi ma puissance, et afin que mon nom soit publié par toute la terre.\n9:18 Ainsi, il fait miséricorde à qui il veut, et il endurcit qui il veut.\n9:19 Tu me diras: Pourquoi blâme-t-il encore? Car qui est-ce qui résiste à sa volonté?\n9:20 O homme, toi plutôt, qui es-tu pour contester avec Dieu? Le vase d'argile dira-t-il à celui qui l'a formé: Pourquoi m'as-tu fait ainsi?\n9:21 Le potier n'est-il pas maître de l'argile, pour faire avec la même masse un vase d'honneur et un vase d'un usage vil?\n9:22 Et que dire, si Dieu, voulant montrer sa colère et faire connaître sa puissance, a supporté avec une grande patience des vases de colère formés pour la perdition,\n9:23 et s'il a voulu faire connaître la richesse de sa gloire envers des vases de miséricorde qu'il a d'avance préparés pour la gloire?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Romans 9:15-23",
+          "context": {
+            "before": "9:13 selon qu'il est écrit: J'ai aimé Jacob Et j'ai haï Esaü.\n9:14 Que dirons-nous donc? Y a-t-il en Dieu de l'injustice? Loin de là!",
+            "after": "9:24 Ainsi nous a-t-il appelés, non seulement d'entre les Juifs, mais encore d'entre les païens,\n9:25 selon qu'il le dit dans Osée: J'appellerai mon peuple celui qui n'était pas mon peuple, et bien-aimée celle qui n'était pas la bien-aimée;"
+          }
+        }
+      ]
+    }
+  }
+}

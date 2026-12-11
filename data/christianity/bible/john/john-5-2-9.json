@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-john-5-2-9-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The text describes a pool whose stirred water heals the first entrant and Jesus immediately healing a man who had been ill for thirty-eight years. The angelic explanation appears in these selected editions, although it is absent from some manuscripts and modern translations.",
+  "passages": [
+    {
+      "reference": "John 5:2-9",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:2 Now in Jerusalem by the sheep gate, there is a pool, which is called in Hebrew, “Bethesda”, having five porches.\n5:3 In these lay a great multitude of those who were sick, blind, lame, or paralyzed, waiting for the moving of the water;\n5:4 for an angel went down at certain times into the pool and stirred up the water. Whoever stepped in first after the stirring of the water was healed of whatever disease he had.\n5:5 A certain man was there who had been sick for thirty-eight years.\n5:6 When Jesus saw him lying there, and knew that he had been sick for a long time, he asked him, “Do you want to be made well?”\n5:7 The sick man answered him, “Sir, I have no one to put me into the pool when the water is stirred up, but while I’m coming, another steps down before me.”\n5:8 Jesus said to him, “Arise, take up your mat, and walk.”\n5:9 Immediately, the man was made well, and took up his mat and walked. Now that day was a Sabbath.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/John.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:1 After these things, there was a feast of the Jews, and Jesus went up to Jerusalem.",
+        "after": "5:10 So the Jews said to him who was cured, “It is the Sabbath. It is not lawful for you to carry the mat.”\n5:11 He answered them, “He who made me well said to me, ‘Take up your mat and walk.’ ”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte décrit une piscine dont l'eau agitée guérit le premier entrant, puis Jésus guérissant immédiatement un homme malade depuis trente-huit ans. L'explication angélique figure dans les éditions retenues, mais manque dans certains manuscrits et certaines traductions modernes.",
+      "passages": [
+        {
+          "reference": "Jean 5:2-9",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:2 Or, à Jérusalem, près de la porte des brebis, il y a une piscine qui s'appelle en hébreu Béthesda, et qui a cinq portiques.\n5:3 Sous ces portiques étaient couchés en grand nombre des malades, des aveugles, des boiteux, des paralytiques, qui attendaient le mouvement de l'eau;\n5:4 car un ange descendait de temps en temps dans la piscine, et agitait l'eau; et celui qui y descendait le premier après que l'eau avait été agitée était guéri, quelle que fût sa maladie.\n5:5 Là se trouvait un homme malade depuis trente-huit ans.\n5:6 Jésus, l'ayant vu couché, et sachant qu'il était malade depuis longtemps, lui dit: Veux-tu être guéri?\n5:7 Le malade lui répondit: Seigneur, je n'ai personne pour me jeter dans la piscine quand l'eau est agitée, et, pendant que j'y vais, un autre descend avant moi.\n5:8 Lève-toi, lui dit Jésus, prends ton lit, et marche.\n5:9 Aussitôt cet homme fut guéri; il prit son lit, et marcha. C'était un jour de sabbat.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/John.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 5:2-9",
+          "context": {
+            "before": "5:1 Après cela, il y eut une fête des Juifs, et Jésus monta à Jérusalem.",
+            "after": "5:10 Les Juifs dirent donc à celui qui avait été guéri: C'est le sabbat; il ne t'est pas permis d'emporter ton lit.\n5:11 Il leur répondit: Celui qui m'a guéri m'a dit: Prends ton lit, et marche."
+          }
+        }
+      ]
+    }
+  }
+}

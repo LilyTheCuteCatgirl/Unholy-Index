@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-2-kings-23-4-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance"
+  ],
+  "description": "Josiah's religious reform removes rival priests and destroys objects and places associated with other cults, illustrating enforced religious conformity.",
+  "passages": [
+    {
+      "reference": "2 Kings 23:4-7",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23:4 The king commanded Hilkiah the high priest, and the priests of the second order, and the keepers of the threshold, to bring out of the LORD’s temple all the vessels that were made for Baal, for the Asherah, and for all the army of the sky; and he burned them outside of Jerusalem in the fields of the Kidron, and carried their ashes to Bethel.\n23:5 He got rid of the idolatrous priests whom the kings of Judah had ordained to burn incense in the high places in the cities of Judah and in the places around Jerusalem; those also who burned incense to Baal, to the sun, to the moon, to the planets, and to all the army of the sky.\n23:6 He brought out the Asherah from the LORD’s house, outside of Jerusalem, to the brook Kidron, and burned it at the brook Kidron, and beat it to dust, and cast its dust on the graves of the common people.\n23:7 He broke down the houses of the male shrine prostitutes that were in the LORD’s house, where the women wove hangings for the Asherah.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "23:2 The king went up to the LORD’s house, and all the men of Judah and all the inhabitants of Jerusalem with him—with the priests, the prophets, and all the people, both small and great; and he read in their hearing all the words of the book of the covenant which was found in the LORD’s house.\n23:3 The king stood by the pillar and made a covenant before the LORD to walk after the LORD and to keep his commandments, his testimonies, and his statutes with all his heart and all his soul, to confirm the words of this covenant that were written in this book; and all the people agreed to the covenant.",
+        "after": "23:8 He brought all the priests out of the cities of Judah, and defiled the high places where the priests had burned incense, from Geba to Beersheba; and he broke down the high places of the gates that were at the entrance of the gate of Joshua the governor of the city, which were on a man’s left hand at the gate of the city.\n23:9 Nevertheless the priests of the high places didn’t come up to the LORD’s altar in Jerusalem, but they ate unleavened bread among their brothers."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La réforme religieuse de Josias destitue les prêtres de cultes rivaux et détruit des objets et lieux associés à d'autres cultes, illustrant l'imposition de la conformité religieuse.",
+      "passages": [
+        {
+          "reference": "2 Rois 23:4-7",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23:4 Le roi ordonna à Hilkija, le souverain sacrificateur, aux sacrificateurs du second ordre, et à ceux qui gardaient le seuil, de sortir du temple de l'Eternel tous les ustensiles qui avaient été faits pour Baal, pour Astarté, et pour toute l'armée des cieux; et il les brûla hors de Jérusalem, dans les champs du Cédron, et en fit porter la poussière à Béthel.\n23:5 Il chassa les prêtres des idoles, établis par les rois de Juda pour brûler des parfums sur les hauts lieux dans les villes de Juda et aux environs de Jérusalem, et ceux qui offraient des parfums à Baal, au soleil, à la lune, au zodiaque et à toute l'armée des cieux.\n23:6 Il sortit de la maison de l'Eternel l'idole d'Astarté, qu'il transporta hors de Jérusalem vers le torrent de Cédron; il la brûla au torrent de Cédron et la réduisit en poussière, et il en jeta la poussière sur les sépulcres des enfants du peuple.\n23:7 Il abattit les maisons des prostitués qui étaient dans la maison de l'Eternel, et où les femmes tissaient des tentes pour Astarté.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 23:4-7",
+          "context": {
+            "before": "23:2 Puis il monta à la maison de l'Eternel, avec tous les hommes de Juda et tous les habitants de Jérusalem, les sacrificateurs, les prophètes, et tout le peuple, depuis le plus petit jusqu'au plus grand. Il lut devant eux toutes les paroles du livre de l'alliance, qu'on avait trouvé dans la maison de l'Eternel.\n23:3 Le roi se tenait sur l'estrade, et il traita alliance devant l'Eternel, s'engageant à suivre l'Eternel, et à observer ses ordonnances, ses préceptes et ses lois, de tout son coeur et de toute son âme, afin de mettre en pratique les paroles de cette alliance, écrites dans ce livre. Et tout le peuple entra dans l'alliance.",
+            "after": "23:8 Il fit venir tous les prêtres des villes de Juda; il souilla les hauts lieux où les prêtres brûlaient des parfums, depuis Guéba jusqu'à Beer-Schéba; et il renversa les hauts lieux des portes, celui qui était à l'entrée de la porte de Josué, chef de la ville, et celui qui était à gauche de la porte de la ville.\n23:9 Toutefois les prêtres des hauts lieux ne montaient pas à l'autel de l'Eternel à Jérusalem, mais ils mangeaient des pains sans levain au milieu de leurs frères."
+          }
+        }
+      ]
+    }
+  }
+}

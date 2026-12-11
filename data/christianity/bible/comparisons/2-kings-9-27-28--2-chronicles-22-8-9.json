@@ -1,0 +1,94 @@
+{
+  "id": "christianity-bible-2-kings-9-27-28--2-chronicles-22-8-9-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "contradictory-account"
+  ],
+  "description": "Kings describes Ahaziah fleeing to Megiddo and dying there; Chronicles describes him being captured while hiding in Samaria, brought to Jehu and killed.",
+  "passages": [
+    {
+      "reference": "2 Kings 9:27-28",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:27 But when Ahaziah the king of Judah saw this, he fled by the way of the garden house. Jehu followed after him, and said, “Strike him also in the chariot!” They struck him at the ascent of Gur, which is by Ibleam. He fled to Megiddo, and died there.\n9:28 His servants carried him in a chariot to Jerusalem, and buried him in his tomb with his fathers in David’s city.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:25 Then Jehu said to Bidkar his captain, “Pick him up, and throw him in the plot of the field of Naboth the Jezreelite; for remember how, when you and I rode together after Ahab his father, the LORD laid this burden on him:\n9:26 ‘Surely I have seen yesterday the blood of Naboth, and the blood of his sons,’ says the LORD; ‘and I will repay you in this plot of ground,’ says the LORD. Now therefore take and cast him onto the plot of ground, according to the LORD’s word.”",
+        "after": "9:29 In the eleventh year of Joram the son of Ahab, Ahaziah began to reign over Judah.\n9:30 When Jehu had come to Jezreel, Jezebel heard of it; and she painted her eyes, and adorned her head, and looked out at the window."
+      }
+    },
+    {
+      "reference": "2 Chronicles 22:8-9",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:8 When Jehu was executing judgment on Ahab’s house, he found the princes of Judah and the sons of the brothers of Ahaziah serving Ahaziah, and killed them.\n22:9 He sought Ahaziah, and they caught him (now he was hiding in Samaria), and they brought him to Jehu and killed him; and they buried him, for they said, “He is the son of Jehoshaphat, who sought the LORD with all his heart.” The house of Ahaziah had no power to hold the kingdom.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22:6 He returned to be healed in Jezreel of the wounds which they had given him at Ramah, when he fought against Hazael king of Syria. Azariah the son of Jehoram, king of Judah, went down to see Jehoram the son of Ahab in Jezreel, because he was sick.\n22:7 Now the destruction of Ahaziah was of God, in that he went to Joram; for when he had come, he went out with Jehoram against Jehu the son of Nimshi, whom the LORD had anointed to cut off Ahab’s house.",
+        "after": "22:10 Now when Athaliah the mother of Ahaziah saw that her son was dead, she arose and destroyed all the royal offspring of the house of Judah.\n22:11 But Jehoshabeath, the king’s daughter, took Joash the son of Ahaziah, and stealthily rescued him from among the king’s sons who were slain, and put him and his nurse in the bedroom. So Jehoshabeath, the daughter of King Jehoram, the wife of Jehoiada the priest (for she was the sister of Ahaziah), hid him from Athaliah, so that she didn’t kill him."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Rois décrivent Achazia fuyant à Meguiddo et y mourant ; les Chroniques le décrivent capturé alors qu'il se cachait à Samarie, amené devant Jéhu et mis à mort.",
+      "passages": [
+        {
+          "reference": "2 Rois 9:27-28",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:27 Achazia, roi de Juda, ayant vu cela, s'enfuit par le chemin de la maison du jardin. Jéhu le poursuivit, et dit: Lui aussi, frappez-le sur le char! Et on le frappa à la montée de Gur, près de Jibleam. Il se réfugia à Meguiddo, et il y mourut.\n9:28 Ses serviteurs le transportèrent sur un char à Jérusalem, et ils l'enterrèrent dans son sépulcre avec ses pères, dans la ville de David.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 9:27-28",
+          "context": {
+            "before": "9:25 Jéhu dit à son officier Bidkar: Prends-le, et jette-le dans le champ de Naboth de Jizreel; car souviens-t'en, lorsque moi et toi, nous étions ensemble à cheval derrière Achab, son père, l'Eternel prononça contre lui cette sentence:\n9:26 J'ai vu hier le sang de Naboth et le sang de ses fils, dit l'Eternel, et je te rendrai la pareille dans ce champ même, dit l'Eternel! Prends-le donc, et jette-le dans le champ, selon la parole de l'Eternel.",
+            "after": "9:29 Achazia était devenu roi de Juda la onzième année de Joram, fils d'Achab.\n9:30 Jéhu entra dans Jizreel. Jézabel, l'ayant appris, mit du fard à ses yeux, se para la tête, et regarda par la fenêtre."
+          }
+        },
+        {
+          "reference": "2 Chroniques 22:8-9",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:8 Et comme Jéhu faisait justice de la maison d'Achab, il trouva les chefs de Juda et les fils des frères d'Achazia, qui étaient au service d'Achazia, et il les tua.\n22:9 Il chercha Achazia, et on le saisit dans Samarie, où il s'était caché. On l'amena auprès de Jéhu, et on le fit mourir. Puis ils l'enterrèrent, car ils disaient: C'est le fils de Josaphat, qui cherchait l'Eternel de tout son coeur. Et il ne resta personne de la maison d'Achazia qui fût en état de régner.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 22:8-9",
+          "context": {
+            "before": "22:6 Joram s'en retourna pour se faire guérir à Jizreel des blessures que les Syriens lui avaient faites à Rama, lorsqu'il se battait contre Hazaël, roi de Syrie. Azaria, fils de Joram, roi de Juda, descendit pour voir Joram, fils d'Achab, à Jizreel, parce qu'il était malade.\n22:7 Par la volonté de Dieu, ce fut pour sa ruine qu'Achazia se rendit auprès de Joram. Lorsqu'il fut arrivé, il sortit avec Joram pour aller au-devant de Jéhu, fils de Nimschi, que l'Eternel avait oint pour exterminer la maison d'Achab.",
+            "after": "22:10 Athalie, mère d'Achazia, voyant que son fils était mort, se leva et fit périr toute la race royale de la maison de Juda.\n22:11 Mais Joschabeath, fille du roi, prit Joas, fils d'Achazia, et l'enleva du milieu des fils du roi, quand on les fit mourir: elle le mit avec sa nourrice dans la chambre des lits. Ainsi Joschabeath, fille du roi Joram, femme du sacrificateur Jehojada, et soeur d'Achazia, le déroba aux regards d'Athalie, qui ne le fit point mourir."
+          }
+        }
+      ],
+      "explanation": "On pourrait supposer des étapes omises de la poursuite ou distinguer le lieu de capture du lieu de mise à mort. Cependant, les deux récits ne fournissent pas explicitement une chronologie commune conciliant ces détails."
+    }
+  },
+  "explanation": "One could posit omitted stages of the pursuit or different meanings of the place where he was captured and killed. The two accounts, however, do not explicitly supply a shared sequence reconciling these details."
+}

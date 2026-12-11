@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-2-thessalonians-3-10-15-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "other-restrictions-and-discriminatory-rules"
+  ],
+  "description": "The letter instructs the community not to feed those unwilling to work and to withdraw company from anyone disobeying its instructions in order to shame them. It distinguishes unwillingness from inability to work and calls for fraternal admonition rather than enmity.",
+  "passages": [
+    {
+      "reference": "2 Thessalonians 3:10-15",
+      "book": "2 Thessalonians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:10 For even when we were with you, we commanded you this: “If anyone is not willing to work, don’t let him eat.”\n3:11 For we hear of some who walk among you in rebellion, who don’t work at all, but are busybodies.\n3:12 Now those who are that way, we command and exhort in the Lord Jesus Christ, that they work with quietness and eat their own bread.\n3:13 But you, brothers, don’t be weary in doing what is right.\n3:14 If any man doesn’t obey our word in this letter, note that man and have no company with him, to the end that he may be ashamed.\n3:15 Don’t count him as an enemy, but admonish him as a brother.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Thess.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:8 neither did we eat bread from anyone’s hand without paying for it, but in labor and travail worked night and day, that we might not burden any of you.\n3:9 This was not because we don’t have the right, but to make ourselves an example to you, that you should imitate us.",
+        "after": "3:16 Now may the Lord of peace himself give you peace at all times in all ways. The Lord be with you all.\n3:17 I, Paul, write this greeting with my own hand, which is the sign in every letter. This is how I write."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La lettre demande à la communauté de ne pas nourrir ceux qui refusent de travailler et de s'éloigner des personnes qui désobéissent à ses instructions afin de leur faire honte. Elle vise le refus, non l'incapacité de travailler, et appelle à une réprimande fraternelle plutôt qu'à l'hostilité.",
+      "passages": [
+        {
+          "reference": "2 Thessaloniciens 3:10-15",
+          "book": "2 Thessaloniciens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:10 Car, lorsque nous étions chez vous, nous vous disions expressément: Si quelqu'un ne veut pas travailler, qu'il ne mange pas non plus.\n3:11 Nous apprenons, cependant, qu'il y en a parmi vous quelques-uns qui vivent dans le désordre, qui ne travaillent pas, mais qui s'occupent de futilités.\n3:12 Nous invitons ces gens-là, et nous les exhortons par le Seigneur Jésus-Christ, à manger leur propre pain, en travaillant paisiblement.\n3:13 Pour vous, frères, ne vous lassez pas de faire le bien.\n3:14 Et si quelqu'un n'obéit pas à ce que nous disons par cette lettre, notez-le, et n'ayez point de communication avec lui, afin qu'il éprouve de la honte.\n3:15 Ne le regardez pas comme un ennemi, mais avertissez-le comme un frère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Thess.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Thessalonians 3:10-15",
+          "context": {
+            "before": "3:8 Nous n'avons mangé gratuitement le pain de personne; mais, dans le travail et dans la peine, nous avons été nuit et jour à l'oeuvre, pour n'être à charge à aucun de vous.\n3:9 Ce n'est pas que nous n'en eussions le droit, mais nous avons voulu vous donner en nous-mêmes un modèle à imiter.",
+            "after": "3:16 Que le Seigneur de la paix vous donne lui-même la paix en tout temps, de toute manière! Que le Seigneur soit avec vous tous!\n3:17 Je vous salue, moi Paul, de ma propre main. C'est là ma signature dans toutes mes lettres; c'est ainsi que j'écris."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-john-15-5-6-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance"
+  ],
+  "description": "Using a vine-and-branches metaphor, Jesus says that apart from him people can do nothing and portrays those who do not remain in him as branches discarded and burned.",
+  "passages": [
+    {
+      "reference": "John 15:5-6",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15:5 I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing.\n15:6 If a man doesn’t remain in me, he is thrown out as a branch and is withered; and they gather them, throw them into the fire, and they are burned.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/John.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:3 You are already pruned clean because of the word which I have spoken to you.\n15:4 Remain in me, and I in you. As the branch can’t bear fruit by itself unless it remains in the vine, so neither can you, unless you remain in me.",
+        "after": "15:7 If you remain in me, and my words remain in you, you will ask whatever you desire, and it will be done for you.\n15:8 “In this my Father is glorified, that you bear much fruit; and so you will be my disciples."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Par la métaphore du cep et des sarments, Jésus dit que les personnes ne peuvent rien faire sans lui et présente celles qui ne demeurent pas en lui comme des sarments jetés et brûlés.",
+      "passages": [
+        {
+          "reference": "Jean 15:5-6",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15:5 Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire.\n15:6 Si quelqu'un ne demeure pas en moi, il est jeté dehors, comme le sarment, et il sèche; puis on ramasse les sarments, on les jette au feu, et ils brûlent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/John.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 15:5-6",
+          "context": {
+            "before": "15:3 Déjà vous êtes purs, à cause de la parole que je vous ai annoncée.\n15:4 Demeurez en moi, et je demeurerai en vous. Comme le sarment ne peut de lui-même porter du fruit, s'il ne demeure attaché au cep, ainsi vous ne le pouvez non plus, si vous ne demeurez en moi.",
+            "after": "15:7 Si vous demeurez en moi, et que mes paroles demeurent en vous, demandez ce que vous voudrez, et cela vous sera accordé.\n15:8 Si vous portez beaucoup de fruit, c'est ainsi que mon Père sera glorifié, et que vous serez mes disciples."
+          }
+        }
+      ]
+    }
+  }
+}

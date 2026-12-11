@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-nahum-3-4-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments",
+    "women-rights"
+  ],
+  "description": "In a prophecy against Nineveh, the city is personified as a prostitute whose nakedness and shame will be publicly exposed by God. The text uses sexual humiliation as an image of judgment against a city.",
+  "passages": [
+    {
+      "reference": "Nahum 3:4-7",
+      "book": "Nahum",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:4 because of the multitude of the prostitution of the alluring prostitute, the mistress of witchcraft, who sells nations through her prostitution, and families through her witchcraft.\n3:5 “Behold, I am against you,” says the LORD of Armies, “and I will lift your skirts over your face. I will show the nations your nakedness, and the kingdoms your shame.\n3:6 I will throw abominable filth on you and make you vile, and will make you a spectacle.\n3:7 It will happen that all those who look at you will flee from you, and say, ‘Nineveh is laid waste! Who will mourn for her?’ Where will I seek comforters for you?”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Nah.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:2 The noise of the whip, the noise of the rattling of wheels, prancing horses, and bounding chariots,\n3:3 the horseman charging, and the flashing sword, the glittering spear, and a multitude of slain, and a great heap of corpses, and there is no end of the bodies. They stumble on their bodies",
+        "after": "3:8 Are you better than No-Amon, who was situated among the rivers, who had the waters around her, whose rampart was the sea, and her wall was of the sea?\n3:9 Cush and Egypt were her boundless strength. Put and Libya were her helpers."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dans une prophétie contre Ninive, la ville est personnifiée en prostituée dont Dieu exposera publiquement la nudité et la honte. Le texte utilise l'humiliation sexuelle comme image du jugement d'une ville.",
+      "passages": [
+        {
+          "reference": "Nahum 3:4-7",
+          "book": "Nahum",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:4 C'est à cause des nombreuses prostitutions de la prostituée, Pleine d'attraits, habile enchanteresse, Qui vendait les nations par ses prostitutions Et les peuples par ses enchantements.\n3:5 Voici, j'en veux à toi, dit l'Eternel des armées, Je relèverai tes pans jusque sur ton visage, Je montrerai ta nudité aux nations, Et ta honte aux royaumes.\n3:6 Je jetterai sur toi des impuretés, je t'avilirai, Et je te donnerai en spectacle.\n3:7 Tous ceux qui te verront fuiront loin de toi, Et l'on dira: Ninive est détruite! Qui la plaindra? Où te chercherai-je des consolateurs?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Nah.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Nahum 3:4-7",
+          "context": {
+            "before": "3:2 On entend le bruit du fouet, Le bruit des roues, Le galop des chevaux, Le roulement des chars.\n3:3 Les cavaliers s'élancent, l'épée étincelle, la lance brille... Une multitude de blessés!... une foule de cadavres!... Des morts à l'infini!... On tombe sur les morts!...",
+            "after": "3:8 Es-tu meilleure que No-Amon, Qui était assise au milieu des fleuves, Entourée par les eaux, Ayant la mer pour rempart, La mer pour murailles?\n3:9 L'Ethiopie et les Egyptiens innombrables faisaient sa force, Puth et les Libyens étaient ses auxiliaires."
+          }
+        }
+      ]
+    }
+  }
+}

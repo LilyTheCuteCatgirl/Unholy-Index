@@ -1,0 +1,94 @@
+{
+  "id": "christianity-bible-genesis-6-19-20--genesis-7-2-3-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "mathematical-error"
+  ],
+  "description": "Noah is first told to bring two of every kind of living creature, then to bring seven pairs of clean animals and birds.",
+  "passages": [
+    {
+      "reference": "Genesis 6:19-20",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:19 Of every living thing of all flesh, you shall bring two of every sort into the ship, to keep them alive with you. They shall be male and female.\n6:20 Of the birds after their kind, of the livestock after their kind, of every creeping thing of the ground after its kind, two of every sort will come to you, to keep them alive.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:17 I, even I, will bring the flood of waters on this earth, to destroy all flesh having the breath of life from under the sky. Everything that is in the earth will die.\n6:18 But I will establish my covenant with you. You shall come into the ship, you, your sons, your wife, and your sons’ wives with you.",
+        "after": "6:21 Take with you some of all food that is eaten, and gather it to yourself; and it will be for food for you, and for them.”\n6:22 Thus Noah did. He did all that God commanded him."
+      }
+    },
+    {
+      "reference": "Genesis 7:2-3",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:2 You shall take seven pairs of every clean animal with you, the male and his female. Of the animals that are not clean, take two, the male and his female.\n7:3 Also of the birds of the sky, seven and seven, male and female, to keep seed alive on the surface of all the earth.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:1 The LORD said to Noah, “Come with all of your household into the ship, for I have seen your righteousness before me in this generation.",
+        "after": "7:4 In seven days, I will cause it to rain on the earth for forty days and forty nights. I will destroy every living thing that I have made from the surface of the ground.”\n7:5 Noah did everything that the LORD commanded him."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Noé reçoit d'abord l'ordre d'embarquer deux animaux de chaque espèce, puis sept couples d'animaux purs et d'oiseaux.",
+      "passages": [
+        {
+          "reference": "Genèse 6:19-20",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:19 De tout ce qui vit, de toute chair, tu feras entrer dans l'arche deux de chaque espèce, pour les conserver en vie avec toi: il y aura un mâle et une femelle.\n6:20 Des oiseaux selon leur espèce, du bétail selon son espèce, et de tous les reptiles de la terre selon leur espèce, deux de chaque espèce viendront vers toi, pour que tu leur conserves la vie.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 6:19-20",
+          "context": {
+            "before": "6:17 Et moi, je vais faire venir le déluge d'eaux sur la terre, pour détruire toute chair ayant souffle de vie sous le ciel; tout ce qui est sur la terre périra.\n6:18 Mais j'établis mon alliance avec toi; tu entreras dans l'arche, toi et tes fils, ta femme et les femmes de tes fils avec toi.",
+            "after": "6:21 Et toi, prends de tous les aliments que l'on mange, et fais-en une provision auprès de toi, afin qu'ils te servent de nourriture ainsi qu'à eux.\n6:22 C'est ce que fit Noé: il exécuta tout ce que Dieu lui avait ordonné."
+          }
+        },
+        {
+          "reference": "Genèse 7:2-3",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:2 Tu prendras auprès de toi sept couples de tous les animaux purs, le mâle et sa femelle; une paire des animaux qui ne sont pas purs, le mâle et sa femelle;\n7:3 sept couples aussi des oiseaux du ciel, mâle et femelle, afin de conserver leur race en vie sur la face de toute la terre.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 7:2-3",
+          "context": {
+            "before": "7:1 L'Eternel dit à Noé: Entre dans l'arche, toi et toute ta maison; car je t'ai vu juste devant moi parmi cette génération.",
+            "after": "7:4 Car, encore sept jours, et je ferai pleuvoir sur la terre quarante jours et quarante nuits, et j'exterminerai de la face de la terre tous les êtres que j'ai faits.\n7:5 Noé exécuta tout ce que l'Eternel lui avait ordonné."
+          }
+        }
+      ],
+      "explanation": "La première instruction semble générale, tandis que la seconde distingue les animaux purs et impurs. On peut les concilier si la première fixe un minimum d'un couple et la seconde précise les animaux supplémentaires ; la tension numérique apparente découle des formulations différentes."
+    }
+  },
+  "explanation": "The first instruction sounds general, whereas the second distinguishes clean and unclean animals. This can be reconciled if the first instruction establishes a minimum pair and the second specifies additional animals; the apparent numerical tension arises from the different formulations."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "christianity-bible-lamentations-2-19-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty",
+    "children-rights"
+  ],
+  "description": "The lament appeals to God for starving children and questions the horrors of the siege, attributing the slaughter of young and old to divine anger. The poem protests the suffering rather than endorsing it.",
+  "passages": [
+    {
+      "reference": "Lamentations 2:19-22",
+      "book": "Lamentations",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:19 Arise, cry out in the night, at the beginning of the watches! Pour out your heart like water before the face of the Lord. Lift up your hands toward him for the life of your young children, who faint for hunger at the head of every street.\n2:20 “Look, LORD, and see to whom you have done thus! Should the women eat their offspring, the children that they held and bounced on their knees? Should the priest and the prophet be killed in the sanctuary of the Lord?\n2:21 “The youth and the old man lie on the ground in the streets. My virgins and my young men have fallen by the sword. You have killed them in the day of your anger. You have slaughtered, and not pitied.\n2:22 “You have called, as in the day of a solemn assembly, my terrors on every side. There was no one that escaped or remained in the day of the LORD’s anger. My enemy has consumed those whom I have cared for and brought up.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:17 The LORD has done that which he planned. He has fulfilled his word that he commanded in the days of old. He has thrown down, and has not pitied. He has caused the enemy to rejoice over you. He has exalted the horn of your adversaries.\n2:18 Their heart cried to the Lord. O wall of the daughter of Zion, let tears run down like a river day and night. Give yourself no relief. Don’t let your eyes rest."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La lamentation implore Dieu pour les enfants affamés et interroge les horreurs du siège, attribuant la mort des jeunes et des vieux à la colère divine. Le poème dénonce la souffrance plutôt que de l'approuver.",
+      "passages": [
+        {
+          "reference": "Lamentations 2:19-22",
+          "book": "Lamentations",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:19 Lève-toi, pousse des gémissements à l'entrée des veilles de la nuit! Répands ton coeur comme de l'eau, en présence du Seigneur! Lève tes mains vers lui pour la vie de tes enfants Qui meurent de faim aux coins de toutes les rues!\n2:20 Vois, Eternel, regarde qui tu as ainsi traité! Fallait-il que des femmes dévorassent le fruit de leurs entrailles, Les petits enfants objets de leur tendresse? Que sacrificateurs et prophètes fussent massacrés dans le sanctuaire du Seigneur?\n2:21 Les enfants et les vieillards sont couchés par terre dans les rues; Mes vierges et mes jeunes hommes sont tombés par l'épée; Tu as tué, au jour de ta colère, Tu as égorgé sans pitié.\n2:22 Tu as appelé de toutes parts sur moi l'épouvante, comme à un jour de fête. Au jour de la colère de l'Eternel, il n'y a eu ni réchappé ni survivant. Ceux que j'avais soignés et élevés, Mon ennemi les a consumés.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Lamentations 2:19-22",
+          "context": {
+            "before": "2:17 L'Eternel a exécuté ce qu'il avait résolu, Il a accompli la parole qu'il avait dès longtemps arrêtée, Il a détruit sans pitié; Il a fait de toi la joie de l'ennemi, Il a relevé la force de tes oppresseurs.\n2:18 Leur coeur crie vers le Seigneur... Mur de la fille de Sion, répands jour et nuit des torrents de larmes! Ne te donne aucun relâche, Et que ton oeil n'ait point de repos!"
+          }
+        }
+      ]
+    }
+  }
+}

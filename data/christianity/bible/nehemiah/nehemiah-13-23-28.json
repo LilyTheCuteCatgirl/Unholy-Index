@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-nehemiah-13-23-28-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance",
+    "other-restrictions-and-discriminatory-rules"
+  ],
+  "description": "Nehemiah curses, strikes and pulls the hair of some men who married foreign women, compelling them to swear against such marriages.",
+  "passages": [
+    {
+      "reference": "Nehemiah 13:23-28",
+      "book": "Nehemiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13:23 In those days I also saw the Jews who had married women of Ashdod, of Ammon, and of Moab;\n13:24 and their children spoke half in the speech of Ashdod, and could not speak in the Jews’ language, but according to the language of each people.\n13:25 I contended with them, cursed them, struck certain of them, plucked off their hair, and made them swear by God, “You shall not give your daughters to their sons, nor take their daughters for your sons, or for yourselves.\n13:26 Didn’t Solomon king of Israel sin by these things? Yet among many nations there was no king like him, and he was loved by his God, and God made him king over all Israel. Nevertheless foreign women caused even him to sin.\n13:27 Shall we then listen to you to do all this great evil, to trespass against our God in marrying foreign women?”\n13:28 One of the sons of Joiada, the son of Eliashib the high priest, was son-in-law to Sanballat the Horonite; therefore I chased him from me.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Neh.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13:21 Then I testified against them, and said to them, “Why do you stay around the wall? If you do so again, I will lay hands on you.” From that time on, they didn’t come on the Sabbath.\n13:22 I commanded the Levites that they should purify themselves, and that they should come and keep the gates, to sanctify the Sabbath day. Remember me for this also, my God, and spare me according to the greatness of your loving kindness.",
+        "after": "13:29 Remember them, my God, because they have defiled the priesthood and the covenant of the priesthood and of the Levites.\n13:30 Thus I cleansed them from all foreigners and appointed duties for the priests and for the Levites, everyone in his work;"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Néhémie maudit, frappe et arrache les cheveux de certains hommes ayant épousé des femmes étrangères, les contraignant à jurer de renoncer à de tels mariages.",
+      "passages": [
+        {
+          "reference": "Néhémie 13:23-28",
+          "book": "Néhémie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13:23 A cette même époque, je vis des Juifs qui avaient pris des femmes asdodiennes, ammonites, moabites.\n13:24 La moitié de leurs fils parlaient l'asdodien, et ne savaient pas parler le juif; ils ne connaissaient que la langue de tel ou tel peuple.\n13:25 Je leur fis des réprimandes, et je les maudis; j'en frappai quelques-uns, je leur arrachai les cheveux, et je les fis jurer au nom de Dieu, en disant: Vous ne donnerez pas vos filles à leurs fils, et vous ne prendrez leurs filles ni pour vos fils ni pour vous.\n13:26 N'est-ce pas en cela qu'a péché Salomon, roi d'Israël? Il n'y avait point de roi semblable à lui parmi la multitude des nations, il était aimé de son Dieu, et Dieu l'avait établi roi sur tout Israël; néanmoins, les femmes étrangères l'entraînèrent aussi dans le péché.\n13:27 Faut-il donc apprendre à votre sujet que vous commettez un aussi grand crime et que vous péchez contre notre Dieu en prenant des femmes étrangères?\n13:28 Un des fils de Jojada, fils d'Eliaschib, le souverain sacrificateur, était gendre de Sanballat, le Horonite. Je le chassai loin de moi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Neh.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Nehemiah 13:23-28",
+          "context": {
+            "before": "13:21 Je les avertis, en leur disant: Pourquoi passez-vous la nuit devant la muraille? Si vous le faites encore, je mettrai la main sur vous. Dès ce moment, ils ne vinrent plus pendant le sabbat.\n13:22 J'ordonnai aussi aux Lévites de se purifier et de venir garder les portes pour sanctifier le jour du sabbat. Souviens-toi de moi, ô mon Dieu, à cause de cela, et protège-moi selon ta grande miséricorde!",
+            "after": "13:29 Souviens-toi d'eux, ô mon Dieu, car ils ont souillé le sacerdoce et l'alliance contractée par les sacrificateurs et les Lévites.\n13:30 Je les purifiai de tout étranger, et je remis en vigueur ce que devaient observer les sacrificateurs et les Lévites, chacun dans sa fonction,"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-matthew-25-24-30-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "The parable of the talents depicts a servant losing his entrusted money and being cast into outer darkness after returning it without profit. Its spiritual interpretation does not erase the severity of the judgment imagery.",
+  "passages": [
+    {
+      "reference": "Matthew 25:24-30",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25:24 “He also who had received the one talent came and said, ‘Lord, I knew you that you are a hard man, reaping where you didn’t sow, and gathering where you didn’t scatter.\n25:25 I was afraid, and went away and hid your talent in the earth. Behold, you have what is yours.’\n25:26 “But his lord answered him, ‘You wicked and slothful servant. You knew that I reap where I didn’t sow, and gather where I didn’t scatter.\n25:27 You ought therefore to have deposited my money with the bankers, and at my coming I should have received back my own with interest.\n25:28 Take away therefore the talent from him and give it to him who has the ten talents.\n25:29 For to everyone who has will be given, and he will have abundance, but from him who doesn’t have, even that which he has will be taken away.\n25:30 Throw out the unprofitable servant into the outer darkness, where there will be weeping and gnashing of teeth.’",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25:22 “He also who got the two talents came and said, ‘Lord, you delivered to me two talents. Behold, I have gained another two talents in addition to them.’\n25:23 “His lord said to him, ‘Well done, good and faithful servant. You have been faithful over a few things. I will set you over many things. Enter into the joy of your lord.’",
+        "after": "25:31 “But when the Son of Man comes in his glory, and all the holy angels with him, then he will sit on the throne of his glory.\n25:32 Before him all the nations will be gathered, and he will separate them one from another, as a shepherd separates the sheep from the goats."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La parabole des talents présente un serviteur privé de l'argent confié et jeté dans les ténèbres du dehors après l'avoir rendu sans bénéfice. Son interprétation spirituelle n'efface pas la sévérité de l'image du jugement.",
+      "passages": [
+        {
+          "reference": "Matthieu 25:24-30",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25:24 Celui qui n'avait reçu qu'un talent s'approcha ensuite, et il dit: Seigneur, je savais que tu es un homme dur, qui moissonnes où tu n'as pas semé, et qui amasses où tu n'as pas vanné;\n25:25 j'ai eu peur, et je suis allé cacher ton talent dans la terre; voici, prends ce qui est à toi.\n25:26 Son maître lui répondit: Serviteur méchant et paresseux, tu savais que je moissonne où je n'ai pas semé, et que j'amasse où je n'ai pas vanné;\n25:27 il te fallait donc remettre mon argent aux banquiers, et, à mon retour, j'aurais retiré ce qui est à moi avec un intérêt.\n25:28 Otez-lui donc le talent, et donnez-le à celui qui a les dix talents.\n25:29 Car on donnera à celui qui a, et il sera dans l'abondance, mais à celui qui n'a pas on ôtera même ce qu'il a.\n25:30 Et le serviteur inutile, jetez-le dans les ténèbres du dehors, où il y aura des pleurs et des grincements de dents.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 25:24-30",
+          "context": {
+            "before": "25:22 Celui qui avait reçu les deux talents s'approcha aussi, et il dit: Seigneur, tu m'as remis deux talents; voici, j'en ai gagné deux autres.\n25:23 Son maître lui dit: C'est bien, bon et fidèle serviteur; tu as été fidèle en peu de chose, je te confierai beaucoup; entre dans la joie de ton maître.",
+            "after": "25:31 Lorsque le Fils de l'homme viendra dans sa gloire, avec tous les anges, il s'assiéra sur le trône de sa gloire.\n25:32 Toutes les nations seront assemblées devant lui. Il séparera les uns d'avec les autres, comme le berger sépare les brebis d'avec les boucs;"
+          }
+        }
+      ]
+    }
+  }
+}

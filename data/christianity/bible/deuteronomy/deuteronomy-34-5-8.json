@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-deuteronomy-34-5-8-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "Moses is reported to die at 120 with his eyesight and vigor intact, and his burial place is said to remain unknown.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 34:5-8",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "34:5 So Moses the servant of the LORD died there in the land of Moab, according to the LORD’s word.\n34:6 He buried him in the valley in the land of Moab opposite Beth Peor, but no man knows where his tomb is to this day.\n34:7 Moses was one hundred twenty years old when he died. His eye was not dim, nor his strength gone.\n34:8 The children of Israel wept for Moses in the plains of Moab thirty days, until the days of weeping in the mourning for Moses were ended.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "34:3 and the south, and the Plain of the valley of Jericho the city of palm trees, to Zoar.\n34:4 The LORD said to him, “This is the land which I swore to Abraham, to Isaac, and to Jacob, saying, ‘I will give it to your offspring.’ I have caused you to see it with your eyes, but you shall not go over there.”",
+        "after": "34:9 Joshua the son of Nun was full of the spirit of wisdom, for Moses had laid his hands on him. The children of Israel listened to him, and did as the LORD commanded Moses.\n34:10 Since then, there has not arisen a prophet in Israel like Moses, whom the LORD knew face to face,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Moïse est présenté comme mourant à 120 ans sans perte de vue ni de vigueur, et son lieu de sépulture est déclaré inconnu.",
+      "passages": [
+        {
+          "reference": "Deutéronome 34:5-8",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "34:5 Moïse, serviteur de l'Eternel, mourut là, dans le pays de Moab, selon l'ordre de l'Eternel.\n34:6 Et l'Eternel l'enterra dans la vallée, au pays de Moab, vis-à-vis de Beth-Peor. Personne n'a connu son sépulcre jusqu'à ce jour.\n34:7 Moïse était âgé de cent vingt ans lorsqu'il mourut; sa vue n'était point affaiblie, et sa vigueur n'était point passée.\n34:8 Les enfants d'Israël pleurèrent Moïse pendant trente jours, dans les plaines de Moab; et ces jours de pleurs et de deuil sur Moïse arrivèrent à leur terme.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 34:5-8",
+          "context": {
+            "before": "34:3 le midi, les environs du Jourdain, la vallée de Jéricho, la ville des palmiers, jusqu'à Tsoar.\n34:4 L'Eternel lui dit: C'est là le pays que j'ai juré de donner à Abraham, à Isaac et à Jacob, en disant: Je le donnerai à ta postérité. Je te l'ai fait voir de tes yeux; mais tu n'y entreras point.",
+            "after": "34:9 Josué, fils de Nun, était rempli de l'esprit de sagesse, car Moïse avait posé ses mains sur lui. Les enfants d'Israël lui obéirent, et se conformèrent aux ordres que l'Eternel avait donnés à Moïse.\n34:10 Il n'a plus paru en Israël de prophète semblable à Moïse, que l'Eternel connaissait face à face."
+          }
+        }
+      ]
+    }
+  }
+}

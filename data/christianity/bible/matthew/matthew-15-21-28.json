@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-matthew-15-21-28-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance",
+    "other-restrictions-and-discriminatory-rules"
+  ],
+  "description": "Jesus initially refuses a Canaanite woman's appeal, invokes his mission to Israel and compares giving her help to giving children's bread to dogs. He ultimately praises her faith and heals her daughter.",
+  "passages": [
+    {
+      "reference": "Matthew 15:21-28",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15:21 Jesus went out from there and withdrew into the region of Tyre and Sidon.\n15:22 Behold, a Canaanite woman came out from those borders and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”\n15:23 But he answered her not a word. His disciples came and begged him, saying, “Send her away; for she cries after us.”\n15:24 But he answered, “I wasn’t sent to anyone but the lost sheep of the house of Israel.”\n15:25 But she came and worshiped him, saying, “Lord, help me.”\n15:26 But he answered, “It is not appropriate to take the children’s bread and throw it to the dogs.”\n15:27 But she said, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table.”\n15:28 Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:19 For out of the heart come evil thoughts, murders, adulteries, sexual sins, thefts, false testimony, and blasphemies.\n15:20 These are the things which defile the man; but to eat with unwashed hands doesn’t defile the man.”",
+        "after": "15:29 Jesus departed from there and came near to the sea of Galilee; and he went up on the mountain and sat there.\n15:30 Great multitudes came to him, having with them the lame, blind, mute, maimed, and many others, and they put them down at his feet. He healed them,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus refuse d'abord la demande d'une femme cananéenne, invoque sa mission auprès d'Israël et compare l'aide qu'elle sollicite au pain des enfants donné aux chiens. Il finit par louer sa foi et guérir sa fille.",
+      "passages": [
+        {
+          "reference": "Matthieu 15:21-28",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15:21 Jésus, étant parti de là, se retira dans le territoire de Tyr et de Sidon.\n15:22 Et voici, une femme cananéenne, qui venait de ces contrées, lui cria: Aie pitié de moi, Seigneur, Fils de David! Ma fille est cruellement tourmentée par le démon.\n15:23 Il ne lui répondit pas un mot, et ses disciples s'approchèrent, et lui dirent avec instance: Renvoie-la, car elle crie derrière nous.\n15:24 Il répondit: Je n'ai été envoyé qu'aux brebis perdues de la maison d'Israël.\n15:25 Mais elle vint se prosterner devant lui, disant: Seigneur, secours-moi!\n15:26 Il répondit: Il n'est pas bien de prendre le pain des enfants, et de le jeter aux petits chiens.\n15:27 Oui, Seigneur, dit-elle, mais les petits chiens mangent les miettes qui tombent de la table de leurs maîtres.\n15:28 Alors Jésus lui dit: Femme, ta foi est grande; qu'il te soit fait comme tu veux. Et, à l'heure même, sa fille fut guérie.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 15:21-28",
+          "context": {
+            "before": "15:19 Car c'est du coeur que viennent les mauvaises pensées, les meurtres, les adultères, les impudicités, les vols, les faux témoignages, les calomnies.\n15:20 Voilà les choses qui souillent l'homme; mais manger sans s'être lavé les mains, cela ne souille point l'homme.",
+            "after": "15:29 Jésus quitta ces lieux, et vint près de la mer de Galilée. Etant monté sur la montagne, il s'y assit.\n15:30 Alors s'approcha de lui une grande foule, ayant avec elle des boiteux, des aveugles, des muets, des estropiés, et beaucoup d'autres malades. On les mit à ses pieds, et il les guérit;"
+          }
+        }
+      ]
+    }
+  }
+}

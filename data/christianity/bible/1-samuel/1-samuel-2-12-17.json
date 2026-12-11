@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-1-samuel-2-12-17-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "deception-and-moral-double-standards"
+  ],
+  "description": "Eli's sons abuse their priestly position by demanding sacrificial meat and threatening to take it by force. The narrative explicitly condemns their conduct.",
+  "passages": [
+    {
+      "reference": "1 Samuel 2:12-17",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:12 Now the sons of Eli were wicked men. They didn’t know the LORD.\n2:13 The custom of the priests with the people was that when anyone offered a sacrifice, the priest’s servant came while the meat was boiling, with a fork of three teeth in his hand;\n2:14 and he stabbed it into the pan, or kettle, or cauldron, or pot. The priest took all that the fork brought up for himself. They did this to all the Israelites who came there to Shiloh.\n2:15 Yes, before they burned the fat, the priest’s servant came, and said to the man who sacrificed, “Give meat to roast for the priest; for he will not accept boiled meat from you, but raw.”\n2:16 If the man said to him, “Let the fat be burned first, and then take as much as your soul desires;” then he would say, “No, but you shall give it to me now; and if not, I will take it by force.”\n2:17 The sin of the young men was very great before the LORD; for the men despised the LORD’s offering.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:10 Those who strive with the LORD shall be broken to pieces. He will thunder against them in the sky. “The LORD will judge the ends of the earth. He will give strength to his king, and exalt the horn of his anointed.”\n2:11 Elkanah went to Ramah to his house. The child served the LORD before Eli the priest.",
+        "after": "2:18 But Samuel ministered before the LORD, being a child, clothed with a linen ephod.\n2:19 Moreover his mother made him a little robe, and brought it to him from year to year when she came up with her husband to offer the yearly sacrifice."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les fils d'Éli abusent de leur fonction sacerdotale en réclamant la viande des sacrifices et en menaçant de la prendre de force. Le récit condamne explicitement leur conduite.",
+      "passages": [
+        {
+          "reference": "1 Samuel 2:12-17",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:12 Les fils d'Eli étaient des hommes pervers, ils ne connaissaient point l'Eternel.\n2:13 Et voici quelle était la manière d'agir de ces sacrificateurs à l'égard du peuple. Lorsque quelqu'un offrait un sacrifice, le serviteur du sacrificateur arrivait au moment où l'on faisait cuire la chair. Tenant à la main une fourchette à trois dents,\n2:14 il piquait dans la chaudière, dans le chaudron, dans la marmite, ou dans le pot; et tout ce que la fourchette amenait, le sacrificateur le prenait pour lui. C'est ainsi qu'ils agissaient à l'égard de tous ceux d'Israël qui venaient là à Silo.\n2:15 Même avant qu'on fît brûler la graisse, le serviteur du sacrificateur arrivait et disait à celui qui offrait le sacrifice: Donne pour le sacrificateur de la chair à rôtir; il ne recevra de toi point de chair cuite, c'est de la chair crue qu'il veut.\n2:16 Et si l'homme lui disait: Quand on aura brûlé la graisse, tu prendras ce qui te plaira, le serviteur répondait: Non! tu donneras maintenant, sinon je prends de force.\n2:17 Ces jeunes gens se rendaient coupables devant l'Eternel d'un très grand péché, parce qu'ils méprisaient les offrandes de l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Samuel 2:12-17",
+          "context": {
+            "before": "2:10 Les ennemis de l'Eternel trembleront; Du haut des cieux il lancera sur eux son tonnerre; L'Eternel jugera les extrémités de la terre. Il donnera la puissance à son roi, Et il relèvera la force de son oint.\n2:11 Elkana s'en alla dans sa maison à Rama, et l'enfant fut au service de l'Eternel devant le sacrificateur Eli.",
+            "after": "2:18 Samuel faisait le service devant l'Eternel, et cet enfant était revêtu d'un éphod de lin.\n2:19 Sa mère lui faisait chaque année une petite robe, et la lui apportait en montant avec son mari pour offrir le sacrifice annuel."
+          }
+        }
+      ]
+    }
+  }
+}

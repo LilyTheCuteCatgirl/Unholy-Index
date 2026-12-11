@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-2-chronicles-24-20-22-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "religious-intolerance",
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "King Joash orders Zechariah to be stoned after the latter publicly rebukes the people. The narrator condemns the king's ingratitude and presents the killing as wrongdoing.",
+  "passages": [
+    {
+      "reference": "2 Chronicles 24:20-22",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24:20 The Spirit of God came on Zechariah the son of Jehoiada the priest; and he stood above the people, and said to them, “God says, ‘Why do you disobey the LORD’s commandments, so that you can’t prosper? Because you have forsaken the LORD, he has also forsaken you.’”\n24:21 They conspired against him, and stoned him with stones at the commandment of the king in the court of the LORD’s house.\n24:22 Thus Joash the king didn’t remember the kindness which Jehoiada his father had done to him, but killed his son. When he died, he said, “May the LORD look at it, and repay it.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24:18 They abandoned the house of the LORD, the God of their fathers, and served the Asherah poles and the idols, so wrath came on Judah and Jerusalem for this their guiltiness.\n24:19 Yet he sent prophets to them to bring them again to the LORD, and they testified against them; but they would not listen.",
+        "after": "24:23 At the end of the year, the army of the Syrians came up against him. They came to Judah and Jerusalem, and destroyed all the princes of the people from among the people, and sent all their plunder to the king of Damascus.\n24:24 For the army of the Syrians came with a small company of men; and the LORD delivered a very great army into their hand, because they had forsaken the LORD, the God of their fathers. So they executed judgment on Joash."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le roi Joas ordonne la lapidation de Zacharie après que celui-ci a publiquement réprimandé le peuple. Le narrateur condamne l'ingratitude du roi et présente cette mise à mort comme une faute.",
+      "passages": [
+        {
+          "reference": "2 Chroniques 24:20-22",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24:20 Zacharie, fils du sacrificateur Jehojada, fut revêtu de l'esprit de Dieu; il se présenta devant le peuple et lui dit: Ainsi parle Dieu: Pourquoi transgressez-vous les commandements de l'Eternel? Vous ne prospérerez point; car vous avez abandonné l'Eternel, et il vous abandonnera.\n24:21 Et ils conspirèrent contre lui, et le lapidèrent par ordre du roi, dans le parvis de la maison de l'Eternel.\n24:22 Le roi Joas ne se souvint pas de la bienveillance qu'avait eue pour lui Jehojada, père de Zacharie, et il fit périr son fils. Zacharie dit en mourant: Que l'Eternel voie, et qu'il fasse justice!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 24:20-22",
+          "context": {
+            "before": "24:18 Et ils abandonnèrent la maison de l'Eternel, le Dieu de leurs pères, et ils servirent les Astartés et les idoles. La colère de l'Eternel fut sur Juda et sur Jérusalem, parce qu'ils s'étaient ainsi rendus coupables.\n24:19 L'Eternel envoya parmi eux des prophètes pour les ramener à lui, mais ils n'écoutèrent point les avertissements qu'ils en reçurent.",
+            "after": "24:23 Quand l'année fut révolue, l'armée des Syriens monta contre Joas, et vint en Juda et à Jérusalem. Ils tuèrent parmi le peuple tous les chefs du peuple, et ils envoyèrent au roi de Damas tout leur butin.\n24:24 L'armée des Syriens arriva avec un petit nombre d'hommes; et cependant l'Eternel livra entre leurs mains une armée très considérable, parce qu'ils avaient abandonné l'Eternel, le Dieu de leurs pères. Et les Syriens firent justice de Joas."
+          }
+        }
+      ]
+    }
+  }
+}

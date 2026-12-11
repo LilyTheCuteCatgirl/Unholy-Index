@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-exodus-11-4-7-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "collective-punishment-and-divine-cruelty",
+    "children-rights"
+  ],
+  "description": "God announces the death of Egypt's firstborn, including those of servants and livestock, while Israel is spared. The announced punishment reaches people irrespective of individual responsibility.",
+  "passages": [
+    {
+      "reference": "Exodus 11:4-7",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11:4 Moses said, “This is what the LORD says: ‘About midnight I will go out into the middle of Egypt,\n11:5 and all the firstborn in the land of Egypt shall die, from the firstborn of Pharaoh who sits on his throne, even to the firstborn of the female servant who is behind the mill, and all the firstborn of livestock.\n11:6 There will be a great cry throughout all the land of Egypt, such as there has not been, nor will be any more.\n11:7 But against any of the children of Israel a dog won’t even bark or move its tongue, against man or animal, that you may know that the LORD makes a distinction between the Egyptians and Israel.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11:2 Speak now in the ears of the people, and let every man ask of his neighbor, and every woman of her neighbor, jewels of silver, and jewels of gold.”\n11:3 The LORD gave the people favor in the sight of the Egyptians. Moreover, the man Moses was very great in the land of Egypt, in the sight of Pharaoh’s servants, and in the sight of the people.",
+        "after": "11:8 All these servants of yours will come down to me, and bow down themselves to me, saying, “Get out, with all the people who follow you;” and after that I will go out.’” He went out from Pharaoh in hot anger.\n11:9 The LORD said to Moses, “Pharaoh won’t listen to you, that my wonders may be multiplied in the land of Egypt.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dieu annonce la mort des premiers-nés d'Égypte, y compris ceux des serviteurs et du bétail, tandis qu'Israël est épargné. Le châtiment annoncé frappe sans distinction de responsabilité individuelle.",
+      "passages": [
+        {
+          "reference": "Exode 11:4-7",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11:4 Moïse dit: Ainsi parle l'Eternel: Vers le milieu de la nuit, je passerai au travers de l'Egypte;\n11:5 et tous les premiers-nés mourront dans le pays d'Egypte, depuis le premier-né de Pharaon assis sur son trône, jusqu'au premier-né de la servante qui est derrière la meule, et jusqu'à tous les premiers-nés des animaux.\n11:6 Il y aura dans tout le pays d'Egypte de grands cris, tels qu'il n'y en a point eu et qu'il n'y en aura plus de semblables.\n11:7 Mais parmi tous les enfants d'Israël, depuis les hommes jusqu'aux animaux, pas même un chien ne remuera sa langue, afin que vous sachiez quelle différence l'Eternel fait entre l'Egypte et Israël.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 11:4-7",
+          "context": {
+            "before": "11:2 Parle au peuple, pour que chacun demande à son voisin et chacune à sa voisine des vases d'argent et des vases d'or.\n11:3 L'Eternel fit trouver grâce au peuple aux yeux des Egyptiens; Moïse lui-même était très considéré dans le pays d'Egypte, aux yeux des serviteurs de Pharaon et aux yeux du peuple.",
+            "after": "11:8 Alors tous tes serviteurs que voici descendront vers moi et se prosterneront devant moi, en disant: Sors, toi et tout le peuple qui s'attache à tes pas! Après cela, je sortirai. Moïse sortit de chez Pharaon, dans une ardente colère.\n11:9 L'Eternel dit à Moïse: Pharaon ne vous écoutera point, afin que mes miracles se multiplient dans le pays d'Egypte."
+          }
+        }
+      ]
+    }
+  }
+}

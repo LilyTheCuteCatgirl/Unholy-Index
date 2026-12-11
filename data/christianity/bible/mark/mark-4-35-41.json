@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-mark-4-35-41-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The narrative reports Jesus commanding a storm and the sea to be still, after which the wind stops and a great calm follows.",
+  "passages": [
+    {
+      "reference": "Mark 4:35-41",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:35 On that day, when evening had come, he said to them, “Let’s go over to the other side.”\n4:36 Leaving the multitude, they took him with them, even as he was, in the boat. Other small boats were also with him.\n4:37 A big wind storm arose, and the waves beat into the boat, so much that the boat was already filled.\n4:38 He himself was in the stern, asleep on the cushion; and they woke him up and asked him, “Teacher, don’t you care that we are dying?”\n4:39 He awoke and rebuked the wind, and said to the sea, “Peace! Be still!” The wind ceased and there was a great calm.\n4:40 He said to them, “Why are you so afraid? How is it that you have no faith?”\n4:41 They were greatly afraid and said to one another, “Who then is this, that even the wind and the sea obey him?”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Mark.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:33 With many such parables he spoke the word to them, as they were able to hear it.\n4:34 Without a parable he didn’t speak to them; but privately to his own disciples he explained everything."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le récit rapporte que Jésus ordonne à la tempête et à la mer de se calmer, après quoi le vent cesse et un grand calme survient.",
+      "passages": [
+        {
+          "reference": "Marc 4:35-41",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:35 Ce même jour, sur le soir, Jésus leur dit: Passons à l'autre bord.\n4:36 Après avoir renvoyé la foule, ils l'emmenèrent dans la barque où il se trouvait; il y avait aussi d'autres barques avec lui.\n4:37 Il s'éleva un grand tourbillon, et les flots se jetaient dans la barque, au point qu'elle se remplissait déjà.\n4:38 Et lui, il dormait à la poupe sur le coussin. Ils le réveillèrent, et lui dirent: Maître, ne t'inquiètes-tu pas de ce que nous périssons?\n4:39 S'étant réveillé, il menaça le vent, et dit à la mer: Silence! tais-toi! Et le vent cessa, et il y eut un grand calme.\n4:40 Puis il leur dit: Pourquoi avez-vous ainsi peur? Comment n'avez-vous point de foi?\n4:41 Ils furent saisis d'une grande frayeur, et ils se dirent les uns aux autres: Quel est donc celui-ci, à qui obéissent même le vent et la mer?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Mark.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 4:35-41",
+          "context": {
+            "before": "4:33 C'est par beaucoup de paraboles de ce genre qu'il leur annonçait la parole, selon qu'ils étaient capables de l'entendre.\n4:34 Il ne leur parlait point sans parabole; mais, en particulier, il expliquait tout à ses disciples."
+          }
+        }
+      ]
+    }
+  }
+}

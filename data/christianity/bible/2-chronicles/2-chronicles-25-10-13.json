@@ -1,0 +1,56 @@
+{
+  "id": "christianity-bible-2-chronicles-25-10-13-ethical-concern",
+  "type": "ethical_concern",
+  "religion": "christianity",
+  "categories": [
+    "warfare-genocide-and-mass-killing",
+    "cruel-and-disproportionate-punishments"
+  ],
+  "description": "The account depicts Judah killing captured enemies by throwing them from a rock, alongside retaliatory raids by dismissed soldiers. It narrates these acts without issuing a general command to kill prisoners.",
+  "passages": [
+    {
+      "reference": "2 Chronicles 25:10-13",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25:10 Then Amaziah separated them, the army that had come to him out of Ephraim, to go home again. Therefore their anger was greatly kindled against Judah, and they returned home in fierce anger.\n25:11 Amaziah took courage, and led his people out and went to the Valley of Salt, and struck ten thousand of the children of Seir.\n25:12 The children of Judah carried away ten thousand alive, and brought them to the top of the rock, and threw them down from the top of the rock, so that they all were broken in pieces.\n25:13 But the men of the army whom Amaziah sent back, that they should not go with him to battle, fell on the cities of Judah from Samaria even to Beth Horon, and struck of them three thousand, and took much plunder.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25:8 But if you will go, take action, and be strong for the battle. God will overthrow you before the enemy; for God has power to help, and to overthrow.”\n25:9 Amaziah said to the man of God, “But what shall we do for the hundred talents which I have given to the army of Israel?” The man of God answered, “The LORD is able to give you much more than this.”",
+        "after": "25:14 Now after Amaziah had come from the slaughter of the Edomites, he brought the gods of the children of Seir, and set them up to be his gods, and bowed down himself before them and burned incense to them.\n25:15 Therefore the LORD’s anger burned against Amaziah, and he sent to him a prophet who said to him, “Why have you sought after the gods of the people, which have not delivered their own people out of your hand?”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le récit montre Juda mettant à mort des prisonniers ennemis en les précipitant d'un rocher, ainsi que les raids de représailles des soldats renvoyés. Il relate ces actes sans ordonner de manière générale de tuer les prisonniers.",
+      "passages": [
+        {
+          "reference": "2 Chroniques 25:10-13",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25:10 Alors Amatsia sépara la troupe qui lui était venue d'Ephraïm, afin que ces gens retournassent chez eux. Mais ils furent très irrités contre Juda, et ils s'en allèrent chez eux avec une ardente colère.\n25:11 Amatsia prit courage, et conduisit son peuple. Il alla dans la vallée du sel, et il battit dix mille hommes des fils de Séir.\n25:12 Et les fils de Juda en saisirent dix mille vivants, qu'ils menèrent au sommet d'un rocher, d'où ils les précipitèrent; et tous furent écrasés.\n25:13 Cependant, les gens de la troupe qu'Amatsia avait renvoyés pour qu'ils n'allassent pas à la guerre avec lui firent une invasion dans les villes de Juda depuis Samarie jusqu'à Beth-Horon, y tuèrent trois mille personnes, et enlevèrent de nombreuses dépouilles.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 25:10-13",
+          "context": {
+            "before": "25:8 Si tu vas avec eux, quand même tu ferais au combat des actes de vaillance, Dieu te fera tomber devant l'ennemi, car Dieu a le pouvoir d'aider et de faire tomber.\n25:9 Amatsia dit à l'homme de Dieu: Et comment agir à l'égard des cent talents que j'ai donnés à la troupe d'Israël? L'homme de Dieu répondit: L'Eternel peut te donner bien plus que cela.",
+            "after": "25:14 Lorsqu'Amatsia fut de retour après la défaite des Edomites, il fit venir les dieux des fils de Séir, et se les établit pour dieux; il se prosterna devant eux, et leur offrit des parfums.\n25:15 Alors la colère de l'Eternel s'enflamma contre Amatsia, et il envoya vers lui un prophète, qui lui dit: Pourquoi as-tu recherché les dieux de ce peuple, quand ils n'ont pu délivrer leur peuple de ta main?"
+          }
+        }
+      ]
+    }
+  }
+}

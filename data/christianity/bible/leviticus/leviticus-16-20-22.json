@@ -1,0 +1,55 @@
+{
+  "id": "christianity-bible-leviticus-16-20-22-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": [
+    "absurd-claim"
+  ],
+  "description": "The prescribed atonement ritual symbolically places the people's sins on a living goat and sends it into the wilderness to bear them away.",
+  "passages": [
+    {
+      "reference": "Leviticus 16:20-22",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:20 “When he has finished atoning for the Holy Place, the Tent of Meeting, and the altar, he shall present the live goat.\n16:21 Aaron shall lay both his hands on the head of the live goat, and confess over him all the iniquities of the children of Israel, and all their transgressions, even all their sins; and he shall put them on the head of the goat, and shall send him away into the wilderness by the hand of a man who is ready.\n16:22 The goat shall carry all their iniquities on himself to a solitary land, and he shall release the goat in the wilderness.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16:18 “He shall go out to the altar that is before the LORD and make atonement for it, and shall take some of the bull’s blood, and some of the goat’s blood, and put it around on the horns of the altar.\n16:19 He shall sprinkle some of the blood on it with his finger seven times, and cleanse it, and make it holy from the uncleanness of the children of Israel.",
+        "after": "16:23 “Aaron shall come into the Tent of Meeting, and shall take off the linen garments which he put on when he went into the Holy Place, and shall leave them there.\n16:24 Then he shall bathe himself in water in a holy place, put on his garments, and come out and offer his burnt offering and the burnt offering of the people, and make atonement for himself and for the people."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le rituel d'expiation prescrit place symboliquement les péchés du peuple sur un bouc vivant, envoyé dans le désert pour les emporter.",
+      "passages": [
+        {
+          "reference": "Lévitique 16:20-22",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:20 Lorsqu'il aura achevé de faire l'expiation pour le sanctuaire, pour la tente d'assignation et pour l'autel, il fera approcher le bouc vivant.\n16:21 Aaron posera ses deux mains sur la tête du bouc vivant, et il confessera sur lui toutes les iniquités des enfants d'Israël et toutes les transgressions par lesquelles ils ont péché; il les mettra sur la tête du bouc, puis il le chassera dans le désert, à l'aide d'un homme qui aura cette charge.\n16:22 Le bouc emportera sur lui toutes leurs iniquités dans une terre désolée; il sera chassé dans le désert.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 16:20-22",
+          "context": {
+            "before": "16:18 En sortant, il ira vers l'autel qui est devant l'Eternel, et il fera l'expiation pour l'autel; il prendra du sang du taureau et du bouc, et il en mettra sur les cornes de l'autel tout autour.\n16:19 Il fera avec son doigt sept fois l'aspersion du sang sur l'autel; il le purifiera et le sanctifiera, à cause des impuretés des enfants d'Israël.",
+            "after": "16:23 Aaron entrera dans la tente d'assignation; il quittera les vêtements de lin qu'il avait mis en entrant dans le sanctuaire, et il les déposera là.\n16:24 Il lavera son corps avec de l'eau dans un lieu saint, et reprendra ses vêtements. Puis il sortira, offrira son holocauste et l'holocauste du peuple, et fera l'expiation pour lui et pour le peuple."
+          }
+        }
+      ]
+    }
+  }
+}

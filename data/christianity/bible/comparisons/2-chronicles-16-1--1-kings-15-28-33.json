@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-2-chronicles-16-1--1-kings-15-28-33-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": [
+    "mathematical-error"
+  ],
+  "description": "Chronicles places Baasha's attack in Asa's thirty-sixth year, while Kings says Baasha began reigning in Asa's third year and reigned twenty-four years.",
+  "passages": [
+    {
+      "reference": "2 Chronicles 16:1",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "In the thirty-sixth year of Asa’s reign, Baasha king of Israel went up against Judah, and built Ramah, that he might not allow anyone to go out or come in to Asa king of Judah.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "16:2 Then Asa brought out silver and gold out of the treasures of the LORD’s house and of the king’s house, and sent to Ben Hadad king of Syria, who lived at Damascus, saying,\n16:3 “Let there be a treaty between me and you, as there was between my father and your father. Behold, I have sent you silver and gold. Go, break your treaty with Baasha king of Israel, that he may depart from me.”"
+      }
+    },
+    {
+      "reference": "1 Kings 15:28-33",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15:28 Even in the third year of Asa king of Judah, Baasha killed him and reigned in his place.\n15:29 As soon as he was king, he struck all the house of Jeroboam. He didn’t leave to Jeroboam any who breathed, until he had destroyed him, according to the saying of the LORD, which he spoke by his servant Ahijah the Shilonite;\n15:30 for the sins of Jeroboam which he sinned, and with which he made Israel to sin, because of his provocation with which he provoked the LORD, the God of Israel, to anger.\n15:31 Now the rest of the acts of Nadab, and all that he did, aren’t they written in the book of the chronicles of the kings of Israel?\n15:32 There was war between Asa and Baasha king of Israel all their days.\n15:33 In the third year of Asa king of Judah, Baasha the son of Ahijah began to reign over all Israel in Tirzah for twenty-four years.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "15:26 He did that which was evil in the LORD’s sight, and walked in the way of his father, and in his sin with which he made Israel to sin.\n15:27 Baasha the son of Ahijah, of the house of Issachar, conspired against him; and Baasha struck him at Gibbethon, which belonged to the Philistines; for Nadab and all Israel were besieging Gibbethon.",
+        "after": "15:34 He did that which was evil in the LORD’s sight, and walked in the way of Jeroboam, and in his sin with which he made Israel to sin."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Chroniques situent l'attaque de Baescha dans la trente-sixième année d'Asa, tandis que les Rois disent que Baescha commença à régner la troisième année d'Asa et régna vingt-quatre ans.",
+      "passages": [
+        {
+          "reference": "2 Chroniques 16:1",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "La trente-sixième année du règne d'Asa, Baescha, roi d'Israël, monta contre Juda; et il bâtit Rama, pour empêcher ceux d'Asa, roi de Juda, de sortir et d'entrer.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 16:1",
+          "context": {
+            "after": "16:2 Asa sortit de l'argent et de l'or des trésors de la maison de l'Eternel et de la maison du roi, et il envoya des messagers vers Ben-Hadad, roi de Syrie, qui habitait à Damas.\n16:3 Il lui fit dire: Qu'il y ait une alliance entre moi et toi, comme il y en eut une entre mon père et ton père. Voici, je t'envoie de l'argent et de l'or. Va, romps ton alliance avec Baescha, roi d'Israël, afin qu'il s'éloigne de moi."
+          }
+        },
+        {
+          "reference": "1 Rois 15:28-33",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15:28 Baescha le fit périr la troisième année d'Asa, roi de Juda, et il régna à sa place.\n15:29 Lorsqu'il fut roi, il frappa toute la maison de Jéroboam, il n'en laissa échapper personne et il détruisit tout ce qui respirait, selon la parole que l'Eternel avait dite par son serviteur Achija de Silo,\n15:30 cause des péchés que Jéroboam avait commis et qu'il avait fait commettre à Israël, irritant ainsi l'Eternel, le Dieu d'Israël.\n15:31 Le reste des actions de Nadab, et tout ce qu'il a fait, cela n'est-il pas écrit dans le livre des Chroniques des rois d'Israël?\n15:32 Il y eut guerre entre Asa et Baescha, roi d'Israël, pendant toute leur vie.\n15:33 La troisième année d'Asa, roi de Juda, Baescha, fils d'Achija, régna sur tout Israël à Thirtsa. Il régna vingt-quatre ans.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 15:28-33",
+          "context": {
+            "before": "15:26 Il fit ce qui est mal aux yeux de l'Eternel; et il marcha dans la voie de son père, se livrant aux péchés que son père avait fait commettre à Israël.\n15:27 Baescha, fils d'Achija, de la maison d'Issacar, conspira contre lui, et Baescha le tua à Guibbethon, qui appartenait aux Philistins, pendant que Nadab et tout Israël assiégeaient Guibbethon.",
+            "after": "15:34 Il fit ce qui est mal aux yeux de l'Eternel, et il marcha dans la voie de Jéroboam, se livrant aux péchés que Jéroboam avait fait commettre à Israël."
+          }
+        }
+      ],
+      "explanation": "Selon la chronologie des Rois, le règne de Baescha se termine vers la vingt-sixième ou vingt-septième année d'Asa. Compter les trente-six ans depuis la division du royaume plutôt que depuis l'accession d'Asa constitue une conciliation proposée, bien que les Chroniques attribuent explicitement cette année au règne d'Asa."
+    }
+  },
+  "explanation": "On the Kings chronology, Baasha's reign ends around Asa's twenty-sixth or twenty-seventh year. Counting the thirty-six years from the kingdom's division rather than Asa's accession is one proposed reconciliation, although Chronicles explicitly describes the year as belonging to Asa's reign."
+}
