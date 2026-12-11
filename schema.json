@@ -9,6 +9,11 @@
     "type": { "enum": ["ethical_concern", "contradiction", "absurdity"] },
     "religion": { "$ref": "#/$defs/slug" },
     "crowned": { "type": "boolean" },
+    "crowns": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["horror", "absurdity", "incoherence"] }
+    },
     "categories": {
       "type": "array",
       "minItems": 1,

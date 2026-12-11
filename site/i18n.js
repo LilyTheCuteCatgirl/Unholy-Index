@@ -5,6 +5,10 @@ const LANGUAGES = { en: "English", fr: "Français" };
 const FR = {
   "Crown of Horror": "Couronne de l’horreur",
   "Crowns of Horror": "Couronnes de l’horreur",
+  "Crown of Absurdity": "Couronne de l’absurdité",
+  "Crowns of Absurdity": "Couronnes de l’absurdité",
+  "Crown of Incoherence": "Couronne de l’incohérence",
+  "Crowns of Incoherence": "Couronnes de l’incohérence",
   "Crowned passages only": "Passages couronnés uniquement",
   "Browse all passages": "Parcourir tous les passages",
   "Random passage": "Passage aléatoire",

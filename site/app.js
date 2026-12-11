@@ -46,6 +46,34 @@ const sortLabels = (values) =>
 const key = (...parts) => JSON.stringify(parts);
 const translation = (e) => (LANG === "en" ? {} : (e.translations?.[LANG] ?? {}));
 
+const CROWNS = {
+  horror: { singular: "Crown of Horror", plural: "Crowns of Horror" },
+  absurdity: { singular: "Crown of Absurdity", plural: "Crowns of Absurdity" },
+  incoherence: { singular: "Crown of Incoherence", plural: "Crowns of Incoherence" },
+};
+const SECTION_CROWN = {
+  ethical_concern: "horror",
+  absurdity: "absurdity",
+  contradiction: "incoherence",
+};
+
+function entryCrowns(e) {
+  return Object.keys(CROWNS).filter(
+    (name) => (name === "horror" && e.crowned === true) || e.crowns?.includes(name),
+  );
+}
+
+function crownIcon(name, labeled = true) {
+  const crown = el("img", "horror-crown");
+
+  crown.src = `icons/${name}-crown.svg`;
+  crown.alt = labeled ? tr(CROWNS[name].singular) : "";
+
+  if (labeled) crown.title = crown.alt;
+
+  return crown;
+}
+
 const ICONS = {
   chevron: "m9 6 6 6-6 6",
   close: "m6 6 12 12M18 6 6 18",
@@ -271,18 +299,10 @@ function navigate(change, { replace = false, scroll = true } = {}) {
 function switchSection(value) {
   if (!Object.hasOwn(SECTIONS, value)) return;
 
-  searchSession = false;
-
   navigate(() => {
-    const query = $("search").value;
-    const searching = Boolean(query.trim());
-
     section = value;
 
-    resetFilters();
-
-    view = searching ? "list" : "home";
-    $("search").value = query;
+    if (Object.values(filters).some(Boolean) || $("search").value.trim()) view = "list";
   });
 }
 
@@ -379,23 +399,31 @@ function overviewCard(items, religion = "", maxCount = 1) {
 
   b.append(heading);
 
-  const crownedCount = items.filter((e) => e.crowned === true).length;
-  const crownStat = el("div", `crown-stat${crownedCount ? "" : " crown-stat-empty"}`);
-  const crown = el("img", "horror-crown");
+  const counts = Object.fromEntries(Object.keys(CROWNS).map((name) => [name, 0]));
 
-  crown.src = "icons/horror-crown.svg";
-  crown.alt = "";
+  for (const e of items) for (const name of entryCrowns(e)) counts[name]++;
 
-  crownStat.append(
-    crown,
-    el(
-      "span",
-      "",
-      `${new Intl.NumberFormat(LANG).format(crownedCount)} ${tr(crownedCount === 1 ? "Crown of Horror" : "Crowns of Horror")}`,
-    ),
-  );
+  const primary = SECTION_CROWN[section];
+  const names = [primary, ...Object.keys(CROWNS).filter((name) => name !== primary)];
 
-  b.append(crownStat);
+  for (const name of names) {
+    const count = counts[name];
+
+    if (!count && name !== primary) continue;
+
+    const crownStat = el("div", `crown-stat crown-stat-${name}${count ? "" : " crown-stat-empty"}`);
+
+    crownStat.append(
+      crownIcon(name, false),
+      el(
+        "span",
+        "",
+        `${new Intl.NumberFormat(LANG).format(count)} ${tr(count === 1 ? CROWNS[name].singular : CROWNS[name].plural)}`,
+      ),
+    );
+
+    b.append(crownStat);
+  }
 
   if (!religion && stats.length) {
     const layout = el("div", "distribution-layout");
@@ -718,15 +746,14 @@ function entryCard(e) {
   highlight(ref, title(e));
   highlight(desc, description(e));
 
-  if (e.crowned === true) {
+  const crowns = entryCrowns(e);
+
+  if (crowns.length) {
     const heading = el("span", "entry-title");
-    const crown = el("img", "horror-crown");
+    const badges = el("span", "entry-crowns");
 
-    crown.src = "icons/horror-crown.svg";
-    crown.alt = tr("Crown of Horror");
-    crown.title = crown.alt;
-
-    heading.append(ref, crown);
+    badges.append(...crowns.map((name) => crownIcon(name)));
+    heading.append(ref, badges);
     summary.append(heading);
   } else {
     summary.append(ref);
@@ -1172,7 +1199,7 @@ function render(preserve = true, restored = null) {
         (!filters.religion || e.religion === filters.religion) &&
         (!filters.book || bookKeys(e).includes(filters.book)) &&
         (!filters.theme || e.categories.includes(filters.theme)) &&
-        (!filters.crowned || e.crowned === true) &&
+        (!filters.crowned || entryCrowns(e).length > 0) &&
         matches(e, terms),
     );
 

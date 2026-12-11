@@ -1093,6 +1093,12 @@ mark {
 .entry-title > strong {
   min-width: 0;
 }
+.entry-crowns {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 3px;
+}
 .horror-crown {
   display: block;
   flex-shrink: 0;
@@ -1114,6 +1120,12 @@ mark {
 .crown-stat .horror-crown {
   width: 18px;
   height: 18px;
+}
+.crown-stat-absurdity {
+  color: #b18ae8;
+}
+.crown-stat-incoherence {
+  color: #69a9e8;
 }
 .crown-stat-empty {
   color: var(--muted);
@@ -1144,6 +1156,7 @@ mark {
   cursor: pointer;
 }
 .crowned-filter .horror-crown {
+  filter: grayscale(1);
   width: 20px;
   height: 20px;
 }
