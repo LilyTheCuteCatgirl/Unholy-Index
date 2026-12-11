@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-8-16-19-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports dust turning into lice or gnats when Aaron strikes it with his staff, an act the Egyptian magicians cannot reproduce.",
+  "passages": [
+    {
+      "reference": "Exodus 8:16-19",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:16 The LORD said to Moses, “Tell Aaron, ‘Stretch out your rod, and strike the dust of the earth, that it may become lice throughout all the land of Egypt.’”\n8:17 They did so; and Aaron stretched out his hand with his rod, and struck the dust of the earth, and there were lice on man, and on animal; all the dust of the earth became lice throughout all the land of Egypt.\n8:18 The magicians tried with their enchantments to produce lice, but they couldn’t. There were lice on man, and on animal.\n8:19 Then the magicians said to Pharaoh, “This is God’s finger;” but Pharaoh’s heart was hardened, and he didn’t listen to them, as the LORD had spoken.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:14 They gathered them together in heaps, and the land stank.\n8:15 But when Pharaoh saw that there was a respite, he hardened his heart, and didn’t listen to them, as the LORD had spoken.",
+        "after": "8:20 The LORD said to Moses, “Rise up early in the morning, and stand before Pharaoh; behold, he comes out to the water; and tell him, ‘This is what the LORD says, “Let my people go, that they may serve me.\n8:21 Else, if you will not let my people go, behold, I will send swarms of flies on you, and on your servants, and on your people, and into your houses. The houses of the Egyptians shall be full of swarms of flies, and also the ground they are on."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que la poussière se transforme en poux lorsque Aaron la frappe de son bâton, un prodige que les magiciens égyptiens ne peuvent reproduire.",
+      "passages": [
+        {
+          "reference": "Exode 8:16-19",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:16 L''Eternel dit à Moïse: Dis à Aaron: Etends ta verge, et frappe la poussière de la terre. Elle se changera en poux, dans tout le pays d''Egypte.\n8:17 Ils firent ainsi. Aaron étendit sa main, avec sa verge, et il frappa la poussière de la terre; et elle fut changée en poux sur les hommes et sur les animaux. Toute la poussière de la terre fut changée en poux, dans tout le pays d''Egypte.\n8:18 Les magiciens employèrent leurs enchantements pour produire les poux; mais ils ne purent pas. Les poux étaient sur les hommes et sur les animaux.\n8:19 Et les magiciens dirent à Pharaon: C''est le doigt de Dieu! Le coeur de Pharaon s''endurcit, et il n''écouta point Moïse et Aaron, selon ce que l''Eternel avait dit.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 8:16-19",
+          "context": {
+            "before": "8:14 On les entassa par monceaux, et le pays fut infecté.\n8:15 Pharaon, voyant qu''il y avait du relâche, endurcit son coeur, et il n''écouta point Moïse et Aaron, selon ce que l''Eternel avait dit.",
+            "after": "8:20 L''Eternel dit à Moïse: Lève-toi de bon matin, et présente-toi devant Pharaon; il sortira pour aller près de l''eau. Tu lui diras: Ainsi parle l''Eternel: Laisse aller mon peuple, afin qu''il me serve.\n8:21 Si tu ne laisses pas aller mon peuple, je vais envoyer les mouches venimeuses contre toi, contre tes serviteurs, contre ton peuple et contre tes maisons; les maisons des Egyptiens seront remplies de mouches, et le sol en sera couvert."
+          }
+        }
+      ]
+    }
+  }
+}

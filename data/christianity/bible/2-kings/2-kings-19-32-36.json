@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-kings-19-32-36-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Attributes the sudden deaths of Assyrian soldiers to an angel of God during the siege of Jerusalem.",
+  "passages": [
+    {
+      "reference": "2 Kings 19:32-36",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:32 “Therefore the LORD says concerning the king of Assyria, ‘He will not come to this city, nor shoot an arrow there. He will not come before it with shield, nor cast up a mound against it.\n19:33 He will return the same way that he came, and he will not come to this city,’ says the LORD.\n19:34 ‘For I will defend this city to save it, for my own sake and for my servant David’s sake.’”\n19:35 That night, the LORD’s angel went out and struck one hundred eighty-five thousand in the camp of the Assyrians. When men arose early in the morning, behold, these were all dead bodies.\n19:36 So Sennacherib king of Assyria departed, went home, and lived at Nineveh.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:31 For out of Jerusalem a remnant will go out, and out of Mount Zion those who shall escape. The LORD’s zeal will perform this.",
+        "after": "19:37 As he was worshiping in the house of Nisroch his god, Adrammelech and Sharezer struck him with the sword; and they escaped into the land of Ararat. Esar Haddon his son reigned in his place."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue la mort soudaine de soldats assyriens à un ange de Dieu pendant le siège de Jérusalem.",
+      "passages": [
+        {
+          "reference": "2 Rois 19:32-36",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:32 C''est pourquoi ainsi parle l''Eternel sur le roi d''Assyrie: Il n''entrera point dans cette ville, Il n''y lancera point de traits, Il ne lui présentera point de boucliers, Et il n''élèvera point de retranchements contre elle.\n19:33 Il s''en retournera par le chemin par lequel il est venu, Et il n''entrera point dans cette ville, dit l''Eternel.\n19:34 Je protégerai cette ville pour la sauver, A cause de moi, et à cause de David, mon serviteur.\n19:35 Cette nuit-là, l''ange de l''Eternel sortit, et frappa dans le camp des Assyriens cent quatre-vingt-cinq mille hommes. Et quand on se leva le matin, voici, c''étaient tous des corps morts.\n19:36 Alors Sanchérib, roi d''Assyrie, leva son camp, partit et s''en retourna; et il resta à Ninive.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 19:32-36",
+          "context": {
+            "before": "19:31 Car de Jérusalem il sortira un reste, et de la montagne de Sion des réchappés. Voilà ce que fera le zèle de l''Eternel des armées.",
+            "after": "19:37 Or, comme il était prosterné dans la maison de Nisroc, son dieu, Adrammélec et Scharetser, ses fils, le frappèrent avec l''épée, et s''enfuirent au pays d''Ararat. Et Esar-Haddon, son fils, régna à sa place."
+          }
+        }
+      ]
+    }
+  }
+}

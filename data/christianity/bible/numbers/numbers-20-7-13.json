@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-numbers-20-7-13-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports water flowing from a rock after Moses strikes it at Meribah, despite God's instruction to speak to it.",
+  "passages": [
+    {
+      "reference": "Numbers 20:7-13",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:7 The LORD spoke to Moses, saying,\n20:8 “Take the rod, and assemble the congregation, you, and Aaron your brother, and speak to the rock before their eyes, that it pour out its water. You shall bring water to them out of the rock; so you shall give the congregation and their livestock drink.”\n20:9 Moses took the rod from before the LORD, as he commanded him.\n20:10 Moses and Aaron gathered the assembly together before the rock, and he said to them, “Hear now, you rebels! Shall we bring water out of this rock for you?”\n20:11 Moses lifted up his hand, and struck the rock with his rod twice, and water came out abundantly. The congregation and their livestock drank.\n20:12 The LORD said to Moses and Aaron, “Because you didn’t believe in me, to sanctify me in the eyes of the children of Israel, therefore you shall not bring this assembly into the land which I have given them.”\n20:13 These are the waters of Meribah; because the children of Israel strove with the LORD, and he was sanctified in them.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Num.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:5 Why have you made us to come up out of Egypt, to bring us in to this evil place? It is no place of seed, or of figs, or of vines, or of pomegranates; neither is there any water to drink.”\n20:6 Moses and Aaron went from the presence of the assembly to the door of the Tent of Meeting, and fell on their faces. The LORD’s glory appeared to them.",
+        "after": "20:14 Moses sent messengers from Kadesh to the king of Edom, saying: “Your brother Israel says: You know all the travail that has happened to us;\n20:15 how our fathers went down into Egypt, and we lived in Egypt a long time. The Egyptians mistreated us and our fathers."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que de l'eau jaillit d'un rocher lorsque Moïse le frappe à Meriba, malgré l'ordre divin de lui parler.",
+      "passages": [
+        {
+          "reference": "Nombres 20:7-13",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:7 L''Eternel parla à Moïse, et dit:\n20:8 Prends la verge, et convoque l''assemblée, toi et ton frère Aaron. Vous parlerez en leur présence au rocher, et il donnera ses eaux; tu feras sortir pour eux de l''eau du rocher, et tu abreuveras l''assemblée et leur bétail.\n20:9 Moïse prit la verge qui était devant l''Eternel, comme l''Eternel le lui avait ordonné.\n20:10 Moïse et Aaron convoquèrent l''assemblée en face du rocher. Et Moïse leur dit: Ecoutez donc, rebelles! Est-ce de ce rocher que nous vous ferons sortir de l''eau?\n20:11 Puis Moïse leva la main et frappa deux fois le rocher avec sa verge. Il sortit de l''eau en abondance. L''assemblée but, et le bétail aussi.\n20:12 Alors l''Eternel dit à Moïse et à Aaron: Parce que vous n''avez pas cru en moi, pour me sanctifier aux yeux des enfants d''Israël, vous ne ferez point entrer cette assemblée dans le pays que je lui donne.\n20:13 Ce sont les eaux de Meriba, où les enfants d''Israël contestèrent avec l''Eternel, qui fut sanctifié en eux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Num.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 20:7-13",
+          "context": {
+            "before": "20:5 Pourquoi nous avez-vous fait monter hors d''Egypte, pour nous amener dans ce méchant lieu? Ce n''est pas un lieu où l''on puisse semer, et il n''y a ni figuier, ni vigne, ni grenadier, ni d''eau à boire.\n20:6 Moïse et Aaron s''éloignèrent de l''assemblée pour aller à l''entrée de la tente d''assignation. Ils tombèrent sur leur visage; et la gloire de l''Eternel leur apparut.",
+            "after": "20:14 De Kadès, Moïse envoya des messagers au roi d''Edom, pour lui dire: Ainsi parle ton frère Israël: Tu sais toutes les souffrances que nous avons éprouvées.\n20:15 Nos pères descendirent en Egypte, et nous y demeurâmes longtemps. Mais les Egyptiens nous ont maltraités, nous et nos pères."
+          }
+        }
+      ]
+    }
+  }
+}

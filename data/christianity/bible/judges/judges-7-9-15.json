@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-judges-7-9-15-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes Gideon accepting an enemy soldier's interpretation of a dream about a barley loaf as a divine sign of victory.",
+  "passages": [
+    {
+      "reference": "Judges 7:9-15",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:9 That same night, the LORD said to him, “Arise, go down into the camp, for I have delivered it into your hand.\n7:10 But if you are afraid to go down, go with Purah your servant down to the camp.\n7:11 You will hear what they say; and afterward your hands will be strengthened to go down into the camp.” Then went he down with Purah his servant to the outermost part of the armed men who were in the camp.\n7:12 The Midianites and the Amalekites and all the children of the east lay along in the valley like locusts for multitude; and their camels were without number, as the sand which is on the seashore for multitude.\n7:13 When Gideon had come, behold, there was a man telling a dream to his fellow. He said, “Behold, I dreamed a dream; and behold, a cake of barley bread tumbled into the camp of Midian, came to the tent, and struck it so that it fell, and turned it upside down, so that the tent lay flat.”\n7:14 His fellow answered, “This is nothing other than the sword of Gideon the son of Joash, a man of Israel. God has delivered Midian into his hand, with all the army.”\n7:15 It was so, when Gideon heard the telling of the dream and its interpretation, that he worshiped. Then he returned into the camp of Israel and said, “Arise, for the LORD has delivered the army of Midian into your hand!”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Judg.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:8 So the people took food in their hand, and their trumpets; and he sent all the rest of the men of Israel to their own tents, but retained the three hundred men; and the camp of Midian was beneath him in the valley.",
+        "after": "7:16 He divided the three hundred men into three companies, and he put into the hands of all of them trumpets and empty pitchers, with torches within the pitchers."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Gédéon acceptant l'interprétation, par un soldat ennemi, d'un songe au sujet d'un pain d'orge comme un signe divin de victoire.",
+      "passages": [
+        {
+          "reference": "Juges 7:9-15",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:9 L''Eternel dit à Gédéon pendant la nuit: Lève-toi, descends au camp, car je l''ai livré entre tes mains.\n7:10 Si tu crains de descendre, descends-y avec Pura, ton serviteur.\n7:11 Tu écouteras ce qu''ils diront, et après cela tes mains seront fortifiées: descends donc au camp. Il descendit avec Pura, son serviteur, jusqu''aux avant-postes du camp.\n7:12 Madian, Amalek, et tous les fils de l''Orient, étaient répandus dans la vallée comme une multitude de sauterelles, et leurs chameaux étaient innombrables comme le sable qui est sur le bord de la mer.\n7:13 Gédéon arriva; et voici, un homme racontait à son camarade un songe. Il disait: J''ai eu un songe; et voici, un gâteau de pain d''orge roulait dans le camp de Madian; il est venu heurter jusqu''à la tente, et elle est tombée; il l''a retournée sens dessus dessous, et elle a été renversée.\n7:14 Son camarade répondit, et dit: Ce n''est pas autre chose que l''épée de Gédéon, fils de Joas, homme d''Israël; Dieu a livré entre ses mains Madian et tout le camp.\n7:15 Lorsque Gédéon eut entendu le récit du songe et son explication, il se prosterna, revint au camp d''Israël, et dit: Levez-vous, car l''Eternel a livré entre vos mains le camp de Madian.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Judg.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 7:9-15",
+          "context": {
+            "before": "7:8 On prit les vivres du peuple et ses trompettes. Puis Gédéon renvoya tous les hommes d''Israël chacun dans sa tente, et il retint les trois cents hommes. Le camp de Madian était au-dessous de lui dans la vallée.",
+            "after": "7:16 Il divisa en trois corps les trois cents hommes, et il leur remit à tous des trompettes et des cruches vides, avec des flambeaux dans les cruches."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-kings-1-9-15-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports heavenly fire consuming two groups of men after Elijah invokes it, while a third group is spared.",
+  "passages": [
+    {
+      "reference": "2 Kings 1:9-15",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:9 Then the king sent a captain of fifty with his fifty to him. He went up to him; and behold, he was sitting on the top of the hill. He said to him, “Man of God, the king has said, ‘Come down!’”\n1:10 Elijah answered to the captain of fifty, “If I am a man of God, then let fire come down from the sky and consume you and your fifty!” Then fire came down from the sky, and consumed him and his fifty.\n1:11 Again he sent to him another captain of fifty with his fifty. He answered him, “Man of God, the king has said, ‘Come down quickly!’”\n1:12 Elijah answered them, “If I am a man of God, then let fire come down from the sky and consume you and your fifty!” Then God’s fire came down from the sky, and consumed him and his fifty.\n1:13 Again he sent the captain of a third fifty with his fifty. The third captain of fifty went up, and came and fell on his knees before Elijah, and begged him, and said to him, “Man of God, please let my life and the life of these fifty of your servants be precious in your sight.\n1:14 Behold, fire came down from the sky and consumed the last two captains of fifty with their fifties. But now let my life be precious in your sight.”\n1:15 The LORD’s angel said to Elijah, “Go down with him. Don’t be afraid of him.” Then he arose and went down with him to the king.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:8 They answered him, “He was a hairy man, and wearing a leather belt around his waist.” He said, “It’s Elijah the Tishbite.”",
+        "after": "1:16 He said to him, “The LORD says, ‘Because you have sent messengers to inquire of Baal Zebub, the god of Ekron, is it because there is no God in Israel to inquire of his word? Therefore you will not come down from the bed where you have gone up, but you will surely die.’”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un feu céleste consume deux groupes d'hommes à l'invocation d'Élie, tandis qu'un troisième groupe est épargné.",
+      "passages": [
+        {
+          "reference": "2 Rois 1:9-15",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:9 Il envoya vers lui un chef de cinquante avec ses cinquante hommes. Ce chef monta auprès d''Elie, qui était assis sur le sommet de la montagne, et il lui dit: Homme de Dieu, le roi a dit: Descends!\n1:10 Elie répondit au chef de cinquante: Si je suis un homme de Dieu, que le feu descende du ciel et te consume, toi et tes cinquante hommes! Et le feu descendit du ciel et le consuma, lui et ses cinquante hommes.\n1:11 Achazia envoya de nouveau vers lui un autre chef de cinquante avec ses cinquante hommes. Ce chef prit la parole et dit à Elie: Homme de Dieu, ainsi a dit le roi: Hâte-toi de descendre!\n1:12 Elie leur répondit: Si je suis un homme de Dieu, que le feu descende du ciel et te consume, toi et tes cinquante hommes! Et le feu de Dieu descendit du ciel et le consuma, lui et ses cinquante hommes.\n1:13 Achazia envoya de nouveau un troisième chef de cinquante avec ses cinquante hommes. Ce troisième chef de cinquante monta; et à son arrivée, il fléchit les genoux devant Elie, et lui dit en suppliant: Homme de Dieu, que ma vie, je te prie, et que la vie de ces cinquante hommes tes serviteurs soit précieuse à tes yeux!\n1:14 Voici, le feu est descendu du ciel et a consumé les deux premiers chefs de cinquante et leurs cinquante hommes: mais maintenant, que ma vie soit précieuse à tes yeux!\n1:15 L''ange de l''Eternel dit à Elie: Descends avec lui, n''aie aucune crainte de lui. Elie se leva et descendit avec lui vers le roi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 1:9-15",
+          "context": {
+            "before": "1:8 Ils lui répondirent: C''était un homme vêtu de poil et ayant une ceinture de cuir autour des reins. Et Achazia dit: C''est Elie, le Thischbite.",
+            "after": "1:16 Il lui dit: Ainsi parle l''Eternel: Parce que tu as envoyé des messagers pour consulter Baal-Zebub, dieu d''Ekron, comme s''il n''y avait en Israël point de Dieu dont on puisse consulter la parole, tu ne descendras pas du lit sur lequel tu es monté, car tu mourras."
+          }
+        }
+      ]
+    }
+  }
+}

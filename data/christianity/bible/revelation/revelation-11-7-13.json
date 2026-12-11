@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-revelation-11-7-13-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes an apocalyptic vision in which two slain prophets return to life after three and a half days and ascend into heaven in a cloud.",
+  "passages": [
+    {
+      "reference": "Revelation 11:7-13",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11:7 When they have finished their testimony, the beast that comes up out of the abyss will make war with them, and overcome them, and kill them.\n11:8 Their dead bodies will be in the street of the great city, which spiritually is called Sodom and Egypt, where also their Lord was crucified.\n11:9 From among the peoples, tribes, languages, and nations, people will look at their dead bodies for three and a half days, and will not allow their dead bodies to be laid in a tomb.\n11:10 Those who dwell on the earth will rejoice over them, and they will be glad. They will give gifts to one another, because these two prophets tormented those who dwell on the earth.\n11:11 After the three and a half days, the breath of life from God entered into them, and they stood on their feet. Great fear fell on those who saw them.\n11:12 I heard a loud voice from heaven saying to them, “Come up here!” They went up into heaven in a cloud, and their enemies saw them.\n11:13 In that day there was a great earthquake, and a tenth of the city fell. Seven thousand people were killed in the earthquake, and the rest were terrified and gave glory to the God of heaven.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11:6 These have the power to shut up the sky, that it may not rain during the days of their prophecy. They have power over the waters, to turn them into blood, and to strike the earth with every plague, as often as they desire.",
+        "after": "11:14 The second woe is past. Behold, the third woe comes quickly."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit une vision apocalyptique où deux prophètes tués reviennent à la vie après trois jours et demi et montent au ciel dans une nuée.",
+      "passages": [
+        {
+          "reference": "Apocalypse 11:7-13",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11:7 Quand ils auront achevé leur témoignage, la bête qui monte de l''abîme leur fera la guerre, les vaincra, et les tuera.\n11:8 Et leurs cadavres seront sur la place de la grande ville, qui est appelée, dans un sens spirituel, Sodome et Egypte, là même où leur Seigneur a été crucifié.\n11:9 Des hommes d''entre les peuples, les tribus, les langues, et les nations, verront leurs cadavres pendant trois jours et demi, et ils ne permettront pas que leurs cadavres soient mis dans un sépulcre.\n11:10 Et à cause d''eux les habitants de la terre se réjouiront et seront dans l''allégresse, et ils s''enverront des présents les uns aux autres, parce que ces deux prophètes ont tourmenté les habitants de la terre.\n11:11 Après les trois jours et demi, un esprit de vie, venant de Dieu, entra en eux, et ils se tinrent sur leurs pieds; et une grande crainte s''empara de ceux qui les voyaient.\n11:12 Et ils entendirent du ciel une voix qui leur disait: Montez ici! Et ils montèrent au ciel dans la nuée; et leurs ennemis les virent.\n11:13 A cette heure-là, il y eut un grand tremblement de terre, et la dixième partie de la ville, tomba; sept mille hommes furent tués dans ce tremblement de terre, et les autres furent effrayés et donnèrent gloire au Dieu du ciel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 11:7-13",
+          "context": {
+            "before": "11:6 Ils ont le pouvoir de fermer le ciel, afin qu''il ne tombe point de pluie pendant les jours de leur prophétie; et ils ont le pouvoir de changer les eaux en sang, et de frapper la terre de toute espèce de plaie, chaque fois qu''ils le voudront.",
+            "after": "11:14 Le second malheur est passé. Voici, le troisième malheur vient bientôt."
+          }
+        }
+      ]
+    }
+  }
+}

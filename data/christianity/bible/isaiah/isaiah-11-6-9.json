@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-isaiah-11-6-9-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Presents a prophetic image of predators and prey living peacefully, including a lion eating straw like an ox.",
+  "passages": [
+    {
+      "reference": "Isaiah 11:6-9",
+      "book": "Isaiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11:6 The wolf will live with the lamb, and the leopard will lie down with the young goat, the calf, the young lion, and the fattened calf together; and a little child will lead them.\n11:7 The cow and the bear will graze. Their young ones will lie down together. The lion will eat straw like the ox.\n11:8 The nursing child will play near a cobra’s hole, and the weaned child will put his hand on the viper’s den.\n11:9 They will not hurt nor destroy in all my holy mountain; for the earth will be full of the knowledge of the LORD, as the waters cover the sea.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Isa.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11:5 Righteousness will be the belt around his waist, and faithfulness the belt around his waist.",
+        "after": "11:10 It will happen in that day that the nations will seek the root of Jesse, who stands as a banner of the peoples; and his resting place will be glorious."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présente une image prophétique où prédateurs et proies vivent en paix, notamment un lion mangeant de la paille comme un bœuf.",
+      "passages": [
+        {
+          "reference": "Ésaïe 11:6-9",
+          "book": "Ésaïe",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11:6 Le loup habitera avec l''agneau, Et la panthère se couchera avec le chevreau; Le veau, le lionceau, et le bétail qu''on engraisse, seront ensemble, Et un petit enfant les conduira.\n11:7 La vache et l''ourse auront un même pâturage, Leurs petits un même gîte; Et le lion, comme le boeuf, mangera de la paille.\n11:8 Le nourrisson s''ébattra sur l''antre de la vipère, Et l''enfant sevré mettra sa main dans la caverne du basilic.\n11:9 Il ne se fera ni tort ni dommage Sur toute ma montagne sainte; Car la terre sera remplie de la connaissance de l''Eternel, Comme le fond de la mer par les eaux qui le couvrent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Isa.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Isaiah 11:6-9",
+          "context": {
+            "before": "11:5 La justice sera la ceinture de ses flancs, Et la fidélité la ceinture de ses reins.",
+            "after": "11:10 En ce jour, le rejeton d''Isaï Sera là comme une bannière pour les peuples; Les nations se tourneront vers lui, Et la gloire sera sa demeure."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-jonah-4-5-11-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes God making a plant grow in a night to shade Jonah, then causing it to wither as part of a lesson about compassion for Nineveh.",
+  "passages": [
+    {
+      "reference": "Jonah 4:5-11",
+      "book": "Jonah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:5 Then Jonah went out of the city and sat on the east side of the city, and there made himself a booth and sat under it in the shade, until he might see what would become of the city.\n4:6 The LORD God prepared a vine and made it to come up over Jonah, that it might be a shade over his head to deliver him from his discomfort. So Jonah was exceedingly glad because of the vine.\n4:7 But God prepared a worm at dawn the next day, and it chewed on the vine so that it withered.\n4:8 When the sun arose, God prepared a sultry east wind; and the sun beat on Jonah’s head, so that he was faint and requested for himself that he might die. He said, “It is better for me to die than to live.”\n4:9 God said to Jonah, “Is it right for you to be angry about the vine?” He said, “I am right to be angry, even to death.”\n4:10 The LORD said, “You have been concerned for the vine, for which you have not labored, neither made it grow; which came up in a night and perished in a night.\n4:11 Shouldn’t I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can’t discern between their right hand and their left hand, and also many animals?”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Jonah.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:4 The LORD said, “Is it right for you to be angry?”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Dieu faisant pousser une plante en une nuit pour abriter Jonas, puis la faisant sécher dans le cadre d'une leçon de compassion envers Ninive.",
+      "passages": [
+        {
+          "reference": "Jonas 4:5-11",
+          "book": "Jonas",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:5 Et Jonas sortit de la ville, et s''assit à l''orient de la ville, Là il se fit une cabane, et s''y tint à l''ombre, jusqu''à ce qu''il vît ce qui arriverait dans la ville.\n4:6 L''Eternel Dieu fit croître un ricin, qui s''éleva au-dessus de Jonas, pour donner de l''ombre sur sa tête et pour lui ôter son irritation. Jonas éprouva une grande joie à cause de ce ricin.\n4:7 Mais le lendemain, à l''aurore, Dieu fit venir un ver qui piqua le ricin, et le ricin sécha.\n4:8 Au lever du soleil, Dieu fit souffler un vent chaud d''orient, et le soleil frappa la tête de Jonas, au point qu''il tomba en défaillance. Il demanda la mort, et dit: La mort m''est préférable à la vie.\n4:9 Dieu dit à Jonas: Fais-tu bien de t''irriter à cause du ricin? Il répondit: Je fais bien de m''irriter jusqu''à la mort.\n4:10 Et l''Eternel dit: Tu as pitié du ricin qui ne t''a coûté aucune peine et que tu n''as pas fait croître, qui est né dans une nuit et qui a péri dans une nuit.\n4:11 Et moi, je n''aurais pas pitié de Ninive, la grande ville, dans laquelle se trouvent plus de cent vingt mille hommes qui ne savent pas distinguer leur droite de leur gauche, et des animaux en grand nombre!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Jonah.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Jonah 4:5-11",
+          "context": {
+            "before": "4:4 L''Eternel répondit: Fais-tu bien de t''irriter?"
+          }
+        }
+      ]
+    }
+  }
+}

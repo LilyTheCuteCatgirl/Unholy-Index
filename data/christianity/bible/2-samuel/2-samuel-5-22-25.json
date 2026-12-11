@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-2-samuel-5-22-25-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes God instructing David to recognize the sound of marching in the treetops as a sign of divine assistance.",
+  "passages": [
+    {
+      "reference": "2 Samuel 5:22-25",
+      "book": "2 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:22 The Philistines came up yet again and spread themselves in the valley of Rephaim.\n5:23 When David inquired of the LORD, he said, “You shall not go up. Circle around behind them, and attack them in front of the mulberry trees.\n5:24 When you hear the sound of marching in the tops of the mulberry trees, then stir yourself up; for then the LORD has gone out before you to strike the army of the Philistines.”\n5:25 David did so, as the LORD commanded him, and struck the Philistines all the way from Geba to Gezer.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/2Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:21 They left their images there, and David and his men took them away."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Dieu ordonnant à David de reconnaître le bruit de pas dans les cimes des arbres comme un signe de son assistance.",
+      "passages": [
+        {
+          "reference": "2 Samuel 5:22-25",
+          "book": "2 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:22 Les Philistins montèrent de nouveau, et se répandirent dans la vallée des Rephaïm.\n5:23 David consulta l''Eternel. Et l''Eternel dit: Tu ne monteras pas; tourne-les par derrière, et tu arriveras sur eux vis-à-vis des mûriers.\n5:24 Quand tu entendras un bruit de pas dans les cimes des mûriers, alors hâte-toi, car c''est l''Eternel qui marche devant toi pour battre l''armée des Philistins.\n5:25 David fit ce que l''Eternel lui avait ordonné, et il battit les Philistins depuis Guéba jusqu''à Guézer.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/2Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Samuel 5:22-25",
+          "context": {
+            "before": "5:21 Ils laissèrent là leurs idoles, et David et ses gens les emportèrent."
+          }
+        }
+      ]
+    }
+  }
+}

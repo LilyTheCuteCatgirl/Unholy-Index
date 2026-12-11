@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-luke-24-36-43-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports the resurrected Jesus appearing among his disciples and eating in their presence to demonstrate that he is not a disembodied spirit.",
+  "passages": [
+    {
+      "reference": "Luke 24:36-43",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24:36 As they said these things, Jesus himself stood among them, and said to them, “Peace be to you.”\n24:37 But they were terrified and filled with fear, and supposed that they had seen a spirit.\n24:38 He said to them, “Why are you troubled? Why do doubts arise in your hearts?\n24:39 See my hands and my feet, that it is truly me. Touch me and see, for a spirit doesn’t have flesh and bones, as you see that I have.”\n24:40 When he had said this, he showed them his hands and his feet.\n24:41 While they still didn’t believe for joy, and wondered, he said to them, “Do you have anything here to eat?”\n24:42 They gave him a piece of a broiled fish and some honeycomb.\n24:43 He took them, and ate in front of them.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Luke.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24:35 They related the things that happened along the way, and how he was recognized by them in the breaking of the bread.",
+        "after": "24:44 He said to them, “This is what I told you while I was still with you, that all things which are written in the law of Moses, the prophets, and the psalms concerning me must be fulfilled.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus ressuscité apparaît au milieu de ses disciples et mange devant eux pour montrer qu'il n'est pas un esprit sans corps.",
+      "passages": [
+        {
+          "reference": "Luc 24:36-43",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24:36 Tandis qu''ils parlaient de la sorte, lui-même se présenta au milieu d''eux, et leur dit: La paix soit avec vous!\n24:37 Saisis de frayeur et d''épouvante, ils croyaient voir un esprit.\n24:38 Mais il leur dit: Pourquoi êtes-vous troublés, et pourquoi pareilles pensées s''élèvent-elles dans vos coeurs?\n24:39 Voyez mes mains et mes pieds, c''est bien moi; touchez-moi et voyez: un esprit n''a ni chair ni os, comme vous voyez que j''ai.\n24:40 Et en disant cela, il leur montra ses mains et ses pieds.\n24:41 Comme, dans leur joie, ils ne croyaient point encore, et qu''ils étaient dans l''étonnement, il leur dit: Avez-vous ici quelque chose à manger?\n24:42 Ils lui présentèrent du poisson rôti et un rayon de miel.\n24:43 Il en prit, et il mangea devant eux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Luke.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 24:36-43",
+          "context": {
+            "before": "24:35 Et ils racontèrent ce qui leur était arrivé en chemin, et comment ils l''avaient reconnu au moment où il rompit le pain.",
+            "after": "24:44 Puis il leur dit: C''est là ce que je vous disais lorsque j''étais encore avec vous, qu''il fallait que s''accomplît tout ce qui est écrit de moi dans la loi de Moïse, dans les prophètes, et dans les psaumes."
+          }
+        }
+      ]
+    }
+  }
+}

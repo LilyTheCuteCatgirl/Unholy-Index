@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-joshua-3-14-17-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports the Jordan stopping its flow as priests carrying the ark enter it, allowing Israel to cross on dry ground.",
+  "passages": [
+    {
+      "reference": "Joshua 3:14-17",
+      "book": "Joshua",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:14 When the people moved from their tents to pass over the Jordan, the priests who bore the ark of the covenant being before the people,\n3:15 and when those who bore the ark had come to the Jordan, and the feet of the priests who bore the ark had dipped in the edge of the water (for the Jordan overflows all its banks all the time of harvest),\n3:16 the waters which came down from above stood, and rose up in one heap a great way off, at Adam, the city that is beside Zarethan; and those that went down toward the sea of the Arabah, even the Salt Sea, were wholly cut off. Then the people passed over near Jericho.\n3:17 The priests who bore the ark of the LORD’s covenant stood firm on dry ground in the middle of the Jordan; and all Israel crossed over on dry ground, until all the nation had passed completely over the Jordan.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Josh.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:12 Now therefore take twelve men out of the tribes of Israel, for every tribe a man.\n3:13 It shall be that when the soles of the feet of the priests who bear the ark of GOD, the Lord of all the earth, rest in the waters of the Jordan, that the waters of the Jordan will be cut off. The waters that come down from above shall stand in one heap.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que le Jourdain cesse de couler lorsque les prêtres portant l'arche y entrent, permettant à Israël de traverser à sec.",
+      "passages": [
+        {
+          "reference": "Josué 3:14-17",
+          "book": "Josué",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:14 Le peuple sortit de ses tentes pour passer le Jourdain, et les sacrificateurs qui portaient l''arche de l''alliance marchèrent devant le peuple.\n3:15 Quand les sacrificateurs qui portaient l''arche furent arrivés au Jourdain, et que leurs pieds se furent mouillés au bord de l''eau, -le Jourdain regorge par-dessus toutes ses rives tout le temps de la moisson,\n3:16 les eaux qui descendent d''en haut s''arrêtèrent, et s''élevèrent en un monceau, à une très grande distance, près de la ville d''Adam, qui est à côté de Tsarthan; et celles qui descendaient vers la mer de la plaine, la mer Salée, furent complètement coupées. Le peuple passa vis-à-vis de Jéricho.\n3:17 Les sacrificateurs qui portaient l''arche de l''alliance de l''Eternel s''arrêtèrent de pied ferme sur le sec, au milieu du Jourdain, pendant que tout Israël passait à sec, jusqu''à ce que toute la nation eût achevé de passer le Jourdain.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Josh.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Joshua 3:14-17",
+          "context": {
+            "before": "3:12 Maintenant, prenez douze hommes parmi les tribus d''Israël, un homme de chaque tribu.\n3:13 Et dès que les sacrificateurs qui portent l''arche de l''Eternel, le Seigneur de toute la terre, poseront la plante des pieds dans les eaux du Jourdain, les eaux du Jourdain seront coupées, les eaux qui descendent d''en haut, et elles s''arrêteront en un monceau."
+          }
+        }
+      ]
+    }
+  }
+}

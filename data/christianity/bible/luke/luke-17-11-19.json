@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-luke-17-11-19-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports ten men with a skin disease being healed while on their way to the priests at Jesus's direction.",
+  "passages": [
+    {
+      "reference": "Luke 17:11-19",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17:11 As he was on his way to Jerusalem, he was passing along the borders of Samaria and Galilee.\n17:12 As he entered into a certain village, ten men who were lepers met him, who stood at a distance.\n17:13 They lifted up their voices, saying, “Jesus, Master, have mercy on us!”\n17:14 When he saw them, he said to them, “Go and show yourselves to the priests.” As they went, they were cleansed.\n17:15 One of them, when he saw that he was healed, turned back, glorifying God with a loud voice.\n17:16 He fell on his face at Jesus’ feet, giving him thanks; and he was a Samaritan.\n17:17 Jesus answered, “Weren’t the ten cleansed? But where are the nine?\n17:18 Were there none found who returned to give glory to God, except this foreigner?”\n17:19 Then he said to him, “Get up, and go your way. Your faith has healed you.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Luke.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "17:10 Even so you also, when you have done all the things that are commanded you, say, ‘We are unworthy servants. We have done our duty.’”",
+        "after": "17:20 Being asked by the Pharisees when God’s Kingdom would come, he answered them, “God’s Kingdom doesn’t come with observation;"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que dix hommes atteints d'une maladie de peau sont guéris en chemin vers les prêtres, sur l'ordre de Jésus.",
+      "passages": [
+        {
+          "reference": "Luc 17:11-19",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17:11 Jésus, se rendant à Jérusalem, passait entre la Samarie et la Galilée.\n17:12 Comme il entrait dans un village, dix lépreux vinrent à sa rencontre. Se tenant à distance,\n17:13 ils élevèrent la voix, et dirent: Jésus, maître, aie pitié de nous!\n17:14 Dès qu''il les eut vus, il leur dit: Allez vous montrer aux sacrificateurs. Et, pendant qu''ils y allaient, il arriva qu''ils furent guéris.\n17:15 L''un d''eux, se voyant guéri, revint sur ses pas, glorifiant Dieu à haute voix.\n17:16 Il tomba sur sa face aux pieds de Jésus, et lui rendit grâces. C''était un Samaritain.\n17:17 Jésus, prenant la parole, dit: Les dix n''ont-ils pas été guéris? Et les neuf autres, où sont-ils?\n17:18 Ne s''est-il trouvé que cet étranger pour revenir et donner gloire à Dieu?\n17:19 Puis il lui dit: Lève-toi, va; ta foi t''a sauvé.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Luke.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 17:11-19",
+          "context": {
+            "before": "17:10 Vous de même, quand vous avez fait tout ce qui vous a été ordonné, dites: Nous sommes des serviteurs inutiles, nous avons fait ce que nous devions faire.",
+            "after": "17:20 Les pharisiens demandèrent à Jésus quand viendrait le royaume de Dieu. Il leur répondit: Le royaume de Dieu ne vient pas de manière à frapper les regards."
+          }
+        }
+      ]
+    }
+  }
+}

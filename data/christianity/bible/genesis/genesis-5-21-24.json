@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-5-21-24-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Assigns Enoch a lifespan of 365 years and states that God took him away.",
+  "passages": [
+    {
+      "reference": "Genesis 5:21-24",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:21 Enoch lived sixty-five years, then became the father of Methuselah.\n5:22 After Methuselah’s birth, Enoch walked with God for three hundred years, and became the father of more sons and daughters.\n5:23 All the days of Enoch were three hundred sixty-five years.\n5:24 Enoch walked with God, and he was not found, for God took him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:19 Jared lived after he became the father of Enoch eight hundred years, and became the father of other sons and daughters.\n5:20 All of the days of Jared were nine hundred sixty-two years, then he died.",
+        "after": "5:25 Methuselah lived one hundred eighty-seven years, then became the father of Lamech.\n5:26 Methuselah lived after he became the father of Lamech seven hundred eighty-two years, and became the father of other sons and daughters."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue à Hénoc une durée de vie de 365 ans et affirme que Dieu l'enleva.",
+      "passages": [
+        {
+          "reference": "Genèse 5:21-24",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:21 Hénoc, âgé de soixante-cinq ans, engendra Metuschélah.\n5:22 Hénoc, après la naissance de Metuschélah, marcha avec Dieu trois cents ans; et il engendra des fils et des filles.\n5:23 Tous les jours d''Hénoc furent de trois cent soixante-cinq ans.\n5:24 Hénoc marcha avec Dieu; puis il ne fut plus, parce que Dieu le prit.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 5:21-24",
+          "context": {
+            "before": "5:19 Jéred vécut, après la naissance d''Hénoc, huit cents ans; et il engendra des fils et des filles.\n5:20 Tous les jours de Jéred furent de neuf cent soixante-deux ans; puis il mourut.",
+            "after": "5:25 Metuschélah, âgé de cent quatre-vingt-sept ans, engendra Lémec.\n5:26 Metuschélah vécut, après la naissance de Lémec, sept cent quatre-vingt deux ans; et il engendra des fils et des filles."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-19-16-20-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes God's descent onto Mount Sinai accompanied by thunder, lightning, smoke and a loud trumpet sound.",
+  "passages": [
+    {
+      "reference": "Exodus 19:16-20",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:16 On the third day, when it was morning, there were thunders and lightnings, and a thick cloud on the mountain, and the sound of an exceedingly loud trumpet; and all the people who were in the camp trembled.\n19:17 Moses led the people out of the camp to meet God; and they stood at the lower part of the mountain.\n19:18 All of Mount Sinai smoked, because the LORD descended on it in fire; and its smoke ascended like the smoke of a furnace, and the whole mountain quaked greatly.\n19:19 When the sound of the trumpet grew louder and louder, Moses spoke, and God answered him by a voice.\n19:20 The LORD came down on Mount Sinai, to the top of the mountain. The LORD called Moses to the top of the mountain, and Moses went up.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:14 Moses went down from the mountain to the people, and sanctified the people; and they washed their clothes.\n19:15 He said to the people, “Be ready by the third day. Don’t have sexual relations with a woman.”",
+        "after": "19:21 The LORD said to Moses, “Go down, warn the people, lest they break through to the LORD to gaze, and many of them perish.\n19:22 Let the priests also, who come near to the LORD, sanctify themselves, lest the LORD break out on them.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit la descente de Dieu sur le mont Sinaï, accompagnée de tonnerre, d'éclairs, de fumée et d'un puissant son de trompette.",
+      "passages": [
+        {
+          "reference": "Exode 19:16-20",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:16 Le troisième jour au matin, il y eut des tonnerres, des éclairs, et une épaisse nuée sur la montagne; le son de la trompette retentit fortement; et tout le peuple qui était dans le camp fut saisi d''épouvante.\n19:17 Moïse fit sortir le peuple du camp, à la rencontre de Dieu; et ils se placèrent au bas de la montagne.\n19:18 La montagne de Sinaï était toute en fumée, parce que l''Eternel y était descendu au milieu du feu; cette fumée s''élevait comme la fumée d''une fournaise, et toute la montagne tremblait avec violence.\n19:19 Le son de la trompette retentissait de plus en plus fortement. Moïse parlait, et Dieu lui répondait à haute voix.\n19:20 Ainsi l''Eternel descendit sur la montagne de Sinaï, sur le sommet de la montagne; l''Eternel appela Moïse sur le sommet de la montagne. Et Moïse monta.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 19:16-20",
+          "context": {
+            "before": "19:14 Moïse descendit de la montagne vers le peuple; il sanctifia le peuple, et ils lavèrent leurs vêtements.\n19:15 Et il dit au peuple: Soyez prêts dans trois jours; ne vous approchez d''aucune femme.",
+            "after": "19:21 L''Eternel dit à Moïse: Descends, fais au peuple la défense expresse de se précipiter vers l''Eternel, pour regarder, de peur qu''un grand nombre d''entre eux ne périssent.\n19:22 Que les sacrificateurs, qui s''approchent de l''Eternel, se sanctifient aussi, de peur que l''Eternel ne les frappe de mort."
+          }
+        }
+      ]
+    }
+  }
+}

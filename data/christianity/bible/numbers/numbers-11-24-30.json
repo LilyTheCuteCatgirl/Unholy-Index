@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-numbers-11-24-30-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes God placing the spirit resting on Moses upon the elders, who then prophesy.",
+  "passages": [
+    {
+      "reference": "Numbers 11:24-30",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11:24 Moses went out, and told the people the LORD’s words; and he gathered seventy men of the elders of the people, and set them around the Tent.\n11:25 The LORD came down in the cloud, and spoke to him, and took of the Spirit that was on him, and put it on the seventy elders. When the Spirit rested on them, they prophesied, but they did so no more.\n11:26 But two men remained in the camp. The name of one was Eldad, and the name of the other Medad; and the Spirit rested on them. They were of those who were written, but had not gone out to the Tent; and they prophesied in the camp.\n11:27 A young man ran, and told Moses, and said, “Eldad and Medad are prophesying in the camp!”\n11:28 Joshua the son of Nun, the servant of Moses, one of his chosen men, answered, “My lord Moses, forbid them!”\n11:29 Moses said to him, “Are you jealous for my sake? I wish that all the LORD’s people were prophets, that the LORD would put his Spirit on them!”\n11:30 Moses went into the camp, he and the elders of Israel.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Num.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "11:22 Shall flocks and herds be slaughtered for them, to be sufficient for them? Shall all the fish of the sea be gathered together for them, to be sufficient for them?”\n11:23 The LORD said to Moses, “Has the LORD’s hand grown short? Now you will see whether my word will happen to you or not.”",
+        "after": "11:31 A wind from the LORD went out and brought quails from the sea, and let them fall by the camp, about a day’s journey on this side, and a day’s journey on the other side, around the camp, and about two cubits above the surface of the earth.\n11:32 The people rose up all that day, and all of that night, and all the next day, and gathered the quails. He who gathered least gathered ten homers; and they spread them all out for themselves around the camp."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Dieu transmettant aux anciens l'esprit qui repose sur Moïse, après quoi ils prophétisent.",
+      "passages": [
+        {
+          "reference": "Nombres 11:24-30",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11:24 Moïse sortit, et rapporta au peuple les paroles de l''Eternel. Il assembla soixante-dix hommes des anciens du peuple, et les plaça autour de la tente.\n11:25 L''Eternel descendit dans la nuée, et parla à Moïse; il prit de l''esprit qui était sur lui, et le mit sur les soixante-dix anciens. Et dès que l''esprit reposa sur eux, ils prophétisèrent; mais ils ne continuèrent pas.\n11:26 Il y eut deux hommes, l''un appelé Eldad, et l''autre Médad, qui étaient restés dans le camp, et sur lesquels l''esprit reposa; car ils étaient parmi les inscrits, quoiqu''ils ne fussent point allés à la tente; et ils prophétisèrent dans le camp.\n11:27 Un jeune garçon courut l''annoncer à Moïse, et dit: Eldad et Médad prophétisent dans le camp.\n11:28 Et Josué, fils de Nun, serviteur de Moïse depuis sa jeunesse, prit la parole et dit: Moïse, mon seigneur, empêche-les!\n11:29 Moïse lui répondit: Es-tu jaloux pour moi? Puisse tout le peuple de l''Eternel être composé de prophètes; et veuille l''Eternel mettre son esprit sur eux!\n11:30 Et Moïse se retira au camp, lui et les anciens d''Israël.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Num.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 11:24-30",
+          "context": {
+            "before": "11:22 Egorgera-t-on pour eux des brebis et des boeufs, en sorte qu''ils en aient assez? ou rassemblera-t-on pour eux tous les poissons de la mer, en sorte qu''ils en aient assez?\n11:23 L''Eternel répondit à Moïse: La main de l''Eternel serait-elle trop courte? Tu verras maintenant si ce que je t''ai dit arrivera ou non.",
+            "after": "11:31 L''Eternel fit souffler de la mer un vent, qui amena des cailles, et les répandit sur le camp, environ une journée de chemin d''un côté et environ une journée de chemin de l''autre côté, autour du camp. Il y en avait près de deux coudées au-dessus de la surface de la terre.\n11:32 Pendant tout ce jour et toute la nuit, et pendant toute la journée du lendemain, le peuple se leva et ramassa les cailles; celui qui en avait ramassé le moins en avait dix homers. Ils les étendirent pour eux autour du camp."
+          }
+        }
+      ]
+    }
+  }
+}

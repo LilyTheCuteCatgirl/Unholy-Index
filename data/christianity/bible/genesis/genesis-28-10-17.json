@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-28-10-17-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes Jacob's dream of a stairway reaching heaven, angels ascending and descending, and a divine promise.",
+  "passages": [
+    {
+      "reference": "Genesis 28:10-17",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "28:10 Jacob went out from Beersheba, and went toward Haran.\n28:11 He came to a certain place, and stayed there all night, because the sun had set. He took one of the stones of the place, and put it under his head, and lay down in that place to sleep.\n28:12 He dreamed and saw a stairway set upon the earth, and its top reached to heaven. Behold, the angels of God were ascending and descending on it.\n28:13 Behold, the LORD stood above it, and said, “I am the LORD, the God of Abraham your father, and the God of Isaac. I will give the land you lie on to you and to your offspring.\n28:14 Your offspring will be as the dust of the earth, and you will spread abroad to the west, and to the east, and to the north, and to the south. In you and in your offspring, all the families of the earth will be blessed.\n28:15 Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you until I have done that which I have spoken of to you.”\n28:16 Jacob awakened out of his sleep, and he said, “Surely the LORD is in this place, and I didn’t know it.”\n28:17 He was afraid, and said, “How awesome this place is! This is none other than God’s house, and this is the gate of heaven.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "28:8 Esau saw that the daughters of Canaan didn’t please Isaac, his father.\n28:9 So Esau went to Ishmael, and took, in addition to the wives that he had, Mahalath the daughter of Ishmael, Abraham’s son, the sister of Nebaioth, to be his wife.",
+        "after": "28:18 Jacob rose up early in the morning, and took the stone that he had put under his head, and set it up for a pillar, and poured oil on its top.\n28:19 He called the name of that place Bethel, but the name of the city was Luz at the first."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit le songe de Jacob dans lequel une échelle atteint le ciel, des anges montent et descendent, et Dieu lui fait une promesse.",
+      "passages": [
+        {
+          "reference": "Genèse 28:10-17",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "28:10 Jacob partit de Beer-Schéba, et s''en alla à Charan.\n28:11 Il arriva dans un lieu où il passa la nuit; car le soleil était couché. Il y prit une pierre, dont il fit son chevet, et il se coucha dans ce lieu-là.\n28:12 Il eut un songe. Et voici, une échelle était appuyée sur la terre, et son sommet touchait au ciel. Et voici, les anges de Dieu montaient et descendaient par cette échelle.\n28:13 Et voici, l''Eternel se tenait au-dessus d''elle; et il dit: Je suis l''Eternel, le Dieu d''Abraham, ton père, et le Dieu d''Isaac. La terre sur laquelle tu es couché, je la donnerai à toi et à ta postérité.\n28:14 Ta postérité sera comme la poussière de la terre; tu t''étendras à l''occident et à l''orient, au septentrion et au midi; et toutes les familles de la terre seront bénies en toi et en ta postérité.\n28:15 Voici, je suis avec toi, je te garderai partout où tu iras, et je te ramènerai dans ce pays; car je ne t''abandonnerai point, que je n''aie exécuté ce que je te dis.\n28:16 Jacob s''éveilla de son sommeil et il dit: Certainement, l''Eternel est en ce lieu, et moi, je ne le savais pas!\n28:17 Il eut peur, et dit: Que ce lieu est redoutable! C''est ici la maison de Dieu, c''est ici la porte des cieux!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 28:10-17",
+          "context": {
+            "before": "28:8 Esaü comprit ainsi que les filles de Canaan déplaisaient à Isaac, son père.\n28:9 Et Esaü s''en alla vers Ismaël. Il prit pour femme, outre les femmes qu''il avait, Mahalath, fille d''Ismaël, fils d''Abraham, et soeur de Nebajoth.",
+            "after": "28:18 Et Jacob se leva de bon matin; il prit la pierre dont il avait fait son chevet, il la dressa pour monument, et il versa de l''huile sur son sommet.\n28:19 Il donna à ce lieu le nom de Béthel; mais la ville s''appelait auparavant Luz."
+          }
+        }
+      ]
+    }
+  }
+}

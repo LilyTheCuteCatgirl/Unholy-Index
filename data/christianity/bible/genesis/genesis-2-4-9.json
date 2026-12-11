@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-genesis-2-4-9-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes God forming the first man from dust and breathing life into him.",
+  "passages": [
+    {
+      "reference": "Genesis 2:4-9",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:4 This is the history of the generations of the heavens and of the earth when they were created, in the day that the LORD God made the earth and the heavens.\n2:5 No plant of the field was yet in the earth, and no herb of the field had yet sprung up; for the LORD God had not caused it to rain on the earth. There was not a man to till the ground,\n2:6 but a mist went up from the earth, and watered the whole surface of the ground.\n2:7 The LORD God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.\n2:8 The LORD God planted a garden eastward, in Eden, and there he put the man whom he had formed.\n2:9 Out of the ground the LORD God made every tree to grow that is pleasant to the sight, and good for food, including the tree of life in the middle of the garden and the tree of the knowledge of good and evil.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:2 On the seventh day God finished his work which he had done; and he rested on the seventh day from all his work which he had done.\n2:3 God blessed the seventh day, and made it holy, because he rested in it from all his work of creation which he had done.",
+        "after": "2:10 A river went out of Eden to water the garden; and from there it was parted, and became the source of four rivers.\n2:11 The name of the first is Pishon: it flows through the whole land of Havilah, where there is gold;"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Dieu formant le premier homme à partir de la poussière et lui insufflant la vie.",
+      "passages": [
+        {
+          "reference": "Genèse 2:4-9",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:4 Voici les origines des cieux et de la terre, quand ils furent créés. Lorsque l''Eternel Dieu fit une terre et des cieux,\n2:5 aucun arbuste des champs n''était encore sur la terre, et aucune herbe des champs ne germait encore: car l''Eternel Dieu n''avait pas fait pleuvoir sur la terre, et il n''y avait point d''homme pour cultiver le sol.\n2:6 Mais une vapeur s''éleva de la terre, et arrosa toute la surface du sol.\n2:7 L''Eternel Dieu forma l''homme de la poussière de la terre, il souffla dans ses narines un souffle de vie et l''homme devint un être vivant.\n2:8 Puis l''Eternel Dieu planta un jardin en Eden, du côté de l''orient, et il y mit l''homme qu''il avait formé.\n2:9 L''Eternel Dieu fit pousser du sol des arbres de toute espèce, agréables à voir et bons à manger, et l''arbre de la vie au milieu du jardin, et l''arbre de la connaissance du bien et du mal.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 2:4-9",
+          "context": {
+            "before": "2:2 Dieu acheva au septième jour son oeuvre, qu''il avait faite: et il se reposa au septième jour de toute son oeuvre, qu''il avait faite.\n2:3 Dieu bénit le septième jour, et il le sanctifia, parce qu''en ce jour il se reposa de toute son oeuvre qu''il avait créée en la faisant.",
+            "after": "2:10 Un fleuve sortait d''Eden pour arroser le jardin, et de là il se divisait en quatre bras.\n2:11 Le nom du premier est Pischon; c''est celui qui entoure tout le pays de Havila, où se trouve l''or."
+          }
+        }
+      ]
+    }
+  }
+}

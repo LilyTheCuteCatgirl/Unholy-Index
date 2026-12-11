@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-john-1-47-51-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes Jesus telling Nathanael that he saw him before Philip called him, and promising a vision of angels ascending and descending on the Son of Man.",
+  "passages": [
+    {
+      "reference": "John 1:47-51",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:47 Jesus saw Nathanael coming to him, and said about him, “Behold, an Israelite indeed, in whom is no deceit!”\n1:48 Nathanael said to him, “How do you know me?” Jesus answered him, “Before Philip called you, when you were under the fig tree, I saw you.”\n1:49 Nathanael answered him, “Rabbi, you are the Son of God! You are King of Israel!”\n1:50 Jesus answered him, “Because I told you, ‘I saw you underneath the fig tree,’ do you believe? You will see greater things than these!”\n1:51 He said to him, “Most certainly, I tell you all, hereafter you will see heaven opened, and the angels of God ascending and descending on the Son of Man.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/John.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:46 Nathanael said to him, “Can any good thing come out of Nazareth?” Philip said to him, “Come and see.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Jésus disant à Nathanaël qu'il l'a vu avant que Philippe ne l'appelle, puis annonçant une vision d'anges montant et descendant sur le Fils de l'homme.",
+      "passages": [
+        {
+          "reference": "Jean 1:47-51",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:47 Jésus, voyant venir à lui Nathanaël, dit de lui: Voici vraiment un Israélite, dans lequel il n''y a point de fraude.\n1:48 D''où me connais-tu? lui dit Nathanaël. Jésus lui répondit: Avant que Philippe t''appelât, quand tu étais sous le figuier, je t''ai vu.\n1:49 Nathanaël répondit et lui dit: Rabbi, tu es le Fils de Dieu, tu es le roi d''Israël.\n1:50 Jésus lui répondit: Parce que je t''ai dit que je t''ai vu sous le figuier, tu crois; tu verras de plus grandes choses que celles-ci.\n1:51 Et il lui dit: En vérité, en vérité, vous verrez désormais le ciel ouvert et les anges de Dieu monter et descendre sur le Fils de l''homme.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/John.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 1:47-51",
+          "context": {
+            "before": "1:46 Nathanaël lui dit: Peut-il venir de Nazareth quelque chose de bon? Philippe lui répondit: Viens, et vois."
+          }
+        }
+      ]
+    }
+  }
+}

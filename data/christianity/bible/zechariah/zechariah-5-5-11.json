@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-zechariah-5-5-11-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes a symbolic vision of wickedness personified as a woman in a basket, carried away by two winged women.",
+  "passages": [
+    {
+      "reference": "Zechariah 5:5-11",
+      "book": "Zechariah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:5 Then the angel who talked with me came forward and said to me, “Lift up now your eyes and see what this is that is appearing.”\n5:6 I said, “What is it?” He said, “This is the ephah basket that is appearing.” He said moreover, “This is their appearance in all the land—\n5:7 and behold, a lead cover weighing one talent was lifted up—and there was a woman sitting in the middle of the ephah basket.”\n5:8 He said, “This is Wickedness;” and he threw her down into the middle of the ephah basket; and he threw the lead weight on its mouth.\n5:9 Then I lifted up my eyes and saw, and behold, there were two women; and the wind was in their wings. Now they had wings like the wings of a stork, and they lifted up the ephah basket between earth and the sky.\n5:10 Then I said to the angel who talked with me, “Where are these carrying the ephah basket?”\n5:11 He said to me, “To build her a house in the land of Shinar. When it is prepared, she will be set there in her own place.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Zech.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:4 I will cause it to go out,” says the LORD of Armies, “and it will enter into the house of the thief, and into the house of him who swears falsely by my name; and it will remain in the middle of his house, and will destroy it with its timber and its stones.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit une vision symbolique de l'iniquité personnifiée par une femme dans un épha, emporté par deux femmes ailées.",
+      "passages": [
+        {
+          "reference": "Zacharie 5:5-11",
+          "book": "Zacharie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:5 L''ange qui parlait avec moi s''avança, et il me dit: Lève les yeux, et regarde ce qui sort là.\n5:6 Je répondis: Qu''est-ce? Et il dit: C''est l''épha qui sort. Il ajouta: C''est leur iniquité dans tout le pays.\n5:7 Et voici, une masse de plomb s''éleva, et il y avait une femme assise au milieu de l''épha.\n5:8 Il dit: C''est l''iniquité. Et il la repoussa dans l''épha, et il jeta sur l''ouverture la masse de plomb.\n5:9 Je levai les yeux et je regardai, et voici, deux femmes parurent. Le vent soufflait dans leurs ailes; elles avaient des ailes comme celles de la cigogne. Elles enlevèrent l''épha entre la terre et le ciel.\n5:10 Je dis à l''ange qui parlait avec moi: Où emportent-elles l''épha?\n5:11 Il me répondit: Elles vont lui bâtir une maison dans le pays de Schinear; et quand elle sera prête, il sera déposé là dans son lieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Zech.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Zechariah 5:5-11",
+          "context": {
+            "before": "5:4 Je la répands, dit l''Eternel des armées, afin qu''elle entre dans la maison du voleur et de celui qui jure faussement en mon nom, afin qu''elle y établisse sa demeure, et qu''elle la consume avec le bois et les pierres."
+          }
+        }
+      ]
+    }
+  }
+}

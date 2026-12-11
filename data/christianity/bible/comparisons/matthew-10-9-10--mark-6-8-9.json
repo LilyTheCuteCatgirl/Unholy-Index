@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-matthew-10-9-10--mark-6-8-9-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contradictory-account"],
+  "description": "Matthew’s instructions for the disciples’ journey prohibit sandals and a staff, whereas Mark permits both.",
+  "explanation": "Both passages describe instructions for the mission of the twelve disciples. Matthew includes sandals and a staff among the items not to take, while Mark specifically allows a staff and tells the disciples to wear sandals. A proposed reconciliation distinguishes acquiring additional equipment from carrying what they already possess; this distinction is not made explicit in the quoted instructions.",
+  "passages": [
+    {
+      "reference": "Matthew 10:9-10",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:9 Don’t take any gold, silver, or brass in your money belts.\n10:10 Take no bag for your journey, neither two coats, nor sandals, nor staff: for the laborer is worthy of his food.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:7 As you go, preach, saying, ‘The Kingdom of Heaven is at hand!’\n10:8 Heal the sick, cleanse the lepers, and cast out demons. Freely you received, so freely give.",
+        "after": "10:11 Into whatever city or village you enter, find out who in it is worthy, and stay there until you go on.\n10:12 As you enter into the household, greet it."
+      }
+    },
+    {
+      "reference": "Mark 6:8-9",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:8 He commanded them that they should take nothing for their journey, except a staff only: no bread, no wallet, no money in their purse,\n6:9 but to wear sandals, and not put on two tunics.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Mark.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:6 He marveled because of their unbelief. He went around the villages teaching.\n6:7 He called to himself the twelve, and began to send them out two by two; and he gave them authority over the unclean spirits.",
+        "after": "6:10 He said to them, “Wherever you enter into a house, stay there until you depart from there.\n6:11 Whoever will not receive you nor hear you, as you depart from there, shake off the dust that is under your feet for a testimony against them. Assuredly, I tell you, it will be more tolerable for Sodom and Gomorrah in the day of judgment than for that city!”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les instructions de Matthieu pour le voyage des disciples interdisent les chaussures et le bâton, tandis que Marc autorise les sandales et le bâton.",
+      "explanation": "Les deux passages rapportent les instructions données aux douze disciples pour leur mission. Matthieu inclut les chaussures et le bâton parmi les objets à ne pas prendre, tandis que Marc autorise expressément un bâton et demande aux disciples de chausser des sandales. Une tentative de conciliation distingue l’acquisition de matériel supplémentaire du port de celui que les disciples possèdent déjà ; cette distinction n’est pas explicite dans les instructions citées.",
+      "passages": [
+        {
+          "reference": "Matthieu 10:9-10",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:9 Ne prenez ni or, ni argent, ni monnaie, dans vos ceintures;\n10:10 ni sac pour le voyage, ni deux tuniques, ni souliers, ni bâton; car l''ouvrier mérite sa nourriture.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 10:9-10",
+          "context": {
+            "before": "10:7 Allez, prêchez, et dites: Le royaume des cieux est proche.\n10:8 Guérissez les malades, ressuscitez les morts, purifiez les lépreux, chassez les démons. Vous avez reçu gratuitement, donnez gratuitement.",
+            "after": "10:11 Dans quelque ville ou village que vous entriez, informez-vous s''il s''y trouve quelque homme digne de vous recevoir; et demeurez chez lui jusqu''à ce que vous partiez.\n10:12 En entrant dans la maison, saluez-la;"
+          }
+        },
+        {
+          "reference": "Marc 6:8-9",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:8 Il leur prescrivit de ne rien prendre pour le voyage, si ce n''est un bâton; de n''avoir ni pain, ni sac, ni monnaie dans la ceinture;\n6:9 de chausser des sandales, et de ne pas revêtir deux tuniques.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Mark.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 6:8-9",
+          "context": {
+            "before": "6:6 Et il s''étonnait de leur incrédulité. Jésus parcourait les villages d''alentour, en enseignant.\n6:7 Alors il appela les douze, et il commença à les envoyer deux à deux, en leur donnant pouvoir sur les esprits impurs.",
+            "after": "6:10 Puis il leur dit: Dans quelque maison que vous entriez, restez-y jusqu''à ce que vous partiez de ce lieu.\n6:11 Et, s''il y a quelque part des gens qui ne vous reçoivent ni ne vous écoutent, retirez-vous de là, et secouez la poussière de vos pieds, afin que cela leur serve de témoignage."
+          }
+        }
+      ]
+    }
+  }
+}

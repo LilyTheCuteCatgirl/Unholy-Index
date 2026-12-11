@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-revelation-10-8-11-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes a vision of the narrator eating an angel's little book, sweet in his mouth but bitter in his stomach.",
+  "passages": [
+    {
+      "reference": "Revelation 10:8-11",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:8 The voice which I heard from heaven, again speaking with me, said, “Go, take the book which is open in the hand of the angel who stands on the sea and on the land.”\n10:9 I went to the angel, telling him to give me the little book. He said to me, “Take it and eat it. It will make your stomach bitter, but in your mouth it will be as sweet as honey.”\n10:10 I took the little book out of the angel’s hand, and ate it. It was as sweet as honey in my mouth. When I had eaten it, my stomach was made bitter.\n10:11 They told me, “You must prophesy again over many peoples, nations, languages, and kings.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:7 but in the days of the voice of the seventh angel, when he is about to sound, then the mystery of God is finished, as he declared to his servants the prophets."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit une vision où le narrateur avale le petit livre d'un ange, doux dans sa bouche mais amer dans ses entrailles.",
+      "passages": [
+        {
+          "reference": "Apocalypse 10:8-11",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:8 Et la voix, que j''avais entendue du ciel, me parla de nouveau, et dit: Va, prends le petit livre ouvert dans la main de l''ange qui se tient debout sur la mer et sur la terre.\n10:9 Et j''allai vers l''ange, en lui disant de me donner le petit livre. Et il me dit: Prends-le, et avale-le; il sera amer à tes entrailles, mais dans ta bouche il sera doux comme du miel.\n10:10 Je pris le petit livre de la main de l''ange, et je l''avalai; il fut dans ma bouche doux comme du miel, mais quand je l''eus avalé, mes entrailles furent remplies d''amertume.\n10:11 Puis on me dit: Il faut que tu prophétises de nouveau sur beaucoup de peuples, de nations, de langues, et de rois.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 10:8-11",
+          "context": {
+            "before": "10:7 mais qu''aux jours de la voix du septième ange, quand il sonnerait de la trompette, le mystère de Dieu s''accomplirait, comme il l''a annoncé à ses serviteurs, les prophètes."
+          }
+        }
+      ]
+    }
+  }
+}

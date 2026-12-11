@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-mark-1-21-28-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Jesus commanding an unclean spirit to leave a man in a synagogue, after which the man convulses and the spirit departs.",
+  "passages": [
+    {
+      "reference": "Mark 1:21-28",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:21 They went into Capernaum, and immediately on the Sabbath day he entered into the synagogue and taught.\n1:22 They were astonished at his teaching, for he taught them as having authority, and not as the scribes.\n1:23 Immediately there was in their synagogue a man with an unclean spirit, and he cried out,\n1:24 saying, “Ha! What do we have to do with you, Jesus, you Nazarene? Have you come to destroy us? I know who you are: the Holy One of God!”\n1:25 Jesus rebuked him, saying, “Be quiet, and come out of him!”\n1:26 The unclean spirit, convulsing him and crying with a loud voice, came out of him.\n1:27 They were all amazed, so that they questioned among themselves, saying, “What is this? A new teaching? For with authority he commands even the unclean spirits, and they obey him!”\n1:28 The report of him went out immediately everywhere into all the region of Galilee and its surrounding area.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Mark.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:20 Immediately he called them, and they left their father, Zebedee, in the boat with the hired servants, and went after him.",
+        "after": "1:29 Immediately, when they had come out of the synagogue, they came into the house of Simon and Andrew, with James and John."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus ordonne à un esprit impur de quitter un homme dans une synagogue, après quoi l'homme est secoué de convulsions et l'esprit sort.",
+      "passages": [
+        {
+          "reference": "Marc 1:21-28",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:21 Ils se rendirent à Capernaüm. Et, le jour du sabbat, Jésus entra d''abord dans la synagogue, et il enseigna.\n1:22 Ils étaient frappés de sa doctrine; car il enseignait comme ayant autorité, et non pas comme les scribes.\n1:23 Il se trouva dans leur synagogue un homme qui avait un esprit impur, et qui s''écria:\n1:24 Qu''y a-t-il entre nous et toi, Jésus de Nazareth? Tu es venu pour nous perdre. Je sais qui tu es: le Saint de Dieu.\n1:25 Jésus le menaça, disant: Tais-toi, et sors de cet homme.\n1:26 Et l''esprit impur sortit de cet homme, en l''agitant avec violence, et en poussant un grand cri.\n1:27 Tous furent saisis de stupéfaction, de sorte qu''ils se demandaient les uns aux autres: Qu''est-ce que ceci? Une nouvelle doctrine! Il commande avec autorité même aux esprits impurs, et ils lui obéissent!\n1:28 Et sa renommée se répandit aussitôt dans tous les lieux environnants de la Galilée.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Mark.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 1:21-28",
+          "context": {
+            "before": "1:20 Aussitôt, il les appela; et, laissant leur père Zébédée dans la barque avec les ouvriers, ils le suivirent.",
+            "after": "1:29 En sortant de la synagogue, ils se rendirent avec Jacques et Jean à la maison de Simon et d''André."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "christianity-bible-acts-9-7--acts-22-9-contradiction",
+  "type": "contradiction",
+  "religion": "christianity",
+  "categories": ["contradictory-account"],
+  "description": "The accounts of Saul’s encounter with Jesus describe differently what his companions heard.",
+  "explanation": "The French translation states that the companions heard the voice in Acts 9:7 but did not hear it in Acts 22:9. The WEB instead distinguishes hearing the sound from understanding the voice, a possible reconciliation of the Greek expressions. The difference is therefore translation-sensitive, rather than an unambiguous contradiction in both editions.",
+  "passages": [
+    {
+      "reference": "Acts 9:7",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "The men who traveled with him stood speechless, hearing the sound, but seeing no one.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:5 He said, “Who are you, Lord?” The Lord said, “I am Jesus, whom you are persecuting.\n9:6 But rise up and enter into the city, then you will be told what you must do.”",
+        "after": "9:8 Saul arose from the ground, and when his eyes were opened, he saw no one. They led him by the hand and brought him into Damascus.\n9:9 He was without sight for three days, and neither ate nor drank."
+      }
+    },
+    {
+      "reference": "Acts 22:9",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "“Those who were with me indeed saw the light and were afraid, but they didn’t understand the voice of him who spoke to me.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22:7 I fell to the ground and heard a voice saying to me, ‘Saul, Saul, why are you persecuting me?’\n22:8 I answered, ‘Who are you, Lord?’ He said to me, ‘I am Jesus of Nazareth, whom you persecute.’",
+        "after": "22:10 I said, ‘What shall I do, Lord?’ The Lord said to me, ‘Arise, and go into Damascus. There you will be told about all things which are appointed for you to do.’\n22:11 When I couldn’t see for the glory of that light, being led by the hand of those who were with me, I came into Damascus."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les récits de la rencontre de Saul avec Jésus décrivent différemment ce que ses compagnons ont entendu.",
+      "explanation": "La traduction française affirme que les compagnons entendaient la voix en Actes 9:7, mais qu’ils ne l’entendirent pas en Actes 22:9. La WEB distingue en revanche le fait d’entendre un son de celui de comprendre la voix, ce qui constitue une interprétation possible des expressions grecques. L’écart dépend donc de la traduction et ne constitue pas une contradiction incontestable dans les deux éditions.",
+      "passages": [
+        {
+          "reference": "Actes 9:7",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Les hommes qui l''accompagnaient demeurèrent stupéfaits; ils entendaient bien la voix, mais ils ne voyaient personne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 9:7",
+          "context": {
+            "before": "9:5 Il répondit: Qui es-tu, Seigneur? Et le Seigneur dit: Je suis Jésus que tu persécutes. Il te serait dur de regimber contre les aiguillons.\n9:6 Tremblant et saisi d''effroi, il dit: Seigneur, que veux-tu que je fasse? Et le Seigneur lui dit: Lève-toi, entre dans la ville, et on te dira ce que tu dois faire.",
+            "after": "9:8 Saul se releva de terre, et, quoique ses yeux fussent ouverts, il ne voyait rien; on le prit par la main, et on le conduisit à Damas.\n9:9 Il resta trois jours sans voir, et il ne mangea ni ne but."
+          }
+        },
+        {
+          "reference": "Actes 22:9",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "Ceux qui étaient avec moi virent bien la lumière, mais ils n''entendirent pas la voix de celui qui parlait.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 22:9",
+          "context": {
+            "before": "22:7 Je tombai par terre, et j''entendis une voix qui me disait: Saul, Saul, pourquoi me persécutes-tu?\n22:8 Je répondis: Qui es-tu, Seigneur? Et il me dit: Je suis Jésus de Nazareth, que tu persécutes.",
+            "after": "22:10 Alors je dis: Que ferai-je, Seigneur? Et le Seigneur me dit: Lève-toi, va à Damas, et là on te dira tout ce que tu dois faire.\n22:11 Comme je ne voyais rien, à cause de l''éclat de cette lumière, ceux qui étaient avec moi me prirent par la main, et j''arrivai à Damas."
+          }
+        }
+      ]
+    }
+  }
+}

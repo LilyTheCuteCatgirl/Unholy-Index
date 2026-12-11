@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-john-20-24-29-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports the resurrected Jesus appearing among his disciples despite closed doors and offering Thomas the opportunity to examine his wounds.",
+  "passages": [
+    {
+      "reference": "John 20:24-29",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:24 But Thomas, one of the twelve, called Didymus, wasn’t with them when Jesus came.\n20:25 The other disciples therefore said to him, “We have seen the Lord!” But he said to them, “Unless I see in his hands the print of the nails, put my finger into the print of the nails, and put my hand into his side, I will not believe.”\n20:26 After eight days, again his disciples were inside and Thomas was with them. Jesus came, the doors being locked, and stood in the middle, and said, “Peace be to you.”\n20:27 Then he said to Thomas, “Reach here your finger, and see my hands. Reach here your hand, and put it into my side. Don’t be unbelieving, but believing.”\n20:28 Thomas answered him, “My Lord and my God!”\n20:29 Jesus said to him, “Because you have seen me, you have believed. Blessed are those who have not seen and have believed.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/John.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:23 If you forgive anyone’s sins, they have been forgiven them. If you retain anyone’s sins, they have been retained.”",
+        "after": "20:30 Therefore Jesus did many other signs in the presence of his disciples, which are not written in this book;"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus ressuscité apparaît au milieu de ses disciples malgré les portes fermées et propose à Thomas d'examiner ses blessures.",
+      "passages": [
+        {
+          "reference": "Jean 20:24-29",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:24 Thomas, appelé Didyme, l''un des douze, n''était pas avec eux lorsque Jésus vint.\n20:25 Les autres disciples lui dirent donc: Nous avons vu le Seigneur. Mais il leur dit: Si je ne vois dans ses mains la marque des clous, et si je ne mets mon doigt dans la marque des clous, et si je ne mets ma main dans son côté, je ne croirai point.\n20:26 Huit jours après, les disciples de Jésus étaient de nouveau dans la maison, et Thomas se trouvait avec eux. Jésus vint, les portes étant fermées, se présenta au milieu d''eux, et dit: La paix soit avec vous!\n20:27 Puis il dit à Thomas: Avance ici ton doigt, et regarde mes mains; avance aussi ta main, et mets-la dans mon côté; et ne sois pas incrédule, mais crois.\n20:28 Thomas lui répondit: Mon Seigneur et mon Dieu!\n20:29 Jésus lui dit: Parce que tu m''as vu, tu as cru. Heureux ceux qui n''ont pas vu, et qui ont cru!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/John.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 20:24-29",
+          "context": {
+            "before": "20:23 Ceux à qui vous pardonnerez les péchés, ils leur seront pardonnés; et ceux à qui vous les retiendrez, ils leur seront retenus.",
+            "after": "20:30 Jésus a fait encore, en présence de ses disciples, beaucoup d''autres miracles, qui ne sont pas écrits dans ce livre."
+          }
+        }
+      ]
+    }
+  }
+}

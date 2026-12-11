@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-luke-13-10-17-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Jesus instantly enabling a woman to stand upright after eighteen years of infirmity, which he attributes to Satan's bondage.",
+  "passages": [
+    {
+      "reference": "Luke 13:10-17",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13:10 He was teaching in one of the synagogues on the Sabbath day.\n13:11 Behold, there was a woman who had a spirit of infirmity eighteen years. She was bent over and could in no way straighten herself up.\n13:12 When Jesus saw her, he called her and said to her, “Woman, you are freed from your infirmity.”\n13:13 He laid his hands on her, and immediately she stood up straight and glorified God.\n13:14 The ruler of the synagogue, being indignant because Jesus had healed on the Sabbath, said to the multitude, “There are six days in which men ought to work. Therefore come on those days and be healed, and not on the Sabbath day!”\n13:15 Therefore the Lord answered him, “You hypocrites! Doesn’t each one of you free his ox or his donkey from the stall on the Sabbath and lead him away to water?\n13:16 Ought not this woman, being a daughter of Abraham whom Satan had bound eighteen long years, be freed from this bondage on the Sabbath day?”\n13:17 As he said these things, all his adversaries were disappointed; and all the multitude rejoiced for all the glorious things that were done by him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Luke.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13:9 If it bears fruit, fine; but if not, after that, you can cut it down.’”",
+        "after": "13:18 He said, “What is God’s Kingdom like? To what shall I compare it?"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus permet instantanément à une femme de se redresser après dix-huit ans d'infirmité, qu'il attribue à l'emprise de Satan.",
+      "passages": [
+        {
+          "reference": "Luc 13:10-17",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13:10 Jésus enseignait dans une des synagogues, le jour du sabbat.\n13:11 Et voici, il y avait là une femme possédée d''un esprit qui la rendait infirme depuis dix-huit ans; elle était courbée, et ne pouvait pas du tout se redresser.\n13:12 Lorsqu''il la vit, Jésus lui adressa la parole, et lui dit: Femme, tu es délivrée de ton infirmité.\n13:13 Et il lui imposa les mains. A l''instant elle se redressa, et glorifia Dieu.\n13:14 Mais le chef de la synagogue, indigné de ce que Jésus avait opéré cette guérison un jour de sabbat, dit à la foule: Il y a six jours pour travailler; venez donc vous faire guérir ces jours-là, et non pas le jour du sabbat.\n13:15 Hypocrites! lui répondit le Seigneur, est-ce que chacun de vous, le jour du sabbat, ne détache pas de la crèche son boeuf ou son âne, pour le mener boire?\n13:16 Et cette femme, qui est une fille d''Abraham, et que Satan tenait liée depuis dix-huit ans, ne fallait-il pas la délivrer de cette chaîne le jour du sabbat?\n13:17 Tandis qu''il parlait ainsi, tous ses adversaires étaient confus, et la foule se réjouissait de toutes les choses glorieuses qu''il faisait.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Luke.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 13:10-17",
+          "context": {
+            "before": "13:9 Peut-être à l''avenir donnera-t-il du fruit; sinon, tu le couperas.",
+            "after": "13:18 Il dit encore: A quoi le royaume de Dieu est-il semblable, et à quoi le comparerai-je?"
+          }
+        }
+      ]
+    }
+  }
+}

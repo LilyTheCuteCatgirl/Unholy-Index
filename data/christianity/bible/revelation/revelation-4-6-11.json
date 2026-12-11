@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-revelation-4-6-11-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes a heavenly vision of four living creatures with six wings and many eyes continually worshipping God around his throne.",
+  "passages": [
+    {
+      "reference": "Revelation 4:6-11",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:6 Before the throne was something like a sea of glass, similar to crystal. In the middle of the throne, and around the throne were four living creatures full of eyes before and behind.\n4:7 The first creature was like a lion, the second creature like a calf, the third creature had a face like a man, and the fourth was like a flying eagle.\n4:8 The four living creatures, each one of them having six wings, are full of eyes around and within. They have no rest day and night, saying, “Holy, holy, holy is the Lord God, the Almighty, who was and who is and who is to come!”\n4:9 When the living creatures give glory, honor, and thanks to him who sits on the throne, to him who lives forever and ever,\n4:10 the twenty-four elders fall down before him who sits on the throne and worship him who lives forever and ever, and throw their crowns before the throne, saying,\n4:11 “Worthy are you, our Lord and God, the Holy One, to receive the glory, the honor, and the power, for you created all things, and because of your desire they existed and were created!”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:5 Out of the throne proceed lightnings, sounds, and thunders. There were seven lamps of fire burning before his throne, which are the seven Spirits of God."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit une vision céleste de quatre êtres vivants dotés de six ailes et de nombreux yeux, adorant Dieu sans cesse autour de son trône.",
+      "passages": [
+        {
+          "reference": "Apocalypse 4:6-11",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:6 Il y a encore devant le trône comme une mer de verre, semblable à du cristal. Au milieu du trône et autour du trône, il y a quatre êtres vivants remplis d''yeux devant et derrière.\n4:7 Le premier être vivant est semblable à un lion, le second être vivant est semblable à un veau, le troisième être vivant a la face d''un homme, et le quatrième être vivant est semblable à un aigle qui vole.\n4:8 Les quatre êtres vivants ont chacun six ailes, et ils sont remplis d''yeux tout autour et au dedans. Ils ne cessent de dire jour et nuit: Saint, saint, saint est le Seigneur Dieu, le Tout-Puissant, qui était, qui est, et qui vient!\n4:9 Quand les êtres vivants rendent gloire et honneur et actions de grâces à celui qui est assis sur le trône, à celui qui vit aux siècles des siècles,\n4:10 les vingt-quatre vieillards se prosternent devant celui qui est assis sur le trône, et ils adorent celui qui vit aux siècles des siècles, et ils jettent leurs couronnes devant le trône, en disant:\n4:11 Tu es digne, notre Seigneur et notre Dieu, de recevoir la gloire et l''honneur et la puissance; car tu as créé toutes choses, et c''est par ta volonté qu''elles existent et qu''elles ont été créées.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 4:6-11",
+          "context": {
+            "before": "4:5 Du trône sortent des éclairs, des voix et des tonnerres. Devant le trône brûlent sept lampes ardentes, qui sont les sept esprits de Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

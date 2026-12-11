@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-28-3-9-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Paul suffering no harm when a viper attaches itself to his hand and subsequently healing sick people through prayer and laying on of hands.",
+  "passages": [
+    {
+      "reference": "Acts 28:3-9",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "28:3 But when Paul had gathered a bundle of sticks and laid them on the fire, a viper came out because of the heat and fastened on his hand.\n28:4 When the natives saw the creature hanging from his hand, they said to one another, “No doubt this man is a murderer, whom, though he has escaped from the sea, yet Justice has not allowed to live.”\n28:5 However he shook off the creature into the fire, and wasn’t harmed.\n28:6 But they expected that he would have swollen or fallen down dead suddenly, but when they watched for a long time and saw nothing bad happen to him, they changed their minds and said that he was a god.\n28:7 Now in the neighborhood of that place were lands belonging to the chief man of the island, named Publius, who received us and courteously entertained us for three days.\n28:8 The father of Publius lay sick of fever and dysentery. Paul entered in to him, prayed, and laying his hands on him, healed him.\n28:9 Then when this was done, the rest also who had diseases in the island came and were cured.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "28:2 The natives showed us uncommon kindness; for they kindled a fire and received us all, because of the present rain and because of the cold.",
+        "after": "28:10 They also honored us with many honors; and when we sailed, they put on board the things that we needed."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Paul ne subit aucun mal lorsqu'une vipère s'attache à sa main, puis guérit des malades par la prière et l'imposition des mains.",
+      "passages": [
+        {
+          "reference": "Actes 28:3-9",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "28:3 Paul ayant ramassé un tas de broussailles et l''ayant mis au feu, une vipère en sortit par l''effet de la chaleur et s''attacha à sa main.\n28:4 Quand les barbares virent l''animal suspendu à sa main, ils se dirent les uns aux autres: Assurément cet homme est un meurtrier, puisque la Justice n''a pas voulu le laisser vivre, après qu''il a été sauvé de la mer.\n28:5 Paul secoua l''animal dans le feu, et ne ressentit aucun mal.\n28:6 Ces gens s''attendaient à le voir enfler ou tomber mort subitement; mais, après avoir longtemps attendu, voyant qu''il ne lui arrivait aucun mal, ils changèrent d''avis et dirent que c''était un dieu.\n28:7 Il y avait, dans les environs, des terres appartenant au principal personnage de l''île, nommé Publius, qui nous reçut et nous logea pendant trois jours de la manière la plus amicale.\n28:8 Le père de Publius était alors au lit, malade de la fièvre et de la dysenterie; Paul, s''étant rendu vers lui, pria, lui imposa les mains, et le guérit.\n28:9 Là-dessus, vinrent les autres malades de l''île, et ils furent guéris.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 28:3-9",
+          "context": {
+            "before": "28:2 Les barbares nous témoignèrent une bienveillance peu commune; ils nous recueillirent tous auprès d''un grand feu, qu''ils avaient allumé parce que la pluie tombait et qu''il faisait grand froid.",
+            "after": "28:10 On nous rendit de grands honneurs, et, à notre départ, on nous fournit les choses dont nous avions besoin."
+          }
+        }
+      ]
+    }
+  }
+}

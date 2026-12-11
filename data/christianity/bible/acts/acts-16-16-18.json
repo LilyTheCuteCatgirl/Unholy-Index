@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-16-16-18-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports a girl described as having a spirit of divination losing that spirit when Paul commands it to leave in Jesus's name.",
+  "passages": [
+    {
+      "reference": "Acts 16:16-18",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:16 As we were going to prayer, a certain girl having a spirit of divination met us, who brought her masters much gain by fortune telling.\n16:17 Following Paul and us, she cried out, “These men are servants of the Most High God, who proclaim to us a way of salvation!”\n16:18 She was doing this for many days. But Paul, becoming greatly annoyed, turned and said to the spirit, “I command you in the name of Jesus Christ to come out of her!” It came out that very hour.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16:15 When she and her household were baptized, she begged us, saying, “If you have judged me to be faithful to the Lord, come into my house and stay.” So she persuaded us.",
+        "after": "16:19 But when her masters saw that the hope of their gain was gone, they seized Paul and Silas and dragged them into the marketplace before the rulers."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'une servante décrite comme ayant un esprit de divination en est délivrée lorsque Paul ordonne à cet esprit de sortir au nom de Jésus.",
+      "passages": [
+        {
+          "reference": "Actes 16:16-18",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:16 Comme nous allions au lieu de prière, une servante qui avait un esprit de Python, et qui, en devinant, procurait un grand profit à ses maîtres, vint au-devant de nous,\n16:17 et se mit à nous suivre, Paul et nous. Elle criait: Ces hommes sont les serviteurs du Dieu Très-Haut, et ils vous annoncent la voie du salut.\n16:18 Elle fit cela pendant plusieurs jours. Paul fatigué se retourna, et dit à l''esprit: Je t''ordonne, au nom de Jésus-Christ, de sortir d''elle. Et il sortit à l''heure même.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 16:16-18",
+          "context": {
+            "before": "16:15 Lorsqu''elle eut été baptisée, avec sa famille, elle nous fit cette demande: Si vous me jugez fidèle au Seigneur, entrez dans ma maison, et demeurez-y. Et elle nous pressa par ses instances.",
+            "after": "16:19 Les maîtres de la servante, voyant disparaître l''espoir de leur gain, se saisirent de Paul et de Silas, et les traînèrent sur la place publique devant les magistrats."
+          }
+        }
+      ]
+    }
+  }
+}

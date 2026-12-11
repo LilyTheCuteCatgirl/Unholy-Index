@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-24-9-11-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes Moses, Aaron and other Israelite leaders seeing God, with a sapphire-like pavement beneath his feet.",
+  "passages": [
+    {
+      "reference": "Exodus 24:9-11",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24:9 Then Moses, Aaron, Nadab, Abihu, and seventy of the elders of Israel went up.\n24:10 They saw the God of Israel. Under his feet was like a paved work of sapphire stone, like the skies for clearness.\n24:11 He didn’t lay his hand on the nobles of the children of Israel. They saw God, and ate and drank.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "24:7 He took the book of the covenant and read it in the hearing of the people, and they said, “We will do all that the LORD has said, and be obedient.”\n24:8 Moses took the blood, and sprinkled it on the people, and said, “Look, this is the blood of the covenant, which the LORD has made with you concerning all these words.”",
+        "after": "24:12 The LORD said to Moses, “Come up to me on the mountain, and stay here, and I will give you the stone tablets with the law and the commands that I have written, that you may teach them.”\n24:13 Moses rose up with Joshua, his servant, and Moses went up onto God’s Mountain."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Moïse, Aaron et d'autres responsables israélites voyant Dieu, avec sous ses pieds un pavé semblable au saphir.",
+      "passages": [
+        {
+          "reference": "Exode 24:9-11",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24:9 Moïse monta avec Aaron, Nadab et Abihu, et soixante-dix anciens d''Israël.\n24:10 Ils virent le Dieu d''Israël; sous ses pieds, c''était comme un ouvrage de saphir transparent, comme le ciel lui-même dans sa pureté.\n24:11 Il n''étendit point sa main sur l''élite des enfants d''Israël. Ils virent Dieu, et ils mangèrent et burent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 24:9-11",
+          "context": {
+            "before": "24:7 Il prit le livre de l''alliance, et le lut en présence du peuple; ils dirent: Nous ferons tout ce que l''Eternel a dit, et nous obéirons.\n24:8 Moïse prit le sang, et il le répandit sur le peuple, en disant: Voici le sang de l''alliance que l''Eternel a faite avec vous selon toutes ces paroles.",
+            "after": "24:12 L''Eternel dit à Moïse: Monte vers moi sur la montagne, et reste là; je te donnerai des tables de pierre, la loi et les ordonnances que j''ai écrites pour leur instruction.\n24:13 Moïse se leva, avec Josué qui le servait, et Moïse monta sur la montagne de Dieu."
+          }
+        }
+      ]
+    }
+  }
+}

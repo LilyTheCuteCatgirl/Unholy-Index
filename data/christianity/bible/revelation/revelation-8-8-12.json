@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-revelation-8-8-12-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes visionary disasters in which a third of the sea turns to blood, waters become bitter, and a third of the heavenly lights are darkened.",
+  "passages": [
+    {
+      "reference": "Revelation 8:8-12",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:8 The second angel sounded, and something like a great burning mountain was thrown into the sea. One third of the sea became blood,\n8:9 and one third of the living creatures which were in the sea died. One third of the ships were destroyed.\n8:10 The third angel sounded, and a great star fell from the sky, burning like a torch, and it fell on one third of the rivers, and on the springs of water.\n8:11 The name of the star is “Wormwood.” One third of the waters became wormwood. Many people died from the waters, because they were made bitter.\n8:12 The fourth angel sounded, and one third of the sun was struck, and one third of the moon, and one third of the stars, so that one third of them would be darkened; and the day wouldn’t shine for one third of it, and the night in the same way.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:7 The first sounded, and there followed hail and fire, mixed with blood, and they were thrown to the earth. One third of the earth was burned up, and one third of the trees were burned up, and all green grass was burned up.",
+        "after": "8:13 I saw, and I heard an eagle, flying in mid heaven, saying with a loud voice, “Woe! Woe! Woe to those who dwell on the earth, because of the other blasts of the trumpets of the three angels, who are yet to sound!”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit des catastrophes dans une vision où le tiers de la mer devient du sang, les eaux deviennent amères et le tiers des astres s'obscurcit.",
+      "passages": [
+        {
+          "reference": "Apocalypse 8:8-12",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:8 Le second ange sonna de la trompette. Et quelque chose comme une grande montagne embrasée par le feu fut jeté dans la mer; et le tiers de la mer devint du sang,\n8:9 et le tiers des créatures qui étaient dans la mer et qui avaient vie mourut, et le tiers des navires périt.\n8:10 Le troisième ange sonna de la trompette. Et il tomba du ciel une grande étoile ardente comme un flambeau; et elle tomba sur le tiers des fleuves et sur les sources des eaux.\n8:11 Le nom de cette étoile est Absinthe; et le tiers des eaux fut changé en absinthe, et beaucoup d''hommes moururent par les eaux, parce qu''elles étaient devenues amères.\n8:12 Le quatrième ange sonna de la trompette. Et le tiers du soleil fut frappé, et le tiers de la lune, et le tiers des étoiles, afin que le tiers en fût obscurci, et que le jour perdît un tiers de sa clarté, et la nuit de même.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 8:8-12",
+          "context": {
+            "before": "8:7 Le premier sonna de la trompette. Et il y eut de la grêle et du feu mêlés de sang, qui furent jetés sur la terre; et le tiers de la terre fut brûlé, et le tiers des arbres fut brûlé, et toute herbe verte fut brûlée.",
+            "after": "8:13 Je regardai, et j''entendis un aigle qui volait au milieu du ciel, disant d''une voix forte: Malheur, malheur, malheur aux habitants de la terre, à cause des autres sons de la trompette des trois anges qui vont sonner!"
+          }
+        }
+      ]
+    }
+  }
+}

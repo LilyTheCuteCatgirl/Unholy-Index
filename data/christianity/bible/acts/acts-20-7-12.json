@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-20-7-12-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Eutychus being picked up dead after a fall, then being brought back alive after Paul embraces him and says his life is in him.",
+  "passages": [
+    {
+      "reference": "Acts 20:7-12",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:7 On the first day of the week, when the disciples were gathered together to break bread, Paul talked with them, intending to depart on the next day; and continued his speech until midnight.\n20:8 There were many lights in the upper room where we were gathered together.\n20:9 A certain young man named Eutychus sat in the window, weighed down with deep sleep. As Paul spoke still longer, being weighed down by his sleep, he fell down from the third floor and was taken up dead.\n20:10 Paul went down and fell upon him, and embracing him said, “Don’t be troubled, for his life is in him.”\n20:11 When he had gone up, had broken bread and eaten, and had talked with them a long while, even until break of day, he departed.\n20:12 They brought the boy in alive, and were greatly comforted.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:6 We sailed away from Philippi after the days of Unleavened Bread, and came to them at Troas in five days, where we stayed seven days.",
+        "after": "20:13 But we, going ahead to the ship, set sail for Assos, intending to take Paul aboard there; for he had so arranged, intending himself to go by land."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'Eutychus est relevé mort après une chute, puis ramené vivant après que Paul l'a pris dans ses bras et déclaré que son âme était en lui.",
+      "passages": [
+        {
+          "reference": "Actes 20:7-12",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:7 Le premier jour de la semaine, nous étions réunis pour rompre le pain. Paul, qui devait partir le lendemain, s''entretenait avec les disciples, et il prolongea son discours jusqu''à minuit.\n20:8 Il y avait beaucoup de lampes dans la chambre haute où nous étions assemblés.\n20:9 Or, un jeune homme nommé Eutychus, qui était assis sur la fenêtre, s''endormit profondément pendant le long discours de Paul; entraîné par le sommeil, il tomba du troisième étage en bas, et il fut relevé mort.\n20:10 Mais Paul, étant descendu, se pencha sur lui et le prit dans ses bras, en disant: Ne vous troublez pas, car son âme est en lui.\n20:11 Quand il fut remonté, il rompit le pain et mangea, et il parla longtemps encore jusqu''au jour. Après quoi il partit.\n20:12 Le jeune homme fut ramené vivant, et ce fut le sujet d''une grande consolation.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 20:7-12",
+          "context": {
+            "before": "20:6 Pour nous, après les jours des pains sans levain, nous nous embarquâmes à Philippes, et, au bout de cinq jours, nous les rejoignîmes à Troas, où nous passâmes sept jours.",
+            "after": "20:13 Pour nous, nous précédâmes Paul sur le navire, et nous fîmes voile pour Assos, où nous étions convenus de le reprendre, parce qu''il devait faire la route à pied."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-19-11-16-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports illnesses and evil spirits departing through cloths that touched Paul, and describes an evil spirit speaking to unsuccessful exorcists.",
+  "passages": [
+    {
+      "reference": "Acts 19:11-16",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:11 God worked special miracles by the hands of Paul,\n19:12 so that even handkerchiefs or aprons were carried away from his body to the sick, and the diseases departed from them, and the evil spirits went out.\n19:13 But some of the itinerant Jews, exorcists, took on themselves to invoke over those who had the evil spirits the name of the Lord Jesus, saying, “We adjure you by Jesus whom Paul preaches.”\n19:14 There were seven sons of one Sceva, a Jewish chief priest, who did this.\n19:15 The evil spirit answered, “Jesus I know, and Paul I know, but who are you?”\n19:16 The man in whom the evil spirit was leaped on them, overpowered them, and prevailed against them, so that they fled out of that house naked and wounded.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:10 This continued for two years, so that all those who lived in Asia heard the word of the Lord Jesus, both Jews and Greeks.",
+        "after": "19:17 This became known to all, both Jews and Greeks, who lived at Ephesus. Fear fell on them all, and the name of the Lord Jesus was magnified."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que des maladies et des esprits malins disparaissent au contact de linges ayant touché Paul, et décrit un esprit malin parlant à des exorcistes qui échouent.",
+      "passages": [
+        {
+          "reference": "Actes 19:11-16",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:11 Et Dieu faisait des miracles extraordinaires par les mains de Paul,\n19:12 au point qu''on appliquait sur les malades des linges ou des mouchoirs qui avaient touché son corps, et les maladies les quittaient, et les esprits malins sortaient.\n19:13 Quelques exorcistes juifs ambulants essayèrent d''invoquer sur ceux qui avaient des esprits malins le nom du Seigneur Jésus, en disant: Je vous conjure par Jésus que Paul prêche!\n19:14 Ceux qui faisaient cela étaient sept fils de Scéva, Juif, l''un des principaux sacrificateurs.\n19:15 L''esprit malin leur répondit: Je connais Jésus, et je sais qui est Paul; mais vous, qui êtes-vous?\n19:16 Et l''homme dans lequel était l''esprit malin s''élança sur eux, se rendit maître de tous deux, et les maltraita de telle sorte qu''ils s''enfuirent de cette maison nus et blessés.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 19:11-16",
+          "context": {
+            "before": "19:10 Cela dura deux ans, de sorte que tous ceux qui habitaient l''Asie, Juifs et Grecs, entendirent la parole du Seigneur.",
+            "after": "19:17 Cela fut connu de tous les Juifs et de tous les Grecs qui demeuraient à Ephèse, et la crainte s''empara d''eux tous, et le nom du Seigneur Jésus était glorifié."
+          }
+        }
+      ]
+    }
+  }
+}

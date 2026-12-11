@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-genesis-3-22-24-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes a tree whose fruit could confer eternal life, guarded by cherubim and a flaming sword.",
+  "passages": [
+    {
+      "reference": "Genesis 3:22-24",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:22 The LORD God said, “Behold, the man has become like one of us, knowing good and evil. Now, lest he reach out his hand, and also take of the tree of life, and eat, and live forever—”\n3:23 Therefore the LORD God sent him out from the garden of Eden, to till the ground from which he was taken.\n3:24 So he drove out the man; and he placed cherubim at the east of the garden of Eden, and a flaming sword which turned every way, to guard the way to the tree of life.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:20 The man called his wife Eve because she would be the mother of all the living.\n3:21 The LORD God made garments of animal skins for Adam and for his wife, and clothed them."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit un arbre dont le fruit pourrait conférer la vie éternelle, gardé par des chérubins et une épée flamboyante.",
+      "passages": [
+        {
+          "reference": "Genèse 3:22-24",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:22 L''Eternel Dieu dit: Voici, l''homme est devenu comme l''un de nous, pour la connaissance du bien et du mal. Empêchons-le maintenant d''avancer sa main, de prendre de l''arbre de vie, d''en manger, et de vivre éternellement.\n3:23 Et l''Eternel Dieu le chassa du jardin d''Eden, pour qu''il cultivât la terre, d''où il avait été pris.\n3:24 C''est ainsi qu''il chassa Adam; et il mit à l''orient du jardin d''Eden les chérubins qui agitent une épée flamboyante, pour garder le chemin de l''arbre de vie.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 3:22-24",
+          "context": {
+            "before": "3:20 Adam donna à sa femme le nom d''Eve: car elle a été la mère de tous les vivants.\n3:21 L''Eternel Dieu fit à Adam et à sa femme des habits de peau, et il les en revêtit."
+          }
+        }
+      ]
+    }
+  }
+}

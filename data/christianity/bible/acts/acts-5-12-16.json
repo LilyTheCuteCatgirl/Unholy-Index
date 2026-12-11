@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-5-12-16-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports widespread miraculous healings by the apostles, including people hoping that Peter's shadow would fall on the sick.",
+  "passages": [
+    {
+      "reference": "Acts 5:12-16",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:12 By the hands of the apostles many signs and wonders were done among the people. They were all with one accord in Solomon’s porch.\n5:13 None of the rest dared to join them; however, the people honored them.\n5:14 More believers were added to the Lord, multitudes of both men and women.\n5:15 They even carried out the sick into the streets and laid them on cots and mattresses, so that as Peter came by, at least his shadow might overshadow some of them.\n5:16 The multitude also came together from the cities around Jerusalem, bringing sick people and those who were tormented by unclean spirits; and they were all healed.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:11 Great fear came on the whole assembly, and on all who heard these things.",
+        "after": "5:17 But the high priest rose up, and all those who were with him (which is the sect of the Sadducees), and they were filled with jealousy"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte de nombreuses guérisons miraculeuses par les apôtres, certains espérant que l'ombre de Pierre passe sur les malades.",
+      "passages": [
+        {
+          "reference": "Actes 5:12-16",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:12 Beaucoup de miracles et de prodiges se faisaient au milieu du peuple par les mains des apôtres. Ils se tenaient tous ensemble au portique de Salomon,\n5:13 et aucun des autres n''osait se joindre à eux; mais le peuple les louait hautement.\n5:14 Le nombre de ceux qui croyaient au Seigneur, hommes et femmes, s''augmentait de plus en plus;\n5:15 en sorte qu''on apportait les malades dans les rues et qu''on les plaçait sur des lits et des couchettes, afin que, lorsque Pierre passerait, son ombre au moins couvrît quelqu''un d''eux.\n5:16 La multitude accourait aussi des villes voisines à Jérusalem, amenant des malades et des gens tourmentés par des esprits impurs; et tous étaient guéris.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 5:12-16",
+          "context": {
+            "before": "5:11 Une grande crainte s''empara de toute l''assemblée et de tous ceux qui apprirent ces choses.",
+            "after": "5:17 Cependant le souverain sacrificateur et tous ceux qui étaient avec lui, savoir le parti des sadducéens, se levèrent, remplis de jalousie,"
+          }
+        }
+      ]
+    }
+  }
+}

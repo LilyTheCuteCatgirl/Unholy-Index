@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-kings-7-3-8-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Attributes the Syrian army's flight to God making it hear the sound of an approaching army.",
+  "passages": [
+    {
+      "reference": "2 Kings 7:3-8",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:3 Now there were four leprous men at the entrance of the gate. They said to one another, “Why do we sit here until we die?\n7:4 If we say, ‘We will enter into the city,’ then the famine is in the city, and we will die there. If we sit still here, we also die. Now therefore come, and let’s surrender to the army of the Syrians. If they save us alive, we will live; and if they kill us, we will only die.”\n7:5 They rose up in the twilight to go to the camp of the Syrians. When they had come to the outermost part of the camp of the Syrians, behold, no man was there.\n7:6 For the Lord had made the army of the Syrians to hear the sound of chariots and the sound of horses, even the noise of a great army; and they said to one another, “Behold, the king of Israel has hired against us the kings of the Hittites and the kings of the Egyptians to attack us.”\n7:7 Therefore they arose and fled in the twilight, and left their tents, their horses, and their donkeys, even the camp as it was, and fled for their life.\n7:8 When these lepers came to the outermost part of the camp, they went into one tent, and ate and drank, then carried away silver, gold, and clothing and went and hid it. Then they came back, and entered into another tent and carried things from there also, and went and hid them.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:2 Then the captain on whose hand the king leaned answered the man of God, and said, “Behold, if the LORD made windows in heaven, could this thing be?” He said, “Behold, you will see it with your eyes, but will not eat of it.”",
+        "after": "7:9 Then they said to one another, “We aren’t doing right. Today is a day of good news, and we keep silent. If we wait until the morning light, punishment will overtake us. Now therefore come, let’s go and tell the king’s household.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue la fuite de l'armée syrienne à Dieu, qui lui fait entendre le bruit d'une armée en approche.",
+      "passages": [
+        {
+          "reference": "2 Rois 7:3-8",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:3 Il y avait à l''entrée de la porte quatre lépreux, qui se dirent l''un à l''autre: Quoi! resterons-nous ici jusqu''à ce que nous mourions?\n7:4 Si nous songeons à entrer dans la ville, la famine est dans la ville, et nous y mourrons; et si nous restons ici, nous mourrons également. Allons nous jeter dans le camp des Syriens; s''ils nous laissent vivre, nous vivrons et s''ils nous font mourir, nous mourrons.\n7:5 Ils partirent donc au crépuscule, pour se rendre au camp des Syriens; et lorsqu''ils furent arrivés à l''entrée du camp des Syriens, voici, il n''y avait personne.\n7:6 Le Seigneur avait fait entendre dans le camp des Syriens un bruit de chars et un bruit de chevaux, le bruit d''une grande armée, et ils s''étaient dit l''un à l''autre: Voici, le roi d''Israël a pris à sa solde contre nous les rois des Héthiens et les rois des Egyptiens pour venir nous attaquer.\n7:7 Et ils se levèrent et prirent la fuite au crépuscule, abandonnant leurs tentes, leurs chevaux et leurs ânes, le camp tel qu''il était, et ils s''enfuirent pour sauver leur vie.\n7:8 Les lépreux, étant arrivés à l''entrée du camp, pénétrèrent dans une tente, mangèrent et burent, et en emportèrent de l''argent, de l''or, et des vêtements, qu''ils allèrent cacher. Ils revinrent, pénétrèrent dans une autre tente, et en emportèrent des objets qu''ils allèrent cacher.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 7:3-8",
+          "context": {
+            "before": "7:2 L''officier sur la main duquel s''appuyait le roi répondit à l''homme de Dieu: Quand l''Eternel ferait des fenêtres au ciel, pareille chose arriverait-elle? Et Elisée dit: Tu le verras de tes yeux; mais tu n''en mangeras point.",
+            "after": "7:9 Puis ils se dirent l''un à l''autre: Nous n''agissons pas bien! Cette journée est une journée de bonne nouvelle; si nous gardons le silence et si nous attendons jusqu''à la lumière du matin, le châtiment nous atteindra. Venez maintenant, et allons informer la maison du roi."
+          }
+        }
+      ]
+    }
+  }
+}

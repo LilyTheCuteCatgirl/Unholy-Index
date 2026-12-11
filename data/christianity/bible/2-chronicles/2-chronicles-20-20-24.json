@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-chronicles-20-20-24-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Attributes the destruction of the armies opposing Judah to divine intervention as the people sing praises.",
+  "passages": [
+    {
+      "reference": "2 Chronicles 20:20-24",
+      "book": "2 Chronicles",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20:20 They rose early in the morning and went out into the wilderness of Tekoa. As they went out, Jehoshaphat stood and said, “Listen to me, Judah and you inhabitants of Jerusalem! Believe in the LORD your God, so you will be established! Believe his prophets, so you will prosper.”\n20:21 When he had taken counsel with the people, he appointed those who were to sing to the LORD and give praise in holy array as they go out before the army, and say, “Give thanks to the LORD, for his loving kindness endures forever.”\n20:22 When they began to sing and to praise, the LORD set ambushers against the children of Ammon, Moab, and Mount Seir, who had come against Judah; and they were struck.\n20:23 For the children of Ammon and Moab stood up against the inhabitants of Mount Seir to utterly kill and destroy them. When they had finished the inhabitants of Seir, everyone helped to destroy each other.\n20:24 When Judah came to the place overlooking the wilderness, they looked at the multitude; and behold, they were dead bodies fallen to the earth, and there were none who escaped.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/2Chr.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "20:19 The Levites, of the children of the Kohathites and of the children of the Korahites, stood up to praise the LORD, the God of Israel, with an exceedingly loud voice.",
+        "after": "20:25 When Jehoshaphat and his people came to take their plunder, they found among them in abundance both riches and dead bodies with precious jewels, which they stripped off for themselves, more than they could carry away. They took plunder for three days, it was so much."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue la destruction des armées opposées à Juda à une intervention divine au moment où le peuple chante des louanges.",
+      "passages": [
+        {
+          "reference": "2 Chroniques 20:20-24",
+          "book": "2 Chroniques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20:20 Le lendemain, ils se mirent en marche de grand matin pour le désert de Tekoa. A leur départ, Josaphat se présenta et dit: Ecoutez-moi, Juda et habitants de Jérusalem! Confiez-vous en l''Eternel, votre Dieu, et vous serez affermis; confiez-vous en ses prophètes, et vous réussirez.\n20:21 Puis, d''accord avec le peuple, il nomma des chantres qui, revêtus d''ornements sacrés, et marchant devant l''armée, célébraient l''Eternel et disaient: Louez l''Eternel, car sa miséricorde dure à toujours!\n20:22 Au moment où l''on commençait les chants et les louanges, l''Eternel plaça une embuscade contre les fils d''Ammon et de Moab et ceux de la montagne de Séir, qui étaient venus contre Juda. Et ils furent battus.\n20:23 Les fils d''Ammon et de Moab se jetèrent sur les habitants de la montagne de Séir pour les dévouer par interdit et les exterminer; et quand ils en eurent fini avec les habitants de Séir, ils s''aidèrent les uns les autres à se détruire.\n20:24 Lorsque Juda fut arrivé sur la hauteur d''où l''on aperçoit le désert, ils regardèrent du côté de la multitude, et voici, c''étaient des cadavres étendus à terre, et personne n''avait échappé.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/2Chr.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Chronicles 20:20-24",
+          "context": {
+            "before": "20:19 Les Lévites d''entre les fils des Kehathites et d''entre les fils des Koréites se levèrent pour célébrer d''une voix forte et haute l''Eternel, le Dieu d''Israël.",
+            "after": "20:25 Josaphat et son peuple allèrent prendre leurs dépouilles; ils trouvèrent parmi les cadavres d''abondantes richesses et des objets précieux, et ils en enlevèrent tant qu''ils ne purent tout emporter. Ils mirent trois jours au pillage du butin, car il était considérable."
+          }
+        }
+      ]
+    }
+  }
+}

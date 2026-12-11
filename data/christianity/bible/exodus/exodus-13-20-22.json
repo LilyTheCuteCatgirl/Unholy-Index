@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-exodus-13-20-22-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes God leading the Israelites by a pillar of cloud during the day and a pillar of fire at night.",
+  "passages": [
+    {
+      "reference": "Exodus 13:20-22",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13:20 They took their journey from Succoth, and encamped in Etham, in the edge of the wilderness.\n13:21 The LORD went before them by day in a pillar of cloud, to lead them on their way, and by night in a pillar of fire, to give them light, that they might go by day and by night:\n13:22 the pillar of cloud by day, and the pillar of fire by night, didn’t depart from before the people.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13:18 but God led the people around by the way of the wilderness by the Red Sea; and the children of Israel went up armed out of the land of Egypt.\n13:19 Moses took the bones of Joseph with him, for he had made the children of Israel swear, saying, “God will surely visit you, and you shall carry up my bones away from here with you.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Dieu guidant les Israélites par une colonne de nuée le jour et une colonne de feu la nuit.",
+      "passages": [
+        {
+          "reference": "Exode 13:20-22",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13:20 Ils partirent de Succoth, et ils campèrent à Etham, à l''extrémité du désert.\n13:21 L''Eternel allait devant eux, le jour dans une colonne de nuée pour les guider dans leur chemin, et la nuit dans une colonne de feu pour les éclairer, afin qu''ils marchassent jour et nuit.\n13:22 La colonne de nuée ne se retirait point de devant le peuple pendant le jour, ni la colonne de feu pendant la nuit.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 13:20-22",
+          "context": {
+            "before": "13:18 Mais Dieu fit faire au peuple un détour par le chemin du désert, vers la mer Rouge. Les enfants d''Israël montèrent en armes hors du pays d''Egypte.\n13:19 Moïse prit avec lui les os de Joseph; car Joseph avait fait jurer les fils d''Israël, en disant: Dieu vous visitera, et vous ferez remonter avec vous mes os loin d''ici."
+          }
+        }
+      ]
+    }
+  }
+}

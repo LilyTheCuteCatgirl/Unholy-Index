@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-kings-5-9-14-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Naaman's skin disease being cured after he immerses himself seven times in the Jordan as Elisha instructs.",
+  "passages": [
+    {
+      "reference": "2 Kings 5:9-14",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:9 So Naaman came with his horses and with his chariots, and stood at the door of the house of Elisha.\n5:10 Elisha sent a messenger to him, saying, “Go and wash in the Jordan seven times, and your flesh shall come again to you, and you shall be clean.”\n5:11 But Naaman was angry, and went away and said, “Behold, I thought, ‘He will surely come out to me, and stand, and call on the name of the LORD his God, and wave his hand over the place, and heal the leper.’\n5:12 Aren’t Abanah and Pharpar, the rivers of Damascus, better than all the waters of Israel? Couldn’t I wash in them and be clean?” So he turned and went away in a rage.\n5:13 His servants came near and spoke to him, and said, “My father, if the prophet had asked you do some great thing, wouldn’t you have done it? How much rather then, when he says to you, ‘Wash, and be clean’?”\n5:14 Then went he down and dipped himself seven times in the Jordan, according to the saying of the man of God; and his flesh was restored like the flesh of a little child, and he was clean.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:8 It was so, when Elisha the man of God heard that the king of Israel had torn his clothes, that he sent to the king, saying, “Why have you torn your clothes? Let him come now to me, and he shall know that there is a prophet in Israel.”",
+        "after": "5:15 He returned to the man of God, he and all his company, and came, and stood before him; and he said, “See now, I know that there is no God in all the earth, but in Israel. Now therefore, please take a gift from your servant.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que la maladie de peau de Naaman est guérie lorsqu'il se plonge sept fois dans le Jourdain sur l'ordre d'Élisée.",
+      "passages": [
+        {
+          "reference": "2 Rois 5:9-14",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:9 Naaman vint avec ses chevaux et son char, et il s''arrêta à la porte de la maison d''Elisée.\n5:10 Elisée lui fit dire par un messager: Va, et lave-toi sept fois dans le Jourdain; ta chair redeviendra saine, et tu seras pur.\n5:11 Naaman fut irrité, et il s''en alla, en disant: Voici, je me disais: Il sortira vers moi, il se présentera lui-même, il invoquera le nom de l''Eternel, son Dieu, il agitera sa main sur la place et guérira le lépreux.\n5:12 Les fleuves de Damas, l''Abana et le Parpar, ne valent-ils pas mieux que toutes les eaux d''Israël? Ne pourrais-je pas m''y laver et devenir pur? Et il s''en retournait et partait avec fureur.\n5:13 Mais ses serviteurs s''approchèrent pour lui parler, et ils dirent: Mon père, si le prophète t''eût demandé quelque chose de difficile, ne l''aurais-tu pas fait? Combien plus dois-tu faire ce qu''il t''a dit: Lave-toi, et tu seras pur!\n5:14 Il descendit alors et se plongea sept fois dans le Jourdain, selon la parole de l''homme de Dieu; et sa chair redevint comme la chair d''un jeune enfant, et il fut pur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 5:9-14",
+          "context": {
+            "before": "5:8 Lorsqu''Elisée, homme de Dieu, apprit que le roi d''Israël avait déchiré ses vêtements, il envoya dire au roi: Pourquoi as-tu déchiré tes vêtements? Laisse-le venir à moi, et il saura qu''il y a un prophète en Israël.",
+            "after": "5:15 Naaman retourna vers l''homme de Dieu, avec toute sa suite. Lorsqu''il fut arrivé, il se présenta devant lui, et dit: Voici, je reconnais qu''il n''y a point de Dieu sur toute la terre, si ce n''est en Israël. Et maintenant, accepte, je te prie, un présent de la part de ton serviteur."
+          }
+        }
+      ]
+    }
+  }
+}

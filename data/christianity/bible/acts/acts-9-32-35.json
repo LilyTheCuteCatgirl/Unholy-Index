@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-9-32-35-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports a man bedridden and paralyzed for eight years rising immediately after Peter declares that Jesus heals him.",
+  "passages": [
+    {
+      "reference": "Acts 9:32-35",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:32 As Peter went throughout all those parts, he came down also to the saints who lived at Lydda.\n9:33 There he found a certain man named Aeneas, who had been bedridden for eight years because he was paralyzed.\n9:34 Peter said to him, “Aeneas, Jesus Christ heals you. Get up and make your bed!” Immediately he arose.\n9:35 All who lived at Lydda and in Sharon saw him, and they turned to the Lord.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:31 So the assemblies throughout all Judea, Galilee, and Samaria had peace and were built up. They were multiplied, walking in the fear of the Lord and in the comfort of the Holy Spirit.",
+        "after": "9:36 Now there was at Joppa a certain disciple named Tabitha, which when translated means Dorcas. This woman was full of good works and acts of mercy which she did."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un homme paralysé et alité depuis huit ans se lève aussitôt après que Pierre déclare que Jésus le guérit.",
+      "passages": [
+        {
+          "reference": "Actes 9:32-35",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:32 Comme Pierre visitait tous les saints, il descendit aussi vers ceux qui demeuraient à Lydde.\n9:33 Il y trouva un homme nommé Enée, couché sur un lit depuis huit ans, et paralytique.\n9:34 Pierre lui dit: Enée, Jésus-Christ te guérit; lève-toi, et arrange ton lit. Et aussitôt il se leva.\n9:35 Tous les habitants de Lydde et du Saron le virent, et ils se convertirent au Seigneur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 9:32-35",
+          "context": {
+            "before": "9:31 L''Eglise était en paix dans toute la Judée, la Galilée et la Samarie, s''édifiant et marchant dans la crainte du Seigneur, et elle s''accroissait par l''assistance du Saint-Esprit.",
+            "after": "9:36 Il y avait à Joppé, parmi les disciples, une femme nommée Tabitha, ce qui signifie Dorcas: elle faisait beaucoup de bonnes oeuvres et d''aumônes."
+          }
+        }
+      ]
+    }
+  }
+}

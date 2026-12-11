@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-ezekiel-3-12-15-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes Ezekiel being lifted and carried away by the spirit amid the sound of wings and wheels.",
+  "passages": [
+    {
+      "reference": "Ezekiel 3:12-15",
+      "book": "Ezekiel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:12 Then the Spirit lifted me up, and I heard behind me the voice of a great rushing, saying, “Blessed be the LORD’s glory from his place.”\n3:13 I heard the noise of the wings of the living creatures as they touched one another, and the noise of the wheels beside them, even the noise of a great rushing.\n3:14 So the Spirit lifted me up, and took me away; and I went in bitterness, in the heat of my spirit; and the LORD’s hand was strong on me.\n3:15 Then I came to them of the captivity at Tel Aviv who lived by the river Chebar, and to where they lived; and I sat there overwhelmed among them seven days.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Ezek.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "3:11 Go to them of the captivity, to the children of your people, and speak to them, and tell them, ‘This is what the Lord GOD says,’ whether they will hear, or whether they will refuse.”",
+        "after": "3:16 At the end of seven days, the LORD’s word came to me, saying,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Ézéchiel enlevé et emporté par l'esprit au milieu du bruit d'ailes et de roues.",
+      "passages": [
+        {
+          "reference": "Ézéchiel 3:12-15",
+          "book": "Ézéchiel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:12 Et l''esprit m''enleva, et j''entendis derrière moi le bruit d''un grand tumulte: Bénie soit la gloire de l''Eternel, du lieu de sa demeure!\n3:13 J''entendis le bruit des ailes des animaux, frappant l''une contre l''autre, le bruit des roues auprès d''eux, et le bruit d''un grand tumulte.\n3:14 L''esprit m''enleva et m''emporta. J''allais, irrité et furieux, et la main de l''Eternel agissait sur moi avec puissance.\n3:15 J''arrivai à Thel-Abib, vers les exilés qui demeuraient près du fleuve du Kebar, et dans le lieu où ils se trouvaient; là je restai sept jours, stupéfait au milieu d''eux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Ezek.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezekiel 3:12-15",
+          "context": {
+            "before": "3:11 Va vers les captifs, vers les enfants de ton peuple; tu leur parleras, et, qu''ils écoutent ou qu''ils n''écoutent pas, tu leur diras: Ainsi parle le Seigneur, l''Eternel.",
+            "after": "3:16 Au bout de sept jours, la parole de l''Eternel me fut adressée, en ces mots:"
+          }
+        }
+      ]
+    }
+  }
+}

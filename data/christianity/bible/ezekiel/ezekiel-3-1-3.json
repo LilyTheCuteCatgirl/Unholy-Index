@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-ezekiel-3-1-3-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "In his prophetic account, Ezekiel eats a divinely given scroll that tastes as sweet as honey.",
+  "passages": [
+    {
+      "reference": "Ezekiel 3:1-3",
+      "book": "Ezekiel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:1 He said to me, “Son of man, eat what you find. Eat this scroll, and go, speak to the house of Israel.”\n3:2 So I opened my mouth, and he caused me to eat the scroll.\n3:3 He said to me, “Son of man, eat this scroll that I give you and fill your belly and your bowels with it.” Then I ate it. It was as sweet as honey in my mouth.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Ezek.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "3:4 He said to me, “Son of man, go to the house of Israel, and speak my words to them."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dans son récit prophétique, Ézéchiel mange un rouleau donné par Dieu, dont le goût est aussi doux que le miel.",
+      "passages": [
+        {
+          "reference": "Ézéchiel 3:1-3",
+          "book": "Ézéchiel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:1 Il me dit: Fils de l''homme, mange ce que tu trouves, mange ce rouleau, et va, parle à la maison d''Israël!\n3:2 J''ouvris la bouche, et il me fit manger ce rouleau.\n3:3 Il me dit: Fils de l''homme, nourris ton ventre et remplis tes entrailles de ce rouleau que je te donne! Je le mangeai, et il fut dans ma bouche doux comme du miel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Ezek.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Ezekiel 3:1-3",
+          "context": {
+            "after": "3:4 Il me dit: Fils de l''homme, va vers la maison d''Israël, et dis-leur mes paroles!"
+          }
+        }
+      ]
+    }
+  }
+}

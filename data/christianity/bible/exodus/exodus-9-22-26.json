@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-9-22-26-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports a divinely sent hailstorm devastating Egypt while sparing the land of Goshen.",
+  "passages": [
+    {
+      "reference": "Exodus 9:22-26",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:22 The LORD said to Moses, “Stretch out your hand toward the sky, that there may be hail in all the land of Egypt, on man, and on animal, and on every herb of the field, throughout the land of Egypt.”\n9:23 Moses stretched out his rod toward the heavens, and the LORD sent thunder and hail; and lightning flashed down to the earth. The LORD rained hail on the land of Egypt.\n9:24 So there was very severe hail, and lightning mixed with the hail, such as had not been in all the land of Egypt since it became a nation.\n9:25 The hail struck throughout all the land of Egypt all that was in the field, both man and animal; and the hail struck every herb of the field, and broke every tree of the field.\n9:26 Only in the land of Goshen, where the children of Israel were, there was no hail.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:20 Those who feared the LORD’s word among the servants of Pharaoh made their servants and their livestock flee into the houses.\n9:21 Whoever didn’t respect the LORD’s word left his servants and his livestock in the field.",
+        "after": "9:27 Pharaoh sent and called for Moses and Aaron, and said to them, “I have sinned this time. The LORD is righteous, and I and my people are wicked.\n9:28 Pray to the LORD; for there has been enough of mighty thunderings and hail. I will let you go, and you shall stay no longer.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'une grêle envoyée par Dieu ravage l'Égypte tout en épargnant le pays de Gosen.",
+      "passages": [
+        {
+          "reference": "Exode 9:22-26",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:22 L''Eternel dit à Moïse: Etends ta main vers le ciel; et qu''il tombe de la grêle dans tout le pays d''Egypte sur les hommes, sur les animaux, et sur toutes les herbes des champs, dans le pays d''Egypte.\n9:23 Moïse étendit sa verge vers le ciel; et l''Eternel envoya des tonnerres et de la grêle, et le feu se promenait sur la terre. L''Eternel fit pleuvoir de la grêle sur le pays d''Egypte.\n9:24 Il tomba de la grêle, et le feu se mêlait avec la grêle; elle était tellement forte qu''il n''y en avait point eu de semblable dans tout le pays d''Egypte depuis qu''il existe comme nation.\n9:25 La grêle frappa, dans tout le pays d''Egypte, tout ce qui était dans les champs, depuis les hommes jusqu''aux animaux; la grêle frappa aussi toutes les herbes des champs, et brisa tous les arbres des champs.\n9:26 Ce fut seulement dans le pays de Gosen, où étaient les enfants d''Israël, qu''il n''y eut point de grêle.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 9:22-26",
+          "context": {
+            "before": "9:20 Ceux des serviteurs de Pharaon qui craignirent la parole de l''Eternel firent retirer dans les maisons leurs serviteurs et leurs troupeaux.\n9:21 Mais ceux qui ne prirent point à coeur la parole de l''Eternel laissèrent leurs serviteurs et leurs troupeaux dans les champs.",
+            "after": "9:27 Pharaon fit appeler Moïse et Aaron, et leur dit: Cette fois, j''ai péché; c''est l''Eternel qui est le juste, et moi et mon peuple nous sommes les coupables.\n9:28 Priez l''Eternel, pour qu''il n''y ait plus de tonnerres et de grêle; et je vous laisserai aller, et l''on ne vous retiendra plus."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-revelation-6-12-17-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Presents an apocalyptic vision of stars falling to Earth, the sky rolling away, and mountains and islands moving from their places.",
+  "passages": [
+    {
+      "reference": "Revelation 6:12-17",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:12 I saw when he opened the sixth seal, and there was a great earthquake. The sun became black as sackcloth made of hair, and the whole moon became as blood.\n6:13 The stars of the sky fell to the earth, like a fig tree dropping its unripe figs when it is shaken by a great wind.\n6:14 The sky was removed like a scroll when it is rolled up. Every mountain and island was moved out of its place.\n6:15 The kings of the earth, the princes, the commanding officers, the rich, the strong, and every slave and free person, hid themselves in the caves and in the rocks of the mountains.\n6:16 They told the mountains and the rocks, “Fall on us, and hide us from the face of him who sits on the throne, and from the wrath of the Lamb,\n6:17 for the great day of his wrath has come, and who is able to stand?”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:11 A long white robe was given to each of them. They were told that they should rest yet for a while, until their fellow servants and their brothers, who would also be killed even as they were, should complete their course."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présente une vision apocalyptique où les étoiles tombent sur la Terre, le ciel se retire comme un rouleau, et les montagnes et les îles se déplacent.",
+      "passages": [
+        {
+          "reference": "Apocalypse 6:12-17",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:12 Je regardai, quand il ouvrit le sixième sceau; et il y eut un grand tremblement de terre, le soleil devint noir comme un sac de crin, la lune entière devint comme du sang,\n6:13 et les étoiles du ciel tombèrent sur la terre, comme lorsqu''un figuier secoué par un vent violent jette ses figues vertes.\n6:14 Le ciel se retira comme un livre qu''on roule; et toutes les montagnes et les îles furent remuées de leurs places.\n6:15 Les rois de la terre, les grands, les chefs militaires, les riches, les puissants, tous les esclaves et les hommes libres, se cachèrent dans les cavernes et dans les rochers des montagnes.\n6:16 Et ils disaient aux montagnes et aux rochers: Tombez sur nous, et cachez-nous devant la face de celui qui est assis sur le trône, et devant la colère de l''agneau;\n6:17 car le grand jour de sa colère est venu, et qui peut subsister?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 6:12-17",
+          "context": {
+            "before": "6:11 Une robe blanche fut donnée à chacun d''eux; et il leur fut dit de se tenir en repos quelque temps encore, jusqu''à ce que fût complet le nombre de leurs compagnons de service et de leurs frères qui devaient être mis à mort comme eux."
+          }
+        }
+      ]
+    }
+  }
+}

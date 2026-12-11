@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-luke-1-39-45-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes Elizabeth being filled with the Holy Spirit and interpreting her unborn child's movement as joy at Mary's greeting.",
+  "passages": [
+    {
+      "reference": "Luke 1:39-45",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1:39 Mary arose in those days and went into the hill country with haste, into a city of Judah,\n1:40 and entered into the house of Zacharias and greeted Elizabeth.\n1:41 When Elizabeth heard Mary’s greeting, the baby leaped in her womb; and Elizabeth was filled with the Holy Spirit.\n1:42 She called out with a loud voice and said, “Blessed are you among women, and blessed is the fruit of your womb!\n1:43 Why am I so favored, that the mother of my Lord should come to me?\n1:44 For behold, when the voice of your greeting came into my ears, the baby leaped in my womb for joy!\n1:45 Blessed is she who believed, for there will be a fulfillment of the things which have been spoken to her from the Lord!”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Luke.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "1:38 Mary said, “Behold, the servant of the Lord; let it be done to me according to your word.” Then the angel departed from her.",
+        "after": "1:46 Mary said, “My soul magnifies the Lord."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Élisabeth remplie du Saint-Esprit et interprétant le mouvement de son enfant à naître comme un élan de joie à la salutation de Marie.",
+      "passages": [
+        {
+          "reference": "Luc 1:39-45",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1:39 Dans ce même temps, Marie se leva, et s''en alla en hâte vers les montagnes, dans une ville de Juda.\n1:40 Elle entra dans la maison de Zacharie, et salua Elisabeth.\n1:41 Dès qu''Elisabeth entendit la salutation de Marie, son enfant tressaillit dans son sein, et elle fut remplie du Saint-Esprit.\n1:42 Elle s''écria d''une voix forte: Tu es bénie entre les femmes, et le fruit de ton sein est béni.\n1:43 Comment m''est-il accordé que la mère de mon Seigneur vienne auprès de moi?\n1:44 Car voici, aussitôt que la voix de ta salutation a frappé mon oreille, l''enfant a tressailli d''allégresse dans mon sein.\n1:45 Heureuse celle qui a cru, parce que les choses qui lui ont été dites de la part du Seigneur auront leur accomplissement.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Luke.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 1:39-45",
+          "context": {
+            "before": "1:38 Marie dit: Je suis la servante du Seigneur; qu''il me soit fait selon ta parole! Et l''ange la quitta.",
+            "after": "1:46 Et Marie dit: Mon âme exalte le Seigneur,"
+          }
+        }
+      ]
+    }
+  }
+}

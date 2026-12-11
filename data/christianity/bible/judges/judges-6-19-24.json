@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-judges-6-19-24-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports an angel producing fire from a rock to consume Gideon's offering and then disappearing.",
+  "passages": [
+    {
+      "reference": "Judges 6:19-24",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6:19 Gideon went in and prepared a young goat and unleavened cakes of an ephah of meal. He put the meat in a basket and he put the broth in a pot, and brought it out to him under the oak, and presented it.\n6:20 The angel of God said to him, “Take the meat and the unleavened cakes, and lay them on this rock, and pour out the broth.” He did so.\n6:21 Then the LORD’s angel stretched out the end of the staff that was in his hand, and touched the meat and the unleavened cakes; and fire went up out of the rock and consumed the meat and the unleavened cakes. Then the LORD’s angel departed out of his sight.\n6:22 Gideon saw that he was the LORD’s angel; and Gideon said, “Alas, Lord GOD! Because I have seen the LORD’s angel face to face!”\n6:23 The LORD said to him, “Peace be to you! Don’t be afraid. You shall not die.”\n6:24 Then Gideon built an altar there to the LORD, and called it “The LORD is Peace.” To this day it is still in Ophrah of the Abiezrites.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Judg.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "6:18 Please don’t go away until I come to you, and bring out my present, and lay it before you.” He said, “I will wait until you come back.”",
+        "after": "6:25 That same night, the LORD said to him, “Take your father’s bull, even the second bull seven years old, and throw down the altar of Baal that your father has, and cut down the Asherah that is by it."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un ange fait jaillir un feu d'un rocher pour consumer l'offrande de Gédéon, puis disparaît.",
+      "passages": [
+        {
+          "reference": "Juges 6:19-24",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6:19 Gédéon entra, prépara un chevreau, et fit avec un épha de farine des pains sans levain. Il mit la chair dans un panier et le jus dans un pot, les lui apporta sous le térébinthe, et les présenta.\n6:20 L''ange de Dieu lui dit: Prends la chair et les pains sans levain, pose-les sur ce rocher, et répands le jus. Et il fit ainsi.\n6:21 L''ange de l''Eternel avança l''extrémité du bâton qu''il avait à la main, et toucha la chair et les pains sans levain. Alors il s''éleva du rocher un feu qui consuma la chair et les pains sans levain. Et l''ange de l''Eternel disparut à ses yeux.\n6:22 Gédéon, voyant que c''était l''ange de l''Eternel, dit: Malheur à moi, Seigneur Eternel! car j''ai vu l''ange de l''Eternel face à face.\n6:23 Et l''Eternel lui dit: Sois en paix, ne crains point, tu ne mourras pas.\n6:24 Gédéon bâtit là un autel à l''Eternel, et lui donna pour nom l''Eternel paix: il existe encore aujourd''hui à Ophra, qui appartenait à la famille d''Abiézer.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Judg.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 6:19-24",
+          "context": {
+            "before": "6:18 Ne t''éloigne point d''ici jusqu''à ce que je revienne auprès de toi, que j''apporte mon offrande, et que je la dépose devant toi. Et l''Eternel dit: Je resterai jusqu''à ce que tu reviennes.",
+            "after": "6:25 Dans la même nuit, l''Eternel dit à Gédéon: Prends le jeune taureau de ton père, et un second taureau de sept ans. Renverse l''autel de Baal qui est à ton père, et abats le pieu sacré qui est dessus."
+          }
+        }
+      ]
+    }
+  }
+}

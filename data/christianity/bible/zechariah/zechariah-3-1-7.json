@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-zechariah-3-1-7-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Presents a vision of Satan accusing the high priest Joshua before an angel, followed by the removal of Joshua's iniquity through symbolic clothing.",
+  "passages": [
+    {
+      "reference": "Zechariah 3:1-7",
+      "book": "Zechariah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3:1 He showed me Joshua the high priest standing before the LORD’s angel, and Satan standing at his right hand to be his adversary.\n3:2 The LORD said to Satan, “The LORD rebuke you, Satan! Yes, the LORD who has chosen Jerusalem rebuke you! Isn’t this a burning stick plucked out of the fire?”\n3:3 Now Joshua was clothed with filthy garments, and was standing before the angel.\n3:4 He answered and spoke to those who stood before him, saying, “Take the filthy garments off him.” To him he said, “Behold, I have caused your iniquity to pass from you, and I will clothe you with rich clothing.”\n3:5 I said, “Let them set a clean turban on his head.” So they set a clean turban on his head, and clothed him; and the LORD’s angel was standing by.\n3:6 The LORD’s angel solemnly assured Joshua, saying,\n3:7 “The LORD of Armies says: ‘If you will walk in my ways, and if you will follow my instructions, then you also shall judge my house, and shall also keep my courts, and I will give you a place of access among these who stand by.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Zech.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "3:8 Hear now, Joshua the high priest, you and your fellows who sit before you, for they are men who are a sign; for, behold, I will bring out my servant, the Branch."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présente une vision de Satan accusant le grand prêtre Josué devant un ange, puis de l'effacement de son iniquité par un changement symbolique de vêtements.",
+      "passages": [
+        {
+          "reference": "Zacharie 3:1-7",
+          "book": "Zacharie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3:1 Il me fit voir Josué, le souverain sacrificateur, debout devant l''ange de l''Eternel, et Satan qui se tenait à sa droite pour l''accuser.\n3:2 L''Eternel dit à Satan: Que l''Eternel te réprime, Satan! que l''Eternel te réprime, lui qui a choisi Jérusalem! N''est-ce pas là un tison arraché du feu?\n3:3 Or Josué était couvert de vêtements sales, et il se tenait debout devant l''ange.\n3:4 L''ange, prenant la parole, dit à ceux qui étaient devant lui: Otez-lui les vêtements sales! Puis il dit à Josué: Vois, je t''enlève ton iniquité, et je te revêts d''habits de fête.\n3:5 Je dis: Qu''on mette sur sa tête un turban pur! Et ils mirent un turban pur sur sa tête, et ils lui mirent des vêtements. L''ange de l''Eternel était là.\n3:6 L''ange de l''Eternel fit à Josué cette déclaration:\n3:7 Ainsi parle l''Eternel des armées: Si tu marches dans mes voies et si tu observes mes ordres, tu jugeras ma maison et tu garderas mes parvis, et je te donnerai libre accès parmi ceux qui sont ici.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Zech.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Zechariah 3:1-7",
+          "context": {
+            "after": "3:8 Ecoute donc, Josué, souverain sacrificateur, toi et tes compagnons qui sont assis devant toi! car ce sont des hommes qui serviront de signes. Voici, je ferai venir mon serviteur, le germe."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-1-samuel-19-19-24-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Saul's messengers and Saul himself being seized by God's spirit and prophesying instead of capturing David.",
+  "passages": [
+    {
+      "reference": "1 Samuel 19:19-24",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:19 Saul was told, saying, “Behold, David is at Naioth in Ramah.”\n19:20 Saul sent messengers to seize David; and when they saw the company of the prophets prophesying, and Samuel standing as head over them, God’s Spirit came on Saul’s messengers, and they also prophesied.\n19:21 When Saul was told, he sent other messengers, and they also prophesied. Saul sent messengers again the third time, and they also prophesied.\n19:22 Then he also went to Ramah, and came to the great well that is in Secu: and he asked, “Where are Samuel and David?” One said, “Behold, they are at Naioth in Ramah.”\n19:23 He went there to Naioth in Ramah. Then God’s Spirit came on him also, and he went on, and prophesied, until he came to Naioth in Ramah.\n19:24 He also stripped off his clothes. He also prophesied before Samuel and lay down naked all that day and all that night. Therefore they say, “Is Saul also among the prophets?”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/1Sam.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:18 Now David fled and escaped, and came to Samuel at Ramah, and told him all that Saul had done to him. He and Samuel went and lived in Naioth."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que les envoyés de Saül, puis Saül lui-même, sont saisis par l'esprit de Dieu et prophétisent au lieu d'arrêter David.",
+      "passages": [
+        {
+          "reference": "1 Samuel 19:19-24",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:19 On le rapporta à Saül, en disant: Voici, David est à Najoth, près de Rama.\n19:20 Saül envoya des gens pour prendre David. Ils virent une assemblée de prophètes qui prophétisaient, ayant Samuel à leur tête. L''esprit de Dieu saisit les envoyés de Saül, et ils se mirent aussi à prophétiser eux-mêmes.\n19:21 On en fit rapport à Saül, qui envoya d''autres gens, et eux aussi prophétisèrent. Il en envoya encore pour la troisième fois, et ils prophétisèrent également.\n19:22 Alors Saül alla lui-même à Rama. Arrivé à la grande citerne qui est à Sécou, il demanda: Où sont Samuel et David? On lui répondit: Ils sont à Najoth, près de Rama.\n19:23 Et il se dirigea vers Najoth, près de Rama. L''esprit de Dieu fut aussi sur lui; et Saül continua son chemin en prophétisant, jusqu''à son arrivée à Najoth, près de Rama.\n19:24 Il ôta ses vêtements, et il prophétisa aussi devant Samuel; et il se jeta nu par terre tout ce jour-là et toute la nuit. C''est pourquoi l''on dit: Saül est-il aussi parmi les prophètes?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/1Sam.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Samuel 19:19-24",
+          "context": {
+            "before": "19:18 C''est ainsi que David prit la fuite et qu''il échappa. Il se rendit auprès de Samuel à Rama, et lui raconta tout ce que Saül lui avait fait. Puis il alla avec Samuel demeurer à Najoth."
+          }
+        }
+      ]
+    }
+  }
+}

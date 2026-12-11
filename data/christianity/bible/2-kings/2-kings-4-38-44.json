@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-2-kings-4-38-44-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Elisha removing harmful properties from a stew with flour and feeding a hundred men with twenty barley loaves, with leftovers.",
+  "passages": [
+    {
+      "reference": "2 Kings 4:38-44",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:38 Elisha came again to Gilgal. There was a famine in the land; and the sons of the prophets were sitting before him; and he said to his servant, “Get the large pot, and boil stew for the sons of the prophets.”\n4:39 One went out into the field to gather herbs, and found a wild vine, and gathered a lap full of wild gourds from it, and came and cut them up into the pot of stew; for they didn’t recognize them.\n4:40 So they poured out for the men to eat. As they were eating some of the stew, they cried out and said, “Man of God, there is death in the pot!” And they could not eat it.\n4:41 But he said, “Then bring meal.” He threw it into the pot; and he said, “Serve it to the people, that they may eat.” And there was nothing harmful in the pot.\n4:42 A man from Baal Shalishah came, and brought the man of God some bread of the first fruits: twenty loaves of barley and fresh ears of grain in his sack. Elisha said, “Give to the people, that they may eat.”\n4:43 His servant said, “What, should I set this before a hundred men?” But he said, “Give it to the people, that they may eat; for the LORD says, ‘They will eat, and will have some left over.’”\n4:44 So he set it before them and they ate and had some left over, according to the LORD’s word.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:37 Then she went in, fell at his feet, and bowed herself to the ground; then she picked up her son, and went out."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'Élisée rend un potage inoffensif avec de la farine et nourrit cent hommes avec vingt pains d'orge, dont il reste encore.",
+      "passages": [
+        {
+          "reference": "2 Rois 4:38-44",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:38 Elisée revint à Guilgal, et il y avait une famine dans le pays. Comme les fils des prophètes étaient assis devant lui, il dit à son serviteur: Mets le grand pot, et fais cuire un potage pour les fils des prophètes.\n4:39 L''un d''eux sortit dans les champs pour cueillir des herbes; il trouva de la vigne sauvage et il y cueillit des coloquintes sauvages, plein son vêtement. Quand il rentra, il les coupa en morceaux dans le pot où était le potage, car on ne les connaissait pas.\n4:40 On servit à manger à ces hommes; mais dès qu''ils eurent mangé du potage, ils s''écrièrent: La mort est dans le pot, homme de Dieu! Et ils ne purent manger.\n4:41 Elisée dit: Prenez de la farine. Il en jeta dans le pot, et dit: Sers à ces gens, et qu''ils mangent. Et il n''y avait plus rien de mauvais dans le pot.\n4:42 Un homme arriva de Baal-Schalischa. Il apporta du pain des prémices à l''homme de Dieu, vingt pains d''orge, et des épis nouveaux dans son sac. Elisée dit: Donne à ces gens, et qu''ils mangent.\n4:43 Son serviteur répondit: Comment pourrais-je en donner à cent personnes? Mais Elisée dit: Donne à ces gens, et qu''ils mangent; car ainsi parle l''Eternel: On mangera, et on en aura de reste.\n4:44 Il mit alors les pains devant eux; et ils mangèrent et en eurent de reste, selon la parole de l''Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 4:38-44",
+          "context": {
+            "before": "4:37 Elle alla se jeter à ses pieds, et se prosterna contre terre. Et elle prit son fils, et sortit."
+          }
+        }
+      ]
+    }
+  }
+}

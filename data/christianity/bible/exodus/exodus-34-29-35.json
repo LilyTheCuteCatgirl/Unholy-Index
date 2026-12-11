@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-exodus-34-29-35-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Moses's face radiating light after he speaks with God, prompting him to wear a veil.",
+  "passages": [
+    {
+      "reference": "Exodus 34:29-35",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "34:29 When Moses came down from Mount Sinai with the two tablets of the covenant in Moses’ hand, when he came down from the mountain, Moses didn’t know that the skin of his face shone by reason of his speaking with him.\n34:30 When Aaron and all the children of Israel saw Moses, behold, the skin of his face shone; and they were afraid to come near him.\n34:31 Moses called to them, and Aaron and all the rulers of the congregation returned to him; and Moses spoke to them.\n34:32 Afterward all the children of Israel came near, and he gave them all the commandments that the LORD had spoken with him on Mount Sinai.\n34:33 When Moses was done speaking with them, he put a veil on his face.\n34:34 But when Moses went in before the LORD to speak with him, he took the veil off, until he came out; and he came out, and spoke to the children of Israel that which he was commanded.\n34:35 The children of Israel saw Moses’ face, that the skin of Moses’ face shone; so Moses put the veil on his face again, until he went in to speak with him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "34:27 The LORD said to Moses, “Write these words; for in accordance with these words I have made a covenant with you and with Israel.”\n34:28 He was there with the LORD forty days and forty nights; he neither ate bread, nor drank water. He wrote on the tablets the words of the covenant, the ten commandments."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que le visage de Moïse rayonne après qu'il a parlé avec Dieu, ce qui l'amène à porter un voile.",
+      "passages": [
+        {
+          "reference": "Exode 34:29-35",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "34:29 Moïse descendit de la montagne de Sinaï, ayant les deux tables du témoignage dans sa main, en descendant de la montagne; et il ne savait pas que la peau de son visage rayonnait, parce qu''il avait parlé avec l''Eternel.\n34:30 Aaron et tous les enfants d''Israël regardèrent Moïse, et voici la peau de son visage rayonnait; et ils craignaient de s''approcher de lui.\n34:31 Moïse les appela; Aaron et tous les principaux de l''assemblée vinrent auprès de lui, et il leur parla.\n34:32 Après cela, tous les enfants d''Israël s''approchèrent, et il leur donna tous les ordres qu''il avait reçus de l''Eternel, sur la montagne de Sinaï.\n34:33 Lorsque Moïse eut achevé de leur parler, il mit un voile sur son visage.\n34:34 Quand Moïse entrait devant l''Eternel, pour lui parler, il ôtait le voile, jusqu''à ce qu''il sortît; et quand il sortait, il disait aux enfants d''Israël ce qui lui avait été ordonné.\n34:35 Les enfants d''Israël regardaient le visage de Moïse, et voyaient que la peau de son visage rayonnait; et Moïse remettait le voile sur son visage jusqu''à ce qu''il entrât, pour parler avec l''Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 34:29-35",
+          "context": {
+            "before": "34:27 L''Eternel dit à Moïse: Ecris ces paroles; car c''est conformément à ces paroles que je traite alliance avec toi et avec Israël.\n34:28 Moïse fut là avec l''Eternel quarante jours et quarante nuits. Il ne mangea point de pain, et il ne but point d''eau. Et l''Eternel écrivit sur les tables les paroles de l''alliance, les dix paroles."
+          }
+        }
+      ]
+    }
+  }
+}

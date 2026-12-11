@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-10-9-16-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes Peter's trance in which a sheet-like object filled with animals descends from heaven and a voice declares what God has cleansed to be clean.",
+  "passages": [
+    {
+      "reference": "Acts 10:9-16",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10:9 Now on the next day as they were on their journey and got close to the city, Peter went up on the housetop to pray at about noon.\n10:10 He became hungry and desired to eat, but while they were preparing, he fell into a trance.\n10:11 He saw heaven opened and a certain container descending to him, like a great sheet let down by four corners on the earth,\n10:12 in which were all kinds of four-footed animals of the earth, wild animals, reptiles, and birds of the sky.\n10:13 A voice came to him, “Rise, Peter, kill and eat!”\n10:14 But Peter said, “Not so, Lord; for I have never eaten anything that is common or unclean.”\n10:15 A voice came to him again the second time, “What God has cleansed, you must not call unclean.”\n10:16 This was done three times, and immediately the thing was received up into heaven.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "10:8 Having explained everything to them, he sent them to Joppa.",
+        "after": "10:17 Now while Peter was very perplexed in himself what the vision which he had seen might mean, behold, the men who were sent by Cornelius, having made inquiry for Simon’s house, stood before the gate,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit l'extase de Pierre où un objet semblable à une nappe remplie d'animaux descend du ciel et une voix lui dit de ne pas tenir pour impur ce que Dieu a purifié.",
+      "passages": [
+        {
+          "reference": "Actes 10:9-16",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10:9 Le lendemain, comme ils étaient en route, et qu''ils approchaient de la ville, Pierre monta sur le toit, vers la sixième heure, pour prier.\n10:10 Il eut faim, et il voulut manger. Pendant qu''on lui préparait à manger, il tomba en extase.\n10:11 Il vit le ciel ouvert, et un objet semblable à une grande nappe attachée par les quatre coins, qui descendait et s''abaissait vers la terre,\n10:12 et où se trouvaient tous les quadrupèdes et les reptiles de la terre et les oiseaux du ciel.\n10:13 Et une voix lui dit: Lève-toi, Pierre, tue et mange.\n10:14 Mais Pierre dit: Non, Seigneur, car je n''ai jamais rien mangé de souillé ni d''impur.\n10:15 Et pour la seconde fois la voix se fit encore entendre à lui: Ce que Dieu a déclaré pur, ne le regarde pas comme souillé.\n10:16 Cela arriva jusqu''à trois fois; et aussitôt après, l''objet fut retiré dans le ciel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 10:9-16",
+          "context": {
+            "before": "10:8 et, après leur avoir tout raconté, il les envoya à Joppé.",
+            "after": "10:17 Tandis que Pierre ne savait en lui-même que penser du sens de la vision qu''il avait eue, voici, les hommes envoyés par Corneille, s''étant informés de la maison de Simon, se présentèrent à la porte,"
+          }
+        }
+      ]
+    }
+  }
+}

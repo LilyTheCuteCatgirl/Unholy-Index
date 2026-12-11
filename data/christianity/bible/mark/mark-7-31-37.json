@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-mark-7-31-37-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports a deaf man with a speech impediment immediately regaining hearing and speech after Jesus touches his ears and tongue.",
+  "passages": [
+    {
+      "reference": "Mark 7:31-37",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7:31 Again he departed from the borders of Tyre and Sidon, and came to the sea of Galilee through the middle of the region of Decapolis.\n7:32 They brought to him one who was deaf and had an impediment in his speech. They begged him to lay his hand on him.\n7:33 He took him aside from the multitude privately and put his fingers into his ears; and he spat and touched his tongue.\n7:34 Looking up to heaven, he sighed, and said to him, “Ephphatha!” that is, “Be opened!”\n7:35 Immediately his ears were opened, and the impediment of his tongue was released, and he spoke clearly.\n7:36 He commanded them that they should tell no one, but the more he commanded them, so much the more widely they proclaimed it.\n7:37 They were astonished beyond measure, saying, “He has done all things well. He makes even the deaf hear and the mute speak!”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Mark.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "7:30 She went away to her house, and found the child having been laid on the bed, with the demon gone out."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un homme sourd ayant du mal à parler recouvre aussitôt l'ouïe et la parole après que Jésus lui touche les oreilles et la langue.",
+      "passages": [
+        {
+          "reference": "Marc 7:31-37",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7:31 Jésus quitta le territoire de Tyr, et revint par Sidon vers la mer de Galilée, en traversant le pays de la Décapole.\n7:32 On lui amena un sourd, qui avait de la difficulté à parler, et on le pria de lui imposer les mains.\n7:33 Il le prit à part loin de la foule, lui mit les doigts dans les oreilles, et lui toucha la langue avec sa propre salive;\n7:34 puis, levant les yeux au ciel, il soupira, et dit: Ephphatha, c''est-à-dire, ouvre-toi.\n7:35 Aussitôt ses oreilles s''ouvrirent, sa langue se délia, et il parla très bien.\n7:36 Jésus leur recommanda de n''en parler à personne; mais plus il le leur recommanda, plus ils le publièrent.\n7:37 Ils étaient dans le plus grand étonnement, et disaient: Il fait tout à merveille; même il fait entendre les sourds, et parler les muets.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Mark.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 7:31-37",
+          "context": {
+            "before": "7:30 Et, quand elle rentra dans sa maison, elle trouva l''enfant couchée sur le lit, le démon étant sorti."
+          }
+        }
+      ]
+    }
+  }
+}

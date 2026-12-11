@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-joshua-5-10-15-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes the cessation of manna and Joshua's encounter with a figure identifying himself as commander of God's army.",
+  "passages": [
+    {
+      "reference": "Joshua 5:10-15",
+      "book": "Joshua",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5:10 The children of Israel encamped in Gilgal. They kept the Passover on the fourteenth day of the month at evening in the plains of Jericho.\n5:11 They ate unleavened cakes and parched grain of the produce of the land on the next day after the Passover, in the same day.\n5:12 The manna ceased on the next day, after they had eaten of the produce of the land. The children of Israel didn’t have manna any more, but they ate of the fruit of the land of Canaan that year.\n5:13 When Joshua was by Jericho, he lifted up his eyes and looked, and behold, a man stood in front of him with his sword drawn in his hand. Joshua went to him and said to him, “Are you for us, or for our enemies?”\n5:14 He said, “No; but I have come now as commander of the LORD’s army.” Joshua fell on his face to the earth, and worshiped, and asked him, “What does my lord say to his servant?”\n5:15 The prince of the LORD’s army said to Joshua, “Take off your sandals, for the place on which you stand is holy.” Joshua did so.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Josh.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "5:8 When they were done circumcising the whole nation, they stayed in their places in the camp until they were healed.\n5:9 The LORD said to Joshua, “Today I have rolled away the reproach of Egypt from you.” Therefore the name of that place was called Gilgal to this day."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit la disparition de la manne et la rencontre de Josué avec un personnage se présentant comme le chef de l'armée de Dieu.",
+      "passages": [
+        {
+          "reference": "Josué 5:10-15",
+          "book": "Josué",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5:10 Les enfants d''Israël campèrent à Guilgal; et ils célébrèrent la Pâque le quatorzième jour du mois, sur le soir, dans les plaines de Jéricho.\n5:11 Ils mangèrent du blé du pays le lendemain de la Pâque, des pains sans levain et du grain rôti; ils en mangèrent ce même jour.\n5:12 La manne cessa le lendemain de la Pâque, quand ils mangèrent du blé du pays; les enfants d''Israël n''eurent plus de manne, et ils mangèrent des produits du pays de Canaan cette année-là.\n5:13 Comme Josué était près de Jéricho, il leva les yeux, et regarda. Voici, un homme se tenait debout devant lui, son épée nue dans la main. Il alla vers lui, et lui dit: Es-tu des nôtres ou de nos ennemis?\n5:14 Il répondit: Non, mais je suis le chef de l''armée de l''Eternel, j''arrive maintenant. Josué tomba le visage contre terre, se prosterna, et lui dit: Qu''est-ce que mon seigneur dit à son serviteur?\n5:15 Et le chef de l''armée de l''Eternel dit à Josué: Ote tes souliers de tes pieds, car le lieu sur lequel tu te tiens est saint. Et Josué fit ainsi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Josh.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Joshua 5:10-15",
+          "context": {
+            "before": "5:8 Lorsqu''on eut achevé de circoncire toute la nation, ils restèrent à leur place dans le camp jusqu''à leur guérison.\n5:9 L''Eternel dit à Josué: Aujourd''hui, j''ai roulé de dessus vous l''opprobre de l''Egypte. Et ce lieu fut appelé du nom de Guilgal jusqu''à ce jour."
+          }
+        }
+      ]
+    }
+  }
+}

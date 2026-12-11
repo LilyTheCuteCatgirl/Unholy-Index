@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-kings-8-10-13-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports a cloud filling Solomon's temple so that the priests cannot continue their service, interpreted as God's glory.",
+  "passages": [
+    {
+      "reference": "1 Kings 8:10-13",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:10 It came to pass, when the priests had come out of the holy place, that the cloud filled the LORD’s house,\n8:11 so that the priests could not stand to minister by reason of the cloud; for the LORD’s glory filled the LORD’s house.\n8:12 Then Solomon said, “The LORD has said that he would dwell in the thick darkness.\n8:13 I have surely built you a house of habitation, a place for you to dwell in forever.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/1Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:9 There was nothing in the ark except the two stone tablets which Moses put there at Horeb, when the LORD made a covenant with the children of Israel, when they came out of the land of Egypt.",
+        "after": "8:14 The king turned his face around and blessed all the assembly of Israel; and all the assembly of Israel stood."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'une nuée remplit le temple de Salomon au point d'empêcher les prêtres de poursuivre leur service, manifestation de la gloire divine.",
+      "passages": [
+        {
+          "reference": "1 Rois 8:10-13",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:10 Au moment où les sacrificateurs sortirent du lieu saint, la nuée remplit la maison de l''Eternel.\n8:11 Les sacrificateurs ne purent pas y rester pour faire le service, à cause de la nuée; car la gloire de l''Eternel remplissait la maison de l''Eternel.\n8:12 Alors Salomon dit: L''Eternel veut habiter dans l''obscurité!\n8:13 J''ai bâti une maison qui sera ta demeure, un lieu où tu résideras éternellement!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/1Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 8:10-13",
+          "context": {
+            "before": "8:9 Il n''y avait dans l''arche que les deux tables de pierre, que Moïse y déposa en Horeb, lorsque l''Eternel fit alliance avec les enfants d''Israël, à leur sortie du pays d''Egypte.",
+            "after": "8:14 Le roi tourna son visage, et bénit toute l''assemblée d''Israël; et toute l''assemblée d''Israël était debout."
+          }
+        }
+      ]
+    }
+  }
+}

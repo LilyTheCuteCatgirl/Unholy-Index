@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-kings-19-4-8-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes Elijah receiving food and water from an angel and traveling forty days and nights on the strength of that food.",
+  "passages": [
+    {
+      "reference": "1 Kings 19:4-8",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:4 But he himself went a day’s journey into the wilderness, and came and sat down under a juniper tree. Then he requested for himself that he might die, and said, “It is enough. Now, O LORD, take away my life; for I am not better than my fathers.”\n19:5 He lay down and slept under a juniper tree; and behold, an angel touched him, and said to him, “Arise and eat!”\n19:6 He looked, and behold, there was at his head a cake baked on the coals, and a jar of water. He ate and drank, and lay down again.\n19:7 The LORD’s angel came again the second time, and touched him, and said, “Arise and eat, because the journey is too great for you.”\n19:8 He arose, and ate and drank, and went in the strength of that food forty days and forty nights to Horeb, God’s Mountain.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/1Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:3 When he saw that, he arose and ran for his life, and came to Beersheba, which belongs to Judah, and left his servant there.",
+        "after": "19:9 He came to a cave there, and camped there; and behold, the LORD’s word came to him, and he said to him, “What are you doing here, Elijah?”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit Élie recevant de la nourriture et de l'eau d'un ange et voyageant quarante jours et quarante nuits grâce à cette nourriture.",
+      "passages": [
+        {
+          "reference": "1 Rois 19:4-8",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:4 Pour lui, il alla dans le désert où, après une journée de marche, il s''assit sous un genêt, et demanda la mort, en disant: C''est assez! Maintenant, Eternel, prends mon âme, car je ne suis pas meilleur que mes pères.\n19:5 Il se coucha et s''endormit sous un genêt. Et voici, un ange le toucha, et lui dit: Lève-toi, mange.\n19:6 Il regarda, et il y avait à son chevet un gâteau cuit sur des pierres chauffées et une cruche d''eau. Il mangea et but, puis se recoucha.\n19:7 L''ange de l''Eternel vint une seconde fois, le toucha, et dit: Lève-toi, mange, car le chemin est trop long pour toi.\n19:8 Il se leva, mangea et but; et avec la force que lui donna cette nourriture, il marcha quarante jours et quarante nuits jusqu''à la montagne de Dieu, à Horeb.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/1Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 19:4-8",
+          "context": {
+            "before": "19:3 Elie, voyant cela, se leva et s''en alla, pour sauver sa vie. Il arriva à Beer-Schéba, qui appartient à Juda, et il y laissa son serviteur.",
+            "after": "19:9 Et là, il entra dans la caverne, et il y passa la nuit. Et voici, la parole de l''Eternel lui fut adressée, en ces mots: Que fais-tu ici, Elie?"
+          }
+        }
+      ]
+    }
+  }
+}

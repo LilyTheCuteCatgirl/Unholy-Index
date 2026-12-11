@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-numbers-12-4-15-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Miriam suddenly developing a skin disease after God rebukes her and Aaron, followed by seven days of exclusion.",
+  "passages": [
+    {
+      "reference": "Numbers 12:4-15",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12:4 The LORD spoke suddenly to Moses, to Aaron, and to Miriam, “You three come out to the Tent of Meeting!” The three of them came out.\n12:5 The LORD came down in a pillar of cloud, and stood at the door of the Tent, and called Aaron and Miriam; and they both came forward.\n12:6 He said, “Now hear my words. If there is a prophet among you, I, the LORD, will make myself known to him in a vision. I will speak with him in a dream.\n12:7 My servant Moses is not so. He is faithful in all my house.\n12:8 With him, I will speak mouth to mouth, even plainly, and not in riddles; and he shall see the LORD’s form. Why then were you not afraid to speak against my servant, against Moses?”\n12:9 The LORD’s anger burned against them; and he departed.\n12:10 The cloud departed from over the Tent; and behold, Miriam was leprous, as white as snow. Aaron looked at Miriam, and behold, she was leprous.\n12:11 Aaron said to Moses, “Oh, my lord, please don’t count this sin against us, in which we have done foolishly, and in which we have sinned.\n12:12 Let her not, I pray, be as one dead, of whom the flesh is half consumed when he comes out of his mother’s womb.”\n12:13 Moses cried to the LORD, saying, “Heal her, God, I beg you!”\n12:14 The LORD said to Moses, “If her father had but spit in her face, shouldn’t she be ashamed seven days? Let her be shut up outside of the camp seven days, and after that she shall be brought in again.”\n12:15 Miriam was shut up outside of the camp seven days, and the people didn’t travel until Miriam was brought in again.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Num.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "12:2 They said, “Has the LORD indeed spoken only with Moses? Hasn’t he spoken also with us?” And the LORD heard it.\n12:3 Now the man Moses was very humble, more than all the men who were on the surface of the earth.",
+        "after": "12:16 Afterward the people traveled from Hazeroth, and encamped in the wilderness of Paran."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Marie est soudain frappée d'une maladie de peau après les reproches de Dieu à elle et Aaron, puis exclue pendant sept jours.",
+      "passages": [
+        {
+          "reference": "Nombres 12:4-15",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12:4 Soudain l''Eternel dit à Moïse, à Aaron et à Marie: Allez, vous trois, à la tente d''assignation. Et ils y allèrent tous les trois.\n12:5 L''Eternel descendit dans la colonne de nuée, et il se tint à l''entrée de la tente. Il appela Aaron et Marie, qui s''avancèrent tous les deux.\n12:6 Et il dit: Ecoutez bien mes paroles! Lorsqu''il y aura parmi vous un prophète, c''est dans une vision que moi, l''Eternel, je me révélerai à lui, c''est dans un songe que je lui parlerai.\n12:7 Il n''en est pas ainsi de mon serviteur Moïse. Il est fidèle dans toute ma maison.\n12:8 Je lui parle bouche à bouche, je me révèle à lui sans énigmes, et il voit une représentation de l''Eternel. Pourquoi donc n''avez-vous pas craint de parler contre mon serviteur, contre Moïse?\n12:9 La colère de l''Eternel s''enflamma contre eux. Et il s''en alla.\n12:10 La nuée se retira de dessus la tente. Et voici, Marie était frappée d''une lèpre, blanche comme la neige. Aaron se tourna vers Marie; et voici, elle avait la lèpre.\n12:11 Alors Aaron dit à Moïse: De grâce, mon seigneur, ne nous fais pas porter la peine du péché que nous avons commis en insensés, et dont nous nous sommes rendus coupables!\n12:12 Oh! qu''elle ne soit pas comme l''enfant mort-né, dont la chair est à moitié consumée quand il sort du sein de sa mère!\n12:13 Moïse cria à l''Eternel, en disant: O Dieu, je te prie, guéris-la!\n12:14 Et l''Eternel dit à Moïse: Si son père lui avait craché au visage, ne serait-elle pas pendant sept jours un objet de honte? Qu''elle soit enfermée sept jours en dehors du camp; après quoi, elle y sera reçue.\n12:15 Marie fut enfermée sept jours en dehors du camp; et le peuple ne partit point, jusqu''à ce que Marie y fût rentrée.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Num.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Numbers 12:4-15",
+          "context": {
+            "before": "12:2 Ils dirent: Est-ce seulement par Moïse que l''Eternel parle? N''est-ce pas aussi par nous qu''il parle? Et l''Eternel l''entendit.\n12:3 Or, Moïse était un homme fort patient, plus qu''aucun homme sur la face de la terre.",
+            "after": "12:16 Après cela, le peuple partit de Hatséroth, et il campa dans le désert de Paran."
+          }
+        }
+      ]
+    }
+  }
+}

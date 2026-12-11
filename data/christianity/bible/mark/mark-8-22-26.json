@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-mark-8-22-26-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Jesus restoring a blind man's sight in two stages through saliva and the laying on of hands.",
+  "passages": [
+    {
+      "reference": "Mark 8:22-26",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:22 He came to Bethsaida. They brought a blind man to him and begged him to touch him.\n8:23 He took hold of the blind man by the hand, and brought him out of the village. When he had spat on his eyes, and laid his hands on him, he asked him if he saw anything.\n8:24 He looked up, and said, “I see men, but I see them like walking trees.”\n8:25 Then again he laid his hands on his eyes. He looked intently, and was restored, and saw everyone clearly.\n8:26 He sent him away to his house, saying, “Don’t enter into the village, nor tell anyone in the village.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Mark.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:21 He asked them, “Don’t you understand yet?”",
+        "after": "8:27 Jesus went out, with his disciples, into the villages of Caesarea Philippi. On the way he asked his disciples, “Who do men say that I am?”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus rend la vue à un aveugle en deux étapes, au moyen de salive et de l'imposition des mains.",
+      "passages": [
+        {
+          "reference": "Marc 8:22-26",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:22 Ils se rendirent à Bethsaïda; et on amena vers Jésus un aveugle, qu''on le pria de toucher.\n8:23 Il prit l''aveugle par la main, et le conduisit hors du village; puis il lui mit de la salive sur les yeux, lui imposa les mains, et lui demanda s''il voyait quelque chose.\n8:24 Il regarda, et dit: J''aperçois les hommes, mais j''en vois comme des arbres, et qui marchent.\n8:25 Jésus lui mit de nouveau les mains sur les yeux; et, quand l''aveugle regarda fixement, il fut guéri, et vit tout distinctement.\n8:26 Alors Jésus le renvoya dans sa maison, en disant: N''entre pas au village.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Mark.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Mark 8:22-26",
+          "context": {
+            "before": "8:21 Et il leur dit: Ne comprenez-vous pas encore?",
+            "after": "8:27 Jésus s''en alla, avec ses disciples, dans les villages de Césarée de Philippe, et il leur posa en chemin cette question: Qui dit-on que je suis?"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-john-4-46-54-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports a royal official's son recovering from a life-threatening illness at the same hour Jesus announces his recovery from a distance.",
+  "passages": [
+    {
+      "reference": "John 4:46-54",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4:46 Jesus came therefore again to Cana of Galilee, where he made the water into wine. There was a certain nobleman whose son was sick at Capernaum.\n4:47 When he heard that Jesus had come out of Judea into Galilee, he went to him and begged him that he would come down and heal his son, for he was at the point of death.\n4:48 Jesus therefore said to him, “Unless you see signs and wonders, you will in no way believe.”\n4:49 The nobleman said to him, “Sir, come down before my child dies.”\n4:50 Jesus said to him, “Go your way. Your son lives.” The man believed the word that Jesus spoke to him, and he went his way.\n4:51 As he was going down, his servants met him and reported, saying “Your child lives!”\n4:52 So he inquired of them the hour when he began to get better. They said therefore to him, “Yesterday at the seventh hour, the fever left him.”\n4:53 So the father knew that it was at that hour in which Jesus said to him, “Your son lives.” He believed, as did his whole house.\n4:54 This is again the second sign that Jesus did, having come out of Judea into Galilee.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/John.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "4:45 So when he came into Galilee, the Galileans received him, having seen all the things that he did in Jerusalem at the feast, for they also went to the feast."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que le fils d'un officier royal guérit d'une maladie potentiellement mortelle à l'heure même où Jésus annonce sa guérison à distance.",
+      "passages": [
+        {
+          "reference": "Jean 4:46-54",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4:46 Il retourna donc à Cana en Galilée, où il avait changé l''eau en vin. Il y avait à Capernaüm un officier du roi, dont le fils était malade.\n4:47 Ayant appris que Jésus était venu de Judée en Galilée, il alla vers lui, et le pria de descendre et de guérir son fils, qui était près de mourir.\n4:48 Jésus lui dit: Si vous ne voyez des miracles et des prodiges, vous ne croyez point.\n4:49 L''officier du roi lui dit: Seigneur, descends avant que mon enfant meure.\n4:50 Va, lui dit Jésus, ton fils vit. Et cet homme crut à la parole que Jésus lui avait dite, et il s''en alla.\n4:51 Comme déjà il descendait, ses serviteurs venant à sa rencontre, lui apportèrent cette nouvelle: Ton enfant vit.\n4:52 Il leur demanda à quelle heure il s''était trouvé mieux; et ils lui dirent: Hier, à la septième heure, la fièvre l''a quitté.\n4:53 Le père reconnut que c''était à cette heure-là que Jésus lui avait dit: Ton fils vit. Et il crut, lui et toute sa maison.\n4:54 Jésus fit encore ce second miracle lorsqu''il fut venu de Judée en Galilée.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/John.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "John 4:46-54",
+          "context": {
+            "before": "4:45 Lorsqu''il arriva en Galilée, il fut bien reçu des Galiléens, qui avaient vu tout ce qu''il avait fait à Jérusalem pendant la fête; car eux aussi étaient allés à la fête."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-judges-16-25-30-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Samson receiving strength after praying to God and bringing down the building where he is held.",
+  "passages": [
+    {
+      "reference": "Judges 16:25-30",
+      "book": "Judges",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:25 When their hearts were merry, they said, “Call for Samson, that he may entertain us.” They called for Samson out of the prison; and he performed before them. They set him between the pillars;\n16:26 and Samson said to the boy who held him by the hand, “Allow me to feel the pillars on which the house rests, that I may lean on them.”\n16:27 Now the house was full of men and women; and all the lords of the Philistines were there; and there were on the roof about three thousand men and women, who saw while Samson performed.\n16:28 Samson called to the LORD, and said, “Lord GOD, remember me, please, and strengthen me, please, only this once, God, that I may be at once avenged of the Philistines for my two eyes.”\n16:29 Samson took hold of the two middle pillars on which the house rested and leaned on them, the one with his right hand and the other with his left.\n16:30 Samson said, “Let me die with the Philistines!” He bowed himself with all his might; and the house fell on the lords, and on all the people who were in it. So the dead that he killed at his death were more than those who he killed in his life.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Judg.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16:24 When the people saw him, they praised their god; for they said, “Our god has delivered our enemy and the destroyer of our country, who has slain many of us, into our hand.”",
+        "after": "16:31 Then his brothers and all the house of his father came down and took him, and brought him up and buried him between Zorah and Eshtaol in the burial site of Manoah his father. He judged Israel twenty years."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Samson reçoit de la force après avoir prié Dieu et fait s'effondrer le bâtiment où il est retenu.",
+      "passages": [
+        {
+          "reference": "Juges 16:25-30",
+          "book": "Juges",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:25 Dans la joie de leur coeur, ils dirent: Qu''on appelle Samson, et qu''il nous divertisse! Ils firent sortir Samson de la prison, et il joua devant eux. Ils le placèrent entre les colonnes.\n16:26 Et Samson dit au jeune homme qui le tenait par la main: Laisse-moi, afin que je puisse toucher les colonnes sur lesquelles repose la maison et m''appuyer contre elles.\n16:27 La maison était remplie d''hommes et de femmes; tous les princes des Philistins étaient là, et il y avait sur le toit environ trois mille personnes, hommes et femmes, qui regardaient Samson jouer.\n16:28 Alors Samson invoqua l''Eternel, et dit: Seigneur Eternel! souviens-toi de moi, je te prie; ô Dieu! donne-moi de la force seulement cette fois, et que d''un seul coup je tire vengeance des Philistins pour mes deux yeux!\n16:29 Et Samson embrassa les deux colonnes du milieu sur lesquelles reposait la maison, et il s''appuya contre elles; l''une était à sa droite, et l''autre à sa gauche.\n16:30 Samson dit: Que je meure avec les Philistins! Il se pencha fortement, et la maison tomba sur les princes et sur tout le peuple qui y était. Ceux qu''il fit périr à sa mort furent plus nombreux que ceux qu''il avait tués pendant sa vie.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Judg.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Judges 16:25-30",
+          "context": {
+            "before": "16:24 Et quand le peuple le vit, ils célébrèrent leur dieu, en disant: Notre dieu a livré entre nos mains notre ennemi, celui qui ravageait notre pays, et qui multipliait nos morts.",
+            "after": "16:31 Ses frères et toute la maison de son père descendirent, et l''emportèrent. Lorsqu''ils furent remontés, ils l''enterrèrent entre Tsorea et Eschthaol dans le sépulcre de Manoach, son père. Il avait été juge en Israël pendant vingt ans."
+          }
+        }
+      ]
+    }
+  }
+}

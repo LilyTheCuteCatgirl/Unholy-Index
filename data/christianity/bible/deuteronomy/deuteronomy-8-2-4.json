@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-deuteronomy-8-2-4-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Claims that the Israelites' clothing did not wear out and their feet did not swell during forty years in the wilderness.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 8:2-4",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8:2 You shall remember all the way which the LORD your God has led you these forty years in the wilderness, that he might humble you, to test you, to know what was in your heart, whether you would keep his commandments or not.\n8:3 He humbled you, allowed you to be hungry, and fed you with manna, which you didn’t know, neither did your fathers know, that he might teach you that man does not live by bread only, but man lives by every word that proceeds out of the LORD’s mouth.\n8:4 Your clothing didn’t grow old on you, neither did your foot swell, these forty years.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Deut.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "8:1 You shall observe to do all the commandments which I command you today, that you may live, and multiply, and go in and possess the land which the LORD swore to your fathers.",
+        "after": "8:5 You shall consider in your heart that as a man disciplines his son, so the LORD your God disciplines you.\n8:6 You shall keep the commandments of the LORD your God, to walk in his ways, and to fear him."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Affirme que les vêtements des Israélites ne se sont pas usés et que leurs pieds n'ont pas enflé durant quarante ans au désert.",
+      "passages": [
+        {
+          "reference": "Deutéronome 8:2-4",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8:2 Souviens-toi de tout le chemin que l''Eternel, ton Dieu, t''a fait faire pendant ces quarante années dans le désert, afin de t''humilier et de t''éprouver, pour savoir quelles étaient les dispositions de ton coeur et si tu garderais ou non ses commandements.\n8:3 Il t''a humilié, il t''a fait souffrir de la faim, et il t''a nourri de la manne, que tu ne connaissais pas et que n''avaient pas connue tes pères, afin de t''apprendre que l''homme ne vit pas de pain seulement, mais que l''homme vit de tout ce qui sort de la bouche de l''Eternel.\n8:4 Ton vêtement ne s''est point usé sur toi, et ton pied ne s''est point enflé, pendant ces quarante années.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Deut.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Deuteronomy 8:2-4",
+          "context": {
+            "before": "8:1 Vous observerez et vous mettrez en pratique tous les commandements que je vous prescris aujourd''hui, afin que vous viviez, que vous multipliiez, et que vous entriez en possession du pays que l''Eternel a juré de donner à vos pères.",
+            "after": "8:5 Reconnais en ton coeur que l''Eternel, ton Dieu, te châtie comme un homme châtie son enfant.\n8:6 Tu observeras les commandements de l''Eternel, ton Dieu, pour marcher dans ses voies et pour le craindre."
+          }
+        }
+      ]
+    }
+  }
+}

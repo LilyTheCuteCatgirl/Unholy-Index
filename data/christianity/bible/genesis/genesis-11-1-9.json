@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-genesis-11-1-9-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Attributes the diversification of human languages and the dispersal of humanity to divine intervention at Babel.",
+  "passages": [
+    {
+      "reference": "Genesis 11:1-9",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11:1 The whole earth was of one language and of one speech.\n11:2 As they traveled east, they found a plain in the land of Shinar, and they lived there.\n11:3 They said to one another, “Come, let’s make bricks, and burn them thoroughly.” They had brick for stone, and they used tar for mortar.\n11:4 They said, “Come, let’s build ourselves a city, and a tower whose top reaches to the sky, and let’s make a name for ourselves, lest we be scattered abroad on the surface of the whole earth.”\n11:5 The LORD came down to see the city and the tower, which the children of men built.\n11:6 The LORD said, “Behold, they are one people, and they all have one language, and this is what they begin to do. Now nothing will be withheld from them, which they intend to do.\n11:7 Come, let’s go down, and there confuse their language, that they may not understand one another’s speech.”\n11:8 So the LORD scattered them abroad from there on the surface of all the earth. They stopped building the city.\n11:9 Therefore its name was called Babel, because there the LORD confused the language of all the earth. From there, the LORD scattered them abroad on the surface of all the earth.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Gen.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "11:10 This is the history of the generations of Shem: Shem was one hundred years old when he became the father of Arpachshad two years after the flood.\n11:11 Shem lived five hundred years after he became the father of Arpachshad, and became the father of more sons and daughters."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attribue la diversification des langues humaines et la dispersion de l'humanité à une intervention divine à Babel.",
+      "passages": [
+        {
+          "reference": "Genèse 11:1-9",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11:1 Toute la terre avait une seule langue et les mêmes mots.\n11:2 Comme ils étaient partis de l''orient, ils trouvèrent une plaine au pays de Schinear, et ils y habitèrent.\n11:3 Ils se dirent l''un à l''autre: Allons! faisons des briques, et cuisons-les au feu. Et la brique leur servit de pierre, et le bitume leur servit de ciment.\n11:4 Ils dirent encore: Allons! bâtissons-nous une ville et une tour dont le sommet touche au ciel, et faisons-nous un nom, afin que nous ne soyons pas dispersés sur la face de toute la terre.\n11:5 L''Eternel descendit pour voir la ville et la tour que bâtissaient les fils des hommes.\n11:6 Et l''Eternel dit: Voici, ils forment un seul peuple et ont tous une même langue, et c''est là ce qu''ils ont entrepris; maintenant rien ne les empêcherait de faire tout ce qu''ils auraient projeté.\n11:7 Allons! descendons, et là confondons leur langage, afin qu''ils n''entendent plus la langue, les uns des autres.\n11:8 Et l''Eternel les dispersa loin de là sur la face de toute la terre; et ils cessèrent de bâtir la ville.\n11:9 C''est pourquoi on l''appela du nom de Babel, car c''est là que l''Eternel confondit le langage de toute la terre, et c''est de là que l''Eternel les dispersa sur la face de toute la terre.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Gen.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Genesis 11:1-9",
+          "context": {
+            "after": "11:10 Voici la postérité de Sem. Sem, âgé de cent ans, engendra Arpacschad, deux ans après le déluge.\n11:11 Sem vécut, après la naissance d''Arpacschad, cinq cents ans; et il engendra des fils et des filles."
+          }
+        }
+      ]
+    }
+  }
+}

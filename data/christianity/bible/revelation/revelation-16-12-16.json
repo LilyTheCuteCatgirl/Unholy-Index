@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-revelation-16-12-16-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes a vision of the Euphrates drying up and frog-like demonic spirits gathering the kings of the Earth for a battle.",
+  "passages": [
+    {
+      "reference": "Revelation 16:12-16",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:12 The sixth poured out his bowl on the great river, the Euphrates. Its water was dried up, that the way might be prepared for the kings that come from the sunrise.\n16:13 I saw coming out of the mouth of the dragon, and out of the mouth of the beast, and out of the mouth of the false prophet, three unclean spirits, something like frogs;\n16:14 for they are spirits of demons, performing signs, which go out to the kings of the whole inhabited earth, to gather them together for the war of that great day of God the Almighty.\n16:15 “Behold, I come like a thief. Blessed is he who watches, and keeps his clothes, so that he doesn’t walk naked, and they see his shame.”\n16:16 He gathered them together into the place which is called in Hebrew, “Harmagedon”.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16:11 and they blasphemed the God of heaven because of their pains and their sores. They still didn’t repent of their works.",
+        "after": "16:17 The seventh poured out his bowl into the air. A loud voice came out of the temple of heaven, from the throne, saying, “It is done!”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit une vision où l'Euphrate s'assèche et des esprits démoniaques semblables à des grenouilles rassemblent les rois de la Terre pour un combat.",
+      "passages": [
+        {
+          "reference": "Apocalypse 16:12-16",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:12 Le sixième versa sa coupe sur le grand fleuve, l''Euphrate. Et son eau tarit, afin que le chemin des rois venant de l''Orient fût préparé.\n16:13 Et je vis sortir de la bouche du dragon, et de la bouche de la bête, et de la bouche du faux prophète, trois esprits impurs, semblables à des grenouilles.\n16:14 Car ce sont des esprits de démons, qui font des prodiges, et qui vont vers les rois de toute la terre, afin de les rassembler pour le combat du grand jour du Dieu tout-puissant.\n16:15 Voici, je viens comme un voleur. Heureux celui qui veille, et qui garde ses vêtements, afin qu''il ne marche pas nu et qu''on ne voie pas sa honte!\n16:16 Ils les rassemblèrent dans le lieu appelé en hébreu Harmaguédon.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 16:12-16",
+          "context": {
+            "before": "16:11 et ils blasphémèrent le Dieu du ciel, à cause de leurs douleurs et de leurs ulcères, et ils ne se repentirent pas de leurs oeuvres.",
+            "after": "16:17 Le septième versa sa coupe dans l''air. Et il sortit du temple, du trône, une voix forte qui disait: C''en est fait!"
+          }
+        }
+      ]
+    }
+  }
+}

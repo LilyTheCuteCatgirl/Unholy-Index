@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-revelation-19-17-21-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes a vision of an angel standing in the sun, a beast and a false prophet cast into a lake of fire, and a sword proceeding from a rider's mouth.",
+  "passages": [
+    {
+      "reference": "Revelation 19:17-21",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19:17 I saw an angel standing in the sun. He cried with a loud voice, saying to all the birds that fly in the sky, “Come! Be gathered together to the great supper of God,\n19:18 that you may eat the flesh of kings, the flesh of captains, the flesh of mighty men, and the flesh of horses and of those who sit on them, and the flesh of all men, both free and slave, small and great.”\n19:19 I saw the beast, the kings of the earth, and their armies, gathered together to make war against him who sat on the horse and against his army.\n19:20 The beast was taken, and with him the false prophet who worked the signs in his sight, with which he deceived those who had received the mark of the beast and those who worshiped his image. These two were thrown alive into the lake of fire that burns with sulfur.\n19:21 The rest were killed with the sword of him who sat on the horse, the sword which came out of his mouth. So all the birds were filled with their flesh.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "19:16 He has on his garment and on his thigh a name written, “KING OF KINGS AND LORD OF LORDS.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit une vision d'un ange se tenant dans le soleil, d'une bête et d'un faux prophète jetés dans un étang de feu, et d'une épée sortant de la bouche d'un cavalier.",
+      "passages": [
+        {
+          "reference": "Apocalypse 19:17-21",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19:17 Et je vis un ange qui se tenait dans le soleil. Et il cria d''une voix forte, disant à tous les oiseaux qui volaient par le milieu du ciel: Venez, rassemblez-vous pour le grand festin de Dieu,\n19:18 afin de manger la chair des rois, la chair des chefs militaires, la chair des puissants, la chair des chevaux et de ceux qui les montent, la chair de tous, libres et esclaves, petits et grands.\n19:19 Et je vis la bête, et les rois de la terre, et leurs armées rassemblées pour faire la guerre à celui qui était assis sur le cheval et à son armée.\n19:20 Et la bête fut prise, et avec elle le faux prophète, qui avait fait devant elle les prodiges par lesquels il avait séduit ceux qui avaient pris la marque de la bête et adoré son image. Ils furent tous les deux jetés vivants dans l''étang ardent de feu et de soufre.\n19:21 Et les autres furent tués par l''épée qui sortait de la bouche de celui qui était assis sur le cheval; et tous les oiseaux se rassasièrent de leur chair.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 19:17-21",
+          "context": {
+            "before": "19:16 Il avait sur son vêtement et sur sa cuisse un nom écrit: Roi des rois et Seigneur des seigneurs."
+          }
+        }
+      ]
+    }
+  }
+}

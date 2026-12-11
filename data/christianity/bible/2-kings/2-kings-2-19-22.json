@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-2-kings-2-19-22-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Elisha healing a city's water source by throwing salt into it and declaring God's word.",
+  "passages": [
+    {
+      "reference": "2 Kings 2:19-22",
+      "book": "2 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2:19 The men of the city said to Elisha, “Behold, please, the situation of this city is pleasant, as my lord sees; but the water is bad, and the land is barren.”\n2:20 He said, “Bring me a new jar, and put salt in it.” Then they brought it to him.\n2:21 He went out to the spring of the waters, and threw salt into it, and said, “The LORD says, ‘I have healed these waters. There shall not be from there any more death or barren wasteland.’”\n2:22 So the waters were healed to this day, according to Elisha’s word which he spoke.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/2Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "2:18 They came back to him while he stayed at Jericho; and he said to them, “Didn’t I tell you, ‘Don’t go’?”",
+        "after": "2:23 He went up from there to Bethel. As he was going up by the way, some youths came out of the city and mocked him, and said to him, “Go up, you baldy! Go up, you baldy!”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'Élisée assainit la source d'eau d'une ville en y jetant du sel et en prononçant la parole divine.",
+      "passages": [
+        {
+          "reference": "2 Rois 2:19-22",
+          "book": "2 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2:19 Les gens de la ville dirent à Elisée: Voici, le séjour de la ville est bon, comme le voit mon seigneur; mais les eaux sont mauvaises, et le pays est stérile.\n2:20 Il dit: Apportez-moi un plat neuf, et mettez-y du sel. Et ils le lui apportèrent.\n2:21 Il alla vers la source des eaux, et il y jeta du sel, et dit: Ainsi parle l''Eternel: J''assainis ces eaux; il n''en proviendra plus ni mort, ni stérilité.\n2:22 Et les eaux furent assainies, jusqu''à ce jour, selon la parole qu''Elisée avait prononcée.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/2Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "2 Kings 2:19-22",
+          "context": {
+            "before": "2:18 Lorsqu''ils furent de retour auprès d''Elisée, qui était à Jéricho, il leur dit: Ne vous avais-je pas dit: N''allez pas?",
+            "after": "2:23 Il monta de là à Béthel; et comme il cheminait à la montée, des petits garçons sortirent de la ville, et se moquèrent de lui. Ils lui disaient: Monte, chauve! monte, chauve!"
+          }
+        }
+      ]
+    }
+  }
+}

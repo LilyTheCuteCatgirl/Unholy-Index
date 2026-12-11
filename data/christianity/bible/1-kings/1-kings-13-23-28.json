@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-1-kings-13-23-28-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports a lion killing a prophet but leaving his body and donkey untouched, interpreted as divine judgment.",
+  "passages": [
+    {
+      "reference": "1 Kings 13:23-28",
+      "book": "1 Kings",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13:23 After he had eaten bread and after he drank, he saddled the donkey for the prophet whom he had brought back.\n13:24 When he had gone, a lion met him by the way and killed him. His body was thrown on the path, and the donkey stood by it. The lion also stood by the body.\n13:25 Behold, men passed by and saw the body thrown on the path, and the lion standing by the body; and they came and told it in the city where the old prophet lived.\n13:26 When the prophet who brought him back from the way heard of it, he said, “It is the man of God who was disobedient to the LORD’s word. Therefore the LORD has delivered him to the lion, which has mauled him and slain him, according to the LORD’s word which he spoke to him.”\n13:27 He said to his sons, saying, “Saddle the donkey for me,” and they saddled it.\n13:28 He went and found his body thrown on the path, and the donkey and the lion standing by the body. The lion had not eaten the body nor mauled the donkey.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/1Kgs.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "13:22 but came back, and have eaten bread and drank water in the place of which he said to you, “Eat no bread, and drink no water,” your body will not come to the tomb of your fathers.’”",
+        "after": "13:29 The prophet took up the body of the man of God, and laid it on the donkey, and brought it back. He came to the city of the old prophet to mourn, and to bury him."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un lion tue un prophète mais laisse son corps et son âne intacts, événement interprété comme un jugement divin.",
+      "passages": [
+        {
+          "reference": "1 Rois 13:23-28",
+          "book": "1 Rois",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13:23 Et quand le prophète qu''il avait ramené eut mangé du pain et qu''il eut bu de l''eau, il sella l''âne pour lui.\n13:24 L''homme de Dieu s''en alla: et il fut rencontré dans le chemin par un lion qui le tua. Son cadavre était étendu dans le chemin; l''âne resta près de lui, et le lion se tint à côté du cadavre.\n13:25 Et voici, des gens qui passaient virent le cadavre étendu dans le chemin et le lion se tenant à côté du cadavre; et ils en parlèrent à leur arrivée dans la ville où demeurait le vieux prophète.\n13:26 Lorsque le prophète qui avait ramené du chemin l''homme de Dieu l''eut appris, il dit: C''est l''homme de Dieu qui a été rebelle à l''ordre de l''Eternel, et l''Eternel l''a livré au lion, qui l''a déchiré et l''a fait mourir, selon la parole que l''Eternel lui avait dite.\n13:27 Puis, s''adressant à ses fils, il dit: Sellez-moi l''âne. Ils le sellèrent,\n13:28 et il partit. Il trouva le cadavre étendu dans le chemin, et l''âne et le lion qui se tenaient à côté du cadavre. Le lion n''avait pas dévoré le cadavre et n''avait pas déchiré l''âne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/1Kgs.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "1 Kings 13:23-28",
+          "context": {
+            "before": "13:22 parce que tu es retourné, et que tu as mangé du pain et bu de l''eau dans le lieu dont il t''avait dit: Tu n''y mangeras point de pain et tu n''y boiras point d''eau, -ton cadavre n''entrera pas dans le sépulcre de tes pères.",
+            "after": "13:29 Le prophète releva le cadavre de l''homme de Dieu, le plaça sur l''âne, et le ramena; et le vieux prophète rentra dans la ville pour le pleurer et pour l''enterrer."
+          }
+        }
+      ]
+    }
+  }
+}

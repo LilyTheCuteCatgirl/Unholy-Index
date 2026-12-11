@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-acts-16-25-29-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports an earthquake opening every prison door and loosening the prisoners' bonds while Paul and Silas pray and sing hymns.",
+  "passages": [
+    {
+      "reference": "Acts 16:25-29",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16:25 But about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them.\n16:26 Suddenly there was a great earthquake, so that the foundations of the prison were shaken; and immediately all the doors were opened, and everyone’s bonds were loosened.\n16:27 The jailer, being roused out of sleep and seeing the prison doors open, drew his sword and was about to kill himself, supposing that the prisoners had escaped.\n16:28 But Paul cried with a loud voice, saying, “Don’t harm yourself, for we are all here!”\n16:29 He called for lights, sprang in, fell down trembling before Paul and Silas,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Acts.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "16:24 Having received such a command, he threw them into the inner prison and secured their feet in the stocks.",
+        "after": "16:30 brought them out, and said, “Sirs, what must I do to be saved?”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte qu'un tremblement de terre ouvre toutes les portes de la prison et défait les liens des prisonniers pendant que Paul et Silas prient et chantent des louanges.",
+      "passages": [
+        {
+          "reference": "Actes 16:25-29",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16:25 Vers le milieu de la nuit, Paul et Silas priaient et chantaient les louanges de Dieu, et les prisonniers les entendaient.\n16:26 Tout à coup il se fit un grand tremblement de terre, en sorte que les fondements de la prison furent ébranlés; au même instant, toutes les portes s''ouvrirent, et les liens de tous les prisonniers furent rompus.\n16:27 Le geôlier se réveilla, et, lorsqu''il vit les portes de la prison ouvertes, il tira son épée et allait se tuer, pensant que les prisonniers s''étaient enfuis.\n16:28 Mais Paul cria d''une voix forte: Ne te fais point de mal, nous sommes tous ici.\n16:29 Alors le geôlier, ayant demandé de la lumière, entra précipitamment, et se jeta tout tremblant aux pieds de Paul et de Silas;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Acts.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Acts 16:25-29",
+          "context": {
+            "before": "16:24 Le geôlier, ayant reçu cet ordre, les jeta dans la prison intérieure, et leur mit les ceps aux pieds.",
+            "after": "16:30 il les fit sortir, et dit: Seigneurs, que faut-il que je fasse pour être sauvé?"
+          }
+        }
+      ]
+    }
+  }
+}

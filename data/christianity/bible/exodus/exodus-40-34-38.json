@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-exodus-40-34-38-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes a cloud filling or covering the tabernacle and directing the Israelites' journeys, with fire visible at night.",
+  "passages": [
+    {
+      "reference": "Exodus 40:34-38",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "40:34 Then the cloud covered the Tent of Meeting, and the LORD’s glory filled the tabernacle.\n40:35 Moses wasn’t able to enter into the Tent of Meeting, because the cloud stayed on it, and the LORD’s glory filled the tabernacle.\n40:36 When the cloud was taken up from over the tabernacle, the children of Israel went onward, throughout all their journeys;\n40:37 but if the cloud wasn’t taken up, then they didn’t travel until the day that it was taken up.\n40:38 For the cloud of the LORD was on the tabernacle by day, and there was fire in the cloud by night, in the sight of all the house of Israel, throughout all their journeys.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Exod.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "40:32 When they went into the Tent of Meeting, and when they came near to the altar, they washed, as the LORD commanded Moses.\n40:33 He raised up the court around the tabernacle and the altar, and set up the screen of the gate of the court. So Moses finished the work."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit une nuée couvrant le tabernacle et guidant les déplacements des Israélites, avec un feu visible la nuit.",
+      "passages": [
+        {
+          "reference": "Exode 40:34-38",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "40:34 Alors la nuée couvrit la tente d''assignation, et la gloire de l''Eternel remplit le tabernacle.\n40:35 Moïse ne pouvait pas entrer dans la tente d''assignation, parce que la nuée restait dessus, et que la gloire de l''Eternel remplissait le tabernacle.\n40:36 Aussi longtemps que durèrent leurs marches, les enfants d''Israël partaient, quand la nuée s''élevait de dessus le tabernacle.\n40:37 Et quand la nuée ne s''élevait pas, ils ne partaient pas, jusqu''à ce qu''elle s''élevât.\n40:38 La nuée de l''Eternel était de jour sur le tabernacle; et de nuit, il y avait un feu, aux yeux de toute la maison d''Israël, pendant toutes leurs marches.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Exod.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Exodus 40:34-38",
+          "context": {
+            "before": "40:32 lorsqu''ils entrèrent dans la tente d''assignation et qu''ils s''approchèrent de l''autel, ils se lavèrent, comme l''Eternel l''avait ordonné à Moïse.\n40:33 Il dressa le parvis autour du tabernacle et de l''autel, et il mit le rideau à la porte du parvis. Ce fut ainsi que Moïse acheva l''ouvrage."
+          }
+        }
+      ]
+    }
+  }
+}

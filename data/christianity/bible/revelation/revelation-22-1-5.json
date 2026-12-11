@@ -1,0 +1,51 @@
+{
+  "id": "christianity-bible-revelation-22-1-5-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Describes a vision of the river and tree of life, with healing leaves and perpetual divine illumination replacing night and sunlight.",
+  "passages": [
+    {
+      "reference": "Revelation 22:1-5",
+      "book": "Revelation",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:1 He showed me a river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb,\n22:2 in the middle of its street. On this side of the river and on that was the tree of life, bearing twelve kinds of fruits, yielding its fruit every month. The leaves of the tree were for the healing of the nations.\n22:3 There will be no curse any more. The throne of God and of the Lamb will be in it, and his servants will serve him.\n22:4 They will see his face, and his name will be on their foreheads.\n22:5 There will be no night, and they need no lamp light or sun light; for the Lord God will illuminate them. They will reign forever and ever.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Rev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "after": "22:6 He said to me, “These words are faithful and true. The Lord God of the spirits of the prophets sent his angel to show to his bondservants the things which must happen soon.”"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Décrit une vision du fleuve et de l'arbre de vie, dont les feuilles guérissent les nations, dans un monde éclairé perpétuellement par Dieu, sans nuit ni lumière solaire nécessaire.",
+      "passages": [
+        {
+          "reference": "Apocalypse 22:1-5",
+          "book": "Apocalypse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:1 Et il me montra un fleuve d''eau de la vie, limpide comme du cristal, qui sortait du trône de Dieu et de l''agneau.\n22:2 Au milieu de la place de la ville et sur les deux bords du fleuve, il y avait un arbre de vie, produisant douze fois des fruits, rendant son fruit chaque mois, et dont les feuilles servaient à la guérison des nations.\n22:3 Il n''y aura plus d''anathème. Le trône de Dieu et de l''agneau sera dans la ville; ses serviteurs le serviront\n22:4 et verront sa face, et son nom sera sur leurs fronts.\n22:5 Il n''y aura plus de nuit; et ils n''auront besoin ni de lampe ni de lumière, parce que le Seigneur Dieu les éclairera. Et ils régneront aux siècles des siècles.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Rev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Revelation 22:1-5",
+          "context": {
+            "after": "22:6 Et il me dit: Ces paroles sont certaines et véritables; et le Seigneur, le Dieu des esprits des prophètes, a envoyé son ange pour montrer à ses serviteurs les choses qui doivent arriver bientôt."
+          }
+        }
+      ]
+    }
+  }
+}

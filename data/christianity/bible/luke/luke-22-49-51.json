@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-luke-22-49-51-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports Jesus healing a man's severed ear by touching it during his arrest.",
+  "passages": [
+    {
+      "reference": "Luke 22:49-51",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22:49 When those who were around him saw what was about to happen, they said to him, “Lord, shall we strike with the sword?”\n22:50 A certain one of them struck the servant of the high priest, and cut off his right ear.\n22:51 But Jesus answered, “Let me at least do this”—and he touched his ear and healed him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Luke.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "22:48 But Jesus said to him, “Judas, do you betray the Son of Man with a kiss?”",
+        "after": "22:52 Jesus said to the chief priests, captains of the temple, and elders, who had come against him, “Have you come out as against a robber, with swords and clubs?"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que Jésus guérit, en la touchant, l'oreille tranchée d'un homme lors de son arrestation.",
+      "passages": [
+        {
+          "reference": "Luc 22:49-51",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22:49 Ceux qui étaient avec Jésus, voyant ce qui allait arriver, dirent: Seigneur, frapperons-nous de l''épée?\n22:50 Et l''un d''eux frappa le serviteur du souverain sacrificateur, et lui emporta l''oreille droite.\n22:51 Mais Jésus, prenant la parole, dit: Laissez, arrêtez! Et, ayant touché l''oreille de cet homme, il le guérit.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Luke.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Luke 22:49-51",
+          "context": {
+            "before": "22:48 Et Jésus lui dit: Judas, c''est par un baiser que tu livres le Fils de l''homme!",
+            "after": "22:52 Jésus dit ensuite aux principaux sacrificateurs, aux chefs des gardes du temple, et aux anciens, qui étaient venus contre lui: Vous êtes venus, comme après un brigand, avec des épées et des bâtons."
+          }
+        }
+      ]
+    }
+  }
+}

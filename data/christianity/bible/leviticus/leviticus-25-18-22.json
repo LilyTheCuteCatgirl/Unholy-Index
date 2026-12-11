@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-leviticus-25-18-22-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Promises a divinely blessed sixth-year harvest sufficient to sustain the people for three years.",
+  "passages": [
+    {
+      "reference": "Leviticus 25:18-22",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25:18 “‘Therefore you shall do my statutes, and keep my ordinances and do them; and you shall dwell in the land in safety.\n25:19 The land shall yield its fruit, and you shall eat your fill, and dwell therein in safety.\n25:20 If you said, “What shall we eat the seventh year? Behold, we shall not sow, nor gather in our increase;”\n25:21 then I will command my blessing on you in the sixth year, and it shall bear fruit for the three years.\n25:22 You shall sow the eighth year, and eat of the fruits from the old store until the ninth year. Until its fruits come in, you shall eat the old store.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Lev.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "25:16 According to the length of the years you shall increase its price, and according to the shortness of the years you shall diminish its price; for he is selling the number of the crops to you.\n25:17 You shall not wrong one another, but you shall fear your God; for I am the LORD your God.",
+        "after": "25:23 “‘The land shall not be sold in perpetuity, for the land is mine; for you are strangers and live as foreigners with me.\n25:24 In all the land of your possession you shall grant a redemption for the land."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Promet une récolte de la sixième année, bénie par Dieu, suffisante pour nourrir le peuple pendant trois ans.",
+      "passages": [
+        {
+          "reference": "Lévitique 25:18-22",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25:18 Mettez mes lois en pratique, observez mes ordonnances et mettez-les en pratique; et vous habiterez en sécurité dans le pays.\n25:19 Le pays donnera ses fruits, vous mangerez à satiété, et vous y habiterez en sécurité.\n25:20 Si vous dites: Que mangerons-nous la septième année, puisque nous ne sèmerons point et ne ferons point nos récoltes?\n25:21 je vous accorderai ma bénédiction la sixième année, et elle donnera des produits pour trois ans.\n25:22 Vous sèmerez la huitième année, et vous mangerez de l''ancienne récolte; jusqu''à la neuvième année, jusqu''à la nouvelle récolte, vous mangerez de l''ancienne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Lev.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Leviticus 25:18-22",
+          "context": {
+            "before": "25:16 Plus il y aura d''années, plus tu élèveras le prix; et moins il y aura d''années, plus tu le réduiras; car c''est le nombre des récoltes qu''il te vend.\n25:17 Aucun de vous ne trompera son prochain, et tu craindras ton Dieu; car je suis l''Eternel, votre Dieu.",
+            "after": "25:23 Les terres ne se vendront point à perpétuité; car le pays est à moi, car vous êtes chez moi comme étrangers et comme habitants.\n25:24 Dans tout le pays dont vous aurez la possession, vous établirez le droit de rachat pour les terres."
+          }
+        }
+      ]
+    }
+  }
+}

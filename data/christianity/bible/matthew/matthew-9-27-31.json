@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-matthew-9-27-31-absurdity",
+  "type": "absurdity",
+  "religion": "christianity",
+  "categories": ["absurd-claim"],
+  "description": "Reports two blind men regaining sight after Jesus touches their eyes and speaks about their faith.",
+  "passages": [
+    {
+      "reference": "Matthew 9:27-31",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9:27 As Jesus passed by from there, two blind men followed him, calling out and saying, “Have mercy on us, son of David!”\n9:28 When he had come into the house, the blind men came to him. Jesus said to them, “Do you believe that I am able to do this?” They told him, “Yes, Lord.”\n9:29 Then he touched their eyes, saying, “According to your faith be it done to you.”\n9:30 Then their eyes were opened. Jesus strictly commanded them, saying, “See that no one knows about this.”\n9:31 But they went out and spread abroad his fame in all that land.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/en/web/books/Matt.json",
+          "label": "WEB"
+        }
+      ],
+      "license": "Public domain",
+      "context": {
+        "before": "9:26 The report of this went out into all that land.",
+        "after": "9:32 As they went out, behold, a mute man who was demon possessed was brought to him."
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rapporte que deux aveugles recouvrent la vue après que Jésus leur touche les yeux et évoque leur foi.",
+      "passages": [
+        {
+          "reference": "Matthieu 9:27-31",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9:27 Etant parti de là, Jésus fut suivi par deux aveugles, qui criaient: Aie pitié de nous, Fils de David!\n9:28 Lorsqu''il fut arrivé à la maison, les aveugles s''approchèrent de lui, et Jésus leur dit: Croyez-vous que je puisse faire cela? Oui, Seigneur, lui répondirent-ils.\n9:29 Alors il leur toucha les yeux, en disant: Qu''il vous soit fait selon votre foi.\n9:30 Et leurs yeux s''ouvrirent. Jésus leur fit cette recommandation sévère: Prenez garde que personne ne le sache.\n9:31 Mais, dès qu''ils furent sortis, ils répandirent sa renommée dans tout le pays.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2/versions/fr/lsg/books/Matt.json",
+              "label": "LSG 1910"
+            }
+          ],
+          "license": "Public domain",
+          "originalReference": "Matthew 9:27-31",
+          "context": {
+            "before": "9:26 Le bruit s''en répandit dans toute la contrée.",
+            "after": "9:32 Comme ils s''en allaient, voici, on amena à Jésus un démoniaque muet."
+          }
+        }
+      ]
+    }
+  }
+}
