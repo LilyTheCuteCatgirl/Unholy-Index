@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-15-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "A meal with love is better than a feast with hatred.",
+  "passages": [
+    {
+      "reference": "Proverbs 15:17",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 Better is a dinner of herbs, where love is, than a fattened calf with hatred.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un repas avec l’amour vaut mieux qu’un festin avec la haine.",
+      "passages": [
+        {
+          "reference": "Proverbes 15:17",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Mieux vaut de l'herbe pour nourriture, là où règne l'amour, Qu'un boeuf engraissé, si la haine est là.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 15:17"
+        }
+      ]
+    }
+  }
+}

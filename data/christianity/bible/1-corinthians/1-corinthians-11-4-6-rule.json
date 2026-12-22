@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-11-4-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "A man's head is to be uncovered and a woman's covered when praying or prophesying as stated.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 11:4-6",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 Every man praying or prophesying, having his head covered, dishonors his head.\n5 But every woman praying or prophesying with her head uncovered dishonors her head. For it is one and the same thing as if she were shaved.\n6 For if a woman is not covered, let her hair also be cut off. But if it is shameful for a woman to have her hair cut off or be shaved, let her be covered.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’homme doit avoir la tête découverte et la femme couverte lors de la prière ou de la prophétie selon le passage.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 11:4-6",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Tout homme qui prie ou qui prophétise, la tête couverte, déshonore son chef.\n5 Toute femme, au contraire, qui prie ou qui prophétise, la tête non voilée, déshonore son chef: c'est comme si elle était rasée.\n6 Car si une femme n'est pas voilée, qu'elle se coupe aussi les cheveux. Or, s'il est honteux pour une femme d'avoir les cheveux coupés ou d'être rasée, qu'elle se voile.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 11:4-6"
+        }
+      ]
+    }
+  }
+}

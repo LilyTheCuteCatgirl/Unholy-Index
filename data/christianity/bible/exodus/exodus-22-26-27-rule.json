@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-26-27-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Return a neighbor's pledged garment before sunset.",
+  "passages": [
+    {
+      "reference": "Exodus 22:26-27",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "26 If you take your neighbor’s garment as collateral, you shall restore it to him before the sun goes down,\n27 for that is his only covering, it is his garment for his skin. What would he sleep in? It will happen, when he cries to me, that I will hear, for I am gracious.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rendre le vêtement pris en gage au prochain avant le coucher du soleil.",
+      "passages": [
+        {
+          "reference": "Exode 22:26-27",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "26 Si tu prends en gage le vêtement de ton prochain, tu le lui rendras avant le coucher du soleil;\n27 car c'est sa seule couverture, c'est le vêtement dont il s'enveloppe le corps: dans quoi coucherait-il? S'il crie à moi, je l'entendrai, car je suis miséricordieux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:26-27"
+        }
+      ]
+    }
+  }
+}

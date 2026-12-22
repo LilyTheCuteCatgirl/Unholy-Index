@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nur-24-61-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "Eating in the listed houses and eating together or separately is not blameworthy; greet when entering.",
+  "passages": [
+    {
+      "reference": "An-Nur (24:61)",
+      "book": "An-Nur",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "No blame is there upon the blind nor any blame upon the lame nor any blame upon the sick nor on yourselves if ye eat from your houses, or the houses of your fathers, or the houses of your mothers, or the houses of your brothers, or the houses of your sisters, or the houses of your fathers' brothers, or the houses of your fathers' sisters, or the houses of your mothers' brothers, or the houses of your mothers' sisters, or (from that) whereof ye hold the keys, or (from the house) of a friend. No sin shall it be for you whether ye eat together or apart. But when ye enter houses, salute one another with a greeting from Allah, blessed and sweet. Thus Allah maketh clear His revelations for you, that haply ye may understand",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Manger dans les maisons énumérées et manger ensemble ou séparément n’est pas blâmable ; saluer en entrant.",
+      "passages": [
+        {
+          "reference": "La lumière (24:61)",
+          "book": "La lumière",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Il n'y a pas d'empêchement à l'aveugle, au boiteux, au malade, ainsi qu'à vous-mêmes de manger dans vos maisons, ou dans les maisons de vos pères, ou dans celles de vos mères, ou de vos frères, ou de vos sœurs, ou de vos oncles paternels, ou de vos tantes paternelles ou de vos oncles maternels, ou de vos tantes maternelles, ou dans celles dont vous possédez les clefs, ou chez vos amis. Nul empêchement à vous, non plus, de manger ensemble, ou séparément. Quand donc vous entrez dans des maisons, adressez-vous mutuellement des salutations venant d'Allah, bénies et agréables. C'est ainsi qu'Allah vous expose Ses versets, afin que vous compreniez.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/24:61",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nur (24:61)"
+        }
+      ]
+    }
+  }
+}

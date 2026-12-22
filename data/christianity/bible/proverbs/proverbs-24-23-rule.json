@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-24-23-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Showing partiality in judgment is described as not good.",
+  "passages": [
+    {
+      "reference": "Proverbs 24:23",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23 These also are sayings of the wise: To show partiality in judgment is not good.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Faire preuve de partialité dans un jugement est présenté comme mauvais.",
+      "passages": [
+        {
+          "reference": "Proverbes 24:23",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23 Voici encore ce qui vient des sages: Il n'est pas bon, dans les jugements, d'avoir égard aux personnes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 24:23"
+        }
+      ]
+    }
+  }
+}

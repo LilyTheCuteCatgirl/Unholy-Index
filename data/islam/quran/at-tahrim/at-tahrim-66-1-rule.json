@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-at-tahrim-66-1-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended"],
+  "description": "The Prophet is reproached for forbidding himself what Allah made lawful.",
+  "passages": [
+    {
+      "reference": "At-Tahrim (66:1)",
+      "book": "At-Tahrim",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O Prophet! Why bannest thou that which Allah hath made lawful for thee, seeking to please thy wives? And Allah is Forgiving, Merciful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est reproché au Prophète de s’interdire ce qu’Allah lui a rendu licite.",
+      "passages": [
+        {
+          "reference": "La défense (66:1)",
+          "book": "La défense",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O Prophète! Pourquoi, en recherchant l'agrément de tes femmes, t'interdis-tu ce qu'Allah t'a rendu licite? Et Allah est Pardonneur, Très Miséricordieux.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/66:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "At-Tahrim (66:1)"
+        }
+      ]
+    }
+  }
+}

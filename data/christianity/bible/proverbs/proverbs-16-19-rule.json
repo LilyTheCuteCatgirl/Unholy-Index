@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-16-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Humility with the lowly is better than sharing plunder with the proud.",
+  "passages": [
+    {
+      "reference": "Proverbs 16:19",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 It is better to be of a lowly spirit with the poor, than to divide the plunder with the proud.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’humilité avec les humbles vaut mieux que le partage du butin avec les orgueilleux.",
+      "passages": [
+        {
+          "reference": "Proverbes 16:19",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Mieux vaut être humble avec les humbles Que de partager le butin avec les orgueilleux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 16:19"
+        }
+      ]
+    }
+  }
+}

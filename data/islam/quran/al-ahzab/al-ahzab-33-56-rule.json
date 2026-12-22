@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-ahzab-33-56-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Invoke blessings and peace upon the Prophet.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:56)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! Allah and His angels shower blessings on the Prophet. O ye who believe! Ask blessings on him and salute him with a worthy salutation",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prier sur le Prophète et le saluer.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:56)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Certes, Allah et Ses Anges prient sur le Prophète; ô vous qui croyez priez sur lui et adressez [lui] vos salutations.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:56",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Ahzab (33:56)"
+        }
+      ]
+    }
+  }
+}

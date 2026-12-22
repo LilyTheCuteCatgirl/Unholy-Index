@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-mumtahanah-60-10-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "Believing emigrant women must be examined and not sent back to unbelievers; the verse sets marriage and compensation provisions.",
+  "passages": [
+    {
+      "reference": "Al-Mumtahanah (60:10)",
+      "book": "Al-Mumtahanah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! When believing women come unto you as fugitives, examine them. Allah is Best Aware of their faith. Then, if ye know them for true believers, send them not back unto the disbelievers. They are not lawful for them (the disbelievers), nor are they (the disbelievers) lawful for them. And give them (the disbelievers) that which they have spent (upon them). And it is no sin for you to marry such women when ye have given them their dues. And hold not to the ties of disbelieving women; and ask for (the return of) that which ye have spent; and let them (the disbelievers) ask for that which they have spent. That is the judgment of Allah. He judgeth between you. Allah is Knower, Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les croyantes émigrées doivent être éprouvées et ne pas être renvoyées aux mécréants ; le verset fixe des dispositions de mariage et de compensation.",
+      "passages": [
+        {
+          "reference": "Mise à l’épreuve (60:10)",
+          "book": "Mise à l’épreuve",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui avez cru! Quand les croyantes viennent à vous en émigrées, éprouvez-les; Allah connaît mieux leur foi; si vous constatez qu'elles sont croyantes, ne les renvoyez pas aux mécréants. Elles ne sont pas licites [en tant qu'épouses] pour eux, et eux non plus ne sont pas licites [en tant qu'époux] pour elles. Et rendez-leur ce qu'ils ont dépensé (comme mahr). Il ne vous sera fait aucun grief en vous mariant avec elles quand vous leur aurez donné leur mahr. Et ne gardez pas de liens conjugaux avec les mécréantes. Réclamez ce que vous avez dépensé et que (les mécréants) aussi réclament ce qu'ils ont dépensé. Tel est le jugement d'Allah par lequel Il juge entre vous, et Allah est Omniscient et Sage.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/60:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Mumtahanah (60:10)"
+        }
+      ]
+    }
+  }
+}

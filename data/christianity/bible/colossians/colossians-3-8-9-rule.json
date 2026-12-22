@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-colossians-3-8-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Put away anger, malice, slander, filthy speech and lying.",
+  "passages": [
+    {
+      "reference": "Colossians 3:8-9",
+      "book": "Colossians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 but now you must put them all away: anger, wrath, malice, slander, and shameful speaking out of your mouth.\n9 Don’t lie to one another, seeing that you have put off the old man with his doings,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Col.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rejeter la colère, la méchanceté, la calomnie, les paroles honteuses et le mensonge.",
+      "passages": [
+        {
+          "reference": "Colossiens 3:8-9",
+          "book": "Colossiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Mais maintenant, renoncez à toutes ces choses, à la colère, à l'animosité, à la méchanceté, à la calomnie, aux paroles déshonnêtes qui pourraient sortir de votre bouche.\n9 Ne mentez pas les uns aux autres, vous étant dépouillés du vieil homme et de ses oeuvres,",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Col.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Colossians 3:8-9"
+        }
+      ]
+    }
+  }
+}

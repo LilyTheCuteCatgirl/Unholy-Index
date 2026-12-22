@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-james-1-19-20-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Be quick to listen, slow to speak, and slow to anger.",
+  "passages": [
+    {
+      "reference": "James 1:19-20",
+      "book": "James",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger;\n20 for the anger of man doesn’t produce the righteousness of God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jas.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Être prompt à écouter, lent à parler et lent à se mettre en colère.",
+      "passages": [
+        {
+          "reference": "Jacques 1:19-20",
+          "book": "Jacques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Sachez-le, mes frères bien-aimés. Ainsi, que tout homme soit prompt à écouter, lent à parler, lent à se mettre en colère;\n20 car la colère de l'homme n'accomplit pas la justice de Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jas.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "James 1:19-20"
+        }
+      ]
+    }
+  }
+}

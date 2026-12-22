@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-7-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["permission"],
+  "description": "If an unbelieving spouse departs, let them depart; the brother or sister is not bound in such circumstances.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 7:15",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 Yet if the unbeliever departs, let there be separation. The brother or the sister is not under bondage in such cases, but God has called us in peace.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Si le conjoint non croyant se sépare, le laisser partir ; le frère ou la sœur n’est pas lié dans ce cas.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 7:15",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Si le non-croyant se sépare, qu'il se sépare; le frère ou la soeur ne sont pas liés dans ces cas-là. Dieu nous a appelés à vivre en paix.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 7:15"
+        }
+      ]
+    }
+  }
+}

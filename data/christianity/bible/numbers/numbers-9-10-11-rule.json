@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-9-10-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "Those unclean through a corpse or away on a journey may observe Passover in the second month.",
+  "passages": [
+    {
+      "reference": "Numbers 9:10-11",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 “Say to the children of Israel, ‘If any man of you or of your generations is unclean by reason of a dead body, or is on a journey far away, he shall still keep the Passover to the LORD.\n11 In the second month, on the fourteenth day at evening they shall keep it; they shall eat it with unleavened bread and bitter herbs.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ceux qui sont impurs à cause d’un mort ou en voyage peuvent célébrer la Pâque le deuxième mois.",
+      "passages": [
+        {
+          "reference": "Nombres 9:10-11",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Parle aux enfants d'Israël, et dis-leur: Si quelqu'un d'entre vous ou de vos descendants est impur à cause d'un mort, ou est en voyage dans le lointain, il célébrera la Pâque en l'honneur de l'Eternel.\n11 C'est au second mois qu'ils la célébreront, le quatorzième jour, entre les deux soirs; ils la mangeront avec des pains sans levain et des herbes amères.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 9:10-11"
+        }
+      ]
+    }
+  }
+}

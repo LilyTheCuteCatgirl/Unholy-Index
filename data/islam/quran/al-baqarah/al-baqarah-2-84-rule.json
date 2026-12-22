@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-baqarah-2-84-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not shed one another's blood or expel one another from homes under the stated covenant.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:84)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when We made with you a covenant (saying): Shed not the blood of your people nor turn (a party of) your people out of your dwellings. Then ye ratified (Our covenant) and ye were witnesses (thereto)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas verser le sang les uns des autres ni s’expulser mutuellement des demeures selon l’engagement énoncé.",
+      "passages": [
+        {
+          "reference": "La vache (2:84)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et rappelez-vous, lorsque Nous obtînmes de vous l'engagement de ne pas vous verser le sang, [par le meurtre] de ne pas vous expulser les uns les autres de vos maisons. Puis vous y avez souscrit avec votre propre témoignage.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:84",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Baqarah (2:84)"
+        }
+      ]
+    }
+  }
+}

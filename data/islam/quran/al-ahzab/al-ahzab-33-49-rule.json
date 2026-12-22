@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-ahzab-33-49-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "Divorced believing women not yet touched have no waiting period to count; give a gift and release them honorably.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:49)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! If ye wed believing women and divorce them before ye have touched them, then there is no period that ye should reckon. But content them and release them handsomely",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les croyantes divorcées avant d’avoir été touchées n’ont pas de délai d’attente à compter ; leur faire un don et les libérer convenablement.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:49)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui croyez! Quand vous vous mariez avec des croyantes et qu'ensuite vous divorcez d'avec elles avant de les avoir touchées, vous ne pouvez leur imposer un délai d'attente. Donnez-leur jouissance [d'un bien] et libérez-les [par un divorce] sans préjudice.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:49",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Ahzab (33:49)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-a-raf-7-204-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Listen attentively and remain silent when the Quran is recited.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:204)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when the Qur'an is recited, give ear to it and pay heed, that ye may obtain mercy",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Écouter attentivement et garder le silence lorsque le Coran est récité.",
+      "passages": [
+        {
+          "reference": "El-araf (7:204)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et quand on récite le Coran, prêtez-lui l'oreille attentivement et observez le silence, afin que vous obteniez la miséricorde (d'Allah).",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:204",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-A'raf (7:204)"
+        }
+      ]
+    }
+  }
+}

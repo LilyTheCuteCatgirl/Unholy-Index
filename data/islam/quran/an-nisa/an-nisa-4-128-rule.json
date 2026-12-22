@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nisa-4-128-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "permission"],
+  "description": "Spouses may reach a reconciliation when a wife fears ill-treatment or desertion; reconciliation is described as better.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:128)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "If a woman feareth ill treatment from her husband, or desertion, it is no sin for them twain if they make terms of peace between themselves. Peace is better. But greed hath been made present in the minds (of men). If ye do good and keep from evil, lo! Allah is ever Informed of what ye do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les époux peuvent parvenir à un arrangement si la femme craint le mauvais traitement ou l’abandon ; l’arrangement est présenté comme meilleur.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:128)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et si une femme craint de son mari abandon ou indifférence, alors ce n'est pas un péché pour les deux s'ils se réconcilient par un compromis quelconque, et la réconciliation est meilleure, puisque les âmes sont portées à la ladrerie. Mais si vous agissez en bien et vous êtes pieux... Allah est, certes, Parfaitement Connaisseur de ce que vous faites.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:128",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nisa (4:128)"
+        }
+      ]
+    }
+  }
+}

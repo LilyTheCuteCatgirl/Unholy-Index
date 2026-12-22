@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-23-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Pluck a neighbor's grain by hand, but do not use a sickle.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 23:25",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 When you come into your neighbor’s standing grain, then you may pluck the ears with your hand; but you shall not use a sickle on your neighbor’s standing grain.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Cueillir à la main des épis du prochain, mais ne pas utiliser de faucille.",
+      "passages": [
+        {
+          "reference": "Deutéronome 23:25",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 Si tu entres dans les blés de ton prochain, tu pourras cueillir des épis avec la main, mais tu n'agiteras point la faucille sur les blés de ton prochain.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 23:25"
+        }
+      ]
+    }
+  }
+}

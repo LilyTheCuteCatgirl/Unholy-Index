@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-baqarah-2-229-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "Divorce is twice as specified; taking back gifts is forbidden except in the stated situation, and separation or retention must be honorable.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:229)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Divorce must be pronounced twice and then (a woman) must be retained in honour or released in kindness. And it is not lawful for you that ye take from women aught of that which ye have given them; except (in the case) when both fear that they may not be able to keep within the limits (imposed by) Allah. And if ye fear that they may not be able to keep the limits of Allah, in that case it is no sin for either of them if the woman ransom herself. These are the limits (imposed by) Allah. Transgress them not. For whoso transgresseth Allah's limits: such are wrong-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le divorce est deux fois selon le passage ; reprendre les biens donnés est interdit sauf dans la situation indiquée, et la séparation ou le maintien doivent être convenables.",
+      "passages": [
+        {
+          "reference": "La vache (2:229)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Le divorce est permis pour seulement deux fois. Alors, c'est soit la reprise conformément à la bienséance, ou la libération avec gentillesse. Et il ne vous est pas permis de reprendre quoi que ce soit de ce que vous leur aviez donné, - à moins que tous deux ne craignent de ne point pouvoir se conformer aux ordres imposés par Allah. Si donc vous craignez que tous deux ne puissent se conformer aux ordres d'Allah, alors ils ne commettent aucun péché si la femme se rachète avec quelque bien. Voilà les ordres d'Allah. Ne les transgressez donc pas. Et ceux qui transgressent les ordres d'Allah ceux-là sont les injustes.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:229",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Baqarah (2:229)"
+        }
+      ]
+    }
+  }
+}

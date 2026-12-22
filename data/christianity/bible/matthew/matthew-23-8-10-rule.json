@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-23-8-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not be called Rabbi or teacher or call anyone on earth father as stated.",
+  "passages": [
+    {
+      "reference": "Matthew 23:8-10",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 But you are not to be called ‘Rabbi’, for one is your teacher, the Christ, and all of you are brothers.\n9 Call no man on the earth your father, for one is your Father, he who is in heaven.\n10 Neither be called masters, for one is your master, the Christ.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se faire appeler Rabbi ou directeur ni appeler quelqu’un sur terre père selon le passage.",
+      "passages": [
+        {
+          "reference": "Matthieu 23:8-10",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Mais vous, ne vous faites pas appeler Rabbi; car un seul est votre Maître, et vous êtes tous frères.\n9 Et n'appelez personne sur la terre votre père; car un seul est votre Père, celui qui est dans les cieux.\n10 Ne vous faites pas appeler directeurs; car un seul est votre Directeur, le Christ.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 23:8-10"
+        }
+      ]
+    }
+  }
+}

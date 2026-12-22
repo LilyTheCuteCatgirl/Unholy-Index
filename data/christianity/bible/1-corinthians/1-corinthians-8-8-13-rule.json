@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-8-8-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not let liberty regarding food become a stumbling block to the weak.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 8:8-13",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 But food will not commend us to God. For neither, if we don’t eat are we the worse, nor if we eat are we the better.\n9 But be careful that by no means does this liberty of yours become a stumbling block to the weak.\n10 For if a man sees you who have knowledge sitting in an idol’s temple, won’t his conscience, if he is weak, be emboldened to eat things sacrificed to idols?\n11 And through your knowledge, he who is weak perishes, the brother for whose sake Christ died.\n12 Thus, sinning against the brothers, and wounding their conscience when it is weak, you sin against Christ.\n13 Therefore, if food causes my brother to stumble, I will eat no meat forever more, that I don’t cause my brother to stumble.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas laisser la liberté alimentaire devenir une occasion de chute pour les faibles.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 8:8-13",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Ce n'est pas un aliment qui nous rapproche de Dieu: si nous en mangeons, nous n'avons rien de plus; si nous n'en mangeons pas, nous n'avons rien de moins.\n9 Prenez garde, toutefois, que votre liberté ne devienne une pierre d'achoppement pour les faibles.\n10 Car, si quelqu'un te voit, toi qui as de la connaissance, assis à table dans un temple d'idoles, sa conscience, à lui qui est faible, ne le portera-t-elle pas à manger des viandes sacrifiées aux idoles?\n11 Et ainsi le faible périra par ta connaissance, le frère pour lequel Christ est mort!\n12 En péchant de la sorte contre les frères, et en blessant leur conscience faible, vous péchez contre Christ.\n13 C'est pourquoi, si un aliment scandalise mon frère, je ne mangerai jamais de viande, afin de ne pas scandaliser mon frère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 8:8-13"
+        }
+      ]
+    }
+  }
+}

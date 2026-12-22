@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ash-shura-42-39-40-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "permission"],
+  "description": "Responding to oppression and equivalent retaliation are recognized; pardon and reconciliation are rewarded.",
+  "passages": [
+    {
+      "reference": "Ash-Shura (42:39-40)",
+      "book": "Ash-Shura",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "39 And those who, when great wrong is done to them, defend themselves\n40 The guerdon of an ill-deed is an ill the like thereof. But whosoever pardoneth and amendeth, his wage is the affair of Allah. Lo! He loveth not wrong-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La défense contre l’oppression et la rétribution équivalente sont reconnues ; le pardon et la réconciliation sont récompensés.",
+      "passages": [
+        {
+          "reference": "La consultation (42:39-40)",
+          "book": "La consultation",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "39 et qui, atteints par l'injustice, ripostent.\n40 La sanction d'une mauvaise action est une mauvaise action [une peine] identique. Mais quiconque pardonne et réforme, son salaire incombe à Allah. Il n'aime point les injustes!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/42:39",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ash-Shura (42:39-40)"
+        }
+      ]
+    }
+  }
+}

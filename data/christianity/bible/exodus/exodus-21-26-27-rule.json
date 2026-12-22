@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-21-26-27-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Free a servant whose eye or tooth is destroyed by the master.",
+  "passages": [
+    {
+      "reference": "Exodus 21:26-27",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "26 “If a man strikes his servant’s eye, or his maid’s eye, and destroys it, he shall let him go free for his eye’s sake.\n27 If he strikes out his male servant’s tooth, or his female servant’s tooth, he shall let the servant go free for his tooth’s sake.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Libérer le serviteur dont le maître a détruit un œil ou une dent.",
+      "passages": [
+        {
+          "reference": "Exode 21:26-27",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "26 Si un homme frappe l'oeil de son esclave, homme ou femme, et qu'il lui fasse perdre l'oeil, il le mettra en liberté, pour prix de son oeil.\n27 Et s'il fait tomber une dent à son esclave, homme ou femme, il le mettra en liberté, pour prix de sa dent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 21:26-27"
+        }
+      ]
+    }
+  }
+}

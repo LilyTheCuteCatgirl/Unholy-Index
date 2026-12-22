@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not steal, deceive, or lie to one another.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:11",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 “‘You shall not steal. “‘You shall not lie. “‘You shall not deceive one another.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas voler, tromper ni mentir les uns aux autres.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:11",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Vous ne déroberez point, et vous n'userez ni de mensonge ni de tromperie les uns envers les autres.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:11"
+        }
+      ]
+    }
+  }
+}

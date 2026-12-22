@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-12-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Bless persecutors and do not curse them.",
+  "passages": [
+    {
+      "reference": "Romans 12:14",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 Bless those who persecute you; bless, and don’t curse.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Bénir les persécuteurs et ne pas les maudire.",
+      "passages": [
+        {
+          "reference": "Romains 12:14",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Bénissez ceux qui vous persécutent, bénissez et ne maudissez pas.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 12:14"
+        }
+      ]
+    }
+  }
+}

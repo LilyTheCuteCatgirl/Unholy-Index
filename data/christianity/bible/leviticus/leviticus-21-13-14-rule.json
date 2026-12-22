@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-21-13-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "The high priest is to marry a virgin of his own people, not the women listed.",
+  "passages": [
+    {
+      "reference": "Leviticus 21:13-14",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 “‘He shall take a wife in her virginity.\n14 He shall not marry a widow, or one divorced, or a woman who has been defiled, or a prostitute. He shall take a virgin of his own people as a wife.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le souverain sacrificateur doit épouser une vierge de son peuple, et non les femmes énumérées.",
+      "passages": [
+        {
+          "reference": "Lévitique 21:13-14",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Il prendra pour femme une vierge.\n14 Il ne prendra ni une veuve, ni une femme répudiée, ni une femme déshonorée ou prostituée; mais il prendra pour femme une vierge parmi son peuple.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 21:13-14"
+        }
+      ]
+    }
+  }
+}

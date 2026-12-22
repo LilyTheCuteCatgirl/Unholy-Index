@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-thessalonians-5-14-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Admonish the disorderly, support the weak, be patient and do not repay evil with evil.",
+  "passages": [
+    {
+      "reference": "1 Thessalonians 5:14-15",
+      "book": "1 Thessalonians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 We exhort you, brothers: Admonish the disorderly; encourage the faint-hearted; support the weak; be patient toward all.\n15 See that no one returns evil for evil to anyone, but always follow after that which is good for one another and for all.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Thess.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Avertir ceux qui vivent dans le désordre, soutenir les faibles, être patient et ne pas rendre le mal pour le mal.",
+      "passages": [
+        {
+          "reference": "1 Thessaloniciens 5:14-15",
+          "book": "1 Thessaloniciens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Nous vous en prions aussi, frères, avertissez ceux qui vivent dans le désordre, consolez ceux qui sont abattus, supportez les faibles, usez de patience envers tous.\n15 Prenez garde que personne ne rende à autrui le mal pour le mal; mais poursuivez toujours le bien, soit entre vous, soit envers tous.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Thess.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Thessalonians 5:14-15"
+        }
+      ]
+    }
+  }
+}

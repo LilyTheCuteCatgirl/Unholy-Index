@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nisa-4-20-21-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not take back the dowry when replacing one wife with another.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:20-21)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "20 And if ye wish to exchange one wife for another and ye have given unto one of them a sum of money (however great), take nothing from it. Would ye take it by the way of calumny and open wrong\n21 How can ye take it (back) after one of you hath gone in unto the other, and they have taken a strong pledge from you",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas reprendre la dot lorsqu’on remplace une épouse par une autre.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:20-21)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "20 Si vous voulez substituer une épouse à une autre, et que vous ayez donné à l'une un qintâr, n'en reprenez rien. Quoi! Le reprendriez-vous par injustice et péché manifeste?\n21 Comment oseriez-vous le reprendre, après que l'union la plus intime vous ait associés l'un à l'autre et qu'elles aient obtenu de vous un engagement solennel?",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:20",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nisa (4:20-21)"
+        }
+      ]
+    }
+  }
+}

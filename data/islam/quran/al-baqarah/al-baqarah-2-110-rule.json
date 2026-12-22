@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-baqarah-2-110-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Establish prayer and pay alms.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:110)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Establish worship, and pay the poor-due; and whatever of good ye send before (you) for your souls, ye will find it with Allah. Lo! Allah is Seer of what ye do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Accomplir la prière et acquitter la zakat.",
+      "passages": [
+        {
+          "reference": "La vache (2:110)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et accomplissez la Salât et acquittez la Zakât. Et tout ce que vous avancez de bien pour vous-mêmes, vous le retrouverez auprès d'Allah, car Allah voit parfaitement ce que vous faites.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:110",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Baqarah (2:110)"
+        }
+      ]
+    }
+  }
+}

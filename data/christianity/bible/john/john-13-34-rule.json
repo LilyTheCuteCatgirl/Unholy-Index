@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-john-13-34-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Love one another as Jesus has loved his disciples.",
+  "passages": [
+    {
+      "reference": "John 13:34",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "34 A new commandment I give to you, that you love one another. Just as I have loved you, you also love one another.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "S’aimer les uns les autres comme Jésus a aimé ses disciples.",
+      "passages": [
+        {
+          "reference": "Jean 13:34",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "34 Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "John 13:34"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nisa-4-3-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "Marriage to two, three or four women is permitted under the stated condition of justice; otherwise one or those possessed as stated.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:3)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And if ye fear that ye will not deal fairly by the orphans, marry of the women, who seem good to you, two or three or four; and if ye fear that ye cannot do justice (to so many) then one (only) or (the captives) that your right hands possess. Thus it is more likely that ye will not do injustice",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le mariage avec deux, trois ou quatre femmes est permis sous la condition de justice indiquée ; sinon une seule ou celles que l’on possède selon le passage.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:3)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et si vous craignez de n'être pas justes envers les orphelins,... Il est permis d'épouser deux, trois ou quatre, parmi les femmes qui vous plaisent, mais, si vous craignez de n'être pas justes avec celles-ci, alors une seule, ou des esclaves que vous possédez. Cela, afin de ne pas faire d'injustice (ou afin de ne pas aggraver votre charge de famille).",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:3",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nisa (4:3)"
+        }
+      ]
+    }
+  }
+}

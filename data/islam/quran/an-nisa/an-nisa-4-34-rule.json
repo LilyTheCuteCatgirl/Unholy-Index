@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nisa-4-34-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "The verse states marital duties and permits the specified responses to feared disobedience, ending measures if wives obey.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:34)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Men are in charge of women, because Allah hath made the one of them to excel the other, and because they spend of their property (for the support of women). So good women are the obedient, guarding in secret that which Allah hath guarded. As for those from whom ye fear rebellion, admonish them and banish them to beds apart, and scourge them. Then if they obey you, seek not a way against them. Lo! Allah is ever High, Exalted, Great",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le verset énonce des devoirs conjugaux et permet les réactions précisées en cas de crainte de désobéissance, avec cessation des mesures si les épouses obéissent.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:34)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Les hommes ont autorité sur les femmes, en raison des faveurs qu'Allah accorde à ceux-là sur celles-ci, et aussi à cause des dépenses qu'ils font de leurs biens. Les femmes vertueuses sont obéissantes (à leurs maris), et protègent ce qui doit être protégé, pendant l'absence de leurs époux, avec la protection d'Allah. Et quant à celles dont vous craignez la désobéissance, exhortez-les, éloignez-vous d'elles dans leurs lits et frappez-les. Si elles arrivent à vous obéir, alors ne cherchez plus de voie contre elles, car Allah est certes, Haut et Grand!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:34",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nisa (4:34)"
+        }
+      ]
+    }
+  }
+}

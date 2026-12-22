@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-23-17-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "The specified prostitution and bringing its wages to the LORD's house are forbidden.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 23:17-18",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 There shall be no prostitute of the daughters of Israel, neither shall there be a sodomite of the sons of Israel.\n18 You shall not bring the hire of a prostitute, or the wages of a male prostitute, into the house of the LORD your God for any vow; for both of these are an abomination to the LORD your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La prostitution désignée et l’apport de son salaire dans la maison de l’Éternel sont interdits.",
+      "passages": [
+        {
+          "reference": "Deutéronome 23:17-18",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Il n'y aura aucune prostituée parmi les filles d'Israël, et il n'y aura aucun prostitué parmi les fils d'Israël.\n18 Tu n'apporteras point dans la maison de l'Eternel, ton Dieu, le salaire d'une prostituée ni le prix d'un chien, pour l'accomplissement d'un voeu quelconque; car l'un et l'autre sont en abomination à l'Eternel, ton Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 23:17-18"
+        }
+      ]
+    }
+  }
+}

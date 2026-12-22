@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-mumtahanah-60-9-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Taking as allies those who fought believers or expelled them under the stated circumstances is forbidden.",
+  "passages": [
+    {
+      "reference": "Al-Mumtahanah (60:9)",
+      "book": "Al-Mumtahanah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Allah forbiddeth you only those who warred against you on account of religion and have driven you out from your homes and helped to drive you out, that ye make friends of them. Whosoever maketh friends of them - (All) such are wrong-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prendre pour alliés ceux qui ont combattu ou expulsé les croyants dans les circonstances indiquées est interdit.",
+      "passages": [
+        {
+          "reference": "Mise à l’épreuve (60:9)",
+          "book": "Mise à l’épreuve",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Allah vous défend seulement de prendre pour alliés ceux qui vous ont combattus pour la religion, chassés de vos demeures et ont aidé à votre expulsion. Et ceux qui les prennent pour alliés sont les injustes.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/60:9",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Mumtahanah (60:9)"
+        }
+      ]
+    }
+  }
+}

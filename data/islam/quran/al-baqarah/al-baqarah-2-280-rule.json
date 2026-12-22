@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-baqarah-2-280-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Give a debtor in difficulty respite; remission as charity is described as better.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:280)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And if the debtor is in straitened circumstances, then (let there be) postponement to (the time of) ease; and that ye remit the debt as almsgiving would be better for you if ye did but know",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Accorder un délai au débiteur en difficulté ; la remise en aumône est présentée comme meilleure.",
+      "passages": [
+        {
+          "reference": "La vache (2:280)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "A celui qui est dans la gêne, accordez un sursis jusqu'à ce qu'il soit dans l'aisance. Mais il est mieux pour vous de faire remise de la dette par charité! Si vous saviez!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:280",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Baqarah (2:280)"
+        }
+      ]
+    }
+  }
+}

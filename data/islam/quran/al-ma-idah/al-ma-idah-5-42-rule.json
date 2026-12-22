@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-ma-idah-5-42-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "The Messenger may judge between the specified people or turn away; if judging, judge equitably.",
+  "passages": [
+    {
+      "reference": "Al-Ma'idah (5:42)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Listeners for the sake of falsehood! Greedy for illicit gain! If then they have recourse unto thee (Muhammad) judge between them or disclaim jurisdiction. If thou disclaimest jurisdiction, then they cannot harm thee at all. But if thou judgest, judge between them with equity. Lo! Allah loveth the equitable",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le Messager peut juger entre les personnes désignées ou se détourner d’elles ; s’il juge, qu’il juge avec équité.",
+      "passages": [
+        {
+          "reference": "La Table (5:42)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ils sont attentifs au mensonge et voraces de gains illicites. S'ils viennent à toi, sois juge entre eux ou détourne toi d'eux. Et si tu te détournes d'eux, jamais ils ne pourront te faire aucun mal. Et si tu juges, alors juge entre eux en équité. Car Allah aime ceux qui jugent équitablement.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:42",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Ma'idah (5:42)"
+        }
+      ]
+    }
+  }
+}

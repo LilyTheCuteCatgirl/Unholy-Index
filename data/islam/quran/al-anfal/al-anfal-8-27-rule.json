@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-anfal-8-27-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not betray Allah and the Messenger or knowingly betray entrusted things.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:27)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Betray not Allah and His messenger, nor knowingly betray your trusts",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas trahir Allah et le Messager ni trahir sciemment les dépôts confiés.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:27)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui croyez! Ne trahissez pas Allah et le Messager. Ne trahissez pas sciemment la confiance qu'on a placée en vous?",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/8:27",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Anfal (8:27)"
+        }
+      ]
+    }
+  }
+}

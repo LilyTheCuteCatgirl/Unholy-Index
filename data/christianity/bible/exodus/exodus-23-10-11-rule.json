@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-23-10-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "Leave the land fallow in the seventh year so the poor may eat.",
+  "passages": [
+    {
+      "reference": "Exodus 23:10-11",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 “For six years you shall sow your land, and shall gather in its increase,\n11 but the seventh year you shall let it rest and lie fallow, that the poor of your people may eat; and what they leave the animal of the field shall eat. In the same way, you shall deal with your vineyard and with your olive grove.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Laisser la terre en repos la septième année pour que les pauvres puissent en manger.",
+      "passages": [
+        {
+          "reference": "Exode 23:10-11",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Pendant six années, tu ensemenceras la terre, et tu en recueilleras le produit.\n11 Mais la septième, tu lui donneras du relâche et tu la laisseras en repos; les pauvres de ton peuple en jouiront, et les bêtes des champs mangeront ce qui restera. Tu feras de même pour ta vigne et pour tes oliviers.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 23:10-11"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-22-1-3-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Return a neighbor's lost livestock or possessions.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 22:1-3",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 You shall not see your brother’s ox or his sheep go astray and hide yourself from them. You shall surely bring them again to your brother.\n2 If your brother isn’t near to you, or if you don’t know him, then you shall bring it home to your house, and it shall be with you until your brother comes looking for it, and you shall restore it to him.\n3 So you shall do with his donkey. So you shall do with his garment. So you shall do with every lost thing of your brother’s, which he has lost and you have found. You may not hide yourself.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rendre au prochain son bétail ou ses biens perdus.",
+      "passages": [
+        {
+          "reference": "Deutéronome 22:1-3",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Si tu vois s'égarer le boeuf ou la brebis de ton frère, tu ne t'en détourneras point, tu les ramèneras à ton frère.\n2 Si ton frère n'habite pas près de toi, et que tu ne le connaisses pas, tu recueilleras l'animal dans ta maison et il restera chez toi jusqu'à ce que ton frère le réclame; et alors tu le lui rendras.\n3 Tu feras de même pour son âne, tu feras de même pour son vêtement, tu feras de même pour tout objet qu'il aurait perdu et que tu trouverais; tu ne devras point t'en détourner.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 22:1-3"
+        }
+      ]
+    }
+  }
+}

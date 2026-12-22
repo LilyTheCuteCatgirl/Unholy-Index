@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nahl-16-126-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "permission"],
+  "description": "Punishment in equal measure is permitted; patience is described as better.",
+  "passages": [
+    {
+      "reference": "An-Nahl (16:126)",
+      "book": "An-Nahl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "If ye punish, then punish with the like of that wherewith ye were afflicted. But if ye endure patiently, verily it is better for the patient",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La riposte dans une mesure équivalente est permise ; la patience est présentée comme meilleure.",
+      "passages": [
+        {
+          "reference": "L’abeille (16:126)",
+          "book": "L’abeille",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et si vous punissez, infligez [à l'agresseur] une punition égale au tort qu'il vous a fait. Et si vous endurez... cela est certes meilleur pour les endurants.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/16:126",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nahl (16:126)"
+        }
+      ]
+    }
+  }
+}

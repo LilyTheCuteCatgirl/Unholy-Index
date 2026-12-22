@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-33-34-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not mistreat a resident foreigner; love them as yourself.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:33-34",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "33 “‘If a stranger lives as a foreigner with you in your land, you shall not do him wrong.\n34 The stranger who lives as a foreigner with you shall be to you as the native-born among you, and you shall love him as yourself; for you lived as foreigners in the land of Egypt. I am the LORD your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas maltraiter l’étranger qui séjourne dans le pays ; l’aimer comme soi-même.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:33-34",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "33 Si un étranger vient séjourner avec vous dans votre pays, vous ne l'opprimerez point.\n34 Vous traiterez l'étranger en séjour parmi vous comme un indigène du milieu de vous; vous l'aimerez comme vous-mêmes, car vous avez été étrangers dans le pays d'Egypte. Je suis l'Eternel, votre Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:33-34"
+        }
+      ]
+    }
+  }
+}

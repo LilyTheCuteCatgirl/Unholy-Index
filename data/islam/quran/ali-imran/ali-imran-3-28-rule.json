@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ali-imran-3-28-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "permission"],
+  "description": "Believers are not to take unbelievers as allies instead of believers, except the stated precaution.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:28)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Let not the believers take disbelievers for their friends in preference to believers. Whoso doeth that hath no connection with Allah unless (it be) that ye but guard yourselves against them, taking (as it were) security. Allah biddeth you beware (only) of Himself. Unto Allah is the journeying",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les croyants ne doivent pas prendre les mécréants pour alliés au lieu des croyants, sauf la précaution indiquée.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:28)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Que les croyants ne prennent pas, pour alliés, des infidèles, au lieu de croyants. Quiconque le fait contredit la religion d'Allah, à moins que vous ne cherchiez à vous protéger d'eux. Allah vous met en garde à l'égard de Lui-même. Et c'est à Allah le retour.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:28",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ali 'Imran (3:28)"
+        }
+      ]
+    }
+  }
+}

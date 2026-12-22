@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-12-20-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Feed a hungry enemy and overcome evil with good.",
+  "passages": [
+    {
+      "reference": "Romans 12:20-21",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20 Therefore “If your enemy is hungry, feed him. If he is thirsty, give him a drink; for in doing so, you will heap coals of fire on his head.”\n21 Don’t be overcome by evil, but overcome evil with good.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Nourrir un ennemi affamé et vaincre le mal par le bien.",
+      "passages": [
+        {
+          "reference": "Romains 12:20-21",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20 Mais si ton ennemi a faim, donne-lui à manger; s'il a soif, donne-lui à boire; car en agissant ainsi, ce sont des charbons ardents que tu amasseras sur sa tête.\n21 Ne te laisse pas vaincre par le mal, mais surmonte le mal par le bien.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 12:20-21"
+        }
+      ]
+    }
+  }
+}

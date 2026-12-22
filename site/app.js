@@ -795,20 +795,14 @@ function fillEntry(card, e, multi = e.passages.length > 1) {
   const panel = multi ? el("div", "expanded") : passagePanel(e, e.passages[0]);
   const explanation = translation(e).explanation ?? e.explanation;
 
-  if (explanation || e.type !== "ethical_concern") {
+  if (e.type !== "rule" && (explanation || e.type !== "ethical_concern")) {
     const info = el("div", "section-explanation");
 
     info.append(
       el(
         "strong",
         "",
-        tr(
-          e.type === "contradiction"
-            ? "What is the contradiction?"
-            : e.type === "rule"
-              ? "What is the rule?"
-              : "Why is this included?",
-        ),
+        tr(e.type === "contradiction" ? "What is the contradiction?" : "Why is this included?"),
       ),
       el("p", "", explanation ?? description(e)),
     );

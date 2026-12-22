@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-13-13-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Avoid revelry, drunkenness, sexual immorality, strife and jealousy.",
+  "passages": [
+    {
+      "reference": "Romans 13:13-14",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 Let’s walk properly, as in the day; not in reveling and drunkenness, not in sexual promiscuity and lustful acts, and not in strife and jealousy.\n14 But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Éviter les excès, l’ivrognerie, l’immoralité sexuelle, les querelles et la jalousie.",
+      "passages": [
+        {
+          "reference": "Romains 13:13-14",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Marchons honnêtement, comme en plein jour, loin des excès et de l'ivrognerie, de la luxure et de l'impudicité, des querelles et des jalousies.\n14 Mais revêtez-vous du Seigneur Jésus-Christ, et n'ayez pas soin de la chair pour en satisfaire les convoitises.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 13:13-14"
+        }
+      ]
+    }
+  }
+}

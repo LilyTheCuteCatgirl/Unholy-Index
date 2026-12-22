@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-23-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not follow a crowd to do evil or distort justice.",
+  "passages": [
+    {
+      "reference": "Exodus 23:2",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 “You shall not follow a crowd to do evil. You shall not testify in court to side with a multitude to pervert justice.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas suivre la foule pour faire le mal ni fausser la justice.",
+      "passages": [
+        {
+          "reference": "Exode 23:2",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Tu ne suivras point la multitude pour faire le mal; et tu ne déposeras point dans un procès en te mettant du côté du grand nombre, pour violer la justice.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 23:2"
+        }
+      ]
+    }
+  }
+}

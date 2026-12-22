@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-isra-17-26-27-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Give relatives, the poor and travelers their rights and do not squander wealth.",
+  "passages": [
+    {
+      "reference": "Al-Isra (17:26-27)",
+      "book": "Al-Isra",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "26 Give the kinsman his due, and the needy, and the wayfarer, and squander not (thy wealth) in wantonness\n27 Lo! the squanderers were ever brothers of the devils, and the devil was ever an ingrate to his Lord",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Donner aux proches, aux pauvres et aux voyageurs leurs droits et ne pas gaspiller les biens.",
+      "passages": [
+        {
+          "reference": "Le voyage nocturne (17:26-27)",
+          "book": "Le voyage nocturne",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "26 «Et donne au proche parent ce qui lui est dû ainsi qu'au pauvre et au voyageur (en détresse). Et ne gaspille pas indûment,\n27 car les gaspilleurs sont les frères des diables; et le Diable est très ingrat envers son Seigneur.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/17:26",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Isra (17:26-27)"
+        }
+      ]
+    }
+  }
+}

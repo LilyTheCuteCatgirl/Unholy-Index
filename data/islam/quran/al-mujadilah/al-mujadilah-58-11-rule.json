@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-mujadilah-58-11-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Make room in assemblies and rise when told to rise.",
+  "passages": [
+    {
+      "reference": "Al-Mujadilah (58:11)",
+      "book": "Al-Mujadilah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! when it is said unto you, Make room! in assemblies, then make room; Allah will make way for you (hereafter). And when it is said, Come up higher! go up higher; Allah will exalt those who believe among you, and those who have knowledge, to high ranks. Allah is Informed of what ye do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Faire de la place dans les assemblées et se lever lorsqu’on le demande.",
+      "passages": [
+        {
+          "reference": "La plaideuse (58:11)",
+          "book": "La plaideuse",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui avez cru! Quand on vous dit: «Faites place [aux autres] dans les assemblées», alors faites place. Allah vous ménagera une place (au Paradis). Et quand on vous dit de vous lever, levez-vous. Allah élèvera en degrés ceux d'entre vous qui auront cru et ceux qui auront reçu le savoir. Allah est Parfaitement Connaisseur de ce que vous faites.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/58:11",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Mujadilah (58:11)"
+        }
+      ]
+    }
+  }
+}

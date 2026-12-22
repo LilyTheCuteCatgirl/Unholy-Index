@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-james-5-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not swear; let yes be yes and no be no.",
+  "passages": [
+    {
+      "reference": "James 5:12",
+      "book": "James",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 But above all things, my brothers, don’t swear—not by heaven, or by the earth, or by any other oath; but let your “yes” be “yes”, and your “no”, “no”, so that you don’t fall into hypocrisy.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jas.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas jurer ; que le oui soit oui et le non soit non.",
+      "passages": [
+        {
+          "reference": "Jacques 5:12",
+          "book": "Jacques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Avant toutes choses, mes frères, ne jurez ni par le ciel, ni par la terre, ni par aucun autre serment. Mais que votre oui soit oui, et que votre non soit non, afin que vous ne tombiez pas sous le jugement.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jas.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "James 5:12"
+        }
+      ]
+    }
+  }
+}

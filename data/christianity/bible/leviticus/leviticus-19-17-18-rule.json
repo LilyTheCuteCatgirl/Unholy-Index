@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-17-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not hate, take revenge, or bear a grudge; love your neighbor as yourself.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:17-18",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 “‘You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him.\n18 “‘You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am the LORD.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas haïr, se venger ni garder rancune ; aimer son prochain comme soi-même.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:17-18",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Tu ne haïras point ton frère dans ton coeur; tu auras soin de reprendre ton prochain, mais tu ne te chargeras point d'un péché à cause de lui.\n18 Tu ne te vengeras point, et tu ne garderas point de rancune contre les enfants de ton peuple. Tu aimeras ton prochain comme toi-même. Je suis l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:17-18"
+        }
+      ]
+    }
+  }
+}

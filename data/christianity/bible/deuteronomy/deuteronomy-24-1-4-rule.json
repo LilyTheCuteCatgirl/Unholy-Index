@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-24-1-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "A divorced woman may marry another man; the first husband may not remarry her after the second marriage as described.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 24:1-4",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 When a man takes a wife and marries her, then it shall be, if she finds no favor in his eyes because he has found some unseemly thing in her, that he shall write her a certificate of divorce, put it in her hand, and send her out of his house.\n2 When she has departed out of his house, she may go and be another man’s wife.\n3 If the latter husband hates her, and writes her a certificate of divorce, puts it in her hand, and sends her out of his house; or if the latter husband dies, who took her to be his wife;\n4 her former husband, who sent her away, may not take her again to be his wife after she is defiled; for that would be an abomination to the LORD. You shall not cause the land to sin, which the LORD your God gives you for an inheritance.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une femme répudiée peut épouser un autre homme ; le premier mari ne peut la reprendre après le second mariage selon le passage.",
+      "passages": [
+        {
+          "reference": "Deutéronome 24:1-4",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Lorsqu'un homme aura pris et épousé une femme qui viendrait à ne pas trouver grâce à ses yeux, parce qu'il a découvert en elle quelque chose de honteux, il écrira pour elle une lettre de divorce, et, après la lui avoir remise en main, il la renverra de sa maison.\n2 Elle sortira de chez lui, s'en ira, et pourra devenir la femme d'un autre homme.\n3 Si ce dernier homme la prend en aversion, écrit pour elle une lettre de divorce, et, après la lui avoir remise en main, la renvoie de sa maison; ou bien, si ce dernier homme qui l'a prise pour femme vient à mourir,\n4 alors le premier mari qui l'avait renvoyée ne pourra pas la reprendre pour femme après qu'elle a été souillée, car c'est une abomination devant l'Eternel, et tu ne chargeras point de péché le pays que l'Eternel, ton Dieu, te donne pour héritage.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 24:1-4"
+        }
+      ]
+    }
+  }
+}

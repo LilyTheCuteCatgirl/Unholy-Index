@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nahl-16-116-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not falsely declare things lawful or forbidden.",
+  "passages": [
+    {
+      "reference": "An-Nahl (16:116)",
+      "book": "An-Nahl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And speak not, concerning that which your own tongues qualify (as clean or unclean), the falsehood: \"This is lawful, and this is forbidden,\" so that ye invent a lie against Allah. Lo! those who invent a lie against Allah will not succeed",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas déclarer faussement des choses licites ou illicites.",
+      "passages": [
+        {
+          "reference": "L’abeille (16:116)",
+          "book": "L’abeille",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et ne dites pas, conformément aux mensonges proférés par vos langues: «Ceci est licite, et cela est illicite», pour forger le mensonge contre Allah. Certes, ceux qui forgent le mensonge contre Allah ne réussiront pas.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/16:116",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nahl (16:116)"
+        }
+      ]
+    }
+  }
+}

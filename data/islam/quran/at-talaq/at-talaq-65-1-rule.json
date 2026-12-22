@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-at-talaq-65-1-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Divorce women with regard to the waiting period, count it, and do not expel them from their houses except as specified.",
+  "passages": [
+    {
+      "reference": "At-Talaq (65:1)",
+      "book": "At-Talaq",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O Prophet! When ye (men) put away women, put them away for their (legal) period and reckon the period, and keep your duty to Allah, your Lord. Expel them not from their houses nor let them go forth unless they commit open immorality. Such are the limits (imposed by) Allah; and whoso transgresseth Allah's limits, he verily wrongeth his soul. Thou knowest not: it may be that Allah will afterward bring some new thing to pass",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Divorcer les femmes en tenant compte du délai d’attente, le compter et ne pas les expulser de leurs maisons sauf l’exception indiquée.",
+      "passages": [
+        {
+          "reference": "Le divorce (65:1)",
+          "book": "Le divorce",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O Prophète! Quand vous répudiez les femmes, répudiez-les conformément à leur période d'attente prescrite; et comptez la période; et craignez Allah votre Seigneur. Ne les faites pas sortir de leurs maisons, et qu'elles n'en sortent pas, à moins qu'elles n'aient commis une turpitude prouvée. Telles sont les lois d'Allah. Quiconque cependant transgresse les lois d'Allah, se fait du tort à lui-même. Tu ne sais pas si d'ici là Allah ne suscitera pas quelque chose de nouveau!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/65:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "At-Talaq (65:1)"
+        }
+      ]
+    }
+  }
+}

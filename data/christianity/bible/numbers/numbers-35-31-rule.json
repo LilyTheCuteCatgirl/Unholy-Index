@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-35-31-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not accept ransom for a murderer guilty of death.",
+  "passages": [
+    {
+      "reference": "Numbers 35:31",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "31 “‘Moreover you shall take no ransom for the life of a murderer who is guilty of death. He shall surely be put to death.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas accepter de rançon pour un meurtrier passible de mort.",
+      "passages": [
+        {
+          "reference": "Nombres 35:31",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "31 Vous n'accepterez point de rançon pour la vie d'un meurtrier qui mérite la mort, car il sera puni de mort.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 35:31"
+        }
+      ]
+    }
+  }
+}

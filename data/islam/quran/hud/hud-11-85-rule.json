@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-hud-11-85-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Give full measure and weight justly, do not diminish people's goods, and do not cause corruption.",
+  "passages": [
+    {
+      "reference": "Hud (11:85)",
+      "book": "Hud",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O my people! Give full measure and full weight in justice, and wrong not people in respect of their goods. And do not evil in the earth, causing corruption",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Donner la pleine mesure et le poids avec justice, ne pas déprécier les biens des gens et ne pas semer la corruption.",
+      "passages": [
+        {
+          "reference": "Houd (11:85)",
+          "book": "Houd",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O mon peuple, faites équitablement pleine mesure et plein poids, ne dépréciez pas aux gens leurs valeurs et ne semez pas la corruption sur terre.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/11:85",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Hud (11:85)"
+        }
+      ]
+    }
+  }
+}

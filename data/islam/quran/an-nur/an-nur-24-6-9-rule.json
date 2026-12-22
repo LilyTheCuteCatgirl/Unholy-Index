@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nur-24-6-9-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "The passage specifies oaths for spouses when an accusation lacks other witnesses and the response that averts punishment.",
+  "passages": [
+    {
+      "reference": "An-Nur (24:6-9)",
+      "book": "An-Nur",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "6 As for those who accuse their wives but have no witnesses except themselves; let the testimony of one of them be four testimonies, (swearing) by Allah that he is of those who speak the truth\n7 And yet a fifth, invoking the curse of Allah on him if he is of those who lie\n8 And it shall avert the punishment from her if she bear witness before Allah four times that the thing he saith is indeed false\n9 And a fifth (time) that the wrath of Allah be upon her if he speaketh truth",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage précise les serments des époux lorsqu’une accusation manque d’autres témoins et la réponse qui écarte le châtiment.",
+      "passages": [
+        {
+          "reference": "La lumière (24:6-9)",
+          "book": "La lumière",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "6 Et quant à ceux qui lancent des accusations contre leurs propres épouses, sans avoir d'autres témoins qu'eux-mêmes, le témoignage de l'un d'eux doit être une quadruple attestation par Allah qu'il est du nombre des véridiques,\n7 et la cinquième [attestation] est «que la malédiction d'Allah tombe sur lui s'il est du nombre des menteurs».\n8 Et on ne lui infligera pas le châtiment [de la lapidation] si elle atteste quatre fois par Allah qu'il [son mari] est certainement du nombre des menteurs,\n9 et la cinquième [attestation] est que la colère d'Allah soit sur elle, s'il était du nombre des véridiques.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/24:6",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nur (24:6-9)"
+        }
+      ]
+    }
+  }
+}

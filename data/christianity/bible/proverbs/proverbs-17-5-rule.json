@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-17-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Mocking the poor is described as reproaching their Maker.",
+  "passages": [
+    {
+      "reference": "Proverbs 17:5",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 Whoever mocks the poor reproaches his Maker. He who is glad at calamity shall not be unpunished.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se moquer du pauvre est présenté comme outrager son Créateur.",
+      "passages": [
+        {
+          "reference": "Proverbes 17:5",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Celui qui se moque du pauvre outrage celui qui l'a fait; Celui qui se réjouit d'un malheur ne restera pas impuni.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 17:5"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nur-24-60-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "permission"],
+  "description": "Elderly women without hope of marriage may remove outer garments without displaying adornment; restraint is described as better.",
+  "passages": [
+    {
+      "reference": "An-Nur (24:60)",
+      "book": "An-Nur",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "As for women past child-bearing, who have no hope of marriage, it is no sin for them if they discard their (outer) clothing in such a way as not to show adornment. But to refrain is better for them. Allah is Hearer, Knower",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les femmes âgées qui n’espèrent plus se marier peuvent enlever leurs vêtements extérieurs sans montrer de parures ; la retenue est présentée comme meilleure.",
+      "passages": [
+        {
+          "reference": "La lumière (24:60)",
+          "book": "La lumière",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et quant aux femmes atteintes par la ménopause qui n'espèrent plus le mariage, nul reproche à elles d'enlever leurs vêtements de [sortie], sans cependant exhiber leurs atours et si elle cherchent la chasteté c'est mieux pour elles. Allah est Audient et Omniscient.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/24:60",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nur (24:60)"
+        }
+      ]
+    }
+  }
+}

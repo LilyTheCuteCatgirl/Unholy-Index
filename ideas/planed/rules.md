@@ -1,6 +1,6 @@
 # Rules / Règles
 
-Use the `rule` entry type for explicit instructions and permissions. Distinguish rules addressed to a particular group from claims about all modern followers.
+Use the `rule` entry type for instructions, permissions and explicit discouragement in the cited texts. Store the cited verses verbatim in `text`, use concise factual descriptions for the index, and do not add editorial explanations or comments about present-day practice.
 
 Categories:
 
@@ -9,9 +9,7 @@ Categories:
 - `obligation` — Obligation
 - `permission` — Autorisation
 
-Ideas to research and add later (verify the source, wording, scope, and translation first):
+Ideas to research and add later (verify the source wording first):
 
-- prohibition — **Exodus 20:13**
-- obligation — **Exodus 20:12**
-- permission — **Leviticus 11:9**
-- not-recommended — **Proverbs 19:2**
+- Additional Bible and Quran passages not already in the index.
+- Hadith rules with exact collection references and verified translations.

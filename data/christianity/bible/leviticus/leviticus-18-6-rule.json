@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-18-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not have sexual relations with a close relative.",
+  "passages": [
+    {
+      "reference": "Leviticus 18:6",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 “‘None of you shall approach any close relatives, to uncover their nakedness: I am the LORD.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas avoir de relations sexuelles avec un proche parent.",
+      "passages": [
+        {
+          "reference": "Lévitique 18:6",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Nul de vous ne s'approchera de sa parente, pour découvrir sa nudité. Je suis l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 18:6"
+        }
+      ]
+    }
+  }
+}

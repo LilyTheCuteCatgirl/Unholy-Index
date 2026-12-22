@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-jumu-ah-62-9-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "When called to Friday prayer, hasten to remembrance and leave trade.",
+  "passages": [
+    {
+      "reference": "Al-Jumu'ah (62:9)",
+      "book": "Al-Jumu'ah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! When the call is heard for the prayer of the day of congregation, haste unto remembrance of Allah and leave your trading. That is better for you if ye did but know",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Lors de l’appel à la prière du vendredi, accourir à l’invocation et laisser le commerce.",
+      "passages": [
+        {
+          "reference": "Le vendredi (62:9)",
+          "book": "Le vendredi",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui avez cru! Quand on appelle à la Salât du jour du Vendredi, accourez à l'invocation d'Allah et laissez tout négoce. Cela est bien meilleur pour vous, si vous saviez!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/62:9",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Jumu'ah (62:9)"
+        }
+      ]
+    }
+  }
+}

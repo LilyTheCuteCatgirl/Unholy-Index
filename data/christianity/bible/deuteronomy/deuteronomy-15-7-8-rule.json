@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-15-7-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not harden one's heart against the poor; lend sufficiently for their need.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 15:7-8",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 If a poor man, one of your brothers, is with you within any of your gates in your land which the LORD your God gives you, you shall not harden your heart, nor shut your hand from your poor brother;\n8 but you shall surely open your hand to him, and shall surely lend him sufficient for his need, which he lacks.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas endurcir son cœur envers le pauvre ; lui prêter suffisamment pour son besoin.",
+      "passages": [
+        {
+          "reference": "Deutéronome 15:7-8",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 S'il y a chez toi quelque indigent d'entre tes frères, dans l'une de tes portes, au pays que l'Eternel, ton Dieu, te donne, tu n'endurciras point ton coeur et tu ne fermeras point ta main devant ton frère indigent.\n8 Mais tu lui ouvriras ta main, et tu lui prêteras de quoi pourvoir à ses besoins.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 15:7-8"
+        }
+      ]
+    }
+  }
+}

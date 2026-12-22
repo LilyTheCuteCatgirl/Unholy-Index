@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not turn to idols or make molten gods.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:4",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 “‘Don’t turn to idols, nor make molten gods for yourselves. I am the LORD your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se tourner vers les idoles ni fabriquer de dieux en métal fondu.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:4",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Vous ne vous tournerez point vers les idoles, et vous ne vous ferez point des dieux de fonte.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:4"
+        }
+      ]
+    }
+  }
+}

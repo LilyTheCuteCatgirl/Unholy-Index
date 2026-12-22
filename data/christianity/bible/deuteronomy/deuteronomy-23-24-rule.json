@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-23-24-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Eat grapes in a neighbor's vineyard, but do not put any in a container.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 23:24",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24 When you come into your neighbor’s vineyard, then you may eat your fill of grapes at your own pleasure; but you shall not put any in your container.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Manger des raisins dans la vigne du prochain, mais ne pas en mettre dans un récipient.",
+      "passages": [
+        {
+          "reference": "Deutéronome 23:24",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24 Si tu entres dans la vigne de ton prochain, tu pourras à ton gré manger des raisins et t'en rassasier; mais tu n'en mettras point dans ton vase.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 23:24"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Pay the bride-price even if her father refuses to give her in marriage.",
+  "passages": [
+    {
+      "reference": "Exodus 22:17",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 If her father utterly refuses to give her to him, he shall pay money according to the dowry of virgins.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Payer la dot même si le père refuse de donner sa fille en mariage.",
+      "passages": [
+        {
+          "reference": "Exode 22:17",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Si le père refuse de la lui accorder, il paiera en argent la valeur de la dot des vierges.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:17"
+        }
+      ]
+    }
+  }
+}

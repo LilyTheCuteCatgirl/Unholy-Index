@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-as-saff-61-2-3-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended"],
+  "description": "Saying what one does not do is described as hateful to Allah.",
+  "passages": [
+    {
+      "reference": "As-Saff (61:2-3)",
+      "book": "As-Saff",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "2 O ye who believe! Why say ye that which ye do not\n3 It is most hateful in the sight of Allah that ye say that which ye do not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dire ce que l’on ne fait pas est présenté comme détestable auprès d’Allah.",
+      "passages": [
+        {
+          "reference": "Ordre de bataille (61:2-3)",
+          "book": "Ordre de bataille",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "2 O vous qui avez cru! Pourquoi dites-vous ce que vous ne faites pas?\n3 C'est une grande abomination auprès d'Allah que de dire ce que vous ne faites pas.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/61:2",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "As-Saff (61:2-3)"
+        }
+      ]
+    }
+  }
+}

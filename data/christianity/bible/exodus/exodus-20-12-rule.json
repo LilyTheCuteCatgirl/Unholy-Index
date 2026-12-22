@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-20-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Honor your father and mother.",
+  "passages": [
+    {
+      "reference": "Exodus 20:12",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 “Honor your father and your mother, that your days may be long in the land which the LORD your God gives you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Honorer son père et sa mère.",
+      "passages": [
+        {
+          "reference": "Exode 20:12",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Honore ton père et ta mère, afin que tes jours se prolongent dans le pays que l'Eternel, ton Dieu, te donne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 20:12"
+        }
+      ]
+    }
+  }
+}

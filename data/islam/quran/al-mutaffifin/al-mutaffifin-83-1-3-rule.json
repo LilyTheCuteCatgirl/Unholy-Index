@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-mutaffifin-83-1-3-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Fraudulent weights and measures are condemned.",
+  "passages": [
+    {
+      "reference": "Al-Mutaffifin (83:1-3)",
+      "book": "Al-Mutaffifin",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 Woe unto the defrauders\n2 Those who when they take the measure from mankind demand it full\n3 But if they measure unto them or weight for them, they cause them loss",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La fraude dans les poids et mesures est condamnée.",
+      "passages": [
+        {
+          "reference": "Les fraudeurs (83:1-3)",
+          "book": "Les fraudeurs",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 Malheur aux fraudeurs\n2 qui, lorsqu'ils font mesurer pour eux-mêmes exigent la pleine mesure,\n3 et qui lorsqu'eux-mêmes mesurent ou pèsent pour les autres, [leur] causent perte.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/83:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Mutaffifin (83:1-3)"
+        }
+      ]
+    }
+  }
+}

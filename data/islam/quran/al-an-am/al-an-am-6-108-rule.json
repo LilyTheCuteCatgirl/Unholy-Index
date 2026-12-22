@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-an-am-6-108-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not insult those invoked besides Allah lest they insult Allah in ignorance.",
+  "passages": [
+    {
+      "reference": "Al-An'am (6:108)",
+      "book": "Al-An'am",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Revile not those unto whom they pray beside Allah lest they wrongfully revile Allah through ignorance. Thus unto every nation have We made their deed seem fair. Then unto their Lord is their return, and He will tell them what they used to do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas insulter ceux qu’ils invoquent en dehors d’Allah de peur qu’ils n’insultent Allah par ignorance.",
+      "passages": [
+        {
+          "reference": "Le bétail (6:108)",
+          "book": "Le bétail",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "N'injuriez pas ceux qu'ils invoquent, en dehors d'Allah, car par agressivité, ils injurieraient Allah, dans leur ignorance. De même, Nous avons enjolivé (aux yeux) de chaque communauté sa propre action. Ensuite, c'est vers leur Seigneur que sera leur retour; et Il les informera de ce qu'ils œuvraient.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/6:108",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-An'am (6:108)"
+        }
+      ]
+    }
+  }
+}

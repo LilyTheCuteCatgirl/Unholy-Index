@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-peter-3-8-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Be compassionate and humble; do not repay evil or insult for insult.",
+  "passages": [
+    {
+      "reference": "1 Peter 3:8-9",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 Finally, all of you be like-minded, compassionate, loving as brothers, tenderhearted, courteous,\n9 not rendering evil for evil or insult for insult; but instead blessing, knowing that you were called to this, that you may inherit a blessing.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Être compatissant et humble ; ne pas rendre le mal ni l’insulte pour l’insulte.",
+      "passages": [
+        {
+          "reference": "1 Pierre 3:8-9",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Enfin, soyez tous animés des mêmes pensées et des mêmes sentiments, pleins d'amour fraternel, de compassion, d'humilité.\n9 Ne rendez point mal pour mal, ou injure pour injure; bénissez, au contraire, car c'est à cela que vous avez été appelés, afin d'hériter la bénédiction.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Peter 3:8-9"
+        }
+      ]
+    }
+  }
+}

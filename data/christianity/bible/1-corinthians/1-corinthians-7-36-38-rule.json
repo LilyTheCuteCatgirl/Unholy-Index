@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-7-36-38-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "permission"],
+  "description": "Giving the virgin in marriage is not sin; not giving her in marriage is described as doing better in the stated situation.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 7:36-38",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "36 But if any man thinks that he is behaving inappropriately toward his virgin, if she is past the flower of her age, and if need so requires, let him do what he desires. He doesn’t sin. Let them marry.\n37 But he who stands steadfast in his heart, having no urgency, but has power over his own will, and has determined in his own heart to keep his own virgin, does well.\n38 So then both he who gives his own virgin in marriage does well, and he who doesn’t give her in marriage does better.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Donner la vierge en mariage n’est pas un péché ; ne pas la donner en mariage est présenté comme faire mieux dans la situation décrite.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 7:36-38",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "36 Si quelqu'un regarde comme déshonorant pour sa fille de dépasser l'âge nubile, et comme nécessaire de la marier, qu'il fasse ce qu'il veut, il ne pèche point; qu'on se marie.\n37 Mais celui qui a pris une ferme résolution, sans contrainte et avec l'exercice de sa propre volonté, et qui a décidé en son coeur de garder sa fille vierge, celui-là fait bien.\n38 Ainsi, celui qui marie sa fille fait bien, et celui qui ne la marie pas fait mieux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 7:36-38"
+        }
+      ]
+    }
+  }
+}

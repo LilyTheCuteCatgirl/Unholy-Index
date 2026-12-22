@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-5-31-32-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Divorce and marrying a divorced woman are restricted as stated.",
+  "passages": [
+    {
+      "reference": "Matthew 5:31-32",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "31 “It was also said, ‘Whoever shall put away his wife, let him give her a writing of divorce,’\n32 but I tell you that whoever puts away his wife, except for the cause of sexual immorality, makes her an adulteress; and whoever marries her when she is put away commits adultery.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le divorce et le mariage avec une femme répudiée sont soumis aux restrictions énoncées.",
+      "passages": [
+        {
+          "reference": "Matthieu 5:31-32",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "31 Il a été dit: Que celui qui répudie sa femme lui donne une lettre de divorce.\n32 Mais moi, je vous dis que celui qui répudie sa femme, sauf pour cause d'infidélité, l'expose à devenir adultère, et que celui qui épouse une femme répudiée commet un adultère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 5:31-32"
+        }
+      ]
+    }
+  }
+}

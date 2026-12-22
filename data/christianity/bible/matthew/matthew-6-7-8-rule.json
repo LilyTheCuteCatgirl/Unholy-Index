@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-6-7-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not use vain repetitions in prayer.",
+  "passages": [
+    {
+      "reference": "Matthew 6:7-8",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 In praying, don’t use vain repetitions as the Gentiles do; for they think that they will be heard for their much speaking.\n8 Therefore don’t be like them, for your Father knows what things you need before you ask him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas multiplier les vaines paroles dans la prière.",
+      "passages": [
+        {
+          "reference": "Matthieu 6:7-8",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 En priant, ne multipliez pas de vaines paroles, comme les païens, qui s'imaginent qu'à force de paroles ils seront exaucés.\n8 Ne leur ressemblez pas; car votre Père sait de quoi vous avez besoin, avant que vous le lui demandiez.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 6:7-8"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-10-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Give freely what was freely received.",
+  "passages": [
+    {
+      "reference": "Matthew 10:8",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 Heal the sick, cleanse the lepers, and cast out demons. Freely you received, so freely give.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Donner gratuitement ce qui a été reçu gratuitement.",
+      "passages": [
+        {
+          "reference": "Matthieu 10:8",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Guérissez les malades, ressuscitez les morts, purifiez les lépreux, chassez les démons. Vous avez reçu gratuitement, donnez gratuitement.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 10:8"
+        }
+      ]
+    }
+  }
+}

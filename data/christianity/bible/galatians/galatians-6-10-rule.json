@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-galatians-6-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Do good to all, especially to fellow believers.",
+  "passages": [
+    {
+      "reference": "Galatians 6:10",
+      "book": "Galatians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 So then, as we have opportunity, let’s do what is good toward all men, and especially toward those who are of the household of the faith.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gal.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Faire du bien à tous, surtout aux frères en la foi.",
+      "passages": [
+        {
+          "reference": "Galates 6:10",
+          "book": "Galates",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Ainsi donc, pendant que nous en avons l'occasion, pratiquons le bien envers tous, et surtout envers les frères en la foi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gal.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Galatians 6:10"
+        }
+      ]
+    }
+  }
+}

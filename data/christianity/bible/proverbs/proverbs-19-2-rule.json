@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-19-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Zeal without knowledge and haste are described negatively.",
+  "passages": [
+    {
+      "reference": "Proverbs 19:2",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 It isn’t good to have zeal without knowledge, nor to be hasty with one’s feet and miss the way.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le zèle sans connaissance et la précipitation sont présentés négativement.",
+      "passages": [
+        {
+          "reference": "Proverbes 19:2",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Le manque de science n'est bon pour personne, Et celui qui précipite ses pas tombe dans le péché.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 19:2"
+        }
+      ]
+    }
+  }
+}

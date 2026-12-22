@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ta-ha-20-132-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Command one's family to pray and persevere in it.",
+  "passages": [
+    {
+      "reference": "Ta-Ha (20:132)",
+      "book": "Ta-Ha",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And enjoin upon thy people worship, and be constant therein. We ask not of thee a provision: We provided for thee. And the sequel is for righteousness",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ordonner la prière à sa famille et persévérer dans l’accomplissement.",
+      "passages": [
+        {
+          "reference": "Ta ha (20:132)",
+          "book": "Ta ha",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et commande à ta famille la Salât, et fais-la avec persévérance. Nous ne te demandons point de nourriture: c'est à Nous de te nourrir. La bonne fin est réservée à la piété.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/20:132",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ta-Ha (20:132)"
+        }
+      ]
+    }
+  }
+}

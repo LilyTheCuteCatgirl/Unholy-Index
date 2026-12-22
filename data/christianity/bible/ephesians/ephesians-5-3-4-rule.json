@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ephesians-5-3-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Avoid sexual immorality, impurity, covetousness and obscene speech; give thanks instead.",
+  "passages": [
+    {
+      "reference": "Ephesians 5:3-4",
+      "book": "Ephesians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 But sexual immorality, and all uncleanness or covetousness, let it not even be mentioned among you, as becomes saints;\n4 nor filthiness, nor foolish talking, nor jesting, which are not appropriate, but rather giving of thanks.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eph.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Éviter l’immoralité sexuelle, l’impureté, la cupidité et les paroles obscènes ; plutôt rendre grâces.",
+      "passages": [
+        {
+          "reference": "Éphésiens 5:3-4",
+          "book": "Éphésiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Que l'impudicité, qu'aucune espèce d'impureté, et que la cupidité, ne soient pas même nommées parmi vous, ainsi qu'il convient à des saints.\n4 Qu'on n'entende ni paroles déshonnêtes, ni propos insensés, ni plaisanteries, choses qui sont contraires à la bienséance; qu'on entende plutôt des actions de grâces.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eph.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ephesians 5:3-4"
+        }
+      ]
+    }
+  }
+}

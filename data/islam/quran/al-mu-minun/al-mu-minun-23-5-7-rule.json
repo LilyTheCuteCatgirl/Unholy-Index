@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-mu-minun-23-5-7-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "permission"],
+  "description": "Guard chastity except with wives or those possessed as specified; seeking beyond that is called transgression.",
+  "passages": [
+    {
+      "reference": "Al-Mu'minun (23:5-7)",
+      "book": "Al-Mu'minun",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "5 And who guard their modesty\n6 Save from their wives or the (slaves) that their right hands possess, for then they are not blameworthy\n7 But whoso craveth beyond that, such are transgressors",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Préserver sa chasteté sauf avec ses épouses ou celles que l’on possède selon le passage ; rechercher au-delà est présenté comme une transgression.",
+      "passages": [
+        {
+          "reference": "Les croyants (23:5-7)",
+          "book": "Les croyants",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "5 et qui préservent leurs sexes [de tout rapport],\n6 si ce n'est qu'avec leurs épouses ou les esclaves qu'ils possèdent, car là vraiment, on ne peut les blâmer;\n7 alors que ceux qui cherchent au-delà de ces limites sont des transgresseurs;",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/23:5",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Mu'minun (23:5-7)"
+        }
+      ]
+    }
+  }
+}

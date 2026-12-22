@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-1-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Repay five oxen for an ox or four sheep for a sheep stolen and killed or sold.",
+  "passages": [
+    {
+      "reference": "Exodus 22:1",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 “If a man steals an ox or a sheep, and kills it or sells it, he shall pay five oxen for an ox, and four sheep for a sheep.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Restituer cinq bœufs pour un bœuf ou quatre brebis pour une brebis volés puis tués ou vendus.",
+      "passages": [
+        {
+          "reference": "Exode 22:1",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Si un homme dérobe un boeuf ou un agneau, et qu'il l'égorge ou le vende, il restituera cinq boeufs pour le boeuf et quatre agneaux pour l'agneau.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:1"
+        }
+      ]
+    }
+  }
+}

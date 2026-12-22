@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not swear falsely by God's name.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:12",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 “‘You shall not swear by my name falsely, and profane the name of your God. I am the LORD.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas jurer faussement par le nom de Dieu.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:12",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Vous ne jurerez point faussement par mon nom, car tu profanerais le nom de ton Dieu. Je suis l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:12"
+        }
+      ]
+    }
+  }
+}

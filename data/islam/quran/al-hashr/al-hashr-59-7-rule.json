@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hashr-59-7-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "The specified gains are assigned to the named recipients; take what the Messenger gives and refrain from what he forbids.",
+  "passages": [
+    {
+      "reference": "Al-Hashr (59:7)",
+      "book": "Al-Hashr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "That which Allah giveth as spoil unto His messenger from the people of the townships, it is for Allah and His messenger and for the near of kin and the orphans and the needy and the wayfarer, that it become not a commodity between the rich among you. And whatsoever the messenger giveth you, take it. And whatsoever he forbiddeth, abstain (from it). And keep your duty to Allah. Lo! Allah is stern in reprisal",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les biens indiqués sont attribués aux bénéficiaires nommés ; prendre ce que donne le Messager et s’abstenir de ce qu’il interdit.",
+      "passages": [
+        {
+          "reference": "L’émigration (59:7)",
+          "book": "L’émigration",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Le butin provenant [des biens] des habitants des cités, qu'Allah a accordé sans combat à Son Messager, appartient à Allah, au Messager, aux proches parents, aux orphelins, aux pauvres et au voyageur en détresse, afin que cela ne circule pas parmi les seuls riches d'entre vous. Prenez ce que le Messager vous donne; et ce qu'il vous interdit, abstenez-vous en; et craignez Allah car Allah est dur en punition.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/59:7",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hashr (59:7)"
+        }
+      ]
+    }
+  }
+}

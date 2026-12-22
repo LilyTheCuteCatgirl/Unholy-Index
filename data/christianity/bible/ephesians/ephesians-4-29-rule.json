@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ephesians-4-29-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not speak corrupt words; speak what builds others up.",
+  "passages": [
+    {
+      "reference": "Ephesians 4:29",
+      "book": "Ephesians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "29 Let no corrupt speech proceed out of your mouth, but only what is good for building others up as the need may be, that it may give grace to those who hear.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eph.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas prononcer de paroles mauvaises ; parler pour édifier autrui.",
+      "passages": [
+        {
+          "reference": "Éphésiens 4:29",
+          "book": "Éphésiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "29 Qu'il ne sorte de votre bouche aucune parole mauvaise, mais, s'il y a lieu, quelque bonne parole, qui serve à l'édification et communique une grâce à ceux qui l'entendent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eph.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ephesians 4:29"
+        }
+      ]
+    }
+  }
+}

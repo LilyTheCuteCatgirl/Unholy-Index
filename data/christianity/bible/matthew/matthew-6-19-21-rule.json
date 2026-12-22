@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-6-19-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not lay up earthly treasures; lay up treasures in heaven.",
+  "passages": [
+    {
+      "reference": "Matthew 6:19-21",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 “Don’t lay up treasures for yourselves on the earth, where moth and rust consume, and where thieves break through and steal;\n20 but lay up for yourselves treasures in heaven, where neither moth nor rust consume, and where thieves don’t break through and steal;\n21 for where your treasure is, there your heart will be also.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas amasser de trésors sur la terre ; en amasser dans le ciel.",
+      "passages": [
+        {
+          "reference": "Matthieu 6:19-21",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Ne vous amassez pas des trésors sur la terre, où la teigne et la rouille détruisent, et où les voleurs percent et dérobent;\n20 mais amassez-vous des trésors dans le ciel, où la teigne et la rouille ne détruisent point, et où les voleurs ne percent ni ne dérobent.\n21 Car là où est ton trésor, là aussi sera ton coeur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 6:19-21"
+        }
+      ]
+    }
+  }
+}

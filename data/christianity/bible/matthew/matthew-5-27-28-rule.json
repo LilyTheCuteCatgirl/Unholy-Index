@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-5-27-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Adultery and looking lustfully at a woman are condemned.",
+  "passages": [
+    {
+      "reference": "Matthew 5:27-28",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27 “You have heard that it was said, ‘You shall not commit adultery;’\n28 but I tell you that everyone who gazes at a woman to lust after her has committed adultery with her already in his heart.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’adultère et le regard de convoitise envers une femme sont condamnés.",
+      "passages": [
+        {
+          "reference": "Matthieu 5:27-28",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27 Vous avez appris qu'il a été dit: Tu ne commettras point d'adultère.\n28 Mais moi, je vous dis que quiconque regarde une femme pour la convoiter a déjà commis un adultère avec elle dans son coeur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 5:27-28"
+        }
+      ]
+    }
+  }
+}

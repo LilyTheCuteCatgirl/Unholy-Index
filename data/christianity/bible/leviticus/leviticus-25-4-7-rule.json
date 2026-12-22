@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-25-4-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Do not sow or prune in the Sabbath year; the land's produce may be eaten as described.",
+  "passages": [
+    {
+      "reference": "Leviticus 25:4-7",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 but in the seventh year there shall be a Sabbath of solemn rest for the land, a Sabbath to the LORD. You shall not sow your field or prune your vineyard.\n5 What grows of itself in your harvest you shall not reap, and you shall not gather the grapes of your undressed vine. It shall be a year of solemn rest for the land.\n6 The Sabbath of the land shall be for food for you; for yourself, for your servant, for your maid, for your hired servant, and for your stranger, who lives as a foreigner with you.\n7 For your livestock also, and for the animals that are in your land, shall all its increase be for food.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas semer ni tailler pendant l’année sabbatique ; les produits de la terre peuvent être mangés selon le passage.",
+      "passages": [
+        {
+          "reference": "Lévitique 25:4-7",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Mais la septième année sera un sabbat, un temps de repos pour la terre, un sabbat en l'honneur de l'Eternel: tu n'ensemenceras point ton champ, et tu ne tailleras point ta vigne.\n5 Tu ne moissonneras point ce qui proviendra des grains tombés de ta moisson, et tu ne vendangeras point les raisins de ta vigne non taillée: ce sera une année de repos pour la terre.\n6 Ce que produira la terre pendant son sabbat vous servira de nourriture, à toi, à ton serviteur et à ta servante, à ton mercenaire et à l'étranger qui demeurent avec toi,\n7 ton bétail et aux animaux qui sont dans ton pays; tout son produit servira de nourriture.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 25:4-7"
+        }
+      ]
+    }
+  }
+}

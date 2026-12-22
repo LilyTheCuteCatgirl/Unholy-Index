@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-15-38-40-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Make fringes on garments to remember the commandments.",
+  "passages": [
+    {
+      "reference": "Numbers 15:38-40",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "38 “Speak to the children of Israel, and tell them that they should make themselves fringes on the borders of their garments throughout their generations, and that they put on the fringe of each border a cord of blue.\n39 It shall be to you for a fringe, that you may see it, and remember all the LORD’s commandments, and do them; and that you don’t follow your own heart and your own eyes, after which you used to play the prostitute;\n40 so that you may remember and do all my commandments, and be holy to your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Faire des franges aux vêtements pour se souvenir des commandements.",
+      "passages": [
+        {
+          "reference": "Nombres 15:38-40",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "38 Parle aux enfants d'Israël, et dis-leur qu'ils se fassent, de génération en génération, une frange au bord de leurs vêtements, et qu'ils mettent un cordon bleu sur cette frange du bord de leurs vêtements.\n39 Quand vous aurez cette frange, vous la regarderez, et vous vous souviendrez de tous les commandements de l'Eternel pour les mettre en pratique, et vous ne suivrez pas les désirs de vos coeurs et de vos yeux pour vous laisser entraîner à l'infidélité.\n40 Vous vous souviendrez ainsi de mes commandements, vous les mettrez en pratique, et vous serez saints pour votre Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 15:38-40"
+        }
+      ]
+    }
+  }
+}

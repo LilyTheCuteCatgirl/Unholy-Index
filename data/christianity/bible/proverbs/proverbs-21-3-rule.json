@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-21-3-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Doing righteousness and justice is preferred to sacrifice.",
+  "passages": [
+    {
+      "reference": "Proverbs 21:3",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 To do righteousness and justice is more acceptable to the LORD than sacrifice.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Pratiquer la justice et l’équité est préféré aux sacrifices.",
+      "passages": [
+        {
+          "reference": "Proverbes 21:3",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 La pratique de la justice et de l'équité, Voilà ce que l'Eternel préfère aux sacrifices.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 21:3"
+        }
+      ]
+    }
+  }
+}

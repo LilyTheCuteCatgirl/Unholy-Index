@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ephesians-4-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Put away falsehood and speak truth to one's neighbor.",
+  "passages": [
+    {
+      "reference": "Ephesians 4:25",
+      "book": "Ephesians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 Therefore, putting away falsehood, speak truth each one with his neighbor, for we are members of one another.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eph.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rejeter le mensonge et parler avec vérité à son prochain.",
+      "passages": [
+        {
+          "reference": "Éphésiens 4:25",
+          "book": "Éphésiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 C'est pourquoi, renoncez au mensonge, et que chacun de vous parle selon la vérité à son prochain; car nous sommes membres les uns des autres.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eph.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ephesians 4:25"
+        }
+      ]
+    }
+  }
+}

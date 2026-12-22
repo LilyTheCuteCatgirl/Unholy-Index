@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-20-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not misuse the name of the LORD.",
+  "passages": [
+    {
+      "reference": "Exodus 20:7",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 “You shall not misuse the name of the LORD your God, for the LORD will not hold him guiltless who misuses his name.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas prendre le nom de l’Éternel en vain.",
+      "passages": [
+        {
+          "reference": "Exode 20:7",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 Tu ne prendras point le nom de l'Eternel, ton Dieu, en vain; car l'Eternel ne laissera point impuni celui qui prendra son nom en vain.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 20:7"
+        }
+      ]
+    }
+  }
+}

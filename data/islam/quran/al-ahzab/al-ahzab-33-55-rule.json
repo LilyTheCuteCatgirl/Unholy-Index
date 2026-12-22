@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-ahzab-33-55-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["permission"],
+  "description": "The listed relatives and persons are exempt from the stated screening restriction.",
+  "passages": [
+    {
+      "reference": "Al-Ahzab (33:55)",
+      "book": "Al-Ahzab",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "It is no sin for them (thy wives) to converse freely) with their fathers, or their sons, or their brothers, or their brothers' sons, or the sons of their sisters or of their own women, or their slaves. O women! Keep your duty to Allah. Lo! Allah is ever Witness over all things",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les parentes et personnes énumérées sont exemptées de la restriction de séparation indiquée.",
+      "passages": [
+        {
+          "reference": "Les confédérés (33:55)",
+          "book": "Les confédérés",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Nul grief sur elles au sujet de leurs pères, leurs fils, leurs frères, les fils de leurs frères, les fils de leurs sœurs, leurs femmes [de suite] et les esclaves qu'elles possèdent. Et craignez Allah. Car Allah est témoin de toute chose.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/33:55",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Ahzab (33:55)"
+        }
+      ]
+    }
+  }
+}

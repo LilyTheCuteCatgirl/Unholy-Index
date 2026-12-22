@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ephesians-6-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Fathers must not provoke their children but raise them in the LORD's instruction.",
+  "passages": [
+    {
+      "reference": "Ephesians 6:4",
+      "book": "Ephesians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 You fathers, don’t provoke your children to wrath, but nurture them in the discipline and instruction of the Lord.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eph.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les pères ne doivent pas irriter leurs enfants mais les élever selon l’instruction du Seigneur.",
+      "passages": [
+        {
+          "reference": "Éphésiens 6:4",
+          "book": "Éphésiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Et vous, pères, n'irritez pas vos enfants, mais élevez-les en les corrigeant et en les instruisant selon le Seigneur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eph.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ephesians 6:4"
+        }
+      ]
+    }
+  }
+}

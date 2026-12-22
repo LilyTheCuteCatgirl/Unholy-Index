@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-hebrews-13-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Keep conduct free from love of money and be content with what one has.",
+  "passages": [
+    {
+      "reference": "Hebrews 13:5",
+      "book": "Hebrews",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 Be free from the love of money, content with such things as you have, for he has said, “I will in no way leave you, neither will I in any way forsake you.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Heb.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas avoir d’amour pour l’argent et se contenter de ce que l’on a.",
+      "passages": [
+        {
+          "reference": "Hébreux 13:5",
+          "book": "Hébreux",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Ne vous livrez pas à l'amour de l'argent; contentez- vous de ce que vous avez; car Dieu lui-même a dit: Je ne te délaisserai point, et je ne t'abandonnerai point.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Heb.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Hebrews 13:5"
+        }
+      ]
+    }
+  }
+}

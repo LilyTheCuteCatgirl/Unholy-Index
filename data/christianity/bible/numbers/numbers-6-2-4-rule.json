@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-6-2-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "A Nazirite must abstain from wine, strong drink, grapes and vine products.",
+  "passages": [
+    {
+      "reference": "Numbers 6:2-4",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 “Speak to the children of Israel, and tell them: ‘When either man or woman shall make a special vow, the vow of a Nazirite, to separate himself to the LORD,\n3 he shall separate himself from wine and strong drink. He shall drink no vinegar of wine, or vinegar of fermented drink, neither shall he drink any juice of grapes, nor eat fresh grapes or dried.\n4 All the days of his separation he shall eat nothing that is made of the grapevine, from the seeds even to the skins.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un naziréen doit s’abstenir de vin, de boissons fortes, de raisins et des produits de la vigne.",
+      "passages": [
+        {
+          "reference": "Nombres 6:2-4",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Parle aux enfants d'Israël, et tu leur diras: Lorsqu'un homme ou une femme se séparera des autres en faisant voeu de naziréat, pour se consacrer à l'Eternel,\n3 il s'abstiendra de vin et de boisson enivrante; il ne boira ni vinaigre fait avec du vin, ni vinaigre fait avec une boisson enivrante; il ne boira d'aucune liqueur tirée des raisins, et il ne mangera point de raisins frais ni de raisins secs.\n4 Pendant tout le temps de son naziréat, il ne mangera rien de ce qui provient de la vigne, depuis les pépins jusqu'à la peau du raisin.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 6:2-4"
+        }
+      ]
+    }
+  }
+}

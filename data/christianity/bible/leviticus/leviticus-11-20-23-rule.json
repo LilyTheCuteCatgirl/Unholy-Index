@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-11-20-23-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Winged crawling creatures are forbidden except the specified jumping insects.",
+  "passages": [
+    {
+      "reference": "Leviticus 11:20-23",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20 “‘All flying insects that walk on all fours are an abomination to you.\n21 Yet you may eat these: of all winged creeping things that go on all fours, which have long, jointed legs for hopping on the earth.\n22 Even of these you may eat: any kind of locust, any kind of katydid, any kind of cricket, and any kind of grasshopper.\n23 But all winged creeping things which have four feet are an abomination to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les insectes ailés sont interdits, sauf les insectes sauteurs précisés.",
+      "passages": [
+        {
+          "reference": "Lévitique 11:20-23",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20 Vous aurez en abomination tout reptile qui vole et qui marche sur quatre pieds.\n21 Mais, parmi tous les reptiles qui volent et qui marchent sur quatre pieds, vous mangerez ceux qui ont des jambes au-dessus de leurs pieds, pour sauter sur la terre.\n22 Voici ceux que vous mangerez: la sauterelle, le solam, le hargol et le hagab, selon leurs espèces.\n23 Vous aurez en abomination tous les autres reptiles qui volent et qui ont quatre pieds.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 11:20-23"
+        }
+      ]
+    }
+  }
+}

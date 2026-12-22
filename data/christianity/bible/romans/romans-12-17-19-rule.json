@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-12-17-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not repay evil with evil or take revenge; live peaceably where possible.",
+  "passages": [
+    {
+      "reference": "Romans 12:17-19",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 Repay no one evil for evil. Respect what is honorable in the sight of all men.\n18 If it is possible, as much as it is up to you, be at peace with all men.\n19 Don’t seek revenge yourselves, beloved, but give place to God’s wrath. For it is written, “Vengeance belongs to me; I will repay, says the Lord.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas rendre le mal pour le mal ni se venger ; vivre en paix si possible.",
+      "passages": [
+        {
+          "reference": "Romains 12:17-19",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Ne rendez à personne le mal pour le mal. Recherchez ce qui est bien devant tous les hommes.\n18 S'il est possible, autant que cela dépend de vous, soyez en paix avec tous les hommes.\n19 Ne vous vengez point vous-mêmes, bien-aimés, mais laissez agir la colère; car il est écrit: A moi la vengeance, à moi la rétribution, dit le Seigneur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 12:17-19"
+        }
+      ]
+    }
+  }
+}

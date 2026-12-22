@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-11-41-43-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not eat creeping creatures or make oneself unclean with them.",
+  "passages": [
+    {
+      "reference": "Leviticus 11:41-43",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "41 “‘Every creeping thing that creeps on the earth is an abomination. It shall not be eaten.\n42 Whatever goes on its belly, and whatever goes on all fours, or whatever has many feet, even all creeping things that creep on the earth, them you shall not eat; for they are an abomination.\n43 You shall not make yourselves abominable with any creeping thing that creeps. You shall not make yourselves unclean with them, that you should be defiled by them.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas manger les animaux rampants ni se rendre impur par eux.",
+      "passages": [
+        {
+          "reference": "Lévitique 11:41-43",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "41 Vous aurez en abomination tout reptile qui rampe sur la terre: on n'en mangera point.\n42 Vous ne mangerez point, parmi tous les reptiles qui rampent sur la terre, de tous ceux qui se traînent sur le ventre, ni de tous ceux qui marchent sur quatre pieds ou sur un grand nombre de pieds; car vous les aurez en abomination.\n43 Ne rendez point vos personnes abominables par tous ces reptiles qui rampent; ne vous rendez point impurs par eux, ne vous souillez point par eux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 11:41-43"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-25-39-43-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not treat an impoverished fellow Israelite as a slave; release him in the Jubilee.",
+  "passages": [
+    {
+      "reference": "Leviticus 25:39-43",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "39 “‘If your brother has grown poor among you, and sells himself to you, you shall not make him to serve as a slave.\n40 As a hired servant, and as a temporary resident, he shall be with you; he shall serve with you until the Year of Jubilee.\n41 Then he shall go out from you, he and his children with him, and shall return to his own family, and to the possession of his fathers.\n42 For they are my servants, whom I brought out of the land of Egypt. They shall not be sold as slaves.\n43 You shall not rule over him with harshness, but shall fear your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas traiter un frère israélite appauvri comme un esclave ; le libérer au jubilé.",
+      "passages": [
+        {
+          "reference": "Lévitique 25:39-43",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "39 Si ton frère devient pauvre près de toi, et qu'il se vende à toi, tu ne lui imposeras point le travail d'un esclave.\n40 Il sera chez toi comme un mercenaire, comme celui qui y demeure; il sera à ton service jusqu'à l'année du jubilé.\n41 Il sortira alors de chez toi, lui et ses enfants avec lui, et il retournera dans sa famille, dans la propriété de ses pères.\n42 Car ce sont mes serviteurs, que j'ai fait sortir du pays d'Egypte; ils ne seront point vendus comme on vend des esclaves.\n43 Tu ne domineras point sur lui avec dureté, et tu craindras ton Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 25:39-43"
+        }
+      ]
+    }
+  }
+}

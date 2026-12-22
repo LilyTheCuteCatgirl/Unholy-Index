@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-12-9-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Abhor evil, cling to good, and show brotherly affection.",
+  "passages": [
+    {
+      "reference": "Romans 12:9-10",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 Let love be without hypocrisy. Abhor that which is evil. Cling to that which is good.\n10 In love of the brothers be tenderly affectionate to one another; in honor prefer one another,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Avoir le mal en horreur, s’attacher au bien et manifester une affection fraternelle.",
+      "passages": [
+        {
+          "reference": "Romains 12:9-10",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Que la charité soit sans hypocrisie. Ayez le mal en horreur; attachez-vous fortement au bien.\n10 Par amour fraternel, soyez pleins d'affection les uns pour les autres; par honneur, usez de prévenances réciproques.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 12:9-10"
+        }
+      ]
+    }
+  }
+}

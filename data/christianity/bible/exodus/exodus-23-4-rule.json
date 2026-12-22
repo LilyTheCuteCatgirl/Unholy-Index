@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-23-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Return a wandering ox or donkey belonging to an enemy.",
+  "passages": [
+    {
+      "reference": "Exodus 23:4",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 “If you meet your enemy’s ox or his donkey going astray, you shall surely bring it back to him again.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ramener le bœuf ou l’âne égaré d’un ennemi.",
+      "passages": [
+        {
+          "reference": "Exode 23:4",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Si tu rencontres le boeuf de ton ennemi ou son âne égaré, tu le lui ramèneras.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 23:4"
+        }
+      ]
+    }
+  }
+}

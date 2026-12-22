@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-14-12-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Inviting the poor and disabled to a feast is favored over inviting those who can repay.",
+  "passages": [
+    {
+      "reference": "Luke 14:12-14",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 He also said to the one who had invited him, “When you make a dinner or a supper, don’t call your friends, nor your brothers, nor your kinsmen, nor rich neighbors, or perhaps they might also return the favor, and pay you back.\n13 But when you make a feast, ask the poor, the maimed, the lame, or the blind;\n14 and you will be blessed, because they don’t have the resources to repay you. For you will be repaid in the resurrection of the righteous.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Inviter les pauvres et les personnes infirmes à un repas est préféré à inviter ceux qui peuvent rendre la pareille.",
+      "passages": [
+        {
+          "reference": "Luc 14:12-14",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Il dit aussi à celui qui l'avait invité: Lorsque tu donnes à dîner ou à souper, n'invite pas tes amis, ni tes frères, ni tes parents, ni des voisins riches, de peur qu'ils ne t'invitent à leur tour et qu'on ne te rende la pareille.\n13 Mais, lorsque tu donnes un festin, invite des pauvres, des estropiés, des boiteux, des aveugles.\n14 Et tu seras heureux de ce qu'ils ne peuvent pas te rendre la pareille; car elle te sera rendue à la résurrection des justes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 14:12-14"
+        }
+      ]
+    }
+  }
+}

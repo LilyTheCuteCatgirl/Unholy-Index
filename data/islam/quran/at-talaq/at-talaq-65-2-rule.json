@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-at-talaq-65-2-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "At the end of the waiting period retain or separate honorably and call two just witnesses.",
+  "passages": [
+    {
+      "reference": "At-Talaq (65:2)",
+      "book": "At-Talaq",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Then, when they have reached their term, take them back in kindness or part from them in kindness, and call to witness two just men among you, and keep your testimony upright for Allah. Whoso believeth in Allah and the Last Day is exhorted to act thus. And whosoever keepeth his duty to Allah, Allah will appoint a way out for him",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "À la fin du délai, reprendre ou se séparer convenablement et prendre deux témoins justes.",
+      "passages": [
+        {
+          "reference": "Le divorce (65:2)",
+          "book": "Le divorce",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Puis quand elles atteignent le terme prescrit, retenez-les de façon convenable, ou séparez-vous d'elles de façon convenable; et prenez deux hommes intègres parmi vous comme témoins. Et acquittez-vous du témoignage envers Allah. Voilà ce à quoi est exhorté celui qui croit en Allah et au Jour dernier. Et quiconque craint Allah, Il Lui donnera une issue favorable,",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/65:2",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "At-Talaq (65:2)"
+        }
+      ]
+    }
+  }
+}

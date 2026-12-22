@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-10-25-26-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["permission"],
+  "description": "Eat what is sold in the meat market without asking questions for conscience's sake.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 10:25-26",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 Whatever is sold in the butcher shop, eat, asking no question for the sake of conscience,\n26 for “the earth is the Lord’s, and its fullness.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Manger ce qui se vend au marché sans poser de question par motif de conscience.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 10:25-26",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 Mangez de tout ce qui se vend au marché, sans vous enquérir de rien par motif de conscience;\n26 car la terre est au Seigneur, et tout ce qu'elle renferme.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 10:25-26"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-hebrews-10-24-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Encourage love and good works and do not neglect assembling together.",
+  "passages": [
+    {
+      "reference": "Hebrews 10:24-25",
+      "book": "Hebrews",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24 Let’s consider how to provoke one another to love and good works,\n25 not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Heb.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "S’encourager à l’amour et aux bonnes œuvres et ne pas abandonner les assemblées.",
+      "passages": [
+        {
+          "reference": "Hébreux 10:24-25",
+          "book": "Hébreux",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24 Veillons les uns sur les autres, pour nous exciter à la charité et aux bonnes oeuvres.\n25 N'abandonnons pas notre assemblée, comme c'est la coutume de quelques-uns; mais exhortons-nous réciproquement, et cela d'autant plus que vous voyez s'approcher le jour.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Heb.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Hebrews 10:24-25"
+        }
+      ]
+    }
+  }
+}

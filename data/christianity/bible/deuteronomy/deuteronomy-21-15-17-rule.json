@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-21-15-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Give the firstborn his double inheritance share even if his mother is unloved.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 21:15-17",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 If a man has two wives, the one beloved and the other hated, and they have borne him children, both the beloved and the hated, and if the firstborn son is hers who was hated,\n16 then it shall be, in the day that he causes his sons to inherit that which he has, that he may not give the son of the beloved the rights of the firstborn before the son of the hated, who is the firstborn;\n17 but he shall acknowledge the firstborn, the son of the hated, by giving him a double portion of all that he has; for he is the beginning of his strength. The right of the firstborn is his.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Donner au premier-né sa double part d’héritage même si sa mère n’est pas aimée.",
+      "passages": [
+        {
+          "reference": "Deutéronome 21:15-17",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Si un homme, qui a deux femmes, aime l'une et n'aime pas l'autre, et s'il en a des fils dont le premier-né soit de la femme qu'il n'aime pas,\n16 il ne pourra point, quand il partagera son bien entre ses fils, reconnaître comme premier-né le fils de celle qu'il aime, à la place du fils de celle qu'il n'aime pas, et qui est le premier-né.\n17 Mais il reconnaîtra pour premier-né le fils de celle qu'il n'aime pas, et lui donnera sur son bien une portion double; car ce fils est les prémices de sa vigueur, le droit d'aînesse lui appartient.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 21:15-17"
+        }
+      ]
+    }
+  }
+}

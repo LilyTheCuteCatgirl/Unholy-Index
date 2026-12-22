@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-19-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not move a neighbor's boundary marker.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 19:14",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 You shall not remove your neighbor’s landmark, which they of old time have set, in your inheritance which you shall inherit, in the land that the LORD your God gives you to possess.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas déplacer la borne de son prochain.",
+      "passages": [
+        {
+          "reference": "Deutéronome 19:14",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Tu ne reculeras point les bornes de ton prochain, posées par tes ancêtres, dans l'héritage que tu auras au pays dont l'Eternel, ton Dieu, te donne la possession.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 19:14"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-at-taghabun-64-16-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Fear Allah as much as possible, listen, obey and give in charity.",
+  "passages": [
+    {
+      "reference": "At-Taghabun (64:16)",
+      "book": "At-Taghabun",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "So keep your duty to Allah as best ye can, and listen, and obey, and spend; that is better for your souls. And whoso is saved from his own greed, such are the successful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Craindre Allah autant que possible, écouter, obéir et dépenser en aumône.",
+      "passages": [
+        {
+          "reference": "Déception mutuelle (64:16)",
+          "book": "Déception mutuelle",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Craignez Allah, donc autant que vous pouvez, écoutez, obéissez et faites largesses. Ce sera un bien pour vous. Et quiconque a été protégé contre sa propre avidité... ceux-là sont ceux qui réussissent.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/64:16",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "At-Taghabun (64:16)"
+        }
+      ]
+    }
+  }
+}

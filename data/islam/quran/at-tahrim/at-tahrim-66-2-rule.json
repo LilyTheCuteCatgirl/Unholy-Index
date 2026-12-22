@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-at-tahrim-66-2-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "Dissolution of oaths is prescribed as stated.",
+  "passages": [
+    {
+      "reference": "At-Tahrim (66:2)",
+      "book": "At-Tahrim",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Allah hath made lawful for you (Muslims) absolution from your oaths (of such a kind), and Allah is your Protector. He is the Knower, the Wise",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La libération des serments est prescrite selon le passage.",
+      "passages": [
+        {
+          "reference": "La défense (66:2)",
+          "book": "La défense",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Allah vous a prescrit certes, de vous libérer de vos serments. Allah est votre Maître; et c'est Lui l'Omniscient, le Sage.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/66:2",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "At-Tahrim (66:2)"
+        }
+      ]
+    }
+  }
+}

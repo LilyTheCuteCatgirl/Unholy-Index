@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-timothy-3-2-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "An overseer must meet the specified conduct and household requirements.",
+  "passages": [
+    {
+      "reference": "1 Timothy 3:2-7",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 The overseer therefore must be without reproach, the husband of one wife, temperate, sensible, modest, hospitable, good at teaching;\n3 not a drinker, not violent, not greedy for money, but gentle, not quarrelsome, not covetous;\n4 one who rules his own house well, having children in subjection with all reverence;\n5 (for how could someone who doesn’t know how to rule his own house take care of God’s assembly?)\n6 not a new convert, lest being puffed up he fall into the same condemnation as the devil.\n7 Moreover he must have good testimony from those who are outside, to avoid falling into reproach and the snare of the devil.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un évêque doit respecter les exigences de conduite et de gestion du foyer précisées.",
+      "passages": [
+        {
+          "reference": "1 Timothée 3:2-7",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Il faut donc que l'évêque soit irréprochable, mari d'une seule femme, sobre, modéré, réglé dans sa conduite, hospitalier, propre à l'enseignement.\n3 Il faut qu'il ne soit ni adonné au vin, ni violent, mais indulgent, pacifique, désintéressé.\n4 Il faut qu'il dirige bien sa propre maison, et qu'il tienne ses enfants dans la soumission et dans une parfaite honnêteté;\n5 car si quelqu'un ne sait pas diriger sa propre maison, comment prendra-t-il soin de l'Eglise de Dieu?\n6 Il ne faut pas qu'il soit un nouveau converti, de peur qu'enflé d'orgueil il ne tombe sous le jugement du diable.\n7 Il faut aussi qu'il reçoive un bon témoignage de ceux du dehors, afin de ne pas tomber dans l'opprobre et dans les pièges du diable.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Timothy 3:2-7"
+        }
+      ]
+    }
+  }
+}

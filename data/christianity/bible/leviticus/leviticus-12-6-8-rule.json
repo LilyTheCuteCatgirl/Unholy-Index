@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-12-6-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "Bring purification offerings after childbirth, with a substitute offering for those unable to afford a lamb.",
+  "passages": [
+    {
+      "reference": "Leviticus 12:6-8",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 “‘When the days of her purification are completed for a son or for a daughter, she shall bring to the priest at the door of the Tent of Meeting, a year old lamb for a burnt offering, and a young pigeon or a turtledove, for a sin offering.\n7 He shall offer it before the LORD, and make atonement for her; then she shall be cleansed from the fountain of her blood. “‘This is the law for her who bears, whether a male or a female.\n8 If she cannot afford a lamb, then she shall take two turtledoves or two young pigeons: the one for a burnt offering, and the other for a sin offering. The priest shall make atonement for her, and she shall be clean.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Apporter les offrandes de purification après l’accouchement, avec une offrande de remplacement en cas de manque de moyens.",
+      "passages": [
+        {
+          "reference": "Lévitique 12:6-8",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Lorsque les jours de sa purification seront accomplis, pour un fils ou pour une fille, elle apportera au sacrificateur, à l'entrée de la tente d'assignation, un agneau d'un an pour l'holocauste, et un jeune pigeon ou une tourterelle pour le sacrifice d'expiation.\n7 Le sacrificateur les sacrifiera devant l'Eternel, et fera pour elle l'expiation; et elle sera purifiée du flux de son sang. Telle est la loi pour la femme qui enfante un fils ou une fille.\n8 Si elle n'a pas de quoi se procurer un agneau, elle prendra deux tourterelles ou deux jeunes pigeons, l'un pour l'holocauste, l'autre pour le sacrifice d'expiation. Le sacrificateur fera pour elle l'expiation, et elle sera pure.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 12:6-8"
+        }
+      ]
+    }
+  }
+}

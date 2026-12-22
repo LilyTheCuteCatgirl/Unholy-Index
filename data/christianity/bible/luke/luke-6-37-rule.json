@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-6-37-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not judge or condemn; forgive.",
+  "passages": [
+    {
+      "reference": "Luke 6:37",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "37 Don’t judge, and you won’t be judged. Don’t condemn, and you won’t be condemned. Set free, and you will be set free.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas juger ni condamner ; pardonner.",
+      "passages": [
+        {
+          "reference": "Luc 6:37",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "37 Ne jugez point, et vous ne serez point jugés; ne condamnez point, et vous ne serez point condamnés; absolvez, et vous serez absous.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 6:37"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-at-tawbah-9-91-92-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["permission"],
+  "description": "The weak, sick and those lacking means bear no blame for not going forth in the stated circumstances.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:91-92)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "91 Not unto the weak nor unto the sick nor unto those who can find naught to spend is any fault (to be imputed though they stay at home) if they are true to Allah and His messenger. Not unto the good is there any road (of blame). Allah is Forgiving, Merciful\n92 Nor unto those whom, when they came to thee (asking) that thou shouldst mount them, thou didst tell: I cannot find whereon to mount you. They turned back with eyes flowing with tears, for sorrow that they could not find the means to spend",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les faibles, les malades et ceux qui manquent de moyens ne sont pas blâmables de ne pas partir dans les circonstances indiquées.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:91-92)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "91 Nul grief sur les faibles, ni sur les malades, ni sur ceux qui ne trouvent pas de quoi dépenser (pour la cause d'Allah), s'ils sont sincères envers Allah et Son messager. Pas de reproche contre les bienfaiteurs. Allah est Pardonneur et Miséricordieux.\n92 (Pas de reproche) non plus à ceux qui vinrent te trouver pour que tu leur fournisses une monture et à qui tu dis: «Je ne trouve pas de monture pour vous.» Ils retournèrent les yeux débordant de larmes, tristes de ne pas trouver de quoi dépenser.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:91",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "At-Tawbah (9:91-92)"
+        }
+      ]
+    }
+  }
+}

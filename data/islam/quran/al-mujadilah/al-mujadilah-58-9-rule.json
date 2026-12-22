@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-mujadilah-58-9-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not confer secretly in sin, hostility and disobedience; confer in righteousness and piety.",
+  "passages": [
+    {
+      "reference": "Al-Mujadilah (58:9)",
+      "book": "Al-Mujadilah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! When ye conspire together, conspire not together for crime and wrongdoing and disobedience toward the messenger, but conspire together for righteousness and piety, and keep your duty toward Allah, unto whom ye will be gathered",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas tenir de conversations secrètes dans le péché, l’hostilité et la désobéissance ; se concerter dans la bonté et la piété.",
+      "passages": [
+        {
+          "reference": "La plaideuse (58:9)",
+          "book": "La plaideuse",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui avez cru! Quand vous tenez des conversations secrètes, ne vous concertez pas pour pécher, transgresser et désobéir au Messager, mais concertez-vous dans la bonté et la piété. Et craignez Allah vers qui vous serez rassemblés.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/58:9",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Mujadilah (58:9)"
+        }
+      ]
+    }
+  }
+}

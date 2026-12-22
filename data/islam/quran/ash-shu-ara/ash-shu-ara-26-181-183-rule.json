@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ash-shu-ara-26-181-183-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Give full measure and just weight; do not diminish people's goods or corrupt the earth.",
+  "passages": [
+    {
+      "reference": "Ash-Shu'ara (26:181-183)",
+      "book": "Ash-Shu'ara",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "181 Give full measure, and be not of those who give less (than the due)\n182 And weigh with the true balance\n183 Wrong not mankind in their goods, and do not evil, making mischief, in the earth",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Donner la pleine mesure et peser avec justice ; ne pas diminuer les biens des gens ni corrompre la terre.",
+      "passages": [
+        {
+          "reference": "Les poètes (26:181-183)",
+          "book": "Les poètes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "181 Donnez la pleine mesure et n'en faites rien perdre [aux gens].\n182 et pesez avec une balance exacte.\n183 Ne donnez pas aux gens moins que leur dû; et ne commettez pas de désordre et de corruption sur terre.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/26:181",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ash-Shu'ara (26:181-183)"
+        }
+      ]
+    }
+  }
+}

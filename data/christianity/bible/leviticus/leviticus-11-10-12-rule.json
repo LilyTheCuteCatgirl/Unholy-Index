@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-11-10-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not eat aquatic creatures without fins and scales.",
+  "passages": [
+    {
+      "reference": "Leviticus 11:10-12",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 All that don’t have fins and scales in the seas and rivers, all that move in the waters, and all the living creatures that are in the waters, they are an abomination to you,\n11 and you shall detest them. You shall not eat of their meat, and you shall detest their carcasses.\n12 Whatever has no fins nor scales in the waters is an abomination to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas manger les animaux aquatiques dépourvus de nageoires et d’écailles.",
+      "passages": [
+        {
+          "reference": "Lévitique 11:10-12",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Mais vous aurez en abomination tous ceux qui n'ont pas des nageoires et des écailles, parmi tout ce qui se meut dans les eaux et tout ce qui est vivant dans les eaux, soit dans les mers, soit dans les rivières.\n11 Vous les aurez en abomination, vous ne mangerez pas de leur chair, et vous aurez en abomination leurs corps morts.\n12 Vous aurez en abomination tous ceux qui, dans les eaux, n'ont pas des nageoires et des écailles.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 11:10-12"
+        }
+      ]
+    }
+  }
+}

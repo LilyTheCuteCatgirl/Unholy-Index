@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-luqman-31-17-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Establish prayer, enjoin right, forbid wrong and endure patiently.",
+  "passages": [
+    {
+      "reference": "Luqman (31:17)",
+      "book": "Luqman",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O my dear son! Establish worship and enjoin kindness and forbid iniquity, and persevere whatever may befall thee. Lo! that is of the steadfast heart of things",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Accomplir la prière, ordonner le convenable, interdire le blâmable et patienter.",
+      "passages": [
+        {
+          "reference": "Luqman (31:17)",
+          "book": "Luqman",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O mon enfant accomplis la Salât, commande le convenable, interdis le blâmable et endure ce qui t'arrive avec patience. Telle est la résolution à prendre dans toute entreprise!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/31:17",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Luqman (31:17)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-17-10-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not eat blood.",
+  "passages": [
+    {
+      "reference": "Leviticus 17:10-12",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 “‘Any man of the house of Israel, or of the strangers who live as foreigners among them, who eats any kind of blood, I will set my face against that soul who eats blood, and will cut him off from among his people.\n11 For the life of the flesh is in the blood. I have given it to you on the altar to make atonement for your souls; for it is the blood that makes atonement by reason of the life.\n12 Therefore I have said to the children of Israel, “No person among you may eat blood, nor may any stranger who lives as a foreigner among you eat blood.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas manger de sang.",
+      "passages": [
+        {
+          "reference": "Lévitique 17:10-12",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Si un homme de la maison d'Israël ou des étrangers qui séjournent au milieu d'eux mange du sang d'une espèce quelconque, je tournerai ma face contre celui qui mange le sang, et je le retrancherai du milieu de son peuple.\n11 Car l'âme de la chair est dans le sang. Je vous l'ai donné sur l'autel, afin qu'il servît d'expiation pour vos âmes, car c'est par l'âme que le sang fait l'expiation.\n12 C'est pourquoi j'ai dit aux enfants d'Israël: Personne d'entre vous ne mangera du sang, et l'étranger qui séjourne au milieu de vous ne mangera pas du sang.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 17:10-12"
+        }
+      ]
+    }
+  }
+}

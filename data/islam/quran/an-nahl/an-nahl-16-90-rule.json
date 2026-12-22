@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nahl-16-90-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Allah commands justice, kindness and giving to relatives, and forbids indecency, wrongdoing and oppression.",
+  "passages": [
+    {
+      "reference": "An-Nahl (16:90)",
+      "book": "An-Nahl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! Allah enjoineth justice and kindness, and giving to kinsfolk, and forbiddeth lewdness and abomination and wickedness. He exhorteth you in order that ye may take heed",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Allah ordonne la justice, la bienfaisance et le don aux proches, et interdit la turpitude, le blâmable et la rébellion.",
+      "passages": [
+        {
+          "reference": "L’abeille (16:90)",
+          "book": "L’abeille",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Certes, Allah commande l'équité, la bienfaisance et l'assistance aux proches. Et Il interdit la turpitude, l'acte répréhensible et la rébellion. Il vous exhorte afin que vous vous souveniez.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/16:90",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nahl (16:90)"
+        }
+      ]
+    }
+  }
+}

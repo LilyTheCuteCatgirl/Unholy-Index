@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-at-tawbah-9-6-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Grant protection to a polytheist who seeks it and then convey him to safety.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:6)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And if anyone of the idolaters seeketh thy protection (O Muhammad), then protect him so that he may hear the Word of Allah, and afterward convey him to his place of safety. That is because they are a folk who know not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Accorder la protection à l’associateur qui la demande puis le conduire en lieu sûr.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:6)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et si l'un des associateurs te demande asile, accorde-le lui, afin qu'il entende la parole d'Allah, puis fais-le parvenir à son lieu de sécurité. Car ce sont des gens qui ne savent pas.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:6",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "At-Tawbah (9:6)"
+        }
+      ]
+    }
+  }
+}

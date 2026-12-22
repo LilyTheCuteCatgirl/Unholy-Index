@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-peter-4-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Show hospitality to one another without grumbling.",
+  "passages": [
+    {
+      "reference": "1 Peter 4:9",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 Be hospitable to one another without grumbling.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exercer l’hospitalité les uns envers les autres sans murmures.",
+      "passages": [
+        {
+          "reference": "1 Pierre 4:9",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Exercez l'hospitalité les uns envers les autres, sans murmures.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Peter 4:9"
+        }
+      ]
+    }
+  }
+}

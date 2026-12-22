@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ephesians-5-22-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Wives are told to submit to husbands, and husbands to love wives.",
+  "passages": [
+    {
+      "reference": "Ephesians 5:22-25",
+      "book": "Ephesians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 Wives, be subject to your own husbands, as to the Lord.\n23 For the husband is the head of the wife, as Christ also is the head of the assembly, being himself the savior of the body.\n24 But as the assembly is subject to Christ, so let the wives also be to their own husbands in everything.\n25 Husbands, love your wives, even as Christ also loved the assembly and gave himself up for her,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eph.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est demandé aux femmes de se soumettre à leurs maris et aux maris d’aimer leurs femmes.",
+      "passages": [
+        {
+          "reference": "Éphésiens 5:22-25",
+          "book": "Éphésiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Femmes, soyez soumises à vos maris, comme au Seigneur;\n23 car le mari est le chef de la femme, comme Christ est le chef de l'Eglise, qui est son corps, et dont il est le Sauveur.\n24 Or, de même que l'Eglise est soumise à Christ, les femmes aussi doivent l'être à leurs maris en toutes choses.\n25 Maris, aimez vos femmes, comme Christ a aimé l'Eglise, et s'est livré lui-même pour elle,",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eph.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ephesians 5:22-25"
+        }
+      ]
+    }
+  }
+}

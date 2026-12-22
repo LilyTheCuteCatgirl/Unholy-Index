@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-10-23-24-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "obligation", "permission"],
+  "description": "All things are lawful as stated, but not all are helpful; seek another's good.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 10:23-24",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23 “All things are lawful for me,” but not all things are profitable. “All things are lawful for me,” but not all things build up.\n24 Let no one seek his own, but each one his neighbor’s good.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Tout est permis selon le passage, mais tout n’est pas utile ; rechercher le bien d’autrui.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 10:23-24",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23 Tout est permis, mais tout n'est pas utile; tout est permis, mais tout n'édifie pas.\n24 Que personne ne cherche son propre intérêt, mais que chacun cherche celui d'autrui.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 10:23-24"
+        }
+      ]
+    }
+  }
+}

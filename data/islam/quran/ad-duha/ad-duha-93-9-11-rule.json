@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ad-duha-93-9-11-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not oppress the orphan or repel the petitioner; proclaim the Lord's bounty.",
+  "passages": [
+    {
+      "reference": "Ad-Duha (93:9-11)",
+      "book": "Ad-Duha",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "9 Therefor the orphan oppress not\n10 Therefor the beggar drive not away\n11 Therefor of the bounty of thy Lord be thy discourse",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas opprimer l’orphelin ni repousser le demandeur ; proclamer les bienfaits du Seigneur.",
+      "passages": [
+        {
+          "reference": "Le jour montant (93:9-11)",
+          "book": "Le jour montant",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "9 Quant à l'orphelin, donc, ne le maltraite pas.\n10 Quant au demandeur, ne le repousse pas.\n11 Et quant au bienfait de ton Seigneur, proclame-le.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/93:9",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ad-Duha (93:9-11)"
+        }
+      ]
+    }
+  }
+}

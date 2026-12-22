@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-24-10-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not enter a debtor's house to take a pledge; return a poor person's pledge at sunset.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 24:10-13",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 When you lend your neighbor any kind of loan, you shall not go into his house to get his pledge.\n11 You shall stand outside, and the man to whom you lend shall bring the pledge outside to you.\n12 If he is a poor man, you shall not sleep with his pledge.\n13 You shall surely restore to him the pledge when the sun goes down, that he may sleep in his garment and bless you. It shall be righteousness to you before the LORD your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas entrer chez le débiteur pour prendre un gage ; rendre au pauvre son gage au coucher du soleil.",
+      "passages": [
+        {
+          "reference": "Deutéronome 24:10-13",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Si tu fais à ton prochain un prêt quelconque, tu n'entreras point dans sa maison pour te saisir de son gage;\n11 tu resteras dehors, et celui à qui tu fais le prêt t'apportera le gage dehors.\n12 Si cet homme est pauvre, tu ne te coucheras point, en retenant son gage;\n13 tu le lui rendras au coucher du soleil, afin qu'il couche dans son vêtement et qu'il te bénisse; et cela te sera imputé à justice devant l'Eternel, ton Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 24:10-13"
+        }
+      ]
+    }
+  }
+}

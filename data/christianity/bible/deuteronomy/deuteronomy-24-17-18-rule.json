@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-24-17-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not pervert justice for foreigners or orphans or take a widow's garment as pledge.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 24:17-18",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 You shall not deprive the foreigner or the fatherless of justice, nor take a widow’s clothing in pledge;\n18 but you shall remember that you were a slave in Egypt, and the LORD your God redeemed you there. Therefore I command you to do this thing.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas fausser la justice de l’étranger ou de l’orphelin ni prendre le vêtement de la veuve en gage.",
+      "passages": [
+        {
+          "reference": "Deutéronome 24:17-18",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Tu ne porteras point atteinte au droit de l'étranger et de l'orphelin, et tu ne prendras point en gage le vêtement de la veuve.\n18 Tu te souviendras que tu as été esclave en Egypte, et que l'Eternel, ton Dieu, t'a racheté; c'est pourquoi je te donne ces commandements à mettre en pratique.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 24:17-18"
+        }
+      ]
+    }
+  }
+}

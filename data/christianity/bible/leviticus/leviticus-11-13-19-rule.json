@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-11-13-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "The listed birds are not to be eaten.",
+  "passages": [
+    {
+      "reference": "Leviticus 11:13-19",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 “‘You shall detest these among the birds; they shall not be eaten because they are an abomination: the eagle, the vulture, the black vulture,\n14 the red kite, any kind of black kite,\n15 any kind of raven,\n16 the horned owl, the screech owl, the gull, any kind of hawk,\n17 the little owl, the cormorant, the great owl,\n18 the white owl, the desert owl, the osprey,\n19 the stork, any kind of heron, the hoopoe, and the bat.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les oiseaux énumérés ne doivent pas être mangés.",
+      "passages": [
+        {
+          "reference": "Lévitique 11:13-19",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Voici, parmi les oiseaux, ceux que vous aurez en abomination, et dont on ne mangera pas: l'aigle, l'orfraie et l'aigle de mer;\n14 le milan, l'autour et ce qui est de son espèce;\n15 le corbeau et toutes ses espèces;\n16 l'autruche, le hibou, la mouette, l'épervier et ce qui est de son espèce;\n17 le chat-huant, le plongeon et la chouette;\n18 le cygne, le pélican et le cormoran;\n19 la cigogne, le héron et ce qui est de son espèce, la huppe et la chauve-souris.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 11:13-19"
+        }
+      ]
+    }
+  }
+}

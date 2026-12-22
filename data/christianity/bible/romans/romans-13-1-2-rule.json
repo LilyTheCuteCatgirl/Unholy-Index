@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-13-1-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Be subject to governing authorities.",
+  "passages": [
+    {
+      "reference": "Romans 13:1-2",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Let every soul be in subjection to the higher authorities, for there is no authority except from God, and those who exist are ordained by God.\n2 Therefore he who resists the authority withstands the ordinance of God; and those who withstand will receive to themselves judgment.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se soumettre aux autorités supérieures.",
+      "passages": [
+        {
+          "reference": "Romains 13:1-2",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Que toute personne soit soumise aux autorités supérieures; car il n'y a point d'autorité qui ne vienne de Dieu, et les autorités qui existent ont été instituées de Dieu.\n2 C'est pourquoi celui qui s'oppose à l'autorité résiste à l'ordre que Dieu a établi, et ceux qui résistent attireront une condamnation sur eux-mêmes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 13:1-2"
+        }
+      ]
+    }
+  }
+}

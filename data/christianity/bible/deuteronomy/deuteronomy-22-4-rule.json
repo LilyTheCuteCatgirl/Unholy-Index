@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-22-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Help raise a neighbor's fallen donkey or ox.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 22:4",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 You shall not see your brother’s donkey or his ox fallen down by the way, and hide yourself from them. You shall surely help him to lift them up again.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aider à relever l’âne ou le bœuf tombé du prochain.",
+      "passages": [
+        {
+          "reference": "Deutéronome 22:4",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Si tu vois l'âne de ton frère ou son boeuf tombé dans le chemin, tu ne t'en détourneras point, tu l'aideras à le relever.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 22:4"
+        }
+      ]
+    }
+  }
+}

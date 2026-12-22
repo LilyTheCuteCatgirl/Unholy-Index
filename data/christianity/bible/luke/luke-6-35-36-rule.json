@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-6-35-36-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Love enemies, lend without expecting return, and be merciful.",
+  "passages": [
+    {
+      "reference": "Luke 6:35-36",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "35 But love your enemies, and do good, and lend, expecting nothing back; and your reward will be great, and you will be children of the Most High; for he is kind toward the unthankful and evil.\n36 “Therefore be merciful, even as your Father is also merciful.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aimer ses ennemis, prêter sans rien espérer en retour et être miséricordieux.",
+      "passages": [
+        {
+          "reference": "Luc 6:35-36",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "35 Mais aimez vos ennemis, faites du bien, et prêtez sans rien espérer. Et votre récompense sera grande, et vous serez fils du Très-Haut, car il est bon pour les ingrats et pour les méchants.\n36 Soyez donc miséricordieux, comme votre Père est miséricordieux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 6:35-36"
+        }
+      ]
+    }
+  }
+}

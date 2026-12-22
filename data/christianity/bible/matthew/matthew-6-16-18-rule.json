@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-6-16-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not display fasting for others to see.",
+  "passages": [
+    {
+      "reference": "Matthew 6:16-18",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 “Moreover when you fast, don’t be like the hypocrites, with sad faces. For they disfigure their faces that they may be seen by men to be fasting. Most certainly I tell you, they have received their reward.\n17 But you, when you fast, anoint your head and wash your face,\n18 so that you are not seen by men to be fasting, but by your Father who is in secret; and your Father, who sees in secret, will reward you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas montrer son jeûne pour être vu des autres.",
+      "passages": [
+        {
+          "reference": "Matthieu 6:16-18",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Lorsque vous jeûnez, ne prenez pas un air triste, comme les hypocrites, qui se rendent le visage tout défait, pour montrer aux hommes qu'ils jeûnent. Je vous le dis en vérité, ils reçoivent leur récompense.\n17 Mais quand tu jeûnes, parfume ta tête et lave ton visage,\n18 afin de ne pas montrer aux hommes que tu jeûnes, mais à ton Père qui est là dans le lieu secret; et ton Père, qui voit dans le secret, te le rendra.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 6:16-18"
+        }
+      ]
+    }
+  }
+}

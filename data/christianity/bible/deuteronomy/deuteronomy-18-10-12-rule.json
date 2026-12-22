@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-18-10-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not practice child sacrifice, divination, sorcery, or consultation of the dead.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 18:10-12",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 There shall not be found with you anyone who makes his son or his daughter to pass through the fire, one who uses divination, one who tells fortunes, or an enchanter, or a sorcerer,\n11 or a charmer, or someone who consults with a familiar spirit, or a wizard, or a necromancer.\n12 For whoever does these things is an abomination to the LORD. Because of these abominations, the LORD your God drives them out from before you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas pratiquer le sacrifice d’enfants, la divination, la sorcellerie ni la consultation des morts.",
+      "passages": [
+        {
+          "reference": "Deutéronome 18:10-12",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Qu'on ne trouve chez toi personne qui fasse passer son fils ou sa fille par le feu, personne qui exerce le métier de devin, d'astrologue, d'augure, de magicien,\n11 d'enchanteur, personne qui consulte ceux qui évoquent les esprits ou disent la bonne aventure, personne qui interroge les morts.\n12 Car quiconque fait ces choses est en abomination à l'Eternel; et c'est à cause de ces abominations que l'Eternel, ton Dieu, va chasser ces nations devant toi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 18:10-12"
+        }
+      ]
+    }
+  }
+}

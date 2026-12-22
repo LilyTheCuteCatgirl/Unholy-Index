@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ephesians-4-26-27-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not sin in anger or let the sun set on anger.",
+  "passages": [
+    {
+      "reference": "Ephesians 4:26-27",
+      "book": "Ephesians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "26 “Be angry, and don’t sin.” Don’t let the sun go down on your wrath,\n27 and don’t give place to the devil.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eph.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas pécher dans la colère ni laisser le soleil se coucher sur elle.",
+      "passages": [
+        {
+          "reference": "Éphésiens 4:26-27",
+          "book": "Éphésiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "26 Si vous vous mettez en colère, ne péchez point; que le soleil ne se couche pas sur votre colère,\n27 et ne donnez pas accès au diable.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eph.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ephesians 4:26-27"
+        }
+      ]
+    }
+  }
+}

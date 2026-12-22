@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-14-3-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "The listed clean land animals may be eaten, but the specified unclean animals may not.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 14:3-8",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 You shall not eat any abominable thing.\n4 These are the animals which you may eat: the ox, the sheep, the goat,\n5 the deer, the gazelle, the roebuck, the wild goat, the ibex, the antelope, and the chamois.\n6 Every animal that parts the hoof, and has the hoof split in two and chews the cud, among the animals, you may eat.\n7 Nevertheless these you shall not eat of them that chew the cud, or of those who have the hoof split: the camel, the hare, and the rabbit. Because they chew the cud but don’t part the hoof, they are unclean to you.\n8 The pig, because it has a split hoof but doesn’t chew the cud, is unclean to you. You shall not eat their meat. You shall not touch their carcasses.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les animaux terrestres purs énumérés peuvent être mangés, mais pas les animaux impurs précisés.",
+      "passages": [
+        {
+          "reference": "Deutéronome 14:3-8",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Tu ne mangeras aucune chose abominable.\n4 Voici les animaux que vous mangerez: le boeuf, la brebis et la chèvre;\n5 le cerf, la gazelle et le daim; le bouquetin, le chevreuil, la chèvre sauvage et la girafe.\n6 Vous mangerez de tout animal qui a la corne fendue, le pied fourchu, et qui rumine.\n7 Mais vous ne mangerez pas de ceux qui ruminent seulement, ou qui ont la corne fendue et le pied fourchu seulement. Ainsi, vous ne mangerez pas le chameau, le lièvre et le daman, qui ruminent, mais qui n'ont pas la corne fendue: vous les regarderez comme impurs.\n8 Vous ne mangerez pas le porc, qui a la corne fendue, mais qui ne rumine pas: vous le regarderez comme impur. Vous ne mangerez pas de leur chair, et vous ne toucherez pas leurs corps morts.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 14:3-8"
+        }
+      ]
+    }
+  }
+}

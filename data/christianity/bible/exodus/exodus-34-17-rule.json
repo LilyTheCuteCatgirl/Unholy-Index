@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-34-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not make cast-metal gods.",
+  "passages": [
+    {
+      "reference": "Exodus 34:17",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 “You shall make no cast idols for yourselves.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas fabriquer de dieux en métal fondu.",
+      "passages": [
+        {
+          "reference": "Exode 34:17",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Tu ne te feras point de dieu en fonte.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 34:17"
+        }
+      ]
+    }
+  }
+}

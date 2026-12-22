@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-23-6-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not deny justice to the poor or kill the innocent.",
+  "passages": [
+    {
+      "reference": "Exodus 23:6-7",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 “You shall not deny justice to your poor people in their lawsuits.\n7 “Keep far from a false charge, and don’t kill the innocent and righteous; for I will not justify the wicked.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas fausser la justice du pauvre ni tuer l’innocent.",
+      "passages": [
+        {
+          "reference": "Exode 23:6-7",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Tu ne porteras point atteinte au droit du pauvre dans son procès.\n7 Tu ne prononceras point de sentence inique, et tu ne feras point mourir l'innocent et le juste; car je n'absoudrai point le coupable.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 23:6-7"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-24-14-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not oppress a poor hired worker; pay wages before sunset.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 24:14-15",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 You shall not oppress a hired servant who is poor and needy, whether he is one of your brothers or one of the foreigners who are in your land within your gates.\n15 In his day you shall give him his wages, neither shall the sun go down on it, for he is poor and sets his heart on it, lest he cry against you to the LORD, and it be sin to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas opprimer l’ouvrier pauvre ; payer son salaire avant le coucher du soleil.",
+      "passages": [
+        {
+          "reference": "Deutéronome 24:14-15",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Tu n'opprimeras point le mercenaire, pauvre et indigent, qu'il soit l'un de tes frères, ou l'un des étrangers demeurant dans ton pays, dans tes portes.\n15 Tu lui donneras le salaire de sa journée avant le coucher du soleil; car il est pauvre, et il lui tarde de le recevoir. Sans cela, il crierait à l'Eternel contre toi, et tu te chargerais d'un péché.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 24:14-15"
+        }
+      ]
+    }
+  }
+}

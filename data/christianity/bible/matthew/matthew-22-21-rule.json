@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-22-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Render to Caesar what is Caesar's and to God what is God's.",
+  "passages": [
+    {
+      "reference": "Matthew 22:21",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 They said to him, “Caesar’s.” Then he said to them, “Give therefore to Caesar the things that are Caesar’s, and to God the things that are God’s.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rendre à César ce qui est à César et à Dieu ce qui est à Dieu.",
+      "passages": [
+        {
+          "reference": "Matthieu 22:21",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 De César, lui répondirent-ils. Alors il leur dit: Rendez donc à César ce qui est à César, et à Dieu ce qui est à Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 22:21"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not charge interest when lending money to the poor among the people.",
+  "passages": [
+    {
+      "reference": "Exodus 22:25",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 “If you lend money to any of my people with you who is poor, you shall not be to him as a creditor. You shall not charge him interest.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas exiger d’intérêt en prêtant de l’argent au pauvre du peuple.",
+      "passages": [
+        {
+          "reference": "Exode 22:25",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 Si tu prêtes de l'argent à mon peuple, au pauvre qui est avec toi, tu ne seras point à son égard comme un créancier, tu n'exigeras de lui point d'intérêt.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:25"
+        }
+      ]
+    }
+  }
+}

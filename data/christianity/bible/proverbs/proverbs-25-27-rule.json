@@ -4,7 +4,6 @@
   "religion": "christianity",
   "categories": ["not-recommended"],
   "description": "The proverb discourages eating excessive amounts of honey.",
-  "explanation": "The first clause of this proverb describes the action as not good, rather than issuing an explicit prohibition. This entry classifies that wording as advice in the text; the second clause differs in wording between the two editions.",
   "passages": [
     {
       "reference": "Proverbs 25:27",
@@ -17,17 +16,12 @@
           "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
           "label": "World English Bible — source text"
         }
-      ],
-      "context": {
-        "before": "25 Like cold water to a thirsty soul, so is good news from a far country.\n26 Like a muddied spring and a polluted well, so is a righteous man who gives way before the wicked.",
-        "after": "28 Like a city that is broken down and without walls is a man whose spirit is without restraint."
-      }
+      ]
     }
   ],
   "translations": {
     "fr": {
       "description": "Le proverbe déconseille de manger beaucoup de miel.",
-      "explanation": "La première proposition de ce proverbe présente cet acte comme déconseillé, sans formuler d’interdiction explicite. Cette entrée classe cette formulation comme un conseil du texte ; la seconde proposition diffère entre les deux éditions.",
       "passages": [
         {
           "reference": "Proverbes 25:27",
@@ -41,10 +35,6 @@
               "label": "Louis Segond 1910 — texte source"
             }
           ],
-          "context": {
-            "before": "25 Comme de l'eau fraîche pour une personne fatiguée, Ainsi est une bonne nouvelle venant d'une terre lointaine.\n26 Comme une fontaine troublée et une source corrompue, Ainsi est le juste qui chancelle devant le méchant.",
-            "after": "28 Comme une ville forcée et sans murailles, Ainsi est l'homme qui n'est pas maître de lui-même."
-          },
           "originalReference": "Proverbs 25:27"
         }
       ]

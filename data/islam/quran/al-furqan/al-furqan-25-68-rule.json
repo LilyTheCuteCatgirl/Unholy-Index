@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-furqan-25-68-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not invoke another god, kill unlawfully, or commit unlawful sexual intercourse.",
+  "passages": [
+    {
+      "reference": "Al-Furqan (25:68)",
+      "book": "Al-Furqan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And those who cry not unto any other god along with Allah, nor take the life which Allah hath forbidden save in (course of) justice, nor commit adultery - and whoso doeth this shall pay the penalty",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas invoquer une autre divinité, tuer injustement ni commettre la fornication.",
+      "passages": [
+        {
+          "reference": "Alforkan ou distinction (25:68)",
+          "book": "Alforkan ou distinction",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Qui n'invoquent pas d'autre dieu avec Allah et ne tuent pas la vie qu'Allah a rendue sacrée, sauf à bon droit; qui ne commettent pas de fornication - car quiconque fait cela encourra une punition",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/25:68",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Furqan (25:68)"
+        }
+      ]
+    }
+  }
+}

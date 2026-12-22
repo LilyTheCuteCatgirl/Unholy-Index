@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-23-1-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not spread a false report or act as a wicked witness.",
+  "passages": [
+    {
+      "reference": "Exodus 23:1",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 “You shall not spread a false report. Don’t join your hand with the wicked to be a malicious witness.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas propager de faux bruit ni servir de témoin injuste.",
+      "passages": [
+        {
+          "reference": "Exode 23:1",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Tu ne répandras point de faux bruit. Tu ne te joindras point au méchant pour faire un faux témoignage.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 23:1"
+        }
+      ]
+    }
+  }
+}

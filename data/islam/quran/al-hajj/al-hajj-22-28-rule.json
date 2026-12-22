@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hajj-22-28-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "Mention Allah's name over the provided animals, eat of them and feed the poor.",
+  "passages": [
+    {
+      "reference": "Al-Hajj (22:28)",
+      "book": "Al-Hajj",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "That they may witness things that are of benefit to them, and mention the name of Allah on appointed days over the beast of cattle that He hath bestowed upon them. Then eat thereof and feed therewith the poor unfortunate",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prononcer le nom d’Allah sur les animaux accordés, en manger et nourrir le pauvre.",
+      "passages": [
+        {
+          "reference": "Le pèlerinage de La Mecque (22:28)",
+          "book": "Le pèlerinage de La Mecque",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "pour participer aux avantages qui leur ont été accordés et pour invoquer le nom d'Allah aux jours fixés, sur la bête de cheptel qu'Il leur a attribuée, «Mangez-en vous-mêmes et faites-en manger le besogneux misérable.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/22:28",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hajj (22:28)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-7-25-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "permission"],
+  "description": "Remaining as one is is advised in the present distress; marriage is not sin.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 7:25-28",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 Now concerning virgins, I have no commandment from the Lord, but I give my judgment as one who has obtained mercy from the Lord to be trustworthy.\n26 Therefore I think that because of the distress that is on us, it’s good for a man to remain as he is.\n27 Are you bound to a wife? Don’t seek to be freed. Are you free from a wife? Don’t seek a wife.\n28 But if you marry, you have not sinned. If a virgin marries, she has not sinned. Yet such will have oppression in the flesh, and I want to spare you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est conseillé de rester dans son état à cause de la détresse présente ; se marier n’est pas un péché.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 7:25-28",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 Pour ce qui est des vierges, je n'ai point d'ordre du Seigneur; mais je donne un avis, comme ayant reçu du Seigneur miséricorde pour être fidèle.\n26 Voici donc ce que j'estime bon, à cause des temps difficiles qui s'approchent: il est bon à un homme d'être ainsi.\n27 Es-tu lié à une femme, ne cherche pas à rompre ce lien; n'es-tu pas lié à une femme, ne cherche pas une femme.\n28 Si tu t'es marié, tu n'as point péché; et si la vierge s'est mariée, elle n'a point péché; mais ces personnes auront des tribulations dans la chair, et je voudrais vous les épargner.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 7:25-28"
+        }
+      ]
+    }
+  }
+}

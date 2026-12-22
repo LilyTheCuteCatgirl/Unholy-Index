@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hajj-22-36-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "Eat from the sacrificial camels when fallen and feed those in need as described.",
+  "passages": [
+    {
+      "reference": "Al-Hajj (22:36)",
+      "book": "Al-Hajj",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And the camels! We have appointed them among the ceremonies of Allah. Therein ye have much good. So mention the name of Allah over them when they are drawn up in lines. Then when their flanks fall (dead), eat thereof and feed the beggar and the suppliant. Thus have We made them subject unto you, that haply ye may give thanks",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Manger des chamelles sacrifiées lorsqu’elles sont tombées et nourrir ceux qui sont dans le besoin selon le passage.",
+      "passages": [
+        {
+          "reference": "Le pèlerinage de La Mecque (22:36)",
+          "book": "Le pèlerinage de La Mecque",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Nous vous avons désigné les chameaux (et les vaches) bien portants pour certains rites établis par Allah. Il y a en eux pour vous un bien. Prononcez donc sur eux le nom d'Allah, quand ils ont eu la patte attachée, [prêts à être immolés]. Puis, lorsqu'ils gisent sur le flanc, mangez-en, et nourrissez-en le besogneux discret et le mendiant. Ainsi Nous vous les avons assujettis afin que vous soyez reconnaissants.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/22:36",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hajj (22:36)"
+        }
+      ]
+    }
+  }
+}

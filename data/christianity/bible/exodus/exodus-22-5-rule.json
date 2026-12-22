@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Compensate a neighbor when one's livestock grazes in their field.",
+  "passages": [
+    {
+      "reference": "Exodus 22:5",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 “If a man causes a field or vineyard to be eaten by letting his animal loose, and it grazes in another man’s field, he shall make restitution from the best of his own field, and from the best of his own vineyard.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dédommager le prochain si son bétail broute dans son champ.",
+      "passages": [
+        {
+          "reference": "Exode 22:5",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Si un homme fait du dégât dans un champ ou dans une vigne, et qu'il laisse son bétail paître dans le champ d'autrui, il donnera en dédommagement le meilleur produit de son champ et de sa vigne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:5"
+        }
+      ]
+    }
+  }
+}

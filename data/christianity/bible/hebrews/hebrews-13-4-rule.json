@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-hebrews-13-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Honor marriage and keep the marriage bed undefiled.",
+  "passages": [
+    {
+      "reference": "Hebrews 13:4",
+      "book": "Hebrews",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 Let marriage be held in honor among all, and let the bed be undefiled; but God will judge the sexually immoral and adulterers.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Heb.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Honorer le mariage et garder le lit conjugal sans souillure.",
+      "passages": [
+        {
+          "reference": "Hébreux 13:4",
+          "book": "Hébreux",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Que le mariage soit honoré de tous, et le lit conjugal exempt de souillure, car Dieu jugera les impudiques et les adultères.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Heb.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Hebrews 13:4"
+        }
+      ]
+    }
+  }
+}

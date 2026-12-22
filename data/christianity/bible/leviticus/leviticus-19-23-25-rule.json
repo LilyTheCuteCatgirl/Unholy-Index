@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-23-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "Do not eat newly planted trees' fruit for three years; consecrate the fourth year's fruit and eat in the fifth.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:23-25",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23 “‘When you come into the land, and have planted all kinds of trees for food, then you shall count their fruit as forbidden. For three years it shall be forbidden to you. It shall not be eaten.\n24 But in the fourth year all its fruit shall be holy, for giving praise to the LORD.\n25 In the fifth year you shall eat its fruit, that it may yield its increase to you. I am the LORD your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas manger le fruit des arbres plantés les trois premières années ; consacrer les fruits de la quatrième et en manger la cinquième.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:23-25",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23 Quand vous serez entrés dans le pays, et que vous y aurez planté toutes sortes d'arbres fruitiers, vous en regarderez les fruits comme incirconcis; pendant trois ans, ils seront pour vous incirconcis; on n'en mangera point.\n24 La quatrième année, tous leurs fruits seront consacrés à l'Eternel au milieu des réjouissances.\n25 La cinquième année, vous en mangerez les fruits, et vous continuerez à les récolter. Je suis l'Eternel, votre Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:23-25"
+        }
+      ]
+    }
+  }
+}

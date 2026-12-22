@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-17-3-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Rebuke a sinning brother and forgive him if he repents, even repeatedly.",
+  "passages": [
+    {
+      "reference": "Luke 17:3-4",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 Be careful. If your brother sins against you, rebuke him. If he repents, forgive him.\n4 If he sins against you seven times in the day, and seven times returns, saying, ‘I repent,’ you shall forgive him.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Reprendre le frère qui pèche et lui pardonner s’il se repent, même à plusieurs reprises.",
+      "passages": [
+        {
+          "reference": "Luc 17:3-4",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Prenez garde à vous-mêmes. Si ton frère a péché, reprends-le; et, s'il se repent, pardonne-lui.\n4 Et s'il a péché contre toi sept fois dans un jour et que sept fois il revienne à toi, disant: Je me repens, -tu lui pardonneras.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 17:3-4"
+        }
+      ]
+    }
+  }
+}

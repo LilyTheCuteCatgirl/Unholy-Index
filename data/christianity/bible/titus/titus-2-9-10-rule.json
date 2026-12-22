@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-titus-2-9-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Servants are to obey their masters without contradicting or stealing.",
+  "passages": [
+    {
+      "reference": "Titus 2:9-10",
+      "book": "Titus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 Exhort servants to be in subjection to their own masters and to be well-pleasing in all things, not contradicting,\n10 not stealing, but showing all good fidelity, that they may adorn the doctrine of God, our Savior, in all things.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Titus.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les serviteurs doivent obéir à leurs maîtres sans les contredire ni dérober.",
+      "passages": [
+        {
+          "reference": "Tite 2:9-10",
+          "book": "Tite",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Exhorte les serviteurs à être soumis à leurs maîtres, à leur plaire en toutes choses, à n'être point contredisants,\n10 ne rien dérober, mais à montrer toujours une parfaite fidélité, afin de faire honorer en tout la doctrine de Dieu notre Sauveur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Titus.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Titus 2:9-10"
+        }
+      ]
+    }
+  }
+}

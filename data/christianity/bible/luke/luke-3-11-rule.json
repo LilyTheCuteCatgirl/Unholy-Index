@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-3-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Share clothing and food with those who have none.",
+  "passages": [
+    {
+      "reference": "Luke 3:11",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 He answered them, “He who has two coats, let him give to him who has none. He who has food, let him do likewise.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Partager les vêtements et la nourriture avec ceux qui n’en ont pas.",
+      "passages": [
+        {
+          "reference": "Luc 3:11",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Il leur répondit: Que celui qui a deux tuniques partage avec celui qui n'en a point, et que celui qui a de quoi manger agisse de même.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 3:11"
+        }
+      ]
+    }
+  }
+}

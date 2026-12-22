@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-35-30-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "No one may be put to death on the testimony of a single witness.",
+  "passages": [
+    {
+      "reference": "Numbers 35:30",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "30 “‘Whoever kills any person, the murderer shall be slain based on the testimony of witnesses; but one witness shall not testify alone against any person so that he dies.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Nul ne peut être mis à mort sur le témoignage d’un seul témoin.",
+      "passages": [
+        {
+          "reference": "Nombres 35:30",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "30 Si un homme tue quelqu'un, on ôtera la vie au meurtrier, sur la déposition de témoins. Un seul témoin ne suffira pas pour faire condamner une personne à mort.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 35:30"
+        }
+      ]
+    }
+  }
+}

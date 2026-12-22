@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ali-imran-3-133-134-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Hasten toward forgiveness and the Garden described for those who spend in prosperity and adversity, restrain anger and pardon people.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:133-134)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "133 And vie one with another for forgiveness from your Lord, and for a paradise as wide as are the heavens and the earth, prepared for those who ward off (evil)\n134 Those who spend (of that which Allah hath given them) in ease and in adversity, those who control their wrath and are forgiving toward mankind; Allah loveth the good",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Accourir vers le pardon et le Jardin décrit pour ceux qui dépensent dans l’aisance et l’adversité, maîtrisent leur colère et pardonnent aux gens.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:133-134)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "133 Et concourez au pardon de votre Seigneur, et à un Jardin (paradis) large comme les cieux et la terre, préparé pour les pieux,\n134 qui dépensent dans l'aisance et dans l'adversité, qui dominent leur rage et pardonnent à autrui - car Allah aime les bienfaisants -",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:133",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ali 'Imran (3:133-134)"
+        }
+      ]
+    }
+  }
+}

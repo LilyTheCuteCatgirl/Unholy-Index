@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-baqarah-2-226-227-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "Those who swear to abstain from their wives are given four months, with provisions for returning or divorce.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:226-227)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "226 Those who forswear their wives must wait four months; then, if they change their mind, lo! Allah is Forgiving, Merciful\n227 And if they decide upon divorce (let them remember that) Allah is Hearer, Knower",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ceux qui jurent de s’abstenir de leurs épouses disposent de quatre mois, avec des dispositions pour le retour ou le divorce.",
+      "passages": [
+        {
+          "reference": "La vache (2:226-227)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "226 Pour ceux qui font le serment de se priver de leurs femmes, il y a un délai d'attente de quatre mois. Et s'ils reviennent (de leur serment) celui-ci sera annulé, car Allah est certes Pardonneur et Miséricordieux!\n227 Mais s'ils se décident au divorce, (celui-ci devient exécutoire) car Allah est certes Audient et Omniscient.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:226",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Baqarah (2:226-227)"
+        }
+      ]
+    }
+  }
+}

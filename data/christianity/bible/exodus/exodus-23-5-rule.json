@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-23-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Help lift the burden of the donkey of someone who hates you.",
+  "passages": [
+    {
+      "reference": "Exodus 23:5",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 If you see the donkey of him who hates you fallen down under his burden, don’t leave him. You shall surely help him with it.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aider à décharger l’âne de celui qui vous hait.",
+      "passages": [
+        {
+          "reference": "Exode 23:5",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Si tu vois l'âne de ton ennemi succombant sous sa charge, et que tu hésites à le décharger, tu l'aideras à le décharger.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 23:5"
+        }
+      ]
+    }
+  }
+}

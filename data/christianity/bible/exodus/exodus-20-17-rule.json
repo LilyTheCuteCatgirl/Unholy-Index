@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-20-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not covet what belongs to your neighbor.",
+  "passages": [
+    {
+      "reference": "Exodus 20:17",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 “You shall not covet your neighbor’s house. You shall not covet your neighbor’s wife, nor his male servant, nor his female servant, nor his ox, nor his donkey, nor anything that is your neighbor’s.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas convoiter ce qui appartient à son prochain.",
+      "passages": [
+        {
+          "reference": "Exode 20:17",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Tu ne convoiteras point la maison de ton prochain; tu ne convoiteras point la femme de ton prochain, ni son serviteur, ni sa servante, ni son boeuf, ni son âne, ni aucune chose qui appartienne à ton prochain.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 20:17"
+        }
+      ]
+    }
+  }
+}

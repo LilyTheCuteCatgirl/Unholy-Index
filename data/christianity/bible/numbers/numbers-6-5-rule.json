@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-6-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "A Nazirite must not cut the hair during the vow.",
+  "passages": [
+    {
+      "reference": "Numbers 6:5",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 “‘All the days of his vow of separation no razor shall come on his head, until the days are fulfilled in which he separates himself to the LORD. He shall be holy. He shall let the locks of the hair of his head grow long.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un naziréen ne doit pas se couper les cheveux pendant son vœu.",
+      "passages": [
+        {
+          "reference": "Nombres 6:5",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Pendant tout le temps de son naziréat, le rasoir ne passera point sur sa tête; jusqu'à l'accomplissement des jours pour lesquels il s'est consacré à l'Eternel, il sera saint, il laissera croître librement ses cheveux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 6:5"
+        }
+      ]
+    }
+  }
+}

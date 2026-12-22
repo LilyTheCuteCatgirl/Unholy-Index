@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-15-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "A little with fear of the LORD is better than great treasure with trouble.",
+  "passages": [
+    {
+      "reference": "Proverbs 15:16",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 Better is little, with the fear of the LORD, than great treasure with trouble.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Peu avec la crainte de l’Éternel vaut mieux qu’un grand trésor avec le trouble.",
+      "passages": [
+        {
+          "reference": "Proverbes 15:16",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Mieux vaut peu, avec la crainte de l'Eternel, Qu'un grand trésor, avec le trouble.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 15:16"
+        }
+      ]
+    }
+  }
+}

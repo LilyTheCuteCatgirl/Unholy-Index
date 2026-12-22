@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-kahf-18-23-24-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not say one will do something tomorrow without the qualification that Allah wills.",
+  "passages": [
+    {
+      "reference": "Al-Kahf (18:23-24)",
+      "book": "Al-Kahf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "23 And say not of anything: Lo! I shall do that tomorrow\n24 Except if Allah will. And remember thy Lord when thou forgettest, and say: It may be that my Lord guideth me unto a nearer way of truth than this",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas dire que l’on fera quelque chose demain sans préciser si Allah le veut.",
+      "passages": [
+        {
+          "reference": "La caverne (18:23-24)",
+          "book": "La caverne",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "23 Et ne dis jamais, à propos d'une chose: «Je la ferai sûrement demain»,\n24 sans ajouter: «Si Allah le veut», et invoque ton Seigneur quand tu oublies et dis: «Je souhaite que mon Seigneur me guide et me mène plus près de ce qui est correct».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/18:23",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Kahf (18:23-24)"
+        }
+      ]
+    }
+  }
+}

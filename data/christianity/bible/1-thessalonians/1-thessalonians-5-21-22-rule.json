@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-thessalonians-5-21-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Test all things, hold to the good and abstain from evil.",
+  "passages": [
+    {
+      "reference": "1 Thessalonians 5:21-22",
+      "book": "1 Thessalonians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 Test all things, and hold firmly that which is good.\n22 Abstain from every form of evil.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Thess.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Examiner toutes choses, retenir ce qui est bon et s’abstenir du mal.",
+      "passages": [
+        {
+          "reference": "1 Thessaloniciens 5:21-22",
+          "book": "1 Thessaloniciens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 Mais examinez toutes choses; retenez ce qui est bon;\n22 abstenez-vous de toute espèce de mal.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Thess.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Thessalonians 5:21-22"
+        }
+      ]
+    }
+  }
+}

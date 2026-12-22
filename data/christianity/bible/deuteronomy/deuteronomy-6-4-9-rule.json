@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-6-4-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Love the LORD and teach the commandments to one's children.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 6:4-9",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 Hear, Israel: The LORD is our God. The LORD is one.\n5 You shall love the LORD your God with all your heart, with all your soul, and with all your might.\n6 These words, which I command you today, shall be on your heart;\n7 and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up.\n8 You shall bind them for a sign on your hand, and they shall be for frontlets between your eyes.\n9 You shall write them on the door posts of your house and on your gates.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aimer l’Éternel et enseigner ses commandements à ses enfants.",
+      "passages": [
+        {
+          "reference": "Deutéronome 6:4-9",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Ecoute, Israël! l'Eternel, notre Dieu, est le seul Eternel.\n5 Tu aimeras l'Eternel, ton Dieu, de tout ton coeur, de toute ton âme et de toute ta force.\n6 Et ces commandements, que je te donne aujourd'hui, seront dans ton coeur.\n7 Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras.\n8 Tu les lieras comme un signe sur tes mains, et ils seront comme des fronteaux entre tes yeux.\n9 Tu les écriras sur les poteaux de ta maison et sur tes portes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 6:4-9"
+        }
+      ]
+    }
+  }
+}

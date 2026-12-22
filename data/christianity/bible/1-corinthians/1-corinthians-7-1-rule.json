@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-7-1-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "It is described as good for a man not to touch a woman.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 7:1",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Now concerning the things about which you wrote to me: it is good for a man not to touch a woman.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est présenté comme bon pour un homme de ne pas toucher de femme.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 7:1",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Pour ce qui concerne les choses dont vous m'avez écrit, je pense qu'il est bon pour l'homme de ne point toucher de femme.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 7:1"
+        }
+      ]
+    }
+  }
+}

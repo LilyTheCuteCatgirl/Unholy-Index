@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-a-raf-7-33-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Indecency, sin, unjust aggression, association with Allah, and speaking about Allah without knowledge are forbidden.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:33)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Say: My Lord forbiddeth only indecencies, such of them as are apparent and such as are within, and sin and wrongful oppression, and that ye associate with Allah that for which no warrant hath been revealed, and that ye tell concerning Allah that which ye know not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les turpitudes, le péché, l’agression injuste, l’association à Allah et les propos sur Allah sans connaissance sont interdits.",
+      "passages": [
+        {
+          "reference": "El-araf (7:33)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Dis: «Mon Seigneur n'a interdit que les turpitudes (les grands péchés), tant apparentes que secrètes, de même que le péché, l'agression sans droit et d'associer à Allah ce dont Il n'a fait descendre aucune preuve, et de dire sur Allah ce que vous ne savez pas».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:33",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-A'raf (7:33)"
+        }
+      ]
+    }
+  }
+}

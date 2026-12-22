@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-17-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Starting a quarrel is compared to releasing water; stop before it breaks out.",
+  "passages": [
+    {
+      "reference": "Proverbs 17:14",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 The beginning of strife is like breaching a dam, therefore stop contention before quarreling breaks out.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Commencer une querelle est comparé à lâcher des eaux ; s’arrêter avant qu’elle n’éclate.",
+      "passages": [
+        {
+          "reference": "Proverbes 17:14",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Commencer une querelle, c'est ouvrir une digue; Avant que la dispute s'anime, retire-toi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 17:14"
+        }
+      ]
+    }
+  }
+}

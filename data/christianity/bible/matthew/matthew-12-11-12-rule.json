@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-12-11-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["permission"],
+  "description": "Doing good on the Sabbath is declared lawful.",
+  "passages": [
+    {
+      "reference": "Matthew 12:11-12",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 He said to them, “What man is there among you who has one sheep, and if this one falls into a pit on the Sabbath day, won’t he grab on to it and lift it out?\n12 Of how much more value then is a man than a sheep! Therefore it is lawful to do good on the Sabbath day.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Faire le bien le jour du sabbat est déclaré permis.",
+      "passages": [
+        {
+          "reference": "Matthieu 12:11-12",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Il leur répondit: Lequel d'entre vous, s'il n'a qu'une brebis et qu'elle tombe dans une fosse le jour du sabbat, ne la saisira pour l'en retirer?\n12 Combien un homme ne vaut-il pas plus qu'une brebis! Il est donc permis de faire du bien les jours de sabbat.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 12:11-12"
+        }
+      ]
+    }
+  }
+}

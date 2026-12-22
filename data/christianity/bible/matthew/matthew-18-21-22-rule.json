@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-18-21-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Forgive repeatedly, beyond seven times.",
+  "passages": [
+    {
+      "reference": "Matthew 18:21-22",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 Then Peter came and said to him, “Lord, how often shall my brother sin against me, and I forgive him? Until seven times?”\n22 Jesus said to him, “I don’t tell you until seven times, but, until seventy times seven.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Pardonner à plusieurs reprises, au-delà de sept fois.",
+      "passages": [
+        {
+          "reference": "Matthieu 18:21-22",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 Alors Pierre s'approcha de lui, et dit: Seigneur, combien de fois pardonnerai-je à mon frère, lorsqu'il péchera contre moi? Sera-ce jusqu'à sept fois?\n22 Jésus lui dit: Je ne te dis pas jusqu'à sept fois, mais jusqu'à septante fois sept fois.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 18:21-22"
+        }
+      ]
+    }
+  }
+}

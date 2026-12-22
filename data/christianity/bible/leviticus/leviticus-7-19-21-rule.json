@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-7-19-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Do not eat sacrificial meat that has touched unclean things; clean persons may eat the meat.",
+  "passages": [
+    {
+      "reference": "Leviticus 7:19-21",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 “‘The meat that touches any unclean thing shall not be eaten. It shall be burned with fire. As for the meat, everyone who is clean may eat it;\n20 but the soul who eats of the meat of the sacrifice of peace offerings that belongs to the LORD, having his uncleanness on him, that soul shall be cut off from his people.\n21 When anyone touches any unclean thing, the uncleanness of man, or an unclean animal, or any unclean abomination, and eats some of the meat of the sacrifice of peace offerings which belong to the LORD, that soul shall be cut off from his people.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas manger la chair du sacrifice qui a touché une chose impure ; les personnes pures peuvent en manger.",
+      "passages": [
+        {
+          "reference": "Lévitique 7:19-21",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 La chair qui a touché quelque chose d'impur ne sera point mangée: elle sera brûlée au feu.\n20 Tout homme pur peut manger de la chair; mais celui qui, se trouvant en état d'impureté, mangera de la chair du sacrifice d'actions de grâces qui appartient à l'Eternel, celui-là sera retranché de son peuple.\n21 Et celui qui touchera quelque chose d'impur, une souillure humaine, un animal impur, ou quoi que ce soit d'impur, et qui mangera de la chair du sacrifice d'actions de grâces qui appartient à l'Eternel, celui-là sera retranché de son peuple.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 7:19-21"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-colossians-3-18-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Wives submit to husbands; husbands love wives; children obey parents; fathers must not provoke children.",
+  "passages": [
+    {
+      "reference": "Colossians 3:18-21",
+      "book": "Colossians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18 Wives, be in subjection to your husbands, as is fitting in the Lord.\n19 Husbands, love your wives, and don’t be bitter against them.\n20 Children, obey your parents in all things, for this pleases the Lord.\n21 Fathers, don’t provoke your children, so that they won’t be discouraged.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Col.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les femmes se soumettent à leurs maris ; les maris aiment leurs femmes ; les enfants obéissent à leurs parents ; les pères ne doivent pas irriter leurs enfants.",
+      "passages": [
+        {
+          "reference": "Colossiens 3:18-21",
+          "book": "Colossiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18 Femmes, soyez soumises à vos maris, comme il convient dans le Seigneur.\n19 Maris, aimez vos femmes, et ne vous aigrissez pas contre elles.\n20 Enfants, obéissez en toutes choses à vos parents, car cela est agréable dans le Seigneur.\n21 Pères, n'irritez pas vos enfants, de peur qu'ils ne se découragent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Col.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Colossians 3:18-21"
+        }
+      ]
+    }
+  }
+}

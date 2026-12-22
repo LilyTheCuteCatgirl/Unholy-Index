@@ -4,7 +4,6 @@
   "religion": "christianity",
   "categories": ["permission"],
   "description": "Land animals with divided hooves that chew the cud may be eaten.",
-  "explanation": "The dietary instructions addressed to the Israelites permit eating land animals that meet both conditions. This records the permission in the text, not a claim that every Christian tradition follows these dietary laws.",
   "passages": [
     {
       "reference": "Leviticus 11:2-3",
@@ -17,17 +16,12 @@
           "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
           "label": "World English Bible — source text"
         }
-      ],
-      "context": {
-        "before": "1 The LORD spoke to Moses and to Aaron, saying to them,",
-        "after": "4 “‘Nevertheless these you shall not eat of those that chew the cud, or of those who part the hoof: the camel, because it chews the cud but doesn’t have a parted hoof, is unclean to you.\n5 The hyrax, because it chews the cud but doesn’t have a parted hoof, is unclean to you."
-      }
+      ]
     }
   ],
   "translations": {
     "fr": {
       "description": "Les animaux terrestres au sabot fendu qui ruminent peuvent être consommés.",
-      "explanation": "Les prescriptions alimentaires destinées aux Israélites autorisent la consommation des animaux terrestres réunissant ces deux conditions. Il s’agit de l’autorisation exprimée dans le texte, et non d’une affirmation selon laquelle toutes les traditions chrétiennes observent ces règles alimentaires.",
       "passages": [
         {
           "reference": "Lévitique 11:2-3",
@@ -41,10 +35,6 @@
               "label": "Louis Segond 1910 — texte source"
             }
           ],
-          "context": {
-            "before": "1 L'Eternel parla à Moïse et à Aaron, et leur dit:",
-            "after": "4 Mais vous ne mangerez pas de ceux qui ruminent seulement, ou qui ont la corne fendue seulement. Ainsi, vous ne mangerez pas le chameau, qui rumine, mais qui n'a pas la corne fendue: vous le regarderez comme impur.\n5 Vous ne mangerez pas le daman, qui rumine, mais qui n'a pas la corne fendue: vous le regarderez comme impur."
-          },
           "originalReference": "Leviticus 11:2-3"
         }
       ]

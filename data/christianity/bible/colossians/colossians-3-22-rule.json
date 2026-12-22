@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-colossians-3-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Servants obey their earthly masters.",
+  "passages": [
+    {
+      "reference": "Colossians 3:22",
+      "book": "Colossians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 Servants, obey in all things those who are your masters according to the flesh, not just when they are looking, as men pleasers, but in singleness of heart, fearing God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Col.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les serviteurs obéissent à leurs maîtres terrestres.",
+      "passages": [
+        {
+          "reference": "Colossiens 3:22",
+          "book": "Colossiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Serviteurs, obéissez en toutes choses à vos maîtres selon la chair, non pas seulement sous leurs yeux, comme pour plaire aux hommes, mais avec simplicité de coeur, dans la crainte du Seigneur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Col.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Colossians 3:22"
+        }
+      ]
+    }
+  }
+}

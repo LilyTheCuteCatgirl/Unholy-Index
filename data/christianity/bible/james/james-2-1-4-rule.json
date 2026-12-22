@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-james-2-1-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not show favoritism to the rich over the poor.",
+  "passages": [
+    {
+      "reference": "James 2:1-4",
+      "book": "James",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 My brothers, don’t hold the faith of our glorious Lord Jesus Christ with partiality.\n2 For if a man with a gold ring, in fine clothing, comes into your synagogue, and a poor man in filthy clothing also comes in,\n3 and you pay special attention to him who wears the fine clothing and say, “Sit here in a good place;” and you tell the poor man, “Stand there,” or “Sit by my footstool”\n4 haven’t you shown partiality among yourselves, and become judges with evil thoughts?",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jas.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas faire preuve de favoritisme envers les riches au détriment des pauvres.",
+      "passages": [
+        {
+          "reference": "Jacques 2:1-4",
+          "book": "Jacques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Mes frères, que votre foi en notre glorieux Seigneur Jésus-Christ soit exempte de toute acception de personnes.\n2 Supposez, en effet, qu'il entre dans votre assemblée un homme avec un anneau d'or et un habit magnifique, et qu'il y entre aussi un pauvre misérablement vêtu;\n3 si, tournant vos regards vers celui qui porte l'habit magnifique, vous lui dites: Toi, assieds-toi ici à cette place d'honneur! et si vous dites au pauvre: Toi, tiens-toi là debout! ou bien: Assieds-toi au-dessous de mon marchepied!\n4 ne faites-vous pas en vous-mêmes une distinction, et ne jugez-vous pas sous l'inspiration de pensées mauvaises?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jas.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "James 2:1-4"
+        }
+      ]
+    }
+  }
+}

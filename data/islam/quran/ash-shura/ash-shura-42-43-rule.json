@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ash-shura-42-43-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended"],
+  "description": "Patience and forgiveness are described as matters of resolve.",
+  "passages": [
+    {
+      "reference": "Ash-Shura (42:43)",
+      "book": "Ash-Shura",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And verily whoso is patient and forgiveth - lo! that, verily, is (of) the steadfast heart of things",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La patience et le pardon sont présentés comme des actes de résolution.",
+      "passages": [
+        {
+          "reference": "La consultation (42:43)",
+          "book": "La consultation",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et celui qui endure et pardonne, cela en vérité, fait partie des bonnes dispositions et de la résolution dans les affaires.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/42:43",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ash-Shura (42:43)"
+        }
+      ]
+    }
+  }
+}

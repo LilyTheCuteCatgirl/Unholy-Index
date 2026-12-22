@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-16-32-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Being slow to anger is better than being mighty.",
+  "passages": [
+    {
+      "reference": "Proverbs 16:32",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "32 One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La patience vaut mieux que la puissance.",
+      "passages": [
+        {
+          "reference": "Proverbes 16:32",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "32 Celui qui est lent à la colère vaut mieux qu'un héros, Et celui qui est maître de lui-même, que celui qui prend des villes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 16:32"
+        }
+      ]
+    }
+  }
+}

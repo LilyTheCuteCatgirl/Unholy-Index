@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not afflict a widow or orphan.",
+  "passages": [
+    {
+      "reference": "Exodus 22:22",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 “You shall not take advantage of any widow or fatherless child.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas maltraiter la veuve ni l’orphelin.",
+      "passages": [
+        {
+          "reference": "Exode 22:22",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Tu n'affligeras point la veuve, ni l'orphelin.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:22"
+        }
+      ]
+    }
+  }
+}

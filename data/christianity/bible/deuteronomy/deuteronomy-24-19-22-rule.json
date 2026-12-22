@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-24-19-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Leave forgotten grain, remaining olives and grapes for foreigners, orphans and widows.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 24:19-22",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 When you reap your harvest in your field, and have forgotten a sheaf in the field, you shall not go again to get it. It shall be for the foreigner, for the fatherless, and for the widow, that the LORD your God may bless you in all the work of your hands.\n20 When you beat your olive tree, you shall not go over the boughs again. It shall be for the foreigner, for the fatherless, and for the widow.\n21 When you harvest your vineyard, you shall not glean it after yourselves. It shall be for the foreigner, for the fatherless, and for the widow.\n22 You shall remember that you were a slave in the land of Egypt. Therefore I command you to do this thing.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Laisser les gerbes oubliées, les olives et les raisins restants aux étrangers, aux orphelins et aux veuves.",
+      "passages": [
+        {
+          "reference": "Deutéronome 24:19-22",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Quand tu moissonneras ton champ, et que tu auras oublié une gerbe dans le champ, tu ne retourneras point la prendre: elle sera pour l'étranger, pour l'orphelin et pour la veuve, afin que l'Eternel, ton Dieu, te bénisse dans tout le travail de tes mains.\n20 Quand tu secoueras tes oliviers, tu ne cueilleras point ensuite les fruits restés aux branches: ils seront pour l'étranger, pour l'orphelin et pour la veuve.\n21 Quand tu vendangeras ta vigne, tu ne cueilleras point ensuite les grappes qui y seront restées: elles seront pour l'étranger, pour l'orphelin et pour la veuve.\n22 Tu te souviendras que tu as été esclave dans le pays d'Egypte; c'est pourquoi je te donne ces commandements à mettre en pratique.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 24:19-22"
+        }
+      ]
+    }
+  }
+}

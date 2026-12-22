@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hujurat-49-6-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Verify information brought by a wrongdoer before harming people unknowingly.",
+  "passages": [
+    {
+      "reference": "Al-Hujurat (49:6)",
+      "book": "Al-Hujurat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! If an evil-liver bring you tidings, verify it, lest ye smite some folk in ignorance and afterward repent of what ye did",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Vérifier la nouvelle apportée par un pervers avant de nuire à des gens par ignorance.",
+      "passages": [
+        {
+          "reference": "Les appartements (49:6)",
+          "book": "Les appartements",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui avez cru! Si un pervers vous apporte une nouvelle, voyez bien clair [de crainte] que par inadvertance vous ne portiez atteinte à des gens et que vous ne regrettiez par la suite ce que vous avez fait.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/49:6",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hujurat (49:6)"
+        }
+      ]
+    }
+  }
+}

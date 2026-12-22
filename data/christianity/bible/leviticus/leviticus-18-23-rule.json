@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-18-23-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not have sexual relations with an animal.",
+  "passages": [
+    {
+      "reference": "Leviticus 18:23",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23 “‘You shall not lie with any animal to defile yourself with it. No woman may give herself to an animal, to lie down with it: it is a perversion.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas avoir de relations sexuelles avec un animal.",
+      "passages": [
+        {
+          "reference": "Lévitique 18:23",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23 Tu ne coucheras point avec une bête, pour te souiller avec elle. La femme ne s'approchera point d'une bête, pour se prostituer à elle. C'est une confusion.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 18:23"
+        }
+      ]
+    }
+  }
+}

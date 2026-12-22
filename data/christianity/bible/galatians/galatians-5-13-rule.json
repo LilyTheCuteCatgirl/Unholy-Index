@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-galatians-5-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not use freedom as an occasion for the flesh; serve one another through love.",
+  "passages": [
+    {
+      "reference": "Galatians 5:13",
+      "book": "Galatians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 For you, brothers, were called for freedom. Only don’t use your freedom as an opportunity for the flesh, but through love be servants to one another.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gal.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas faire de la liberté un prétexte pour la chair ; se servir les uns les autres par amour.",
+      "passages": [
+        {
+          "reference": "Galates 5:13",
+          "book": "Galates",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Frères, vous avez été appelés à la liberté, seulement ne faites pas de cette liberté un prétexte de vivre selon la chair; mais rendez-vous, par la charité, serviteurs les uns des autres.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gal.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Galatians 5:13"
+        }
+      ]
+    }
+  }
+}

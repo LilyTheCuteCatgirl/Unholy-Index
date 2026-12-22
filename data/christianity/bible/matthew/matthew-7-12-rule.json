@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-7-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Treat others as one wishes to be treated.",
+  "passages": [
+    {
+      "reference": "Matthew 7:12",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 Therefore, whatever you desire for men to do to you, you shall also do to them; for this is the law and the prophets.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Faire aux autres ce que l’on voudrait qu’ils fassent pour soi.",
+      "passages": [
+        {
+          "reference": "Matthieu 7:12",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Tout ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux, car c'est la loi et les prophètes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 7:12"
+        }
+      ]
+    }
+  }
+}

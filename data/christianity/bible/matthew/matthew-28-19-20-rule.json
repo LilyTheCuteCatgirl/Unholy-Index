@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-28-19-20-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Make disciples, baptize them, and teach them the commandments.",
+  "passages": [
+    {
+      "reference": "Matthew 28:19-20",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,\n20 teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Faire des disciples, les baptiser et leur enseigner les commandements.",
+      "passages": [
+        {
+          "reference": "Matthieu 28:19-20",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Allez, faites de toutes les nations des disciples, les baptisant au nom du Père, du Fils et du Saint-Esprit,\n20 et enseignez-leur à observer tout ce que je vous ai prescrit. Et voici, je suis avec vous tous les jours, jusqu'à la fin du monde.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 28:19-20"
+        }
+      ]
+    }
+  }
+}

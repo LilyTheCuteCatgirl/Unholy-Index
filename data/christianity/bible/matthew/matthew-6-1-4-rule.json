@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-6-1-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not give alms to be seen by others; give in secret.",
+  "passages": [
+    {
+      "reference": "Matthew 6:1-4",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 “Be careful that you don’t do your charitable giving before men, to be seen by them, or else you have no reward from your Father who is in heaven.\n2 Therefore, when you do merciful deeds, don’t sound a trumpet before yourself, as the hypocrites do in the synagogues and in the streets, that they may get glory from men. Most certainly I tell you, they have received their reward.\n3 But when you do merciful deeds, don’t let your left hand know what your right hand does,\n4 so that your merciful deeds may be in secret, then your Father who sees in secret will reward you openly.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas donner l’aumône pour être vu ; donner en secret.",
+      "passages": [
+        {
+          "reference": "Matthieu 6:1-4",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Gardez-vous de pratiquer votre justice devant les hommes, pour en être vus; autrement, vous n'aurez point de récompense auprès de votre Père qui est dans les cieux.\n2 Lors donc que tu fais l'aumône, ne sonne pas de la trompette devant toi, comme font les hypocrites dans les synagogues et dans les rues, afin d'être glorifiés par les hommes. Je vous le dis en vérité, ils reçoivent leur récompense.\n3 Mais quand tu fais l'aumône, que ta main gauche ne sache pas ce que fait ta droite,\n4 afin que ton aumône se fasse en secret; et ton Père, qui voit dans le secret, te le rendra.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 6:1-4"
+        }
+      ]
+    }
+  }
+}

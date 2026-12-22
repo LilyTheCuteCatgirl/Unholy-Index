@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-22-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Women and men must not wear the clothing specified as belonging to the other sex.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 22:5",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 A woman shall not wear men’s clothing, neither shall a man put on women’s clothing; for whoever does these things is an abomination to the LORD your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est interdit aux femmes et aux hommes de porter les vêtements désignés comme appartenant à l’autre sexe.",
+      "passages": [
+        {
+          "reference": "Deutéronome 22:5",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Une femme ne portera point un habillement d'homme, et un homme ne mettra point des vêtements de femme; car quiconque fait ces choses est en abomination à l'Eternel, ton Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 22:5"
+        }
+      ]
+    }
+  }
+}

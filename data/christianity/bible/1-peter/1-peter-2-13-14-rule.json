@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-peter-2-13-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Submit to human institutions for the LORD's sake.",
+  "passages": [
+    {
+      "reference": "1 Peter 2:13-14",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 Therefore subject yourselves to every ordinance of man for the Lord’s sake: whether to the king, as supreme,\n14 or to governors, as sent by him for vengeance on evildoers and for praise to those who do well.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se soumettre aux institutions humaines à cause du Seigneur.",
+      "passages": [
+        {
+          "reference": "1 Pierre 2:13-14",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Soyez soumis, à cause du Seigneur, à toute autorité établie parmi les hommes, soit au roi comme souverain,\n14 soit aux gouverneurs comme envoyés par lui pour punir les malfaiteurs et pour approuver les gens de bien.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Peter 2:13-14"
+        }
+      ]
+    }
+  }
+}

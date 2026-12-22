@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not cut the flesh for the dead or make tattoo marks.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:28",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "28 “‘You shall not make any cuttings in your flesh for the dead, nor tattoo any marks on you. I am the LORD.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas faire d’incisions pour un mort ni de marques sur le corps.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:28",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "28 Vous ne ferez point d'incisions dans votre chair pour un mort, et vous n'imprimerez point de figures sur vous. Je suis l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:28"
+        }
+      ]
+    }
+  }
+}

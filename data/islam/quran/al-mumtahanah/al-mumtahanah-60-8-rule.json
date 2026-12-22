@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-mumtahanah-60-8-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["permission"],
+  "description": "Kindness and justice toward those who did not fight or expel believers are not forbidden.",
+  "passages": [
+    {
+      "reference": "Al-Mumtahanah (60:8)",
+      "book": "Al-Mumtahanah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Allah forbiddeth you not those who warred not against you on account of religion and drove you not out from your homes, that ye should show them kindness and deal justly with them. Lo! Allah loveth the just dealers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La bonté et l’équité envers ceux qui n’ont ni combattu ni expulsé les croyants ne sont pas interdites.",
+      "passages": [
+        {
+          "reference": "Mise à l’épreuve (60:8)",
+          "book": "Mise à l’épreuve",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Allah ne vous défend pas d'être bienfaisants et équitables envers ceux qui ne vous ont pas combattus pour la religion et ne vous ont pas chassés de vos demeures. Car Allah aime les équitables.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/60:8",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Mumtahanah (60:8)"
+        }
+      ]
+    }
+  }
+}

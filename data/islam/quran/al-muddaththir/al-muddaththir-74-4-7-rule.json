@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-muddaththir-74-4-7-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Purify garments, shun impurity, do not give to gain more and be patient for the Lord.",
+  "passages": [
+    {
+      "reference": "Al-Muddaththir (74:4-7)",
+      "book": "Al-Muddaththir",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "4 Thy raiment purify\n5 Pollution shun\n6 And show not favour, seeking wordly gain\n7 For the sake of thy Lord, be patient",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Purifier ses vêtements, s’écarter de la souillure, ne pas donner pour obtenir davantage et patienter pour le Seigneur.",
+      "passages": [
+        {
+          "reference": "Couvert de son manteau (74:4-7)",
+          "book": "Couvert de son manteau",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "4 Et tes vêtements, purifie-les.\n5 Et de tout péché, écarte-toi.\n6 Et ne donne pas dans le but de recevoir davantage.\n7 Et pour ton Seigneur, endure.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/74:4",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Muddaththir (74:4-7)"
+        }
+      ]
+    }
+  }
+}

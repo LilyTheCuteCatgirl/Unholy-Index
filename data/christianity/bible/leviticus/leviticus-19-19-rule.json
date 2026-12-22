@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not crossbreed livestock, sow mixed seed, or wear the specified mixed fabric.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:19",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 “‘You shall keep my statutes. “‘You shall not cross-breed different kinds of animals. “‘You shall not sow your field with two kinds of seed; “‘Don’t wear a garment made of two kinds of material.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas accoupler des bêtes d’espèces différentes, semer deux espèces de graines ni porter le tissu mélangé spécifié.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:19",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Vous observerez mes lois. Tu n'accoupleras point des bestiaux de deux espèces différentes; tu n'ensemenceras point ton champ de deux espèces de semences; et tu ne porteras pas un vêtement tissé de deux espèces de fils.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:19"
+        }
+      ]
+    }
+  }
+}

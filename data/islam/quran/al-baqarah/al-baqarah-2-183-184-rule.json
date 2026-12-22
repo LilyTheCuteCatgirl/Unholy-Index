@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-baqarah-2-183-184-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "obligation", "permission"],
+  "description": "Fasting is prescribed; the sick and travelers may make up days later, with the stated provisions and preference.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:183-184)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "183 O ye who believe! Fasting is prescribed for you, even as it was prescribed for those before you, that ye may ward off (evil)\n184 (Fast) a certain number of days; and (for) him who is sick among you, or on a journey, (the same) number of other days; and for those who can afford it there is a ransom: the feeding of a man in need - but whoso doeth good of his own accord, it is better for him: and that ye fast is better for you if ye did but know",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le jeûne est prescrit ; les malades et les voyageurs peuvent compenser les jours plus tard, avec les dispositions et la préférence énoncées.",
+      "passages": [
+        {
+          "reference": "La vache (2:183-184)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "183 O les croyants! On vous a prescrit aS-Siyâm comme on l'a prescrit à ceux d'avant vous, ainsi atteindrez-vous la piété,\n184 pendant un nombre déterminé de jours. Quiconque d'entre vous est malade ou en voyage, devra jeûner un nombre égal d'autres jours. Mais pour ceux qui ne pourraient le supporter qu'(avec grande difficulté), il y a une compensation: nourrir un pauvre. Et si quelqu'un fait plus de son propre gré, c'est pour lui; mais il est mieux pour vous de jeûner; si vous saviez!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:183",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Baqarah (2:183-184)"
+        }
+      ]
+    }
+  }
+}

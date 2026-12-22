@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not oppress or rob a neighbor or retain a worker's wages overnight.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:13",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 “‘You shall not oppress your neighbor, nor rob him. “‘The wages of a hired servant shall not remain with you all night until the morning.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas opprimer ni dépouiller son prochain, ni retenir le salaire d’un ouvrier jusqu’au lendemain.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:13",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Tu n'opprimeras point ton prochain, et tu ne raviras rien par violence. Tu ne retiendras point jusqu'au lendemain le salaire du mercenaire.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:13"
+        }
+      ]
+    }
+  }
+}

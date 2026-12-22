@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-25-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Frequent visits to a neighbor are cautioned against lest they grow weary.",
+  "passages": [
+    {
+      "reference": "Proverbs 25:17",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 Let your foot be seldom in your neighbor’s house, lest he be weary of you, and hate you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les visites trop fréquentes chez le prochain sont déconseillées de peur qu’il ne s’en lasse.",
+      "passages": [
+        {
+          "reference": "Proverbes 25:17",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Mets rarement le pied dans la maison de ton prochain, De peur qu'il ne soit rassasié de toi et qu'il ne te haïsse.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 25:17"
+        }
+      ]
+    }
+  }
+}

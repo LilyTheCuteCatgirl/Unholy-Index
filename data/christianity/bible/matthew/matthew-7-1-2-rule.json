@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-7-1-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not judge others lest one be judged.",
+  "passages": [
+    {
+      "reference": "Matthew 7:1-2",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 “Don’t judge, so that you won’t be judged.\n2 For with whatever judgment you judge, you will be judged; and with whatever measure you measure, it will be measured to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas juger les autres afin de ne pas être jugé.",
+      "passages": [
+        {
+          "reference": "Matthieu 7:1-2",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Ne jugez point, afin que vous ne soyez point jugés.\n2 Car on vous jugera du jugement dont vous jugez, et l'on vous mesurera avec la mesure dont vous mesurez.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 7:1-2"
+        }
+      ]
+    }
+  }
+}

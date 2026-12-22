@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Sex with an animal is punishable by death.",
+  "passages": [
+    {
+      "reference": "Exodus 22:19",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 “Whoever has sex with an animal shall surely be put to death.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les relations sexuelles avec un animal sont punies de mort.",
+      "passages": [
+        {
+          "reference": "Exode 22:19",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Quiconque couche avec une bête sera puni de mort.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:19"
+        }
+      ]
+    }
+  }
+}

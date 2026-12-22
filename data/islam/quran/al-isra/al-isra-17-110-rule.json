@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-isra-17-110-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not pray too loudly or too quietly; seek a middle way.",
+  "passages": [
+    {
+      "reference": "Al-Isra (17:110)",
+      "book": "Al-Isra",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Say (unto mankind): Cry unto Allah, or cry unto the Beneficent, unto whichsoever ye cry (it is the same). His are the most beautiful names. And thou (Muhammad), be not loud-voiced in thy worship nor yet silent therein, but follow a way between",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas prier à voix trop haute ni trop basse ; rechercher une voie médiane.",
+      "passages": [
+        {
+          "reference": "Le voyage nocturne (17:110)",
+          "book": "Le voyage nocturne",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Dis: «Invoquez Allah, ou invoquez le Tout Miséricordieux. Quel que soit le nom par lequel vous l'appelez, Il a les plus beaux noms. Et dans ta Salât, ne récite pas à voix haute; et ne l'y abaisse pas trop, mais cherche le juste milieu entre les deux».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/17:110",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Isra (17:110)"
+        }
+      ]
+    }
+  }
+}

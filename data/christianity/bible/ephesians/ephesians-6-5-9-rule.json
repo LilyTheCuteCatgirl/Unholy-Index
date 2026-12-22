@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ephesians-6-5-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Servants must obey their masters; masters must refrain from threats.",
+  "passages": [
+    {
+      "reference": "Ephesians 6:5-9",
+      "book": "Ephesians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 Servants, be obedient to those who according to the flesh are your masters, with fear and trembling, in singleness of your heart, as to Christ,\n6 not in the way of service only when eyes are on you, as men pleasers, but as servants of Christ, doing the will of God from the heart,\n7 with good will doing service as to the Lord and not to men,\n8 knowing that whatever good thing each one does, he will receive the same good again from the Lord, whether he is bound or free.\n9 You masters, do the same things to them, and give up threatening, knowing that he who is both their Master and yours is in heaven, and there is no partiality with him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eph.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les serviteurs doivent obéir à leurs maîtres ; les maîtres doivent s’abstenir de menaces.",
+      "passages": [
+        {
+          "reference": "Éphésiens 6:5-9",
+          "book": "Éphésiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Serviteurs, obéissez à vos maîtres selon la chair, avec crainte et tremblement, dans la simplicité de votre coeur, comme à Christ,\n6 non pas seulement sous leurs yeux, comme pour plaire aux hommes, mais comme des serviteurs de Christ, qui font de bon coeur la volonté de Dieu.\n7 Servez-les avec empressement, comme servant le Seigneur et non des hommes,\n8 sachant que chacun, soit esclave, soit libre, recevra du Seigneur selon ce qu'il aura fait de bien.\n9 Et vous, maîtres, agissez de même à leur égard, et abstenez-vous de menaces, sachant que leur maître et le vôtre est dans les cieux, et que devant lui il n'y a point d'acception de personnes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eph.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ephesians 6:5-9"
+        }
+      ]
+    }
+  }
+}

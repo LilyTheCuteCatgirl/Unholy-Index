@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-21-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "A Hebrew servant may be bought and is to go free in the seventh year.",
+  "passages": [
+    {
+      "reference": "Exodus 21:2",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 “If you buy a Hebrew servant, he shall serve six years, and in the seventh he shall go out free without paying anything.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un serviteur hébreu peut être acheté et doit être libéré la septième année.",
+      "passages": [
+        {
+          "reference": "Exode 21:2",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Si tu achètes un esclave hébreu, il servira six années; mais la septième, il sortira libre, sans rien payer.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 21:2"
+        }
+      ]
+    }
+  }
+}

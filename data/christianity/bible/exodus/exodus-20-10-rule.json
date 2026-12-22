@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-20-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not work on the seventh day, the Sabbath.",
+  "passages": [
+    {
+      "reference": "Exodus 20:10",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 but the seventh day is a Sabbath to the LORD your God. You shall not do any work in it, you, nor your son, nor your daughter, your male servant, nor your female servant, nor your livestock, nor your stranger who is within your gates;",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas travailler le septième jour, le sabbat.",
+      "passages": [
+        {
+          "reference": "Exode 20:10",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Mais le septième jour est le jour du repos de l'Eternel, ton Dieu: tu ne feras aucun ouvrage, ni toi, ni ton fils, ni ta fille, ni ton serviteur, ni ta servante, ni ton bétail, ni l'étranger qui est dans tes portes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 20:10"
+        }
+      ]
+    }
+  }
+}

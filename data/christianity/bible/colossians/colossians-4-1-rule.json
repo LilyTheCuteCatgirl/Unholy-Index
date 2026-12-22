@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-colossians-4-1-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Masters must give servants what is just and fair.",
+  "passages": [
+    {
+      "reference": "Colossians 4:1",
+      "book": "Colossians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Masters, give to your servants that which is just and equal, knowing that you also have a Master in heaven.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Col.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les maîtres doivent accorder à leurs serviteurs ce qui est juste et équitable.",
+      "passages": [
+        {
+          "reference": "Colossiens 4:1",
+          "book": "Colossiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Maîtres, accordez à vos serviteurs ce qui est juste et équitable, sachant que vous aussi vous avez un maître dans le ciel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Col.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Colossians 4:1"
+        }
+      ]
+    }
+  }
+}

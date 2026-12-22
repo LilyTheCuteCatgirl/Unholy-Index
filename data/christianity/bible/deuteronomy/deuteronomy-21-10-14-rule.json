@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-21-10-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "A captive woman may be married under the specified conditions but not sold if dismissed.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 21:10-14",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 When you go out to battle against your enemies, and the LORD your God delivers them into your hands and you carry them away captive,\n11 and see among the captives a beautiful woman, and you are attracted to her, and desire to take her as your wife,\n12 then you shall bring her home to your house. She shall shave her head and trim her nails.\n13 She shall take off the clothing of her captivity, and shall remain in your house, and bewail her father and her mother a full month. After that you shall go in to her and be her husband, and she shall be your wife.\n14 It shall be, if you have no delight in her, then you shall let her go where she desires; but you shall not sell her at all for money. You shall not deal with her as a slave, because you have humbled her.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une femme captive peut être épousée aux conditions indiquées, mais ne doit pas être vendue si elle est renvoyée.",
+      "passages": [
+        {
+          "reference": "Deutéronome 21:10-14",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Lorsque tu iras à la guerre contre tes ennemis, si l'Eternel les livre entre tes mains, et que tu leur fasses des prisonniers,\n11 peut-être verras-tu parmi les captives une femme belle de figure, et auras-tu le désir de la prendre pour femme.\n12 Alors tu l'amèneras dans l'intérieur de ta maison. Elle se rasera la tête et se fera les ongles,\n13 elle quittera les vêtements qu'elle portait quand elle a été prise, elle demeurera dans ta maison, et elle pleurera son père et sa mère pendant un mois. Après cela, tu iras vers elle, tu l'auras en ta possession, et elle sera ta femme.\n14 Si elle cesse de te plaire, tu la laisseras aller où elle voudra, tu ne pourras pas la vendre pour de l'argent ni la traiter comme esclave, parce que tu l'auras humiliée.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 21:10-14"
+        }
+      ]
+    }
+  }
+}

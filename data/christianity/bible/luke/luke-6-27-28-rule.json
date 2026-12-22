@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-6-27-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Love enemies, do good to those who hate, and bless those who curse.",
+  "passages": [
+    {
+      "reference": "Luke 6:27-28",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27 “But I tell you who hear: love your enemies, do good to those who hate you,\n28 bless those who curse you, and pray for those who mistreat you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aimer ses ennemis, faire du bien à ceux qui haïssent et bénir ceux qui maudissent.",
+      "passages": [
+        {
+          "reference": "Luc 6:27-28",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27 Mais je vous dis, à vous qui m'écoutez: Aimez vos ennemis, faites du bien à ceux qui vous haïssent,\n28 bénissez ceux qui vous maudissent, priez pour ceux qui vous maltraitent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 6:27-28"
+        }
+      ]
+    }
+  }
+}

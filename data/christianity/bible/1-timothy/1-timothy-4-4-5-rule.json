@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-timothy-4-4-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["permission"],
+  "description": "Food created by God is not to be rejected when received with thanksgiving.",
+  "passages": [
+    {
+      "reference": "1 Timothy 4:4-5",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 For every creature of God is good, and nothing is to be rejected if it is received with thanksgiving.\n5 For it is sanctified through the word of God and prayer.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La nourriture créée par Dieu ne doit pas être rejetée lorsqu’elle est reçue avec actions de grâces.",
+      "passages": [
+        {
+          "reference": "1 Timothée 4:4-5",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Car tout ce que Dieu a créé est bon, et rien ne doit être rejeté, pourvu qu'on le prenne avec actions de grâces,\n5 parce que tout est sanctifié par la parole de Dieu et par la prière.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Timothy 4:4-5"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-20-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not commit adultery.",
+  "passages": [
+    {
+      "reference": "Exodus 20:14",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 “You shall not commit adultery.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas commettre d’adultère.",
+      "passages": [
+        {
+          "reference": "Exode 20:14",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Tu ne commettras point d'adultère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 20:14"
+        }
+      ]
+    }
+  }
+}

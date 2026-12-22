@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-23-14-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Keep three annual feasts and appear before the LORD.",
+  "passages": [
+    {
+      "reference": "Exodus 23:14-17",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 “You shall observe a feast to me three times a year.\n15 You shall observe the feast of unleavened bread. Seven days you shall eat unleavened bread, as I commanded you, at the time appointed in the month Abib (for in it you came out of Egypt), and no one shall appear before me empty.\n16 And the feast of harvest, the first fruits of your labors, which you sow in the field; and the feast of ingathering, at the end of the year, when you gather in your labors out of the field.\n17 Three times in the year all your males shall appear before the Lord GOD.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Célébrer trois fêtes annuelles et se présenter devant l’Éternel.",
+      "passages": [
+        {
+          "reference": "Exode 23:14-17",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Trois fois par année, tu célébreras des fêtes en mon honneur.\n15 Tu observeras la fête des pains sans levain; pendant sept jours, au temps fixé dans le mois des épis, tu mangeras des pains sans levain, comme je t'en ai donné l'ordre, car c'est dans ce mois que tu es sorti d'Egypte; et l'on ne se présentera point à vide devant ma face.\n16 Tu observeras la fête de la moisson, des prémices de ton travail, de ce que tu auras semé dans les champs; et la fête de la récolte, à la fin de l'année, quand tu recueilleras des champs le fruit de ton travail.\n17 Trois fois par année, tous les mâles se présenteront devant le Seigneur, l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 23:14-17"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-5-5-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Confess the sin and bring a specified guilt offering.",
+  "passages": [
+    {
+      "reference": "Leviticus 5:5-6",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 It shall be, when he is guilty of one of these, he shall confess that in which he has sinned;\n6 and he shall bring his trespass offering to the LORD for his sin which he has sinned: a female from the flock, a lamb or a goat, for a sin offering; and the priest shall make atonement for him concerning his sin.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Confesser le péché et apporter l’offrande prescrite.",
+      "passages": [
+        {
+          "reference": "Lévitique 5:5-6",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Celui donc qui se rendra coupable de l'une de ces choses, fera l'aveu de son péché.\n6 Puis il offrira en sacrifice de culpabilité à l'Eternel, pour le péché qu'il a commis, une femelle de menu bétail, une brebis ou une chèvre, comme victime expiatoire. Et le sacrificateur fera pour lui l'expiation de son péché.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 5:5-6"
+        }
+      ]
+    }
+  }
+}

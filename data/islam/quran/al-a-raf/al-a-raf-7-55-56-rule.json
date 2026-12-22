@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-a-raf-7-55-56-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Call upon Allah humbly and secretly and do not cause corruption on earth.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:55-56)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "55 (O mankind!) Call upon your Lord humbly and in secret. Lo! He loveth not aggressors\n56 Work not confusion in the earth after the fair ordering (thereof). and call on Him in fear and hope. Lo! the mercy of Allah is nigh unto the good",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Invoquer Allah avec humilité et discrétion et ne pas semer la corruption sur terre.",
+      "passages": [
+        {
+          "reference": "El-araf (7:55-56)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "55 Invoquez votre Seigneur en toute humilité et recueillement et avec discrétion. Certes, Il n'aime pas les transgresseurs.\n56 Et ne semez pas la corruption sur la terre après qu'elle ait été réformée. Et invoquez-Le avec crainte et espoir, car la miséricorde d'Allah est proche des bienfaisants.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:55",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-A'raf (7:55-56)"
+        }
+      ]
+    }
+  }
+}

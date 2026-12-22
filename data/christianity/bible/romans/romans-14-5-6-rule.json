@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-14-5-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["permission"],
+  "description": "One may esteem a particular day or regard all days alike, as described.",
+  "passages": [
+    {
+      "reference": "Romans 14:5-6",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 One man esteems one day as more important. Another esteems every day alike. Let each man be fully assured in his own mind.\n6 He who observes the day, observes it to the Lord; and he who does not observe the day, to the Lord he does not observe it. He who eats, eats to the Lord, for he gives God thanks. He who doesn’t eat, to the Lord he doesn’t eat, and gives God thanks.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "On peut distinguer un jour ou considérer tous les jours de la même façon, selon le passage.",
+      "passages": [
+        {
+          "reference": "Romains 14:5-6",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Tel fait une distinction entre les jours; tel autre les estime tous égaux. Que chacun ait en son esprit une pleine conviction.\n6 Celui qui distingue entre les jours agit ainsi pour le Seigneur. Celui qui mange, c'est pour le Seigneur qu'il mange, car il rend grâces à Dieu; celui qui ne mange pas, c'est pour le Seigneur qu'il ne mange pas, et il rend grâces à Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 14:5-6"
+        }
+      ]
+    }
+  }
+}

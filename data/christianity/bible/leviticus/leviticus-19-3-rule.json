@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-3-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Revere one's mother and father and keep the Sabbaths.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:3",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 “‘Each one of you shall respect his mother and his father. You shall keep my Sabbaths. I am the LORD your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Respecter sa mère et son père et observer les sabbats.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:3",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Chacun de vous respectera sa mère et son père, et observera mes sabbats. Je suis l'Eternel, votre Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:3"
+        }
+      ]
+    }
+  }
+}

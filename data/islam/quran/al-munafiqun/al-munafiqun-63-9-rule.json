@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-munafiqun-63-9-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not let wealth or children distract from remembrance of Allah.",
+  "passages": [
+    {
+      "reference": "Al-Munafiqun (63:9)",
+      "book": "Al-Munafiqun",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Let not your wealth nor your children distract you from remembrance of Allah. Those who do so, they are the losers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas laisser les biens ou les enfants distraire de l’invocation d’Allah.",
+      "passages": [
+        {
+          "reference": "Les hypocrites (63:9)",
+          "book": "Les hypocrites",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui avez cru! Que ni vos biens ni vos enfants ne vous distraient du rappel d'Allah. Et quiconque fait cela... alors ceux-là seront les perdants.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/63:9",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Munafiqun (63:9)"
+        }
+      ]
+    }
+  }
+}

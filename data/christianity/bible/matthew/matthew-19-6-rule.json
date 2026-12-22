@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-19-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not separate what God has joined together.",
+  "passages": [
+    {
+      "reference": "Matthew 19:6",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 So that they are no more two, but one flesh. What therefore God has joined together, don’t let man tear apart.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas séparer ce que Dieu a uni.",
+      "passages": [
+        {
+          "reference": "Matthieu 19:6",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Ainsi ils ne sont plus deux, mais ils sont une seule chair. Que l'homme donc ne sépare pas ce que Dieu a joint.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 19:6"
+        }
+      ]
+    }
+  }
+}

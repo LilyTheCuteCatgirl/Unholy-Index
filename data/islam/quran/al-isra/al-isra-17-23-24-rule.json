@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-isra-17-23-24-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Worship Allah alone, honor parents, do not rebuke them, and pray for mercy for them.",
+  "passages": [
+    {
+      "reference": "Al-Isra (17:23-24)",
+      "book": "Al-Isra",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "23 Thy Lord hath decreed, that ye worship none save Him, and (that ye show) kindness to parents. If one of them or both of them attain old age with thee, say not \"Fie\" unto them nor repulse them, but speak unto them a gracious word\n24 And lower unto them the wing of submission through mercy, and say: My Lord! Have mercy on them both as they did care for me when I was little",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "N’adorer qu’Allah, traiter les parents avec bonté, ne pas les brusquer et prier pour qu’Il leur fasse miséricorde.",
+      "passages": [
+        {
+          "reference": "Le voyage nocturne (17:23-24)",
+          "book": "Le voyage nocturne",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "23 Et ton Seigneur a décrété: «N'adorez que Lui; et (marquez) de la bonté envers les père et mère: si l'un d'eux ou tous deux doivent atteindre la vieillesse auprès de toi, alors ne leur dis point: «Fi!» et ne les brusque pas, mais adresse-leur des paroles respectueuses.\n24 et par miséricorde, abaisse pour eux l'aile de l'humilité, et dis: «O mon Seigneur, fais-leur, à tous deux, miséricorde comme ils m'ont élevé tout petit».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/17:23",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Isra (17:23-24)"
+        }
+      ]
+    }
+  }
+}

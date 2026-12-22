@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hujurat-49-9-10-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Reconcile fighting groups of believers and make peace justly between brothers.",
+  "passages": [
+    {
+      "reference": "Al-Hujurat (49:9-10)",
+      "book": "Al-Hujurat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "9 And if two parties of believers fall to fighting, then make peace between them. And if one party of them doeth wrong to the other, fight ye that which doeth wrong till it return unto the ordinance of Allah; then, if it return, make peace between them justly, and act equitably. Lo! Allah loveth the equitable\n10 The believers are naught else than brothers. Therefore make peace between your brethren and observe your duty to Allah that haply ye may obtain mercy",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Réconcilier les groupes de croyants qui se combattent et faire la paix équitablement entre frères.",
+      "passages": [
+        {
+          "reference": "Les appartements (49:9-10)",
+          "book": "Les appartements",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "9 Et si deux groupes de croyants se combattent, faites la conciliation entre eux. Si l'un d'eux se rebelle contre l'autre, combattez le groupe qui se rebelle, jusqu'à ce qu'il se conforme à l'ordre d'Allah. Puis, s'il s'y conforme, réconciliez-les avec justice et soyez équitables car Allah aime les équitables.\n10 Les croyants ne sont que des frères. Etablissez la concorde entre vos frères, et craignez Allah, afin qu'on vous fasse miséricorde.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/49:9",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hujurat (49:9-10)"
+        }
+      ]
+    }
+  }
+}

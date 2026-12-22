@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-thessalonians-4-3-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Abstain from sexual immorality and lustful passion.",
+  "passages": [
+    {
+      "reference": "1 Thessalonians 4:3-5",
+      "book": "1 Thessalonians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 For this is the will of God: your sanctification, that you abstain from sexual immorality,\n4 that each one of you know how to control his own body in sanctification and honor,\n5 not in the passion of lust, even as the Gentiles who don’t know God,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Thess.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "S’abstenir de l’immoralité sexuelle et de la passion de la convoitise.",
+      "passages": [
+        {
+          "reference": "1 Thessaloniciens 4:3-5",
+          "book": "1 Thessaloniciens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Ce que Dieu veut, c'est votre sanctification; c'est que vous vous absteniez de l'impudicité;\n4 c'est que chacun de vous sache posséder son corps dans la sainteté et l'honnêteté,\n5 sans vous livrer à une convoitise passionnée, comme font les païens qui ne connaissent pas Dieu;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Thess.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Thessalonians 4:3-5"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-6-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not put the LORD to the test.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 6:16",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 You shall not tempt the LORD your God, as you tempted him in Massah.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas tenter l’Éternel.",
+      "passages": [
+        {
+          "reference": "Deutéronome 6:16",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Vous ne tenterez point l'Eternel, votre Dieu, comme vous l'avez tenté à Massa.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 6:16"
+        }
+      ]
+    }
+  }
+}

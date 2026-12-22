@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-27-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not round the hair at the temples or destroy the edges of the beard.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:27",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27 “‘You shall not cut the hair on the sides of your head or clip off the edge of your beard.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas arrondir les coins de la chevelure ni raser les coins de la barbe.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:27",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27 Vous ne couperez point en rond les coins de votre chevelure, et tu ne raseras point les coins de ta barbe.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:27"
+        }
+      ]
+    }
+  }
+}

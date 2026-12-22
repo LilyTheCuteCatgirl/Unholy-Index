@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-22-9-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not sow mixed seed in a vineyard, plow with ox and donkey together, or wear wool and linen together.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 22:9-11",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 You shall not sow your vineyard with two kinds of seed, lest all the fruit be defiled, the seed which you have sown, and the increase of the vineyard.\n10 You shall not plow with an ox and a donkey together.\n11 You shall not wear clothes of wool and linen woven together.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas semer deux espèces dans une vigne, labourer avec un bœuf et un âne ensemble ni porter laine et lin mélangés.",
+      "passages": [
+        {
+          "reference": "Deutéronome 22:9-11",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Tu ne sèmeras point dans ta vigne diverses semences, de peur que tu ne jouisses ni du produit de ce que tu auras semé ni du produit de la vigne.\n10 Tu ne laboureras point avec un boeuf et un âne attelés ensemble.\n11 Tu ne porteras point un vêtement tissé de diverses espèces de fils, de laine et de lin réunis ensemble.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 22:9-11"
+        }
+      ]
+    }
+  }
+}

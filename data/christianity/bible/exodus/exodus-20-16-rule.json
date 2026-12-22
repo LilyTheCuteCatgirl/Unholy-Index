@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-20-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not bear false witness against your neighbor.",
+  "passages": [
+    {
+      "reference": "Exodus 20:16",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 “You shall not give false testimony against your neighbor.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas porter de faux témoignage contre son prochain.",
+      "passages": [
+        {
+          "reference": "Exode 20:16",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Tu ne porteras point de faux témoignage contre ton prochain.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 20:16"
+        }
+      ]
+    }
+  }
+}

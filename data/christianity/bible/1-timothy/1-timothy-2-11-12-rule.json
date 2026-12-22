@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-timothy-2-11-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "A woman is instructed to learn quietly and not to teach or exercise authority over a man.",
+  "passages": [
+    {
+      "reference": "1 Timothy 2:11-12",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 Let a woman learn in quietness with full submission.\n12 But I don’t permit a woman to teach, nor to exercise authority over a man, but to be in quietness.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est demandé à la femme d’apprendre en silence et de ne pas enseigner ni exercer d’autorité sur l’homme.",
+      "passages": [
+        {
+          "reference": "1 Timothée 2:11-12",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Que la femme écoute l'instruction en silence, avec une entière soumission.\n12 Je ne permets pas à la femme d'enseigner, ni de prendre de l'autorité sur l'homme; mais elle doit demeurer dans le silence.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Timothy 2:11-12"
+        }
+      ]
+    }
+  }
+}

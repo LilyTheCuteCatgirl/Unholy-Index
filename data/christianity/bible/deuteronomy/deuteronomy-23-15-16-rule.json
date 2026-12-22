@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-23-15-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Do not return an escaped slave to his master; let him live where he chooses.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 23:15-16",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 You shall not deliver to his master a servant who has escaped from his master to you.\n16 He shall dwell with you, among you, in the place which he shall choose within one of your gates, where it pleases him best. You shall not oppress him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas rendre un esclave fugitif à son maître ; le laisser habiter où il choisit.",
+      "passages": [
+        {
+          "reference": "Deutéronome 23:15-16",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Tu ne livreras point à son maître un esclave qui se réfugiera chez toi, après l'avoir quitté.\n16 Il demeurera chez toi, au milieu de toi, dans le lieu qu'il choisira, dans l'une de tes villes, où bon lui semblera: tu ne l'opprimeras point.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 23:15-16"
+        }
+      ]
+    }
+  }
+}

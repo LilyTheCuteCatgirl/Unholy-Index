@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-7-39-40-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "permission"],
+  "description": "A widow may marry whom she wishes, only in the Lord; remaining as she is is preferred.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 7:39-40",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "39 A wife is bound by law for as long as her husband lives; but if the husband is dead, she is free to be married to whomever she desires, only in the Lord.\n40 But she is happier if she stays as she is, in my judgment, and I think that I also have God’s Spirit.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une veuve peut épouser qui elle veut, seulement dans le Seigneur ; rester dans son état est préféré.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 7:39-40",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "39 Une femme est liée aussi longtemps que son mari est vivant; mais si le mari meurt, elle est libre de se marier à qui elle veut; seulement, que ce soit dans le Seigneur.\n40 Elle est plus heureuse, néanmoins, si elle demeure comme elle est, suivant mon avis. Et moi aussi, je crois avoir l'Esprit de Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 7:39-40"
+        }
+      ]
+    }
+  }
+}

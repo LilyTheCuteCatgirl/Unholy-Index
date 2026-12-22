@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-timothy-5-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not receive an accusation against an elder without two or three witnesses.",
+  "passages": [
+    {
+      "reference": "1 Timothy 5:19",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 Don’t receive an accusation against an elder except at the word of two or three witnesses.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas recevoir d’accusation contre un ancien sans deux ou trois témoins.",
+      "passages": [
+        {
+          "reference": "1 Timothée 5:19",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Ne reçois point d'accusation contre un ancien, si ce n'est sur la déposition de deux ou trois témoins.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Timothy 5:19"
+        }
+      ]
+    }
+  }
+}

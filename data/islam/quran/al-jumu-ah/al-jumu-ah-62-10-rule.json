@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-jumu-ah-62-10-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "After prayer, disperse, seek Allah's bounty and remember Allah often.",
+  "passages": [
+    {
+      "reference": "Al-Jumu'ah (62:10)",
+      "book": "Al-Jumu'ah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And when the prayer is ended, then disperse in the land and seek of Allah's bounty, and remember Allah much, that ye may be successful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Après la prière, se disperser, rechercher la grâce d’Allah et L’invoquer souvent.",
+      "passages": [
+        {
+          "reference": "Le vendredi (62:10)",
+          "book": "Le vendredi",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Puis quand la Salât est achevée, dispersez-vous sur terre et recherchez [quelque effet] de la grâce d'Allah, et invoquez beaucoup Allah afin que vous réussissiez.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/62:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Jumu'ah (62:10)"
+        }
+      ]
+    }
+  }
+}

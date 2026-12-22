@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Judge fairly without favoring the poor or the powerful.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:15",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 “‘You shall do no injustice in judgment. You shall not be partial to the poor, nor show favoritism to the great; but you shall judge your neighbor in righteousness.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Juger avec justice sans favoriser le pauvre ni le puissant.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:15",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Tu ne commettras point d'iniquité dans tes jugements: tu n'auras point égard à la personne du pauvre, et tu ne favoriseras point la personne du grand, mais tu jugeras ton prochain selon la justice.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:15"
+        }
+      ]
+    }
+  }
+}

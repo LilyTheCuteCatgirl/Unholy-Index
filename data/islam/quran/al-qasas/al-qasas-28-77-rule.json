@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-qasas-28-77-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Seek the hereafter with what Allah has given, do good and do not seek corruption.",
+  "passages": [
+    {
+      "reference": "Al-Qasas (28:77)",
+      "book": "Al-Qasas",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "But seek the abode of the Hereafter in that which Allah hath given thee and neglect not thy portion of the world, and be thou kind even as Allah hath been kind to thee, and seek not corruption in the earth; lo! Allah loveth not corrupters",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rechercher l’au-delà avec ce qu’Allah a accordé, faire le bien et ne pas rechercher la corruption.",
+      "passages": [
+        {
+          "reference": "L’histoire ou les aventures (28:77)",
+          "book": "L’histoire ou les aventures",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et recherche à travers ce qu'Allah t'a donné, la Demeure dernière. Et n'oublie pas ta part en cette vie. Et sois bienfaisant comme Allah a été bienfaisant envers toi. Et ne recherche pas la corruption sur terre. Car Allah n'aime point les corrupteurs».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/28:77",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Qasas (28:77)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-john-4-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Love one another.",
+  "passages": [
+    {
+      "reference": "1 John 4:7",
+      "book": "1 John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 Beloved, let’s love one another, for love is of God; and everyone who loves has been born of God and knows God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "S’aimer les uns les autres.",
+      "passages": [
+        {
+          "reference": "1 Jean 4:7",
+          "book": "1 Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 Bien-aimés, aimons nous les uns les autres; car l'amour est de Dieu, et quiconque aime est né de Dieu et connaît Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 John 4:7"
+        }
+      ]
+    }
+  }
+}

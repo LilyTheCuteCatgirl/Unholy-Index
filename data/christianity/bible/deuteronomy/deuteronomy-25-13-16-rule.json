@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-25-13-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not keep unequal weights or measures; use honest ones.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 25:13-16",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 You shall not have in your bag diverse weights, one heavy and one light.\n14 You shall not have in your house diverse measures, one large and one small.\n15 You shall have a perfect and just weight. You shall have a perfect and just measure, that your days may be long in the land which the LORD your God gives you.\n16 For all who do such things, all who do unrighteously, are an abomination to the LORD your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas posséder de poids ou de mesures inégaux ; employer des mesures justes.",
+      "passages": [
+        {
+          "reference": "Deutéronome 25:13-16",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Tu n'auras point dans ton sac deux sortes de poids, un gros et un petit.\n14 Tu n'auras point dans ta maison deux sortes d'épha, un grand et un petit.\n15 Tu auras un poids exact et juste, tu auras un épha exact et juste, afin que tes jours se prolongent dans le pays que l'Eternel, ton Dieu, te donne.\n16 Car quiconque fait ces choses, quiconque commet une iniquité, est en abomination à l'Eternel, ton Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 25:13-16"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-23-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Bring firstfruits to the LORD's house; do not boil a young goat in its mother's milk.",
+  "passages": [
+    {
+      "reference": "Exodus 23:19",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 You shall bring the first of the first fruits of your ground into the house of the LORD your God. “You shall not boil a young goat in its mother’s milk.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Apporter les prémices à la maison de l’Éternel ; ne pas cuire un chevreau dans le lait de sa mère.",
+      "passages": [
+        {
+          "reference": "Exode 23:19",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Tu apporteras à la maison de l'Eternel, ton Dieu, les prémices des premiers fruits de la terre. Tu ne feras point cuire un chevreau dans le lait de sa mère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 23:19"
+        }
+      ]
+    }
+  }
+}

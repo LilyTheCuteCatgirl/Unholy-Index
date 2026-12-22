@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-16-18-20-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Appoint judges and pursue justice without bribes or partiality.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 16:18-20",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18 You shall make judges and officers in all your gates, which the LORD your God gives you, according to your tribes; and they shall judge the people with righteous judgment.\n19 You shall not pervert justice. You shall not show partiality. You shall not take a bribe, for a bribe blinds the eyes of the wise and perverts the words of the righteous.\n20 You shall follow that which is altogether just, that you may live and inherit the land which the LORD your God gives you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Établir des juges et rechercher la justice sans présents corrupteurs ni partialité.",
+      "passages": [
+        {
+          "reference": "Deutéronome 16:18-20",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18 Tu établiras des juges et des magistrats dans toutes les villes que l'Eternel, ton Dieu, te donne, selon tes tribus; et ils jugeront le peuple avec justice.\n19 Tu ne porteras atteinte à aucun droit, tu n'auras point égard à l'apparence des personnes, et tu ne recevras point de présent, car les présents aveuglent les yeux des sages et corrompent les paroles des justes.\n20 Tu suivras ponctuellement la justice, afin que tu vives et que tu possèdes le pays que l'Eternel, ton Dieu, te donne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 16:18-20"
+        }
+      ]
+    }
+  }
+}

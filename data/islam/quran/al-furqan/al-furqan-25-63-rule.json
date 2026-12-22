@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-furqan-25-63-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended"],
+  "description": "The servants of the Merciful are described as walking humbly and responding peacefully to the ignorant.",
+  "passages": [
+    {
+      "reference": "Al-Furqan (25:63)",
+      "book": "Al-Furqan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "The (faithful) slaves of the Beneficent are they who walk upon the earth modestly, and when the foolish ones address them answer: Peace",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les serviteurs du Miséricordieux sont décrits comme marchant humblement et répondant paisiblement aux ignorants.",
+      "passages": [
+        {
+          "reference": "Alforkan ou distinction (25:63)",
+          "book": "Alforkan ou distinction",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Les serviteurs du Tout Miséricordieux sont ceux qui marchent humblement sur terre, qui, lorsque les ignorants s'adressent à eux, disent: «Paix»,",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/25:63",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Furqan (25:63)"
+        }
+      ]
+    }
+  }
+}

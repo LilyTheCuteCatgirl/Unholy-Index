@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-18-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Favoring the wicked and depriving the righteous of justice is described as not good.",
+  "passages": [
+    {
+      "reference": "Proverbs 18:5",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 To be partial to the faces of the wicked is not good, nor to deprive the innocent of justice.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Favoriser le méchant et priver le juste de justice est présenté comme mauvais.",
+      "passages": [
+        {
+          "reference": "Proverbes 18:5",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Il n'est pas bon d'avoir égard à la personne du méchant, Pour faire tort au juste dans le jugement.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 18:5"
+        }
+      ]
+    }
+  }
+}

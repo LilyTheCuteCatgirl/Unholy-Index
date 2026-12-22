@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-5-39-42-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not resist the evil person as described; give to the one who asks.",
+  "passages": [
+    {
+      "reference": "Matthew 5:39-42",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "39 But I tell you, don’t resist him who is evil; but whoever strikes you on your right cheek, turn to him the other also.\n40 If anyone sues you to take away your coat, let him have your cloak also.\n41 Whoever compels you to go one mile, go with him two.\n42 Give to him who asks you, and don’t turn away him who desires to borrow from you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas résister au méchant selon le passage ; donner à celui qui demande.",
+      "passages": [
+        {
+          "reference": "Matthieu 5:39-42",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "39 Mais moi, je vous dis de ne pas résister au méchant. Si quelqu'un te frappe sur la joue droite, présente-lui aussi l'autre.\n40 Si quelqu'un veut plaider contre toi, et prendre ta tunique, laisse-lui encore ton manteau.\n41 Si quelqu'un te force à faire un mille, fais-en deux avec lui.\n42 Donne à celui qui te demande, et ne te détourne pas de celui qui veut emprunter de toi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 5:39-42"
+        }
+      ]
+    }
+  }
+}

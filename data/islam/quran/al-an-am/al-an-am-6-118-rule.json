@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-an-am-6-118-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Eat of that over which Allah's name has been mentioned if one believes in his revelations.",
+  "passages": [
+    {
+      "reference": "Al-An'am (6:118)",
+      "book": "Al-An'am",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Eat of that over which the name of Allah hath been mentioned, if ye are believers in His revelations",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Manger de ce sur quoi le nom d’Allah a été prononcé si l’on croit en Ses versets.",
+      "passages": [
+        {
+          "reference": "Le bétail (6:118)",
+          "book": "Le bétail",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Mangez donc de ce sur quoi on a prononcé le nom d'Allah si vous êtes croyants en Ses versets (le Coran).",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/6:118",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-An'am (6:118)"
+        }
+      ]
+    }
+  }
+}

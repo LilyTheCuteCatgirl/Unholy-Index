@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-25-6-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Taking a lower place is preferred to exalting oneself before a king.",
+  "passages": [
+    {
+      "reference": "Proverbs 25:6-7",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 Don’t exalt yourself in the presence of the king, or claim a place among great men;\n7 for it is better that it be said to you, “Come up here,” than that you should be put lower in the presence of the prince, whom your eyes have seen.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prendre une place inférieure est préféré à s’élever devant un roi.",
+      "passages": [
+        {
+          "reference": "Proverbes 25:6-7",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Ne t'élève pas devant le roi, Et ne prends pas la place des grands;\n7 Car il vaut mieux qu'on te dise: Monte-ici! Que si l'on t'abaisse devant le prince que tes yeux voient.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 25:6-7"
+        }
+      ]
+    }
+  }
+}

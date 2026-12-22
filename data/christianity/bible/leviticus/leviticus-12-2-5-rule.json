@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-12-2-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Observe the specified purification periods after childbirth and circumcise a male child on the eighth day.",
+  "passages": [
+    {
+      "reference": "Leviticus 12:2-5",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 “Speak to the children of Israel, saying, ‘If a woman conceives, and bears a male child, then she shall be unclean seven days; as in the days of her monthly period she shall be unclean.\n3 In the eighth day the flesh of his foreskin shall be circumcised.\n4 She shall continue in the blood of purification thirty-three days. She shall not touch any holy thing, nor come into the sanctuary, until the days of her purifying are completed.\n5 But if she bears a female child, then she shall be unclean two weeks, as in her period; and she shall continue in the blood of purification sixty-six days.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Observer les périodes de purification prescrites après l’accouchement et circoncire le garçon le huitième jour.",
+      "passages": [
+        {
+          "reference": "Lévitique 12:2-5",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Parle aux enfants d'Israël, et dis: Lorsqu'une femme deviendra enceinte, et qu'elle enfantera un mâle, elle sera impure pendant sept jours; elle sera impure comme au temps de son indisposition menstruelle.\n3 Le huitième jour, l'enfant sera circoncis.\n4 Elle restera encore trente-trois jours à se purifier de son sang; elle ne touchera aucune chose sainte, et elle n'ira point au sanctuaire, jusqu'à ce que les jours de sa purification soient accomplis.\n5 Si elle enfante une fille, elle sera impure pendant deux semaines, comme au temps de son indisposition menstruelle; elle restera soixante-six jours à se purifier de son sang.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 12:2-5"
+        }
+      ]
+    }
+  }
+}

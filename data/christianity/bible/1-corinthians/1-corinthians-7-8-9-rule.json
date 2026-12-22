@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-7-8-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "permission"],
+  "description": "Remaining unmarried is described as good; marriage is permitted if they cannot exercise self-control.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 7:8-9",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 But I say to the unmarried and to widows, it is good for them if they remain even as I am.\n9 But if they don’t have self-control, let them marry. For it’s better to marry than to burn with passion.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rester sans conjoint est présenté comme bon ; le mariage est permis s’ils ne peuvent se maîtriser.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 7:8-9",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 A ceux qui ne sont pas mariés et aux veuves, je dis qu'il leur est bon de rester comme moi.\n9 Mais s'ils manquent de continence, qu'ils se marient; car il vaut mieux se marier que de brûler.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 7:8-9"
+        }
+      ]
+    }
+  }
+}

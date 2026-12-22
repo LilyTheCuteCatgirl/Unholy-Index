@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-34-12-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not make a covenant with the inhabitants or worship other gods; destroy the listed worship objects.",
+  "passages": [
+    {
+      "reference": "Exodus 34:12-16",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 Be careful, lest you make a covenant with the inhabitants of the land where you are going, lest it be for a snare among you;\n13 but you shall break down their altars, and dash in pieces their pillars, and you shall cut down their Asherah poles;\n14 for you shall worship no other god; for the LORD, whose name is Jealous, is a jealous God.\n15 “Don’t make a covenant with the inhabitants of the land, lest they play the prostitute after their gods, and sacrifice to their gods, and one call you and you eat of his sacrifice;\n16 and you take of their daughters to your sons, and their daughters play the prostitute after their gods, and make your sons play the prostitute after their gods.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas faire alliance avec les habitants ni adorer d’autres dieux ; détruire les objets de culte énumérés.",
+      "passages": [
+        {
+          "reference": "Exode 34:12-16",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Garde-toi de faire alliance avec les habitants du pays où tu dois entrer, de peur qu'ils ne soient un piège pour toi.\n13 Au contraire, vous renverserez leurs autels, vous briserez leurs statues, et vous abattrez leurs idoles.\n14 Tu ne te prosterneras point devant un autre dieu; car l'Eternel porte le nom de jaloux, il est un Dieu jaloux.\n15 Garde-toi de faire alliance avec les habitants du pays, de peur que, se prostituant à leurs dieux et leur offrant des sacrifices, ils ne t'invitent, et que tu ne manges de leurs victimes;\n16 de peur que tu ne prennes de leurs filles pour tes fils, et que leurs filles, se prostituant à leurs dieux, n'entraînent tes fils à se prostituer à leurs dieux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 34:12-16"
+        }
+      ]
+    }
+  }
+}

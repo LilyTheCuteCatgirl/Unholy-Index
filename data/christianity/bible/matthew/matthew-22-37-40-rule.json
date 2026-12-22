@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-22-37-40-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Love God and love one's neighbor as oneself.",
+  "passages": [
+    {
+      "reference": "Matthew 22:37-40",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "37 Jesus said to him, “‘You shall love the Lord your God with all your heart, with all your soul, and with all your mind.’\n38 This is the first and great commandment.\n39 A second likewise is this, ‘You shall love your neighbor as yourself.’\n40 The whole law and the prophets depend on these two commandments.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aimer Dieu et son prochain comme soi-même.",
+      "passages": [
+        {
+          "reference": "Matthieu 22:37-40",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "37 Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton coeur, de toute ton âme, et de toute ta pensée.\n38 C'est le premier et le plus grand commandement.\n39 Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même.\n40 De ces deux commandements dépendent toute la loi et les prophètes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 22:37-40"
+        }
+      ]
+    }
+  }
+}

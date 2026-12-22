@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-21-18-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Compensate an injured person for lost time and medical recovery.",
+  "passages": [
+    {
+      "reference": "Exodus 21:18-19",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18 “If men quarrel and one strikes the other with a stone, or with his fist, and he doesn’t die, but is confined to bed;\n19 if he rises again and walks around with his staff, then he who struck him shall be cleared; only he shall pay for the loss of his time, and shall provide for his healing until he is thoroughly healed.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Indemniser la personne blessée pour son temps perdu et ses soins.",
+      "passages": [
+        {
+          "reference": "Exode 21:18-19",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18 Si des hommes se querellent, et que l'un d'eux frappe l'autre avec une pierre ou avec le poing, sans causer sa mort, mais en l'obligeant à garder le lit,\n19 celui qui aura frappé ne sera point puni, dans le cas où l'autre viendrait à se lever et à se promener dehors avec son bâton. Seulement, il le dédommagera de son interruption de travail, et il le fera soigner jusqu'à sa guérison.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 21:18-19"
+        }
+      ]
+    }
+  }
+}

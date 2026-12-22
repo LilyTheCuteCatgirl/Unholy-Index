@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-19-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Selling possessions and giving to the poor is presented as the way to be perfect.",
+  "passages": [
+    {
+      "reference": "Matthew 19:21",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 Jesus said to him, “If you want to be perfect, go, sell what you have, and give to the poor, and you will have treasure in heaven; and come, follow me.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Vendre ses biens et les donner aux pauvres est présenté comme la voie de la perfection.",
+      "passages": [
+        {
+          "reference": "Matthieu 19:21",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 Jésus lui dit: Si tu veux être parfait, va, vends ce que tu possèdes, donne-le aux pauvres, et tu auras un trésor dans le ciel. Puis viens, et suis-moi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 19:21"
+        }
+      ]
+    }
+  }
+}

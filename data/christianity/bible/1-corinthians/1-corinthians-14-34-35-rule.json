@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-14-34-35-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Women are instructed to remain silent in the assemblies and ask their husbands at home.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 14:34-35",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "34 Let the wives be quiet in the assemblies, for it has not been permitted for them to be talking except in submission, as the law also says,\n35 if they desire to learn anything. “Let them ask their own husbands at home, for it is shameful for a wife to be talking in the assembly.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est ordonné aux femmes de se taire dans les assemblées et d’interroger leur mari à la maison.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 14:34-35",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "34 que les femmes se taisent dans les assemblées, car il ne leur est pas permis d'y parler; mais qu'elles soient soumises, selon que le dit aussi la loi.\n35 Si elles veulent s'instruire sur quelque chose, qu'elles interrogent leurs maris à la maison; car il est malséant à une femme de parler dans l'Eglise.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 14:34-35"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-21-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Living in a corner of the roof is preferred to sharing a house with a quarrelsome wife.",
+  "passages": [
+    {
+      "reference": "Proverbs 21:9",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 It is better to dwell in the corner of the housetop than to share a house with a contentious woman.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Habiter au coin d’un toit est préféré à partager une maison avec une femme querelleuse.",
+      "passages": [
+        {
+          "reference": "Proverbes 21:9",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Mieux vaut habiter à l'angle d'un toit, Que de partager la demeure d'une femme querelleuse.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 21:9"
+        }
+      ]
+    }
+  }
+}

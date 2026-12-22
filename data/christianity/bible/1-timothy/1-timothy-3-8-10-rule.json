@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-timothy-3-8-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Deacons must meet the stated qualifications and be tested first.",
+  "passages": [
+    {
+      "reference": "1 Timothy 3:8-10",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 Servants, in the same way, must be reverent, not double-tongued, not addicted to much wine, not greedy for money,\n9 holding the mystery of the faith in a pure conscience.\n10 Let them also first be tested; then let them serve if they are blameless.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les diacres doivent respecter les qualités indiquées et être éprouvés auparavant.",
+      "passages": [
+        {
+          "reference": "1 Timothée 3:8-10",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Les diacres aussi doivent être honnêtes, éloignés de la duplicité, des excès du vin, d'un gain sordide,\n9 conservant le mystère de la foi dans une conscience pure.\n10 Qu'on les éprouve d'abord, et qu'ils exercent ensuite leur ministère, s'ils sont sans reproche.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Timothy 3:8-10"
+        }
+      ]
+    }
+  }
+}

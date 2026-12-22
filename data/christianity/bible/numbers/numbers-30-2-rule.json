@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-30-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "A man who makes a vow must fulfill his word.",
+  "passages": [
+    {
+      "reference": "Numbers 30:2",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 When a man vows a vow to the LORD, or swears an oath to bind his soul with a bond, he shall not break his word. He shall do according to all that proceeds out of his mouth.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un homme qui fait un vœu doit accomplir sa parole.",
+      "passages": [
+        {
+          "reference": "Nombres 30:2",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Lorsqu'un homme fera un voeu à l'Eternel, ou un serment pour se lier par un engagement, il ne violera point sa parole, il agira selon tout ce qui est sorti de sa bouche.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 30:2"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-3-13-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Tax collectors must not collect more than authorized; soldiers must not extort or falsely accuse and must be content with wages.",
+  "passages": [
+    {
+      "reference": "Luke 3:13-14",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 He said to them, “Collect no more than that which is appointed to you.”\n14 Soldiers also asked him, saying, “What about us? What must we do?” He said to them, “Extort from no one by violence, neither accuse anyone wrongfully. Be content with your wages.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les percepteurs ne doivent rien exiger au-delà du montant fixé ; les soldats ne doivent ni extorquer ni accuser faussement et doivent se contenter de leur solde.",
+      "passages": [
+        {
+          "reference": "Luc 3:13-14",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Il leur répondit: N'exigez rien au delà de ce qui vous a été ordonné.\n14 Des soldats aussi lui demandèrent: Et nous, que devons-nous faire? Il leur répondit: Ne commettez ni extorsion ni fraude envers personne, et contentez-vous de votre solde.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 3:13-14"
+        }
+      ]
+    }
+  }
+}

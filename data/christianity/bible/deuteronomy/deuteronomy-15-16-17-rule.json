@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-15-16-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["permission"],
+  "description": "A servant who chooses to remain may become a permanent servant through the specified ritual.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 15:16-17",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 It shall be, if he tells you, “I will not go out from you,” because he loves you and your house, because he is well with you,\n17 then you shall take an awl, and thrust it through his ear to the door, and he shall be your servant forever. Also to your female servant you shall do likewise.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un serviteur qui choisit de rester peut devenir serviteur permanent par le rite précisé.",
+      "passages": [
+        {
+          "reference": "Deutéronome 15:16-17",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Si ton esclave te dit: Je ne veux pas sortir de chez toi, -parce qu'il t'aime, toi et ta maison, et qu'il se trouve bien chez toi, -\n17 alors tu prendras un poinçon et tu lui perceras l'oreille contre la porte, et il sera pour toujours ton esclave. Tu feras de même pour ta servante.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 15:16-17"
+        }
+      ]
+    }
+  }
+}

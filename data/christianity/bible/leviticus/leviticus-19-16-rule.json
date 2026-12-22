@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not slander among the people or stand against a neighbor's blood.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:16",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 “‘You shall not go around as a slanderer among your people. “‘You shall not endanger the life of your neighbor. I am the LORD.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas calomnier parmi le peuple ni s’élever contre le sang de son prochain.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:16",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Tu ne répandras point de calomnies parmi ton peuple. Tu ne t'élèveras point contre le sang de ton prochain. Je suis l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:16"
+        }
+      ]
+    }
+  }
+}

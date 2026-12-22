@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-timothy-6-17-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "The rich must not be arrogant or trust in riches; be generous and ready to share.",
+  "passages": [
+    {
+      "reference": "1 Timothy 6:17-19",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 Charge those who are rich in this present age that they not be arrogant, nor have their hope set on the uncertainty of riches, but on the living God, who richly provides us with everything to enjoy;\n18 that they do good, that they be rich in good works, that they be ready to distribute, willing to share;\n19 laying up in store for themselves a good foundation against the time to come, that they may lay hold of eternal life.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les riches ne doivent pas être orgueilleux ni mettre leur espoir dans les richesses ; être généreux et prêts à partager.",
+      "passages": [
+        {
+          "reference": "1 Timothée 6:17-19",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Recommande aux riches du présent siècle de ne pas être orgueilleux, et de ne pas mettre leur espérance dans des richesses incertaines, mais de la mettre en Dieu, qui nous donne avec abondance toutes choses pour que nous en jouissions.\n18 Recommande-leur de faire du bien, d'être riches en bonnes oeuvres, d'avoir de la libéralité, de la générosité,\n19 et de s'amasser ainsi pour l'avenir un trésor placé sur un fondement solide, afin de saisir la vie véritable.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Timothy 6:17-19"
+        }
+      ]
+    }
+  }
+}

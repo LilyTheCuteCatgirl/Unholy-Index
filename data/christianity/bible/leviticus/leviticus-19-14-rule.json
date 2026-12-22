@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not curse the deaf or put a stumbling block before the blind.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:14",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 “‘You shall not curse the deaf, nor put a stumbling block before the blind; but you shall fear your God. I am the LORD.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas maudire le sourd ni placer d’obstacle devant l’aveugle.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:14",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Tu ne maudiras point un sourd, et tu ne mettras devant un aveugle rien qui puisse le faire tomber; car tu auras la crainte de ton Dieu. Je suis l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:14"
+        }
+      ]
+    }
+  }
+}

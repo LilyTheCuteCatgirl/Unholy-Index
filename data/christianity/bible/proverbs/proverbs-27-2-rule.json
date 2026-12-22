@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-27-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Praise from others is preferred to self-praise.",
+  "passages": [
+    {
+      "reference": "Proverbs 27:2",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 Let another man praise you, and not your own mouth; a stranger, and not your own lips.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La louange d’autrui est préférée à sa propre louange.",
+      "passages": [
+        {
+          "reference": "Proverbes 27:2",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Qu'un autre te loue, et non ta bouche, Un étranger, et non tes lèvres.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 27:2"
+        }
+      ]
+    }
+  }
+}

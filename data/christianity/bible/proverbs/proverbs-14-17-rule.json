@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-14-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Quick temper is associated with foolish actions.",
+  "passages": [
+    {
+      "reference": "Proverbs 14:17",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 He who is quick to become angry will commit folly, and a crafty man is hated.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La promptitude à la colère est associée aux actes insensés.",
+      "passages": [
+        {
+          "reference": "Proverbes 14:17",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Celui qui est prompt à la colère fait des sottises, Et l'homme plein de malice s'attire la haine.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 14:17"
+        }
+      ]
+    }
+  }
+}

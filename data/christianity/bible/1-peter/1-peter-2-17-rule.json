@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-peter-2-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Honor everyone, love the brotherhood, fear God and honor the king.",
+  "passages": [
+    {
+      "reference": "1 Peter 2:17",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 Honor all men. Love the brotherhood. Fear God. Honor the king.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Honorer tout le monde, aimer les frères, craindre Dieu et honorer le roi.",
+      "passages": [
+        {
+          "reference": "1 Pierre 2:17",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Honorez tout le monde; aimez les frères; craignez Dieu; honorez le roi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Peter 2:17"
+        }
+      ]
+    }
+  }
+}

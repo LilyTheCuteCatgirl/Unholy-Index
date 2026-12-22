@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-24-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Parents and children must not be put to death for each other's sins.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 24:16",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 The fathers shall not be put to death for the children, neither shall the children be put to death for the fathers. Every man shall be put to death for his own sin.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les parents et les enfants ne doivent pas être mis à mort pour les péchés les uns des autres.",
+      "passages": [
+        {
+          "reference": "Deutéronome 24:16",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 On ne fera point mourir les pères pour les enfants, et l'on ne fera point mourir les enfants pour les pères; on fera mourir chacun pour son péché.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 24:16"
+        }
+      ]
+    }
+  }
+}
