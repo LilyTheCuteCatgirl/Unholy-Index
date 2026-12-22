@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-leviticus-11-7-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Eating pork and touching the carcasses of animals classified as unclean are forbidden.",
+  "explanation": "The pig is classified as unclean under the dietary instructions addressed to the Israelites. The following verse forbids eating the flesh and touching the carcasses of those animals. The application of these laws differs between religious traditions.",
+  "passages": [
+    {
+      "reference": "Leviticus 11:7-8",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 The pig, because it has a split hoof, and is cloven-footed, but doesn’t chew the cud, is unclean to you.\n8 You shall not eat their meat. You shall not touch their carcasses. They are unclean to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "context": {
+        "before": "5 The hyrax, because it chews the cud but doesn’t have a parted hoof, is unclean to you.\n6 The hare, because it chews the cud but doesn’t have a parted hoof, is unclean to you.",
+        "after": "9 “‘You may eat of all these that are in the waters: whatever has fins and scales in the waters, in the seas, and in the rivers, that you may eat.\n10 All that don’t have fins and scales in the seas and rivers, all that move in the waters, and all the living creatures that are in the waters, they are an abomination to you,"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La consommation de porc et le contact avec les carcasses des animaux considérés comme impurs sont interdits.",
+      "explanation": "Le porc est considéré comme impur dans les prescriptions alimentaires destinées aux Israélites. Le verset suivant interdit de consommer la chair de ces animaux et de toucher leurs carcasses. L’application de ces lois diffère selon les traditions religieuses.",
+      "passages": [
+        {
+          "reference": "Lévitique 11:7-8",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 Vous ne mangerez pas le porc, qui a la corne fendue et le pied fourchu, mais qui ne rumine pas: vous le regarderez comme impur.\n8 Vous ne mangerez pas de leur chair, et vous ne toucherez pas leurs corps morts: vous les regarderez comme impurs.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "context": {
+            "before": "5 Vous ne mangerez pas le daman, qui rumine, mais qui n'a pas la corne fendue: vous le regarderez comme impur.\n6 Vous ne mangerez pas le lièvre, qui rumine, mais qui n'a pas la corne fendue: vous le regarderez comme impur.",
+            "after": "9 Voici les animaux dont vous mangerez parmi tous ceux qui sont dans les eaux. Vous mangerez de tous ceux qui ont des nageoires et des écailles, et qui sont dans les eaux, soit dans les mers, soit dans les rivières.\n10 Mais vous aurez en abomination tous ceux qui n'ont pas des nageoires et des écailles, parmi tout ce qui se meut dans les eaux et tout ce qui est vivant dans les eaux, soit dans les mers, soit dans les rivières."
+          },
+          "originalReference": "Leviticus 11:7-8"
+        }
+      ]
+    }
+  }
+}

@@ -545,7 +545,7 @@ select {
   margin: 0 auto;
   padding: 0 18px;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
 }
 .section-tab {
@@ -579,6 +579,7 @@ select {
 }
 @media (max-width: 520px) {
   .section-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     padding: 0 12px;
     gap: 6px;
   }

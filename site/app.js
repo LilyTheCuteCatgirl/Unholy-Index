@@ -4,16 +4,19 @@ const SECTIONS = {
   ethical_concern: "Ethical concerns",
   contradiction: "Contradictions",
   absurdity: "Absurdities",
+  rule: "Rules",
 };
 const OLD_SECTIONS = {
   ethical: "ethical_concern",
   contradictions: "contradiction",
   absurdities: "absurdity",
+  rules: "rule",
 };
 const INTRO = {
   ethical_concern: "Explore ethically controversial passages.",
   contradiction: "Compare differing accounts and apparent tensions.",
   absurdity: "Explore extraordinary claims and historical or scientific tensions.",
+  rule: "Explore permissions, prohibitions, obligations, and discouraged actions in religious texts.",
 };
 const $ = (id) => document.getElementById(id);
 
@@ -200,13 +203,20 @@ function updateFilters() {
   filters.theme = options(
     $("theme"),
     [
-      ["", tr(themes ? "All themes" : "All types")],
+      ["", tr(themes ? "All themes" : section === "rule" ? "All rule types" : "All types")],
       ...sortLabels(unique(bookEntries.flatMap((e) => e.categories))).map((c) => [c, label(c)]),
     ],
     filters.theme,
   );
 
-  $("theme-label").textContent = tr(themes ? "Theme" : "Type");
+  $("theme-label").textContent = tr(themes ? "Theme" : section === "rule" ? "Rule type" : "Type");
+
+  const showCrowned = Boolean(SECTION_CROWN[section] || current().some((e) => entryCrowns(e).length));
+
+  $("crowned-filter").hidden = !showCrowned;
+
+  if (!showCrowned) filters.crowned = "";
+
   $("crowned").checked = filters.crowned === "1";
 }
 
@@ -381,6 +391,10 @@ const CATEGORY_COLORS = {
   "contextual-error": "#db6262",
   "absurd-claim": "#eb883e",
   "scientific-error": "#57bba0",
+  prohibition: "#e34b45",
+  "not-recommended": "#f29b38",
+  obligation: "#648ecb",
+  permission: "#57bba0",
 };
 
 function overviewCard(items, religion = "", maxCount = 1) {
@@ -404,7 +418,9 @@ function overviewCard(items, religion = "", maxCount = 1) {
   for (const e of items) for (const name of entryCrowns(e)) counts[name]++;
 
   const primary = SECTION_CROWN[section];
-  const names = [primary, ...Object.keys(CROWNS).filter((name) => name !== primary)];
+  const names = primary
+    ? [primary, ...Object.keys(CROWNS).filter((name) => name !== primary)]
+    : Object.keys(CROWNS);
 
   for (const name of names) {
     const count = counts[name];
@@ -786,7 +802,13 @@ function fillEntry(card, e, multi = e.passages.length > 1) {
       el(
         "strong",
         "",
-        tr(e.type === "contradiction" ? "What is the contradiction?" : "Why is this included?"),
+        tr(
+          e.type === "contradiction"
+            ? "What is the contradiction?"
+            : e.type === "rule"
+              ? "What is the rule?"
+              : "Why is this included?",
+        ),
       ),
       el("p", "", explanation ?? description(e)),
     );

@@ -6,7 +6,7 @@
   "required": ["id", "type", "religion", "categories", "description", "passages"],
   "properties": {
     "id": { "$ref": "#/$defs/slug" },
-    "type": { "enum": ["ethical_concern", "contradiction", "absurdity"] },
+    "type": { "enum": ["ethical_concern", "contradiction", "absurdity", "rule"] },
     "religion": { "$ref": "#/$defs/slug" },
     "crowned": { "type": "boolean" },
     "crowns": {
@@ -33,6 +33,16 @@
   },
   "if": { "properties": { "type": { "const": "contradiction" } } },
   "then": { "properties": { "passages": { "minItems": 2 } } },
+  "else": {
+    "if": { "properties": { "type": { "const": "rule" } } },
+    "then": {
+      "properties": {
+        "categories": {
+          "items": { "enum": ["prohibition", "not-recommended", "obligation", "permission"] }
+        }
+      }
+    }
+  },
   "$defs": {
     "nonblank": { "type": "string", "pattern": "\\S" },
     "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-+[a-z0-9]+)*$" },

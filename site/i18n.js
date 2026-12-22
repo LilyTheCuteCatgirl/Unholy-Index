@@ -28,10 +28,13 @@ const FR = {
   "Ethical concerns": "Questions éthiques",
   Contradictions: "Contradictions",
   Absurdities: "Absurdités",
+  Rules: "Règles",
   "All religions": "Toutes les religions",
   "All books": "Tous les livres",
   "All themes": "Tous les thèmes",
   "All types": "Tous les types",
+  "All rule types": "Tous les types de règles",
+  "Rule type": "Type de règle",
   "Search references or keywords...": "Rechercher des références ou des mots-clés…",
   "Search passages": "Rechercher des passages",
   "Open filters": "Ouvrir les filtres",
@@ -52,6 +55,7 @@ const FR = {
   "English fallback": "Contenu en anglais (traduction indisponible)",
   "Translation license": "Licence de traduction",
   "What is the contradiction?": "Quelle est la contradiction ?",
+  "What is the rule?": "Quelle est la règle ?",
   "Why is this included?": "Pourquoi ce passage figure-t-il ici ?",
   "Passage comparisons": "Comparaisons de passages",
   "Open passages": "Voir les passages",
@@ -73,6 +77,8 @@ const FR = {
     "Comparez les récits divergents et les tensions apparentes.",
   "Explore extraordinary claims and historical or scientific tensions.":
     "Explorez les affirmations extraordinaires et les tensions historiques ou scientifiques.",
+  "Explore permissions, prohibitions, obligations, and discouraged actions in religious texts.":
+    "Explorez les autorisations, les interdictions, les obligations et les actes déconseillés dans les textes religieux.",
   footnote:
     "Les descriptions présentent le point de vue éditorial de cet index, pas les convictions des fidèles. Les interprétations et les éditions peuvent différer. Consultez les sources. Les textes enregistrés sont affichés sans requête externe ; les liens ouvrent des sites tiers.",
   Christianity: "Christianisme",
@@ -99,6 +105,10 @@ const FR = {
   "Numerical discrepancies": "Écarts numériques",
 
   // Categories.
+  Prohibition: "Interdiction",
+  "Not recommended": "Déconseillé",
+  Obligation: "Obligation",
+  Permission: "Autorisation",
   "Animal cruelty": "Cruauté envers les animaux",
   "Caste discrimination": "Discrimination liée aux castes",
   "Children rights": "Droits des enfants",

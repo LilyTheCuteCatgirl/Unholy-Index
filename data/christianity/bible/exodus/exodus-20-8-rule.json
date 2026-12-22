@@ -1,0 +1,53 @@
+{
+  "id": "christianity-bible-exodus-20-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The Sabbath day is to be remembered and kept holy.",
+  "explanation": "This commandment requires keeping the Sabbath holy. The following verses describe the seventh day as a day of rest. Christian traditions differ on how this commandment is observed.",
+  "passages": [
+    {
+      "reference": "Exodus 20:8",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 “Remember the Sabbath day, to keep it holy.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "context": {
+        "before": "6 and showing loving kindness to thousands of those who love me and keep my commandments.\n7 “You shall not misuse the name of the LORD your God, for the LORD will not hold him guiltless who misuses his name.",
+        "after": "9 You shall labor six days, and do all your work,\n10 but the seventh day is a Sabbath to the LORD your God. You shall not do any work in it, you, nor your son, nor your daughter, your male servant, nor your female servant, nor your livestock, nor your stranger who is within your gates;"
+      }
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il faut se souvenir du jour du sabbat et le sanctifier.",
+      "explanation": "Ce commandement impose de sanctifier le sabbat. Les versets suivants présentent le septième jour comme un jour de repos. Les traditions chrétiennes diffèrent dans leur manière d’observer ce commandement.",
+      "passages": [
+        {
+          "reference": "Exode 20:8",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Souviens-toi du jour du repos, pour le sanctifier.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "context": {
+            "before": "6 et qui fais miséricorde jusqu'en mille générations à ceux qui m'aiment et qui gardent mes commandements.\n7 Tu ne prendras point le nom de l'Eternel, ton Dieu, en vain; car l'Eternel ne laissera point impuni celui qui prendra son nom en vain.",
+            "after": "9 Tu travailleras six jours, et tu feras tout ton ouvrage.\n10 Mais le septième jour est le jour du repos de l'Eternel, ton Dieu: tu ne feras aucun ouvrage, ni toi, ni ton fils, ni ta fille, ni ton serviteur, ni ta servante, ni ton bétail, ni l'étranger qui est dans tes portes."
+          },
+          "originalReference": "Exodus 20:8"
+        }
+      ]
+    }
+  }
+}
