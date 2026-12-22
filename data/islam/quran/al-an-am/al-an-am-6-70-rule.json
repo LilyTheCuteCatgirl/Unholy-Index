@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-an-am-6-70-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Leave those who take religion as play and distraction and remind them by the revelation.",
+  "passages": [
+    {
+      "reference": "Al-An'am (6:70)",
+      "book": "Al-An'am",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And forsake those who take their religion for a pastime and a jest, and whom the life of the world beguileth. Remind (mankind) hereby lest a soul be destroyed by what it earneth. It hath beside Allah no protecting ally nor intercessor, and though it offer every compensation it will not be accepted from it. Those are they who perish by their own deserts. For them is drink of boiling water and a painful doom, because they disbelieved",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Délaisser ceux qui prennent la religion pour jeu et distraction et rappeler par la révélation.",
+      "passages": [
+        {
+          "reference": "Le bétail (6:70)",
+          "book": "Le bétail",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Laisse ceux qui prennent leur religion pour jeu et amusement, et qui sont séduits par la vie sur terre. Et rappelle par ceci (le Coran) pour qu'une âme ne s'expose pas à sa perte selon ce qu'elle aura acquis, elle n'aura en dehors d'Allah, ni allié ni intercesseur. Et quelle que soit la compensation qu'elle offrirait, elle ne sera pas acceptée d'elle. Ceux-là se sont abandonnés à leur perdition à cause de ce qu'ils ont acquis. Leur breuvage sera l'eau bouillante et ils auront un châtiment douloureux, pour avoir mécru.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/6:70",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-An'am (6:70)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-psalms-15-1-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "The psalm describes upright conduct, truthfulness, avoiding slander, refusing interest and bribes.",
+  "passages": [
+    {
+      "reference": "Psalms 15:1-5",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 A Psalm by David. LORD, who shall dwell in your sanctuary? Who shall live on your holy hill?\n2 He who walks blamelessly and does what is right, and speaks truth in his heart;\n3 he who doesn’t slander with his tongue, nor does evil to his friend, nor casts slurs against his fellow man;\n4 in whose eyes a vile man is despised, but who honors those who fear the LORD; he who keeps an oath even when it hurts, and doesn’t change;\n5 he who doesn’t lend out his money for usury, nor take a bribe against the innocent. He who does these things shall never be shaken.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ps.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le psaume décrit la droiture, la vérité, le refus de la calomnie, de l’intérêt et des présents corrupteurs.",
+      "passages": [
+        {
+          "reference": "Psaumes 15:1-5",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Psaume de David. O Eternel! qui séjournera dans ta tente? Qui demeurera sur ta montagne sainte? -\n2 Celui qui marche dans l'intégrité, qui pratique la justice Et qui dit la vérité selon son coeur.\n3 Il ne calomnie point avec sa langue, Il ne fait point de mal à son semblable, Et il ne jette point l'opprobre sur son prochain.\n4 Il regarde avec dédain celui qui est méprisable, Mais il honore ceux qui craignent l'Eternel; Il ne se rétracte point, s'il fait un serment à son préjudice.\n5 Il n'exige point d'intérêt de son argent, Et il n'accepte point de don contre l'innocent. Celui qui se conduit ainsi ne chancelle jamais.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ps.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Psalms 15:1-5"
+        }
+      ]
+    }
+  }
+}

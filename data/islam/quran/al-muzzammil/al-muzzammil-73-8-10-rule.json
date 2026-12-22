@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-muzzammil-73-8-10-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Remember the Lord's name, devote oneself to him and endure what is said, departing graciously.",
+  "passages": [
+    {
+      "reference": "Al-Muzzammil (73:8-10)",
+      "book": "Al-Muzzammil",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "8 So remember the name of thy Lord and devote thyself with a complete devotion\n9 Lord of the East and the West; there is no Allah save Him; so choose thou Him alone for thy defender\n10 And bear with patience what they utter, and part from them with a fair leave-taking",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Invoquer le nom du Seigneur, se consacrer à Lui et supporter les paroles en s’éloignant convenablement.",
+      "passages": [
+        {
+          "reference": "L’enveloppé (73:8-10)",
+          "book": "L’enveloppé",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "8 Et rappelle-toi le nom de ton Seigneur et consacre-toi totalement à Lui,\n9 le Seigneur du Levant et du Couchant. Il n'y a point de divinité à part Lui. Prends-Le donc comme Protecteur.\n10 Et endure ce qu'ils disent; et écarte-toi d'eux d'une façon convenable.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/73:8",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Muzzammil (73:8-10)"
+        }
+      ]
+    }
+  }
+}

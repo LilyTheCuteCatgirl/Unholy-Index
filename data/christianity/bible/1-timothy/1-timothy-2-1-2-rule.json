@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-timothy-2-1-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Make petitions, prayers, intercessions and thanksgivings for everyone, including rulers.",
+  "passages": [
+    {
+      "reference": "1 Timothy 2:1-2",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 I exhort therefore, first of all, that petitions, prayers, intercessions, and givings of thanks be made for all men,\n2 for kings and all who are in high places, that we may lead a tranquil and quiet life in all godliness and reverence.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Faire des prières, supplications, intercessions et actions de grâces pour tous, y compris les dirigeants.",
+      "passages": [
+        {
+          "reference": "1 Timothée 2:1-2",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 J'exhorte donc, avant toutes choses, à faire des prières, des supplications, des requêtes, des actions de grâces, pour tous les hommes,\n2 pour les rois et pour tous ceux qui sont élevés en dignité, afin que nous menions une vie paisible et tranquille, en toute piété et honnêteté.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Timothy 2:1-2"
+        }
+      ]
+    }
+  }
+}

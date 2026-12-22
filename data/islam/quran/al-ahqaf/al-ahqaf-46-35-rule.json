@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-ahqaf-46-35-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Be patient as the firmly resolved messengers were patient and do not hasten punishment for others.",
+  "passages": [
+    {
+      "reference": "Al-Ahqaf (46:35)",
+      "book": "Al-Ahqaf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Then have patience (O Muhammad) even as the stout of heart among the messengers (of old) had patience, and seek not to hasten on (the doom) for them. On the day when they see that which they are promised (it will seem to them) as though they had tarried but an hour of daylight. A clear message. Shall any be destroyed save evil-living folk",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Patienter comme les messagers doués de résolution et ne pas hâter le châtiment pour les autres.",
+      "passages": [
+        {
+          "reference": "Alahkaf (46:35)",
+          "book": "Alahkaf",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Endure (Muhammad) donc, comme ont enduré les messagers doués de fermeté; et ne te montre pas trop pressé de les voir subir [leur châtiment]. Le jour où ils verront ce qui leur est promis, il leur semblera qu'ils n'étaient restés [sur terre] qu'une heure d'un jour. Voilà une communication. Qui sera donc anéanti sinon les gens pervers?",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/46:35",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Ahqaf (46:35)"
+        }
+      ]
+    }
+  }
+}

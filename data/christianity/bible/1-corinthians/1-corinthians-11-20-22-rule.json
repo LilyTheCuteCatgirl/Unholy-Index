@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-11-20-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Eating one's own supper ahead of others during the assembly is rebuked.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 11:20-22",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20 When therefore you assemble yourselves together, it is not the Lord’s supper that you eat.\n21 For in your eating each one takes his own supper first. One is hungry, and another is drunken.\n22 What, don’t you have houses to eat and to drink in? Or do you despise God’s assembly and put them to shame who don’t have enough? What shall I tell you? Shall I praise you? In this I don’t praise you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prendre son propre repas avant les autres dans l’assemblée est réprimandé.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 11:20-22",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20 Lors donc que vous vous réunissez, ce n'est pas pour manger le repas du Seigneur;\n21 car, quand on se met à table, chacun commence par prendre son propre repas, et l'un a faim, tandis que l'autre est ivre.\n22 N'avez-vous pas des maisons pour y manger et boire? Ou méprisez-vous l'Eglise de Dieu, et faites-vous honte à ceux qui n'ont rien? Que vous dirai-je? Vous louerai-je? En cela je ne vous loue point.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 11:20-22"
+        }
+      ]
+    }
+  }
+}

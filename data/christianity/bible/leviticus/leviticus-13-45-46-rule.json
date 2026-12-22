@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-13-45-46-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "A person with the stated skin disease must wear torn clothes, cover the upper lip and live outside the camp.",
+  "passages": [
+    {
+      "reference": "Leviticus 13:45-46",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "45 “The leper in whom the plague is shall wear torn clothes, and the hair of his head shall hang loose. He shall cover his upper lip, and shall cry, ‘Unclean! Unclean!’\n46 All the days in which the plague is in him he shall be unclean. He is unclean. He shall dwell alone. His dwelling shall be outside of the camp.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une personne atteinte de l’affection cutanée indiquée doit porter des vêtements déchirés, se couvrir la barbe et habiter hors du camp.",
+      "passages": [
+        {
+          "reference": "Lévitique 13:45-46",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "45 Le lépreux, atteint de la plaie, portera ses vêtements déchirés, et aura la tête nue; il se couvrira la barbe, et criera: Impur! Impur!\n46 Aussi longtemps qu'il aura la plaie, il sera impur: il est impur. Il habitera seul; sa demeure sera hors du camp.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 13:45-46"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-genesis-17-10-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Circumcise every male under the stated covenant, including the eight-day-old and those born or bought in the household.",
+  "passages": [
+    {
+      "reference": "Genesis 17:10-14",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 This is my covenant, which you shall keep, between me and you and your offspring after you. Every male among you shall be circumcised.\n11 You shall be circumcised in the flesh of your foreskin. It will be a token of the covenant between me and you.\n12 He who is eight days old shall be circumcised among you, every male throughout your generations, he who is born in the house, or bought with money from any foreigner who is not of your offspring.\n13 He who is born in your house, and he who is bought with your money, must be circumcised. My covenant shall be in your flesh for an everlasting covenant.\n14 The uncircumcised male who is not circumcised in the flesh of his foreskin, that soul shall be cut off from his people. He has broken my covenant.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Circoncire tout mâle selon l’alliance indiquée, y compris les enfants de huit jours et ceux qui sont nés ou achetés dans la maison.",
+      "passages": [
+        {
+          "reference": "Genèse 17:10-14",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 C'est ici mon alliance, que vous garderez entre moi et vous, et ta postérité après toi: tout mâle parmi vous sera circoncis.\n11 Vous vous circoncirez; et ce sera un signe d'alliance entre moi et vous.\n12 A l'âge de huit jours, tout mâle parmi vous sera circoncis, selon vos générations, qu'il soit né dans la maison, ou qu'il soit acquis à prix d'argent de tout fils d'étranger, sans appartenir à ta race.\n13 On devra circoncire celui qui est né dans la maison et celui qui est acquis à prix d'argent; et mon alliance sera dans votre chair une alliance perpétuelle.\n14 Un mâle incirconcis, qui n'aura pas été circoncis dans sa chair, sera exterminé du milieu de son peuple: il aura violé mon alliance.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Genesis 17:10-14"
+        }
+      ]
+    }
+  }
+}

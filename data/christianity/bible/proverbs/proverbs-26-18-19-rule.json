@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-26-18-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Deceiving a neighbor and claiming it was a joke is compared to dangerous conduct.",
+  "passages": [
+    {
+      "reference": "Proverbs 26:18-19",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18 Like a madman who shoots torches, arrows, and death,\n19 is the man who deceives his neighbor and says, “Am I not joking?”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Tromper son prochain puis prétendre plaisanter est comparé à une conduite dangereuse.",
+      "passages": [
+        {
+          "reference": "Proverbes 26:18-19",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18 Comme un furieux qui lance des flammes, Des flèches et la mort,\n19 Ainsi est un homme qui trompe son prochain, Et qui dit: N'était-ce pas pour plaisanter?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 26:18-19"
+        }
+      ]
+    }
+  }
+}

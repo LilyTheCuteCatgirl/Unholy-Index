@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-genesis-9-3-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Moving creatures may be eaten, but flesh with its lifeblood must not be eaten.",
+  "passages": [
+    {
+      "reference": "Genesis 9:3-4",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 Every moving thing that lives will be food for you. As I gave you the green herb, I have given everything to you.\n4 But flesh with its life, that is, its blood, you shall not eat.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les êtres vivants peuvent être mangés, mais la chair avec son sang ne doit pas être consommée.",
+      "passages": [
+        {
+          "reference": "Genèse 9:3-4",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Tout ce qui se meut et qui a vie vous servira de nourriture: je vous donne tout cela comme l'herbe verte.\n4 Seulement, vous ne mangerez point de chair avec son âme, avec son sang.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Genesis 9:3-4"
+        }
+      ]
+    }
+  }
+}

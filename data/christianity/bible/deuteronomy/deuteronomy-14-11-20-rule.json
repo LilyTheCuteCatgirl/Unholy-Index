@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-14-11-20-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Clean birds may be eaten; the listed birds and winged swarming creatures are forbidden.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 14:11-20",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 Of all clean birds you may eat.\n12 But these are they of which you shall not eat: the eagle, the vulture, the osprey,\n13 the red kite, the falcon, the kite of any kind,\n14 every raven of any kind,\n15 the ostrich, the owl, the seagull, the hawk of any kind,\n16 the little owl, the great owl, the horned owl,\n17 the pelican, the vulture, the cormorant,\n18 the stork, the heron after its kind, the hoopoe, and the bat.\n19 All winged creeping things are unclean to you. They shall not be eaten.\n20 Of all clean birds you may eat.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les oiseaux purs peuvent être mangés ; les oiseaux et insectes ailés énumérés sont interdits.",
+      "passages": [
+        {
+          "reference": "Deutéronome 14:11-20",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Vous mangerez tout oiseau pur.\n12 Mais voici ceux dont vous ne mangerez pas: l'aigle, l'orfraie et l'aigle de mer;\n13 le milan, l'autour, le vautour et ce qui est de son espèce;\n14 le corbeau et toutes ses espèces;\n15 l'autruche, le hibou, la mouette, l'épervier et ce qui est de son espèce;\n16 le chat-huant, la chouette et le cygne;\n17 le pélican, le cormoran et le plongeon;\n18 la cigogne, le héron et ce qui est de son espèce, la huppe et la chauve-souris.\n19 Vous regarderez comme impur tout reptile qui vole: on n'en mangera point.\n20 Vous mangerez tout oiseau pur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 14:11-20"
+        }
+      ]
+    }
+  }
+}

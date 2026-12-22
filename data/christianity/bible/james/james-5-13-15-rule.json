@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-james-5-13-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Those suffering should pray, the cheerful sing, and the sick call the elders for the stated prayer and anointing.",
+  "passages": [
+    {
+      "reference": "James 5:13-15",
+      "book": "James",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 Is any among you suffering? Let him pray. Is any cheerful? Let him sing praises.\n14 Is any among you sick? Let him call for the elders of the assembly, and let them pray over him, anointing him with oil in the name of the Lord;\n15 and the prayer of faith will heal him who is sick, and the Lord will raise him up. If he has committed sins, he will be forgiven.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jas.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ceux qui souffrent doivent prier, ceux qui sont joyeux chanter, et les malades appeler les anciens pour la prière et l’onction indiquées.",
+      "passages": [
+        {
+          "reference": "Jacques 5:13-15",
+          "book": "Jacques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Quelqu'un parmi vous est-il dans la souffrance? Qu'il prie. Quelqu'un est-il dans la joie? Qu'il chante des cantiques.\n14 Quelqu'un parmi vous est-il malade? Qu'il appelle les anciens de l'Eglise, et que les anciens prient pour lui, en l'oignant d'huile au nom du Seigneur;\n15 la prière de la foi sauvera le malade, et le Seigneur le relèvera; et s'il a commis des péchés, il lui sera pardonné.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jas.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "James 5:13-15"
+        }
+      ]
+    }
+  }
+}

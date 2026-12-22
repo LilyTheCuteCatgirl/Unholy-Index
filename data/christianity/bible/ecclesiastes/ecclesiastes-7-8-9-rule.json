@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ecclesiastes-7-8-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "not-recommended"],
+  "description": "Patience is preferred to pride; do not be quick to anger.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 7:8-9",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 Better is the end of a thing than its beginning. The patient in spirit is better than the proud in spirit.\n9 Don’t be hasty in your spirit to be angry, for anger rests in the bosom of fools.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La patience est préférée à l’orgueil ; ne pas se hâter de se mettre en colère.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 7:8-9",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Mieux vaut la fin d'une chose que son commencement; mieux vaut un esprit patient qu'un esprit hautain.\n9 Ne te hâte pas en ton esprit de t'irriter, car l'irritation repose dans le sein des insensés.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ecclesiastes 7:8-9"
+        }
+      ]
+    }
+  }
+}

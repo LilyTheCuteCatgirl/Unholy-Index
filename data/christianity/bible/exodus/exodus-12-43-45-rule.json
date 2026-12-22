@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-12-43-45-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "A foreigner or hired servant may not eat the Passover; a purchased servant may eat after circumcision.",
+  "passages": [
+    {
+      "reference": "Exodus 12:43-45",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "43 The LORD said to Moses and Aaron, “This is the ordinance of the Passover. No foreigner shall eat of it,\n44 but every man’s servant who is bought for money, when you have circumcised him, then shall he eat of it.\n45 A foreigner and a hired servant shall not eat of it.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’étranger ou le mercenaire ne peut manger la Pâque ; le serviteur acheté peut en manger après circoncision.",
+      "passages": [
+        {
+          "reference": "Exode 12:43-45",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "43 L'Eternel dit à Moïse et à Aaron: Voici une ordonnance au sujet de la Pâque: Aucun étranger n'en mangera.\n44 Tu circonciras tout esclave acquis à prix d'argent; alors il en mangera.\n45 L'habitant et le mercenaire n'en mangeront point.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 12:43-45"
+        }
+      ]
+    }
+  }
+}

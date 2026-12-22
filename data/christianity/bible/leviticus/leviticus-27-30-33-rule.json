@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-27-30-33-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "The tithes described are holy to the LORD; redeeming part of the produce tithe requires an added fifth, and livestock tithes must not be substituted.",
+  "passages": [
+    {
+      "reference": "Leviticus 27:30-33",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "30 “‘All the tithe of the land, whether of the seed of the land or of the fruit of the trees, is the LORD’s. It is holy to the LORD.\n31 If a man redeems anything of his tithe, he shall add a fifth part to it.\n32 All the tithe of the herds or the flocks, whatever passes under the rod, the tenth shall be holy to the LORD.\n33 He shall not examine whether it is good or bad, neither shall he exchange it. If he exchanges it at all, then both it and that for which it is exchanged shall be holy. It shall not be redeemed.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les dîmes décrites sont consacrées à l’Éternel ; le rachat d’une partie de la dîme des produits exige un cinquième supplémentaire, et les animaux de la dîme ne doivent pas être remplacés.",
+      "passages": [
+        {
+          "reference": "Lévitique 27:30-33",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "30 Toute dîme de la terre, soit des récoltes de la terre, soit du fruit des arbres, appartient à l'Eternel; c'est une chose consacrée à l'Eternel.\n31 Si quelqu'un veut racheter quelque chose de sa dîme, il y ajoutera un cinquième.\n32 Toute dîme de gros et de menu bétail, de tout ce qui passe sous la houlette, sera une dîme consacrée à l'Eternel.\n33 On n'examinera point si l'animal est bon ou mauvais, et l'on ne fera point d'échange; si l'on remplace un animal par un autre, ils seront l'un et l'autre chose sainte, et ne pourront être rachetés.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 27:30-33"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-a-raf-7-26-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended"],
+  "description": "Clothing that covers nakedness and provides adornment is mentioned; the garment of piety is described as better.",
+  "passages": [
+    {
+      "reference": "Al-A'raf (7:26)",
+      "book": "Al-A'raf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O Children of Adam! We have revealed unto you raiment to conceal your shame, and splendid vesture, but the raiment of restraint from evil, that is best. This is of the revelations of Allah, that they may remember",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le vêtement qui couvre la nudité et sert de parure est mentionné ; le vêtement de piété est présenté comme meilleur.",
+      "passages": [
+        {
+          "reference": "El-araf (7:26)",
+          "book": "El-araf",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O enfants d'Adam! Nous avons fait descendre sur vous un vêtement pour cacher vos nudités, ainsi que des parures. - Mais le vêtement de la piété voilà qui est meilleur - C'est un des signes (de la puissance) d'Allah. Afin qu'ils se rappellent.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/7:26",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-A'raf (7:26)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-anfal-8-72-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "The verse states mutual protection and assistance duties, with an exception concerning peoples bound by treaty.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:72)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! those who believed and left their homes and strove with their wealth and their lives for the cause of Allah, and those who took them in and helped them: these are protecting friends one of another. And those who believed but did not leave their homes, ye have no duty to protect them till they leave their homes; but if they seek help from you in the matter of religion then it is your duty to help (them) except against a folk between whom and you there is a treaty. Allah is Seer of what ye do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le verset énonce des devoirs mutuels de protection et d’assistance, avec une exception concernant les peuples liés par un traité.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:72)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ceux qui ont cru, émigré et lutté de leurs biens et de leurs personnes dans le sentier d'Allah, ainsi que ceux qui leur ont donné refuge et secours, ceux-là sont alliés les uns des autres. Quant à ceux qui ont cru et n'ont pas émigré, vous ne serez pas liés à eux, jusqu'à ce qu'ils émigrent. Et s'ils vous demandent secours au nom de la religion, à vous alors de leur porter secours, mais pas contre un peuple auquel vous êtes liés par un pacte. Et Allah observe bien ce que vous œuvrez.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/8:72",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Anfal (8:72)"
+        }
+      ]
+    }
+  }
+}

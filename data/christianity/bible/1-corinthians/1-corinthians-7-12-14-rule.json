@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-7-12-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "A believer must not divorce an unbelieving spouse who is willing to live with them.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 7:12-14",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 But to the rest I—not the Lord—say, if any brother has an unbelieving wife, and she is content to live with him, let him not leave her.\n13 The woman who has an unbelieving husband, and he is content to live with her, let her not leave her husband.\n14 For the unbelieving husband is sanctified in the wife, and the unbelieving wife is sanctified in the husband. Otherwise your children would be unclean, but now they are holy.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un croyant ne doit pas répudier son conjoint non croyant qui consent à vivre avec lui.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 7:12-14",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Aux autres, ce n'est pas le Seigneur, c'est moi qui dis: Si un frère a une femme non-croyante, et qu'elle consente à habiter avec lui, qu'il ne la répudie point;\n13 et si une femme a un mari non-croyant, et qu'il consente à habiter avec elle, qu'elle ne répudie point son mari.\n14 Car le mari non-croyant est sanctifié par la femme, et la femme non-croyante est sanctifiée par le frère; autrement, vos enfants seraient impurs, tandis que maintenant ils sont saints.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 7:12-14"
+        }
+      ]
+    }
+  }
+}

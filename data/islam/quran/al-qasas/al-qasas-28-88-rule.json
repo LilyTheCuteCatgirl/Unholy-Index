@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-qasas-28-88-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not invoke another deity alongside Allah.",
+  "passages": [
+    {
+      "reference": "Al-Qasas (28:88)",
+      "book": "Al-Qasas",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And cry not unto any other god along with Allah. There is no Allah save Him. Everything will perish save His countenance. His is the command, and unto Him ye will be brought back",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas invoquer une autre divinité avec Allah.",
+      "passages": [
+        {
+          "reference": "L’histoire ou les aventures (28:88)",
+          "book": "L’histoire ou les aventures",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et n'invoque nulle autre divinité avec Allah. Point de divinité à part Lui. Tout doit périr, sauf Son Visage. A Lui appartient le jugement; et vers Lui vous serez ramenés.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/28:88",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Qasas (28:88)"
+        }
+      ]
+    }
+  }
+}

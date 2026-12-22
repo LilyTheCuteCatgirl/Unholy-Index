@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-james-2-12-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Speak and act as those judged by the law of liberty; mercy is praised over judgment.",
+  "passages": [
+    {
+      "reference": "James 2:12-13",
+      "book": "James",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 So speak and so do as men who are to be judged by the law of freedom.\n13 For judgment is without mercy to him who has shown no mercy. Mercy triumphs over judgment.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jas.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Parler et agir comme devant être jugé par la loi de liberté ; la miséricorde est préférée au jugement.",
+      "passages": [
+        {
+          "reference": "Jacques 2:12-13",
+          "book": "Jacques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Parlez et agissez comme devant être jugés par une loi de liberté,\n13 car le jugement est sans miséricorde pour qui n'a pas fait miséricorde. La miséricorde triomphe du jugement.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jas.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "James 2:12-13"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-timothy-1-3-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not teach different doctrines or give attention to fables and endless genealogies.",
+  "passages": [
+    {
+      "reference": "1 Timothy 1:3-4",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 As I urged you when I was going into Macedonia, stay at Ephesus that you might command certain men not to teach a different doctrine,\n4 and not to pay attention to myths and endless genealogies, which cause disputes rather than God’s stewardship, which is in faith.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas enseigner d’autres doctrines ni s’attacher aux fables et aux généalogies sans fin.",
+      "passages": [
+        {
+          "reference": "1 Timothée 1:3-4",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Je te rappelle l'exhortation que je te fis, à mon départ pour la Macédoine, lorsque je t'engageai à rester à Ephèse, afin de recommander à certaines personnes de ne pas enseigner d'autres doctrines,\n4 et de ne pas s'attacher à des fables et à des généalogies sans fin, qui produisent des discussions plutôt qu'elles n'avancent l'oeuvre de Dieu dans la foi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Timothy 1:3-4"
+        }
+      ]
+    }
+  }
+}

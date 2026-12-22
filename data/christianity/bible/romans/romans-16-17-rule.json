@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-16-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Watch for those causing divisions contrary to the teaching and turn away from them.",
+  "passages": [
+    {
+      "reference": "Romans 16:17",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 Now I beg you, brothers, look out for those who are causing the divisions and occasions of stumbling, contrary to the doctrine which you learned, and turn away from them.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prendre garde à ceux qui causent des divisions opposées à l’enseignement et s’éloigner d’eux.",
+      "passages": [
+        {
+          "reference": "Romains 16:17",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Je vous exhorte, frères, à prendre garde à ceux qui causent des divisions et des scandales, au préjudice de l'enseignement que vous avez reçu. Eloignez-vous d'eux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 16:17"
+        }
+      ]
+    }
+  }
+}

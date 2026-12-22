@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-ma-idah-5-33-34-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "The text specifies penalties for the described warfare and corruption and excepts those who repent before capture.",
+  "passages": [
+    {
+      "reference": "Al-Ma'idah (5:33-34)",
+      "book": "Al-Ma'idah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "33 The only reward of those who make war upon Allah and His messenger and strive after corruption in the land will be that they will be killed or crucified, or have their hands and feet on alternate sides cut off, or will be expelled out of the land. Such will be their degradation in the world, and in the Hereafter theirs will be an awful doom\n34 Save those who repent before ye overpower them. For know that Allah is Forgiving, Merciful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte précise les peines pour la guerre et la corruption décrites et prévoit une exception pour ceux qui se repentent avant leur capture.",
+      "passages": [
+        {
+          "reference": "La Table (5:33-34)",
+          "book": "La Table",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "33 La récompense de ceux qui font la guerre contre Allah et Son messager, et qui s'efforcent de semer la corruption sur la terre, c'est qu'ils soient tués, ou crucifiés, ou que soient coupées leur main et leur jambe opposées, ou qu'ils soient expulsés du pays. Ce sera pour eux l'ignominie ici-bas; et dans l'au-delà, il y aura pour eux un énorme châtiment,\n34 excepté ceux qui se sont repentis avant de tomber en votre pouvoir: sachez qu'alors, Allah est Pardonneur et Miséricordieux.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/5:33",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Ma'idah (5:33-34)"
+        }
+      ]
+    }
+  }
+}

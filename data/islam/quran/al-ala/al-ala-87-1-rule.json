@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-ala-87-1-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Glorify the name of the Most High Lord.",
+  "passages": [
+    {
+      "reference": "Al-Ala (87:1)",
+      "book": "Al-Ala",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Praise the name of thy Lord the Most High",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Glorifier le nom du Seigneur Très-Haut.",
+      "passages": [
+        {
+          "reference": "Le très-haut (87:1)",
+          "book": "Le très-haut",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Glorifie le nom de ton Seigneur, le Très Haut,",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/87:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Ala (87:1)"
+        }
+      ]
+    }
+  }
+}

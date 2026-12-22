@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-23-24-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Observe a rest and holy assembly with trumpet blasts on the first day of the seventh month; do no ordinary work.",
+  "passages": [
+    {
+      "reference": "Leviticus 23:24-25",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24 “Speak to the children of Israel, saying, ‘In the seventh month, on the first day of the month, there shall be a solemn rest for you, a memorial of blowing of trumpets, a holy convocation.\n25 You shall do no regular work. You shall offer an offering made by fire to the LORD.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Observer un repos et une assemblée sainte annoncée par des sonneries le premier jour du septième mois ; ne faire aucun travail ordinaire.",
+      "passages": [
+        {
+          "reference": "Lévitique 23:24-25",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24 Parle aux enfants d'Israël, et dis: Le septième mois, le premier jour du mois, vous aurez un jour de repos, publié au son des trompettes, et une sainte convocation.\n25 Vous ne ferez aucune oeuvre servile, et vous offrirez à l'Eternel des sacrifices consumés par le feu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 23:24-25"
+        }
+      ]
+    }
+  }
+}

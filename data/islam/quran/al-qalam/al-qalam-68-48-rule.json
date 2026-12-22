@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-qalam-68-48-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Wait patiently for the Lord's judgment and do not be like the companion of the fish as described.",
+  "passages": [
+    {
+      "reference": "Al-Qalam (68:48)",
+      "book": "Al-Qalam",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "But wait thou for thy Lord's decree, and be not like him of the fish, who cried out in despair",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Patienter jusqu’au jugement du Seigneur et ne pas être comme l’homme au poisson selon le passage.",
+      "passages": [
+        {
+          "reference": "La plume (68:48)",
+          "book": "La plume",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Endure avec patience la sentence de ton Seigneur, et ne sois pas comme l'homme au Poisson [Jonas] qui appela (Allah) dans sa grande angoisse.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/68:48",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Qalam (68:48)"
+        }
+      ]
+    }
+  }
+}

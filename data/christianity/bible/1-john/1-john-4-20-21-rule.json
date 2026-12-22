@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-john-4-20-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "One who loves God must also love their brother; claiming love for God while hating a brother is condemned.",
+  "passages": [
+    {
+      "reference": "1 John 4:20-21",
+      "book": "1 John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20 If a man says, “I love God,” and hates his brother, he is a liar; for he who doesn’t love his brother whom he has seen, how can he love God whom he has not seen?\n21 This commandment we have from him, that he who loves God should also love his brother.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Celui qui aime Dieu doit aussi aimer son frère ; prétendre aimer Dieu tout en haïssant son frère est condamné.",
+      "passages": [
+        {
+          "reference": "1 Jean 4:20-21",
+          "book": "1 Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20 Si quelqu'un dit: J'aime Dieu, et qu'il haïsse son frère, c'est un menteur; car celui qui n'aime pas son frère qu'il voit, comment peut-il aimer Dieu qu'il ne voit pas?\n21 Et nous avons de lui ce commandement: que celui qui aime Dieu aime aussi son frère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 John 4:20-21"
+        }
+      ]
+    }
+  }
+}

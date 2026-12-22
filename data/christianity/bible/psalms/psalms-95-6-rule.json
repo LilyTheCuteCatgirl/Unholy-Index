@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-psalms-95-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Bow down and kneel before the LORD.",
+  "passages": [
+    {
+      "reference": "Psalms 95:6",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 Oh come, let’s worship and bow down. Let’s kneel before the LORD, our Maker,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ps.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se prosterner et s’agenouiller devant l’Éternel.",
+      "passages": [
+        {
+          "reference": "Psaumes 95:6",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Venez, prosternons-nous et humilions-nous, Fléchissons le genou devant l'Eternel, notre créateur!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ps.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Psalms 95:6"
+        }
+      ]
+    }
+  }
+}

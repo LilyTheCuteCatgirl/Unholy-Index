@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-21-28-29-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Kill an ox that gores a person to death and do not eat its flesh; a previously warned owner faces the stated penalty.",
+  "passages": [
+    {
+      "reference": "Exodus 21:28-29",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "28 “If a bull gores a man or a woman to death, the bull shall surely be stoned, and its meat shall not be eaten; but the owner of the bull shall not be held responsible.\n29 But if the bull had a habit of goring in the past, and this has been testified to its owner, and he has not kept it in, but it has killed a man or a woman, the bull shall be stoned, and its owner shall also be put to death.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Mettre à mort le bœuf qui encorne mortellement une personne et ne pas en manger la chair ; le propriétaire averti encourt la peine indiquée.",
+      "passages": [
+        {
+          "reference": "Exode 21:28-29",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "28 Si un boeuf frappe de ses cornes un homme ou une femme, et que la mort en soit la suite, le boeuf sera lapidé, sa chair ne sera point mangée, et le maître du boeuf ne sera point puni.\n29 Mais si le boeuf était auparavant sujet à frapper, et qu'on en ait averti le maître, qui ne l'a point surveillé, le boeuf sera lapidé, dans le cas où il tuerait un homme ou une femme, et son maître sera puni de mort.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 21:28-29"
+        }
+      ]
+    }
+  }
+}

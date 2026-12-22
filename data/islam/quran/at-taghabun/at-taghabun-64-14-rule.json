@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-at-taghabun-64-14-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "not-recommended"],
+  "description": "Believers are warned that some spouses and children may be enemies; pardoning and forgiving are praised.",
+  "passages": [
+    {
+      "reference": "At-Taghabun (64:14)",
+      "book": "At-Taghabun",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Lo! among your wives and your children there are enemies for you, therefor beware of them. And if ye efface and overlook and forgive, then lo! Allah is Forgiving, Merciful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les croyants sont avertis que certains époux et enfants peuvent être des ennemis ; pardonner et absoudre sont valorisés.",
+      "passages": [
+        {
+          "reference": "Déception mutuelle (64:14)",
+          "book": "Déception mutuelle",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui avez cru, vous avez de vos épouses et de vos enfants un ennemi [une tentation]. Prenez-y garde donc. Mais si vous [les] excusez, passez sur [leurs] fautes et [leur] pardonnez, sachez qu'Allah est Pardonneur, Très Miséricordieux.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/64:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "At-Taghabun (64:14)"
+        }
+      ]
+    }
+  }
+}

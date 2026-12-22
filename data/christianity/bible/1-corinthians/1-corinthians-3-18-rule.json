@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-3-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not deceive oneself; one who thinks himself wise is told to become a fool to become wise.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 3:18",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18 Let no one deceive himself. If anyone thinks that he is wise among you in this world, let him become a fool that he may become wise.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se tromper soi-même ; celui qui se croit sage est invité à devenir fou pour devenir sage.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 3:18",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18 Que nul ne s'abuse lui-même: si quelqu'un parmi vous pense être sage selon ce siècle, qu'il devienne fou, afin de devenir sage.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 3:18"
+        }
+      ]
+    }
+  }
+}

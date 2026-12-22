@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-20-19-20-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "During a siege, do not destroy food-producing trees; other trees may be used under the stated conditions.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 20:19-20",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 When you shall besiege a city a long time, in making war against it to take it, you shall not destroy its trees by wielding an ax against them; for you may eat of them. You shall not cut them down, for is the tree of the field man, that it should be besieged by you?\n20 Only the trees that you know are not trees for food, you shall destroy and cut them down. You shall build bulwarks against the city that makes war with you, until it falls.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Lors d’un siège, ne pas détruire les arbres nourriciers ; les autres arbres peuvent être utilisés aux conditions indiquées.",
+      "passages": [
+        {
+          "reference": "Deutéronome 20:19-20",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Si tu fais un long siège pour t'emparer d'une ville avec laquelle tu es en guerre, tu ne détruiras point les arbres en y portant la hache, tu t'en nourriras et tu ne les abattras point; car l'arbre des champs est-il un homme pour être assiégé par toi?\n20 Mais tu pourras détruire et abattre les arbres que tu sauras ne pas être des arbres servant à la nourriture, et en construire des retranchements contre la ville qui te fait la guerre, jusqu'à ce qu'elle succombe.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 20:19-20"
+        }
+      ]
+    }
+  }
+}

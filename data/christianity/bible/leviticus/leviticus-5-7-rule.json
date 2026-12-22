@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-5-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "One unable to afford a lamb may bring the specified two birds as offerings.",
+  "passages": [
+    {
+      "reference": "Leviticus 5:7",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 “‘If he can’t afford a lamb, then he shall bring his trespass offering for that in which he has sinned, two turtledoves, or two young pigeons, to the LORD; one for a sin offering, and the other for a burnt offering.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Celui qui ne peut se procurer un agneau peut apporter les deux oiseaux prescrits en offrande.",
+      "passages": [
+        {
+          "reference": "Lévitique 5:7",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 S'il n'a pas de quoi se procurer une brebis ou une chèvre, il offrira en sacrifice de culpabilité à l'Eternel pour son péché deux tourterelles ou deux jeunes pigeons, l'un comme victime expiatoire, l'autre comme holocauste.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 5:7"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-16-13-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Celebrate the feast of booths for seven days and rejoice with the listed household and community members.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 16:13-15",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 You shall keep the feast of booths seven days, after you have gathered in from your threshing floor and from your wine press.\n14 You shall rejoice in your feast, you, your son, your daughter, your male servant, your female servant, the Levite, the foreigner, the fatherless, and the widow who are within your gates.\n15 You shall keep a feast to the LORD your God seven days in the place which the LORD chooses, because the LORD your God will bless you in all your increase and in all the work of your hands, and you shall be altogether joyful.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Célébrer la fête des tabernacles pendant sept jours et se réjouir avec les membres du foyer et de la communauté énumérés.",
+      "passages": [
+        {
+          "reference": "Deutéronome 16:13-15",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Tu célébreras la fête des tabernacles pendant sept jours, quand tu recueilleras le produit de ton aire et de ton pressoir.\n14 Tu te réjouiras à cette fête, toi, ton fils et ta fille, ton serviteur et ta servante, et le Lévite, l'étranger, l'orphelin et la veuve qui seront dans tes portes.\n15 Tu célébreras la fête pendant sept jours en l'honneur de l'Eternel, ton Dieu, dans le lieu que choisira l'Eternel; car l'Eternel, ton Dieu, te bénira dans toutes tes récoltes et dans tout le travail de tes mains, et tu te livreras entièrement à la joie.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 16:13-15"
+        }
+      ]
+    }
+  }
+}

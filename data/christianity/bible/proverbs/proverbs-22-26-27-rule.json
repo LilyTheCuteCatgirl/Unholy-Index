@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-22-26-27-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not be among those who pledge themselves as surety for debts.",
+  "passages": [
+    {
+      "reference": "Proverbs 22:26-27",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "26 Don’t you be one of those who strike hands, of those who are collateral for debts.\n27 If you don’t have means to pay, why should he take away your bed from under you?",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas être de ceux qui se portent garants pour des dettes.",
+      "passages": [
+        {
+          "reference": "Proverbes 22:26-27",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "26 Ne sois pas parmi ceux qui prennent des engagements, Parmi ceux qui cautionnent pour des dettes;\n27 Si tu n'as pas de quoi payer, Pourquoi voudrais-tu qu'on enlève ton lit de dessous toi?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 22:26-27"
+        }
+      ]
+    }
+  }
+}

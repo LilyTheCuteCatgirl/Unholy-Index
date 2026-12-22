@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ecclesiastes-5-4-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Fulfill vows promptly; not making a vow is better than making one and failing to perform it.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 5:4-5",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 When you vow a vow to God, don’t defer to pay it; for he has no pleasure in fools. Pay that which you vow.\n5 It is better that you should not vow, than that you should vow and not pay.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Accomplir rapidement ses vœux ; ne pas faire de vœu vaut mieux qu’en faire un sans l’accomplir.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 5:4-5",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Lorsque tu as fait un voeu à Dieu, ne tarde pas à l'accomplir, car il n'aime pas les insensés: accomplis le voeu que tu as fait.\n5 Mieux vaut pour toi ne point faire de voeu, que d'en faire un et de ne pas l'accomplir.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ecclesiastes 5:4-5"
+        }
+      ]
+    }
+  }
+}

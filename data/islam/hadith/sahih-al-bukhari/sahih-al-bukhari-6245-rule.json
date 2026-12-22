@@ -1,0 +1,76 @@
+{
+  "id": "islam-hadith-sahih-al-bukhari-6245-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Leave after asking permission to enter three times without receiving permission.",
+  "passages": [
+    {
+      "reference": "Sahih al-Bukhari 6245",
+      "book": "Sahih al-Bukhari",
+      "work": "Hadith",
+      "version": "Independent translation from Arabic (matn)",
+      "text": "I was in a gathering of the Ansar when Abu Musa arrived, looking alarmed. He said, “I asked Umar for permission three times, but it was not given to me, so I went back.” He asked, “What prevented you?” I said, “I asked permission three times, but it was not given to me, so I went back. Allah’s Messenger said, ‘When one of you asks permission three times and is not given permission, let him go back.’” He said, “By Allah, you shall bring proof of it.” “Has any of you heard it from the Prophet?” Ubayy ibn Ka‘b said, “By Allah, only the youngest of the people will go with you.” I was the youngest of the people, so I went with him and told Umar that the Prophet had said that.",
+      "sources": [
+        {
+          "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/6245.json",
+          "label": "Arabic source text"
+        },
+        {
+          "url": "https://sunnah.com/bukhari:6245",
+          "label": "Collection reference"
+        }
+      ],
+      "license": "Independent translation of classical Arabic text"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Repartir après avoir demandé trois fois l’autorisation d’entrer sans l’obtenir.",
+      "passages": [
+        {
+          "reference": "Sahih al-Bukhari 6245",
+          "book": "Sahih al-Bukhari",
+          "work": "Hadith",
+          "version": "Traduction indépendante de l’arabe (matn)",
+          "text": "J’étais dans une assemblée des Ansar lorsqu’Abou Moussa arriva, comme effrayé. Il dit : « J’ai demandé trois fois la permission à Omar, mais elle ne m’a pas été accordée, alors je suis reparti. » Il demanda : « Qu’est-ce qui t’a retenu ? » Je répondis : « J’ai demandé trois fois la permission, mais elle ne m’a pas été accordée, alors je suis reparti. Le Messager d’Allah a dit : “Lorsque l’un de vous demande trois fois la permission et qu’elle ne lui est pas accordée, qu’il reparte.” » Il dit : « Par Allah, tu en apporteras la preuve. » « L’un de vous l’a-t-il entendu du Prophète ? » Oubayy ibn Ka‘b dit : « Par Allah, seul le plus jeune des gens t’accompagnera. » J’étais le plus jeune des gens ; je l’accompagnai donc et informai Omar que le Prophète avait dit cela.",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/6245.json",
+              "label": "Texte source arabe"
+            },
+            {
+              "url": "https://sunnah.com/bukhari:6245",
+              "label": "Référence du recueil"
+            }
+          ],
+          "license": "Traduction indépendante du texte arabe classique",
+          "originalReference": "Sahih al-Bukhari 6245"
+        }
+      ]
+    },
+    "ar": {
+      "passages": [
+        {
+          "reference": "صحيح البخاري 6245",
+          "book": "صحيح البخاري",
+          "work": "حديث",
+          "version": "النص العربي",
+          "text": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا يَزِيدُ بْنُ خُصَيْفَةَ، عَنْ بُسْرِ بْنِ سَعِيدٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ كُنْتُ فِي مَجْلِسٍ مِنْ مَجَالِسِ الأَنْصَارِ إِذْ جَاءَ أَبُو مُوسَى كَأَنَّهُ مَذْعُورٌ فَقَالَ اسْتَأْذَنْتُ عَلَى عُمَرَ ثَلاَثًا، فَلَمْ يُؤْذَنْ لِي فَرَجَعْتُ فَقَالَ مَا مَنَعَكَ قُلْتُ اسْتَأْذَنْتُ ثَلاَثًا، فَلَمْ يُؤْذَنْ لِي فَرَجَعْتُ، وَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِذَا اسْتَأْذَنَ أَحَدُكُمْ ثَلاَثًا فَلَمْ يُؤْذَنْ لَهُ، فَلْيَرْجِعْ ‏\"‏‏.‏ فَقَالَ وَاللَّهِ لَتُقِيمَنَّ عَلَيْهِ بِبَيِّنَةٍ‏.‏ أَمِنْكُمْ أَحَدٌ سَمِعَهُ مِنَ النَّبِيِّ صلى الله عليه وسلم فَقَالَ أُبَىُّ بْنُ كَعْبٍ وَاللَّهِ لاَ يَقُومُ مَعَكَ إِلاَّ أَصْغَرُ الْقَوْمِ، فَكُنْتُ أَصْغَرَ الْقَوْمِ، فَقُمْتُ مَعَهُ فَأَخْبَرْتُ عُمَرَ أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ذَلِكَ‏.‏ وَقَالَ ابْنُ الْمُبَارَكِ أَخْبَرَنِي ابْنُ عُيَيْنَةَ حَدَّثَنِي يَزِيدُ عَنْ بُسْرٍ سَمِعْتُ أَبَا سَعِيدٍ بِهَذَا‏.‏",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/6245.json",
+              "label": "Arabic source text"
+            },
+            {
+              "url": "https://sunnah.com/bukhari:6245",
+              "label": "Collection reference"
+            }
+          ],
+          "license": "Classical Arabic text",
+          "originalReference": "Sahih al-Bukhari 6245"
+        }
+      ]
+    }
+  }
+}

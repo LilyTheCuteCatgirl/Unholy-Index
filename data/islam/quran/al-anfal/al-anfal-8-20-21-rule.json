@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-anfal-8-20-21-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Obey Allah and the Messenger and do not turn away while hearing or claim to hear without listening.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:20-21)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "20 O ye who believe! Obey Allah and His messenger, and turn not away from him when ye hear (him speak)\n21 Be not as those who say, we hear, and they hear not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Obéir à Allah et au Messager, ne pas se détourner en entendant ni prétendre entendre sans écouter.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:20-21)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "20 O vous qui croyez! Obéissez à Allah et à Son messager et ne vous détournez pas de lui quand vous l'entendez (parler).\n21 Et ne soyez pas comme ceux qui disent: «Nous avons entendu», alors qu'ils n'entendent pas.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/8:20",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Anfal (8:20-21)"
+        }
+      ]
+    }
+  }
+}

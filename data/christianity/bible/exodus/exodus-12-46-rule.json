@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-12-46-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Eat the Passover in one house; do not carry the flesh outside or break any bone.",
+  "passages": [
+    {
+      "reference": "Exodus 12:46",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "46 It must be eaten in one house. You shall not carry any of the meat outside of the house. Do not break any of its bones.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Manger la Pâque dans une seule maison ; ne pas emporter la chair au-dehors ni en briser un os.",
+      "passages": [
+        {
+          "reference": "Exode 12:46",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "46 On ne la mangera que dans la maison; vous n'emporterez point de chair hors de la maison, et vous ne briserez aucun os.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 12:46"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-9-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "A foreigner observing Passover must follow the same statute.",
+  "passages": [
+    {
+      "reference": "Numbers 9:14",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 “‘If a foreigner lives among you and desires to keep the Passover to the LORD, then he shall do so according to the statute of the Passover, and according to its ordinance. You shall have one statute, both for the foreigner and for him who is born in the land.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’étranger qui célèbre la Pâque doit suivre la même loi.",
+      "passages": [
+        {
+          "reference": "Nombres 9:14",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Si un étranger en séjour chez vous célèbre la Pâque de l'Eternel, il se conformera aux lois et aux ordonnances de la Pâque. Il y aura une même loi parmi vous, pour l'étranger comme pour l'indigène.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 9:14"
+        }
+      ]
+    }
+  }
+}

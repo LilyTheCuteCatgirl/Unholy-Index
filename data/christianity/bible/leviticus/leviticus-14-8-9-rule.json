@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-14-8-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "A person undergoing the stated cleansing must wash clothes, shave hair, bathe and observe the prescribed waiting time.",
+  "passages": [
+    {
+      "reference": "Leviticus 14:8-9",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 “He who is to be cleansed shall wash his clothes, and shave off all his hair, and bathe himself in water; and he shall be clean. After that he shall come into the camp, but shall dwell outside his tent seven days.\n9 It shall be on the seventh day, that he shall shave all his hair off his head and his beard and his eyebrows. He shall shave off all his hair. He shall wash his clothes, and he shall bathe his body in water. Then he shall be clean.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La personne qui subit la purification indiquée doit laver ses vêtements, se raser, se baigner et observer le délai prescrit.",
+      "passages": [
+        {
+          "reference": "Lévitique 14:8-9",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Celui qui se purifie lavera ses vêtements, rasera tout son poil, et se baignera dans l'eau; et il sera pur. Ensuite il pourra entrer dans le camp, mais il restera sept jours hors de sa tente.\n9 Le septième jour, il rasera tout son poil, sa tête, sa barbe, ses sourcils, il rasera tout son poil; il lavera ses vêtements, et baignera son corps dans l'eau, et il sera pur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 14:8-9"
+        }
+      ]
+    }
+  }
+}

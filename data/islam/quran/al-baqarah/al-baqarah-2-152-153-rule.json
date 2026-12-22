@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-baqarah-2-152-153-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Remember Allah, give thanks, do not be ungrateful and seek help through patience and prayer.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:152-153)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "152 Therefore remember Me, I will remember you. Give thanks to Me, and reject not Me\n153 O ye who believe! Seek help in steadfastness and prayer. Lo! Allah is with the steadfast",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Invoquer Allah, remercier, ne pas être ingrat et chercher secours dans la patience et la prière.",
+      "passages": [
+        {
+          "reference": "La vache (2:152-153)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "152 Souvenez-vous de Moi donc. Je vous récompenserai. Remerciez-Moi et ne soyez pas ingrats envers Moi!\n153 O les croyants! Cherchez secours dans l'endurance et la Salât. Car Allah est avec ceux qui sont endurants.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:152",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Baqarah (2:152-153)"
+        }
+      ]
+    }
+  }
+}

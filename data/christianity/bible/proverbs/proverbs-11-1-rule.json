@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-11-1-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "not-recommended"],
+  "description": "A false balance is called an abomination, while an accurate weight is pleasing.",
+  "passages": [
+    {
+      "reference": "Proverbs 11:1",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 A false balance is an abomination to the LORD, but accurate weights are his delight.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La balance fausse est appelée une abomination, tandis que le poids juste est agréable.",
+      "passages": [
+        {
+          "reference": "Proverbes 11:1",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 La balance fausse est en horreur à l'Eternel, Mais le poids juste lui est agréable.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 11:1"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-balad-90-12-17-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Freeing a slave, feeding people in the stated hardship and urging patience and mercy are described as the steep path.",
+  "passages": [
+    {
+      "reference": "Al-Balad (90:12-17)",
+      "book": "Al-Balad",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "12 Ah, what will convey unto thee what the Ascent is\n13 (It is) to free a slave\n14 And to feed in the day of hunger\n15 An orphan near of kin\n16 Or some poor wretch in misery\n17 And to be of those who believe and exhort one another to perseverance and exhort one another to pity",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Affranchir un esclave, nourrir les personnes dans la difficulté indiquée et s’exhorter à la patience et à la miséricorde sont présentés comme la voie difficile.",
+      "passages": [
+        {
+          "reference": "Le pays (90:12-17)",
+          "book": "Le pays",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "12 Et qui te dira ce qu'est la voie difficile?\n13 C'est délier un joug [affranchir un esclave],\n14 ou nourrir, en un jour de famine,\n15 un orphelin proche parent\n16 ou un pauvre dans le dénuement.\n17 Et c'est être, en outre, de ceux qui croient et s'enjoignent mutuellement l'endurance, et s'enjoignent mutuellement la miséricorde.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/90:12",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Balad (90:12-17)"
+        }
+      ]
+    }
+  }
+}

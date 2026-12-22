@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-muddaththir-74-1-3-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "The one wrapped in a garment is instructed to rise, warn and magnify the Lord.",
+  "passages": [
+    {
+      "reference": "Al-Muddaththir (74:1-3)",
+      "book": "Al-Muddaththir",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 O thou enveloped in thy cloak\n2 Arise and warn\n3 Thy Lord magnify",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est ordonné à celui qui est enveloppé de se lever, d’avertir et de proclamer la grandeur du Seigneur.",
+      "passages": [
+        {
+          "reference": "Couvert de son manteau (74:1-3)",
+          "book": "Couvert de son manteau",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 O, toi (Muhammad)! Le revêtu d'un manteau!\n2 Lève-toi et avertis.\n3 Et de ton Seigneur, célèbre la grandeur.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/74:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Muddaththir (74:1-3)"
+        }
+      ]
+    }
+  }
+}

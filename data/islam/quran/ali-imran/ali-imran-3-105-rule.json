@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ali-imran-3-105-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not be like those who became divided after clear proofs came to them.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:105)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And be ye not as those who separated and disputed after the clear proofs had come unto them. For such there is an awful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas être comme ceux qui se sont divisés après que les preuves évidentes leur sont venues.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:105)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et ne soyez pas comme ceux qui se sont divisés et se sont mis à disputer, après que les preuves leur furent venues, et ceux-là auront un énorme châtiment.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:105",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ali 'Imran (3:105)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hadid-57-22-23-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "not-recommended"],
+  "description": "Do not grieve excessively over what is lost or exult over what is given as stated.",
+  "passages": [
+    {
+      "reference": "Al-Hadid (57:22-23)",
+      "book": "Al-Hadid",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "22 Naught of disaster befalleth in the earth or in yourselves but it is in a Book before we bring it into being - Lo! that is easy for Allah\n23 That ye grieve not for the sake of that which hath escaped you, nor yet exult because of that which hath been given. Allah loveth not all prideful boasters",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se tourmenter pour ce qui a échappé ni exulter de ce qui a été donné, selon le passage.",
+      "passages": [
+        {
+          "reference": "Le fer (57:22-23)",
+          "book": "Le fer",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "22 Nul malheur n'atteint la terre ni vos personnes, qui ne soit enregistré dans un Livre avant que Nous ne l'ayons créé; et cela est certes facile à Allah,\n23 afin que vous ne vous tourmentiez pas au sujet de ce qui vous a échappé, ni n'exultiez pour ce qu'Il vous a donné. Et Allah n'aime point tout présomptueux plein de gloriole.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/57:22",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hadid (57:22-23)"
+        }
+      ]
+    }
+  }
+}

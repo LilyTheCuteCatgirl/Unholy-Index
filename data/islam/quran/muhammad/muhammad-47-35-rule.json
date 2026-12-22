@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-muhammad-47-35-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not weaken and call for peace in the stated circumstance of superiority.",
+  "passages": [
+    {
+      "reference": "Muhammad (47:35)",
+      "book": "Muhammad",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "So do not falter and cry out for peace when ye (will be) the uppermost, and Allah is with you, and He will not grudge (the reward of) your actions",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas faiblir ni appeler à la paix dans la circonstance de supériorité indiquée.",
+      "passages": [
+        {
+          "reference": "Mohammed (47:35)",
+          "book": "Mohammed",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ne faiblissez donc pas et n'appelez pas à la paix alors que vous êtes les plus hauts, qu'Allah est avec vous, et qu'Il ne vous frustrera jamais [du mérite] de vos œuvres.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/47:35",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Muhammad (47:35)"
+        }
+      ]
+    }
+  }
+}

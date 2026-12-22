@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-22-8-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Sowing injustice is associated with trouble, while sharing bread with the poor is blessed.",
+  "passages": [
+    {
+      "reference": "Proverbs 22:8-9",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 He who sows wickedness reaps trouble, and the rod of his fury will be destroyed.\n9 He who has a generous eye will be blessed, for he shares his food with the poor.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Semer l’injustice est associé au malheur, tandis que partager son pain avec le pauvre est béni.",
+      "passages": [
+        {
+          "reference": "Proverbes 22:8-9",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Celui qui sème l'iniquité moissonne l'iniquité, Et la verge de sa fureur disparaît.\n9 L'homme dont le regard est bienveillant sera béni, Parce qu'il donne de son pain au pauvre.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 22:8-9"
+        }
+      ]
+    }
+  }
+}

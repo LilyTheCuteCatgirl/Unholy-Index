@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-galatians-6-1-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Restore a person caught in wrongdoing with gentleness while watching oneself.",
+  "passages": [
+    {
+      "reference": "Galatians 6:1",
+      "book": "Galatians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Brothers, even if a man is caught in some fault, you who are spiritual must restore such a one in a spirit of gentleness, looking to yourself so that you also aren’t tempted.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gal.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Redresser avec douceur une personne surprise en faute en prenant garde à soi-même.",
+      "passages": [
+        {
+          "reference": "Galates 6:1",
+          "book": "Galates",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Frères, si un homme vient à être surpris en quelque faute, vous qui êtes spirituels, redressez-le avec un esprit de douceur. Prends garde à toi-même, de peur que tu ne sois aussi tenté.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gal.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Galatians 6:1"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-leviticus-2-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Season every grain offering with salt and do not omit the salt of the covenant.",
+  "passages": [
+    {
+      "reference": "Leviticus 2:13",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 Every offering of your meal offering you shall season with salt. You shall not allow the salt of the covenant of your God to be lacking from your meal offering. With all your offerings you shall offer salt.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Saler toute offrande céréalière et ne pas omettre le sel de l’alliance.",
+      "passages": [
+        {
+          "reference": "Lévitique 2:13",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Tu mettras du sel sur toutes tes offrandes; tu ne laisseras point ton offrande manquer de sel, signe de l'alliance de ton Dieu; sur toutes tes offrandes tu mettras du sel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 2:13"
+        }
+      ]
+    }
+  },
+  "crowns": [
+    "useless-rules"
+  ]
+}

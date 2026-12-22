@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-15-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Plans fail without consultation but succeed through many advisers.",
+  "passages": [
+    {
+      "reference": "Proverbs 15:22",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 Where there is no counsel, plans fail; but in a multitude of counselors they are established.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les projets échouent sans consultation mais réussissent grâce à de nombreux conseillers.",
+      "passages": [
+        {
+          "reference": "Proverbes 15:22",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Les projets échouent, faute d'une assemblée qui délibère; Mais ils réussissent quand il y a de nombreux conseillers.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 15:22"
+        }
+      ]
+    }
+  }
+}

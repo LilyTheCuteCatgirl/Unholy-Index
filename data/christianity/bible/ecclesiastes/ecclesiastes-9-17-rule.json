@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ecclesiastes-9-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "The quiet words of the wise are preferred to the shouting of a ruler among fools.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 9:17",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 The words of the wise heard in quiet are better than the cry of him who rules among fools.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les paroles calmes des sages sont préférées aux cris d’un chef parmi les insensés.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 9:17",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Les paroles des sages tranquillement écoutées valent mieux que les cris de celui qui domine parmi les insensés.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ecclesiastes 9:17"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ali-imran-3-139-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not lose heart or grieve, as addressed to the believers.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:139)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Faint not nor grieve, for ye will overcome them if ye are (indeed) believers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas faiblir ni s’affliger, selon l’instruction aux croyants.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:139)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ne vous laissez pas battre, ne vous affligez pas alors que vous êtes les supérieurs, si vous êtes de vrais croyants.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:139",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ali 'Imran (3:139)"
+        }
+      ]
+    }
+  }
+}

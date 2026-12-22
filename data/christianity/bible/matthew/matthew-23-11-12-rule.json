@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-23-11-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Greatness is associated with service and humility rather than self-exaltation.",
+  "passages": [
+    {
+      "reference": "Matthew 23:11-12",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 But he who is greatest among you will be your servant.\n12 Whoever exalts himself will be humbled, and whoever humbles himself will be exalted.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La grandeur est associée au service et à l’humilité plutôt qu’à l’élévation de soi.",
+      "passages": [
+        {
+          "reference": "Matthieu 23:11-12",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Le plus grand parmi vous sera votre serviteur.\n12 Quiconque s'élèvera sera abaissé, et quiconque s'abaissera sera élevé.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 23:11-12"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-21-12-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "Intentional killing is punishable by death; a place of refuge is specified for the unintentional case.",
+  "passages": [
+    {
+      "reference": "Exodus 21:12-14",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 “One who strikes a man so that he dies shall surely be put to death,\n13 but not if it is unintentional, but God allows it to happen; then I will appoint you a place where he shall flee.\n14 If a man schemes and comes presumptuously on his neighbor to kill him, you shall take him from my altar, that he may die.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le meurtre volontaire est puni de mort ; un lieu de refuge est prévu pour le cas involontaire.",
+      "passages": [
+        {
+          "reference": "Exode 21:12-14",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Celui qui frappera un homme mortellement sera puni de mort.\n13 S'il ne lui a point dressé d'embûches, et que Dieu l'ait fait tomber sous sa main, je t'établirai un lieu où il pourra se réfugier.\n14 Mais si quelqu'un agit méchamment contre son prochain, en employant la ruse pour le tuer, tu l'arracheras même de mon autel, pour le faire mourir.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 21:12-14"
+        }
+      ]
+    }
+  }
+}

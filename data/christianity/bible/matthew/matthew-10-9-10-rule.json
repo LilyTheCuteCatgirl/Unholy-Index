@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-10-9-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "The disciples sent out are instructed not to acquire the listed money or travel supplies.",
+  "passages": [
+    {
+      "reference": "Matthew 10:9-10",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 Don’t take any gold, silver, or brass in your money belts.\n10 Take no bag for your journey, neither two coats, nor sandals, nor staff: for the laborer is worthy of his food.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est demandé aux disciples envoyés de ne pas se procurer l’argent ni les objets de voyage énumérés.",
+      "passages": [
+        {
+          "reference": "Matthieu 10:9-10",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Ne prenez ni or, ni argent, ni monnaie, dans vos ceintures;\n10 ni sac pour le voyage, ni deux tuniques, ni souliers, ni bâton; car l'ouvrier mérite sa nourriture.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 10:9-10"
+        }
+      ]
+    }
+  }
+}

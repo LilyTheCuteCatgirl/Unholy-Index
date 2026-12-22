@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ash-shu-ara-26-108-110-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Noah instructs his people to fear Allah and obey him.",
+  "passages": [
+    {
+      "reference": "Ash-Shu'ara (26:108-110)",
+      "book": "Ash-Shu'ara",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "108 So keep your duty to Allah, and obey me\n109 And I ask of you no wage therefor; my wage is the concern only of the Lord of the Worlds\n110 So keep your duty to Allah, and obey me",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Noé ordonne à son peuple de craindre Allah et de lui obéir.",
+      "passages": [
+        {
+          "reference": "Les poètes (26:108-110)",
+          "book": "Les poètes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "108 Craignez Allah donc et obéissez-moi.\n109 Et je ne vous demande pas de salaire pour cela; mon salaire n'incombe qu'au Seigneur de l'univers.\n110 Craignez Allah donc, et obéissez-moi».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/26:108",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ash-Shu'ara (26:108-110)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-36-6-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "The daughters receiving an inheritance may marry whom they wish within their father's tribe; tribal inheritances must not transfer.",
+  "passages": [
+    {
+      "reference": "Numbers 36:6-9",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 This is the thing which the LORD commands concerning the daughters of Zelophehad, saying, ‘Let them be married to whom they think best, only they shall marry into the family of the tribe of their father.\n7 So shall no inheritance of the children of Israel move from tribe to tribe; for the children of Israel shall all keep the inheritance of the tribe of his fathers.\n8 Every daughter who possesses an inheritance in any tribe of the children of Israel shall be wife to one of the family of the tribe of her father, that the children of Israel may each possess the inheritance of his fathers.\n9 So shall no inheritance move from one tribe to another tribe; for the tribes of the children of Israel shall each keep his own inheritance.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les filles qui reçoivent un héritage peuvent épouser qui elles veulent dans la tribu de leur père ; les héritages ne doivent pas passer d’une tribu à l’autre.",
+      "passages": [
+        {
+          "reference": "Nombres 36:6-9",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Voici ce que l'Eternel ordonne au sujet des filles de Tselophchad: elles se marieront à qui elles voudront, pourvu qu'elles se marient dans une famille de la tribu de leurs pères.\n7 Aucun héritage parmi les enfants d'Israël ne passera d'une tribu à une autre tribu, mais les enfants d'Israël s'attacheront chacun à l'héritage de la tribu de ses pères.\n8 Et toute fille, possédant un héritage dans les tribus des enfants d'Israël, se mariera à quelqu'un d'une famille de la tribu de son père, afin que les enfants d'Israël possèdent chacun l'héritage de leurs pères.\n9 Aucun héritage ne passera d'une tribu à une autre tribu, mais les tribus des enfants d'Israël s'attacheront chacune à son héritage.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 36:6-9"
+        }
+      ]
+    }
+  }
+}

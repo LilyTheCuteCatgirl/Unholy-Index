@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-mark-13-33-37-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Be watchful because the appointed time is unknown.",
+  "passages": [
+    {
+      "reference": "Mark 13:33-37",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "33 Watch, keep alert, and pray; for you don’t know when the time is.\n34 “It is like a man traveling to another country, having left his house and given authority to his servants, and to each one his work, and also commanded the doorkeeper to keep watch.\n35 Watch therefore, for you don’t know when the lord of the house is coming—whether at evening, or at midnight, or when the rooster crows, or in the morning;\n36 lest, coming suddenly, he might find you sleeping.\n37 What I tell you, I tell all: Watch!”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Mark.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Veiller parce que le moment fixé est inconnu.",
+      "passages": [
+        {
+          "reference": "Marc 13:33-37",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "33 Prenez garde, veillez et priez; car vous ne savez quand ce temps viendra.\n34 Il en sera comme d'un homme qui, partant pour un voyage, laisse sa maison, remet l'autorité à ses serviteurs, indique à chacun sa tâche, et ordonne au portier de veiller.\n35 Veillez donc, car vous ne savez quand viendra le maître de la maison, ou le soir, ou au milieu de la nuit, ou au chant du coq, ou le matin;\n36 craignez qu'il ne vous trouve endormis, à son arrivée soudaine.\n37 Ce que je vous dis, je le dis à tous: Veillez.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Mark.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Mark 13:33-37"
+        }
+      ]
+    }
+  }
+}

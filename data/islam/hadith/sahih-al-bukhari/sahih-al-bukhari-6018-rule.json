@@ -1,0 +1,76 @@
+{
+  "id": "islam-hadith-sahih-al-bukhari-6018-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not harm one's neighbor; honor guests and speak good words or remain silent.",
+  "passages": [
+    {
+      "reference": "Sahih al-Bukhari 6018",
+      "book": "Sahih al-Bukhari",
+      "work": "Hadith",
+      "version": "Independent translation from Arabic (matn)",
+      "text": "Whoever believes in Allah and the Last Day must not harm his neighbor; whoever believes in Allah and the Last Day must honor his guest; whoever believes in Allah and the Last Day must speak good words or remain silent.",
+      "sources": [
+        {
+          "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/6018.json",
+          "label": "Arabic source text"
+        },
+        {
+          "url": "https://sunnah.com/bukhari:6018",
+          "label": "Collection reference"
+        }
+      ],
+      "license": "Independent translation of classical Arabic text"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas nuire à son voisin ; honorer son invité et dire du bien ou se taire.",
+      "passages": [
+        {
+          "reference": "Sahih al-Bukhari 6018",
+          "book": "Sahih al-Bukhari",
+          "work": "Hadith",
+          "version": "Traduction indépendante de l’arabe (matn)",
+          "text": "Que celui qui croit en Allah et au Jour dernier ne nuise pas à son voisin ; que celui qui croit en Allah et au Jour dernier honore son invité ; que celui qui croit en Allah et au Jour dernier dise du bien ou se taise.",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/6018.json",
+              "label": "Texte source arabe"
+            },
+            {
+              "url": "https://sunnah.com/bukhari:6018",
+              "label": "Référence du recueil"
+            }
+          ],
+          "license": "Traduction indépendante du texte arabe classique",
+          "originalReference": "Sahih al-Bukhari 6018"
+        }
+      ]
+    },
+    "ar": {
+      "passages": [
+        {
+          "reference": "صحيح البخاري 6018",
+          "book": "صحيح البخاري",
+          "work": "حديث",
+          "version": "النص العربي",
+          "text": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي حَصِينٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلاَ يُؤْذِ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ ‏\"‏‏.‏",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/6018.json",
+              "label": "Arabic source text"
+            },
+            {
+              "url": "https://sunnah.com/bukhari:6018",
+              "label": "Collection reference"
+            }
+          ],
+          "license": "Classical Arabic text",
+          "originalReference": "Sahih al-Bukhari 6018"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-10-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Be wise as serpents and harmless as doves.",
+  "passages": [
+    {
+      "reference": "Matthew 10:16",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 “Behold, I send you out as sheep among wolves. Therefore be wise as serpents and harmless as doves.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Être prudent comme les serpents et simple comme les colombes.",
+      "passages": [
+        {
+          "reference": "Matthieu 10:16",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Voici, je vous envoie comme des brebis au milieu des loups. Soyez donc prudents comme les serpents, et simples comme les colombes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 10:16"
+        }
+      ]
+    }
+  }
+}

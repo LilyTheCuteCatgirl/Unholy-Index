@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-12-15-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Rejoice and weep with others, be of one mind and avoid pride.",
+  "passages": [
+    {
+      "reference": "Romans 12:15-16",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 Rejoice with those who rejoice. Weep with those who weep.\n16 Be of the same mind one toward another. Don’t set your mind on high things, but associate with the humble. Don’t be wise in your own conceits.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se réjouir et pleurer avec les autres, avoir les mêmes sentiments et éviter l’orgueil.",
+      "passages": [
+        {
+          "reference": "Romains 12:15-16",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Réjouissez-vous avec ceux qui se réjouissent; pleurez avec ceux qui pleurent.\n16 Ayez les mêmes sentiments les uns envers les autres. N'aspirez pas à ce qui est élevé, mais laissez-vous attirer par ce qui est humble. Ne soyez point sages à vos propres yeux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 12:15-16"
+        }
+      ]
+    }
+  }
+}

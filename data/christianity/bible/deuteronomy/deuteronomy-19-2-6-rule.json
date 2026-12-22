@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-19-2-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "Set apart refuge cities for a person who unintentionally kills a neighbor as described.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 19:2-6",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 you shall set apart three cities for yourselves in the middle of your land, which the LORD your God gives you to possess.\n3 You shall prepare the way, and divide the borders of your land which the LORD your God causes you to inherit into three parts, that every man slayer may flee there.\n4 This is the case of the man slayer who shall flee there and live: Whoever kills his neighbor unintentionally, and didn’t hate him in time past—\n5 as when a man goes into the forest with his neighbor to chop wood and his hand swings the ax to cut down the tree, and the head slips from the handle and hits his neighbor so that he dies—he shall flee to one of these cities and live.\n6 Otherwise, the avenger of blood might pursue the man slayer while hot anger is in his heart and overtake him, because the way is long, and strike him mortally, even though he was not worthy of death, because he didn’t hate him in time past.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Établir des villes de refuge pour celui qui tue involontairement son prochain selon le passage.",
+      "passages": [
+        {
+          "reference": "Deutéronome 19:2-6",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 tu sépareras trois villes au milieu du pays dont l'Eternel, ton Dieu, te donne la possession.\n3 Tu établiras des routes, et tu diviseras en trois parties le territoire du pays que l'Eternel, ton Dieu, va te donner en héritage. Il en sera ainsi afin que tout meurtrier puisse s'enfuir dans ces villes.\n4 Cette loi s'appliquera au meurtrier qui s'enfuira là pour sauver sa vie, lorsqu'il aura involontairement tué son prochain, sans avoir été auparavant son ennemi.\n5 Un homme, par exemple, va couper du bois dans la forêt avec un autre homme; la hache en main, il s'élance pour abattre un arbre; le fer échappe du manche, atteint le compagnon de cet homme, et lui donne la mort. Alors il s'enfuira dans l'une de ces villes pour sauver sa vie,\n6 de peur que le vengeur du sang, échauffé par la colère et poursuivant le meurtrier, ne finisse par l'atteindre s'il y avait à faire beaucoup de chemin, et ne frappe mortellement celui qui ne mérite pas la mort, puisqu'il n'était point auparavant l'ennemi de son prochain.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 19:2-6"
+        }
+      ]
+    }
+  }
+}

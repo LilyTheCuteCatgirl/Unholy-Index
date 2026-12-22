@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-at-tawbah-9-7-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Remain upright toward those who remain upright toward the believers under the stated treaty.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:7)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "How can there be a treaty with Allah and with His messenger for the idolaters save those with whom ye made a treaty at the Inviolable Place of Worship? So long as they are true to you, be true to them. Lo! Allah loveth those who keep their duty",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rester loyal envers ceux qui restent loyaux envers les croyants dans le cadre du traité indiqué.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:7)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Comment y aurait-il pour les associateurs un pacte admis par Allah et par Son messager? A l'exception de ceux avec lesquels vous avez conclu un pacte près de la Mosquée sacrée. Tant qu'ils sont droits envers vous, soyez droits envers eux. Car Allah aime les pieux.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:7",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "At-Tawbah (9:7)"
+        }
+      ]
+    }
+  }
+}

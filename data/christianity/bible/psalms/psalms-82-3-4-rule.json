@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-psalms-82-3-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Defend the weak and fatherless and rescue the needy.",
+  "passages": [
+    {
+      "reference": "Psalms 82:3-4",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 “Defend the weak, the poor, and the fatherless. Maintain the rights of the poor and oppressed.\n4 Rescue the weak and needy. Deliver them out of the hand of the wicked.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ps.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Défendre le faible et l’orphelin et délivrer les nécessiteux.",
+      "passages": [
+        {
+          "reference": "Psaumes 82:3-4",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Rendez justice au faible et à l'orphelin, Faites droit au malheureux et au pauvre,\n4 Sauvez le misérable et l'indigent, Délivrez-les de la main des méchants.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ps.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Psalms 82:3-4"
+        }
+      ]
+    }
+  }
+}

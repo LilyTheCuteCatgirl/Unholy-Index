@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-26-4-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "The adjacent proverbs give contrasting instructions about answering a fool according to his folly.",
+  "passages": [
+    {
+      "reference": "Proverbs 26:4-5",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 Don’t answer a fool according to his folly, lest you also be like him.\n5 Answer a fool according to his folly, lest he be wise in his own eyes.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les proverbes adjacents donnent des instructions opposées sur le fait de répondre à un insensé selon sa folie.",
+      "passages": [
+        {
+          "reference": "Proverbes 26:4-5",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Ne réponds pas à l'insensé selon sa folie, De peur que tu ne lui ressembles toi-même.\n5 Réponds à l'insensé selon sa folie, Afin qu'il ne se regarde pas comme sage.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 26:4-5"
+        }
+      ]
+    }
+  }
+}

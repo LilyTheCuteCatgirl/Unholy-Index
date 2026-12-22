@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-peter-4-7-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Be sober-minded for prayer and have fervent love for one another.",
+  "passages": [
+    {
+      "reference": "1 Peter 4:7-8",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 But the end of all things is near. Therefore be of sound mind, self-controlled, and sober in prayer.\n8 And above all things be earnest in your love among yourselves, for love covers a multitude of sins.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Être sage et sobre pour la prière et avoir les uns pour les autres une ardente charité.",
+      "passages": [
+        {
+          "reference": "1 Pierre 4:7-8",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 La fin de toutes choses est proche. Soyez donc sages et sobres, pour vaquer à la prière.\n8 Avant tout, ayez les uns pour les autres une ardente charité, car La charité couvre une multitude de péchés.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Peter 4:7-8"
+        }
+      ]
+    }
+  }
+}

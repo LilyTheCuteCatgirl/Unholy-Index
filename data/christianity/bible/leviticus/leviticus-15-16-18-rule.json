@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-15-16-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The emission of semen or the described intercourse requires washing and uncleanness until evening.",
+  "passages": [
+    {
+      "reference": "Leviticus 15:16-18",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 “‘If any man has an emission of semen, then he shall bathe all his flesh in water, and be unclean until the evening.\n17 Every garment and every skin which the semen is on shall be washed with water, and be unclean until the evening.\n18 If a man lies with a woman and there is an emission of semen, they shall both bathe themselves in water, and be unclean until the evening.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’émission de semence ou les rapports décrits exigent un lavage et entraînent l’impureté jusqu’au soir.",
+      "passages": [
+        {
+          "reference": "Lévitique 15:16-18",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 L'homme qui aura une pollution lavera tout son corps dans l'eau, et sera impur jusqu'au soir.\n17 Tout vêtement et toute peau qui en seront atteints seront lavés dans l'eau, et seront impurs jusqu'au soir.\n18 Si une femme a couché avec un tel homme, ils se laveront l'un et l'autre, et seront impurs jusqu'au soir.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 15:16-18"
+        }
+      ]
+    }
+  }
+}

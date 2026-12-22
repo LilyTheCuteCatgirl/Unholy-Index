@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-10-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not fear those who kill the body; fear the one described as able to destroy body and soul.",
+  "passages": [
+    {
+      "reference": "Matthew 10:28",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "28 Don’t be afraid of those who kill the body, but are not able to kill the soul. Rather, fear him who is able to destroy both soul and body in Gehenna.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas craindre ceux qui tuent le corps ; craindre celui qui peut faire périr le corps et l’âme selon le passage.",
+      "passages": [
+        {
+          "reference": "Matthieu 10:28",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "28 Ne craignez pas ceux qui tuent le corps et qui ne peuvent tuer l'âme; craignez plutôt celui qui peut faire périr l'âme et le corps dans la géhenne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 10:28"
+        }
+      ]
+    }
+  }
+}

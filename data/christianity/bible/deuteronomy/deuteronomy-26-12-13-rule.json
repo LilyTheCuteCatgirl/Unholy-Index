@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-26-12-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "In the third year distribute the tithe to the listed recipients and make the stated declaration.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 26:12-13",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 When you have finished tithing all the tithe of your increase in the third year, which is the year of tithing, then you shall give it to the Levite, to the foreigner, to the fatherless, and to the widow, that they may eat within your gates and be filled.\n13 You shall say before the LORD your God, “I have put away the holy things out of my house, and also have given them to the Levite, to the foreigner, to the fatherless, and to the widow, according to all your commandment which you have commanded me. I have not transgressed any of your commandments, neither have I forgotten them.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La troisième année distribuer la dîme aux bénéficiaires énumérés et faire la déclaration indiquée.",
+      "passages": [
+        {
+          "reference": "Deutéronome 26:12-13",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Lorsque tu auras achevé de lever toute la dîme de tes produits, la troisième année, l'année de la dîme, tu la donneras au Lévite, à l'étranger, à l'orphelin et à la veuve; et ils mangeront et se rassasieront, dans tes portes.\n13 Tu diras devant l'Eternel, ton Dieu: J'ai ôté de ma maison ce qui est consacré, et je l'ai donné au Lévite, à l'étranger, à l'orphelin et à la veuve, selon tous les ordres que tu m'as prescrits; je n'ai transgressé ni oublié aucun de tes commandements.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 26:12-13"
+        }
+      ]
+    }
+  }
+}

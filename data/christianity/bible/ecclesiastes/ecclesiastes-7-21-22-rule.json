@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ecclesiastes-7-21-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "The text advises against taking every spoken word to heart.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 7:21-22",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 Also don’t take heed to all words that are spoken, lest you hear your servant curse you;\n22 for often your own heart knows that you yourself have likewise cursed others.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte déconseille de prendre à cœur toutes les paroles prononcées.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 7:21-22",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 Ne fais donc pas attention à toutes les paroles qu'on dit, de peur que tu n'entendes ton serviteur te maudire;\n22 car ton coeur a senti bien des fois que tu as toi-même maudit les autres.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ecclesiastes 7:21-22"
+        }
+      ]
+    }
+  }
+}

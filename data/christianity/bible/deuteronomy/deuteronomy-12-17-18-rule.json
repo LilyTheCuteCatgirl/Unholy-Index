@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-12-17-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not eat the listed tithes and offerings within one's towns; eat them at the chosen place with the specified people.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 12:17-18",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 You may not eat within your gates the tithe of your grain, or of your new wine, or of your oil, or the firstborn of your herd or of your flock, nor any of your vows which you vow, nor your free will offerings, nor the wave offering of your hand;\n18 but you shall eat them before the LORD your God in the place which the LORD your God shall choose: you, your son, your daughter, your male servant, your female servant, and the Levite who is within your gates. You shall rejoice before the LORD your God in all that you put your hand to.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas manger dans ses villes les dîmes et offrandes énumérées ; les manger au lieu choisi avec les personnes précisées.",
+      "passages": [
+        {
+          "reference": "Deutéronome 12:17-18",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Tu ne pourras pas manger dans tes portes la dîme de ton blé, de ton moût et de ton huile, ni les premiers-nés de ton gros et de ton menu bétail, ni aucune de tes offrandes en accomplissement d'un voeu, ni tes offrandes volontaires, ni tes prémices.\n18 Mais c'est devant l'Eternel, ton Dieu, que tu les mangeras, dans le lieu que l'Eternel, ton Dieu, choisira, toi, ton fils et ta fille, ton serviteur et ta servante, et le Lévite qui sera dans tes portes; et c'est devant l'Eternel, ton Dieu, que tu feras servir à ta joie tous les biens que tu posséderas.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 12:17-18"
+        }
+      ]
+    }
+  }
+}

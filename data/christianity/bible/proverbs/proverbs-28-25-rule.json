@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-28-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Greed stirs up disputes, while trust in the LORD is praised.",
+  "passages": [
+    {
+      "reference": "Proverbs 28:25",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 One who is greedy stirs up strife; but one who trusts in the LORD will prosper.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La cupidité suscite les querelles, tandis que la confiance en l’Éternel est valorisée.",
+      "passages": [
+        {
+          "reference": "Proverbes 28:25",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 L'orgueilleux excite les querelles, Mais celui qui se confie en l'Eternel est rassasié.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 28:25"
+        }
+      ]
+    }
+  }
+}

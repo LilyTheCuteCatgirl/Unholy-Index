@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-james-4-13-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "not-recommended"],
+  "description": "The text criticizes boasting about future plans and says to qualify them by the Lord's will.",
+  "passages": [
+    {
+      "reference": "James 4:13-16",
+      "book": "James",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 Come now, you who say, “Today or tomorrow let’s go into this city and spend a year there, trade, and make a profit.”\n14 Yet you don’t know what your life will be like tomorrow. For what is your life? For you are a vapor that appears for a little time and then vanishes away.\n15 For you ought to say, “If the Lord wills, we will both live, and do this or that.”\n16 But now you glory in your boasting. All such boasting is evil.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jas.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte critique la vantardise sur les projets futurs et demande de les subordonner à la volonté du Seigneur.",
+      "passages": [
+        {
+          "reference": "Jacques 4:13-16",
+          "book": "Jacques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 A vous maintenant, qui dites: Aujourd'hui ou demain nous irons dans telle ville, nous y passerons une année, nous trafiquerons, et nous gagnerons!\n14 Vous qui ne savez pas ce qui arrivera demain! car, qu'est-ce que votre vie? Vous êtes une vapeur qui paraît pour un peu de temps, et qui ensuite disparaît.\n15 Vous devriez dire, au contraire: Si Dieu le veut, nous vivrons, et nous ferons ceci ou cela.\n16 Mais maintenant vous vous glorifiez dans vos pensées orgueilleuses. C'est chose mauvaise que de se glorifier de la sorte.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jas.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "James 4:13-16"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-4-14-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not enter the path of the wicked; avoid it.",
+  "passages": [
+    {
+      "reference": "Proverbs 4:14-15",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 Don’t enter into the path of the wicked. Don’t walk in the way of evil men.\n15 Avoid it, and don’t pass by it. Turn from it, and pass on.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas entrer dans le sentier des méchants ; l’éviter.",
+      "passages": [
+        {
+          "reference": "Proverbes 4:14-15",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 N'entre pas dans le sentier des méchants, Et ne marche pas dans la voie des hommes mauvais.\n15 Evite-la, n'y passe point; Détourne-t'en, et passe outre.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 4:14-15"
+        }
+      ]
+    }
+  }
+}

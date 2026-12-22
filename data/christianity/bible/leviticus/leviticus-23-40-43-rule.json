@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-23-40-43-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Rejoice before the LORD with the listed branches and live in booths for seven days.",
+  "passages": [
+    {
+      "reference": "Leviticus 23:40-43",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "40 You shall take on the first day the fruit of majestic trees, branches of palm trees, and boughs of thick trees, and willows of the brook; and you shall rejoice before the LORD your God seven days.\n41 You shall keep it as a feast to the LORD seven days in the year. It is a statute forever throughout your generations. You shall keep it in the seventh month.\n42 You shall dwell in temporary shelters for seven days. All who are native-born in Israel shall dwell in temporary shelters,\n43 that your generations may know that I made the children of Israel to dwell in temporary shelters when I brought them out of the land of Egypt. I am the LORD your God.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se réjouir devant l’Éternel avec les branches énumérées et habiter sous des tentes pendant sept jours.",
+      "passages": [
+        {
+          "reference": "Lévitique 23:40-43",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "40 Vous prendrez, le premier jour, du fruit des beaux arbres, des branches de palmiers, des rameaux d'arbres touffus et des saules de rivière; et vous vous réjouirez devant l'Eternel, votre Dieu, pendant sept jours.\n41 Vous célébrerez chaque année cette fête à l'Eternel, pendant sept jours. C'est une loi perpétuelle pour vos descendants. Vous la célébrerez le septième mois.\n42 Vous demeurerez pendant sept jours sous des tentes; tous les indigènes en Israël demeureront sous des tentes,\n43 afin que vos descendants sachent que j'ai fait habiter sous des tentes les enfants d'Israël, après les avoir fait sortir du pays d'Egypte. Je suis l'Eternel, votre Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 23:40-43"
+        }
+      ]
+    }
+  }
+}

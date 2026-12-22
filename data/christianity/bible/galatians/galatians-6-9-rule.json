@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-galatians-6-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not grow weary in doing good.",
+  "passages": [
+    {
+      "reference": "Galatians 6:9",
+      "book": "Galatians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 Let’s not be weary in doing good, for we will reap in due season if we don’t give up.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gal.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se lasser de faire le bien.",
+      "passages": [
+        {
+          "reference": "Galates 6:9",
+          "book": "Galates",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gal.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Galatians 6:9"
+        }
+      ]
+    }
+  }
+}

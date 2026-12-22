@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-az-zumar-39-17-18-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended"],
+  "description": "Those who avoid worshipping false gods, turn to Allah and follow the best of what they hear are praised.",
+  "passages": [
+    {
+      "reference": "Az-Zumar (39:17-18)",
+      "book": "Az-Zumar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "17 And those who put away false gods lest they should worship them and turn to Allah in repentance, for them there are glad tidings. Therefor give good tidings (O Muhammad) to My bondmen\n18 Who hear advice and follow the best thereof. Such are those whom Allah guideth, and such are men of understanding",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ceux qui évitent d’adorer les fausses divinités, reviennent à Allah et suivent la meilleure parole entendue sont valorisés.",
+      "passages": [
+        {
+          "reference": "Troupes (39:17-18)",
+          "book": "Troupes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "17 Et à ceux qui s'écartent des Taghût pour ne pas les adorer, tandis qu'ils reviennent à Allah, à eux la bonne nouvelle! Annonce la bonne nouvelle à Mes serviteurs\n18 qui prêtent l'oreille à la Parole, puis suivent ce qu'elle contient de meilleur. Ce sont ceux-là qu'Allah a guidés et ce sont eux les doués d'intelligence!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/39:17",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Az-Zumar (39:17-18)"
+        }
+      ]
+    }
+  }
+}

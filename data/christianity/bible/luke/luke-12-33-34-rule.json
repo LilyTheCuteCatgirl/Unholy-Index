@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-12-33-34-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Sell possessions and give alms to obtain the described lasting treasure.",
+  "passages": [
+    {
+      "reference": "Luke 12:33-34",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "33 Sell what you have and give gifts to the needy. Make for yourselves purses which don’t grow old, a treasure in the heavens that doesn’t fail, where no thief approaches and no moth destroys.\n34 For where your treasure is, there will your heart be also.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Vendre ses biens et donner l’aumône pour obtenir le trésor durable décrit.",
+      "passages": [
+        {
+          "reference": "Luc 12:33-34",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "33 Vendez ce que vous possédez, et donnez-le en aumônes. Faites-vous des bourses qui ne s'usent point, un trésor inépuisable dans les cieux, où le voleur n'approche point, et où la teigne ne détruit point.\n34 Car là où est votre trésor, là aussi sera votre coeur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 12:33-34"
+        }
+      ]
+    }
+  }
+}

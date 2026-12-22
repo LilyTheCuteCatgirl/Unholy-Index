@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ash-shu-ara-26-215-216-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Lower one's wing to believing followers and disavow the actions of those who disobey, as addressed to the Prophet.",
+  "passages": [
+    {
+      "reference": "Ash-Shu'ara (26:215-216)",
+      "book": "Ash-Shu'ara",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "215 And lower thy wing (in kindness) unto those believers who follow thee\n216 And if they (thy kinsfolk) disobey thee, say: Lo! I am innocent of what they do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Abaisser son aile envers les croyants qui suivent et se désolidariser des actions des désobéissants, selon l’instruction au Prophète.",
+      "passages": [
+        {
+          "reference": "Les poètes (26:215-216)",
+          "book": "Les poètes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "215 Et abaisse ton aile [sois bienveillant] pour les croyants qui te suivent.\n216 Mais s'ils te désobéissent, dis-leur: «Moi, je désavoue ce que vous faites».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/26:215",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ash-Shu'ara (26:215-216)"
+        }
+      ]
+    }
+  }
+}

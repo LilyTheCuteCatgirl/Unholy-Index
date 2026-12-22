@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-2-timothy-2-25-26-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Correct opponents gently in the hope of repentance.",
+  "passages": [
+    {
+      "reference": "2 Timothy 2:25-26",
+      "book": "2 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 in gentleness correcting those who oppose him. Perhaps God may give them repentance leading to a full knowledge of the truth,\n26 and they may recover themselves out of the devil’s snare, having been taken captive by him to do his will.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Redresser avec douceur les opposants dans l’espoir du repentir.",
+      "passages": [
+        {
+          "reference": "2 Timothée 2:25-26",
+          "book": "2 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 il doit redresser avec douceur les adversaires, dans l'espérance que Dieu leur donnera la repentance pour arriver à la connaissance de la vérité,\n26 et que, revenus à leur bon sens, ils se dégageront des pièges du diable, qui s'est emparé d'eux pour les soumettre à sa volonté.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "2 Timothy 2:25-26"
+        }
+      ]
+    }
+  }
+}

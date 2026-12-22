@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-peter-4-10-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Use gifts to serve one another and speak or serve as described.",
+  "passages": [
+    {
+      "reference": "1 Peter 4:10-11",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 As each has received a gift, employ it in serving one another, as good managers of the grace of God in its various forms.\n11 If anyone speaks, let it be as it were the very words of God. If anyone serves, let it be as of the strength which God supplies, that in all things God may be glorified through Jesus Christ, to whom belong the glory and the dominion forever and ever. Amen.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Employer ses dons pour se servir mutuellement et parler ou servir selon le passage.",
+      "passages": [
+        {
+          "reference": "1 Pierre 4:10-11",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Comme de bons dispensateurs des diverses grâces de Dieu, que chacun de vous mette au service des autres le don qu'il a reçu,\n11 Si quelqu'un parle, que ce soit comme annonçant les oracles de Dieu; si quelqu'un remplit un ministère, qu'il le remplisse selon la force que Dieu communique, afin qu'en toutes choses Dieu soit glorifié par Jésus-Christ, à qui appartiennent la gloire et la puissance, aux siècles des siècles. Amen!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Peter 4:10-11"
+        }
+      ]
+    }
+  }
+}

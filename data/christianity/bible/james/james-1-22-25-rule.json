@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-james-1-22-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Be doers of the word rather than hearers only.",
+  "passages": [
+    {
+      "reference": "James 1:22-25",
+      "book": "James",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 But be doers of the word, and not only hearers, deluding your own selves.\n23 For if anyone is a hearer of the word and not a doer, he is like a man looking at his natural face in a mirror;\n24 for he sees himself, and goes away, and immediately forgets what kind of man he was.\n25 But he who looks into the perfect law of freedom and continues, not being a hearer who forgets but a doer of the work, this man will be blessed in what he does.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jas.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Mettre la parole en pratique et ne pas se borner à l’écouter.",
+      "passages": [
+        {
+          "reference": "Jacques 1:22-25",
+          "book": "Jacques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements.\n23 Car, si quelqu'un écoute la parole et ne la met pas en pratique, il est semblable à un homme qui regarde dans un miroir son visage naturel,\n24 et qui, après s'être regardé, s'en va, et oublie aussitôt quel il était.\n25 Mais celui qui aura plongé les regards dans la loi parfaite, la loi de la liberté, et qui aura persévéré, n'étant pas un auditeur oublieux, mais se mettant à l'oeuvre, celui-là sera heureux dans son activité.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jas.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "James 1:22-25"
+        }
+      ]
+    }
+  }
+}

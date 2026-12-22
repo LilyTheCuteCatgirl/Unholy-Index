@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-17-15-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Whoever eats a naturally dead or torn animal must wash and bathe and remain unclean until evening.",
+  "passages": [
+    {
+      "reference": "Leviticus 17:15-16",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 “‘Every person that eats what dies of itself, or that which is torn by animals, whether he is native-born or a foreigner, shall wash his clothes, and bathe himself in water, and be unclean until the evening. Then he shall be clean.\n16 But if he doesn’t wash them, or bathe his flesh, then he shall bear his iniquity.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Celui qui mange un animal mort de lui-même ou déchiré doit se laver et rester impur jusqu’au soir.",
+      "passages": [
+        {
+          "reference": "Lévitique 17:15-16",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Toute personne, indigène ou étrangère, qui mangera d'une bête morte ou déchirée, lavera ses vêtements, se lavera dans l'eau, et sera impure jusqu'au soir; puis elle sera pure.\n16 Si elle ne lave pas ses vêtements, et ne lave pas son corps, elle portera la peine de sa faute.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 17:15-16"
+        }
+      ]
+    }
+  }
+}

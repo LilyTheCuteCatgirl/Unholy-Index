@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-titus-3-9-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Avoid foolish disputes and the listed controversies; reject a divisive person after the stated warnings.",
+  "passages": [
+    {
+      "reference": "Titus 3:9-11",
+      "book": "Titus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 but shun foolish questionings, genealogies, strife, and disputes about the law; for they are unprofitable and vain.\n10 Avoid a factious man after a first and second warning,\n11 knowing that such a one is perverted and sinful, being self-condemned.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Titus.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Éviter les disputes insensées et les controverses énumérées ; écarter celui qui provoque des divisions après les avertissements indiqués.",
+      "passages": [
+        {
+          "reference": "Tite 3:9-11",
+          "book": "Tite",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Mais évite les discussions folles, les généalogies, les querelles, les disputes relatives à la loi; car elles sont inutiles et vaines.\n10 Eloigne de toi, après un premier et un second avertissement, celui qui provoque des divisions,\n11 sachant qu'un homme de cette espèce est perverti, et qu'il pèche, en se condamnant lui-même.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Titus.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Titus 3:9-11"
+        }
+      ]
+    }
+  }
+}

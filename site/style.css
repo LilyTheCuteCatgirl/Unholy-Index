@@ -1128,6 +1128,9 @@ mark {
 .crown-stat-incoherence {
   color: #69a9e8;
 }
+.crown-stat-useless-rules {
+  color: #63c8b7;
+}
 .crown-stat-empty {
   color: var(--muted);
 }

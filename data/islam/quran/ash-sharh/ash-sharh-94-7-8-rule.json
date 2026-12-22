@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ash-sharh-94-7-8-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "When free from one task, strive and turn desire toward the Lord.",
+  "passages": [
+    {
+      "reference": "Ash-Sharh (94:7-8)",
+      "book": "Ash-Sharh",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "7 So when thou art relieved, still toil\n8 And strive to please thy Lord",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Lorsque l’on est libre d’une tâche, s’efforcer et désirer son Seigneur.",
+      "passages": [
+        {
+          "reference": "L’ouverture (94:7-8)",
+          "book": "L’ouverture",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "7 Quand tu te libères, donc, lève-toi,\n8 et à ton Seigneur aspire.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/94:7",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ash-Sharh (94:7-8)"
+        }
+      ]
+    }
+  }
+}

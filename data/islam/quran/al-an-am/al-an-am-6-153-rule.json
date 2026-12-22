@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-an-am-6-153-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Follow the straight path and do not follow the divergent paths.",
+  "passages": [
+    {
+      "reference": "Al-An'am (6:153)",
+      "book": "Al-An'am",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And (He commandeth you, saying): This is My straight path, so follow it. Follow not other ways, lest ye be parted from His way. This hath He ordained for you, that ye may ward off (evil)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Suivre le chemin droit et ne pas suivre les chemins divergents.",
+      "passages": [
+        {
+          "reference": "Le bétail (6:153)",
+          "book": "Le bétail",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "«Et voilà Mon chemin dans toute sa rectitude, suivez-le donc; et ne suivez pas les sentiers qui vous écartent de Sa voie.» Voilà ce qu'Il vous enjoint. Ainsi atteindrez-vous la piété.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/6:153",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-An'am (6:153)"
+        }
+      ]
+    }
+  }
+}

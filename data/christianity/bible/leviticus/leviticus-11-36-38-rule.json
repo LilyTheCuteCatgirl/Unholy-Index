@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-11-36-38-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["permission"],
+  "description": "A spring or cistern and dry seeds remain clean under the stated conditions; wetted seeds are subject to the specified impurity rule.",
+  "passages": [
+    {
+      "reference": "Leviticus 11:36-38",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "36 Nevertheless a spring or a cistern in which water is gathered shall be clean, but that which touches their carcass shall be unclean.\n37 If part of their carcass falls on any sowing seed which is to be sown, it is clean.\n38 But if water is put on the seed, and part of their carcass falls on it, it is unclean to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une source ou citerne et les graines sèches restent pures aux conditions indiquées ; les graines mouillées sont soumises à la règle d’impureté précisée.",
+      "passages": [
+        {
+          "reference": "Lévitique 11:36-38",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "36 Il n'y aura que les sources et les citernes, formant des amas d'eaux, qui resteront pures; mais celui qui y touchera de leurs corps morts sera impur.\n37 S'il tombe quelque chose de leurs corps morts sur une semence qui doit être semée, elle restera pure;\n38 mais si l'on a mis de l'eau sur la semence, et qu'il y tombe quelque chose de leurs corps morts, vous la regarderez comme souillée.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 11:36-38"
+        }
+      ]
+    }
+  }
+}

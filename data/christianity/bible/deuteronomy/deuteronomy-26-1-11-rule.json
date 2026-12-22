@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-26-1-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Bring firstfruits of the land to the chosen place, make the prescribed declaration and rejoice.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 26:1-11",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 It shall be, when you have come in to the land which the LORD your God gives you for an inheritance, possess it, and dwell in it,\n2 that you shall take some of the first of all the fruit of the ground, which you shall bring in from your land that the LORD your God gives you. You shall put it in a basket, and shall go to the place which the LORD your God shall choose to cause his name to dwell there.\n3 You shall come to the priest who shall be in those days, and tell him, “I profess today to the LORD your God, that I have come to the land which the LORD swore to our fathers to give us.”\n4 The priest shall take the basket out of your hand, and set it down before the LORD your God’s altar.\n5 You shall answer and say before the LORD your God, “My father was a Syrian ready to perish. He went down into Egypt, and lived there, few in number. There he became a great, mighty, and populous nation.\n6 The Egyptians mistreated us, afflicted us, and imposed hard labor on us.\n7 Then we cried to the LORD, the God of our fathers. The LORD heard our voice, and saw our affliction, our toil, and our oppression.\n8 The LORD brought us out of Egypt with a mighty hand, with an outstretched arm, with great terror, with signs, and with wonders;\n9 and he has brought us into this place, and has given us this land, a land flowing with milk and honey.\n10 Now, behold, I have brought the first of the fruit of the ground, which you, the LORD, have given me.” You shall set it down before the LORD your God, and worship before the LORD your God.\n11 You shall rejoice in all the good which the LORD your God has given to you, and to your house, you, and the Levite, and the foreigner who is among you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Apporter les prémices de la terre au lieu choisi, faire la déclaration prescrite et se réjouir.",
+      "passages": [
+        {
+          "reference": "Deutéronome 26:1-11",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Lorsque tu seras entré dans le pays que l'Eternel, ton Dieu, te donne pour héritage, lorsque tu le posséderas et y seras établi,\n2 tu prendras des prémices de tous les fruits que tu retireras du sol dans le pays que l'Eternel, ton Dieu, te donne, tu les mettras dans une corbeille, et tu iras au lieu que choisira l'Eternel, ton Dieu, pour y faire résider son nom.\n3 Tu te présenteras au sacrificateur alors en fonctions, et tu lui diras: Je déclare aujourd'hui à l'Eternel, ton Dieu, que je suis entré dans le pays que l'Eternel a juré à nos pères de nous donner.\n4 Le sacrificateur recevra la corbeille de ta main, et la déposera devant l'autel de l'Eternel, ton Dieu.\n5 Tu prendras encore la parole, et tu diras devant l'Eternel, ton Dieu: Mon père était un Araméen nomade; il descendit en Egypte avec peu de gens, et il y fixa son séjour; là, il devint une nation grande, puissante et nombreuse.\n6 Les Egyptiens nous maltraitèrent et nous opprimèrent, et ils nous soumirent à une dure servitude.\n7 Nous criâmes à l'Eternel, le Dieu de nos pères. L'Eternel entendit notre voix, et il vit notre oppression, nos peines et nos misères.\n8 Et l'Eternel nous fit sortir d'Egypte, à main forte et à bras étendu, avec des prodiges de terreur, avec des signes et des miracles.\n9 Il nous a conduits dans ce lieu, et il nous a donné ce pays, pays où coulent le lait et le miel.\n10 Maintenant voici, j'apporte les prémices des fruits du sol que tu m'as donné, ô Eternel! Tu les déposeras devant l'Eternel, ton Dieu, et tu te prosterneras devant l'Eternel, ton Dieu.\n11 Puis tu te réjouiras, avec le Lévite et avec l'étranger qui sera au milieu de toi, pour tous les biens que l'Eternel, ton Dieu, t'a donnés, à toi et à ta maison.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 26:1-11"
+        }
+      ]
+    }
+  }
+}

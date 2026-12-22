@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-2-timothy-2-14-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Avoid quarrels about words and profane empty chatter; handle the word of truth correctly.",
+  "passages": [
+    {
+      "reference": "2 Timothy 2:14-16",
+      "book": "2 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 Remind them of these things, charging them in the sight of the Lord that they don’t argue about words to no profit, to the subverting of those who hear.\n15 Give diligence to present yourself approved by God, a workman who doesn’t need to be ashamed, properly handling the Word of Truth.\n16 But shun empty chatter, for it will go further in ungodliness,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Éviter les disputes de mots et les discours profanes et vains ; dispenser correctement la parole de la vérité.",
+      "passages": [
+        {
+          "reference": "2 Timothée 2:14-16",
+          "book": "2 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Rappelle ces choses, en conjurant devant Dieu qu'on évite les disputes de mots, qui ne servent qu'à la ruine de ceux qui écoutent.\n15 Efforce-toi de te présenter devant Dieu comme un homme éprouvé, un ouvrier qui n'a point à rougir, qui dispense droitement la parole de la vérité.\n16 Evite les discours vains et profanes; car ceux qui les tiennent avanceront toujours plus dans l'impiété,",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "2 Timothy 2:14-16"
+        }
+      ]
+    }
+  }
+}

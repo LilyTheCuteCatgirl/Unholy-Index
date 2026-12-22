@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-psalms-100-2-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Serve the LORD with gladness and enter his gates with thanksgiving.",
+  "passages": [
+    {
+      "reference": "Psalms 100:2-4",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 Serve the LORD with gladness. Come before his presence with singing.\n3 Know that the LORD, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture.\n4 Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ps.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Servir l’Éternel avec joie et entrer dans ses portes avec des actions de grâces.",
+      "passages": [
+        {
+          "reference": "Psaumes 100:2-4",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Servez l'Eternel, avec joie, Venez avec allégresse en sa présence!\n3 Sachez que l'Eternel est Dieu! C'est lui qui nous a faits, et nous lui appartenons; Nous sommes son peuple, et le troupeau de son pâturage.\n4 Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ps.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Psalms 100:2-4"
+        }
+      ]
+    }
+  }
+}

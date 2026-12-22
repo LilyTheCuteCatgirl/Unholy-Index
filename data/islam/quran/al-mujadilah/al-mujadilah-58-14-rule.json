@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-mujadilah-58-14-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Taking as allies the people described as objects of Allah's anger is condemned.",
+  "passages": [
+    {
+      "reference": "Al-Mujadilah (58:14)",
+      "book": "Al-Mujadilah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Hast thou not seen those who take for friends a folk with whom Allah is wroth? They are neither of you nor of them, and they swear a false oath knowingly",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prendre pour alliés les gens décrits comme objets de la colère d’Allah est condamné.",
+      "passages": [
+        {
+          "reference": "La plaideuse (58:14)",
+          "book": "La plaideuse",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "N'as-tu pas vu ceux qui ont pris pour alliés des gens contre qui Allah S'est courroucé? Ils ne sont ni des vôtres, ni des leurs; et ils jurent mensongèrement, alors qu'ils savent.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/58:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Mujadilah (58:14)"
+        }
+      ]
+    }
+  }
+}

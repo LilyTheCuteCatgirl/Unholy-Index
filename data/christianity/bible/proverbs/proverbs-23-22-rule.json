@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-23-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Listen to one's father and do not despise one's mother when she is old.",
+  "passages": [
+    {
+      "reference": "Proverbs 23:22",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 Listen to your father who gave you life, and don’t despise your mother when she is old.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Écouter son père et ne pas mépriser sa mère quand elle est vieille.",
+      "passages": [
+        {
+          "reference": "Proverbes 23:22",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Ecoute ton père, lui qui t'a engendré, Et ne méprise pas ta mère, quand elle est devenue vieille.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 23:22"
+        }
+      ]
+    }
+  }
+}

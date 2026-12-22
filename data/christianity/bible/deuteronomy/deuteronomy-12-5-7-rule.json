@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-12-5-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Seek the place chosen by the LORD and bring the specified offerings there.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 12:5-7",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 But to the place which the LORD your God shall choose out of all your tribes, to put his name there, you shall seek his habitation, and you shall come there.\n6 You shall bring your burnt offerings, your sacrifices, your tithes, the wave offering of your hand, your vows, your free will offerings, and the firstborn of your herd and of your flock there.\n7 There you shall eat before the LORD your God, and you shall rejoice in all that you put your hand to, you and your households, in which the LORD your God has blessed you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rechercher le lieu choisi par l’Éternel et y apporter les offrandes indiquées.",
+      "passages": [
+        {
+          "reference": "Deutéronome 12:5-7",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Mais vous le chercherez à sa demeure, et vous irez au lieu que l'Eternel, votre Dieu, choisira parmi toutes vos tribus pour y placer son nom.\n6 C'est là que vous présenterez vos holocaustes, vos sacrifices, vos dîmes, vos prémices, vos offrandes en accomplissement d'un voeu, vos offrandes volontaires, et les premiers-nés de votre gros et de votre menu bétail.\n7 C'est là que vous mangerez devant l'Eternel, votre Dieu, et que, vous et vos familles, vous ferez servir à votre joie tous les biens par lesquels l'Eternel, votre Dieu, vous aura bénis.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 12:5-7"
+        }
+      ]
+    }
+  }
+}

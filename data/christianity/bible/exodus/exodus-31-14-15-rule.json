@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-31-14-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Keep the Sabbath holy; doing work on it is assigned the stated penalty.",
+  "passages": [
+    {
+      "reference": "Exodus 31:14-15",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 You shall keep the Sabbath therefore, for it is holy to you. Everyone who profanes it shall surely be put to death; for whoever does any work therein, that soul shall be cut off from among his people.\n15 Six days shall work be done, but on the seventh day is a Sabbath of solemn rest, holy to the LORD. Whoever does any work on the Sabbath day shall surely be put to death.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Observer le sabbat comme jour saint ; le travail ce jour-là entraîne la peine indiquée.",
+      "passages": [
+        {
+          "reference": "Exode 31:14-15",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Vous observerez le sabbat, car il sera pour vous une chose sainte. Celui qui le profanera, sera puni de mort; celui qui fera quelque ouvrage ce jour-là, sera retranché du milieu de son peuple.\n15 On travaillera six jours; mais le septième jour est le sabbat, le jour du repos, consacré à l'Eternel. Celui qui fera quelque ouvrage le jour du sabbat, sera puni de mort.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 31:14-15"
+        }
+      ]
+    }
+  }
+}

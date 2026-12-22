@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-6-29-30-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Offer the other cheek, do not withhold the tunic as described, give to those who ask and do not demand goods back.",
+  "passages": [
+    {
+      "reference": "Luke 6:29-30",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "29 To him who strikes you on the cheek, offer also the other; and from him who takes away your cloak, don’t withhold your coat also.\n30 Give to everyone who asks you, and don’t ask him who takes away your goods to give them back again.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Présenter l’autre joue, ne pas refuser la tunique selon le passage, donner à ceux qui demandent et ne pas réclamer ses biens.",
+      "passages": [
+        {
+          "reference": "Luc 6:29-30",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "29 Si quelqu'un te frappe sur une joue, présente-lui aussi l'autre. Si quelqu'un prend ton manteau, ne l'empêche pas de prendre encore ta tunique.\n30 Donne à quiconque te demande, et ne réclame pas ton bien à celui qui s'en empare.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 6:29-30"
+        }
+      ]
+    }
+  }
+}

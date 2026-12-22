@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-14-28-29-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Every third year store the tithe locally for Levites, foreigners, orphans and widows.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 14:28-29",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "28 At the end of every three years you shall bring all the tithe of your increase in the same year, and shall store it within your gates.\n29 The Levite, because he has no portion nor inheritance with you, as well as the foreigner living among you, the fatherless, and the widow who are within your gates shall come, and shall eat and be satisfied; that the LORD your God may bless you in all the work of your hand which you do.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Tous les trois ans déposer la dîme dans les villes pour les Lévites, étrangers, orphelins et veuves.",
+      "passages": [
+        {
+          "reference": "Deutéronome 14:28-29",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "28 Au bout de trois ans, tu sortiras toute la dîme de tes produits pendant la troisième année, et tu la déposeras dans tes portes.\n29 Alors viendront le Lévite, qui n'a ni part ni héritage avec toi, l'étranger, l'orphelin et la veuve, qui seront dans tes portes, et ils mangeront et se rassasieront, afin que l'Eternel, ton Dieu, te bénisse dans tous les travaux que tu entreprendras de tes mains.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 14:28-29"
+        }
+      ]
+    }
+  }
+}

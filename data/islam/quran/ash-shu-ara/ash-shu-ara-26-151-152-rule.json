@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ash-shu-ara-26-151-152-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not obey the command of those who transgress and spread corruption without reform.",
+  "passages": [
+    {
+      "reference": "Ash-Shu'ara (26:151-152)",
+      "book": "Ash-Shu'ara",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "151 And obey not the command of the prodigal\n152 Who spread corruption in the earth, and reform not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas obéir à l’ordre des transgresseurs qui sèment la corruption sans réformer.",
+      "passages": [
+        {
+          "reference": "Les poètes (26:151-152)",
+          "book": "Les poètes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "151 N'obéissez pas à l'ordre des outranciers,\n152 qui sèment le désordre sur la terre et n'améliorent rien».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/26:151",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ash-Shu'ara (26:151-152)"
+        }
+      ]
+    }
+  }
+}

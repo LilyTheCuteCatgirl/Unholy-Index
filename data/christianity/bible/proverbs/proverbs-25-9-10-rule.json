@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-25-9-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Argue one's case with a neighbor without revealing another person's secret.",
+  "passages": [
+    {
+      "reference": "Proverbs 25:9-10",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 Debate your case with your neighbor, and don’t betray the confidence of another,\n10 lest one who hears it put you to shame, and your bad reputation never depart.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Débattre de sa cause avec son prochain sans révéler le secret d’un autre.",
+      "passages": [
+        {
+          "reference": "Proverbes 25:9-10",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Défends ta cause contre ton prochain, Mais ne révèle pas le secret d'un autre,\n10 De peur qu'en l'apprenant il ne te couvre de honte, Et que ta mauvaise renommée ne s'efface pas.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 25:9-10"
+        }
+      ]
+    }
+  }
+}

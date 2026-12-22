@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-6-12-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "The fire on the altar must be kept burning and must not go out.",
+  "passages": [
+    {
+      "reference": "Leviticus 6:12-13",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 The fire on the altar shall be kept burning on it, it shall not go out; and the priest shall burn wood on it every morning. He shall lay the burnt offering in order upon it, and shall burn on it the fat of the peace offerings.\n13 Fire shall be kept burning on the altar continually; it shall not go out.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le feu sur l’autel doit brûler continuellement et ne doit pas s’éteindre.",
+      "passages": [
+        {
+          "reference": "Lévitique 6:12-13",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Le feu brûlera sur l'autel, il ne s'éteindra point; chaque matin, le sacrificateur y allumera du bois, arrangera l'holocauste, et brûlera la graisse des sacrifices d'actions de grâces.\n13 Le feu brûlera continuellement sur l'autel, il ne s'éteindra point.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 6:12-13"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-sad-38-26-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "David is commanded to judge with truth and not follow desire.",
+  "passages": [
+    {
+      "reference": "Sad (38:26)",
+      "book": "Sad",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "(And it was said unto him): O David! Lo! We have set thee as a viceroy in the earth; therefor judge aright between mankind, and follow not desire that it beguile thee from the way of Allah. Lo! those who wander from the way of Allah have an awful doom, forasmuch as they forgot the Day of Reckoning",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est ordonné à David de juger selon la vérité et de ne pas suivre les passions.",
+      "passages": [
+        {
+          "reference": "Sad (38:26)",
+          "book": "Sad",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "«O David, Nous avons fait de toi un calife sur la terre. Juge donc en toute équité parmi les gens et ne suis pas la passion: sinon elle t'égarera du sentier d'Allah». Car ceux qui s'égarent du sentier d'Allah auront un dur châtiment pour avoir oublié le Jour des Comptes.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/38:26",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Sad (38:26)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-6-9-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Pray according to the prayer given in the passage.",
+  "passages": [
+    {
+      "reference": "Matthew 6:9-13",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 Pray like this: “‘Our Father in heaven, may your name be kept holy.\n10 Let your Kingdom come. Let your will be done on earth as it is in heaven.\n11 Give us today our daily bread.\n12 Forgive us our debts, as we also forgive our debtors.\n13 Bring us not into temptation, but deliver us from the evil one. For yours is the Kingdom, the power, and the glory forever. Amen.’",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prier selon la prière donnée dans le passage.",
+      "passages": [
+        {
+          "reference": "Matthieu 6:9-13",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Voici donc comment vous devez prier: Notre Père qui es aux cieux! Que ton nom soit sanctifié;\n10 que ton règne vienne; que ta volonté soit faite sur la terre comme au ciel.\n11 Donne-nous aujourd'hui notre pain quotidien;\n12 pardonne-nous nos offenses, comme nous aussi nous pardonnons à ceux qui nous ont offensés;\n13 ne nous induis pas en tentation, mais délivre-nous du malin. Car c'est à toi qu'appartiennent, dans tous les siècles, le règne, la puissance et la gloire. Amen!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 6:9-13"
+        }
+      ]
+    }
+  }
+}

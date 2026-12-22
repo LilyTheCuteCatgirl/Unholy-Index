@@ -1,0 +1,76 @@
+{
+  "id": "islam-hadith-sahih-al-bukhari-13-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Love for one's brother what one loves for oneself.",
+  "passages": [
+    {
+      "reference": "Sahih al-Bukhari 13",
+      "book": "Sahih al-Bukhari",
+      "work": "Hadith",
+      "version": "Independent translation from Arabic (matn)",
+      "text": "No one among you believes until he loves for his brother what he loves for himself.",
+      "sources": [
+        {
+          "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/13.json",
+          "label": "Arabic source text"
+        },
+        {
+          "url": "https://sunnah.com/bukhari:13",
+          "label": "Collection reference"
+        }
+      ],
+      "license": "Independent translation of classical Arabic text"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aimer pour son frère ce que l’on aime pour soi-même.",
+      "passages": [
+        {
+          "reference": "Sahih al-Bukhari 13",
+          "book": "Sahih al-Bukhari",
+          "work": "Hadith",
+          "version": "Traduction indépendante de l’arabe (matn)",
+          "text": "Nul d’entre vous ne croit tant qu’il n’aime pas pour son frère ce qu’il aime pour lui-même.",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/13.json",
+              "label": "Texte source arabe"
+            },
+            {
+              "url": "https://sunnah.com/bukhari:13",
+              "label": "Référence du recueil"
+            }
+          ],
+          "license": "Traduction indépendante du texte arabe classique",
+          "originalReference": "Sahih al-Bukhari 13"
+        }
+      ]
+    },
+    "ar": {
+      "passages": [
+        {
+          "reference": "صحيح البخاري 13",
+          "book": "صحيح البخاري",
+          "work": "حديث",
+          "version": "النص العربي",
+          "text": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، عَنْ شُعْبَةَ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ وَعَنْ حُسَيْنٍ الْمُعَلِّمِ، قَالَ حَدَّثَنَا قَتَادَةُ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ ‏\"‏‏.‏",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/13.json",
+              "label": "Arabic source text"
+            },
+            {
+              "url": "https://sunnah.com/bukhari:13",
+              "label": "Collection reference"
+            }
+          ],
+          "license": "Classical Arabic text",
+          "originalReference": "Sahih al-Bukhari 13"
+        }
+      ]
+    }
+  }
+}

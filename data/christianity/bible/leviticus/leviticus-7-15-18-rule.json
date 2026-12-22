@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-7-15-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "Eat thanksgiving sacrifice meat on the same day; vow or voluntary sacrifice meat may also be eaten the next day, but not the third.",
+  "passages": [
+    {
+      "reference": "Leviticus 7:15-18",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 The flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten on the day of his offering. He shall not leave any of it until the morning.\n16 “‘But if the sacrifice of his offering is a vow, or a free will offering, it shall be eaten on the day that he offers his sacrifice. On the next day what remains of it shall be eaten,\n17 but what remains of the meat of the sacrifice on the third day shall be burned with fire.\n18 If any of the meat of the sacrifice of his peace offerings is eaten on the third day, it will not be accepted, and it shall not be credited to him who offers it. It will be an abomination, and the soul who eats any of it will bear his iniquity.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Manger la chair du sacrifice de reconnaissance le jour même ; celle d’un sacrifice volontaire ou votif peut aussi être mangée le lendemain, mais pas le troisième jour.",
+      "passages": [
+        {
+          "reference": "Lévitique 7:15-18",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 La chair du sacrifice de reconnaissance et d'actions de grâces sera mangée le jour où il est offert; on n'en laissera rien jusqu'au matin.\n16 Si quelqu'un offre un sacrifice pour l'accomplissement d'un voeu ou comme offrande volontaire, la victime sera mangée le jour où il l'offrira, et ce qui en restera sera mangé le lendemain.\n17 Ce qui restera de la chair de la victime sera brûlé au feu le troisième jour.\n18 Dans le cas où l'on mangerait de la chair de son sacrifice d'actions de grâces le troisième jour, le sacrifice ne sera point agréé; il n'en sera pas tenu compte à celui qui l'a offert; ce sera une chose infecte, et quiconque en mangera restera chargé de sa faute.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 7:15-18"
+        }
+      ]
+    }
+  }
+}

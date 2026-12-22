@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-16-16-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Gather manna according to the number of people and the specified measure.",
+  "passages": [
+    {
+      "reference": "Exodus 16:16-18",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 This is the thing which the LORD has commanded: ‘Gather of it everyone according to his eating; an omer a head, according to the number of your persons, you shall take it, every man for those who are in his tent.’”\n17 The children of Israel did so, and some gathered more, some less.\n18 When they measured it with an omer, he who gathered much had nothing over, and he who gathered little had no lack. They each gathered according to his eating.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ramasser la manne selon le nombre de personnes et la mesure indiquée.",
+      "passages": [
+        {
+          "reference": "Exode 16:16-18",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Voici ce que l'Eternel a ordonné: Que chacun de vous en ramasse ce qu'il faut pour sa nourriture, un omer par tête, suivant le nombre de vos personnes; chacun en prendra pour ceux qui sont dans sa tente.\n17 Les Israélites firent ainsi; et ils en ramassèrent les uns plus, les autres moins.\n18 On mesurait ensuite avec l'omer; celui qui avait ramassé plus n'avait rien de trop, et celui qui avait ramassé moins n'en manquait pas. Chacun ramassait ce qu'il fallait pour sa nourriture.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 16:16-18"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-galatians-6-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "A person taught the word should share good things with their teacher.",
+  "passages": [
+    {
+      "reference": "Galatians 6:6",
+      "book": "Galatians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 But let him who is taught in the word share all good things with him who teaches.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gal.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Celui à qui l’on enseigne la parole doit partager ses biens avec celui qui l’enseigne.",
+      "passages": [
+        {
+          "reference": "Galates 6:6",
+          "book": "Galates",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Que celui à qui l'on enseigne la parole fasse part de tous ses biens à celui qui l'enseigne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gal.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Galatians 6:6"
+        }
+      ]
+    }
+  }
+}

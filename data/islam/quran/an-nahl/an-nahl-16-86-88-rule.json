@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nahl-16-86-88-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended"],
+  "description": "The passage condemns associating partners with Allah and obstructing his path.",
+  "passages": [
+    {
+      "reference": "An-Nahl (16:86-88)",
+      "book": "An-Nahl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "86 And when those who ascribed partners to Allah behold those partners of theirs, they will say: Our Lord! these are our partners unto whom we used to cry instead of Thee. But they will fling to them the saying: Lo! ye verily are liars\n87 And they proffer unto Allah submission on that day, and all that they used to invent hath failed them\n88 For those who disbelieve and debar (men) from the way of Allah, We add doom to doom because they wrought corruption",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage condamne l’association à Allah et le fait de détourner de Son sentier.",
+      "passages": [
+        {
+          "reference": "L’abeille (16:86-88)",
+          "book": "L’abeille",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "86 Quand les associateurs verront ceux qu'ils associaient à Allah, ils diront: «O notre Seigneur, voilà nos divinités que nous invoquions en dehors de Toi». Mais [leurs associés] leur adresseront la parole: «Vous êtes assurément des menteurs».\n87 Ils offriront ce jour-là à Allah la soumission, et ce qu'ils avaient inventé sera perdu pour eux.\n88 Ceux qui ne croyaient pas et obstruaient le sentier d'Allah, Nous leur ajouterons châtiment sur châtiment, pour la corruption qu'ils semaient (sur terre).",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/16:86",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nahl (16:86-88)"
+        }
+      ]
+    }
+  }
+}

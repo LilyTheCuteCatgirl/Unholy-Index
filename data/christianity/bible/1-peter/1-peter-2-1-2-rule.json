@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-peter-2-1-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Put away malice, deceit, hypocrisy, envy and evil speaking.",
+  "passages": [
+    {
+      "reference": "1 Peter 2:1-2",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Putting away therefore all wickedness, all deceit, hypocrisies, envies, and all evil speaking,\n2 as newborn babies, long for the pure spiritual milk, that with it you may grow,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rejeter la malice, la ruse, l’hypocrisie, l’envie et les médisances.",
+      "passages": [
+        {
+          "reference": "1 Pierre 2:1-2",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Rejetant donc toute malice et toute ruse, la dissimulation, l'envie, et toute médisance,\n2 désirez, comme des enfants nouveau-nés, le lait spirituel et pur, afin que par lui vous croissiez pour le salut,",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Peter 2:1-2"
+        }
+      ]
+    }
+  }
+}

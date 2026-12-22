@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-10-11-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The disciples must seek worthy hosts, greet the house and shake off dust when not received.",
+  "passages": [
+    {
+      "reference": "Matthew 10:11-14",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 Into whatever city or village you enter, find out who in it is worthy, and stay there until you go on.\n12 As you enter into the household, greet it.\n13 If the household is worthy, let your peace come on it, but if it isn’t worthy, let your peace return to you.\n14 Whoever doesn’t receive you or hear your words, as you go out of that house or that city, shake the dust off your feet.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les disciples doivent chercher un hôte digne, saluer la maison et secouer la poussière lorsqu’ils ne sont pas reçus.",
+      "passages": [
+        {
+          "reference": "Matthieu 10:11-14",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Dans quelque ville ou village que vous entriez, informez-vous s'il s'y trouve quelque homme digne de vous recevoir; et demeurez chez lui jusqu'à ce que vous partiez.\n12 En entrant dans la maison, saluez-la;\n13 et, si la maison en est digne, que votre paix vienne sur elle; mais si elle n'en est pas digne, que votre paix retourne à vous.\n14 Lorsqu'on ne vous recevra pas et qu'on n'écoutera pas vos paroles, sortez de cette maison ou de cette ville et secouez la poussière de vos pieds.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 10:11-14"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-saba-34-46-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "The Messenger is instructed to exhort people to stand for Allah in pairs or singly and reflect.",
+  "passages": [
+    {
+      "reference": "Saba (34:46)",
+      "book": "Saba",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Say (unto them, O Muhammad): I exhort you unto one thing only: that ye awake, for Allah's sake, by twos and singly, and then reflect: There is no madness in your comrade. He is naught else than a warner unto you in face of a terrific doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est ordonné au Messager d’exhorter les gens à se lever pour Allah par deux ou individuellement et à réfléchir.",
+      "passages": [
+        {
+          "reference": "Saba (34:46)",
+          "book": "Saba",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Dis: «Je vous exhorte seulement à une chose: que pour Allah vous vous leviez, par deux ou isolément, et qu'ensuite vous réfléchissiez. Votre compagnon (Muhammad) n'est nullement possédé: il n'est pour vous qu'un avertisseur annonçant un dur châtiment».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/34:46",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Saba (34:46)"
+        }
+      ]
+    }
+  }
+}

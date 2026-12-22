@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-2-peter-3-17-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Be on guard against being led away by error and grow in grace and knowledge.",
+  "passages": [
+    {
+      "reference": "2 Peter 3:17-18",
+      "book": "2 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 You therefore, beloved, knowing these things beforehand, beware, lest being carried away with the error of the wicked, you fall from your own steadfastness.\n18 But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and forever. Amen.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se tenir sur ses gardes pour ne pas être entraîné par l’erreur et croître dans la grâce et la connaissance.",
+      "passages": [
+        {
+          "reference": "2 Pierre 3:17-18",
+          "book": "2 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Vous donc, bien-aimés, qui êtes avertis, mettez-vous sur vos gardes, de peur qu'entraînés par l'égarement des impies, vous ne veniez à déchoir de votre fermeté.\n18 Mais croissez dans la grâce et dans la connaissance de notre Seigneur et Sauveur Jésus-Christ. A lui soit la gloire, maintenant et pour l'éternité! Amen!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "2 Peter 3:17-18"
+        }
+      ]
+    }
+  }
+}

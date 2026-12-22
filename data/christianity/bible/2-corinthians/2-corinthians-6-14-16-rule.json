@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-2-corinthians-6-14-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not be unequally yoked with unbelievers; the text contrasts the listed spiritual opposites.",
+  "passages": [
+    {
+      "reference": "2 Corinthians 6:14-16",
+      "book": "2 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 Don’t be unequally yoked with unbelievers, for what fellowship do righteousness and iniquity have? Or what fellowship does light have with darkness?\n15 What agreement does Christ have with Belial? Or what portion does a believer have with an unbeliever?\n16 What agreement does a temple of God have with idols? For you are a temple of the living God. Even as God said, “I will dwell in them and walk in them. I will be their God and they will be my people.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se mettre sous un joug étranger avec les non-croyants ; le texte oppose les réalités spirituelles énumérées.",
+      "passages": [
+        {
+          "reference": "2 Corinthiens 6:14-16",
+          "book": "2 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Ne vous mettez pas avec les infidèles sous un joug étranger. Car quel rapport y a-t-il entre la justice et l'iniquité? ou qu'y a-t-il de commun entre la lumière et les ténèbres?\n15 Quel accord y a-t-il entre Christ et Bélial? ou quelle part a le fidèle avec l'infidèle?\n16 Quel rapport y a-t-il entre le temple de Dieu et les idoles? Car nous sommes le temple du Dieu vivant, comme Dieu l'a dit: J'habiterai et je marcherai au milieu d'eux; je serai leur Dieu, et ils seront mon peuple.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "2 Corinthians 6:14-16"
+        }
+      ]
+    }
+  },
+  "crowns": [
+    "useless-rules"
+  ]
+}

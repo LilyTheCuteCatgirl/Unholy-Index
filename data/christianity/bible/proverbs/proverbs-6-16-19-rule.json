@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-6-16-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Pride, lying, violence against the innocent, malicious plans, evil conduct, false witness and sowing discord are described as hated by the LORD.",
+  "passages": [
+    {
+      "reference": "Proverbs 6:16-19",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 There are six things which the LORD hates; yes, seven which are an abomination to him:\n17 arrogant eyes, a lying tongue, hands that shed innocent blood,\n18 a heart that devises wicked schemes, feet that are swift in running to mischief,\n19 a false witness who utters lies, and he who sows discord among brothers.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’orgueil, le mensonge, la violence contre l’innocent, les mauvais desseins, la mauvaise conduite, le faux témoignage et la discorde sont présentés comme détestés par l’Éternel.",
+      "passages": [
+        {
+          "reference": "Proverbes 6:16-19",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Il y a six choses que hait l'Eternel, Et même sept qu'il a en horreur;\n17 Les yeux hautains, la langue menteuse, Les mains qui répandent le sang innocent,\n18 Le coeur qui médite des projets iniques, Les pieds qui se hâtent de courir au mal,\n19 Le faux témoin qui dit des mensonges, Et celui qui excite des querelles entre frères.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 6:16-19"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-24-5-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Bake twelve loaves, arrange them as prescribed every Sabbath, and assign them to Aaron and his sons.",
+  "passages": [
+    {
+      "reference": "Leviticus 24:5-9",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 “You shall take fine flour, and bake twelve cakes of it: two tenths of an ephah shall be in one cake.\n6 You shall set them in two rows, six on a row, on the pure gold table before the LORD.\n7 You shall put pure frankincense on each row, that it may be to the bread for a memorial, even an offering made by fire to the LORD.\n8 Every Sabbath day he shall set it in order before the LORD continually. It is an everlasting covenant on the behalf of the children of Israel.\n9 It shall be for Aaron and his sons. They shall eat it in a holy place; for it is most holy to him of the offerings of the LORD made by fire by a perpetual statute.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Cuire douze pains, les disposer selon la prescription chaque sabbat et les attribuer à Aaron et à ses fils.",
+      "passages": [
+        {
+          "reference": "Lévitique 24:5-9",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Tu prendras de la fleur de farine, et tu en feras douze gâteaux; chaque gâteau sera de deux dixièmes.\n6 Tu les placeras en deux piles, six par pile, sur la table d'or pur devant l'Eternel.\n7 Tu mettras de l'encens pur sur chaque pile, et il sera sur le pain comme souvenir, comme une offrande consumée par le feu devant l'Eternel.\n8 Chaque jour de sabbat, on rangera ces pains devant l'Eternel, continuellement: c'est une alliance perpétuelle qu'observeront les enfants d'Israël.\n9 Ils appartiendront à Aaron et à ses fils, et ils les mangeront dans un lieu saint; car ce sera pour eux une chose très sainte, une part des offrandes consumées par le feu devant l'Eternel. C'est une loi perpétuelle.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 24:5-9"
+        }
+      ]
+    }
+  }
+}

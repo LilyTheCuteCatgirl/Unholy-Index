@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-john-5-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Keep yourselves from idols.",
+  "passages": [
+    {
+      "reference": "1 John 5:21",
+      "book": "1 John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 Little children, keep yourselves from idols.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se garder des idoles.",
+      "passages": [
+        {
+          "reference": "1 Jean 5:21",
+          "book": "1 Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 Petits enfants, gardez-vous des idoles.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 John 5:21"
+        }
+      ]
+    }
+  }
+}

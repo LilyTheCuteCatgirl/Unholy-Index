@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nisa-4-83-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Spreading news of security or fear is criticized; referring it to the Messenger and those in authority is preferred.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:83)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And if any tidings, whether of safety or fear, come unto them, they noise it abroad, whereas if they had referred it to the messenger and to such of them as are in authority, those among them who are able to think out the matter would have known it. If it had not been for the grace of Allah upon you and His mercy ye would have followed Satan, save a few (of you)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Répandre les nouvelles de sécurité ou de crainte est critiqué ; les rapporter au Messager et aux détenteurs de l’autorité est préféré.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:83)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Quand leur parvient une nouvelle rassurante ou alarmante, ils la diffusent. S'ils la rapportaient au Messager et aux détenteurs du commandement parmi eux, ceux d'entre eux qui cherchent à être éclairés, auraient appris (la vérité de la bouche du Prophète et des détenteurs du commandement). Et n'eussent été la grâce d'Allah sur vous et Sa miséricorde, vous auriez suivi le Diable, à part quelques-uns.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:83",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nisa (4:83)"
+        }
+      ]
+    }
+  }
+}

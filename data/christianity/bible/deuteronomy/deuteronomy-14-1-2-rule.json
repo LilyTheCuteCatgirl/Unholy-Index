@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-14-1-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not cut oneself or shave the front of the head for the dead.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 14:1-2",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 You are the children of the LORD your God. You shall not cut yourselves, nor make any baldness between your eyes for the dead.\n2 For you are a holy people to the LORD your God, and the LORD has chosen you to be a people for his own possession, above all peoples who are on the face of the earth.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas s’inciser ni se raser entre les yeux pour un mort.",
+      "passages": [
+        {
+          "reference": "Deutéronome 14:1-2",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Vous êtes les enfants de l'Eternel, votre Dieu. Vous ne vous ferez point d'incisions et vous ne vous ferez point de place chauve entre les yeux pour un mort.\n2 Car tu es un peuple saint pour l'Eternel, ton Dieu; et l'Eternel, ton Dieu, t'a choisi, pour que tu fusses un peuple qui lui appartînt entre tous les peuples qui sont sur la face de la terre.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 14:1-2"
+        }
+      ]
+    }
+  }
+}

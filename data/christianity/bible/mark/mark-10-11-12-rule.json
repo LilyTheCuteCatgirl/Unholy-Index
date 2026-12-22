@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-mark-10-11-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Divorcing one's spouse and marrying another is described as adultery.",
+  "passages": [
+    {
+      "reference": "Mark 10:11-12",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 He said to them, “Whoever divorces his wife and marries another commits adultery against her.\n12 If a woman herself divorces her husband and marries another, she commits adultery.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Mark.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Répudier son conjoint et en épouser un autre est présenté comme un adultère.",
+      "passages": [
+        {
+          "reference": "Marc 10:11-12",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Il leur dit: Celui qui répudie sa femme et qui en épouse une autre, commet un adultère à son égard;\n12 et si une femme quitte son mari et en épouse un autre, elle commet un adultère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Mark.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Mark 10:11-12"
+        }
+      ]
+    }
+  }
+}

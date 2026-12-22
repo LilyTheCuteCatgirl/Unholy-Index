@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-at-tawbah-9-103-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Take charity from the specified people's wealth to purify them and pray for them.",
+  "passages": [
+    {
+      "reference": "At-Tawbah (9:103)",
+      "book": "At-Tawbah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Take alms of their wealth, wherewith thou mayst purify them and mayst make them grow, and pray for them. Lo! thy prayer is an assuagement for them. Allah is Hearer, Knower",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prélever une aumône sur les biens des personnes désignées pour les purifier et prier pour elles.",
+      "passages": [
+        {
+          "reference": "L’immunité ou le repentir (9:103)",
+          "book": "L’immunité ou le repentir",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Prélève de leurs biens une Sadaqa par laquelle tu les purifies et les bénis, et prie pour eux. Ta prière est une quiétude pour eux. Et Allah est Audient et Omniscient.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/9:103",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "At-Tawbah (9:103)"
+        }
+      ]
+    }
+  }
+}

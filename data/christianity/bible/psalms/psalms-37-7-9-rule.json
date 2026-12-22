@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-psalms-37-7-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Wait patiently for the LORD, do not fret over evildoers and refrain from anger.",
+  "passages": [
+    {
+      "reference": "Psalms 37:7-9",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 Rest in the LORD, and wait patiently for him. Don’t fret because of him who prospers in his way, because of the man who makes wicked plots happen.\n8 Cease from anger, and forsake wrath. Don’t fret; it leads only to evildoing.\n9 For evildoers shall be cut off, but those who wait for the LORD shall inherit the land.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ps.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Attendre patiemment l’Éternel, ne pas s’irriter contre les méchants et cesser la colère.",
+      "passages": [
+        {
+          "reference": "Psaumes 37:7-9",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 Garde le silence devant l'Eternel, et espère en lui; Ne t'irrite pas contre celui qui réussit dans ses voies, Contre l'homme qui vient à bout de ses mauvais desseins.\n8 Laisse la colère, abandonne la fureur; Ne t'irrite pas, ce serait mal faire.\n9 Car les méchants seront retranchés, Et ceux qui espèrent en l'Eternel posséderont le pays.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ps.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Psalms 37:7-9"
+        }
+      ]
+    }
+  }
+}

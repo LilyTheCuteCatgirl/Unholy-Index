@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ta-ha-20-114-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not hurry with the Quran before its revelation is completed; ask the Lord to increase knowledge.",
+  "passages": [
+    {
+      "reference": "Ta-Ha (20:114)",
+      "book": "Ta-Ha",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Then exalted be Allah, the True King! And hasten not (O Muhammad) with the Qur'an ere its revelation hath been perfected unto thee, and say: My Lord! Increase me in knowledge",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se hâter de réciter le Coran avant l’achèvement de sa révélation ; demander au Seigneur d’accroître la connaissance.",
+      "passages": [
+        {
+          "reference": "Ta ha (20:114)",
+          "book": "Ta ha",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Que soit éxalté Allah, le Vrai Souverain! Ne te hâte pas [de réciter] le Coran avant que ne te soit achevée sa révélation. Et dis: «O mon Seigneur, accroît mes connaissances!»",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/20:114",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ta-Ha (20:114)"
+        }
+      ]
+    }
+  }
+}

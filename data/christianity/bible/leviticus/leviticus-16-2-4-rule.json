@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-16-2-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Aaron may not enter the holy place at any time indiscriminately and must wear the prescribed linen garments.",
+  "passages": [
+    {
+      "reference": "Leviticus 16:2-4",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 and the LORD said to Moses, “Tell Aaron your brother not to come at just any time into the Most Holy Place within the veil, before the mercy seat which is on the ark; lest he die; for I will appear in the cloud on the mercy seat.\n3 “Aaron shall come into the sanctuary with a young bull for a sin offering, and a ram for a burnt offering.\n4 He shall put on the holy linen tunic. He shall have the linen trousers on his body, and shall put on the linen sash, and he shall be clothed with the linen turban. They are the holy garments. He shall bathe his body in water, and put them on.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aaron ne doit pas entrer dans le sanctuaire à n’importe quel moment et doit porter les vêtements de lin prescrits.",
+      "passages": [
+        {
+          "reference": "Lévitique 16:2-4",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 L'Eternel dit à Moïse: Parle à ton frère Aaron, afin qu'il n'entre pas en tout temps dans le sanctuaire, au dedans du voile, devant le propitiatoire qui est sur l'arche, de peur qu'il ne meure; car j'apparaîtrai dans la nuée sur le propitiatoire.\n3 Voici de quelle manière Aaron entrera dans le sanctuaire. Il prendra un jeune taureau pour le sacrifice d'expiation et un bélier pour l'holocauste.\n4 Il se revêtira de la tunique sacrée de lin, et portera sur son corps des caleçons de lin; il se ceindra d'une ceinture de lin, et il se couvrira la tête d'une tiare de lin: ce sont les vêtements sacrés, dont il se revêtira après avoir lavé son corps dans l'eau.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 16:2-4"
+        }
+      ]
+    }
+  }
+}

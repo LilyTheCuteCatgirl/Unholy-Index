@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-6-26-29-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "The priest who offers a sin offering may eat it in the holy place; observe the stated vessel and garment prescriptions.",
+  "passages": [
+    {
+      "reference": "Leviticus 6:26-29",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "26 The priest who offers it for sin shall eat it. It shall be eaten in a holy place, in the court of the Tent of Meeting.\n27 Whatever shall touch its flesh shall be holy. When there is any of its blood sprinkled on a garment, you shall wash that on which it was sprinkled in a holy place.\n28 But the earthen vessel in which it is boiled shall be broken; and if it is boiled in a bronze vessel, it shall be scoured, and rinsed in water.\n29 Every male among the priests shall eat of it. It is most holy.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le prêtre qui offre le sacrifice pour le péché peut en manger dans le lieu saint ; observer les prescriptions sur les vases et vêtements.",
+      "passages": [
+        {
+          "reference": "Lévitique 6:26-29",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "26 Le sacrificateur qui offrira la victime expiatoire la mangera; elle sera mangée dans un lieu saint, dans le parvis de la tente d'assignation.\n27 Quiconque en touchera la chair sera sanctifié. S'il en rejaillit du sang sur un vêtement, la place sur laquelle il aura rejailli sera lavée dans un lieu saint.\n28 Le vase de terre dans lequel elle aura cuit sera brisé; si c'est dans un vase d'airain qu'elle a cuit, il sera nettoyé et lavé dans l'eau.\n29 Tout mâle parmi les sacrificateurs en mangera: c'est une chose très sainte.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 6:26-29"
+        }
+      ]
+    }
+  }
+}

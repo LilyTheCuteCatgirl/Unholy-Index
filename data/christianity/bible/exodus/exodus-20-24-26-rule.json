@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-20-24-26-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Make an altar of earth; if using stone, do not use hewn stone or ascend by steps.",
+  "passages": [
+    {
+      "reference": "Exodus 20:24-26",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24 You shall make an altar of earth for me, and shall sacrifice on it your burnt offerings and your peace offerings, your sheep and your cattle. In every place where I record my name I will come to you and I will bless you.\n25 If you make me an altar of stone, you shall not build it of cut stones; for if you lift up your tool on it, you have polluted it.\n26 You shall not go up by steps to my altar, that your nakedness may not be exposed to it.’",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Faire un autel de terre ; s’il est de pierre, ne pas utiliser de pierres taillées ni y monter par des degrés.",
+      "passages": [
+        {
+          "reference": "Exode 20:24-26",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24 Tu m'élèveras un autel de terre, sur lequel tu offriras tes holocaustes et tes sacrifices d'actions de grâces, tes brebis et tes boeufs. Partout où je rappellerai mon nom, je viendrai à toi, et je te bénirai.\n25 Si tu m'élèves un autel de pierre, tu ne le bâtiras point en pierres taillées; car en passant ton ciseau sur la pierre, tu la profanerais.\n26 Tu ne monteras point à mon autel par des degrés, afin que ta nudité ne soit pas découverte.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 20:24-26"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-peter-3-1-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Wives are instructed to submit to husbands; inward character is preferred over outward adornment.",
+  "passages": [
+    {
+      "reference": "1 Peter 3:1-6",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 In the same way, wives, be in subjection to your own husbands, so that, even if any don’t obey the Word, they may be won by the behavior of their wives without a word,\n2 seeing your pure behavior in fear.\n3 Let your beauty come not from the outward adorning of braiding your hair, and of wearing gold ornaments or of putting on fine clothing,\n4 but from the hidden person of the heart, in the incorruptible adornment of a gentle and quiet spirit, which is very precious in God’s sight.\n5 For this is how in the past the holy women who hoped in God also adorned themselves, being in subjection to their own husbands.\n6 So Sarah obeyed Abraham, calling him lord, whose children you now are if you do well and are not put in fear by any terror.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les femmes sont invitées à être soumises à leurs maris ; la disposition intérieure est préférée à la parure extérieure.",
+      "passages": [
+        {
+          "reference": "1 Pierre 3:1-6",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Femmes, soyez de même soumises à vos maris, afin que, si quelques-uns n'obéissent point à la parole, ils soient gagnés sans parole par la conduite de leurs femmes,\n2 en voyant votre manière de vivre chaste et réservée.\n3 Ayez, non cette parure extérieure qui consiste dans les cheveux tressés, les ornements d'or, ou les habits qu'on revêt,\n4 mais la parure intérieure et cachée dans le coeur, la pureté incorruptible d'un esprit doux et paisible, qui est d'un grand prix devant Dieu.\n5 Ainsi se paraient autrefois les saintes femmes qui espéraient en Dieu, soumises à leurs maris,\n6 comme Sara, qui obéissait à Abraham et l'appelait son seigneur. C'est d'elle que vous êtes devenues les filles, en faisant ce qui est bien, sans vous laisser troubler par aucune crainte.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Peter 3:1-6"
+        }
+      ]
+    }
+  }
+}

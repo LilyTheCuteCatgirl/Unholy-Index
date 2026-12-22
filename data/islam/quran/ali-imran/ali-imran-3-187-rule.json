@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ali-imran-3-187-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Those given the scripture are described as bound to make it clear to people and not conceal it.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:187)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And (remember) when Allah laid a charge on those who had received the Scripture (He said): Ye are to expound it to mankind and not to hide it. But they flung it behind their backs and bought thereby a little gain. Verily evil is that which they have gained thereby",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ceux à qui l’Écriture a été donnée sont décrits comme tenus de l’exposer aux gens et de ne pas la cacher.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:187)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Allah prit, de ceux auxquels le Livre était donné, cet engagement: «Exposez-le, certes, aux gens et ne le cachez pas». Mais ils l'ont jeté derrière leur dos et l'ont vendu à vil prix. Quel mauvais commerce ils ont fait!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:187",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ali 'Imran (3:187)"
+        }
+      ]
+    }
+  }
+}

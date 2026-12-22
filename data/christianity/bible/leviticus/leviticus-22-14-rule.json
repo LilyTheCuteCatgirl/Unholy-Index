@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-22-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "A person who eats holy food unintentionally must repay it and add a fifth.",
+  "passages": [
+    {
+      "reference": "Leviticus 22:14",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 “‘If a man eats something holy unwittingly, then he shall add the fifth part of its value to it, and shall give the holy thing to the priest.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Celui qui mange involontairement d’un aliment saint doit le restituer en y ajoutant un cinquième.",
+      "passages": [
+        {
+          "reference": "Lévitique 22:14",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Si un homme mange involontairement d'une chose sainte, il donnera au sacrificateur la valeur de la chose sainte, en y ajoutant un cinquième.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 22:14"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-10-8-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The sons of Aaron are to sound the trumpets on the stated occasions.",
+  "passages": [
+    {
+      "reference": "Numbers 10:8-10",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 “The sons of Aaron, the priests, shall blow the trumpets. This shall be to you for a statute forever throughout your generations.\n9 When you go to war in your land against the adversary who oppresses you, then you shall sound an alarm with the trumpets. Then you will be remembered before the LORD your God, and you will be saved from your enemies.\n10 “Also in the day of your gladness, and in your set feasts, and in the beginnings of your months, you shall blow the trumpets over your burnt offerings, and over the sacrifices of your peace offerings; and they shall be to you for a memorial before your God. I am the LORD your God.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les fils d’Aaron doivent sonner des trompettes aux occasions indiquées.",
+      "passages": [
+        {
+          "reference": "Nombres 10:8-10",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Les fils d'Aaron, les sacrificateurs, sonneront des trompettes. Ce sera une loi perpétuelle pour vous et pour vos descendants.\n9 Lorsque, dans votre pays, vous irez à la guerre contre l'ennemi qui vous combattra, vous sonnerez des trompettes avec éclat, et vous serez présents au souvenir de l'Eternel, votre Dieu, et vous serez délivrés de vos ennemis.\n10 Dans vos jours de joie, dans vos fêtes, et à vos nouvelles lunes, vous sonnerez des trompettes, en offrant vos holocaustes et vos sacrifices d'actions de grâces, et elles vous mettront en souvenir devant votre Dieu. Je suis l'Eternel, votre Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 10:8-10"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-15-5-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Contact with the described discharge or associated objects requires the specified washing and purification.",
+  "passages": [
+    {
+      "reference": "Leviticus 15:5-12",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 Whoever touches his bed shall wash his clothes, and bathe himself in water, and be unclean until the evening.\n6 He who sits on anything on which the man who has the discharge sat shall wash his clothes, and bathe himself in water, and be unclean until the evening.\n7 “‘He who touches the body of him who has the discharge shall wash his clothes, and bathe himself in water, and be unclean until the evening.\n8 “‘If he who has the discharge spits on him who is clean, then he shall wash his clothes, and bathe himself in water, and be unclean until the evening.\n9 “‘Whatever saddle he who has the discharge rides on shall be unclean.\n10 Whoever touches anything that was under him shall be unclean until the evening. He who carries those things shall wash his clothes, and bathe himself in water, and be unclean until the evening.\n11 “‘Whomever he who has the discharge touches, without having rinsed his hands in water, he shall wash his clothes, and bathe himself in water, and be unclean until the evening.\n12 “‘The earthen vessel, which he who has the discharge touches, shall be broken; and every vessel of wood shall be rinsed in water.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le contact avec l’écoulement décrit ou les objets associés impose le lavage et la purification précisés.",
+      "passages": [
+        {
+          "reference": "Lévitique 15:5-12",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Celui qui touchera son lit lavera ses vêtements, se lavera dans l'eau, et sera impur jusqu'au soir.\n6 Celui qui s'assiéra sur l'objet sur lequel il s'est assis lavera ses vêtements, se lavera dans l'eau, et sera impur jusqu'au soir.\n7 Celui qui touchera sa chair lavera ses vêtements, se lavera dans l'eau, et sera impur jusqu'au soir.\n8 S'il crache sur un homme pur, cet homme lavera ses vêtements, se lavera dans l'eau, et sera impur jusqu'au soir.\n9 Toute monture sur laquelle il s'assiéra sera impure.\n10 Celui qui touchera une chose quelconque qui a été sous lui sera impur jusqu'au soir; et celui qui la portera lavera ses vêtements, se lavera dans l'eau, et sera impur jusqu'au soir.\n11 Celui qui sera touché par lui, et qui ne se sera pas lavé les mains dans l'eau, lavera ses vêtements, se lavera dans l'eau, et sera impur jusqu'au soir.\n12 Tout vase de terre qui sera touché par lui sera brisé, et tout vase de bois sera lavé dans l'eau.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 15:5-12"
+        }
+      ]
+    }
+  }
+}

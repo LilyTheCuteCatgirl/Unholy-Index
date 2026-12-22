@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-16-9-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Count seven weeks and celebrate the feast of weeks with the specified freewill offering and participants.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 16:9-12",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 You shall count for yourselves seven weeks. From the time you begin to put the sickle to the standing grain you shall begin to count seven weeks.\n10 You shall keep the feast of weeks to the LORD your God with a tribute of a free will offering of your hand, which you shall give according to how the LORD your God blesses you.\n11 You shall rejoice before the LORD your God: you, your son, your daughter, your male servant, your female servant, the Levite who is within your gates, the foreigner, the fatherless, and the widow who are among you, in the place which the LORD your God shall choose to cause his name to dwell there.\n12 You shall remember that you were a slave in Egypt. You shall observe and do these statutes.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Compter sept semaines et célébrer la fête des semaines avec l’offrande volontaire et les participants précisés.",
+      "passages": [
+        {
+          "reference": "Deutéronome 16:9-12",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Tu compteras sept semaines; dès que la faucille sera mise dans les blés, tu commenceras à compter sept semaines.\n10 Puis tu célébreras la fête des semaines, et tu feras des offrandes volontaires, selon les bénédictions que l'Eternel, ton Dieu, t'aura accordées.\n11 Tu te réjouiras devant l'Eternel, ton Dieu, dans le lieu que l'Eternel, ton Dieu, choisira pour y faire résider son nom, toi, ton fils et ta fille, ton serviteur et ta servante, le Lévite qui sera dans tes portes, et l'étranger, l'orphelin et la veuve qui seront au milieu de toi.\n12 Tu te souviendras que tu as été esclave en Egypte, et tu observeras et mettras ces lois en pratique.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 16:9-12"
+        }
+      ]
+    }
+  }
+}

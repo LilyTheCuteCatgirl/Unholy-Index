@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ash-shura-42-36-37-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended"],
+  "description": "Avoiding major sins and indecencies and forgiving when angry are praised.",
+  "passages": [
+    {
+      "reference": "Ash-Shura (42:36-37)",
+      "book": "Ash-Shura",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "36 Now whatever ye have been given is but a passing comfort for the life of the world, and that which Allah hath is better and more lasting for those who believe and put their trust in their Lord\n37 And those who shun the worst of sins and indecencies and, when they are wroth, forgive",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Éviter les grands péchés et les turpitudes et pardonner lorsqu’on est en colère sont valorisés.",
+      "passages": [
+        {
+          "reference": "La consultation (42:36-37)",
+          "book": "La consultation",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "36 Tout ce qui vous a été donné [comme bien] n'est que jouissance de la vie présente; mais ce qui est auprès d'Allah est meilleur et plus durable pour ceux qui ont cru et qui placent leur confiance en leur Seigneur,\n37 qui évitent [de commettre] les péchés les plus graves ainsi que les turpitudes, et qui pardonnent après s'être mis en colère,",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/42:36",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ash-Shura (42:36-37)"
+        }
+      ]
+    }
+  }
+}

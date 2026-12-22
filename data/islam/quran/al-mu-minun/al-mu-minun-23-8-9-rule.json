@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-mu-minun-23-8-9-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "The believers are described as observing their trusts, covenants and prayers.",
+  "passages": [
+    {
+      "reference": "Al-Mu'minun (23:8-9)",
+      "book": "Al-Mu'minun",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "8 And who are shepherds of their pledge and their covenant\n9 And who pay heed to their prayers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les croyants sont décrits comme respectant leurs dépôts, engagements et prières.",
+      "passages": [
+        {
+          "reference": "Les croyants (23:8-9)",
+          "book": "Les croyants",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "8 et qui veillent à la sauvegarde des dépôts confiés à eux et honorent leurs engagements,\n9 et qui observent strictement leur Salât.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/23:8",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Mu'minun (23:8-9)"
+        }
+      ]
+    }
+  }
+}

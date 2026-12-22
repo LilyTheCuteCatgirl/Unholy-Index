@@ -53,11 +53,13 @@ const CROWNS = {
   horror: { singular: "Crown of Horror", plural: "Crowns of Horror" },
   absurdity: { singular: "Crown of Absurdity", plural: "Crowns of Absurdity" },
   incoherence: { singular: "Crown of Incoherence", plural: "Crowns of Incoherence" },
+  "useless-rules": { singular: "Crown of Useless Rules", plural: "Crowns of Useless Rules" },
 };
 const SECTION_CROWN = {
   ethical_concern: "horror",
   absurdity: "absurdity",
   contradiction: "incoherence",
+  rule: "useless-rules",
 };
 
 function entryCrowns(e) {
@@ -214,6 +216,7 @@ function updateFilters() {
   const showCrowned = Boolean(SECTION_CROWN[section] || current().some((e) => entryCrowns(e).length));
 
   $("crowned-filter").hidden = !showCrowned;
+  $("crowned-filter-icon").src = `icons/${SECTION_CROWN[section] ?? "horror"}-crown.svg`;
 
   if (!showCrowned) filters.crowned = "";
 

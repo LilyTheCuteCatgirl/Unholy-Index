@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ecclesiastes-12-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Fear God and keep his commandments.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 12:13",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Craindre Dieu et observer ses commandements.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 12:13",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Ecoutons la fin du discours: Crains Dieu et observe ses commandements. C'est là ce que doit faire tout homme.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ecclesiastes 12:13"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-35-11-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "Provide cities of refuge where a person who killed unintentionally may flee.",
+  "passages": [
+    {
+      "reference": "Numbers 35:11-15",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 then you shall appoint for yourselves cities to be cities of refuge for you, that the man slayer who kills any person unwittingly may flee there.\n12 The cities shall be for your refuge from the avenger, that the man slayer not die until he stands before the congregation for judgment.\n13 The cities which you shall give shall be for you six cities of refuge.\n14 You shall give three cities beyond the Jordan, and you shall give three cities in the land of Canaan. They shall be cities of refuge.\n15 These six cities shall be refuge for the children of Israel, for the stranger, and for the foreigner living among them, that everyone who kills any person unwittingly may flee there.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Établir des villes de refuge où peut se réfugier celui qui a tué involontairement.",
+      "passages": [
+        {
+          "reference": "Nombres 35:11-15",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 vous vous établirez des villes qui soient pour vous des villes de refuge, où pourra s'enfuir le meurtrier qui aura tué quelqu'un involontairement.\n12 Ces villes vous serviront de refuge contre le vengeur du sang, afin que le meurtrier ne soit point mis à mort avant d'avoir comparu devant l'assemblée pour être jugé.\n13 Des villes que vous donnerez, six seront pour vous des villes de refuge.\n14 Vous donnerez trois villes au delà du Jourdain, et vous donnerez trois villes dans le pays de Canaan: ce seront des villes de refuge.\n15 Ces six villes serviront de refuge aux enfants d'Israël, à l'étranger et à celui qui demeure au milieu de vous: là pourra s'enfuir tout homme qui aura tué quelqu'un involontairement.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 35:11-15"
+        }
+      ]
+    }
+  }
+}

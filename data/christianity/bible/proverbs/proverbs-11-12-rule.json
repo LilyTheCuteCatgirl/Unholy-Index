@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-11-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Despising one's neighbor is described as lacking wisdom; an understanding person remains silent.",
+  "passages": [
+    {
+      "reference": "Proverbs 11:12",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 One who despises his neighbor is void of wisdom, but a man of understanding holds his peace.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Mépriser son prochain est présenté comme un manque de sagesse ; l’homme intelligent se tait.",
+      "passages": [
+        {
+          "reference": "Proverbes 11:12",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Celui qui méprise son prochain est dépourvu de sens, Mais l'homme qui a de l'intelligence se tait.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 11:12"
+        }
+      ]
+    }
+  }
+}

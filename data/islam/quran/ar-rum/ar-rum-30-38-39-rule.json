@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ar-rum-30-38-39-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Give relatives, the poor and travelers their rights; alms for Allah's pleasure are contrasted with usury.",
+  "passages": [
+    {
+      "reference": "Ar-Rum (30:38-39)",
+      "book": "Ar-Rum",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "38 So give to the kinsman his due, and to the needy, and to the wayfarer. That is best for those who seek Allah's Countenance. And such are they who are successful\n39 That which ye give in usury in order that it may increase on (other) people's property hath no increase with Allah; but that which ye give in charity, seeking Allah's Countenance, hath increase manifold",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Donner aux proches, aux pauvres et aux voyageurs leurs droits ; la zakat recherchant l’agrément d’Allah est opposée à l’usure.",
+      "passages": [
+        {
+          "reference": "Les Grecs (30:38-39)",
+          "book": "Les Grecs",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "38 Donne donc au proche parent son dû, ainsi qu'au pauvre, et au voyageur en détresse. Cela est meilleur pour ceux qui recherchent la face d'Allah (Sa satisfaction); et ce sont eux qui réussissent.\n39 Tout ce que vous donnerez à usure pour augmenter vos biens aux dépens des biens d'autrui ne les accroît pas auprès d'Allah, mais ce que vous donnez comme Zakât, tout en cherchant la Face d'Allah (Sa satisfaction)... Ceux-là verront [leurs récompenses] multipliées.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/30:38",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ar-Rum (30:38-39)"
+        }
+      ]
+    }
+  }
+}

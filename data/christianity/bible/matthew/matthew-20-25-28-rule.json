@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-20-25-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "The disciples must not exercise authority like rulers; whoever wishes to be great must serve.",
+  "passages": [
+    {
+      "reference": "Matthew 20:25-28",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 But Jesus summoned them, and said, “You know that the rulers of the nations lord it over them, and their great ones exercise authority over them.\n26 It shall not be so among you; but whoever desires to become great among you shall be your servant.\n27 Whoever desires to be first among you shall be your bondservant,\n28 even as the Son of Man came not to be served, but to serve, and to give his life as a ransom for many.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les disciples ne doivent pas exercer l’autorité comme les chefs ; celui qui veut être grand doit servir.",
+      "passages": [
+        {
+          "reference": "Matthieu 20:25-28",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 Jésus les appela, et dit: Vous savez que les chefs des nations les tyrannisent, et que les grands les asservissent.\n26 Il n'en sera pas de même au milieu de vous. Mais quiconque veut être grand parmi vous, qu'il soit votre serviteur;\n27 et quiconque veut être le premier parmi vous, qu'il soit votre esclave.\n28 C'est ainsi que le Fils de l'homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 20:25-28"
+        }
+      ]
+    }
+  }
+}

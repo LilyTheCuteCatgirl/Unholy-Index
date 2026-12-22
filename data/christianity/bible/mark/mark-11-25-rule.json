@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-mark-11-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Forgive others when standing in prayer.",
+  "passages": [
+    {
+      "reference": "Mark 11:25",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 Whenever you stand praying, forgive, if you have anything against anyone; so that your Father, who is in heaven, may also forgive you your transgressions.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Mark.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Pardonner aux autres lorsqu’on se tient en prière.",
+      "passages": [
+        {
+          "reference": "Marc 11:25",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 Et, lorsque vous êtes debout faisant votre prière, si vous avez quelque chose contre quelqu'un, pardonnez, afin que votre Père qui est dans les cieux vous pardonne aussi vos offenses.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Mark.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Mark 11:25"
+        }
+      ]
+    }
+  }
+}

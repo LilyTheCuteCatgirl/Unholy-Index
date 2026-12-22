@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-titus-1-6-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Elders or overseers must satisfy the listed family, character and teaching qualifications.",
+  "passages": [
+    {
+      "reference": "Titus 1:6-9",
+      "book": "Titus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 if anyone is blameless, the husband of one wife, having children who believe, who are not accused of loose or unruly behavior.\n7 For the overseer must be blameless, as God’s steward, not self-pleasing, not easily angered, not given to wine, not violent, not greedy for dishonest gain;\n8 but given to hospitality, a lover of good, sober minded, fair, holy, self-controlled,\n9 holding to the faithful word which is according to the teaching, that he may be able to exhort in the sound doctrine, and to convict those who contradict him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Titus.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les anciens ou évêques doivent respecter les qualités familiales, morales et d’enseignement énumérées.",
+      "passages": [
+        {
+          "reference": "Tite 1:6-9",
+          "book": "Tite",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 s'il s'y trouve quelque homme irréprochable, mari d'une seule femme, ayant des enfants fidèles, qui ne soient ni accusés de débauche ni rebelles.\n7 Car il faut que l'évêque soit irréprochable, comme économe de Dieu; qu'il ne soit ni arrogant, ni colère, ni adonné au vin, ni violent, ni porté à un gain déshonnête;\n8 mais qu'il soit hospitalier, ami des gens de bien, modéré, juste, saint, tempérant,\n9 attaché à la vraie parole telle qu'elle a été enseignée, afin d'être capable d'exhorter selon la saine doctrine et de réfuter les contradicteurs.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Titus.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Titus 1:6-9"
+        }
+      ]
+    }
+  }
+}

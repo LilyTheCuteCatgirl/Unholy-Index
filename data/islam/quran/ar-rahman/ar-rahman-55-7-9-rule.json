@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ar-rahman-55-7-9-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not transgress the balance; establish weight with justice and do not fall short in the measure.",
+  "passages": [
+    {
+      "reference": "Ar-Rahman (55:7-9)",
+      "book": "Ar-Rahman",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "7 And the sky He hath uplifted; and He hath set the measure\n8 That ye exceed not the measure\n9 But observe the measure strictly, nor fall short thereof",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas transgresser la balance ; établir le poids avec justice et ne pas diminuer la mesure.",
+      "passages": [
+        {
+          "reference": "Le miséricordieux (55:7-9)",
+          "book": "Le miséricordieux",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "7 Et quant au ciel, Il l'a élevé bien haut. Et Il a établi la balance,\n8 afin que vous ne transgressiez pas dans la pesée:\n9 Donnez [toujours] le poids exact et ne faussez pas la pesée.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/55:7",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ar-Rahman (55:7-9)"
+        }
+      ]
+    }
+  }
+}

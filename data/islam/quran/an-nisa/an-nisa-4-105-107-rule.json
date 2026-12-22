@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nisa-4-105-107-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Judge by what Allah revealed and do not advocate for those who betray themselves; seek forgiveness.",
+  "passages": [
+    {
+      "reference": "An-Nisa (4:105-107)",
+      "book": "An-Nisa",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "105 Lo! We reveal unto thee the Scripture with the truth, that thou mayst judge between mankind by that which Allah showeth thee. And be not thou a pleader for the treacherous\n106 And seek forgiveness of Allah. Lo! Allah is ever Forgiving, Merciful\n107 And plead not on behalf of (people) who deceive themselves. Lo! Allah loveth not one who is treacherous and sinful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Juger selon ce qu’Allah a révélé et ne pas plaider pour ceux qui se trahissent eux-mêmes ; demander pardon.",
+      "passages": [
+        {
+          "reference": "Les femmes (4:105-107)",
+          "book": "Les femmes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "105 Nous avons fait descendre vers toi le Livre avec la vérité, pour que tu juges entre les gens, selon ce qu'Allah t'a appris. Et ne te fais pas l'avocat des traîtres.\n106 Et implore d'Allah le pardon car Allah est certes Pardonneur et Miséricordieux.\n107 Et ne dispute pas en faveur de ceux qui se trahissent eux-mêmes. Allah, vraiment, n'aime pas le traître et le pécheur.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/4:105",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nisa (4:105-107)"
+        }
+      ]
+    }
+  }
+}

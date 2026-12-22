@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-13-24-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Withholding the rod is criticized, and diligent discipline is praised.",
+  "passages": [
+    {
+      "reference": "Proverbs 13:24",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24 One who spares the rod hates his son, but one who loves him is careful to discipline him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Épargner la verge est critiqué, tandis que la discipline diligente est valorisée.",
+      "passages": [
+        {
+          "reference": "Proverbes 13:24",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24 Celui qui ménage sa verge hait son fils, Mais celui qui l'aime cherche à le corriger.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 13:24"
+        }
+      ]
+    }
+  }
+}

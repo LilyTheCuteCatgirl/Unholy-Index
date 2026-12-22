@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-28-9-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Offer the specified additional lambs and grain offering on the Sabbath.",
+  "passages": [
+    {
+      "reference": "Numbers 28:9-10",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 “‘On the Sabbath day, you shall offer two male lambs a year old without defect, and two tenths of an ephah of fine flour for a meal offering mixed with oil, and its drink offering:\n10 this is the burnt offering of every Sabbath, in addition to the continual burnt offering and its drink offering.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Offrir les agneaux supplémentaires et l’offrande céréalière précisés le jour du sabbat.",
+      "passages": [
+        {
+          "reference": "Nombres 28:9-10",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Le jour du sabbat, vous offrirez deux agneaux d'un an sans défaut, et, pour l'offrande, deux dixièmes de fleur de farine pétrie à l'huile, avec la libation.\n10 C'est l'holocauste du sabbat, pour chaque sabbat, outre l'holocauste perpétuel et la libation.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 28:9-10"
+        }
+      ]
+    }
+  }
+}

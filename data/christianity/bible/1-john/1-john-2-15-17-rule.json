@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-john-2-15-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not love the world or the things in it as described.",
+  "passages": [
+    {
+      "reference": "1 John 2:15-17",
+      "book": "1 John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 Don’t love the world or the things that are in the world. If anyone loves the world, the Father’s love isn’t in him.\n16 For all that is in the world—the lust of the flesh, the lust of the eyes, and the pride of life—isn’t the Father’s, but is the world’s.\n17 The world is passing away with its lusts, but he who does God’s will remains forever.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas aimer le monde ni les choses qui y sont selon le passage.",
+      "passages": [
+        {
+          "reference": "1 Jean 2:15-17",
+          "book": "1 Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 N'aimez point le monde, ni les choses qui sont dans le monde. Si quelqu'un aime le monde, l'amour du Père n'est point en lui;\n16 car tout ce qui est dans le monde, la convoitise de la chair, la convoitise des yeux, et l'orgueil de la vie, ne vient point du Père, mais vient du monde.\n17 Et le monde passe, et sa convoitise aussi; mais celui qui fait la volonté de Dieu demeure éternellement.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 John 2:15-17"
+        }
+      ]
+    }
+  }
+}

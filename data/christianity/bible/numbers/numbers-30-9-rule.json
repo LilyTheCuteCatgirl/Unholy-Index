@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-30-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The vows of a widow or divorced woman are binding upon her.",
+  "passages": [
+    {
+      "reference": "Numbers 30:9",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 “But the vow of a widow, or of her who is divorced, everything with which she has bound her soul shall stand against her.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les vœux d’une veuve ou d’une femme divorcée l’engagent.",
+      "passages": [
+        {
+          "reference": "Nombres 30:9",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Le voeu d'une femme veuve ou répudiée, l'engagement quelconque par lequel elle se sera liée, sera valable pour elle.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 30:9"
+        }
+      ]
+    }
+  }
+}

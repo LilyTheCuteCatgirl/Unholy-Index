@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-philippians-4-4-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Rejoice, let gentleness be known, and make requests to God with thanksgiving rather than anxiety.",
+  "passages": [
+    {
+      "reference": "Philippians 4:4-7",
+      "book": "Philippians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 Rejoice in the Lord always! Again I will say, “Rejoice!”\n5 Let your gentleness be known to all men. The Lord is at hand.\n6 In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.\n7 And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Phil.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se réjouir, faire connaître sa douceur et présenter ses demandes à Dieu avec reconnaissance plutôt qu’avec inquiétude.",
+      "passages": [
+        {
+          "reference": "Philippiens 4:4-7",
+          "book": "Philippiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Réjouissez-vous toujours dans le Seigneur; je le répète, réjouissez-vous.\n5 Que votre douceur soit connue de tous les hommes. Le Seigneur est proche.\n6 Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces.\n7 Et la paix de Dieu, qui surpasse toute intelligence, gardera vos coeurs et vos pensées en Jésus-Christ.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Phil.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Philippians 4:4-7"
+        }
+      ]
+    }
+  }
+}

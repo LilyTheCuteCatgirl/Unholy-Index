@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-11-24-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Contact with the carcasses described causes uncleanness until evening; carriers must wash their clothes.",
+  "passages": [
+    {
+      "reference": "Leviticus 11:24-28",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24 “‘By these you will become unclean: whoever touches their carcass shall be unclean until the evening.\n25 Whoever carries any part of their carcass shall wash his clothes, and be unclean until the evening.\n26 “‘Every animal which has a split hoof that isn’t completely divided, or doesn’t chew the cud, is unclean to you. Everyone who touches them shall be unclean.\n27 Whatever goes on its paws, among all animals that go on all fours, they are unclean to you. Whoever touches their carcass shall be unclean until the evening.\n28 He who carries their carcass shall wash his clothes, and be unclean until the evening. They are unclean to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le contact avec les cadavres décrits rend impur jusqu’au soir ; ceux qui les portent doivent laver leurs vêtements.",
+      "passages": [
+        {
+          "reference": "Lévitique 11:24-28",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24 Ils vous rendront impurs: quiconque touchera leurs corps morts sera impur jusqu'au soir,\n25 et quiconque portera leurs corps morts lavera ses vêtements et sera impur jusqu'au soir.\n26 Vous regarderez comme impur tout animal qui a la corne fendue, mais qui n'a pas le pied fourchu et qui ne rumine pas: quiconque le touchera sera impur.\n27 Vous regarderez comme impurs tous ceux des animaux à quatre pieds qui marchent sur leurs pattes: quiconque touchera leurs corps morts sera impur jusqu'au soir,\n28 et quiconque portera leurs corps morts lavera ses vêtements et sera impur jusqu'au soir. Vous les regarderez comme impurs.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 11:24-28"
+        }
+      ]
+    }
+  }
+}

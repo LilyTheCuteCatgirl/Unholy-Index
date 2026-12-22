@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ar-rum-30-43-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Set one's face toward the upright religion before the day that cannot be repelled.",
+  "passages": [
+    {
+      "reference": "Ar-Rum (30:43)",
+      "book": "Ar-Rum",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "So set thy purpose resolutely for the right religion, before the inevitable day cometh from Allah. On that day mankind will be sundered",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Diriger son visage vers la religion droite avant le jour qui ne peut être repoussé.",
+      "passages": [
+        {
+          "reference": "Les Grecs (30:43)",
+          "book": "Les Grecs",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Dirige tout ton être vers la religion de droiture, avant que ne vienne d'Allah un jour qu'on ne peut repousser. Ce jour-là [les gens] seront divisés:",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/30:43",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ar-Rum (30:43)"
+        }
+      ]
+    }
+  }
+}

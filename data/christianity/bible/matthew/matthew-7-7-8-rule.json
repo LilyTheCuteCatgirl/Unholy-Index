@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-7-7-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Ask, seek and knock.",
+  "passages": [
+    {
+      "reference": "Matthew 7:7-8",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 “Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you.\n8 For everyone who asks receives. He who seeks finds. To him who knocks it will be opened.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Demander, chercher et frapper.",
+      "passages": [
+        {
+          "reference": "Matthieu 7:7-8",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira.\n8 Car quiconque demande reçoit, celui qui cherche trouve, et l'on ouvre à celui qui frappe.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 7:7-8"
+        }
+      ]
+    }
+  }
+}

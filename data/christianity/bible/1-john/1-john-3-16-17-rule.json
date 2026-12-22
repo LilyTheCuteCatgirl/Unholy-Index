@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-john-3-16-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Care for brothers in need rather than closing one's heart to them.",
+  "passages": [
+    {
+      "reference": "1 John 3:16-17",
+      "book": "1 John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 By this we know love, because he laid down his life for us. And we ought to lay down our lives for the brothers.\n17 But whoever has the world’s goods and sees his brother in need, then closes his heart of compassion against him, how does God’s love remain in him?",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prendre soin des frères dans le besoin plutôt que leur fermer son cœur.",
+      "passages": [
+        {
+          "reference": "1 Jean 3:16-17",
+          "book": "1 Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Nous avons connu l'amour, en ce qu'il a donné sa vie pour nous; nous aussi, nous devons donner notre vie pour les frères.\n17 Si quelqu'un possède les biens du monde, et que, voyant son frère dans le besoin, il lui ferme ses entrailles, comment l'amour de Dieu demeure-t-il en lui?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 John 3:16-17"
+        }
+      ]
+    }
+  }
+}

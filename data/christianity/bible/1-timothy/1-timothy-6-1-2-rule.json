@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-timothy-6-1-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Servants under the yoke must regard masters as worthy of honor and serve believing masters well.",
+  "passages": [
+    {
+      "reference": "1 Timothy 6:1-2",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Let as many as are bondservants under the yoke count their own masters worthy of all honor, that the name of God and the doctrine not be blasphemed.\n2 Those who have believing masters, let them not despise them because they are brothers, but rather let them serve them, because those who partake of the benefit are believing and beloved. Teach and exhort these things.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les serviteurs sous le joug doivent considérer leurs maîtres comme dignes d’honneur et bien servir les maîtres croyants.",
+      "passages": [
+        {
+          "reference": "1 Timothée 6:1-2",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Que tous ceux qui sont sous le joug de la servitude regardent leurs maîtres comme dignes de tout honneur, afin que le nom de Dieu et la doctrine ne soient pas blasphémés.\n2 Et que ceux qui ont des fidèles pour maîtres ne les méprisent pas, sous prétexte qu'ils sont frères; mais qu'ils les servent d'autant mieux que ce sont des fidèles et des bien-aimés qui s'attachent à leur faire du bien. Enseigne ces choses et recommande-les.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Timothy 6:1-2"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ecclesiastes-7-1-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "A good name and mourning are preferred to the contrasting pleasures stated in the passage.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 7:1-4",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 A good name is better than fine perfume; and the day of death better than the day of one’s birth.\n2 It is better to go to the house of mourning than to go to the house of feasting; for that is the end of all men, and the living should take this to heart.\n3 Sorrow is better than laughter; for by the sadness of the face the heart is made good.\n4 The heart of the wise is in the house of mourning; but the heart of fools is in the house of mirth.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une bonne réputation et le deuil sont préférés aux plaisirs opposés indiqués dans le passage.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 7:1-4",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Une bonne réputation vaut mieux que le bon parfum, et le jour de la mort que le jour de la naissance.\n2 Mieux vaut aller dans une maison de deuil que d'aller dans une maison de festin; car c'est là la fin de tout homme, et celui qui vit prend la chose à coeur.\n3 Mieux vaut le chagrin que le rire; car avec un visage triste le coeur peut être content.\n4 Le coeur des sages est dans la maison de deuil, et le coeur des insensés dans la maison de joie.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ecclesiastes 7:1-4"
+        }
+      ]
+    }
+  }
+}

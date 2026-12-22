@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ta-ha-20-130-131-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Patiently endure what is said, glorify the Lord at the stated times and do not covet worldly adornments.",
+  "passages": [
+    {
+      "reference": "Ta-Ha (20:130-131)",
+      "book": "Ta-Ha",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "130 Therefor (O Muhammad), bear with what they say, and celebrate the praise of thy Lord ere the rising of the sun and ere the going down thereof. And glorify Him some hours of the night and at the two ends of the day, that thou mayst find acceptance\n131 And strain not thine eyes toward that which We cause some wedded pairs among them to enjoy, the flower of the life of the world, that We may try them thereby. The provision of thy Lord is better and more lasting",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Patienter face aux paroles, glorifier le Seigneur aux moments indiqués et ne pas convoiter les parures terrestres.",
+      "passages": [
+        {
+          "reference": "Ta ha (20:130-131)",
+          "book": "Ta ha",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "130 Supporte patiemment ce qu'ils disent et célèbre Sa louange, avant le lever du soleil, avant son coucher et pendant la nuit; et exalte Sa Gloire aux extrémités du jour. Peut-être auras-tu satisfaction:\n131 Et ne tends point les yeux vers ce dont Nous avons donné jouissance temporaire à certains groupes d'entre eux, comme décor de la vie présente, afin de les éprouver par cela. Ce qu'Allah fournit (au Paradis) est meilleur et plus durable.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/20:130",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ta-Ha (20:130-131)"
+        }
+      ]
+    }
+  }
+}

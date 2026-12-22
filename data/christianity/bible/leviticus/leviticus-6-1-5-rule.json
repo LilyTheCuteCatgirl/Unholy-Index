@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-6-1-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Restore property obtained by the listed wrongful acts and add a fifth of its value.",
+  "passages": [
+    {
+      "reference": "Leviticus 6:1-5",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 The LORD spoke to Moses, saying,\n2 “If anyone sins, and commits a trespass against the LORD, and deals falsely with his neighbor in a matter of deposit, or of bargain, or of robbery, or has oppressed his neighbor,\n3 or has found that which was lost, and lied about it, and swearing to a lie—in any of these things that a man sins in his actions—\n4 then it shall be, if he has sinned, and is guilty, he shall restore that which he took by robbery, or the thing which he has gotten by oppression, or the deposit which was committed to him, or the lost thing which he found,\n5 or any thing about which he has sworn falsely: he shall restore it in full, and shall add a fifth part more to it. He shall return it to him to whom it belongs in the day of his being found guilty.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Restituer les biens obtenus par les actes injustes énumérés et ajouter un cinquième de leur valeur.",
+      "passages": [
+        {
+          "reference": "Lévitique 6:1-5",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 L'Eternel parla à Moïse, et dit:\n2 Lorsque quelqu'un péchera et commettra une infidélité envers l'Eternel, en mentant à son prochain au sujet d'un dépôt, d'un objet confié à sa garde, d'une chose volée ou soustraite par fraude,\n3 en niant d'avoir trouvé une chose perdue, ou en faisant un faux serment sur une chose quelconque de nature à constituer un péché;\n4 lorsqu'il péchera ainsi et se rendra coupable, il restituera la chose qu'il a volée ou soustraite par fraude, la chose qui lui avait été confiée en dépôt, la chose perdue qu'il a trouvée,\n5 ou la chose quelconque sur laquelle il a fait un faux serment. Il la restituera en son entier, y ajoutera un cinquième, et la remettra à son propriétaire, le jour même où il offrira son sacrifice de culpabilité.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 6:1-5"
+        }
+      ]
+    }
+  }
+}

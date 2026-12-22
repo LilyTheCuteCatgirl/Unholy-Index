@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-peter-1-15-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Be holy in all conduct as the one who called you is holy.",
+  "passages": [
+    {
+      "reference": "1 Peter 1:15-16",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 but just as he who called you is holy, you yourselves also be holy in all of your behavior,\n16 because it is written, “You shall be holy, for I am holy.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Être saint dans toute sa conduite comme celui qui a appelé est saint.",
+      "passages": [
+        {
+          "reference": "1 Pierre 1:15-16",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Mais, puisque celui qui vous a appelés est saint, vous aussi soyez saints dans toute votre conduite,\n16 selon qu'il est écrit: Vous serez saints, car je suis saint.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Peter 1:15-16"
+        }
+      ]
+    }
+  }
+}

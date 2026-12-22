@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-24-28-29-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not bear false witness against a neighbor or claim to repay them as they acted.",
+  "passages": [
+    {
+      "reference": "Proverbs 24:28-29",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "28 Don’t be a witness against your neighbor without cause. Don’t deceive with your lips.\n29 Don’t say, “I will do to him as he has done to me; I will repay the man according to his work.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas témoigner faussement contre son prochain ni prétendre lui rendre ce qu’il a fait.",
+      "passages": [
+        {
+          "reference": "Proverbes 24:28-29",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "28 Ne témoigne pas à la légère contre ton prochain; Voudrais-tu tromper par tes lèvres?\n29 Ne dis pas: Je lui ferai comme il m'a fait, Je rendrai à chacun selon ses oeuvres.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 24:28-29"
+        }
+      ]
+    }
+  }
+}

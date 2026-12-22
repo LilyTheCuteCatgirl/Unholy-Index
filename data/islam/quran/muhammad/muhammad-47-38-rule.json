@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-muhammad-47-38-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Believers are called to spend in Allah's way; withholding through greed is criticized.",
+  "passages": [
+    {
+      "reference": "Muhammad (47:38)",
+      "book": "Muhammad",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! ye are those who are called to spend in the way of Allah, yet among you there are some who hoard. And as for him who hoardeth, he hoardeth only from his soul. And Allah is the Rich, and ye are the poor. And if ye turn away He will exchange you for some other folk, and they will not be the likes of you",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les croyants sont appelés à dépenser dans le sentier d’Allah ; retenir ses biens par avarice est critiqué.",
+      "passages": [
+        {
+          "reference": "Mohammed (47:38)",
+          "book": "Mohammed",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Vous voilà appelés à faire des dépenses dans le chemin d'Allah. Certains parmi vous se montrent avares. Quiconque cependant est avare, l'est à son détriment. Allah est le Suffisant à Soi-même alors que vous êtes les besogneux. Et si vous vous détournez, Il vous remplacera par un peuple autre que vous, et ils ne seront pas comme vous.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/47:38",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Muhammad (47:38)"
+        }
+      ]
+    }
+  }
+}

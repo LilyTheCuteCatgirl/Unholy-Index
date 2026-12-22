@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-2-thessalonians-3-13-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not tire of doing good; avoid disobedient people as stated but admonish them as brothers rather than enemies.",
+  "passages": [
+    {
+      "reference": "2 Thessalonians 3:13-15",
+      "book": "2 Thessalonians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 But you, brothers, don’t be weary in doing what is right.\n14 If any man doesn’t obey our word in this letter, note that man and have no company with him, to the end that he may be ashamed.\n15 Don’t count him as an enemy, but admonish him as a brother.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Thess.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se lasser de faire le bien ; éviter les désobéissants selon le passage mais les avertir comme des frères plutôt que des ennemis.",
+      "passages": [
+        {
+          "reference": "2 Thessaloniciens 3:13-15",
+          "book": "2 Thessaloniciens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Pour vous, frères, ne vous lassez pas de faire le bien.\n14 Et si quelqu'un n'obéit pas à ce que nous disons par cette lettre, notez-le, et n'ayez point de communication avec lui, afin qu'il éprouve de la honte.\n15 Ne le regardez pas comme un ennemi, mais avertissez-le comme un frère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Thess.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "2 Thessalonians 3:13-15"
+        }
+      ]
+    }
+  }
+}

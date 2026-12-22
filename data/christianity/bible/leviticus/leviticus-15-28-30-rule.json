@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-15-28-30-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "After the specified discharge ceases, count seven days and bring the stated offerings on the eighth day.",
+  "passages": [
+    {
+      "reference": "Leviticus 15:28-30",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "28 “‘But if she is cleansed of her discharge, then she shall count to herself seven days, and after that she shall be clean.\n29 On the eighth day she shall take two turtledoves, or two young pigeons, and bring them to the priest, to the door of the Tent of Meeting.\n30 The priest shall offer the one for a sin offering, and the other for a burnt offering; and the priest shall make atonement for her before the LORD for the uncleanness of her discharge.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Après la cessation de l’écoulement indiqué, compter sept jours et apporter les offrandes précisées le huitième jour.",
+      "passages": [
+        {
+          "reference": "Lévitique 15:28-30",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "28 Lorsqu'elle sera purifiée de son flux, elle comptera sept jours, après lesquels elle sera pure.\n29 Le huitième jour, elle prendra deux tourterelles ou deux jeunes pigeons, et elle les apportera au sacrificateur, à l'entrée de la tente d'assignation.\n30 Le sacrificateur offrira l'un en sacrifice d'expiation, et l'autre en holocauste; et le sacrificateur fera pour elle l'expiation devant l'Eternel, à cause du flux qui la rendait impure.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 15:28-30"
+        }
+      ]
+    }
+  }
+}

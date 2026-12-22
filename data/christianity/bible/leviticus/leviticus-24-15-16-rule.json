@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-24-15-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Blasphemy against the LORD's name is assigned the stated penalty.",
+  "passages": [
+    {
+      "reference": "Leviticus 24:15-16",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 You shall speak to the children of Israel, saying, ‘Whoever curses his God shall bear his sin.\n16 He who blasphemes the LORD’s name, he shall surely be put to death. All the congregation shall certainly stone him. The foreigner as well as the native-born shall be put to death when he blasphemes the Name.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le blasphème contre le nom de l’Éternel entraîne la peine indiquée.",
+      "passages": [
+        {
+          "reference": "Lévitique 24:15-16",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Tu parleras aux enfants d'Israël, et tu diras: Quiconque maudira son Dieu portera la peine de son péché.\n16 Celui qui blasphémera le nom de l'Eternel sera puni de mort: toute l'assemblée le lapidera. Qu'il soit étranger ou indigène, il mourra, pour avoir blasphémé le nom de Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 24:15-16"
+        }
+      ]
+    }
+  }
+}

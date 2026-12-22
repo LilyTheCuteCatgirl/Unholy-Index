@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-16-29-31-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "On the tenth day of the seventh month, humble yourselves and perform no work as prescribed.",
+  "passages": [
+    {
+      "reference": "Leviticus 16:29-31",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "29 “It shall be a statute to you forever: in the seventh month, on the tenth day of the month, you shall afflict your souls, and shall do no kind of work, whether native-born or a stranger who lives as a foreigner among you;\n30 for on this day shall atonement be made for you, to cleanse you. You shall be clean from all your sins before the LORD.\n31 It is a Sabbath of solemn rest to you, and you shall afflict your souls. It is a statute forever.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le dixième jour du septième mois, humilier son âme et ne faire aucun ouvrage selon la prescription.",
+      "passages": [
+        {
+          "reference": "Lévitique 16:29-31",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "29 C'est ici pour vous une loi perpétuelle: au septième mois, le dixième jour du mois, vous humilierez vos âmes, vous ne ferez aucun ouvrage, ni l'indigène, ni l'étranger qui séjourne au milieu de vous.\n30 Car en ce jour on fera l'expiation pour vous, afin de vous purifier: vous serez purifiés de tous vos péchés devant l'Eternel.\n31 Ce sera pour vous un sabbat, un jour de repos, et vous humilierez vos âmes. C'est une loi perpétuelle.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 16:29-31"
+        }
+      ]
+    }
+  }
+}

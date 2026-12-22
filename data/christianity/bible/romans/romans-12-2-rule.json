@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-12-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not conform to this world; be transformed by renewing the mind.",
+  "passages": [
+    {
+      "reference": "Romans 12:2",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se conformer au monde présent ; être transformé par le renouvellement de l’intelligence.",
+      "passages": [
+        {
+          "reference": "Romains 12:2",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Ne vous conformez pas au siècle présent, mais soyez transformés par le renouvellement de l'intelligence, afin que vous discerniez quelle est la volonté de Dieu, ce qui est bon, agréable et parfait.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 12:2"
+        }
+      ]
+    }
+  }
+}

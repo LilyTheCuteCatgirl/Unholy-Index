@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-23-5-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Observe Passover and the feast of unleavened bread at the specified times; perform no ordinary work on the stated assembly days.",
+  "passages": [
+    {
+      "reference": "Leviticus 23:5-8",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 In the first month, on the fourteenth day of the month in the evening, is the LORD’s Passover.\n6 On the fifteenth day of the same month is the feast of unleavened bread to the LORD. Seven days you shall eat unleavened bread.\n7 In the first day you shall have a holy convocation. You shall do no regular work.\n8 But you shall offer an offering made by fire to the LORD seven days. In the seventh day is a holy convocation. You shall do no regular work.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Observer la Pâque et la fête des pains sans levain aux dates indiquées ; ne faire aucun travail ordinaire les jours d’assemblée précisés.",
+      "passages": [
+        {
+          "reference": "Lévitique 23:5-8",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Le premier mois, le quatorzième jour du mois, entre les deux soirs, ce sera la Pâque de l'Eternel.\n6 Et le quinzième jour de ce mois, ce sera la fête des pains sans levain en l'honneur de l'Eternel; vous mangerez pendant sept jours des pains sans levain.\n7 Le premier jour, vous aurez une sainte convocation: vous ne ferez aucune oeuvre servile.\n8 Vous offrirez à l'Eternel, pendant sept jours, des sacrifices consumés par le feu. Le septième jour, il y aura une sainte convocation: vous ne ferez aucune oeuvre servile.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 23:5-8"
+        }
+      ]
+    }
+  }
+}

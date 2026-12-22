@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-mark-7-21-23-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "The listed evil thoughts and deeds are described as defiling a person.",
+  "passages": [
+    {
+      "reference": "Mark 7:21-23",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 For from within, out of the hearts of men, proceed evil thoughts, adulteries, sexual sins, murders, thefts,\n22 covetings, wickedness, deceit, lustful desires, an evil eye, blasphemy, pride, and foolishness.\n23 All these evil things come from within and defile the man.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Mark.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les mauvaises pensées et actes énumérés sont présentés comme souillant l’homme.",
+      "passages": [
+        {
+          "reference": "Marc 7:21-23",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 Car c'est du dedans, c'est du coeur des hommes, que sortent les mauvaises pensées, les adultères, les impudicités, les meurtres,\n22 les vols, les cupidités, les méchancetés, la fraude, le dérèglement, le regard envieux, la calomnie, l'orgueil, la folie.\n23 Toutes ces choses mauvaises sortent du dedans, et souillent l'homme.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Mark.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Mark 7:21-23"
+        }
+      ]
+    }
+  }
+}

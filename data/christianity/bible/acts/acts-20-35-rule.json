@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-acts-20-35-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Support the weak; giving is described as more blessed than receiving.",
+  "passages": [
+    {
+      "reference": "Acts 20:35",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "35 In all things I gave you an example, that so laboring you ought to help the weak, and to remember the words of the Lord Jesus, that he himself said, ‘It is more blessed to give than to receive.’ ”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Acts.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Soutenir les faibles ; donner est présenté comme plus heureux que recevoir.",
+      "passages": [
+        {
+          "reference": "Actes 20:35",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "35 Je vous ai montré de toutes manières que c'est en travaillant ainsi qu'il faut soutenir les faibles, et se rappeler les paroles du Seigneur, qui a dit lui-même: Il y a plus de bonheur à donner qu'à recevoir.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Acts.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Acts 20:35"
+        }
+      ]
+    }
+  }
+}

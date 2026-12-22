@@ -1,0 +1,79 @@
+{
+  "id": "islam-hadith-sahih-al-bukhari-5855-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Put footwear on the right foot first and take it off the left foot first.",
+  "passages": [
+    {
+      "reference": "Sahih al-Bukhari 5855",
+      "book": "Sahih al-Bukhari",
+      "work": "Hadith",
+      "version": "Independent translation from Arabic (matn)",
+      "text": "When one of you puts on footwear, let him begin with the right. When removing it, let him begin with the left, so the right is the first shod and the last unshod.",
+      "sources": [
+        {
+          "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/5855.json",
+          "label": "Arabic source text"
+        },
+        {
+          "url": "https://sunnah.com/bukhari:5855",
+          "label": "Collection reference"
+        }
+      ],
+      "license": "Independent translation of classical Arabic text"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se chausser du pied droit en premier et se déchausser du pied gauche en premier.",
+      "passages": [
+        {
+          "reference": "Sahih al-Bukhari 5855",
+          "book": "Sahih al-Bukhari",
+          "work": "Hadith",
+          "version": "Traduction indépendante de l’arabe (matn)",
+          "text": "Lorsque l’un de vous se chausse, qu’il commence par le pied droit ; lorsqu’il se déchausse, qu’il commence par le gauche. Que le pied droit soit le premier chaussé et le dernier déchaussé.",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/5855.json",
+              "label": "Texte source arabe"
+            },
+            {
+              "url": "https://sunnah.com/bukhari:5855",
+              "label": "Référence du recueil"
+            }
+          ],
+          "license": "Traduction indépendante du texte arabe classique",
+          "originalReference": "Sahih al-Bukhari 5855"
+        }
+      ]
+    },
+    "ar": {
+      "passages": [
+        {
+          "reference": "صحيح البخاري 5855",
+          "book": "صحيح البخاري",
+          "work": "حديث",
+          "version": "النص العربي",
+          "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا انْتَعَلَ أَحَدُكُمْ فَلْيَبْدَأْ بِالْيَمِينِ وَإِذَا نَزَعَ فَلْيَبْدَأْ بِالشِّمَالِ، لِتَكُنِ الْيُمْنَى أَوَّلَهُمَا تُنْعَلُ وَآخِرَهُمَا تُنْزَعُ ‏\"‏‏.‏",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/5855.json",
+              "label": "Arabic source text"
+            },
+            {
+              "url": "https://sunnah.com/bukhari:5855",
+              "label": "Collection reference"
+            }
+          ],
+          "license": "Classical Arabic text",
+          "originalReference": "Sahih al-Bukhari 5855"
+        }
+      ]
+    }
+  },
+  "crowns": [
+    "useless-rules"
+  ]
+}

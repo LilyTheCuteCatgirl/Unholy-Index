@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-18-1-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Always pray and not lose heart.",
+  "passages": [
+    {
+      "reference": "Luke 18:1",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 He also spoke a parable to them that they must always pray and not give up,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Toujours prier et ne pas se relâcher.",
+      "passages": [
+        {
+          "reference": "Luc 18:1",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Jésus leur adressa une parabole, pour montrer qu'il faut toujours prier, et ne point se relâcher.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 18:1"
+        }
+      ]
+    }
+  }
+}

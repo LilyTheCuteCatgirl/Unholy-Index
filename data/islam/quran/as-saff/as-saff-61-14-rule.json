@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-as-saff-61-14-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Believers are called to be helpers of Allah as the disciples were described.",
+  "passages": [
+    {
+      "reference": "As-Saff (61:14)",
+      "book": "As-Saff",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Be Allah's helpers, even as Jesus son of Mary said unto the disciples: Who are my helpers for Allah? They said: We are Allah's helpers. And a party of the Children of Israel believed, while a party disbelieved. Then We strengthened those who believed against their foe, and they became the uppermost",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les croyants sont appelés à être les auxiliaires d’Allah comme les disciples décrits.",
+      "passages": [
+        {
+          "reference": "Ordre de bataille (61:14)",
+          "book": "Ordre de bataille",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui avez cru! Soyez les alliés d'Allah, à l'instar de ce que Jésus fils de Marie a dit aux apôtres: «Qui sont mes alliés (pour la cause) d'Allah?» - Les apôtres dirent: «Nous sommes les alliés d'Allah». Un groupe des Enfants d'Israël crut, tandis qu'un groupe nia. Nous aidâmes donc ceux qui crurent contre leur ennemi, et ils triomphèrent.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/61:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "As-Saff (61:14)"
+        }
+      ]
+    }
+  }
+}

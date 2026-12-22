@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-peter-5-2-3-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Shepherd God's flock willingly, without dishonest gain or domineering behavior.",
+  "passages": [
+    {
+      "reference": "1 Peter 5:2-3",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 shepherd the flock of God which is among you, exercising the oversight, not under compulsion, but voluntarily; not for dishonest gain, but willingly;\n3 not as lording it over those entrusted to you, but making yourselves examples to the flock.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Paître le troupeau de Dieu volontairement, sans gain honteux ni domination.",
+      "passages": [
+        {
+          "reference": "1 Pierre 5:2-3",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Paissez le troupeau de Dieu qui est sous votre garde, non par contrainte, mais volontairement, selon Dieu; non pour un gain sordide, mais avec dévouement;\n3 non comme dominant sur ceux qui vous sont échus en partage, mais en étant les modèles du troupeau.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Peter 5:2-3"
+        }
+      ]
+    }
+  }
+}

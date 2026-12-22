@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-asr-103-1-3-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Belief, righteous works, exhorting one another to truth and patience are described as exceptions to human loss.",
+  "passages": [
+    {
+      "reference": "Al-Asr (103:1-3)",
+      "book": "Al-Asr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 By the declining day\n2 Lo! man is a state of loss\n3 Save those who believe and do good works, and exhort one another to truth and exhort one another to endurance",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La foi, les bonnes œuvres et l’exhortation mutuelle à la vérité et à la patience sont présentées comme exceptions à la perdition humaine.",
+      "passages": [
+        {
+          "reference": "Le temps (103:1-3)",
+          "book": "Le temps",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 Par le Temps!\n2 L'homme est certes, en perdition,\n3 sauf ceux qui croient et accomplissent les bonnes œuvres, s'enjoignent mutuellement la vérité et s'enjoignent mutuellement l'endurance.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/103:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Asr (103:1-3)"
+        }
+      ]
+    }
+  }
+}

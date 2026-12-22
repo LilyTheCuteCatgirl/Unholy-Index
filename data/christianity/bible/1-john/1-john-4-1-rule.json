@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-john-4-1-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not believe every spirit; test the spirits.",
+  "passages": [
+    {
+      "reference": "1 John 4:1",
+      "book": "1 John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Beloved, don’t believe every spirit, but test the spirits, whether they are of God, because many false prophets have gone out into the world.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas croire tout esprit ; éprouver les esprits.",
+      "passages": [
+        {
+          "reference": "1 Jean 4:1",
+          "book": "1 Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Bien-aimés, n'ajoutez pas foi à tout esprit; mais éprouvez les esprits, pour savoir s'ils sont de Dieu, car plusieurs faux prophètes sont venus dans le monde.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 John 4:1"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-7-23-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Do not eat fat of oxen, sheep or goats; fat from an animal that died naturally or was torn may be used for other purposes.",
+  "passages": [
+    {
+      "reference": "Leviticus 7:23-25",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23 “Speak to the children of Israel, saying, ‘You shall eat no fat, of bull, or sheep, or goat.\n24 The fat of that which dies of itself, and the fat of that which is torn of animals, may be used for any other service, but you shall in no way eat of it.\n25 For whoever eats the fat of the animal which men offer as an offering made by fire to the LORD, even the soul who eats it shall be cut off from his people.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas manger la graisse de bœuf, de brebis ou de chèvre ; la graisse d’un animal mort ou déchiré peut servir à d’autres usages.",
+      "passages": [
+        {
+          "reference": "Lévitique 7:23-25",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23 Parle aux enfants d'Israël, et dis: Vous ne mangerez point de graisse de boeuf, d'agneau ni de chèvre.\n24 La graisse d'une bête morte ou déchirée pourra servir à un usage quelconque; mais vous ne la mangerez point.\n25 Car celui qui mangera de la graisse des animaux dont on offre à l'Eternel des sacrifices consumés par le feu, celui-là sera retranché de son peuple.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 7:23-25"
+        }
+      ]
+    }
+  }
+}

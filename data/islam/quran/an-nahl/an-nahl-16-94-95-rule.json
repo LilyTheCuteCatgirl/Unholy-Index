@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nahl-16-94-95-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not use oaths deceptively or exchange Allah's covenant for a small price.",
+  "passages": [
+    {
+      "reference": "An-Nahl (16:94-95)",
+      "book": "An-Nahl",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "94 Make not your oaths a deceit between you, lest a foot should slip after being firmly planted and ye should taste evil forasmuch as ye debarred (men) from the way of Allah, and yours should be an awful doom\n95 And purchase not a small gain at the price of Allah's covenant. Lo! that which Allah hath is better for you, if ye did but know",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas utiliser les serments de façon trompeuse ni troquer l’engagement envers Allah contre un vil prix.",
+      "passages": [
+        {
+          "reference": "L’abeille (16:94-95)",
+          "book": "L’abeille",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "94 Et ne prenez pas vos serments comme un moyen pour vous tromper les uns les autres, sinon [vos] pas glisseront après avoir été fermes, et vous goûterez le malheur pour avoir barré le sentier d'Allah. Et vous subirez un châtiment terrible.\n95 Et ne vendez pas à vil prix le pacte d'Allah. Ce qui se trouve auprès d'Allah est meilleur pour vous, si vous saviez!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/16:94",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nahl (16:94-95)"
+        }
+      ]
+    }
+  }
+}

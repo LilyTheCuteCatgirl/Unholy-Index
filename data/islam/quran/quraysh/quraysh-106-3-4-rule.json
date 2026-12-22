@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-quraysh-106-3-4-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Worship the Lord of this House who provided food and security.",
+  "passages": [
+    {
+      "reference": "Quraysh (106:3-4)",
+      "book": "Quraysh",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "3 So let them worship the Lord of this House\n4 Who hath fed them against hunger and hath made them safe from fear",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Adorer le Seigneur de cette Maison qui a donné nourriture et sécurité.",
+      "passages": [
+        {
+          "reference": "Quraysh (106:3-4)",
+          "book": "Quraysh",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "3 Qu'ils adorent donc le Seigneur de cette Maison [la Ka'ba],\n4 qui les a nourris contre la faim et rassurés de la crainte!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/106:3",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Quraysh (106:3-4)"
+        }
+      ]
+    }
+  }
+}

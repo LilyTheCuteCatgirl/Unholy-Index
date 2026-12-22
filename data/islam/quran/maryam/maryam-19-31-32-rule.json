@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-maryam-19-31-32-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Jesus describes being commanded to pray and give alms while alive, and to be dutiful to his mother.",
+  "passages": [
+    {
+      "reference": "Maryam (19:31-32)",
+      "book": "Maryam",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "31 And hath made me blessed wheresoever I may be, and hath enjoined upon me prayer and almsgiving so long as I remain alive\n32 And (hath made me) dutiful toward her who bore me, and hath not made me arrogant, unblest",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jésus décrit l’ordre d’accomplir la prière et d’acquitter la zakat tant qu’il vit, et d’être bienfaisant envers sa mère.",
+      "passages": [
+        {
+          "reference": "Marie (19:31-32)",
+          "book": "Marie",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "31 Où que je sois, Il m'a rendu béni; et Il m'a recommandé, tant que je vivrai, la prière et la Zakât;\n32 et la bonté envers ma mère. Il ne m'a fait ni violent ni malheureux.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/19:31",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Maryam (19:31-32)"
+        }
+      ]
+    }
+  }
+}

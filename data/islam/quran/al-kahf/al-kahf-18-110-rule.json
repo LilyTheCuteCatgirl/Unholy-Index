@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-kahf-18-110-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Whoever hopes to meet the Lord should do righteous works and associate no one in worship of him.",
+  "passages": [
+    {
+      "reference": "Al-Kahf (18:110)",
+      "book": "Al-Kahf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Say: I am only a mortal like you. My Lord inspireth in me that your Allah is only One Allah. And whoever hopeth for the meeting with his Lord, let him do righteous work, and make none sharer of the worship due unto his Lord",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Que celui qui espère rencontrer son Seigneur fasse de bonnes œuvres et ne Lui associe personne dans l’adoration.",
+      "passages": [
+        {
+          "reference": "La caverne (18:110)",
+          "book": "La caverne",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Dis: «Je suis en fait un être humain comme vous. Il m'a été révélé que votre Dieu est un Dieu unique! Quiconque, donc, espère rencontrer son Seigneur, qu'il fasse de bonnes actions et qu'il n'associe dans son adoration aucun autre à son Seigneur».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/18:110",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Kahf (18:110)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-5-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Let one's light shine so others may see good works and glorify the Father.",
+  "passages": [
+    {
+      "reference": "Matthew 5:16",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 Even so, let your light shine before men, that they may see your good works and glorify your Father who is in heaven.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Faire briller sa lumière afin que les autres voient les bonnes œuvres et glorifient le Père.",
+      "passages": [
+        {
+          "reference": "Matthieu 5:16",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes oeuvres, et qu'ils glorifient votre Père qui est dans les cieux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 5:16"
+        }
+      ]
+    }
+  }
+}

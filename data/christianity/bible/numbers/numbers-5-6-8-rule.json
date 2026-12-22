@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-5-6-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Confess wrongdoing and make restitution with an added fifth; follow the stated provision if no relative exists.",
+  "passages": [
+    {
+      "reference": "Numbers 5:6-8",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 “Speak to the children of Israel: ‘When a man or woman commits any sin that men commit, so as to trespass against the LORD, and that soul is guilty,\n7 then he shall confess his sin which he has done; and he shall make restitution for his guilt in full, add to it the fifth part of it, and give it to him in respect of whom he has been guilty.\n8 But if the man has no kinsman to whom restitution may be made for the guilt, the restitution for guilt which is made to the LORD shall be the priest’s, in addition to the ram of the atonement, by which atonement shall be made for him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Confesser sa faute et restituer avec un cinquième supplémentaire ; suivre la disposition indiquée en l’absence de parent.",
+      "passages": [
+        {
+          "reference": "Nombres 5:6-8",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Parle aux enfants d'Israël: Lorsqu'un homme ou une femme péchera contre son prochain en commettant une infidélité à l'égard de l'Eternel, et qu'il se rendra ainsi coupable,\n7 il confessera son péché, et il restituera dans son entier l'objet mal acquis, en y ajoutant un cinquième; il le remettra à celui envers qui il s'est rendu coupable.\n8 S'il n'y a personne qui ait droit à la restitution de l'objet mal acquis, cet objet revient à l'Eternel, au sacrificateur, outre le bélier expiatoire avec lequel on fera l'expiation pour le coupable.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 5:6-8"
+        }
+      ]
+    }
+  }
+}

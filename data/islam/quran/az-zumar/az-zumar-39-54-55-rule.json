@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-az-zumar-39-54-55-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Turn to the Lord, submit to him and follow the best of what has been revealed before punishment comes.",
+  "passages": [
+    {
+      "reference": "Az-Zumar (39:54-55)",
+      "book": "Az-Zumar",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "54 Turn unto your Lord repentant, and surrender unto Him, before there come unto you the doom, when ye cannot be helped\n55 And follow the better (guidance) of that which is revealed unto you from your Lord, before the doom cometh on you suddenly when ye know not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Revenir au Seigneur, se soumettre à Lui et suivre le meilleur de ce qui a été révélé avant le châtiment.",
+      "passages": [
+        {
+          "reference": "Troupes (39:54-55)",
+          "book": "Troupes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "54 Et revenez repentant à votre Seigneur, et soumettez-vous à Lui, avant que ne vous vienne le châtiment et vous ne recevez alors aucun secours.\n55 Et suivez la meilleure révélation qui vous est descendue de la part de votre Seigneur, avant que le châtiment ne vous vienne soudain, sans que vous ne [le] pressentiez;",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/39:54",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Az-Zumar (39:54-55)"
+        }
+      ]
+    }
+  }
+}

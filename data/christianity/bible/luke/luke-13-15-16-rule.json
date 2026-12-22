@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-13-15-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["permission"],
+  "description": "The text invokes the practice of untying animals on the Sabbath to justify releasing the afflicted woman.",
+  "passages": [
+    {
+      "reference": "Luke 13:15-16",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 Therefore the Lord answered him, “You hypocrites! Doesn’t each one of you free his ox or his donkey from the stall on the Sabbath and lead him away to water?\n16 Ought not this woman, being a daughter of Abraham whom Satan had bound eighteen long years, be freed from this bondage on the Sabbath day?”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte invoque le fait de détacher les animaux le jour du sabbat pour justifier la libération de la femme affligée.",
+      "passages": [
+        {
+          "reference": "Luc 13:15-16",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Hypocrites! lui répondit le Seigneur, est-ce que chacun de vous, le jour du sabbat, ne détache pas de la crèche son boeuf ou son âne, pour le mener boire?\n16 Et cette femme, qui est une fille d'Abraham, et que Satan tenait liée depuis dix-huit ans, ne fallait-il pas la délivrer de cette chaîne le jour du sabbat?",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 13:15-16"
+        }
+      ]
+    }
+  }
+}

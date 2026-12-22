@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-13-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Consecrate every firstborn male opening the womb among Israel to the LORD.",
+  "passages": [
+    {
+      "reference": "Exodus 13:2",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 “Sanctify to me all the firstborn, whatever opens the womb among the children of Israel, both of man and of animal. It is mine.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Consacrer à l’Éternel tout premier-né mâle ouvrant le sein maternel parmi Israël.",
+      "passages": [
+        {
+          "reference": "Exode 13:2",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Consacre-moi tout premier-né, tout premier-né parmi les enfants d'Israël, tant des hommes que des animaux: il m'appartient.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 13:2"
+        }
+      ]
+    }
+  }
+}

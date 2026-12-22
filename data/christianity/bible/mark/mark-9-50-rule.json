@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-mark-9-50-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Have salt in yourselves and live at peace with one another.",
+  "passages": [
+    {
+      "reference": "Mark 9:50",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "50 Salt is good, but if the salt has lost its saltiness, with what will you season it? Have salt in yourselves, and be at peace with one another.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Mark.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Avoir du sel en soi et vivre en paix les uns avec les autres.",
+      "passages": [
+        {
+          "reference": "Marc 9:50",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "50 Le sel est une bonne chose; mais si le sel devient sans saveur, avec quoi l'assaisonnerez-vous? Ayez du sel en vous-mêmes, et soyez en paix les uns avec les autres.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Mark.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Mark 9:50"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hajj-22-39-40-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["permission"],
+  "description": "Permission to fight is given to those fought and wronged in the circumstances described.",
+  "passages": [
+    {
+      "reference": "Al-Hajj (22:39-40)",
+      "book": "Al-Hajj",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "39 Sanction is given unto those who fight because they have been wronged; and Allah is indeed Able to give them victory\n40 Those who have been driven from their homes unjustly only because they said: Our Lord is Allah - For had it not been for Allah's repelling some men by means of others, cloisters and churches and oratories and mosques, wherein the name of Allah is oft mentioned, would assuredly have been pulled down. Verily Allah helpeth one who helpeth Him. Lo! Allah is Strong, Almighty",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’autorisation de combattre est donnée à ceux qui sont combattus et lésés dans les circonstances décrites.",
+      "passages": [
+        {
+          "reference": "Le pèlerinage de La Mecque (22:39-40)",
+          "book": "Le pèlerinage de La Mecque",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "39 Autorisation est donnée à ceux qui sont attaqués (de se défendre) - parce que vraiment ils sont lésés; et Allah est certes Capable de les secourir -\n40 ceux qui ont été expulsés de leurs demeures, - contre toute justice, simplement parce qu'ils disaient: «Allah est notre Seigneur». - Si Allah ne repoussait pas les gens les uns par les autres, les ermitages seraient démolis, ainsi que les églises, les synagogues et les mosquées où le nom d'Allah est beaucoup invoqué. Allah soutient, certes, ceux qui soutiennent (Sa Religion). Allah est assurément Fort et Puissant,",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/22:39",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hajj (22:39-40)"
+        }
+      ]
+    }
+  }
+}

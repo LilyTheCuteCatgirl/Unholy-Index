@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-28-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Hastening after riches is associated with impending poverty.",
+  "passages": [
+    {
+      "reference": "Proverbs 28:22",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 A stingy man hurries after riches, and doesn’t know that poverty waits for him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se hâter de s’enrichir est associé à une pauvreté prochaine.",
+      "passages": [
+        {
+          "reference": "Proverbes 28:22",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Un homme envieux a hâte de s'enrichir, Et il ne sait pas que la disette viendra sur lui.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 28:22"
+        }
+      ]
+    }
+  }
+}

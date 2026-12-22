@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-21-17-23-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "A descendant of Aaron with one of the specified bodily defects must not approach to offer the bread of God; he may eat the holy food.",
+  "passages": [
+    {
+      "reference": "Leviticus 21:17-23",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 “Say to Aaron, ‘None of your offspring throughout their generations who has a defect may approach to offer the bread of his God.\n18 For whatever man he is that has a defect, he shall not draw near: a blind man, or a lame, or he who has a flat nose, or any deformity,\n19 or a man who has an injured foot, or an injured hand,\n20 or hunchbacked, or a dwarf, or one who has a defect in his eye, or an itching disease, or scabs, or who has damaged testicles.\n21 No man of the offspring of Aaron the priest who has a defect shall come near to offer the offerings of the LORD made by fire. Since he has a defect, he shall not come near to offer the bread of his God.\n22 He shall eat the bread of his God, both of the most holy, and of the holy.\n23 He shall not come near to the veil, nor come near to the altar, because he has a defect; that he may not profane my sanctuaries, for I am the LORD who sanctifies them.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un descendant d’Aaron ayant l’un des défauts corporels précisés ne doit pas s’approcher pour offrir le pain de Dieu ; il peut manger les aliments saints.",
+      "passages": [
+        {
+          "reference": "Lévitique 21:17-23",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Parle à Aaron, et dis: Tout homme de ta race et parmi tes descendants, qui aura un défaut corporel, ne s'approchera point pour offrir l'aliment de son Dieu.\n18 Tout homme qui aura un défaut corporel ne pourra s'approcher: un homme aveugle, boiteux, ayant le nez camus ou un membre allongé;\n19 un homme ayant une fracture au pied ou à la main;\n20 un homme bossu ou grêle, ayant une tache à l'oeil, la gale, une dartre, ou les testicules écrasés.\n21 Tout homme de la race du sacrificateur Aaron, qui aura un défaut corporel, ne s'approchera point pour offrir à l'Eternel les sacrifices consumés par le feu; il a un défaut corporel: il ne s'approchera point pour offrir l'aliment de son Dieu.\n22 Il pourra manger l'aliment de son Dieu, des choses très saintes et des choses saintes.\n23 Mais il n'ira point vers le voile, et il ne s'approchera point de l'autel, car il a un défaut corporel; il ne profanera point mes sanctuaires, car je suis l'Eternel, qui les sanctifie.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 21:17-23"
+        }
+      ]
+    }
+  }
+}

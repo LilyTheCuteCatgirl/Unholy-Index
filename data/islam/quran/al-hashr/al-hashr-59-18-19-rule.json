@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hashr-59-18-19-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Fear Allah, consider what has been sent ahead for tomorrow and do not be like those who forgot Allah.",
+  "passages": [
+    {
+      "reference": "Al-Hashr (59:18-19)",
+      "book": "Al-Hashr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "18 O ye who believe! Observe your duty to Allah. And let every soul look to that which it sendeth on before for the morrow. And observe your duty to Allah. Lo! Allah is Informed of what ye do\n19 And be not ye as those who forgot Allah, therefor He caused them to forget their souls. Such are the evil-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Craindre Allah, considérer ce qui a été préparé pour demain et ne pas être comme ceux qui ont oublié Allah.",
+      "passages": [
+        {
+          "reference": "L’émigration (59:18-19)",
+          "book": "L’émigration",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "18 O vous qui avez cru! Craignez Allah. Que chaque âme voit bien ce qu'elle a avancé pour demain. Et craignez Allah, car Allah est Parfaitement Connaisseur de ce que vous faites.\n19 Et ne soyez pas comme ceux qui ont oublié Allah; [Allah] leur a fait alors oublier leurs propres personnes; ceux-là sont les pervers.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/59:18",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hashr (59:18-19)"
+        }
+      ]
+    }
+  }
+}

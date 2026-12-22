@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-7-17-20-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Remain in the condition in which one was called; do not seek the stated alteration of circumcision status.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 7:17-20",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 Only, as the Lord has distributed to each man, as God has called each, so let him walk. So I command in all the assemblies.\n18 Was anyone called having been circumcised? Let him not become uncircumcised. Has anyone been called in uncircumcision? Let him not be circumcised.\n19 Circumcision is nothing, and uncircumcision is nothing, but what matters is keeping God’s commandments.\n20 Let each man stay in that calling in which he was called.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rester dans l’état où l’on a été appelé ; ne pas rechercher la modification indiquée de l’état de circoncision.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 7:17-20",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Seulement, que chacun marche selon la part que le Seigneur lui a faite, selon l'appel qu'il a reçu de Dieu. C'est ainsi que je l'ordonne dans toutes les Eglises.\n18 Quelqu'un a-t-il été appelé étant circoncis, qu'il demeure circoncis; quelqu'un a-t-il été appelé étant incirconcis, qu'il ne se fasse pas circoncire.\n19 La circoncision n'est rien, et l'incirconcision n'est rien, mais l'observation des commandements de Dieu est tout.\n20 Que chacun demeure dans l'état où il était lorsqu'il a été appelé.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 7:17-20"
+        }
+      ]
+    }
+  }
+}

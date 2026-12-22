@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-30-31-33-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not apply the holy anointing oil to ordinary people or make another oil of its composition.",
+  "passages": [
+    {
+      "reference": "Exodus 30:31-33",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "31 You shall speak to the children of Israel, saying, ‘This shall be a holy anointing oil to me throughout your generations.\n32 It shall not be poured on man’s flesh, and do not make any like it, according to its composition. It is holy. It shall be holy to you.\n33 Whoever compounds any like it, or whoever puts any of it on a stranger, he shall be cut off from his people.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas appliquer l’huile d’onction sainte sur une personne ordinaire ni en fabriquer une autre de même composition.",
+      "passages": [
+        {
+          "reference": "Exode 30:31-33",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "31 Tu parleras aux enfants d'Israël, et tu diras: Ce sera pour moi l'huile de l'onction sainte, parmi vos descendants.\n32 On n'en répandra point sur le corps d'un homme, et vous n'en ferez point de semblable, dans les mêmes proportions; elle est sainte, et vous la regarderez comme sainte.\n33 Quiconque en composera de semblable, ou en mettra sur un étranger, sera retranché de son peuple.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 30:31-33"
+        }
+      ]
+    }
+  }
+}

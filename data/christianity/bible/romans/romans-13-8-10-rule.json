@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-13-8-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Owe no one anything except love; the listed commandments are summed up in loving one's neighbor.",
+  "passages": [
+    {
+      "reference": "Romans 13:8-10",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 Owe no one anything, except to love one another; for he who loves his neighbor has fulfilled the law.\n9 For the commandments, “You shall not commit adultery,” “You shall not murder,” “You shall not steal,” “You shall not covet,” and whatever other commandments there are, are all summed up in this saying, namely, “You shall love your neighbor as yourself.”\n10 Love doesn’t harm a neighbor. Love therefore is the fulfillment of the law.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne rien devoir à personne sinon l’amour ; les commandements énumérés sont résumés par l’amour du prochain.",
+      "passages": [
+        {
+          "reference": "Romains 13:8-10",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Ne devez rien à personne, si ce n'est de vous aimer les uns les autres; car celui qui aime les autres a accompli la loi.\n9 En effet, les commandements: Tu ne commettras point d'adultère, tu ne tueras point, tu ne déroberas point, tu ne convoiteras point, et ceux qu'il peut encore y avoir, se résument dans cette parole: Tu aimeras ton prochain comme toi-même.\n10 L'amour ne fait point de mal au prochain: l'amour est donc l'accomplissement de la loi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 13:8-10"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-isaiah-1-16-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Cease evil, learn to do good, seek justice and defend the oppressed, fatherless and widow.",
+  "passages": [
+    {
+      "reference": "Isaiah 1:16-17",
+      "book": "Isaiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 Wash yourselves. Make yourself clean. Put away the evil of your doings from before my eyes. Cease to do evil.\n17 Learn to do well. Seek justice. Relieve the oppressed. Defend the fatherless. Plead for the widow.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Isa.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Cesser de faire le mal, apprendre à faire le bien, rechercher la justice et défendre l’opprimé, l’orphelin et la veuve.",
+      "passages": [
+        {
+          "reference": "Ésaïe 1:16-17",
+          "book": "Ésaïe",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Lavez-vous, purifiez-vous, Otez de devant mes yeux la méchanceté de vos actions; Cessez de faire le mal.\n17 Apprenez à faire le bien, recherchez la justice, Protégez l'opprimé; Faites droit à l'orphelin, Défendez la veuve.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Isa.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Isaiah 1:16-17"
+        }
+      ]
+    }
+  }
+}

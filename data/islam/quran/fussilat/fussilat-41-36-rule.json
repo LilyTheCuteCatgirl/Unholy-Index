@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-fussilat-41-36-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "If provoked by Satan, seek refuge in Allah.",
+  "passages": [
+    {
+      "reference": "Fussilat (41:36)",
+      "book": "Fussilat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And if a whisper from the devil reach thee (O Muhammad) then seek refuge in Allah. Lo! He is the Hearer, the Knower",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "En cas de provocation du Diable, chercher refuge auprès d’Allah.",
+      "passages": [
+        {
+          "reference": "Les développés (41:36)",
+          "book": "Les développés",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et si jamais le Diable t'incite (à agir autrement), alors cherche refuge auprès d'Allah; c'est Lui, vraiment l'Audient, l'Omniscient.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/41:36",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Fussilat (41:36)"
+        }
+      ]
+    }
+  }
+}

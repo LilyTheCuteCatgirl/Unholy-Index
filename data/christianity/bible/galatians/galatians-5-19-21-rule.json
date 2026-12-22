@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-galatians-5-19-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "The listed works of the flesh are described as excluding those who practice them from God's kingdom.",
+  "passages": [
+    {
+      "reference": "Galatians 5:19-21",
+      "book": "Galatians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 Now the deeds of the flesh are obvious, which are: adultery, sexual immorality, uncleanness, lustfulness,\n20 idolatry, sorcery, hatred, strife, jealousies, outbursts of anger, rivalries, divisions, heresies,\n21 envy, murders, drunkenness, orgies, and things like these; of which I forewarn you, even as I also forewarned you, that those who practice such things will not inherit God’s Kingdom.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gal.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les œuvres de la chair énumérées sont présentées comme excluant ceux qui les pratiquent du royaume de Dieu.",
+      "passages": [
+        {
+          "reference": "Galates 5:19-21",
+          "book": "Galates",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Or, les oeuvres de la chair sont manifestes, ce sont l'impudicité, l'impureté, la dissolution,\n20 l'idolâtrie, la magie, les inimitiés, les querelles, les jalousies, les animosités, les disputes, les divisions, les sectes,\n21 l'envie, l'ivrognerie, les excès de table, et les choses semblables. Je vous dis d'avance, comme je l'ai déjà dit, que ceux qui commettent de telles choses n'hériteront point le royaume de Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gal.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Galatians 5:19-21"
+        }
+      ]
+    }
+  }
+}

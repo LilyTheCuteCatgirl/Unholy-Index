@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-23-29-35-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "not-recommended"],
+  "description": "The passage depicts the harms of lingering over wine and warns against gazing at it as described.",
+  "passages": [
+    {
+      "reference": "Proverbs 23:29-35",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "29 Who has woe? Who has sorrow? Who has strife? Who has complaints? Who has needless bruises? Who has bloodshot eyes?\n30 Those who stay long at the wine; those who go to seek out mixed wine.\n31 Don’t look at the wine when it is red, when it sparkles in the cup, when it goes down smoothly.\n32 In the end, it bites like a snake, and poisons like a viper.\n33 Your eyes will see strange things, and your mind will imagine confusing things.\n34 Yes, you will be as he who lies down in the middle of the sea, or as he who lies on top of the rigging:\n35 “They hit me, and I was not hurt! They beat me, and I don’t feel it! When will I wake up? I can do it again. I will look for more.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage décrit les maux liés au vin et met en garde contre le fait de le regarder selon le texte.",
+      "passages": [
+        {
+          "reference": "Proverbes 23:29-35",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "29 Pour qui les ah? pour qui les hélas? Pour qui les disputes? pour qui les plaintes? Pour qui les blessures sans raison? pour qui les yeux rouges?\n30 Pour ceux qui s'attardent auprès du vin, Pour ceux qui vont déguster du vin mêlé.\n31 Ne regarde pas le vin qui paraît d'un beau rouge, Qui fait des perles dans la coupe, Et qui coule aisément.\n32 Il finit par mordre comme un serpent, Et par piquer comme un basilic.\n33 Tes yeux se porteront sur des étrangères, Et ton coeur parlera d'une manière perverse.\n34 Tu seras comme un homme couché au milieu de la mer, Comme un homme couché sur le sommet d'un mât:\n35 On m'a frappé,... je n'ai point de mal!... On m'a battu,... je ne sens rien!... Quand me réveillerai-je?... J'en veux encore!",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 23:29-35"
+        }
+      ]
+    }
+  }
+}

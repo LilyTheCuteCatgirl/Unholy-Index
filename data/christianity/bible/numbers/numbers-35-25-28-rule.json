@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-35-25-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "The person protected in a city of refuge must remain there until the high priest's death; after that he may return home.",
+  "passages": [
+    {
+      "reference": "Numbers 35:25-28",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 The congregation shall deliver the man slayer out of the hand of the avenger of blood, and the congregation shall restore him to his city of refuge, where he had fled. He shall dwell therein until the death of the high priest, who was anointed with the holy oil.\n26 “‘But if the man slayer shall at any time go beyond the border of his city of refuge where he flees,\n27 and the avenger of blood finds him outside of the border of his city of refuge, and the avenger of blood kills the man slayer, he shall not be guilty of blood,\n28 because he should have remained in his city of refuge until the death of the high priest. But after the death of the high priest, the man slayer shall return into the land of his possession.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La personne protégée dans une ville de refuge doit y rester jusqu’à la mort du souverain sacrificateur ; elle peut ensuite rentrer chez elle.",
+      "passages": [
+        {
+          "reference": "Nombres 35:25-28",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 L'assemblée délivrera le meurtrier de la main du vengeur du sang, et le fera retourner dans la ville de refuge où il s'était enfui. Il y demeurera jusqu'à la mort du souverain sacrificateur qu'on a oint de l'huile sainte.\n26 Si le meurtrier sort du territoire de la ville de refuge où il s'est enfui,\n27 et si le vengeur du sang le rencontre hors du territoire de la ville de refuge et qu'il tue le meurtrier, il ne sera point coupable de meurtre.\n28 Car le meurtrier doit demeurer dans sa ville de refuge jusqu'à la mort du souverain sacrificateur; et après la mort du souverain sacrificateur, il pourra retourner dans sa propriété.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 35:25-28"
+        }
+      ]
+    }
+  }
+}

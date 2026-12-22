@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-31-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not eat flesh torn by animals in the field; throw it to dogs.",
+  "passages": [
+    {
+      "reference": "Exodus 22:31",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "31 “You shall be holy men to me, therefore you shall not eat any meat that is torn by animals in the field. You shall cast it to the dogs.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas manger la chair déchirée dans les champs ; la jeter aux chiens.",
+      "passages": [
+        {
+          "reference": "Exode 22:31",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "31 Vous serez pour moi des hommes saints. Vous ne mangerez point de chair déchirée dans les champs: vous la jetterez aux chiens.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:31"
+        }
+      ]
+    }
+  }
+}

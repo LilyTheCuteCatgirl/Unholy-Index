@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-17-14-20-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "A king may be appointed under the stated conditions and must follow the listed restrictions and law.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 17:14-20",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 When you have come to the land which the LORD your God gives you, and possess it and dwell in it, and say, “I will set a king over me, like all the nations that are around me,”\n15 you shall surely set him whom the LORD your God chooses as king over yourselves. You shall set as king over you one from among your brothers. You may not put a foreigner over you, who is not your brother.\n16 Only he shall not multiply horses to himself, nor cause the people to return to Egypt, to the end that he may multiply horses; because the LORD has said to you, “You shall not go back that way again.”\n17 He shall not multiply wives to himself, that his heart not turn away. He shall not greatly multiply to himself silver and gold.\n18 It shall be, when he sits on the throne of his kingdom, that he shall write himself a copy of this law in a book, out of that which is before the Levitical priests.\n19 It shall be with him, and he shall read from it all the days of his life, that he may learn to fear the LORD his God, to keep all the words of this law and these statutes, to do them;\n20 that his heart not be lifted up above his brothers, and that he not turn away from the commandment to the right hand, or to the left, to the end that he may prolong his days in his kingdom, he and his children, in the middle of Israel.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un roi peut être établi aux conditions indiquées et doit suivre les restrictions et la loi énumérées.",
+      "passages": [
+        {
+          "reference": "Deutéronome 17:14-20",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Lorsque tu seras entré dans le pays que l'Eternel, ton Dieu, te donne, lorsque tu le posséderas, que tu y auras établi ta demeure, et que tu diras: Je veux mettre un roi sur moi, comme toutes les nations qui m'entourent, -\n15 tu mettras sur toi un roi que choisira l'Eternel, ton Dieu, tu prendras un roi du milieu de tes frères, tu ne pourras pas te donner un étranger, qui ne soit pas ton frère.\n16 Mais qu'il n'ait pas un grand nombre de chevaux; et qu'il ne ramène pas le peuple en Egypte pour avoir beaucoup de chevaux; car l'Eternel vous a dit: Vous ne retournerez plus par ce chemin-là.\n17 Qu'il n'ait pas un grand nombre de femmes, afin que son coeur ne se détourne point; et qu'il ne fasse pas de grands amas d'argent et d'or.\n18 Quand il s'assiéra sur le trône de son royaume, il écrira pour lui, dans un livre, une copie de cette loi, qu'il prendra auprès des sacrificateurs, les Lévites.\n19 Il devra l'avoir avec lui et y lire tous les jours de sa vie, afin qu'il apprenne à craindre l'Eternel, son Dieu, à observer et à mettre en pratique toutes les paroles de cette loi et toutes ces ordonnances;\n20 afin que son coeur ne s'élève point au-dessus de ses frères, et qu'il ne se détourne de ces commandements ni à droite ni à gauche; afin qu'il prolonge ses jours dans son royaume, lui et ses enfants, au milieu d'Israël.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 17:14-20"
+        }
+      ]
+    }
+  }
+}

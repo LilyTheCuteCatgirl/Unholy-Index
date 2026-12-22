@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-titus-2-6-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Exhort younger men to be self-controlled and set an example of good works and sound speech.",
+  "passages": [
+    {
+      "reference": "Titus 2:6-8",
+      "book": "Titus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 Likewise, exhort the younger men to be sober minded.\n7 In all things show yourself an example of good works. In your teaching, show integrity, seriousness, incorruptibility,\n8 and soundness of speech that can’t be condemned, that he who opposes you may be ashamed, having no evil thing to say about us.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Titus.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Exhorter les jeunes hommes à la maîtrise de soi et donner l’exemple des bonnes œuvres et d’une parole saine.",
+      "passages": [
+        {
+          "reference": "Tite 2:6-8",
+          "book": "Tite",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Exhorte de même les jeunes gens à être modérés,\n7 te montrant toi-même à tous égards un modèle de bonnes oeuvres, et donnant un enseignement pur, digne,\n8 une parole saine, irréprochable, afin que l'adversaire soit confus, n'ayant aucun mal à dire de nous.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Titus.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Titus 2:6-8"
+        }
+      ]
+    }
+  }
+}

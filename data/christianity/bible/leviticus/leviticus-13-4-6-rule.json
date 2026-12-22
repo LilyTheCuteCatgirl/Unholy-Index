@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-13-4-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The priest must isolate a person with the specified skin condition for the prescribed periods and examine them.",
+  "passages": [
+    {
+      "reference": "Leviticus 13:4-6",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 If the bright spot is white in the skin of his body, and its appearance isn’t deeper than the skin, and its hair hasn’t turned white, then the priest shall isolate the infected person for seven days.\n5 The priest shall examine him on the seventh day. Behold, if in his eyes the plague is arrested and the plague hasn’t spread in the skin, then the priest shall isolate him for seven more days.\n6 The priest shall examine him again on the seventh day. Behold, if the plague has faded and the plague hasn’t spread in the skin, then the priest shall pronounce him clean. It is a scab. He shall wash his clothes, and be clean.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le prêtre doit isoler pendant les délais prescrits la personne atteinte de l’affection cutanée indiquée et l’examiner.",
+      "passages": [
+        {
+          "reference": "Lévitique 13:4-6",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 S'il y a sur la peau du corps une tache blanche qui ne paraisse pas plus profonde que la peau, et que le poil ne soit pas devenu blanc, le sacrificateur enfermera pendant sept jours celui qui a la plaie.\n5 Le sacrificateur l'examinera le septième jour. Si la plaie lui paraît ne pas avoir fait de progrès et ne pas s'être étendue sur la peau, le sacrificateur l'enfermera une seconde fois pendant sept jours.\n6 Le sacrificateur l'examinera une seconde fois le septième jour. Si la plaie est devenue pâle et ne s'est pas étendue sur la peau, le sacrificateur déclarera cet homme pur: c'est une dartre; il lavera ses vêtements, et il sera pur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 13:4-6"
+        }
+      ]
+    }
+  }
+}

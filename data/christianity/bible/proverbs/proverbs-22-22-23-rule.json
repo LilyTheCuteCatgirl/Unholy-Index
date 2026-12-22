@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-22-22-23-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not rob the poor because they are poor or oppress the afflicted in court.",
+  "passages": [
+    {
+      "reference": "Proverbs 22:22-23",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 Don’t exploit the poor because he is poor; and don’t crush the needy in court;\n23 for the LORD will plead their case, and plunder the life of those who plunder them.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas dépouiller le pauvre parce qu’il est pauvre ni opprimer le malheureux au tribunal.",
+      "passages": [
+        {
+          "reference": "Proverbes 22:22-23",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Ne dépouille pas le pauvre, parce qu'il est pauvre, Et n'opprime pas le malheureux à la porte;\n23 Car l'Eternel défendra leur cause, Et il ôtera la vie à ceux qui les auront dépouillés.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 22:22-23"
+        }
+      ]
+    }
+  }
+}

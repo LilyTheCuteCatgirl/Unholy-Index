@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-20-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The text prescribes the stated penalty and guilt offering for intercourse with the designated betrothed slave woman.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:20-22",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20 “‘If a man lies carnally with a woman who is a slave girl, pledged to be married to another man, and not ransomed or given her freedom; they shall be punished. They shall not be put to death, because she was not free.\n21 He shall bring his trespass offering to the LORD, to the door of the Tent of Meeting, even a ram for a trespass offering.\n22 The priest shall make atonement for him with the ram of the trespass offering before the LORD for his sin which he has committed; and the sin which he has committed shall be forgiven him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte prescrit la peine et le sacrifice de culpabilité indiqués pour les rapports avec la femme esclave fiancée désignée.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:20-22",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20 Lorsqu'un homme couchera et aura commerce avec une femme, si c'est une esclave fiancée à un autre homme, et qui n'a pas été rachetée ou affranchie, ils seront châtiés, mais non punis de mort, parce qu'elle n'a pas été affranchie.\n21 L'homme amènera pour sa faute à l'Eternel, à l'entrée de la tente d'assignation, un bélier en sacrifice de culpabilité.\n22 Le sacrificateur fera pour lui l'expiation devant l'Eternel, pour le péché qu'il a commis, avec le bélier offert en sacrifice de culpabilité, et le péché qu'il a commis lui sera pardonné.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:20-22"
+        }
+      ]
+    }
+  }
+}

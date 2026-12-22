@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-micah-6-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Do justice, love kindness and walk humbly with God.",
+  "passages": [
+    {
+      "reference": "Micah 6:8",
+      "book": "Micah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 He has shown you, O man, what is good. What does the LORD require of you, but to act justly, to love mercy, and to walk humbly with your God?",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Mic.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Pratiquer la justice, aimer la miséricorde et marcher humblement avec Dieu.",
+      "passages": [
+        {
+          "reference": "Michée 6:8",
+          "book": "Michée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 On t'a fait connaître, ô homme, ce qui est bien; Et ce que l'Eternel demande de toi, C'est que tu pratiques la justice, Que tu aimes la miséricorde, Et que tu marches humblement avec ton Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Mic.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Micah 6:8"
+        }
+      ]
+    }
+  }
+}

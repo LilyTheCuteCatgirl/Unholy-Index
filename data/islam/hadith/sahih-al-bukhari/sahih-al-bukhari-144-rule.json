@@ -1,0 +1,79 @@
+{
+  "id": "islam-hadith-sahih-al-bukhari-144-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not face the qibla or turn one's back to it when relieving oneself.",
+  "passages": [
+    {
+      "reference": "Sahih al-Bukhari 144",
+      "book": "Sahih al-Bukhari",
+      "work": "Hadith",
+      "version": "Independent translation from Arabic (matn)",
+      "text": "When one of you goes to relieve himself, he must not face the qibla or turn his back to it. Instead, face east or west.",
+      "sources": [
+        {
+          "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/144.json",
+          "label": "Arabic source text"
+        },
+        {
+          "url": "https://sunnah.com/bukhari:144",
+          "label": "Collection reference"
+        }
+      ],
+      "license": "Independent translation of classical Arabic text"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se tourner vers la qibla ni lui tourner le dos en faisant ses besoins.",
+      "passages": [
+        {
+          "reference": "Sahih al-Bukhari 144",
+          "book": "Sahih al-Bukhari",
+          "work": "Hadith",
+          "version": "Traduction indépendante de l’arabe (matn)",
+          "text": "Lorsque l’un de vous va faire ses besoins, qu’il ne se tourne pas vers la qibla et ne lui tourne pas le dos ; tournez-vous plutôt vers l’est ou l’ouest.",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/144.json",
+              "label": "Texte source arabe"
+            },
+            {
+              "url": "https://sunnah.com/bukhari:144",
+              "label": "Référence du recueil"
+            }
+          ],
+          "license": "Traduction indépendante du texte arabe classique",
+          "originalReference": "Sahih al-Bukhari 144"
+        }
+      ]
+    },
+    "ar": {
+      "passages": [
+        {
+          "reference": "صحيح البخاري 144",
+          "book": "صحيح البخاري",
+          "work": "حديث",
+          "version": "النص العربي",
+          "text": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، قَالَ حَدَّثَنَا الزُّهْرِيُّ، عَنْ عَطَاءِ بْنِ يَزِيدَ اللَّيْثِيِّ، عَنْ أَبِي أَيُّوبَ الأَنْصَارِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِذَا أَتَى أَحَدُكُمُ الْغَائِطَ فَلاَ يَسْتَقْبِلِ الْقِبْلَةَ وَلاَ يُوَلِّهَا ظَهْرَهُ، شَرِّقُوا أَوْ غَرِّبُوا ‏\"‏‏.‏",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari/144.json",
+              "label": "Arabic source text"
+            },
+            {
+              "url": "https://sunnah.com/bukhari:144",
+              "label": "Collection reference"
+            }
+          ],
+          "license": "Classical Arabic text",
+          "originalReference": "Sahih al-Bukhari 144"
+        }
+      ]
+    }
+  },
+  "crowns": [
+    "useless-rules"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-furqan-25-72-75-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "obligation"],
+  "description": "The praised servants do not bear false witness, pass by vain talk with dignity and ask for righteous families.",
+  "passages": [
+    {
+      "reference": "Al-Furqan (25:72-75)",
+      "book": "Al-Furqan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "72 And those who will not witness vanity, but when they pass near senseless play, pass by with dignity\n73 And those who, when they are reminded of the revelations of their Lord, fall not deaf and blind thereat\n74 And who say: Our Lord! Vouchsafe us comfort of our wives and of our offspring, and make us patterns for (all) those who ward off (evil)\n75 They will be awarded the high place forasmuch as they were steadfast, and they will meet therein with welcome and the ward of peace",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les serviteurs loués ne témoignent pas faussement, passent dignement devant les futilités et demandent des familles pieuses.",
+      "passages": [
+        {
+          "reference": "Alforkan ou distinction (25:72-75)",
+          "book": "Alforkan ou distinction",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "72 Ceux qui ne donnent pas de faux témoignages; et qui, lorsqu'ils passent auprès d'une frivolité, s'en écartent noblement;\n73 qui lorsque les versets de leur Seigneur leur sont rappelés, ne deviennent ni sourds ni aveugles;\n74 et qui disent: «Seigneur, donne-nous, en nos épouses et nos descendants, la joie des yeux, et fais de nous un guide pour les pieux».\n75 Ceux-là auront pour récompense un lieu élevé [du Paradis] à cause de leur endurance, et ils y seront accueillis avec le salut et la paix,",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/25:72",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Furqan (25:72-75)"
+        }
+      ]
+    }
+  }
+}

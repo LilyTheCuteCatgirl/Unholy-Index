@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-12-48-49-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "A foreigner may keep Passover if the household males are circumcised; no uncircumcised person may eat it.",
+  "passages": [
+    {
+      "reference": "Exodus 12:48-49",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "48 When a stranger lives as a foreigner with you, and would like to keep the Passover to the LORD, let all his males be circumcised, and then let him come near and keep it. He shall be as one who is born in the land; but no uncircumcised person shall eat of it.\n49 One law shall be to him who is born at home, and to the stranger who lives as a foreigner among you.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’étranger peut célébrer la Pâque si les mâles de sa maison sont circoncis ; aucun incirconcis ne peut en manger.",
+      "passages": [
+        {
+          "reference": "Exode 12:48-49",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "48 Si un étranger en séjour chez toi veut faire la Pâque de l'Eternel, tout mâle de sa maison devra être circoncis; alors il s'approchera pour la faire, et il sera comme l'indigène; mais aucun incirconcis n'en mangera.\n49 La même loi existera pour l'indigène comme pour l'étranger en séjour au milieu de vous.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 12:48-49"
+        }
+      ]
+    }
+  }
+}

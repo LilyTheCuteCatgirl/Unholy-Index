@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "A man who seduces an unbetrothed virgin must pay the marriage price and take her as wife.",
+  "passages": [
+    {
+      "reference": "Exodus 22:16",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 “If a man entices a virgin who isn’t pledged to be married, and lies with her, he shall surely pay a dowry for her to be his wife.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un homme qui séduit une vierge non fiancée doit payer la dot et la prendre pour femme.",
+      "passages": [
+        {
+          "reference": "Exode 22:16",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Si un homme séduit une vierge qui n'est point fiancée, et qu'il couche avec elle, il paiera sa dot et la prendra pour femme.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:16"
+        }
+      ]
+    }
+  }
+}

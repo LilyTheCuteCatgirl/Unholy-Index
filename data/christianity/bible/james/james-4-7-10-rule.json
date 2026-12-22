@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-james-4-7-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Submit to God, resist the devil, draw near to God and humble yourselves.",
+  "passages": [
+    {
+      "reference": "James 4:7-10",
+      "book": "James",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 Be subject therefore to God. Resist the devil, and he will flee from you.\n8 Draw near to God, and he will draw near to you. Cleanse your hands, you sinners. Purify your hearts, you double-minded.\n9 Lament, mourn, and weep. Let your laughter be turned to mourning and your joy to gloom.\n10 Humble yourselves in the sight of the Lord, and he will exalt you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jas.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se soumettre à Dieu, résister au diable, s’approcher de Dieu et s’humilier.",
+      "passages": [
+        {
+          "reference": "Jacques 4:7-10",
+          "book": "Jacques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 Soumettez-vous donc à Dieu; résistez au diable, et il fuira loin de vous.\n8 Approchez-vous de Dieu, et il s'approchera de vous. Nettoyez vos mains, pécheurs; purifiez vos coeurs, hommes irrésolus.\n9 Sentez votre misère; soyez dans le deuil et dans les larmes; que votre rire se change en deuil, et votre joie en tristesse.\n10 Humiliez-vous devant le Seigneur, et il vous élèvera.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jas.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "James 4:7-10"
+        }
+      ]
+    }
+  }
+}

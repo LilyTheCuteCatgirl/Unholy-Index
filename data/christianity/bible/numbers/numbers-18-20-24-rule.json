@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-18-20-24-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Aaron and the Levites have no territorial inheritance among Israel; the specified tithes are assigned to the Levites.",
+  "passages": [
+    {
+      "reference": "Numbers 18:20-24",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20 The LORD said to Aaron, “You shall have no inheritance in their land, neither shall you have any portion among them. I am your portion and your inheritance among the children of Israel.\n21 “To the children of Levi, behold, I have given all the tithe in Israel for an inheritance, in return for their service which they serve, even the service of the Tent of Meeting.\n22 Henceforth the children of Israel shall not come near the Tent of Meeting, lest they bear sin, and die.\n23 But the Levites shall do the service of the Tent of Meeting, and they shall bear their iniquity. It shall be a statute forever throughout your generations. Among the children of Israel, they shall have no inheritance.\n24 For the tithe of the children of Israel, which they offer as a wave offering to the LORD, I have given to the Levites for an inheritance. Therefore I have said to them, ‘Among the children of Israel they shall have no inheritance.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aaron et les Lévites n’ont pas d’héritage territorial parmi Israël ; les dîmes précisées sont attribuées aux Lévites.",
+      "passages": [
+        {
+          "reference": "Nombres 18:20-24",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20 L'Eternel dit à Aaron: Tu ne posséderas rien dans leur pays, et il n'y aura point de part pour toi au milieu d'eux; c'est moi qui suis ta part et ta possession, au milieu des enfants d'Israël.\n21 Je donne comme possession aux fils de Lévi toute dîme en Israël, pour le service qu'ils font, le service de la tente d'assignation.\n22 Les enfants d'Israël n'approcheront plus de la tente d'assignation, de peur qu'ils ne se chargent d'un péché et qu'ils ne meurent.\n23 Les Lévites feront le service de la tente d'assignation, et ils resteront chargés de leurs iniquités. Ils n'auront point de possession au milieu des enfants d'Israël: ce sera une loi perpétuelle parmi vos descendants.\n24 Je donne comme possession aux Lévites les dîmes que les enfants d'Israël présenteront à l'Eternel par élévation; c'est pourquoi je dis à leur égard: Ils n'auront point de possession au milieu des enfants d'Israël.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 18:20-24"
+        }
+      ]
+    }
+  }
+}

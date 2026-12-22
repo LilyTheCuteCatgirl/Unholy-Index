@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-peter-5-5-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Younger people must submit to elders; all are to clothe themselves in humility.",
+  "passages": [
+    {
+      "reference": "1 Peter 5:5-6",
+      "book": "1 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 Likewise, you younger ones, be subject to the elder. Yes, all of you clothe yourselves with humility and subject yourselves to one another; for “God resists the proud, but gives grace to the humble.”\n6 Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les jeunes doivent se soumettre aux anciens ; tous doivent se revêtir d’humilité.",
+      "passages": [
+        {
+          "reference": "1 Pierre 5:5-6",
+          "book": "1 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 De même, vous qui êtes jeunes, soyez soumis aux anciens. Et tous, dans vos rapports mutuels, revêtez-vous d'humilité; car Dieu résiste aux orgueilleux, Mais il fait grâce aux humbles.\n6 Humiliez-vous donc sous la puissante main de Dieu, afin qu'il vous élève au temps convenable;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Peter 5:5-6"
+        }
+      ]
+    }
+  }
+}

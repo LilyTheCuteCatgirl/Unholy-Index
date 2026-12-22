@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-mark-7-15-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["permission"],
+  "description": "The passage states that what enters a person from outside does not defile them as described.",
+  "passages": [
+    {
+      "reference": "Mark 7:15-19",
+      "book": "Mark",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 There is nothing from outside of the man that going into him can defile him; but the things which proceed out of the man are those that defile the man.\n16 If anyone has ears to hear, let him hear!”\n17 When he had entered into a house away from the multitude, his disciples asked him about the parable.\n18 He said to them, “Are you also without understanding? Don’t you perceive that whatever goes into the man from outside can’t defile him,\n19 because it doesn’t go into his heart, but into his stomach, then into the latrine, making all foods clean?”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Mark.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage affirme que ce qui entre dans l’homme du dehors ne le souille pas selon le texte.",
+      "passages": [
+        {
+          "reference": "Marc 7:15-19",
+          "book": "Marc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Il n'est hors de l'homme rien qui, entrant en lui, puisse le souiller; mais ce qui sort de l'homme, c'est ce qui le souille.\n16 Si quelqu'un a des oreilles pour entendre, qu'il entende.\n17 Lorsqu'il fut entré dans la maison, loin de la foule, ses disciples l'interrogèrent sur cette parabole.\n18 Il leur dit: Vous aussi, êtes-vous donc sans intelligence? Ne comprenez-vous pas que rien de ce qui du dehors entre dans l'homme ne peut le souiller?\n19 Car cela n'entre pas dans son coeur, mais dans son ventre, puis s'en va dans les lieux secrets, qui purifient tous les aliments.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Mark.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Mark 7:15-19"
+        }
+      ]
+    }
+  }
+}

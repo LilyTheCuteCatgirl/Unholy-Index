@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-falaq-113-1-5-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Seek refuge in the Lord of the daybreak from the evils listed in the passage.",
+  "passages": [
+    {
+      "reference": "Al-Falaq (113:1-5)",
+      "book": "Al-Falaq",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 Say: I seek refuge in the Lord of the Daybreak\n2 From the evil of that which He created\n3 From the evil of the darkness when it is intense\n4 And from the evil of malignant witchcraft\n5 And from the evil of the envier when he envieth",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Chercher refuge auprès du Seigneur de l’aube contre les maux énumérés dans le passage.",
+      "passages": [
+        {
+          "reference": "L’aube naissante (113:1-5)",
+          "book": "L’aube naissante",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 Dis: «Je cherche protection auprès du Seigneur de l'aube naissante,\n2 contre le mal des êtres qu'Il a créés,\n3 contre le mal de l'obscurité quand elle s'approfondit,\n4 contre le mal de celles qui soufflent [les sorcières] sur les nœuds,\n5 et contre le mal de l'envieux quand il envie».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/113:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Falaq (113:1-5)"
+        }
+      ]
+    }
+  }
+}

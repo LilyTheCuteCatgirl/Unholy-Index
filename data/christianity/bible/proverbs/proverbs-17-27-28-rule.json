@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-17-27-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Restraining speech and remaining silent are described as wise.",
+  "passages": [
+    {
+      "reference": "Proverbs 17:27-28",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27 He who spares his words has knowledge. He who is even tempered is a man of understanding.\n28 Even a fool, when he keeps silent, is counted wise. When he shuts his lips, he is thought to be discerning.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Retenir ses paroles et garder le silence sont présentés comme sages.",
+      "passages": [
+        {
+          "reference": "Proverbes 17:27-28",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27 Celui qui retient ses paroles connaît la science, Et celui qui a l'esprit calme est un homme intelligent.\n28 L'insensé même, quand il se tait, passe pour sage; Celui qui ferme ses lèvres est un homme intelligent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 17:27-28"
+        }
+      ]
+    }
+  }
+}

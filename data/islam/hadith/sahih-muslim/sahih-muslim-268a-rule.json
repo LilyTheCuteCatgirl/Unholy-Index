@@ -1,0 +1,79 @@
+{
+  "id": "islam-hadith-sahih-muslim-268a-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended"],
+  "description": "The Prophet preferred beginning on the right when purifying himself, combing his hair and putting on footwear.",
+  "passages": [
+    {
+      "reference": "Sahih Muslim 268a",
+      "book": "Sahih Muslim",
+      "work": "Hadith",
+      "version": "Independent translation from Arabic (matn)",
+      "text": "Aisha said: Allah’s Messenger liked beginning on the right when purifying himself, when combing his hair and when putting on his footwear.",
+      "sources": [
+        {
+          "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim/616.json",
+          "label": "Arabic source text"
+        },
+        {
+          "url": "https://sunnah.com/muslim:268a",
+          "label": "Collection reference"
+        }
+      ],
+      "license": "Independent translation of classical Arabic text"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le Prophète préférait commencer par la droite pour se purifier, se peigner et se chausser.",
+      "passages": [
+        {
+          "reference": "Sahih Muslim 268a",
+          "book": "Sahih Muslim",
+          "work": "Hadith",
+          "version": "Traduction indépendante de l’arabe (matn)",
+          "text": "Aïcha dit : le Messager d’Allah aimait commencer par la droite lorsqu’il se purifiait, se peignait et se chaussait.",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim/616.json",
+              "label": "Texte source arabe"
+            },
+            {
+              "url": "https://sunnah.com/muslim:268a",
+              "label": "Référence du recueil"
+            }
+          ],
+          "license": "Traduction indépendante du texte arabe classique",
+          "originalReference": "Sahih Muslim 268a"
+        }
+      ]
+    },
+    "ar": {
+      "passages": [
+        {
+          "reference": "صحيح مسلم 268a",
+          "book": "صحيح مسلم",
+          "work": "حديث",
+          "version": "النص العربي",
+          "text": "وَحَدَّثَنَا يَحْيَى بْنُ يَحْيَى التَّمِيمِيُّ، أَخْبَرَنَا أَبُو الأَحْوَصِ، عَنْ أَشْعَثَ، عَنْ أَبِيهِ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتْ إِنْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَيُحِبُّ التَّيَمُّنَ فِي طُهُورِهِ إِذَا تَطَهَّرَ وَفِي تَرَجُّلِهِ إِذَا تَرَجَّلَ وَفِي انْتِعَالِهِ إِذَا انْتَعَلَ ‏.‏",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim/616.json",
+              "label": "Arabic source text"
+            },
+            {
+              "url": "https://sunnah.com/muslim:268a",
+              "label": "Collection reference"
+            }
+          ],
+          "license": "Classical Arabic text",
+          "originalReference": "Sahih Muslim 268a"
+        }
+      ]
+    }
+  },
+  "crowns": [
+    "useless-rules"
+  ]
+}

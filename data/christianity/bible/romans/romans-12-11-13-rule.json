@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-12-11-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Be diligent, fervent, patient in trouble, persistent in prayer and hospitable.",
+  "passages": [
+    {
+      "reference": "Romans 12:11-13",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 not lagging in diligence, fervent in spirit, serving the Lord,\n12 rejoicing in hope, enduring in troubles, continuing steadfastly in prayer,\n13 contributing to the needs of the saints, and given to hospitality.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Être diligent, fervent, patient dans la détresse, persévérant dans la prière et hospitalier.",
+      "passages": [
+        {
+          "reference": "Romains 12:11-13",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Ayez du zèle, et non de la paresse. Soyez fervents d'esprit. Servez le Seigneur.\n12 Réjouissez-vous en espérance. Soyez patients dans l'affliction. Persévérez dans la prière.\n13 Pourvoyez aux besoins des saints. Exercez l'hospitalité.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 12:11-13"
+        }
+      ]
+    }
+  }
+}

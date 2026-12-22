@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-18-7-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Sexual relations with the relatives and family combinations specified in the passage are forbidden.",
+  "passages": [
+    {
+      "reference": "Leviticus 18:7-18",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 “‘You shall not uncover the nakedness of your father, nor the nakedness of your mother: she is your mother. You shall not uncover her nakedness.\n8 “‘You shall not uncover the nakedness of your father’s wife. It is your father’s nakedness.\n9 “‘You shall not uncover the nakedness of your sister, the daughter of your father, or the daughter of your mother, whether born at home or born abroad.\n10 “‘You shall not uncover the nakedness of your son’s daughter, or of your daughter’s daughter, even their nakedness; for theirs is your own nakedness.\n11 “‘You shall not uncover the nakedness of your father’s wife’s daughter, conceived by your father, since she is your sister.\n12 “‘You shall not uncover the nakedness of your father’s sister. She is your father’s near kinswoman.\n13 “‘You shall not uncover the nakedness of your mother’s sister, for she is your mother’s near kinswoman.\n14 “‘You shall not uncover the nakedness of your father’s brother. You shall not approach his wife. She is your aunt.\n15 “‘You shall not uncover the nakedness of your daughter-in-law. She is your son’s wife. You shall not uncover her nakedness.\n16 “‘You shall not uncover the nakedness of your brother’s wife. It is your brother’s nakedness.\n17 “‘You shall not uncover the nakedness of a woman and her daughter. You shall not take her son’s daughter, or her daughter’s daughter, to uncover her nakedness. They are near kinswomen. It is wickedness.\n18 “‘You shall not take a wife in addition to her sister, to be a rival, to uncover her nakedness, while her sister is still alive.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les relations sexuelles avec les parentes et les combinaisons familiales précisées dans le passage sont interdites.",
+      "passages": [
+        {
+          "reference": "Lévitique 18:7-18",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 Tu ne découvriras point la nudité de ton père, ni la nudité de ta mère. C'est ta mère: tu ne découvriras point sa nudité.\n8 Tu ne découvriras point la nudité de la femme de ton père. C'est la nudité de ton père.\n9 Tu ne découvriras point la nudité de ta soeur, fille de ton père ou fille de ta mère, née dans la maison ou née hors de la maison.\n10 Tu ne découvriras point la nudité de la fille de ton fils ou de la fille de ta fille. Car c'est ta nudité.\n11 Tu ne découvriras point la nudité de la fille de la femme de ton père, née de ton père. C'est ta soeur.\n12 Tu ne découvriras point la nudité de la soeur de ton père. C'est la proche parente de ton père.\n13 Tu ne découvriras point la nudité de la soeur de ta mère. Car c'est la proche parente de ta mère.\n14 Tu ne découvriras point la nudité du frère de ton père. Tu ne t'approcheras point de sa femme. C'est ta tante.\n15 Tu ne découvriras point la nudité de ta belle-fille. C'est la femme de ton fils: tu ne découvriras point sa nudité.\n16 Tu ne découvriras point la nudité de la femme de ton frère. C'est la nudité de ton frère.\n17 Tu ne découvriras point la nudité d'une femme et de sa fille. Tu ne prendras point la fille de son fils, ni la fille de sa fille, pour découvrir leur nudité. Ce sont tes proches parentes: c'est un crime.\n18 Tu ne prendras point la soeur de ta femme, pour exciter une rivalité, en découvrant sa nudité à côté de ta femme pendant sa vie.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 18:7-18"
+        }
+      ]
+    }
+  }
+}

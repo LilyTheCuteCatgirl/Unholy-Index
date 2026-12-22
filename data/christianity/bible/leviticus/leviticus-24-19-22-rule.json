@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-24-19-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The passage prescribes equivalent injury for injury and the same law for foreigners and natives.",
+  "passages": [
+    {
+      "reference": "Leviticus 24:19-22",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 If anyone injures his neighbor, it shall be done to him as he has done:\n20 fracture for fracture, eye for eye, tooth for tooth. It shall be done to him as he has injured someone.\n21 He who kills an animal shall make it good; and he who kills a man shall be put to death.\n22 You shall have one kind of law for the foreigner as well as the native-born; for I am the LORD your God.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le passage prescrit une blessure équivalente à celle infligée et la même loi pour l’étranger et l’indigène.",
+      "passages": [
+        {
+          "reference": "Lévitique 24:19-22",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Si quelqu'un blesse son prochain, il lui sera fait comme il a fait:\n20 fracture pour fracture, oeil pour oeil, dent pour dent; il lui sera fait la même blessure qu'il a faite à son prochain.\n21 Celui qui tuera un animal le remplacera, mais celui qui tuera un homme sera puni de mort.\n22 Vous aurez la même loi, l'étranger comme l'indigène; car je suis l'Eternel, votre Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 24:19-22"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hajj-22-29-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Complete the prescribed rites, fulfill vows and circumambulate the Ancient House.",
+  "passages": [
+    {
+      "reference": "Al-Hajj (22:29)",
+      "book": "Al-Hajj",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Then let them make an end of their unkemptness and pay their vows and go around the ancient House",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Achever les rites prescrits, accomplir les vœux et tourner autour de la Maison antique.",
+      "passages": [
+        {
+          "reference": "Le pèlerinage de La Mecque (22:29)",
+          "book": "Le pèlerinage de La Mecque",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Puis qu'ils mettent fin à leurs interdits (qu'ils nettoient leurs corps), qu'ils remplissent leurs vœux, et qu'ils fassent les circuits autour de l'Antique Maison».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/22:29",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hajj (22:29)"
+        }
+      ]
+    }
+  }
+}

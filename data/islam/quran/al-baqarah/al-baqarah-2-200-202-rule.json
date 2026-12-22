@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-baqarah-2-200-202-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "obligation"],
+  "description": "After pilgrimage rites remember Allah; the text contrasts asking only for worldly goods with asking for good in both worlds.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:200-202)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "200 And when ye have completed your devotions, then remember Allah as ye remember your fathers or with a more lively remembrance. But of mankind is he who saith: \"Our Lord! Give unto us in the world,\" and he hath no portion in the Hereafter\n201 And of them (also) is he who saith: \"Our Lord! Give unto us in the world that which is good and in the Hereafter that which is good, and guard us from the doom of Fire\n202 For them there is in store a goodly portion out of that which they have earned. Allah is swift at reckoning",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Après les rites du pèlerinage invoquer Allah ; le texte oppose la demande limitée aux biens terrestres à la demande du bien dans les deux mondes.",
+      "passages": [
+        {
+          "reference": "La vache (2:200-202)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "200 Et quand vous aurez achevé vos rites, alors invoquez Allah comme vous invoquez vos pères, et plus ardemment encore. Mais il est des gens qui disent seulement: «Seigneur! Accorde nous [le bien] ici-bas!» - Pour ceux-là, nulle part dans l'au-delà.\n201 Et il est des gens qui disent: «Seigneur! Accorde nous belle part ici-bas, et belle part aussi dans l'au-delà; et protège-nous du châtiment du Feu!»\n202 Ceux-là auront une part de ce qu'ils auront acquis. Et Allah est prompt à faire rendre compte.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:200",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Baqarah (2:200-202)"
+        }
+      ]
+    }
+  }
+}

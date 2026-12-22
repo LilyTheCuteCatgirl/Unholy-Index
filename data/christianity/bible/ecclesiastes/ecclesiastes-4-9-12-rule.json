@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ecclesiastes-4-9-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Two are described as better than one because of mutual assistance and protection.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 4:9-12",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 Two are better than one, because they have a good reward for their labor.\n10 For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn’t have another to lift him up.\n11 Again, if two lie together, then they have warmth; but how can one keep warm alone?\n12 If a man prevails against one who is alone, two shall withstand him; and a threefold cord is not quickly broken.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Deux sont présentés comme préférables à un seul en raison de l’aide et de la protection mutuelles.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 4:9-12",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail.\n10 Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever!\n11 De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud?\n12 Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ecclesiastes 4:9-12"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nur-24-17-19-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "not-recommended"],
+  "description": "Do not return to the slander described; desiring indecency to spread among believers is condemned.",
+  "passages": [
+    {
+      "reference": "An-Nur (24:17-19)",
+      "book": "An-Nur",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "17 Allah admonisheth you that ye repeat not the like thereof ever, if ye are (in truth) believers\n18 And He expoundeth unto you the revelations. Allah is Knower, Wise\n19 Lo! those who love that slander should be spread concerning those who believe, theirs will be a painful punishment in the world and the Hereafter. Allah knoweth. Ye know not",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas revenir à la calomnie décrite ; souhaiter que la turpitude se répande parmi les croyants est condamné.",
+      "passages": [
+        {
+          "reference": "La lumière (24:17-19)",
+          "book": "La lumière",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "17 Allah vous exhorte à ne plus jamais revenir à une chose pareille si vous êtes croyants.\n18 Allah vous expose clairement les versets et Allah est Omniscient et Sage.\n19 Ceux qui aiment que la turpitude se propage parmi les croyants auront un châtiment douloureux, ici-bas comme dans l'au-delà. Allah sait, et vous, vous ne savez pas.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/24:17",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nur (24:17-19)"
+        }
+      ]
+    }
+  }
+}

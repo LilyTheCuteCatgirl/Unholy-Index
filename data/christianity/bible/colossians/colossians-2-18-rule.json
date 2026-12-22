@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-colossians-2-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not let anyone disqualify you through the specified humility and worship of angels.",
+  "passages": [
+    {
+      "reference": "Colossians 2:18",
+      "book": "Colossians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18 Let no one rob you of your prize by self-abasement and worshiping of the angels, dwelling in the things which he has not seen, vainly puffed up by his fleshly mind,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Col.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne laisser personne vous ravir le prix par l’humilité et le culte des anges décrits.",
+      "passages": [
+        {
+          "reference": "Colossiens 2:18",
+          "book": "Colossiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18 Qu'aucun homme, sous une apparence d'humilité et par un culte des anges, ne vous ravisse à son gré le prix de la course, tandis qu'il s'abandonne à ses visions et qu'il est enflé d'un vain orgueil par ses pensées charnelles,",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Col.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Colossians 2:18"
+        }
+      ]
+    }
+  }
+}

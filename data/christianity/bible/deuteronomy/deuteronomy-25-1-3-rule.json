@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-25-1-3-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "The judge must assign the stated punishment according to guilt; no more than forty lashes may be given.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 25:1-3",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 If there is a controversy between men, and they come to judgment and the judges judge them, then they shall justify the righteous and condemn the wicked.\n2 It shall be, if the wicked man is worthy to be beaten, that the judge shall cause him to lie down and to be beaten before his face, according to his wickedness, by number.\n3 He may sentence him to no more than forty stripes. He shall not give more, lest if he should give more and beat him more than that many stripes, then your brother will be degraded in your sight.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le juge doit fixer la peine selon la faute ; ne pas dépasser quarante coups.",
+      "passages": [
+        {
+          "reference": "Deutéronome 25:1-3",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Lorsque des hommes, ayant entre eux une querelle, se présenteront en justice pour être jugés, on absoudra l'innocent, et l'on condamnera le coupable.\n2 Si le coupable mérite d'être battu, le juge le fera étendre par terre et frapper en sa présence d'un nombre de coups proportionné à la gravité de sa faute.\n3 Il ne lui fera pas donner plus de quarante coups, de peur que, si l'on continuait à le frapper en allant beaucoup au delà, ton frère ne fût avili à tes yeux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 25:1-3"
+        }
+      ]
+    }
+  }
+}

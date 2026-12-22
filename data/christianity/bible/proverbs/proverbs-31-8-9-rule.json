@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-31-8-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Speak for those unable to speak for themselves and judge the poor and needy righteously.",
+  "passages": [
+    {
+      "reference": "Proverbs 31:8-9",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 Open your mouth for the mute, in the cause of all who are left desolate.\n9 Open your mouth, judge righteously, and serve justice to the poor and needy.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Parler pour ceux qui ne peuvent parler pour eux-mêmes et juger avec justice les pauvres et les nécessiteux.",
+      "passages": [
+        {
+          "reference": "Proverbes 31:8-9",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Ouvre ta bouche pour le muet, Pour la cause de tous les délaissés.\n9 Ouvre ta bouche, juge avec justice, Et défends le malheureux et l'indigent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 31:8-9"
+        }
+      ]
+    }
+  }
+}

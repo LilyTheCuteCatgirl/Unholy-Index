@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-21-10-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "The high priest must not let his head go unkempt, tear his garments, approach the dead or leave the sanctuary as stated.",
+  "passages": [
+    {
+      "reference": "Leviticus 21:10-12",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 “‘He who is the high priest among his brothers, upon whose head the anointing oil is poured, and who is consecrated to put on the garments, shall not let the hair of his head hang loose, or tear his clothes.\n11 He must not go in to any dead body, or defile himself for his father or for his mother.\n12 He shall not go out of the sanctuary, nor profane the sanctuary of his God; for the crown of the anointing oil of his God is upon him. I am the LORD.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le souverain sacrificateur ne doit pas laisser sa tête découverte, déchirer ses vêtements, s’approcher des morts ni quitter le sanctuaire selon le passage.",
+      "passages": [
+        {
+          "reference": "Lévitique 21:10-12",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Le sacrificateur qui a la supériorité sur ses frères, sur la tête duquel a été répandue l'huile d'onction, et qui a été consacré et revêtu des vêtements sacrés, ne découvrira point sa tête et ne déchirera point ses vêtements.\n11 Il n'ira vers aucun mort, il ne se rendra point impur, ni pour son père, ni pour sa mère.\n12 Il ne sortira point du sanctuaire, et ne profanera point le sanctuaire de son Dieu; car l'huile d'onction de son Dieu est une couronne sur lui. Je suis l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 21:10-12"
+        }
+      ]
+    }
+  }
+}

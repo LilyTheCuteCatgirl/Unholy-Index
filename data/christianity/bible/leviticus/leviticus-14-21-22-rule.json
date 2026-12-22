@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-14-21-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "A person who cannot afford the usual cleansing offerings may bring the specified reduced offerings.",
+  "passages": [
+    {
+      "reference": "Leviticus 14:21-22",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 “If he is poor, and can’t afford so much, then he shall take one male lamb for a trespass offering to be waved, to make atonement for him, and one tenth of an ephah of fine flour mixed with oil for a meal offering, and a log of oil;\n22 and two turtledoves, or two young pigeons, such as he is able to afford; and the one shall be a sin offering, and the other a burnt offering.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une personne qui n’a pas les moyens des offrandes habituelles de purification peut apporter les offrandes réduites précisées.",
+      "passages": [
+        {
+          "reference": "Lévitique 14:21-22",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 S'il est pauvre et que ses ressources soient insuffisantes, il prendra un seul agneau, qui sera offert en sacrifice de culpabilité, après avoir été agité de côté et d'autre, et avec lequel on fera pour lui l'expiation. Il prendra un seul dixième de fleur de farine pétrie à l'huile pour l'offrande, et un log d'huile.\n22 Il prendra aussi deux tourterelles ou deux jeunes pigeons, selon ses ressources, l'un pour le sacrifice d'expiation, l'autre pour l'holocauste.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 14:21-22"
+        }
+      ]
+    }
+  }
+}

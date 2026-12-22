@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-14-22-27-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "Tithe yearly produce and eat it at the chosen place; if too far away, exchange it for money and purchase the listed provisions.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 14:22-27",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 You shall surely tithe all the increase of your seed, that which comes out of the field year by year.\n23 You shall eat before the LORD your God, in the place which he chooses to cause his name to dwell, the tithe of your grain, of your new wine, and of your oil, and the firstborn of your herd and of your flock; that you may learn to fear the LORD your God always.\n24 If the way is too long for you, so that you are not able to carry it because the place which the LORD your God shall choose to set his name there is too far from you, when the LORD your God blesses you,\n25 then you shall turn it into money, bind up the money in your hand, and shall go to the place which the LORD your God shall choose.\n26 You shall trade the money for whatever your soul desires: for cattle, or for sheep, or for wine, or for strong drink, or for whatever your soul asks of you. You shall eat there before the LORD your God, and you shall rejoice, you and your household.\n27 You shall not forsake the Levite who is within your gates, for he has no portion nor inheritance with you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prélever chaque année la dîme des produits et la manger au lieu choisi ; si celui-ci est trop éloigné, l’échanger contre de l’argent et acheter les provisions indiquées.",
+      "passages": [
+        {
+          "reference": "Deutéronome 14:22-27",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Tu lèveras la dîme de tout ce que produira ta semence, de ce que rapportera ton champ chaque année.\n23 Et tu mangeras devant l'Eternel, ton Dieu, dans le lieu qu'il choisira pour y faire résider son nom, la dîme de ton blé, de ton moût et de ton huile, et les premiers-nés de ton gros et de ton menu bétail, afin que tu apprennes à craindre toujours l'Eternel, ton Dieu.\n24 Peut-être lorsque l'Eternel, ton Dieu, t'aura béni, le chemin sera-t-il trop long pour que tu puisses transporter ta dîme, à cause de ton éloignement du lieu qu'aura choisi l'Eternel, ton Dieu, pour y faire résider son nom.\n25 Alors, tu échangeras ta dîme contre de l'argent, tu serreras cet argent dans ta main, et tu iras au lieu que l'Eternel, ton Dieu, aura choisi.\n26 Là, tu achèteras avec l'argent tout ce que tu désireras, des boeufs, des brebis, du vin et des liqueurs fortes, tout ce qui te fera plaisir, tu mangeras devant l'Eternel, ton Dieu, et tu te réjouiras, toi et ta famille.\n27 Tu ne délaisseras point le Lévite qui sera dans tes portes, car il n'a ni part ni héritage avec toi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 14:22-27"
+        }
+      ]
+    }
+  }
+}

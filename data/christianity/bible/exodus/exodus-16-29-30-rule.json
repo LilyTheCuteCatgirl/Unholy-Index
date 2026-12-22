@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-16-29-30-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Remain in one's place on the seventh day as directed concerning the manna.",
+  "passages": [
+    {
+      "reference": "Exodus 16:29-30",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "29 Behold, because the LORD has given you the Sabbath, therefore he gives you on the sixth day the bread of two days. Everyone stay in his place. Let no one go out of his place on the seventh day.”\n30 So the people rested on the seventh day.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rester à sa place le septième jour selon l’instruction concernant la manne.",
+      "passages": [
+        {
+          "reference": "Exode 16:29-30",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "29 Considérez que l'Eternel vous a donné le sabbat; c'est pourquoi il vous donne au sixième jour de la nourriture pour deux jours. Que chacun reste à sa place, et que personne ne sorte du lieu où il est au septième jour.\n30 Et le peuple se reposa le septième jour.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 16:29-30"
+        }
+      ]
+    }
+  }
+}

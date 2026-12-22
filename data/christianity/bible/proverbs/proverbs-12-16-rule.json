@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-12-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "A fool immediately reveals anger, whereas a prudent person overlooks an insult.",
+  "passages": [
+    {
+      "reference": "Proverbs 12:16",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 A fool shows his annoyance the same day, but one who overlooks an insult is prudent.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’insensé montre immédiatement sa colère, tandis que l’homme prudent cache l’offense.",
+      "passages": [
+        {
+          "reference": "Proverbes 12:16",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 L'insensé laisse voir à l'instant sa colère, Mais celui qui cache un outrage est un homme prudent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 12:16"
+        }
+      ]
+    }
+  }
+}

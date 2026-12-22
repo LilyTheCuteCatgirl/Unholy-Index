@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-genesis-35-2-3-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Jacob directs his household to put away foreign gods, purify themselves, change garments and go to Bethel.",
+  "passages": [
+    {
+      "reference": "Genesis 35:2-3",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 Then Jacob said to his household, and to all who were with him, “Put away the foreign gods that are among you, purify yourselves, and change your garments.\n3 Let’s arise, and go up to Bethel. I will make there an altar to God, who answered me in the day of my distress, and was with me on the way which I went.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Jacob ordonne à sa maison d’ôter les dieux étrangers, de se purifier, de changer de vêtements et de monter à Béthel.",
+      "passages": [
+        {
+          "reference": "Genèse 35:2-3",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Jacob dit à sa maison et à tous ceux qui étaient avec lui: Otez les dieux étrangers qui sont au milieu de vous, purifiez-vous, et changez de vêtements.\n3 Nous nous lèverons, et nous monterons à Béthel; là, je dresserai un autel au Dieu qui m'a exaucé dans le jour de ma détresse, et qui a été avec moi pendant le voyage que j'ai fait.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Genesis 35:2-3"
+        }
+      ]
+    }
+  }
+}

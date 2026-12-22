@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-28-42-43-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Aaron and his sons are to wear linen breeches when entering the tent or approaching the altar.",
+  "passages": [
+    {
+      "reference": "Exodus 28:42-43",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "42 You shall make them linen pants to cover their naked flesh. They shall reach from the waist even to the thighs.\n43 They shall be on Aaron and on his sons, when they go in to the Tent of Meeting, or when they come near to the altar to minister in the holy place, that they don’t bear iniquity, and die. This shall be a statute forever to him and to his offspring after him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aaron et ses fils doivent porter des caleçons de lin lorsqu’ils entrent dans la tente ou s’approchent de l’autel.",
+      "passages": [
+        {
+          "reference": "Exode 28:42-43",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "42 Fais-leur des caleçons de lin, pour couvrir leur nudité; ils iront depuis les reins jusqu'aux cuisses.\n43 Aaron et ses fils les porteront, quand ils entreront dans la tente d'assignation, ou quand ils s'approcheront de l'autel, pour faire le service dans le sanctuaire; ainsi ils ne se rendront point coupables, et ne mourront point. C'est une loi perpétuelle pour Aaron et pour ses descendants après lui.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 28:42-43"
+        }
+      ]
+    }
+  }
+}

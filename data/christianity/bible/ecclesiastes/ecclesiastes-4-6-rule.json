@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ecclesiastes-4-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "One handful with quietness is preferred to two handfuls with toil and striving.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 4:6",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 Better is a handful, with quietness, than two handfuls with labor and chasing after wind.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une poignée avec le repos est préférée à deux poignées avec le travail et la poursuite du vent.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 4:6",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Mieux vaut une main pleine avec repos, que les deux mains pleines avec travail et poursuite du vent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ecclesiastes 4:6"
+        }
+      ]
+    }
+  }
+}

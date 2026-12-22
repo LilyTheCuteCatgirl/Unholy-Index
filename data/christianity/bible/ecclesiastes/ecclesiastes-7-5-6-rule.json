@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ecclesiastes-7-5-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Listening to a wise person's rebuke is preferred to listening to the song of fools.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 7:5-6",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 It is better to hear the rebuke of the wise than for a man to hear the song of fools.\n6 For as the crackling of thorns under a pot, so is the laughter of the fool. This also is vanity.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Écouter la réprimande du sage est préféré à écouter le chant des insensés.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 7:5-6",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Mieux vaut entendre la réprimande du sage que d'entendre le chant des insensés.\n6 Car comme le bruit des épines sous la chaudière, ainsi est le rire des insensés. C'est encore là une vanité.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ecclesiastes 7:5-6"
+        }
+      ]
+    }
+  }
+}

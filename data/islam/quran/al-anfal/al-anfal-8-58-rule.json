@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-anfal-8-58-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "If fearing treachery from a people, return their treaty to them on equal terms as stated.",
+  "passages": [
+    {
+      "reference": "Al-Anfal (8:58)",
+      "book": "Al-Anfal",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And if thou fearest treachery from any folk, then throw back to them (their treaty) fairly. Lo! Allah loveth not the treacherous",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Si l’on craint la trahison d’un peuple, lui dénoncer le traité sur des termes égaux selon le passage.",
+      "passages": [
+        {
+          "reference": "Le Butin (8:58)",
+          "book": "Le Butin",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et si jamais tu crains vraiment une trahison de la part d'un peuple, dénonce alors le pacte (que tu as conclu avec), d'une façon franche et loyale car Allah n'aime pas les traîtres.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/8:58",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Anfal (8:58)"
+        }
+      ]
+    }
+  }
+}

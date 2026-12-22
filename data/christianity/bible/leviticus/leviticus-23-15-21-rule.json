@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-23-15-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Count the prescribed weeks, present the specified offerings and proclaim a holy assembly with no ordinary work.",
+  "passages": [
+    {
+      "reference": "Leviticus 23:15-21",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 “‘You shall count from the next day after the Sabbath, from the day that you brought the sheaf of the wave offering: seven Sabbaths shall be completed.\n16 The next day after the seventh Sabbath you shall count fifty days; and you shall offer a new meal offering to the LORD.\n17 You shall bring out of your habitations two loaves of bread for a wave offering made of two tenths of an ephah of fine flour. They shall be baked with yeast, for first fruits to the LORD.\n18 You shall present with the bread seven lambs without defect a year old, one young bull, and two rams. They shall be a burnt offering to the LORD, with their meal offering and their drink offerings, even an offering made by fire, of a sweet aroma to the LORD.\n19 You shall offer one male goat for a sin offering, and two male lambs a year old for a sacrifice of peace offerings.\n20 The priest shall wave them with the bread of the first fruits for a wave offering before the LORD, with the two lambs. They shall be holy to the LORD for the priest.\n21 You shall make proclamation on the same day that there shall be a holy convocation to you. You shall do no regular work. This is a statute forever in all your dwellings throughout your generations.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Compter les semaines prescrites, présenter les offrandes indiquées et proclamer une assemblée sainte sans travail ordinaire.",
+      "passages": [
+        {
+          "reference": "Lévitique 23:15-21",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Depuis le lendemain du sabbat, du jour où vous apporterez la gerbe pour être agitée de côté et d'autre, vous compterez sept semaines entières.\n16 Vous compterez cinquante jours jusqu'au lendemain du septième sabbat; et vous ferez à l'Eternel une offrande nouvelle.\n17 Vous apporterez de vos demeures deux pains, pour qu'ils soient agités de côté et d'autre; ils seront faits avec deux dixièmes de fleur de farine, et cuits avec du levain: ce sont les prémices à l'Eternel.\n18 Outre ces pains, vous offrirez en holocauste à l'Eternel sept agneaux d'un an sans défaut, un jeune taureau et deux béliers; vous y joindrez l'offrande et la libation ordinaires, comme offrande consumée par le feu, d'une agréable odeur à l'Eternel.\n19 Vous offrirez un bouc en sacrifice d'expiation, et deux agneaux d'un an en sacrifice d'actions de grâces.\n20 Le sacrificateur agitera ces victimes de côté et d'autre devant l'Eternel, avec le pain des prémices et avec les deux agneaux: elles seront consacrées à l'Eternel, et appartiendront au sacrificateur.\n21 Ce jour même, vous publierez la fête, et vous aurez une sainte convocation: vous ne ferez aucune oeuvre servile. C'est une loi perpétuelle pour vos descendants, dans tous les lieux où vous habiterez.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 23:15-21"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-colossians-2-16-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not let anyone judge you regarding food, drink, festivals, new moons or Sabbaths.",
+  "passages": [
+    {
+      "reference": "Colossians 2:16-17",
+      "book": "Colossians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 Let no one therefore judge you in eating or drinking, or with respect to a feast day or a new moon or a Sabbath day,\n17 which are a shadow of the things to come; but the body is Christ’s.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Col.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne laisser personne vous juger au sujet de la nourriture, de la boisson, des fêtes, des nouvelles lunes ou des sabbats.",
+      "passages": [
+        {
+          "reference": "Colossiens 2:16-17",
+          "book": "Colossiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Que personne donc ne vous juge au sujet du manger ou du boire, ou au sujet d'une fête, d'une nouvelle lune, ou des sabbats:\n17 c'était l'ombre des choses à venir, mais le corps est en Christ.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Col.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Colossians 2:16-17"
+        }
+      ]
+    }
+  }
+}

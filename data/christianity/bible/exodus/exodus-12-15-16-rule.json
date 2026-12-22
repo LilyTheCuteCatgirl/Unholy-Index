@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-12-15-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "Eat unleavened bread for seven days and hold assemblies on the first and seventh days; only necessary food preparation is permitted on those days.",
+  "passages": [
+    {
+      "reference": "Exodus 12:15-16",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 “‘Seven days you shall eat unleavened bread; even the first day you shall put away yeast out of your houses, for whoever eats leavened bread from the first day until the seventh day, that soul shall be cut off from Israel.\n16 In the first day there shall be to you a holy convocation, and in the seventh day a holy convocation; no kind of work shall be done in them, except that which every man must eat, only that may be done by you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Manger des pains sans levain pendant sept jours et tenir des assemblées les premier et septième jours ; seul le travail nécessaire à la nourriture est permis ces jours-là.",
+      "passages": [
+        {
+          "reference": "Exode 12:15-16",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Pendant sept jours, vous mangerez des pains sans levain. Dès le premier jour, il n'y aura plus de levain dans vos maisons; car toute personne qui mangera du pain levé, du premier jour au septième jour, sera retranchée d'Israël.\n16 Le premier jour, vous aurez une sainte convocation; et le septième jour, vous aurez une sainte convocation. On ne fera aucun travail ces jours-là; vous pourrez seulement préparer la nourriture de chaque personne.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 12:15-16"
+        }
+      ]
+    }
+  }
+}

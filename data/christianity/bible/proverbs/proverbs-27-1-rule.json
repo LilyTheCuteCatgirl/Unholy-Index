@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-27-1-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not boast about tomorrow, since one does not know what a day will bring.",
+  "passages": [
+    {
+      "reference": "Proverbs 27:1",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Don’t boast about tomorrow; for you don’t know what a day may bring.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se vanter du lendemain, car on ignore ce qu’un jour apportera.",
+      "passages": [
+        {
+          "reference": "Proverbes 27:1",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Ne te vante pas du lendemain, Car tu ne sais pas ce qu'un jour peut enfanter.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 27:1"
+        }
+      ]
+    }
+  }
+}

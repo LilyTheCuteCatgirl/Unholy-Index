@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-insan-76-8-9-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Feeding the needy, orphan and captive without seeking reward or thanks is praised.",
+  "passages": [
+    {
+      "reference": "Al-Insan (76:8-9)",
+      "book": "Al-Insan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "8 And feed with food the needy wretch, the orphan and the prisoner, for love of Him\n9 (Saying): We feed you, for the sake of Allah only. We wish for no reward nor thanks from you",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Nourrir le pauvre, l’orphelin et le captif sans rechercher récompense ni remerciement est valorisé.",
+      "passages": [
+        {
+          "reference": "L’homme (76:8-9)",
+          "book": "L’homme",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "8 et offrent la nourriture, malgré son amour, au pauvre, à l'orphelin et au prisonnier,\n9 (disant): «C'est pour le visage d'Allah que nous vous nourrissons: nous ne voulons de vous ni récompense ni gratitude.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/76:8",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Insan (76:8-9)"
+        }
+      ]
+    }
+  }
+}

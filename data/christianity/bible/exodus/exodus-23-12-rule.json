@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-23-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Rest on the seventh day so servants, foreigners and working animals may rest.",
+  "passages": [
+    {
+      "reference": "Exodus 23:12",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 “Six days you shall do your work, and on the seventh day you shall rest, that your ox and your donkey may have rest, and the son of your servant, and the alien may be refreshed.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se reposer le septième jour afin que les serviteurs, étrangers et animaux de travail puissent se reposer.",
+      "passages": [
+        {
+          "reference": "Exode 23:12",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Pendant six jours, tu feras ton ouvrage. Mais le septième jour, tu te reposeras, afin que ton boeuf et ton âne aient du repos, afin que le fils de ton esclave et l'étranger aient du relâche.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 23:12"
+        }
+      ]
+    }
+  }
+}

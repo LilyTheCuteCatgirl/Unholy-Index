@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-14-33-45-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The text prescribes inspection, isolation, removal of affected stones and eventual demolition for a house with the stated contamination.",
+  "passages": [
+    {
+      "reference": "Leviticus 14:33-45",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "33 The LORD spoke to Moses and to Aaron, saying,\n34 “When you have come into the land of Canaan, which I give to you for a possession, and I put a spreading mildew in a house in the land of your possession,\n35 then he who owns the house shall come and tell the priest, saying, ‘There seems to me to be some sort of plague in the house.’\n36 The priest shall command that they empty the house, before the priest goes in to examine the plague, that all that is in the house not be made unclean. Afterward the priest shall go in to inspect the house.\n37 He shall examine the plague; and behold, if the plague is in the walls of the house with hollow streaks, greenish or reddish, and it appears to be deeper than the wall,\n38 then the priest shall go out of the house to the door of the house, and shut up the house seven days.\n39 The priest shall come again on the seventh day, and look. If the plague has spread in the walls of the house,\n40 then the priest shall command that they take out the stones in which is the plague, and cast them into an unclean place outside of the city.\n41 He shall cause the inside of the house to be scraped all over. They shall pour out the mortar that they scraped off outside of the city into an unclean place.\n42 They shall take other stones, and put them in the place of those stones; and he shall take other mortar, and shall plaster the house.\n43 “If the plague comes again, and breaks out in the house after he has taken out the stones, and after he has scraped the house, and after it was plastered,\n44 then the priest shall come in and look; and behold, if the plague has spread in the house, it is a destructive mildew in the house. It is unclean.\n45 He shall break down the house, its stones, and its timber, and all the house’s mortar. He shall carry them out of the city into an unclean place.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte prescrit l’inspection, la fermeture, le retrait des pierres atteintes et éventuellement la démolition d’une maison présentant la contamination indiquée.",
+      "passages": [
+        {
+          "reference": "Lévitique 14:33-45",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "33 L'Eternel parla à Moïse et à Aaron, et dit:\n34 Lorsque vous serez entrés dans le pays de Canaan, dont je vous donne la possession; si je mets une plaie de lèpre sur une maison du pays que vous posséderez,\n35 celui à qui appartiendra la maison ira le déclarer au sacrificateur, et dira: J'aperçois comme une plaie dans ma maison.\n36 Le sacrificateur, avant d'y entrer pour examiner la plaie, ordonnera qu'on vide la maison, afin que tout ce qui y est ne devienne pas impur. Après cela, le sacrificateur entrera pour examiner la maison.\n37 Le sacrificateur examinera la plaie. S'il voit qu'elle offre sur les murs de la maison des cavités verdâtres ou rougeâtres, paraissant plus enfoncées que le mur,\n38 il sortira de la maison, et, quand il sera à la porte, il fera fermer la maison pour sept jours.\n39 Le sacrificateur y retournera le septième jour. S'il voit que la plaie s'est étendue sur les murs de la maison,\n40 il ordonnera qu'on ôte les pierres attaquées de la plaie, et qu'on les jette hors de la ville, dans un lieu impur.\n41 Il fera râcler tout l'intérieur de la maison; et l'on jettera hors de la ville, dans un lieu impur, la poussière qu'on aura râclée.\n42 On prendra d'autres pierres, que l'on mettra à la place des premières; et l'on prendra d'autre mortier, pour recrépir la maison.\n43 Si la plaie revient et fait éruption dans la maison, après qu'on a ôté les pierres, râclé et recrépi la maison,\n44 le sacrificateur y retournera. S'il voit que la plaie s'est étendue dans la maison, c'est une lèpre invétérée dans la maison: elle est impure.\n45 On abattra la maison, les pierres, le bois, et tout le mortier de la maison; et l'on portera ces choses hors de la ville dans un lieu impur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 14:33-45"
+        }
+      ]
+    }
+  }
+}

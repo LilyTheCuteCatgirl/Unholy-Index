@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-titus-3-1-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Submit to rulers, be ready for good works, speak evil of no one and avoid quarrels.",
+  "passages": [
+    {
+      "reference": "Titus 3:1-2",
+      "book": "Titus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Remind them to be in subjection to rulers and to authorities, to be obedient, to be ready for every good work,\n2 to speak evil of no one, not to be contentious, to be gentle, showing all humility toward all men.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Titus.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se soumettre aux autorités, être prêt pour les bonnes œuvres, ne médire de personne et éviter les querelles.",
+      "passages": [
+        {
+          "reference": "Tite 3:1-2",
+          "book": "Tite",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Rappelle-leur d'être soumis aux magistrats et aux autorités, d'obéir, d'être prêts à toute bonne oeuvre,\n2 de ne médire de personne, d'être pacifiques, modérés, pleins de douceur envers tous les hommes.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Titus.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Titus 3:1-2"
+        }
+      ]
+    }
+  }
+}

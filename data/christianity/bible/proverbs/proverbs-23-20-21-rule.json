@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-23-20-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "not-recommended"],
+  "description": "Do not keep company with drunkards and gluttons as described.",
+  "passages": [
+    {
+      "reference": "Proverbs 23:20-21",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20 Don’t be among ones drinking too much wine, or those who gorge themselves on meat;\n21 for the drunkard and the glutton shall become poor; and drowsiness clothes them in rags.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas fréquenter les ivrognes et les gloutons selon le passage.",
+      "passages": [
+        {
+          "reference": "Proverbes 23:20-21",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20 Ne sois pas parmi les buveurs de vin, Parmi ceux qui font excès des viandes:\n21 Car l'ivrogne et celui qui se livre à des excès s'appauvrissent, Et l'assoupissement fait porter des haillons.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 23:20-21"
+        }
+      ]
+    }
+  }
+}

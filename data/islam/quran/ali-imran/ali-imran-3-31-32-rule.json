@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ali-imran-3-31-32-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Follow the Messenger and obey Allah and the Messenger.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:31-32)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "31 Say, (O Muhammad, to mankind): If ye love Allah, follow me; Allah will love you and forgive you your sins. Allah is Forgiving, Merciful\n32 Say: Obey Allah and the messenger. But if they turn away, lo! Allah loveth not the disbelievers (in His guidance)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Suivre le Messager et obéir à Allah et au Messager.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:31-32)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "31 Dis: «Si vous aimez vraiment Allah, suivez-moi, Allah vous aimera alors et vous pardonnera vos péchés. Allah est Pardonneur et Miséricordieux.\n32 Dis: «Obéissez à Allah et au Messager. Et si vous tournez le dos... alors Allah n'aime pas les infidèles!",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:31",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ali 'Imran (3:31-32)"
+        }
+      ]
+    }
+  }
+}

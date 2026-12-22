@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-yunus-10-105-106-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Direct oneself to religion uprightly and do not invoke what neither benefits nor harms besides Allah.",
+  "passages": [
+    {
+      "reference": "Yunus (10:105-106)",
+      "book": "Yunus",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "105 And, (O Muhammad) set thy purpose resolutely for religion, as a man by nature upright, and be not of those who ascribe partners (to Allah)\n106 And cry not, beside Allah, unto that which cannot profit thee nor hurt thee, for if thou didst so then wert thou of the wrong-doers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se tourner exclusivement vers la religion et ne pas invoquer en dehors d’Allah ce qui ne profite ni ne nuit.",
+      "passages": [
+        {
+          "reference": "Jonas (10:105-106)",
+          "book": "Jonas",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "105 Et (il m'a été dit): «Oriente-toi exclusivement sur la religion en pur monothéiste! Et ne sois pas du nombre des Associateurs;\n106 et n'invoque pas, en dehors d'Allah, ce qui ne peut te profiter ni te nuire. Et si tu le fais, tu seras alors du nombre des injustes».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/10:105",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Yunus (10:105-106)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-4-15-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not make images of the listed forms or worship the heavenly bodies.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 4:15-19",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 Be very careful, for you saw no kind of form on the day that the LORD spoke to you in Horeb out of the middle of the fire,\n16 lest you corrupt yourselves, and make yourself a carved image in the form of any figure, the likeness of male or female,\n17 the likeness of any animal that is on the earth, the likeness of any winged bird that flies in the sky,\n18 the likeness of anything that creeps on the ground, the likeness of any fish that is in the water under the earth;\n19 and lest you lift up your eyes to the sky, and when you see the sun and the moon and the stars, even all the army of the sky, you are drawn away and worship them, and serve them, which the LORD your God has allotted to all the peoples under the whole sky.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas fabriquer d’images des formes énumérées ni adorer les astres.",
+      "passages": [
+        {
+          "reference": "Deutéronome 4:15-19",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Puisque vous n'avez vu aucune figure le jour où l'Eternel vous parla du milieu du feu, à Horeb, veillez attentivement sur vos âmes,\n16 de peur que vous ne vous corrompiez et que vous ne vous fassiez une image taillée, une représentation de quelque idole, la figure d'un homme ou d'une femme,\n17 la figure d'un animal qui soit sur la terre, la figure d'un oiseau qui vole dans les cieux,\n18 la figure d'une bête qui rampe sur le sol, la figure d'un poisson qui vive dans les eaux au-dessous de la terre.\n19 Veille sur ton âme, de peur que, levant tes yeux vers le ciel, et voyant le soleil, la lune et les étoiles, toute l'armée des cieux, tu ne sois entraîné à te prosterner en leur présence et à leur rendre un culte: ce sont des choses que l'Eternel, ton Dieu, a données en partage à tous les peuples, sous le ciel tout entier.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 4:15-19"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-27-9-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not substitute another animal for an animal dedicated as an offering.",
+  "passages": [
+    {
+      "reference": "Leviticus 27:9-10",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 “‘If it is an animal of which men offer an offering to the LORD, all that any man gives of such to the LORD becomes holy.\n10 He shall not alter it, nor exchange it, a good for a bad, or a bad for a good. If he shall at all exchange animal for animal, then both it and that for which it is exchanged shall be holy.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas remplacer par un autre un animal consacré en offrande.",
+      "passages": [
+        {
+          "reference": "Lévitique 27:9-10",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 S'il s'agit d'animaux qui peuvent être offerts en sacrifice à l'Eternel, tout animal qu'on donnera à l'Eternel sera chose sainte.\n10 On ne le changera point, et l'on n'en mettra point un mauvais à la place d'un bon ni un bon à la place d'un mauvais; si l'on remplace un animal par un autre, ils seront l'un et l'autre chose sainte.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 27:9-10"
+        }
+      ]
+    }
+  }
+}

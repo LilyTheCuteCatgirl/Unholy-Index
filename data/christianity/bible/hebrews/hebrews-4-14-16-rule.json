@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-hebrews-4-14-16-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Hold fast the confession and approach the throne of grace boldly.",
+  "passages": [
+    {
+      "reference": "Hebrews 4:14-16",
+      "book": "Hebrews",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 Having then a great high priest who has passed through the heavens, Jesus, the Son of God, let’s hold tightly to our confession.\n15 For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin.\n16 Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Heb.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Demeurer ferme dans la confession et s’approcher avec assurance du trône de la grâce.",
+      "passages": [
+        {
+          "reference": "Hébreux 4:14-16",
+          "book": "Hébreux",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Ainsi, puisque nous avons un grand souverain sacrificateur qui a traversé les cieux, Jésus, le Fils de Dieu, demeurons fermes dans la foi que nous professons.\n15 Car nous n'avons pas un souverain sacrificateur qui ne puisse compatir à nos faiblesses; au contraire, il a été tenté comme nous en toutes choses, sans commettre de péché.\n16 Approchons-nous donc avec assurance du trône de la grâce, afin d'obtenir miséricorde et de trouver grâce, pour être secourus dans nos besoins.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Heb.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Hebrews 4:14-16"
+        }
+      ]
+    }
+  }
+}

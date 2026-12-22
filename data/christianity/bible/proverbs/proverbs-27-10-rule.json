@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-27-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "not-recommended"],
+  "description": "Do not forsake one's friend or father's friend; a nearby neighbor is preferred to a distant brother.",
+  "passages": [
+    {
+      "reference": "Proverbs 27:10",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 Don’t forsake your friend and your father’s friend. Don’t go to your brother’s house in the day of your disaster. A neighbor who is near is better than a distant brother.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas abandonner son ami ni l’ami de son père ; un voisin proche est préféré à un frère éloigné.",
+      "passages": [
+        {
+          "reference": "Proverbes 27:10",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 N'abandonne pas ton ami et l'ami de ton père, Et n'entre pas dans la maison de ton frère au jour de ta détresse; Mieux vaut un voisin proche qu'un frère éloigné.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 27:10"
+        }
+      ]
+    }
+  }
+}

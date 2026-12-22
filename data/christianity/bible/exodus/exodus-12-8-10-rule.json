@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-12-8-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Eat the Passover meat roasted with unleavened bread and bitter herbs, not raw or boiled; burn what is left in the morning.",
+  "passages": [
+    {
+      "reference": "Exodus 12:8-10",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 They shall eat the meat in that night, roasted with fire, with unleavened bread. They shall eat it with bitter herbs.\n9 Don’t eat it raw, nor boiled at all with water, but roasted with fire; with its head, its legs and its inner parts.\n10 You shall let nothing of it remain until the morning; but that which remains of it until the morning you shall burn with fire.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Manger la viande de la Pâque rôtie avec des pains sans levain et des herbes amères, ni crue ni bouillie ; brûler ce qui reste le matin.",
+      "passages": [
+        {
+          "reference": "Exode 12:8-10",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Cette même nuit, on en mangera la chair, rôtie au feu; on la mangera avec des pains sans levain et des herbes amères.\n9 Vous ne le mangerez point à demi cuit et bouilli dans l'eau; mais il sera rôti au feu, avec la tête, les jambes et l'intérieur.\n10 Vous n'en laisserez rien jusqu'au matin; et, s'il en reste quelque chose le matin, vous le brûlerez au feu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 12:8-10"
+        }
+      ]
+    }
+  }
+}

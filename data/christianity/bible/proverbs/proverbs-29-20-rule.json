@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-29-20-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Hasty speech is strongly criticized.",
+  "passages": [
+    {
+      "reference": "Proverbs 29:20",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20 Do you see a man who is hasty in his words? There is more hope for a fool than for him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La précipitation dans les paroles est fortement critiquée.",
+      "passages": [
+        {
+          "reference": "Proverbes 29:20",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20 Si tu vois un homme irréfléchi dans ses paroles, Il y a plus à espérer d'un insensé que de lui.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 29:20"
+        }
+      ]
+    }
+  }
+}

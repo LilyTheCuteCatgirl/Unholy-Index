@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-22-27-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "A newborn ox, sheep or goat may be offered from its eighth day; do not slaughter it and its mother on the same day.",
+  "passages": [
+    {
+      "reference": "Leviticus 22:27-28",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27 “When a bull, a sheep, or a goat is born, it shall remain seven days with its mother. From the eighth day on it shall be accepted for the offering of an offering made by fire to the LORD.\n28 Whether it is a cow or ewe, you shall not kill it and its young both in one day.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un bœuf, une brebis ou une chèvre nouveau-né peut être offert à partir du huitième jour ; ne pas l’égorger avec sa mère le même jour.",
+      "passages": [
+        {
+          "reference": "Lévitique 22:27-28",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27 Un boeuf, un agneau ou une chèvre, quand il naîtra, restera sept jours avec sa mère; dès le huitième jour et les suivants, il sera agréé pour être offert à l'Eternel en sacrifice consumé par le feu.\n28 Boeuf ou agneau, vous n'égorgerez pas un animal et son petit le même jour.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 22:27-28"
+        }
+      ]
+    }
+  }
+}

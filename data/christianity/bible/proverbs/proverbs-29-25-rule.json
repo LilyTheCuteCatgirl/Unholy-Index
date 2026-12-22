@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-29-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Fear of people is described as a snare, while trust in the LORD brings safety.",
+  "passages": [
+    {
+      "reference": "Proverbs 29:25",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 The fear of man proves to be a snare, but whoever puts his trust in the LORD is kept safe.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La crainte des hommes est présentée comme un piège, tandis que la confiance en l’Éternel apporte la sécurité.",
+      "passages": [
+        {
+          "reference": "Proverbes 29:25",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 La crainte des hommes tend un piège, Mais celui qui se confie en l'Eternel est protégé.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 29:25"
+        }
+      ]
+    }
+  }
+}

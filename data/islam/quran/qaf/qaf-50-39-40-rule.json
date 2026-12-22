@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-qaf-50-39-40-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Be patient with what is said and glorify the Lord at the specified times.",
+  "passages": [
+    {
+      "reference": "Qaf (50:39-40)",
+      "book": "Qaf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "39 Therefor (O Muhammad) bear with what they say, and hymn the praise of thy Lord before the rising and before the setting of the sun\n40 And in the night-time hymn His praise, and after the (prescribed) prostrations",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Patienter face aux paroles et glorifier le Seigneur aux moments précisés.",
+      "passages": [
+        {
+          "reference": "Kaf (50:39-40)",
+          "book": "Kaf",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "39 Endure donc ce qu'ils disent; et célèbre la louange de ton Seigneur avant le lever du soleil et avant [son] coucher;\n40 et célèbre Sa gloire, une partie de la nuit et à la suite des prosternations [prières].",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/50:39",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Qaf (50:39-40)"
+        }
+      ]
+    }
+  }
+}

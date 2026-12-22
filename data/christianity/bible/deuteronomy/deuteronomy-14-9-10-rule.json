@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-14-9-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Creatures with fins and scales may be eaten; those without are forbidden.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 14:9-10",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 These you may eat of all that are in the waters: you may eat whatever has fins and scales.\n10 You shall not eat whatever doesn’t have fins and scales. It is unclean to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les animaux munis de nageoires et d’écailles peuvent être mangés ; ceux qui en sont dépourvus sont interdits.",
+      "passages": [
+        {
+          "reference": "Deutéronome 14:9-10",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Voici les animaux dont vous mangerez parmi tous ceux qui sont dans les eaux: vous mangerez de tous ceux qui ont des nageoires et des écailles.\n10 Mais vous ne mangerez d'aucun de ceux qui n'ont pas des nageoires et des écailles: vous les regarderez comme impurs.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 14:9-10"
+        }
+      ]
+    }
+  }
+}

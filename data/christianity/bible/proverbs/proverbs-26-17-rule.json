@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-26-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Interfering in a quarrel not one's own is compared to taking a dog by the ears.",
+  "passages": [
+    {
+      "reference": "Proverbs 26:17",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 Like one who grabs a dog’s ears is one who passes by and meddles in a quarrel not his own.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se mêler d’une querelle qui ne nous concerne pas est comparé à saisir un chien par les oreilles.",
+      "passages": [
+        {
+          "reference": "Proverbes 26:17",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Comme celui qui saisit un chien par les oreilles, Ainsi est un passant qui s'irrite pour une querelle où il n'a que faire.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 26:17"
+        }
+      ]
+    }
+  }
+}

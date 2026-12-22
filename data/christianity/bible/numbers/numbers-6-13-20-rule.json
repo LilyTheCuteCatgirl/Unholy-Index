@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-6-13-20-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "At the completion of a Nazirite vow, bring the listed offerings and shave the head; wine may be drunk afterward.",
+  "passages": [
+    {
+      "reference": "Numbers 6:13-20",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 “‘This is the law of the Nazirite: when the days of his separation are fulfilled, he shall be brought to the door of the Tent of Meeting,\n14 and he shall offer his offering to the LORD: one male lamb a year old without defect for a burnt offering, one ewe lamb a year old without defect for a sin offering, one ram without defect for peace offerings,\n15 a basket of unleavened bread, cakes of fine flour mixed with oil, and unleavened wafers anointed with oil with their meal offering and their drink offerings.\n16 The priest shall present them before the LORD, and shall offer his sin offering and his burnt offering.\n17 He shall offer the ram for a sacrifice of peace offerings to the LORD, with the basket of unleavened bread. The priest shall offer also its meal offering and its drink offering.\n18 The Nazirite shall shave the head of his separation at the door of the Tent of Meeting, take the hair of the head of his separation, and put it on the fire which is under the sacrifice of peace offerings.\n19 The priest shall take the boiled shoulder of the ram, one unleavened cake out of the basket, and one unleavened wafer, and shall put them on the hands of the Nazirite after he has shaved the head of his separation;\n20 and the priest shall wave them for a wave offering before the LORD. They are holy for the priest, together with the breast that is waved and the thigh that is offered. After that the Nazirite may drink wine.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "À l’achèvement d’un vœu de naziréat, apporter les offrandes énumérées et se raser la tête ; le vin peut ensuite être bu.",
+      "passages": [
+        {
+          "reference": "Nombres 6:13-20",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Voici la loi du naziréen. Le jour où il aura accompli le temps de son naziréat, on le fera venir à l'entrée de la tente d'assignation.\n14 Il présentera son offrande à l'Eternel: un agneau d'un an et sans défaut pour l'holocauste, une brebis d'un an et sans défaut pour le sacrifice d'expiation, et un bélier sans défaut pour le sacrifice d'actions de grâces;\n15 une corbeille de pains sans levain, de gâteaux de fleur de farine pétris à l'huile, et de galettes sans levain arrosées d'huile, avec l'offrande et la libation ordinaires.\n16 Le sacrificateur présentera ces choses devant l'Eternel, et il offrira sa victime expiatoire et son holocauste;\n17 il offrira le bélier en sacrifice d'actions de grâces à l'Eternel, outre la corbeille de pains sans levain, avec l'offrande et la libation.\n18 Le naziréen rasera, à l'entrée de la tente d'assignation, sa tête consacrée; il prendra les cheveux de sa tête consacrée, et il les mettra sur le feu qui est sous le sacrifice d'actions de grâces.\n19 Le sacrificateur prendra l'épaule cuite du bélier, un gâteau sans levain de la corbeille, et une galette sans levain; et il les posera sur les mains du naziréen, après qu'il aura rasé sa tête consacrée.\n20 Le sacrificateur les agitera de côté et d'autre devant l'Eternel: c'est une chose sainte, qui appartient au sacrificateur, avec la poitrine agitée et l'épaule offerte par élévation. Ensuite, le naziréen pourra boire du vin.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 6:13-20"
+        }
+      ]
+    }
+  }
+}

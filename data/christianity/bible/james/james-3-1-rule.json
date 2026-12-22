@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-james-3-1-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Not many should become teachers because they receive stricter judgment.",
+  "passages": [
+    {
+      "reference": "James 3:1",
+      "book": "James",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Let not many of you be teachers, my brothers, knowing that we will receive heavier judgment.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jas.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est déconseillé d’être nombreux à enseigner, car les enseignants reçoivent un jugement plus sévère.",
+      "passages": [
+        {
+          "reference": "Jacques 3:1",
+          "book": "Jacques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Mes frères, qu'il n'y ait pas parmi vous un grand nombre de personnes qui se mettent à enseigner, car vous savez que nous serons jugés plus sévèrement.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jas.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "James 3:1"
+        }
+      ]
+    }
+  }
+}

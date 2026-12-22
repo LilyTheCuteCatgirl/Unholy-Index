@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not curse God or a ruler of the people.",
+  "passages": [
+    {
+      "reference": "Exodus 22:28",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "28 “You shall not blaspheme God, nor curse a ruler of your people.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas maudire Dieu ni le chef du peuple.",
+      "passages": [
+        {
+          "reference": "Exode 22:28",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "28 Tu ne maudiras point Dieu, et tu ne maudiras point le prince de ton peuple.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:28"
+        }
+      ]
+    }
+  }
+}

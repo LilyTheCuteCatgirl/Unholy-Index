@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hijr-15-88-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not strain one's eyes toward the specified worldly enjoyments and lower one's wing to believers.",
+  "passages": [
+    {
+      "reference": "Al-Hijr (15:88)",
+      "book": "Al-Hijr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Strain not thine eyes toward that which We cause some wedded pairs among them to enjoin, and be not grieved on their account, and lower thy wing (in tenderness) for the believers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas tendre les regards vers les jouissances terrestres indiquées et abaisser son aile envers les croyants.",
+      "passages": [
+        {
+          "reference": "Hedjr (15:88)",
+          "book": "Hedjr",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Ne regarde surtout pas avec envie les choses dont Nous avons donné jouissance temporaire à certains couples d'entre eux, ne t'afflige pas à leur sujet et abaisse ton aile pour les croyants.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/15:88",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hijr (15:88)"
+        }
+      ]
+    }
+  }
+}

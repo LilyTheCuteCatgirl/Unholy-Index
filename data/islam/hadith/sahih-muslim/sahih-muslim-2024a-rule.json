@@ -1,0 +1,79 @@
+{
+  "id": "islam-hadith-sahih-muslim-2024a-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended"],
+  "description": "Drinking while standing is discouraged.",
+  "passages": [
+    {
+      "reference": "Sahih Muslim 2024a",
+      "book": "Sahih Muslim",
+      "work": "Hadith",
+      "version": "Independent translation from Arabic (matn)",
+      "text": "Anas reported that the Prophet discouraged drinking while standing.",
+      "sources": [
+        {
+          "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim/5274.json",
+          "label": "Arabic source text"
+        },
+        {
+          "url": "https://sunnah.com/muslim:2024a",
+          "label": "Collection reference"
+        }
+      ],
+      "license": "Independent translation of classical Arabic text"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Boire debout est déconseillé.",
+      "passages": [
+        {
+          "reference": "Sahih Muslim 2024a",
+          "book": "Sahih Muslim",
+          "work": "Hadith",
+          "version": "Traduction indépendante de l’arabe (matn)",
+          "text": "Anas rapporta que le Prophète déconseillait de boire debout.",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim/5274.json",
+              "label": "Texte source arabe"
+            },
+            {
+              "url": "https://sunnah.com/muslim:2024a",
+              "label": "Référence du recueil"
+            }
+          ],
+          "license": "Traduction indépendante du texte arabe classique",
+          "originalReference": "Sahih Muslim 2024a"
+        }
+      ]
+    },
+    "ar": {
+      "passages": [
+        {
+          "reference": "صحيح مسلم 2024a",
+          "book": "صحيح مسلم",
+          "work": "حديث",
+          "version": "النص العربي",
+          "text": "حَدَّثَنَا هَدَّابُ بْنُ خَالِدٍ، حَدَّثَنَا هَمَّامٌ، حَدَّثَنَا قَتَادَةُ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم زَجَرَ عَنِ الشُّرْبِ قَائِمًا ‏.‏",
+          "sources": [
+            {
+              "url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim/5274.json",
+              "label": "Arabic source text"
+            },
+            {
+              "url": "https://sunnah.com/muslim:2024a",
+              "label": "Collection reference"
+            }
+          ],
+          "license": "Classical Arabic text",
+          "originalReference": "Sahih Muslim 2024a"
+        }
+      ]
+    }
+  },
+  "crowns": [
+    "useless-rules"
+  ]
+}

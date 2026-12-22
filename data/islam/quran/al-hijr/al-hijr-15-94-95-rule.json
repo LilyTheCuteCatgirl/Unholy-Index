@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hijr-15-94-95-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Proclaim openly what was commanded and turn away from the polytheists.",
+  "passages": [
+    {
+      "reference": "Al-Hijr (15:94-95)",
+      "book": "Al-Hijr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "94 So proclaim that which thou art commanded, and withdraw from the idolaters\n95 Lo! We defend thee from the scoffers",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Proclamer ouvertement ce qui a été ordonné et se détourner des associateurs.",
+      "passages": [
+        {
+          "reference": "Hedjr (15:94-95)",
+          "book": "Hedjr",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "94 Expose donc clairement ce qu'on t'a commandé et détourne-toi des associateurs.\n95 Nous t'avons effectivement défendu vis-à-vis des railleurs.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/15:94",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hijr (15:94-95)"
+        }
+      ]
+    }
+  }
+}

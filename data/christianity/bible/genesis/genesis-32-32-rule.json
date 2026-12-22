@@ -1,0 +1,48 @@
+{
+  "id": "christianity-bible-genesis-32-32-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "The children of Israel are described as not eating the sinew at the hip joint.",
+  "passages": [
+    {
+      "reference": "Genesis 32:32",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "32 Therefore the children of Israel don’t eat the sinew of the hip, which is on the hollow of the thigh, to this day, because he touched the hollow of Jacob’s thigh in the sinew of the hip.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les enfants d’Israël sont décrits comme ne mangeant pas le tendon de la hanche.",
+      "passages": [
+        {
+          "reference": "Genèse 32:32",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "32 C'est pourquoi jusqu'à ce jour, les enfants d'Israël ne mangent point le tendon qui est à l'emboîture de la hanche; car Dieu frappa Jacob à l'emboîture de la hanche, au tendon.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Genesis 32:32"
+        }
+      ]
+    }
+  },
+  "crowns": [
+    "useless-rules"
+  ]
+}

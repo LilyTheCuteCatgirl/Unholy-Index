@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nasr-110-3-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Glorify the Lord with praise and seek his forgiveness.",
+  "passages": [
+    {
+      "reference": "An-Nasr (110:3)",
+      "book": "An-Nasr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Then hymn the praises of thy Lord, and seek forgiveness of Him. Lo! He is ever ready to show mercy",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Glorifier le Seigneur par la louange et demander Son pardon.",
+      "passages": [
+        {
+          "reference": "Le secours (110:3)",
+          "book": "Le secours",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "alors, par la louange, célèbre la gloire de ton Seigneur et implore Son pardon. Car c'est Lui le grand Accueillant au repentir.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/110:3",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nasr (110:3)"
+        }
+      ]
+    }
+  }
+}

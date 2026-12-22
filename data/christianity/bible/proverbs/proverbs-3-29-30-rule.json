@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-3-29-30-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not plan evil against a trusting neighbor or quarrel without cause.",
+  "passages": [
+    {
+      "reference": "Proverbs 3:29-30",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "29 Don’t devise evil against your neighbor, since he dwells securely by you.\n30 Don’t strive with a man without cause, if he has done you no harm.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas méditer le mal contre un prochain confiant ni se quereller sans cause.",
+      "passages": [
+        {
+          "reference": "Proverbes 3:29-30",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "29 Ne médite pas le mal contre ton prochain, Lorsqu'il demeure tranquillement près de toi.\n30 Ne conteste pas sans motif avec quelqu'un, Lorsqu'il ne t'a point fait de mal.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 3:29-30"
+        }
+      ]
+    }
+  }
+}

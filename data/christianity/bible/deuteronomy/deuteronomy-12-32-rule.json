@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-12-32-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Observe the commanded things without adding to or taking away from them.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 12:32",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "32 Whatever thing I command you, that you shall observe to do. You shall not add to it, nor take away from it.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Observer les choses commandées sans y ajouter ni en retrancher.",
+      "passages": [
+        {
+          "reference": "Deutéronome 12:32",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "32 Vous observerez et vous mettrez en pratique toutes les choses que je vous ordonne; vous n'y ajouterez rien, et vous n'en retrancherez rien.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 12:32"
+        }
+      ]
+    }
+  }
+}

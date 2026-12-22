@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hujurat-49-3-5-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["not-recommended"],
+  "description": "Lowering voices before the Messenger and waiting for him to come out are praised over calling from behind the private apartments.",
+  "passages": [
+    {
+      "reference": "Al-Hujurat (49:3-5)",
+      "book": "Al-Hujurat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "3 Lo! they who subdue their voices in the presence of the messenger of Allah, those are they whose hearts Allah hath proven unto righteousness. Theirs will be forgiveness and immense reward\n4 Lo! those who call thee from behind the private apartments, most of them have no sense\n5 And if they had had patience till thou camest forth unto them, it had been better for them. And Allah is Forgiving, Merciful",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Baisser la voix devant le Messager et attendre qu’il sorte sont préférés au fait de l’appeler de derrière les appartements.",
+      "passages": [
+        {
+          "reference": "Les appartements (49:3-5)",
+          "book": "Les appartements",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "3 Ceux qui auprès du Messager d'Allah baissent leurs voix sont ceux dont Allah a éprouvé les cœurs pour la piété. Ils auront un pardon et une énorme récompense.\n4 Ceux qui t'appellent à haute voix de derrière les appartements, la plupart d'entre eux ne raisonnent pas.\n5 Et s'ils patientaient jusqu'à ce que tu sortes à eux ce serait certes mieux pour eux. Allah cependant, est Pardonneur et Miséricordieux.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/49:3",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hujurat (49:3-5)"
+        }
+      ]
+    }
+  }
+}

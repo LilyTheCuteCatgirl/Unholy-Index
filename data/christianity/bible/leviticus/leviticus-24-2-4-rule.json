@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-24-2-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Bring pure olive oil and keep the sanctuary lamps burning continually as prescribed.",
+  "passages": [
+    {
+      "reference": "Leviticus 24:2-4",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 “Command the children of Israel, that they bring to you pure olive oil beaten for the light, to cause a lamp to burn continually.\n3 Outside of the veil of the Testimony, in the Tent of Meeting, Aaron shall keep it in order from evening to morning before the LORD continually. It shall be a statute forever throughout your generations.\n4 He shall keep in order the lamps on the pure gold lamp stand before the LORD continually.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Apporter de l’huile d’olive pure et entretenir continuellement les lampes du sanctuaire selon la prescription.",
+      "passages": [
+        {
+          "reference": "Lévitique 24:2-4",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Ordonne aux enfants d'Israël de t'apporter pour le chandelier de l'huile pure d'olives concassées, afin d'entretenir les lampes continuellement.\n3 C'est en dehors du voile qui est devant le témoignage, dans la tente d'assignation, qu'Aaron la préparera, pour que les lampes brûlent continuellement du soir au matin en présence de l'Eternel. C'est une loi perpétuelle pour vos descendants.\n4 Il arrangera les lampes sur le chandelier d'or pur, pour qu'elles brûlent continuellement devant l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 24:2-4"
+        }
+      ]
+    }
+  }
+}

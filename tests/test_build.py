@@ -90,6 +90,17 @@ class BuildTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "Validation failed"):
                     validate_entries(self.root)
 
+    def test_useless_rules_crown(self):
+        self.entry["type"] = "rule"
+        self.entry["categories"] = ["prohibition"]
+        self.entry["crowns"] = ["useless-rules"]
+        self.write(self.entry)
+        validate_entries(self.root)
+        self.entry["crowns"] = ["invalid-crown"]
+        self.write(self.entry)
+        with self.assertRaisesRegex(ValueError, "Validation failed"):
+            validate_entries(self.root)
+
     def test_context_and_multiple_categories(self):
         self.entry["categories"].append("warfare")
         self.entry["passages"][0]["context"] = {"before": "Example context for testing."}

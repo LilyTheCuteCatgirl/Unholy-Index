@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ali-imran-3-95-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Follow the religion of Abraham as commanded.",
+  "passages": [
+    {
+      "reference": "Ali 'Imran (3:95)",
+      "book": "Ali 'Imran",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Say: Allah speaketh truth. So follow the religion of Abraham, the upright. He was not of the idolaters",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Suivre la religion d’Abraham selon le commandement.",
+      "passages": [
+        {
+          "reference": "La famille d’Imran (3:95)",
+          "book": "La famille d’Imran",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Dis: «C'est Allah qui dit la vérité. Suivez donc la religion d'Abraham, Musulman droit. Et il n'était point des associateurs».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/3:95",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ali 'Imran (3:95)"
+        }
+      ]
+    }
+  }
+}

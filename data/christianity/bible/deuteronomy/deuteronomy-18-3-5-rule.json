@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-18-3-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Give priests the specified portions of sacrifices and the firstfruits of grain, wine, oil and fleece.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 18:3-5",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 This shall be the priests’ due from the people, from those who offer a sacrifice, whether it be ox or sheep, that they shall give to the priest: the shoulder, the two cheeks, and the inner parts.\n4 You shall give him the first fruits of your grain, of your new wine, and of your oil, and the first of the fleece of your sheep.\n5 For the LORD your God has chosen him out of all your tribes to stand to minister in the LORD’s name, him and his sons forever.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Donner aux prêtres les portions précisées des sacrifices et les prémices du blé, du vin, de l’huile et de la toison.",
+      "passages": [
+        {
+          "reference": "Deutéronome 18:3-5",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Voici quel sera le droit des sacrificateurs sur le peuple, sur ceux qui offriront un sacrifice, un boeuf ou un agneau: on donnera au sacrificateur l'épaule, les mâchoires et l'estomac.\n4 Tu lui donneras les prémices de ton blé, de ton moût et de ton huile, et les prémices de la toison de tes brebis;\n5 car c'est lui que l'Eternel, ton Dieu, a choisi entre toutes les tribus, pour qu'il fasse le service au nom de l'Eternel, lui et ses fils, à toujours.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 18:3-5"
+        }
+      ]
+    }
+  }
+}

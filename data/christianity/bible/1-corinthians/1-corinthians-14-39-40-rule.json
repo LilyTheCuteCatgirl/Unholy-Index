@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-14-39-40-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Desire to prophesy, do not forbid speaking in tongues and do everything decently and in order.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 14:39-40",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "39 Therefore, brothers, desire earnestly to prophesy, and don’t forbid speaking with other languages.\n40 Let all things be done decently and in order.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aspirer à prophétiser, ne pas empêcher de parler en langues et faire tout avec bienséance et ordre.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 14:39-40",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "39 Ainsi donc, frères, aspirez au don de prophétie, et n'empêchez pas de parler en langues.\n40 Mais que tout se fasse avec bienséance et avec ordre.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 14:39-40"
+        }
+      ]
+    }
+  }
+}

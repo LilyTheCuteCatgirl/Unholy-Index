@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-naml-27-91-92-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "The Messenger is commanded to worship the Lord of the sacred city and recite the Quran.",
+  "passages": [
+    {
+      "reference": "An-Naml (27:91-92)",
+      "book": "An-Naml",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "91 (Say): I (Muhammad) am commanded only to serve the Lord of this land which He hath hallowed, and unto Whom all things belong. And I am commanded to be of those who surrender (unto Him)\n92 And to recite the Qur'an. And whoso goeth right, goeth right only for (the good of) his own soul; and as for him who goeth astray - (Unto him) say: Lo! I am only a warner",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est ordonné au Messager d’adorer le Seigneur de la cité sacrée et de réciter le Coran.",
+      "passages": [
+        {
+          "reference": "La fourmi (27:91-92)",
+          "book": "La fourmi",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "91 «Il m'a été seulement commandé d'adorer le Seigneur de cette Ville (la Mecque) qu'Il a sanctifiée, - et à Lui toute chose - et il m'a été commandé d'être du nombre des Musulmans,\n92 et de réciter le Coran». Quiconque se guide, c'est pour lui-même en effet qu'il se guide. Et quiconque s'égare..., alors dis: «Je ne suis que l'un des avertisseurs».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/27:91",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Naml (27:91-92)"
+        }
+      ]
+    }
+  }
+}

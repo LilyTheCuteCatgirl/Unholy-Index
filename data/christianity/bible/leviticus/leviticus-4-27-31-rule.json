@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-4-27-31-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "A person who sins unintentionally must bring the specified female goat offering.",
+  "passages": [
+    {
+      "reference": "Leviticus 4:27-31",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27 “‘If anyone of the common people sins unwittingly, in doing any of the things which the LORD has commanded not to be done, and is guilty,\n28 if his sin which he has sinned is made known to him, then he shall bring for his offering a goat, a female without defect, for his sin which he has sinned.\n29 He shall lay his hand on the head of the sin offering, and kill the sin offering in the place of burnt offering.\n30 The priest shall take some of its blood with his finger, and put it on the horns of the altar of burnt offering; and the rest of its blood he shall pour out at the base of the altar.\n31 All its fat he shall take away, like the fat is taken away from the sacrifice of peace offerings; and the priest shall burn it on the altar for a pleasant aroma to the LORD; and the priest shall make atonement for him, and he will be forgiven.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une personne qui pèche involontairement doit apporter la chèvre prescrite en sacrifice.",
+      "passages": [
+        {
+          "reference": "Lévitique 4:27-31",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27 Si c'est quelqu'un du peuple qui a péché involontairement, en faisant contre l'un des commandements de l'Eternel des choses qui ne doivent point se faire et en se rendant ainsi coupable,\n28 et qu'il vienne à découvrir le péché qu'il a commis, il offrira en sacrifice une chèvre, une femelle sans défaut, pour le péché qu'il a commis.\n29 Il posera sa main sur la tête de la victime expiatoire, qu'il égorgera dans le lieu où l'on égorge les holocaustes.\n30 Le sacrificateur prendra avec son doigt du sang de la victime, il en mettra sur les cornes de l'autel des holocaustes, et il répandra tout le sang au pied de l'autel.\n31 Le sacrificateur ôtera toute la graisse, comme on ôte la graisse du sacrifice d'actions de grâces, et il la brûlera sur l'autel, et elle sera d'une agréable odeur à l'Eternel. C'est ainsi que le sacrificateur fera pour cet homme l'expiation, et il lui sera pardonné.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 4:27-31"
+        }
+      ]
+    }
+  }
+}

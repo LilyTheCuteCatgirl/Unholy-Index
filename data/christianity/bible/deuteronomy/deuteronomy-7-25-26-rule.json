@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-7-25-26-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Burn carved images and do not take their silver or gold or bring the detestable object into one's house.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 7:25-26",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "25 You shall burn the engraved images of their gods with fire. You shall not covet the silver or the gold that is on them, nor take it for yourself, lest you be snared in it; for it is an abomination to the LORD your God.\n26 You shall not bring an abomination into your house and become a devoted thing like it. You shall utterly detest it. You shall utterly abhor it; for it is a devoted thing.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Brûler les images taillées et ne pas prendre leur argent ou leur or ni apporter l’objet abominable chez soi.",
+      "passages": [
+        {
+          "reference": "Deutéronome 7:25-26",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "25 Vous brûlerez au feu les images taillées de leurs dieux. Tu ne convoiteras point et tu ne prendras point pour toi l'argent et l'or qui sont sur elles, de peur que ces choses ne te deviennent un piège; car elles sont en abomination à l'Eternel, ton Dieu.\n26 Tu n'introduiras point une chose abominable dans ta maison, afin que tu ne sois pas, comme cette chose, dévoué par interdit; tu l'auras en horreur, tu l'auras en abomination, car c'est une chose dévouée par interdit.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 7:25-26"
+        }
+      ]
+    }
+  }
+}

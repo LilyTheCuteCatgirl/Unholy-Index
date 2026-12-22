@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-21-1-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Priests must not defile themselves for the dead, except the relatives specifically permitted.",
+  "passages": [
+    {
+      "reference": "Leviticus 21:1-4",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 The LORD said to Moses, “Speak to the priests, the sons of Aaron, and say to them, ‘A priest shall not defile himself for the dead among his people,\n2 except for his relatives that are near to him: for his mother, for his father, for his son, for his daughter, for his brother,\n3 and for his virgin sister who is near to him, who has had no husband; for her he may defile himself.\n4 He shall not defile himself, being a chief man among his people, to profane himself.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les prêtres ne doivent pas se rendre impurs pour un mort, sauf les proches expressément autorisés.",
+      "passages": [
+        {
+          "reference": "Lévitique 21:1-4",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 L'Eternel dit à Moïse: Parle aux sacrificateurs, fils d'Aaron, et tu leur diras: Un sacrificateur ne se rendra point impur parmi son peuple pour un mort,\n2 excepté pour ses plus proches parents, pour sa mère, pour son père, pour son fils, pour son frère,\n3 et aussi pour sa soeur encore vierge, qui le touche de près lorsqu'elle n'est pas mariée.\n4 Chef parmi son peuple, il ne se rendra point impur en se profanant.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 21:1-4"
+        }
+      ]
+    }
+  }
+}

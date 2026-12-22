@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-10-17-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Love the foreigner, recalling Israel's status as foreigners in Egypt.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 10:17-19",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 For the LORD your God, he is God of gods and Lord of lords, the great God, the mighty, and the awesome, who doesn’t respect persons or take bribes.\n18 He executes justice for the fatherless and widow and loves the foreigner in giving him food and clothing.\n19 Therefore love the foreigner, for you were foreigners in the land of Egypt.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aimer l’étranger, en se rappelant qu’Israël a été étranger en Égypte.",
+      "passages": [
+        {
+          "reference": "Deutéronome 10:17-19",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Car l'Eternel, votre Dieu, est le Dieu des dieux, le Seigneur des seigneurs, le Dieu grand, fort et terrible, qui ne fait point acception des personnes et qui ne reçoit point de présent,\n18 qui fait droit à l'orphelin et à la veuve, qui aime l'étranger et lui donne de la nourriture et des vêtements.\n19 Vous aimerez l'étranger, car vous avez été étrangers dans le pays d'Egypte.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 10:17-19"
+        }
+      ]
+    }
+  }
+}

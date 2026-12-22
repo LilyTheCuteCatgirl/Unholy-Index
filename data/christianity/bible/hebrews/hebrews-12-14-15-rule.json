@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-hebrews-12-14-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Pursue peace and holiness and watch against bitterness and falling short of grace.",
+  "passages": [
+    {
+      "reference": "Hebrews 12:14-15",
+      "book": "Hebrews",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 Follow after peace with all men, and the sanctification without which no man will see the Lord,\n15 looking carefully lest there be any man who falls short of the grace of God, lest any root of bitterness springing up trouble you and many be defiled by it,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Heb.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rechercher la paix et la sanctification et veiller contre l’amertume et la privation de la grâce.",
+      "passages": [
+        {
+          "reference": "Hébreux 12:14-15",
+          "book": "Hébreux",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Recherchez la paix avec tous, et la sanctification, sans laquelle personne ne verra le Seigneur.\n15 Veillez à ce que nul ne se prive de la grâce de Dieu; à ce qu'aucune racine d'amertume, poussant des rejetons, ne produise du trouble, et que plusieurs n'en soient infectés;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Heb.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Hebrews 12:14-15"
+        }
+      ]
+    }
+  }
+}

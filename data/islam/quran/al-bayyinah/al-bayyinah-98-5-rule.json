@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-bayyinah-98-5-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Worship Allah with sincere devotion, establish prayer and pay alms.",
+  "passages": [
+    {
+      "reference": "Al-Bayyinah (98:5)",
+      "book": "Al-Bayyinah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And they are ordered naught else than to serve Allah, keeping religion pure for Him, as men by nature upright, and to establish worship and to pay the poor-due. That is true religion",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Adorer Allah avec une dévotion sincère, accomplir la prière et acquitter la zakat.",
+      "passages": [
+        {
+          "reference": "Le signe évident (98:5)",
+          "book": "Le signe évident",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Il ne leur a été commandé, cependant, que d'adorer Allah, Lui vouant un culte exclusif, d'accomplir la Salât et d'acquitter la Zakât. Et voilà la religion de droiture.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/98:5",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Bayyinah (98:5)"
+        }
+      ]
+    }
+  }
+}

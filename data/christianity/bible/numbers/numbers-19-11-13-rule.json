@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-19-11-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Touching a dead body causes seven days of uncleanness; purification is prescribed on the third and seventh days.",
+  "passages": [
+    {
+      "reference": "Numbers 19:11-13",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 “He who touches the dead body of any man shall be unclean seven days.\n12 He shall purify himself with water on the third day, and on the seventh day he shall be clean; but if he doesn’t purify himself the third day, then the seventh day he shall not be clean.\n13 Whoever touches a dead person, the body of a man who has died, and doesn’t purify himself, defiles the LORD’s tabernacle; and that soul shall be cut off from Israel; because the water for impurity was not sprinkled on him, he shall be unclean. His uncleanness is yet on him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Toucher un cadavre rend impur pendant sept jours ; la purification est prescrite les troisième et septième jours.",
+      "passages": [
+        {
+          "reference": "Nombres 19:11-13",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Celui qui touchera un mort, un corps humain quelconque, sera impur pendant sept jours.\n12 Il se purifiera avec cette eau le troisième jour et le septième jour, et il sera pur; mais, s'il ne se purifie pas le troisième jour et le septième jour, il ne sera pas pur.\n13 Celui qui touchera un mort, le corps d'un homme qui sera mort, et qui ne se purifiera pas, souille le tabernacle de l'Eternel; celui-là sera retranché d'Israël. Comme l'eau de purification n'a pas été répandue sur lui, il est impur, et son impureté est encore sur lui.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 19:11-13"
+        }
+      ]
+    }
+  }
+}

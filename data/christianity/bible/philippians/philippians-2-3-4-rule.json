@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-philippians-2-3-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not act from rivalry or conceit; consider the interests of others.",
+  "passages": [
+    {
+      "reference": "Philippians 2:3-4",
+      "book": "Philippians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 doing nothing through rivalry or through conceit, but in humility, each counting others better than himself;\n4 each of you not just looking to his own things, but each of you also to the things of others.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Phil.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne rien faire par esprit de rivalité ou par vaine gloire ; considérer les intérêts des autres.",
+      "passages": [
+        {
+          "reference": "Philippiens 2:3-4",
+          "book": "Philippiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Ne faites rien par esprit de parti ou par vaine gloire, mais que l'humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes.\n4 Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Phil.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Philippians 2:3-4"
+        }
+      ]
+    }
+  }
+}

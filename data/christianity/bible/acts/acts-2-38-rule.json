@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-acts-2-38-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Repent and be baptized in the name of Jesus Christ as instructed.",
+  "passages": [
+    {
+      "reference": "Acts 2:38",
+      "book": "Acts",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "38 Peter said to them, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Acts.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se repentir et être baptisé au nom de Jésus-Christ selon l’instruction.",
+      "passages": [
+        {
+          "reference": "Actes 2:38",
+          "book": "Actes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "38 Pierre leur dit: Repentez-vous, et que chacun de vous soit baptisé au nom de Jésus-Christ, pour le pardon de vos péchés; et vous recevrez le don du Saint-Esprit.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Acts.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Acts 2:38"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-john-3-23-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Believe in the name of Jesus Christ and love one another.",
+  "passages": [
+    {
+      "reference": "1 John 3:23",
+      "book": "1 John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23 This is his commandment, that we should believe in the name of his Son, Jesus Christ, and love one another, even as he commanded.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Croire au nom de Jésus-Christ et s’aimer les uns les autres.",
+      "passages": [
+        {
+          "reference": "1 Jean 3:23",
+          "book": "1 Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23 Et c'est ici son commandement: que nous croyions au nom de son Fils Jésus-Christ, et que nous nous aimions les uns les autres, selon le commandement qu'il nous a donné.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 John 3:23"
+        }
+      ]
+    }
+  }
+}

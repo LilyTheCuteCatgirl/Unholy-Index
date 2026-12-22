@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-25-14-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not wrong one another in land transactions; calculate the price according to the years until Jubilee.",
+  "passages": [
+    {
+      "reference": "Leviticus 25:14-17",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 “‘If you sell anything to your neighbor, or buy from your neighbor, you shall not wrong one another.\n15 According to the number of years after the Jubilee you shall buy from your neighbor. According to the number of years of the crops he shall sell to you.\n16 According to the length of the years you shall increase its price, and according to the shortness of the years you shall diminish its price; for he is selling the number of the crops to you.\n17 You shall not wrong one another, but you shall fear your God; for I am the LORD your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas léser son prochain lors des transactions de terres ; calculer le prix selon les années jusqu’au jubilé.",
+      "passages": [
+        {
+          "reference": "Lévitique 25:14-17",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Si vous vendez à votre prochain, ou si vous achetez de votre prochain, qu'aucun de vous ne trompe son frère.\n15 Tu achèteras de ton prochain, en comptant les années depuis le jubilé; et il te vendra, en comptant les années de rapport.\n16 Plus il y aura d'années, plus tu élèveras le prix; et moins il y aura d'années, plus tu le réduiras; car c'est le nombre des récoltes qu'il te vend.\n17 Aucun de vous ne trompera son prochain, et tu craindras ton Dieu; car je suis l'Eternel, votre Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 25:14-17"
+        }
+      ]
+    }
+  }
+}

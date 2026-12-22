@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-muzzammil-73-2-4-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation", "permission"],
+  "description": "The person addressed is instructed to stand at night for the specified portion and recite the Quran distinctly.",
+  "passages": [
+    {
+      "reference": "Al-Muzzammil (73:2-4)",
+      "book": "Al-Muzzammil",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "2 Keep vigil the night long, save a little\n3 A half thereof, or abate a little thereof\n4 Or add (a little) thereto - and chant the Qur'an in measure",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est ordonné à la personne interpellée de se lever la nuit pendant la partie précisée et de réciter distinctement le Coran.",
+      "passages": [
+        {
+          "reference": "L’enveloppé (73:2-4)",
+          "book": "L’enveloppé",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "2 Lève-toi [pour prier], toute la nuit, excepté une petite partie;\n3 Sa moitié, ou un peu moins;\n4 ou un peu plus. Et récite le Coran, lentement et clairement.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/73:2",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Muzzammil (73:2-4)"
+        }
+      ]
+    }
+  }
+}

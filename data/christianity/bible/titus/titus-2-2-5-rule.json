@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-titus-2-2-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Older men and women and younger women are instructed in the specified conduct and household duties.",
+  "passages": [
+    {
+      "reference": "Titus 2:2-5",
+      "book": "Titus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 that older men should be temperate, sensible, sober minded, sound in faith, in love, and in perseverance,\n3 and that older women likewise be reverent in behavior, not slanderers nor enslaved to much wine, teachers of that which is good,\n4 that they may train the young wives to love their husbands, to love their children,\n5 to be sober minded, chaste, workers at home, kind, being in subjection to their own husbands, that God’s word may not be blasphemed.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Titus.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les hommes et femmes âgés et les jeunes femmes reçoivent les instructions de conduite et de devoirs domestiques précisées.",
+      "passages": [
+        {
+          "reference": "Tite 2:2-5",
+          "book": "Tite",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Dis que les vieillards doivent être sobres, honnêtes, modérés, sains dans la foi, dans la charité, dans la patience.\n3 Dis que les femmes âgées doivent aussi avoir l'extérieur qui convient à la sainteté, n'être ni médisantes, ni adonnées au vin; qu'elles doivent donner de bonnes instructions,\n4 dans le but d'apprendre aux jeunes femmes à aimer leurs maris et leurs enfants,\n5 tre retenues, chastes, occupées aux soins domestiques, bonnes, soumises à leurs maris, afin que la parole de Dieu ne soit pas blasphémée.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Titus.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Titus 2:2-5"
+        }
+      ]
+    }
+  }
+}

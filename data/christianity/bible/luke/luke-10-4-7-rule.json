@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-10-4-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "The sent disciples are told not to carry the specified supplies or greet anyone on the road; they may eat what hosts provide.",
+  "passages": [
+    {
+      "reference": "Luke 10:4-7",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "4 Carry no purse, nor wallet, nor sandals. Greet no one on the way.\n5 Into whatever house you enter, first say, ‘Peace be to this house.’\n6 If a son of peace is there, your peace will rest on him; but if not, it will return to you.\n7 Remain in that same house, eating and drinking the things they give, for the laborer is worthy of his wages. Don’t go from house to house.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les disciples envoyés ne doivent pas emporter les objets précisés ni saluer sur le chemin ; ils peuvent manger ce que leurs hôtes leur donnent.",
+      "passages": [
+        {
+          "reference": "Luc 10:4-7",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "4 Ne portez ni bourse, ni sac, ni souliers, et ne saluez personne en chemin.\n5 Dans quelque maison que vous entriez, dites d'abord: Que la paix soit sur cette maison!\n6 Et s'il se trouve là un enfant de paix, votre paix reposera sur lui; sinon, elle reviendra à vous.\n7 Demeurez dans cette maison-là, mangeant et buvant ce qu'on vous donnera; car l'ouvrier mérite son salaire. N'allez pas de maison en maison.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 10:4-7"
+        }
+      ]
+    }
+  }
+}

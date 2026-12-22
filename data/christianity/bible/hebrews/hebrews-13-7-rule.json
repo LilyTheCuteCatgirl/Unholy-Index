@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-hebrews-13-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Remember former leaders and imitate their faith after considering their conduct.",
+  "passages": [
+    {
+      "reference": "Hebrews 13:7",
+      "book": "Hebrews",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 Remember your leaders, men who spoke to you the word of God, and considering the results of their conduct, imitate their faith.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Heb.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se souvenir des anciens conducteurs et imiter leur foi après avoir considéré leur conduite.",
+      "passages": [
+        {
+          "reference": "Hébreux 13:7",
+          "book": "Hébreux",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 Souvenez-vous de vos conducteurs qui vous ont annoncé la parole de Dieu; considérez quelle a été la fin de leur vie, et imitez leur foi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Heb.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Hebrews 13:7"
+        }
+      ]
+    }
+  }
+}

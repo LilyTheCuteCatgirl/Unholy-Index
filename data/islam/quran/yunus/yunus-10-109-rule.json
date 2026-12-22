@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-yunus-10-109-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Follow what is revealed and be patient until Allah judges.",
+  "passages": [
+    {
+      "reference": "Yunus (10:109)",
+      "book": "Yunus",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And (O Muhammad) follow that which is inspired in thee, and forbear until Allah give judgment. And He is the Best of Judges",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Suivre ce qui est révélé et patienter jusqu’à ce qu’Allah juge.",
+      "passages": [
+        {
+          "reference": "Jonas (10:109)",
+          "book": "Jonas",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et suis ce qui t'est révélé, et sois constant jusqu'à ce qu'Allah rende Son jugement car Il est le meilleur des juges.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/10:109",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Yunus (10:109)"
+        }
+      ]
+    }
+  }
+}

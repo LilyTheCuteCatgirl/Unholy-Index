@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-john-7-24-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not judge according to appearance; judge with righteous judgment.",
+  "passages": [
+    {
+      "reference": "John 7:24",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "24 Don’t judge according to appearance, but judge righteous judgment.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas juger selon l’apparence ; juger selon la justice.",
+      "passages": [
+        {
+          "reference": "Jean 7:24",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "24 Ne jugez pas selon l'apparence, mais jugez selon la justice.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "John 7:24"
+        }
+      ]
+    }
+  }
+}

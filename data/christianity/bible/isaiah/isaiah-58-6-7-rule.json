@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-isaiah-58-6-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The fast described as chosen includes freeing the oppressed, sharing bread and sheltering the poor.",
+  "passages": [
+    {
+      "reference": "Isaiah 58:6-7",
+      "book": "Isaiah",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 “Isn’t this the fast that I have chosen: to release the bonds of wickedness, to undo the straps of the yoke, to let the oppressed go free, and that you break every yoke?\n7 Isn’t it to distribute your bread to the hungry, and that you bring the poor who are cast out to your house? When you see the naked, that you cover him; and that you not hide yourself from your own flesh?",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Isa.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le jeûne présenté comme choisi comprend la libération des opprimés, le partage du pain et l’accueil des pauvres.",
+      "passages": [
+        {
+          "reference": "Ésaïe 58:6-7",
+          "book": "Ésaïe",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Voici le jeûne auquel je prends plaisir: Détache les chaînes de la méchanceté, Dénoue les liens de la servitude, Renvoie libres les opprimés, Et que l'on rompe toute espèce de joug;\n7 Partage ton pain avec celui qui a faim, Et fais entrer dans ta maison les malheureux sans asile; Si tu vois un homme nu, couvre-le, Et ne te détourne pas de ton semblable.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Isa.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Isaiah 58:6-7"
+        }
+      ]
+    }
+  }
+}

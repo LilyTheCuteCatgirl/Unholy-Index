@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-18-8-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "The specified sacred offerings are assigned as food to Aaron and his household under the stated conditions.",
+  "passages": [
+    {
+      "reference": "Numbers 18:8-11",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 The LORD spoke to Aaron, “Behold, I myself have given you the command of my wave offerings, even all the holy things of the children of Israel. I have given them to you by reason of the anointing, and to your sons, as a portion forever.\n9 This shall be yours of the most holy things from the fire: every offering of theirs, even every meal offering of theirs, and every sin offering of theirs, and every trespass offering of theirs, which they shall give to me, shall be most holy for you and for your sons.\n10 You shall eat of it like the most holy things. Every male shall eat of it. It shall be holy to you.\n11 “This is yours, too: the wave offering of their gift, even all the wave offerings of the children of Israel. I have given them to you, and to your sons and to your daughters with you, as a portion forever. Everyone who is clean in your house shall eat of it.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les offrandes sacrées précisées sont attribuées à Aaron et à sa maison comme nourriture aux conditions indiquées.",
+      "passages": [
+        {
+          "reference": "Nombres 18:8-11",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 L'Eternel dit à Aaron: Voici, de toutes les choses que consacrent les enfants d'Israël, je te donne celles qui me sont offertes par élévation; je te les donne, à toi et à tes fils, comme droit d'onction, par une loi perpétuelle.\n9 Voici ce qui t'appartiendra parmi les choses très saintes qui ne sont pas consumées par le feu: toutes leurs offrandes, tous leurs dons, tous leurs sacrifices d'expiation, et tous les sacrifices de culpabilité qu'ils m'offriront; ces choses très saintes seront pour toi et pour tes fils.\n10 Vous les mangerez dans un lieu très saint; tout mâle en mangera; vous les regarderez comme saintes.\n11 Voici encore ce qui t'appartiendra: tous les dons que les enfants d'Israël présenteront par élévation et en les agitant de côté et d'autre, je te les donne à toi, à tes fils et à tes filles avec toi, par une loi perpétuelle. Quiconque sera pur dans ta maison en mangera.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 18:8-11"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-baqarah-2-42-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not mix truth with falsehood or knowingly conceal the truth.",
+  "passages": [
+    {
+      "reference": "Al-Baqarah (2:42)",
+      "book": "Al-Baqarah",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Confound not truth with falsehood, nor knowingly conceal the truth",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas mêler la vérité au faux ni dissimuler sciemment la vérité.",
+      "passages": [
+        {
+          "reference": "La vache (2:42)",
+          "book": "La vache",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et ne mêlez pas le faux à la vérité. Ne cachez pas sciemment la vérité.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/2:42",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Baqarah (2:42)"
+        }
+      ]
+    }
+  }
+}

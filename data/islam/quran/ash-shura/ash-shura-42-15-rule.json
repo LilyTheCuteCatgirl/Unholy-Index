@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ash-shura-42-15-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Invite, remain upright as commanded, do not follow desires, and declare justice as addressed to the Messenger.",
+  "passages": [
+    {
+      "reference": "Ash-Shura (42:15)",
+      "book": "Ash-Shura",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Unto this, then, summon (O Muhammad). And be thou upright as thou art commanded, and follow not their lusts, but say: I believe in whatever scripture Allah hath sent down, and I am commanded to be just among you. Allah is our Lord and your Lord. Unto us our works and unto you your works; no argument between us and you. Allah will bring us together, and unto Him is the journeying",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Appeler, rester droit comme ordonné, ne pas suivre les passions et déclarer la justice selon l’instruction au Messager.",
+      "passages": [
+        {
+          "reference": "La consultation (42:15)",
+          "book": "La consultation",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Appelle donc (les gens) à cela; reste droit comme il t'a été commandé; ne suis pas leurs passions; et dis: «Je crois en tout ce qu'Allah a fait descendre comme Livre, et il m'a été commandé d'être équitable entre vous. Allah est notre Seigneur et votre Seigneur. A nous nos œuvres et à vous vos œuvres. Aucun argument [ne peut trancher] entre nous et vous. Allah nous regroupera tous. Et vers Lui est la destination».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/42:15",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ash-Shura (42:15)"
+        }
+      ]
+    }
+  }
+}

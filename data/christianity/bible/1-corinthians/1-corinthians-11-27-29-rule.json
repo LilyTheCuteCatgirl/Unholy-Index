@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-11-27-29-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Examine oneself before eating bread and drinking the cup; unworthy participation is condemned.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 11:27-29",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27 Therefore whoever eats this bread or drinks the Lord’s cup in a way unworthy of the Lord will be guilty of the body and the blood of the Lord.\n28 But let a man examine himself, and so let him eat of the bread and drink of the cup.\n29 For he who eats and drinks in an unworthy way eats and drinks judgment to himself if he doesn’t discern the Lord’s body.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "S’éprouver soi-même avant de manger le pain et boire la coupe ; la participation indigne est condamnée.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 11:27-29",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27 C'est pourquoi celui qui mangera le pain ou boira la coupe du Seigneur indignement, sera coupable envers le corps et le sang du Seigneur.\n28 Que chacun donc s'éprouve soi-même, et qu'ainsi il mange du pain et boive de la coupe;\n29 car celui qui mange et boit sans discerner le corps du Seigneur, mange et boit un jugement contre lui-même.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 11:27-29"
+        }
+      ]
+    }
+  }
+}

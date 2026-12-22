@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-17-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "When hunting an animal or bird that may be eaten, drain its blood and cover it with earth.",
+  "passages": [
+    {
+      "reference": "Leviticus 17:13",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "13 “‘Whatever man there is of the children of Israel, or of the strangers who live as foreigners among them, who takes in hunting any animal or bird that may be eaten, he shall pour out its blood, and cover it with dust.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Lorsqu’on chasse un animal ou un oiseau qui peut être mangé, répandre son sang et le couvrir de terre.",
+      "passages": [
+        {
+          "reference": "Lévitique 17:13",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "13 Si quelqu'un des enfants d'Israël ou des étrangers qui séjournent au milieu d'eux prend à la chasse un animal ou un oiseau qui se mange, il en versera le sang et le couvrira de poussière.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 17:13"
+        }
+      ]
+    }
+  }
+}

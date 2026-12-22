@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-john-13-14-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Wash one another's feet as Jesus' example directs.",
+  "passages": [
+    {
+      "reference": "John 13:14-15",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 If I then, the Lord and the Teacher, have washed your feet, you also ought to wash one another’s feet.\n15 For I have given you an example, that you should also do as I have done to you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se laver les pieds les uns aux autres selon l’exemple donné par Jésus.",
+      "passages": [
+        {
+          "reference": "Jean 13:14-15",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Si donc je vous ai lavé les pieds, moi, le Seigneur et le Maître, vous devez aussi vous laver les pieds les uns aux autres;\n15 car je vous ai donné un exemple, afin que vous fassiez comme je vous ai fait.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "John 13:14-15"
+        }
+      ]
+    }
+  }
+}

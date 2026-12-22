@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-john-15-12-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Love one another as Jesus loved his disciples.",
+  "passages": [
+    {
+      "reference": "John 15:12-13",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 “This is my commandment, that you love one another, even as I have loved you.\n13 Greater love has no one than this, that someone lay down his life for his friends.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "S’aimer les uns les autres comme Jésus a aimé ses disciples.",
+      "passages": [
+        {
+          "reference": "Jean 15:12-13",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 C'est ici mon commandement: Aimez-vous les uns les autres, comme je vous ai aimés.\n13 Il n'y a pas de plus grand amour que de donner sa vie pour ses amis.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "John 15:12-13"
+        }
+      ]
+    }
+  }
+}

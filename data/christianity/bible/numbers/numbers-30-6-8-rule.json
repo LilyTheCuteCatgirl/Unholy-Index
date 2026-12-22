@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-30-6-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["permission"],
+  "description": "A husband may annul his wife's previously made vow when he hears of it, as stated.",
+  "passages": [
+    {
+      "reference": "Numbers 30:6-8",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 “If she has a husband, while her vows are on her, or the rash utterance of her lips with which she has bound her soul,\n7 and her husband hears it, and says nothing to her in the day that he hears it; then her vows shall stand, and her pledges with which she has bound her soul shall stand.\n8 But if her husband forbids her in the day that he hears it, then he makes void her vow which is on her and the rash utterance of her lips, with which she has bound her soul. The LORD will forgive her.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un mari peut annuler le vœu antérieur de son épouse lorsqu’il en prend connaissance, selon le passage.",
+      "passages": [
+        {
+          "reference": "Nombres 30:6-8",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Lorsqu'elle sera mariée, après avoir fait des voeux, ou s'être liée par une parole échappée de ses lèvres,\n7 et que son mari en aura connaissance, -s'il garde le silence envers elle le jour où il en a connaissance, ses voeux seront valables, et les engagements par lesquels elle se sera liée seront valables;\n8 mais si son mari la désapprouve le jour où il en a connaissance, il annulera le voeu qu'elle a fait et la parole échappée de ses lèvres, par laquelle elle s'est liée; et l'Eternel lui pardonnera.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 30:6-8"
+        }
+      ]
+    }
+  }
+}

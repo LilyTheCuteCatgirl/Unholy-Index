@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-romans-6-12-13-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not let sin reign in the body or yield bodily members to unrighteousness; present them to God.",
+  "passages": [
+    {
+      "reference": "Romans 6:12-13",
+      "book": "Romans",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 Therefore don’t let sin reign in your mortal body, that you should obey it in its lusts.\n13 Also, do not present your members to sin as instruments of unrighteousness, but present yourselves to God as alive from the dead, and your members as instruments of righteousness to God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Rom.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas laisser le péché régner dans le corps ni livrer ses membres à l’injustice ; les présenter à Dieu.",
+      "passages": [
+        {
+          "reference": "Romains 6:12-13",
+          "book": "Romains",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Que le péché ne règne donc point dans votre corps mortel, et n'obéissez pas à ses convoitises.\n13 Ne livrez pas vos membres au péché, comme des instruments d'iniquité; mais donnez-vous vous-mêmes à Dieu, comme étant vivants de morts que vous étiez, et offrez à Dieu vos membres, comme des instruments de justice.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Rom.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Romans 6:12-13"
+        }
+      ]
+    }
+  }
+}

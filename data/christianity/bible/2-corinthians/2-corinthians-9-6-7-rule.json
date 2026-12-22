@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-2-corinthians-9-6-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Give as one has decided in one's heart, not grudgingly or under compulsion.",
+  "passages": [
+    {
+      "reference": "2 Corinthians 9:6-7",
+      "book": "2 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 Remember this: he who sows sparingly will also reap sparingly. He who sows bountifully will also reap bountifully.\n7 Let each man give according as he has determined in his heart, not grudgingly or under compulsion, for God loves a cheerful giver.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Donner selon ce qu’on a résolu dans son cœur, sans tristesse ni contrainte.",
+      "passages": [
+        {
+          "reference": "2 Corinthiens 9:6-7",
+          "book": "2 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Sachez-le, celui qui sème peu moissonnera peu, et celui qui sème abondamment moissonnera abondamment.\n7 Que chacun donne comme il l'a résolu en son coeur, sans tristesse ni contrainte; car Dieu aime celui qui donne avec joie.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "2 Corinthians 9:6-7"
+        }
+      ]
+    }
+  }
+}

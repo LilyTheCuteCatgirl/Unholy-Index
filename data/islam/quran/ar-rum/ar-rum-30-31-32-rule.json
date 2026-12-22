@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ar-rum-30-31-32-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Turn to Allah, fear him, establish prayer and do not become among those who divide their religion as stated.",
+  "passages": [
+    {
+      "reference": "Ar-Rum (30:31-32)",
+      "book": "Ar-Rum",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "31 Turning unto Him (only); and be careful of your duty unto Him and establish worship, and be not of those who ascribe partners (unto Him)\n32 Of those who split up their religion and became schismatics, each sect exulting in its tenets",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Revenir à Allah, Le craindre, accomplir la prière et ne pas être de ceux qui divisent leur religion selon le passage.",
+      "passages": [
+        {
+          "reference": "Les Grecs (30:31-32)",
+          "book": "Les Grecs",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "31 Revenez repentants vers Lui; craignez-Le, accomplissez la Salât et ne soyez pas parmi les associateurs,\n32 parmi ceux qui ont divisé leur religion et sont devenus des sectes, chaque parti exultant de ce qu'il détenait.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/30:31",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ar-Rum (30:31-32)"
+        }
+      ]
+    }
+  }
+}

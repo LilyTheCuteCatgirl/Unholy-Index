@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-timothy-5-20-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Rebuke those who sin as prescribed, act impartially and do not lay hands on anyone hastily.",
+  "passages": [
+    {
+      "reference": "1 Timothy 5:20-22",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20 Those who sin, reprove in the sight of all, that the rest also may be in fear.\n21 I command you in the sight of God, and the Lord Jesus Christ, and the chosen angels, that you observe these things without prejudice, doing nothing by partiality.\n22 Lay hands hastily on no one. Don’t be a participant in other people’s sins. Keep yourself pure.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Reprendre ceux qui pèchent selon la prescription, agir sans partialité et ne pas imposer les mains à la hâte.",
+      "passages": [
+        {
+          "reference": "1 Timothée 5:20-22",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20 Ceux qui pèchent, reprends-les devant tous, afin que les autres aussi éprouvent de la crainte.\n21 Je te conjure devant Dieu, devant Jésus-Christ, et devant les anges élus, d'observer ces choses sans prévention, et de ne rien faire par faveur.\n22 N'impose les mains à personne avec précipitation, et ne participe pas aux péchés d'autrui; toi-même, conserve-toi pur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Timothy 5:20-22"
+        }
+      ]
+    }
+  }
+}

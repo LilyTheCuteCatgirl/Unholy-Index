@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-mu-minun-23-51-52-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Messengers are instructed to eat good things and do righteous deeds; the community is directed to fear Allah.",
+  "passages": [
+    {
+      "reference": "Al-Mu'minun (23:51-52)",
+      "book": "Al-Mu'minun",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "51 O ye messengers! Eat of the good things, and do right. Lo! I am Aware of what ye do\n52 And lo! this your religion is one religion and I am your Lord, so keep your duty unto Me",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est ordonné aux messagers de manger des bonnes choses et de faire le bien ; la communauté doit craindre Allah.",
+      "passages": [
+        {
+          "reference": "Les croyants (23:51-52)",
+          "book": "Les croyants",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "51 O Messagers! Mangez de ce qui est permis et agréable et faites du bien. Car Je sais parfaitement ce que vous faites.\n52 Cette communauté, la vôtre, est une seule communauté, tandis que Je suis votre Seigneur. Craignez-Moi donc».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/23:51",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Mu'minun (23:51-52)"
+        }
+      ]
+    }
+  }
+}

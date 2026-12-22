@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ash-shura-42-41-42-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "permission"],
+  "description": "No blame is placed on those who defend themselves after being wronged; blame is placed on unjust oppressors.",
+  "passages": [
+    {
+      "reference": "Ash-Shura (42:41-42)",
+      "book": "Ash-Shura",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "41 And whoso defendeth himself after he hath suffered wrong - for such, there is no way (of blame) against them\n42 The way (of blame) is only against those who oppress mankind, and wrongfully rebel in the earth. For such there is a painful doom",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aucun reproche n’est fait à ceux qui se défendent après une injustice ; le reproche vise les oppresseurs injustes.",
+      "passages": [
+        {
+          "reference": "La consultation (42:41-42)",
+          "book": "La consultation",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "41 Quant à ceux qui ripostent après avoir été lésés, ...ceux-là pas de voie (recours légal) contre eux;\n42 il n'y a de voie [de recours] que contre ceux qui lèsent les gens et commettent des abus, contrairement au droit, sur la terre: ceux-là auront un châtiment douloureux.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/42:41",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ash-Shura (42:41-42)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-as-saff-61-10-12-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Believe in Allah and his Messenger and strive with wealth and lives as the described saving transaction.",
+  "passages": [
+    {
+      "reference": "As-Saff (61:10-12)",
+      "book": "As-Saff",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "10 O ye who believe! Shall I show you a commerce that will save you from a painful doom\n11 Ye should believe in Allah and His messenger, and should strive for the cause of Allah with your wealth and your lives. That is better for you, if ye did but know\n12 He will forgive you your sins and bring you into Gardens underneath which rivers flow, and pleasant dwellings in Gardens of Eden. That is the supreme triumph",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Croire en Allah et en Son Messager et lutter avec ses biens et sa personne comme le commerce salvateur décrit.",
+      "passages": [
+        {
+          "reference": "Ordre de bataille (61:10-12)",
+          "book": "Ordre de bataille",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "10 O vous qui avez cru! vous indiquerai-je un commerce qui vous sauvera d'un châtiment douloureux?\n11 Vous croyez en Allah et en Son messager et vous combattez avec vos biens et vos personnes dans le chemin d'Allah, et cela vous est bien meilleur, si vous saviez!\n12 Il vous pardonnera vos péchés et vous fera entrer dans des Jardins sous lesquels coulent les ruisseaux, et dans des demeures agréables dans les jardins d'Eden. Voilà l'énorme succès",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/61:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "As-Saff (61:10-12)"
+        }
+      ]
+    }
+  }
+}

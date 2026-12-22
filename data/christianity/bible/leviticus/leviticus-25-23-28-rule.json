@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-25-23-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "Land is not to be sold permanently; redemption and restoration at Jubilee are prescribed.",
+  "passages": [
+    {
+      "reference": "Leviticus 25:23-28",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23 “‘The land shall not be sold in perpetuity, for the land is mine; for you are strangers and live as foreigners with me.\n24 In all the land of your possession you shall grant a redemption for the land.\n25 “‘If your brother becomes poor, and sells some of his possessions, then his kinsman who is next to him shall come, and redeem that which his brother has sold.\n26 If a man has no one to redeem it, and he becomes prosperous and finds sufficient means to redeem it,\n27 then let him reckon the years since its sale, and restore the surplus to the man to whom he sold it; and he shall return to his property.\n28 But if he isn’t able to get it back for himself, then what he has sold shall remain in the hand of him who has bought it until the Year of Jubilee. In the Jubilee it shall be released, and he shall return to his property.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les terres ne doivent pas être vendues à perpétuité ; le rachat et la restitution au jubilé sont prescrits.",
+      "passages": [
+        {
+          "reference": "Lévitique 25:23-28",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23 Les terres ne se vendront point à perpétuité; car le pays est à moi, car vous êtes chez moi comme étrangers et comme habitants.\n24 Dans tout le pays dont vous aurez la possession, vous établirez le droit de rachat pour les terres.\n25 Si ton frère devient pauvre et vend une portion de sa propriété, celui qui a le droit de rachat, son plus proche parent, viendra et rachètera ce qu'a vendu son frère.\n26 Si un homme n'a personne qui ait le droit de rachat, et qu'il se procure lui-même de quoi faire son rachat,\n27 il comptera les années depuis la vente, restituera le surplus à l'acquéreur, et retournera dans sa propriété.\n28 S'il ne trouve pas de quoi lui faire cette restitution, ce qu'il a vendu restera entre les mains de l'acquéreur jusqu'à l'année du jubilé; au jubilé, il retournera dans sa propriété, et l'acquéreur en sortira.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 25:23-28"
+        }
+      ]
+    }
+  }
+}

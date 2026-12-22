@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hadid-57-7-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Believe in Allah and his Messenger and spend from what one has been entrusted with.",
+  "passages": [
+    {
+      "reference": "Al-Hadid (57:7)",
+      "book": "Al-Hadid",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Believe in Allah and His messenger, and spend of that whereof He hath made you trustees; and such of you as believe and spend (aright), theirs will be a great reward",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Croire en Allah et en Son Messager et dépenser de ce dont on a été fait dépositaire.",
+      "passages": [
+        {
+          "reference": "Le fer (57:7)",
+          "book": "Le fer",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Croyez en Allah et en Son Messager, et dépensez de ce dont Il vous a donné la lieutenance. Ceux d'entre vous qui croient et dépensent [pour la cause d'Allah] auront une grande récompense.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/57:7",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hadid (57:7)"
+        }
+      ]
+    }
+  }
+}

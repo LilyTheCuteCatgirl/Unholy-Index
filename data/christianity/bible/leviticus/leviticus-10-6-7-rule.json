@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-10-6-7-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Aaron and his surviving sons must not uncover their heads, tear their clothes or leave the tent in the stated circumstances.",
+  "passages": [
+    {
+      "reference": "Leviticus 10:6-7",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "6 Moses said to Aaron, and to Eleazar and to Ithamar, his sons, “Don’t let the hair of your heads go loose, and don’t tear your clothes, so that you don’t die, and so that he will not be angry with all the congregation; but let your brothers, the whole house of Israel, bewail the burning which the LORD has kindled.\n7 You shall not go out from the door of the Tent of Meeting, lest you die; for the anointing oil of the LORD is on you.” They did according to the word of Moses.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aaron et ses fils survivants ne doivent pas découvrir leur tête, déchirer leurs vêtements ni quitter la tente dans les circonstances indiquées.",
+      "passages": [
+        {
+          "reference": "Lévitique 10:6-7",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "6 Moïse dit à Aaron, à Eléazar et à Ithamar, fils d'Aaron: Vous ne découvrirez point vos têtes, et vous ne déchirerez point vos vêtements, de peur que vous ne mouriez, et que l'Eternel ne s'irrite contre toute l'assemblée. Laissez vos frères, toute la maison d'Israël, pleurer sur l'embrasement que l'Eternel a allumé.\n7 Vous ne sortirez point de l'entrée de la tente d'assignation, de peur que vous ne mouriez; car l'huile de l'onction de l'Eternel est sur vous. Ils firent ce que Moïse avait dit.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 10:6-7"
+        }
+      ]
+    }
+  }
+}

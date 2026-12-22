@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-2-john-1-10-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not receive or greet someone bringing a different teaching as described.",
+  "passages": [
+    {
+      "reference": "2 John 1:10-11",
+      "book": "2 John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 If anyone comes to you and doesn’t bring this teaching, don’t receive him into your house, and don’t welcome him,\n11 for he who welcomes him participates in his evil deeds.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas recevoir ni saluer celui qui apporte un enseignement différent selon le passage.",
+      "passages": [
+        {
+          "reference": "2 Jean 1:10-11",
+          "book": "2 Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Si quelqu'un vient à vous et n'apporte pas cette doctrine, ne le recevez pas dans votre maison, et ne lui dites pas: Salut!\n11 car celui qui lui dit: Salut! participe à ses mauvaises oeuvres.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "2 John 1:10-11"
+        }
+      ]
+    }
+  }
+}

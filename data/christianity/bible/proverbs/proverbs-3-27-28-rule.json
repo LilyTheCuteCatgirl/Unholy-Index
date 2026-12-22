@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-3-27-28-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not withhold good from those entitled to it when able, or delay helping a neighbor when one has the means.",
+  "passages": [
+    {
+      "reference": "Proverbs 3:27-28",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27 Don’t withhold good from those to whom it is due, when it is in the power of your hand to do it.\n28 Don’t say to your neighbor, “Go, and come again; tomorrow I will give it to you,” when you have it by you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas refuser un bien à celui qui y a droit quand on le peut, ni remettre l’aide au prochain lorsqu’on en a les moyens.",
+      "passages": [
+        {
+          "reference": "Proverbes 3:27-28",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27 Ne refuse pas un bienfait à celui qui y a droit, Quand tu as le pouvoir de l'accorder.\n28 Ne dis pas à ton prochain: Va et reviens, Demain je donnerai! quand tu as de quoi donner.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 3:27-28"
+        }
+      ]
+    }
+  }
+}

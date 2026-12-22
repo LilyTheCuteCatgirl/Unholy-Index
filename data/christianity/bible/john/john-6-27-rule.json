@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-john-6-27-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not work for perishing food but for the food described as lasting to eternal life.",
+  "passages": [
+    {
+      "reference": "John 6:27",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "27 Don’t work for the food which perishes, but for the food which remains to eternal life, which the Son of Man will give to you. For God the Father has sealed him.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas travailler pour la nourriture qui périt mais pour celle qui subsiste pour la vie éternelle.",
+      "passages": [
+        {
+          "reference": "Jean 6:27",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "27 Travaillez, non pour la nourriture qui périt, mais pour celle qui subsiste pour la vie éternelle, et que le Fils de l'homme vous donnera; car c'est lui que le Père, que Dieu a marqué de son sceau.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "John 6:27"
+        }
+      ]
+    }
+  }
+}

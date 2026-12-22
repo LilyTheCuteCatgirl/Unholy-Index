@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-21-20-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "A master who strikes a servant is to be punished if the servant dies immediately; the text specifies an exception if the servant survives a day or two.",
+  "passages": [
+    {
+      "reference": "Exodus 21:20-21",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20 “If a man strikes his servant or his maid with a rod, and he dies under his hand, the man shall surely be punished.\n21 Notwithstanding, if his servant gets up after a day or two, he shall not be punished, for the servant is his property.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le maître qui frappe son serviteur doit être puni si celui-ci meurt immédiatement ; le texte prévoit une exception s’il survit un jour ou deux.",
+      "passages": [
+        {
+          "reference": "Exode 21:20-21",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20 Si un homme frappe du bâton son esclave, homme ou femme, et que l'esclave meure sous sa main, le maître sera puni.\n21 Mais s'il survit un jour ou deux, le maître ne sera point puni; car c'est son argent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 21:20-21"
+        }
+      ]
+    }
+  }
+}

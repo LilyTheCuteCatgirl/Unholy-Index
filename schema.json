@@ -12,7 +12,7 @@
     "crowns": {
       "type": "array",
       "uniqueItems": true,
-      "items": { "enum": ["horror", "absurdity", "incoherence"] }
+      "items": { "enum": ["horror", "absurdity", "incoherence", "useless-rules"] }
     },
     "categories": {
       "type": "array",

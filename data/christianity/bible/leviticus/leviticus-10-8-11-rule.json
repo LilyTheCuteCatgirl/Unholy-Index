@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-10-8-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Aaron and his sons must not drink wine or strong drink when entering the tent and must distinguish holy from common and clean from unclean.",
+  "passages": [
+    {
+      "reference": "Leviticus 10:8-11",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 Then the LORD said to Aaron,\n9 “You and your sons are not to drink wine or strong drink whenever you go into the Tent of Meeting, or you will die. This shall be a statute forever throughout your generations.\n10 You are to make a distinction between the holy and the common, and between the unclean and the clean.\n11 You are to teach the children of Israel all the statutes which the LORD has spoken to them by Moses.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aaron et ses fils ne doivent boire ni vin ni boisson forte en entrant dans la tente et doivent distinguer le saint du profane et le pur de l’impur.",
+      "passages": [
+        {
+          "reference": "Lévitique 10:8-11",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 L'Eternel parla à Aaron, et dit:\n9 Tu ne boiras ni vin, ni boisson enivrante, toi et tes fils avec toi, lorsque vous entrerez dans la tente d'assignation, de peur que vous ne mouriez: ce sera une loi perpétuelle parmi vos descendants,\n10 afin que vous puissiez distinguer ce qui est saint de ce qui est profane, ce qui est impur de ce qui est pur,\n11 et enseigner aux enfants d'Israël toutes les lois que l'Eternel leur a données par Moïse.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 10:8-11"
+        }
+      ]
+    }
+  }
+}

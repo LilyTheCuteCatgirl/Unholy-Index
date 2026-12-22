@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-insan-76-24-26-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Wait patiently for the Lord's judgment, do not obey the sinful or ungrateful, and remember and glorify Allah at the stated times.",
+  "passages": [
+    {
+      "reference": "Al-Insan (76:24-26)",
+      "book": "Al-Insan",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "24 So submit patiently to thy Lord's command, and obey not of them any guilty one or disbeliever\n25 Remember the name of thy Lord at morn and evening\n26 And worship Him (a portion) of the night. And glorify Him through the livelong night",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Patienter jusqu’au jugement du Seigneur, ne pas obéir au pécheur ou à l’ingrat et invoquer et glorifier Allah aux moments précisés.",
+      "passages": [
+        {
+          "reference": "L’homme (76:24-26)",
+          "book": "L’homme",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "24 Endure donc ce que ton Seigneur a décrété, et n'obéis ni au pécheur, parmi eux, ni au grand mécréant.\n25 Et invoque le nom de ton Seigneur, matin et après-midi;\n26 et prosterne-toi devant Lui une partie de la nuit; et glorifie-Le de longues [heures] pendant la nuit.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/76:24",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Insan (76:24-26)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-14-29-33-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Let prophets speak in the stated number and let others discern; speak in turn.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 14:29-33",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "29 Let two or three of the prophets speak, and let the others discern.\n30 But if a revelation is made to another sitting by, let the first keep silent.\n31 For you all can prophesy one by one, that all may learn and all may be exhorted.\n32 The spirits of the prophets are subject to the prophets,\n33 for God is not a God of confusion but of peace, as in all the assemblies of the saints.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Que les prophètes parlent au nombre indiqué et que les autres discernent ; parler à tour de rôle.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 14:29-33",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "29 Pour ce qui est des prophètes, que deux ou trois parlent, et que les autres jugent;\n30 et si un autre qui est assis a une révélation, que le premier se taise.\n31 Car vous pouvez tous prophétiser successivement, afin que tous soient instruits et que tous soient exhortés.\n32 Les esprits des prophètes sont soumis aux prophètes;\n33 car Dieu n'est pas un Dieu de désordre, mais de paix. Comme dans toutes les Eglises des saints,",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 14:29-33"
+        }
+      ]
+    }
+  }
+}

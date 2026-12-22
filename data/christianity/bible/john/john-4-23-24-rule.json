@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-john-4-23-24-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Worship God in spirit and truth.",
+  "passages": [
+    {
+      "reference": "John 4:23-24",
+      "book": "John",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23 But the hour comes, and now is, when the true worshipers will worship the Father in spirit and truth, for the Father seeks such to be his worshipers.\n24 God is spirit, and those who worship him must worship in spirit and truth.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/John.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Adorer Dieu en esprit et en vérité.",
+      "passages": [
+        {
+          "reference": "Jean 4:23-24",
+          "book": "Jean",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23 Mais l'heure vient, et elle est déjà venue, où les vrais adorateurs adoreront le Père en esprit et en vérité; car ce sont là les adorateurs que le Père demande.\n24 Dieu est Esprit, et il faut que ceux qui l'adorent l'adorent en esprit et en vérité.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/John.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "John 4:23-24"
+        }
+      ]
+    }
+  }
+}

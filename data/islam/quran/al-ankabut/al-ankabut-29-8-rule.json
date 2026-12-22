@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-ankabut-29-8-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Be good to parents, but do not obey them if they strive to make one associate partners with Allah.",
+  "passages": [
+    {
+      "reference": "Al-Ankabut (29:8)",
+      "book": "Al-Ankabut",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "We have enjoined on man kindness to parents; but if they strive to make thee join with Me that of which thou hast no knowledge, then obey them not. Unto Me is your return and I shall tell you what ye used to do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Agir avec bonté envers les parents, mais ne pas leur obéir s’ils s’efforcent de faire associer à Allah.",
+      "passages": [
+        {
+          "reference": "L’araignée (29:8)",
+          "book": "L’araignée",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Et Nous avons enjoint à l'homme de bien traiter ses père et mère, et «si ceux-ci te forcent à M'associer, ce dont tu n'as aucun savoir, alors ne leur obéis pas». Vers Moi est votre retour, et alors Je vous informerai de ce que vous faisiez.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/29:8",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Ankabut (29:8)"
+        }
+      ]
+    }
+  }
+}

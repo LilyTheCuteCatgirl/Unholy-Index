@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-25-21-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Give a hungry enemy food and a thirsty enemy water.",
+  "passages": [
+    {
+      "reference": "Proverbs 25:21-22",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 If your enemy is hungry, give him food to eat. If he is thirsty, give him water to drink;\n22 for you will heap coals of fire on his head, and the LORD will reward you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Donner à manger à son ennemi affamé et à boire à son ennemi assoiffé.",
+      "passages": [
+        {
+          "reference": "Proverbes 25:21-22",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 Si ton ennemi a faim, donne-lui du pain à manger; S'il a soif, donne-lui de l'eau à boire.\n22 Car ce sont des charbons ardents que tu amasses sur sa tête, Et l'Eternel te récompensera.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 25:21-22"
+        }
+      ]
+    }
+  }
+}

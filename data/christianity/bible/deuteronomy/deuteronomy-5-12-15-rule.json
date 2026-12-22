@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-5-12-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Keep the Sabbath holy and let the listed members of the household rest on the seventh day.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 5:12-15",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "12 “Observe the Sabbath day, to keep it holy, as the LORD your God commanded you.\n13 You shall labor six days, and do all your work;\n14 but the seventh day is a Sabbath to the LORD your God, in which you shall not do any work—neither you, nor your son, nor your daughter, nor your male servant, nor your female servant, nor your ox, nor your donkey, nor any of your livestock, nor your stranger who is within your gates; that your male servant and your female servant may rest as well as you.\n15 You shall remember that you were a servant in the land of Egypt, and the LORD your God brought you out of there by a mighty hand and by an outstretched arm. Therefore the LORD your God commanded you to keep the Sabbath day.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Sanctifier le sabbat et laisser les membres du foyer énumérés se reposer le septième jour.",
+      "passages": [
+        {
+          "reference": "Deutéronome 5:12-15",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "12 Observe le jour du repos, pour le sanctifier, comme l'Eternel, ton Dieu, te l'a ordonné.\n13 Tu travailleras six jours, et tu feras tout ton ouvrage.\n14 Mais le septième jour est le jour du repos de l'Eternel, ton Dieu: tu ne feras aucun ouvrage, ni toi, ni ton fils, ni ta fille, ni ton serviteur, ni ta servante, ni ton boeuf, ni ton âne, ni aucune de tes bêtes, ni l'étranger qui est dans tes portes, afin que ton serviteur et ta servante se reposent comme toi.\n15 Tu te souviendras que tu as été esclave au pays d'Egypte, et que l'Eternel, ton Dieu, t'en a fait sortir à main forte et à bras étendu: c'est pourquoi l'Eternel, ton Dieu, t'a ordonné d'observer le jour du repos.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 5:12-15"
+        }
+      ]
+    }
+  }
+}

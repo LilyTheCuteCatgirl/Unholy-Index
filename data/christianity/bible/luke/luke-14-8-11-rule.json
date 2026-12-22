@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-14-8-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended", "obligation"],
+  "description": "Take the lowest place at a wedding feast rather than the place of honor.",
+  "passages": [
+    {
+      "reference": "Luke 14:8-11",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 “When you are invited by anyone to a wedding feast, don’t sit in the best seat, since perhaps someone more honorable than you might be invited by him,\n9 and he who invited both of you would come and tell you, ‘Make room for this person.’ Then you would begin, with shame, to take the lowest place.\n10 But when you are invited, go and sit in the lowest place, so that when he who invited you comes, he may tell you, ‘Friend, move up higher.’ Then you will be honored in the presence of all who sit at the table with you.\n11 For everyone who exalts himself will be humbled, and whoever humbles himself will be exalted.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Prendre la dernière place lors d’un repas de noces plutôt que la place d’honneur.",
+      "passages": [
+        {
+          "reference": "Luc 14:8-11",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Lorsque tu seras invité par quelqu'un à des noces, ne te mets pas à la première place, de peur qu'il n'y ait parmi les invités une personne plus considérable que toi,\n9 et que celui qui vous a invités l'un et l'autre ne vienne te dire: Cède la place à cette personne-là. Tu aurais alors la honte d'aller occuper la dernière place.\n10 Mais, lorsque tu seras invité, va te mettre à la dernière place, afin que, quand celui qui t'a invité viendra, il te dise: Mon ami, monte plus haut. Alors cela te fera honneur devant tous ceux qui seront à table avec toi.\n11 Car quiconque s'élève sera abaissé, et quiconque s'abaisse sera élevé.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 14:8-11"
+        }
+      ]
+    }
+  }
+}

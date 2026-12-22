@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-34-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Rest on the seventh day even during plowing and harvest.",
+  "passages": [
+    {
+      "reference": "Exodus 34:21",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 “Six days you shall work, but on the seventh day you shall rest: in plowing time and in harvest you shall rest.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Se reposer le septième jour même au temps du labourage et de la moisson.",
+      "passages": [
+        {
+          "reference": "Exode 34:21",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 Tu travailleras six jours, et tu te reposeras le septième jour; tu te reposeras, même au temps du labourage et de la moisson.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 34:21"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-18-15-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Redeem firstborn humans and unclean animals as prescribed; do not redeem the listed clean firstborn animals.",
+  "passages": [
+    {
+      "reference": "Numbers 18:15-17",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "15 Everything that opens the womb, of all flesh which they offer to the LORD, both of man and animal, shall be yours. Nevertheless, you shall surely redeem the firstborn of man, and you shall redeem the firstborn of unclean animals.\n16 You shall redeem those who are to be redeemed of them from a month old, according to your estimation, for five shekels of money, according to the shekel of the sanctuary, which weighs twenty gerahs.\n17 “But you shall not redeem the firstborn of a cow, or the firstborn of a sheep, or the firstborn of a goat. They are holy. You shall sprinkle their blood on the altar, and shall burn their fat for an offering made by fire, for a pleasant aroma to the LORD.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Racheter les premiers-nés humains et les animaux impurs selon la prescription ; ne pas racheter les premiers-nés des animaux purs énumérés.",
+      "passages": [
+        {
+          "reference": "Nombres 18:15-17",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "15 Tout premier-né de toute chair, qu'ils offriront à l'Eternel, tant des hommes que des animaux, sera pour toi. Seulement, tu feras racheter le premier-né de l'homme, et tu feras racheter le premier-né d'un animal impur.\n16 Tu les feras racheter dès l'âge d'un mois, d'après ton estimation, au prix de cinq sicles d'argent, selon le sicle du sanctuaire, qui est de vingt guéras.\n17 Mais tu ne feras point racheter le premier-né du boeuf, ni le premier-né de la brebis, ni le premier-né de la chèvre: ce sont des choses saintes. Tu répandras leur sang sur l'autel, et tu brûleras leur graisse: ce sera un sacrifice consumé par le feu, d'une agréable odeur à l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 18:15-17"
+        }
+      ]
+    }
+  }
+}

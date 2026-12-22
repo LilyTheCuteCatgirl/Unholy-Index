@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-10-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Flee idolatry.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 10:14",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 Therefore, my beloved, flee from idolatry.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Fuir l’idolâtrie.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 10:14",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 C'est pourquoi, mes bien-aimés, fuyez l'idolâtrie.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 10:14"
+        }
+      ]
+    }
+  }
+}

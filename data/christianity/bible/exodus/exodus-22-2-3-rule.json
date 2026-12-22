@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-2-3-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "The text distinguishes bloodguilt for striking a burglar at night or after sunrise and requires restitution for theft.",
+  "passages": [
+    {
+      "reference": "Exodus 22:2-3",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 If the thief is found breaking in, and is struck so that he dies, there shall be no guilt of bloodshed for him.\n3 If the sun has risen on him, he is guilty of bloodshed. He shall make restitution. If he has nothing, then he shall be sold for his theft.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte distingue la responsabilité de sang lorsque l’on frappe un voleur de nuit ou après le lever du soleil et impose la restitution du vol.",
+      "passages": [
+        {
+          "reference": "Exode 22:2-3",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Si le voleur est surpris dérobant avec effraction, et qu'il soit frappé et meure, on ne sera point coupable de meurtre envers lui;\n3 mais si le soleil est levé, on sera coupable de meurtre envers lui. Il fera restitution; s'il n'a rien, il sera vendu pour son vol;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:2-3"
+        }
+      ]
+    }
+  }
+}

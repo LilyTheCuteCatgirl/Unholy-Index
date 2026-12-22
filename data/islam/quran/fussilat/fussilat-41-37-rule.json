@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-fussilat-41-37-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not prostrate to the sun or moon; prostrate to Allah who created them.",
+  "passages": [
+    {
+      "reference": "Fussilat (41:37)",
+      "book": "Fussilat",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "And of His portents are the night and the day and the sun and the moon. Do not prostrate to the sun or the moon; but prostrate to Allah Who created them, if it is in truth Him Whom ye worship",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se prosterner devant le soleil ni la lune ; se prosterner devant Allah qui les a créés.",
+      "passages": [
+        {
+          "reference": "Les développés (41:37)",
+          "book": "Les développés",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Parmi Ses merveilles, sont la nuit et le jour, le soleil et la lune: ne vous prosternez ni devant le soleil, ni devant la lune, mais prosternez-vous devant Allah qui les a créés, si c'est Lui que vous adorez.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/41:37",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Fussilat (41:37)"
+        }
+      ]
+    }
+  }
+}

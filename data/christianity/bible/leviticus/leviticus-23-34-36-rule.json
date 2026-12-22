@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-23-34-36-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Celebrate the feast of booths for seven days, with holy assemblies and no ordinary work on the stated days.",
+  "passages": [
+    {
+      "reference": "Leviticus 23:34-36",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "34 “Speak to the children of Israel, and say, ‘On the fifteenth day of this seventh month is the feast of booths for seven days to the LORD.\n35 On the first day shall be a holy convocation. You shall do no regular work.\n36 Seven days you shall offer an offering made by fire to the LORD. On the eighth day shall be a holy convocation to you. You shall offer an offering made by fire to the LORD. It is a solemn assembly; you shall do no regular work.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Célébrer la fête des tabernacles pendant sept jours, avec des assemblées saintes et sans travail ordinaire les jours indiqués.",
+      "passages": [
+        {
+          "reference": "Lévitique 23:34-36",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "34 Parle aux enfants d'Israël, et dis: Le quinzième jour de ce septième mois, ce sera la fête des tabernacles en l'honneur de l'Eternel, pendant sept jours.\n35 Le premier jour, il y aura une sainte convocation: vous ne ferez aucune oeuvre servile.\n36 Pendant sept jours, vous offrirez à l'Eternel des sacrifices consumés par le feu. Le huitième jour, vous aurez une sainte convocation, et vous offrirez à l'Eternel des sacrifices consumés par le feu; ce sera une assemblée solennelle: vous ne ferez aucune oeuvre servile.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 23:34-36"
+        }
+      ]
+    }
+  }
+}

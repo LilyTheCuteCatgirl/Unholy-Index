@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-az-zukhruf-43-43-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Hold firmly to what has been revealed.",
+  "passages": [
+    {
+      "reference": "Az-Zukhruf (43:43)",
+      "book": "Az-Zukhruf",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "So hold thou fast to that which is inspired in thee. Lo! thou art on a right path",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "S’attacher fermement à ce qui a été révélé.",
+      "passages": [
+        {
+          "reference": "Ornement d’or (43:43)",
+          "book": "Ornement d’or",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Tiens fermement à ce qui t'a été révélé car tu es sur le droit chemin.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/43:43",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Az-Zukhruf (43:43)"
+        }
+      ]
+    }
+  }
+}

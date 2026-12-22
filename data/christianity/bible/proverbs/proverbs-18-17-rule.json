@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-18-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "The first person to plead a case seems right until the other examines it.",
+  "passages": [
+    {
+      "reference": "Proverbs 18:17",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 He who pleads his cause first seems right— until another comes and questions him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le premier qui plaide sa cause paraît juste jusqu’à ce que l’autre l’examine.",
+      "passages": [
+        {
+          "reference": "Proverbes 18:17",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Le premier qui parle dans sa cause paraît juste; Vient sa partie adverse, et on l'examine.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 18:17"
+        }
+      ]
+    }
+  }
+}

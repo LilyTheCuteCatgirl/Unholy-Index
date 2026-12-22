@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-12-20-25-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "Meat may be eaten when desired under the stated conditions, but blood must not be eaten.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 12:20-25",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "20 When the LORD your God enlarges your border, as he has promised you, and you say, “I want to eat meat,” because your soul desires to eat meat, you may eat meat, after all the desire of your soul.\n21 If the place which the LORD your God shall choose to put his name is too far from you, then you shall kill of your herd and of your flock, which the LORD has given you, as I have commanded you; and you may eat within your gates, after all the desire of your soul.\n22 Even as the gazelle and as the deer is eaten, so you shall eat of it. The unclean and the clean may eat of it alike.\n23 Only be sure that you don’t eat the blood; for the blood is the life. You shall not eat the life with the meat.\n24 You shall not eat it. You shall pour it out on the earth like water.\n25 You shall not eat it, that it may go well with you and with your children after you, when you do that which is right in the LORD’s eyes.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La viande peut être mangée selon le désir aux conditions indiquées, mais le sang ne doit pas être consommé.",
+      "passages": [
+        {
+          "reference": "Deutéronome 12:20-25",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "20 Lorsque l'Eternel, ton Dieu, aura élargi tes frontières, comme il te l'a promis, et que le désir de manger de la viande te fera dire: Je voudrais manger de la viande! tu pourras en manger, selon ton désir.\n21 Si le lieu que l'Eternel, ton Dieu, aura choisi pour y placer son nom est éloigné de toi, tu pourras tuer du gros et du menu bétail, comme je te l'ai prescrit, et tu pourras en manger dans tes portes selon ton désir.\n22 Tu en mangeras comme on mange de la gazelle et du cerf; celui qui sera impur, et celui qui sera pur en mangeront l'un et l'autre.\n23 Seulement, garde-toi de manger le sang, car le sang, c'est l'âme; et tu ne mangeras pas l'âme avec la chair.\n24 Tu ne le mangeras pas: tu le répandras sur la terre comme de l'eau.\n25 Tu ne le mangeras pas, afin que tu sois heureux, toi et tes enfants après toi, en faisant ce qui est droit aux yeux de l'Eternel.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 12:20-25"
+        }
+      ]
+    }
+  }
+}

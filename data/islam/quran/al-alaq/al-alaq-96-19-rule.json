@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-alaq-96-19-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not obey the person described; prostrate and draw near to Allah.",
+  "passages": [
+    {
+      "reference": "Al-Alaq (96:19)",
+      "book": "Al-Alaq",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Nay, Obey not thou him. But prostrate thyself, and draw near (unto Allah)",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas obéir à la personne décrite ; se prosterner et se rapprocher d’Allah.",
+      "passages": [
+        {
+          "reference": "L’adhérence (96:19)",
+          "book": "L’adhérence",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Non! Ne lui obéis pas; mais prosterne-toi et rapproche-toi.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/96:19",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Alaq (96:19)"
+        }
+      ]
+    }
+  }
+}

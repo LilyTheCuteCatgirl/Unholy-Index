@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-29-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "A fool vents all his anger, while a wise person restrains it.",
+  "passages": [
+    {
+      "reference": "Proverbs 29:11",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 A fool vents all of his anger, but a wise man brings himself under control.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’insensé manifeste toute sa colère, tandis que le sage la retient.",
+      "passages": [
+        {
+          "reference": "Proverbes 29:11",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 L'insensé met en dehors toute sa passion, Mais le sage la contient.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 29:11"
+        }
+      ]
+    }
+  }
+}

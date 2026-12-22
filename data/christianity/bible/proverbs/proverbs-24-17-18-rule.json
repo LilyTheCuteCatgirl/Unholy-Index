@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-24-17-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not rejoice or be glad when an enemy falls.",
+  "passages": [
+    {
+      "reference": "Proverbs 24:17-18",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "17 Don’t rejoice when your enemy falls. Don’t let your heart be glad when he is overthrown,\n18 lest the LORD see it, and it displease him, and he turn away his wrath from him.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas se réjouir ni avoir le cœur joyeux lorsque son ennemi tombe.",
+      "passages": [
+        {
+          "reference": "Proverbes 24:17-18",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "17 Ne te réjouis pas de la chute de ton ennemi, Et que ton coeur ne soit pas dans l'allégresse quand il chancelle,\n18 De peur que l'Eternel ne le voie, que cela ne lui déplaise, Et qu'il ne détourne de lui sa colère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 24:17-18"
+        }
+      ]
+    }
+  }
+}

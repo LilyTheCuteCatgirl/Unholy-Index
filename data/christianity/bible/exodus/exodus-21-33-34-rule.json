@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-21-33-34-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "A person who leaves a pit uncovered must compensate for an animal that falls into it.",
+  "passages": [
+    {
+      "reference": "Exodus 21:33-34",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "33 “If a man opens a pit, or if a man digs a pit and doesn’t cover it, and a bull or a donkey falls into it,\n34 the owner of the pit shall make it good. He shall give money to its owner, and the dead animal shall be his.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Celui qui laisse une citerne découverte doit dédommager la perte d’un animal qui y tombe.",
+      "passages": [
+        {
+          "reference": "Exode 21:33-34",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "33 Si un homme met à découvert une citerne, ou si un homme en creuse une et ne la couvre pas, et qu'il y tombe un boeuf ou un âne,\n34 le possesseur de la citerne paiera au maître la valeur de l'animal en argent, et aura pour lui l'animal mort.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 21:33-34"
+        }
+      ]
+    }
+  }
+}

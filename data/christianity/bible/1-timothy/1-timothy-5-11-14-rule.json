@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-timothy-5-11-14-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "not-recommended", "obligation"],
+  "description": "Younger widows are not to be enrolled; the passage expresses a preference that they marry, bear children and manage a household.",
+  "passages": [
+    {
+      "reference": "1 Timothy 5:11-14",
+      "book": "1 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "11 But refuse younger widows, for when they have grown wanton against Christ, they desire to marry,\n12 having condemnation, because they have rejected their first pledge.\n13 Besides, they also learn to be idle, going about from house to house. Not only idle, but also gossips and busybodies, saying things which they ought not.\n14 I desire therefore that the younger widows marry, bear children, rule the household, and give no occasion to the adversary for insulting.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les jeunes veuves ne doivent pas être inscrites ; le passage exprime le souhait qu’elles se marient, aient des enfants et dirigent leur maison.",
+      "passages": [
+        {
+          "reference": "1 Timothée 5:11-14",
+          "book": "1 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "11 Mais refuse les jeunes veuves; car, lorsque la volupté les détache du Christ, elles veulent se marier,\n12 et se rendent coupables en ce qu'elles violent leur premier engagement.\n13 Avec cela, étant oisives, elles apprennent à aller de maison en maison; et non seulement elles sont oisives, mais encore causeuses et intrigantes, disant ce qu'il ne faut pas dire.\n14 Je veux donc que les jeunes se marient, qu'elles aient des enfants, qu'elles dirigent leur maison, qu'elles ne donnent à l'adversaire aucune occasion de médire;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Timothy 5:11-14"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-ecclesiastes-7-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "not-recommended"],
+  "description": "Do not ask why former days were better, since the text calls this unwise.",
+  "passages": [
+    {
+      "reference": "Ecclesiastes 7:10",
+      "book": "Ecclesiastes",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "10 Don’t say, “Why were the former days better than these?” For you do not ask wisely about this.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Eccl.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas demander pourquoi les jours anciens étaient meilleurs, car le texte présente cela comme dépourvu de sagesse.",
+      "passages": [
+        {
+          "reference": "Ecclésiaste 7:10",
+          "book": "Ecclésiaste",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "10 Ne dis pas: D'où vient que les jours passés étaient meilleurs que ceux ci? Car ce n'est point par sagesse que tu demandes cela.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Eccl.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Ecclesiastes 7:10"
+        }
+      ]
+    }
+  }
+}

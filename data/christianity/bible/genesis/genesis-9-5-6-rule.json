@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-genesis-9-5-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "The text demands an accounting for human blood and prescribes blood for blood.",
+  "passages": [
+    {
+      "reference": "Genesis 9:5-6",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 I will surely require accounting for your life’s blood. At the hand of every animal I will require it. At the hand of man, even at the hand of every man’s brother, I will require the life of man.\n6 Whoever sheds man’s blood, his blood will be shed by man, for God made man in his own image.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte exige compte du sang humain et prescrit le sang pour le sang.",
+      "passages": [
+        {
+          "reference": "Genèse 9:5-6",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Sachez-le aussi, je redemanderai le sang de vos âmes, je le redemanderai à tout animal; et je redemanderai l'âme de l'homme à l'homme, à l'homme qui est son frère.\n6 Si quelqu'un verse le sang de l'homme, par l'homme son sang sera versé; car Dieu a fait l'homme à son image.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Genesis 9:5-6"
+        }
+      ]
+    }
+  }
+}

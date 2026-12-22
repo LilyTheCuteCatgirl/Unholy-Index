@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-2-corinthians-13-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Examine and test yourselves as to whether you are in the faith.",
+  "passages": [
+    {
+      "reference": "2 Corinthians 13:5",
+      "book": "2 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 Examine your own selves, whether you are in the faith. Test your own selves. Or don’t you know about your own selves, that Jesus Christ is in you?—unless indeed you are disqualified.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "S’examiner et s’éprouver soi-même pour savoir si l’on est dans la foi.",
+      "passages": [
+        {
+          "reference": "2 Corinthiens 13:5",
+          "book": "2 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Examinez-vous vous mêmes, pour savoir si vous êtes dans la foi; éprouvez-vous vous-mêmes. Ne reconnaissez-vous pas que Jésus-Christ est en vous? à moins peut-être que vous ne soyez réprouvés.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "2 Corinthians 13:5"
+        }
+      ]
+    }
+  }
+}

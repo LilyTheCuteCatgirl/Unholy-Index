@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-21-22-23-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not leave the body of an executed person on a tree overnight; bury it the same day.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 21:22-23",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 If a man has committed a sin worthy of death, and he is put to death, and you hang him on a tree,\n23 his body shall not remain all night on the tree, but you shall surely bury him the same day; for he who is hanged is accursed of God. Don’t defile your land which the LORD your God gives you for an inheritance.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas laisser toute la nuit sur le bois le corps d’une personne exécutée ; l’enterrer le jour même.",
+      "passages": [
+        {
+          "reference": "Deutéronome 21:22-23",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Si l'on fait mourir un homme qui a commis un crime digne de mort, et que tu l'aies pendu à un bois,\n23 son cadavre ne passera point la nuit sur le bois; mais tu l'enterreras le jour même, car celui qui est pendu est un objet de malédiction auprès de Dieu, et tu ne souilleras point le pays que l'Eternel, ton Dieu, te donne pour héritage.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 21:22-23"
+        }
+      ]
+    }
+  }
+}

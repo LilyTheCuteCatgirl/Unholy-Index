@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-18-26-29-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The Levites must offer a tenth of the tithes received, from the best portion.",
+  "passages": [
+    {
+      "reference": "Numbers 18:26-29",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "26 “Moreover you shall speak to the Levites, and tell them, ‘When you take of the children of Israel the tithe which I have given you from them for your inheritance, then you shall offer up a wave offering of it for the LORD, a tithe of the tithe.\n27 Your wave offering shall be credited to you, as though it were the grain of the threshing floor, and as the fullness of the wine press.\n28 Thus you also shall offer a wave offering to the LORD of all your tithes, which you receive of the children of Israel; and of it you shall give the LORD’s wave offering to Aaron the priest.\n29 Out of all your gifts, you shall offer every wave offering to the LORD, of all its best parts, even the holy part of it.’",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les Lévites doivent offrir un dixième des dîmes reçues, pris sur la meilleure partie.",
+      "passages": [
+        {
+          "reference": "Nombres 18:26-29",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "26 Tu parleras aux Lévites, et tu leur diras: Lorsque vous recevrez des enfants d'Israël la dîme que je vous donne de leur part comme votre possession, vous en prélèverez une offrande pour l'Eternel, une dîme de la dîme;\n27 et votre offrande vous sera comptée comme le blé qu'on prélève de l'aire et comme le moût qu'on prélève de la cuve.\n28 C'est ainsi que vous prélèverez une offrande pour l'Eternel sur toutes les dîmes que vous recevrez des enfants d'Israël, et vous donnerez au sacrificateur Aaron l'offrande que vous en aurez prélevée pour l'Eternel.\n29 Sur tous les dons qui vous seront faits, vous prélèverez toutes les offrandes pour l'Eternel; sur tout ce qu'il y aura de meilleur, vous prélèverez la portion consacrée.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 18:26-29"
+        }
+      ]
+    }
+  }
+}

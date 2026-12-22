@@ -9,6 +9,8 @@ const FR = {
   "Crowns of Absurdity": "Couronnes de l’absurdité",
   "Crown of Incoherence": "Couronne de l’incohérence",
   "Crowns of Incoherence": "Couronnes de l’incohérence",
+  "Crown of Useless Rules": "Couronne des règles inutiles",
+  "Crowns of Useless Rules": "Couronnes des règles inutiles",
   "Crowned passages only": "Passages couronnés uniquement",
   "Browse all passages": "Parcourir tous les passages",
   "Random passage": "Passage aléatoire",

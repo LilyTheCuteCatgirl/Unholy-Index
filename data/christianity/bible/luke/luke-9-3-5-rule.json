@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-9-3-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "The twelve are instructed to take none of the listed travel supplies and to shake off dust if not received.",
+  "passages": [
+    {
+      "reference": "Luke 9:3-5",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 He said to them, “Take nothing for your journey—no staffs, nor wallet, nor bread, nor money. Don’t have two tunics each.\n4 Into whatever house you enter, stay there, and depart from there.\n5 As many as don’t receive you, when you depart from that city, shake off even the dust from your feet for a testimony against them.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Il est demandé aux douze de ne prendre aucun des objets de voyage indiqués et de secouer la poussière s’ils ne sont pas reçus.",
+      "passages": [
+        {
+          "reference": "Luc 9:3-5",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Ne prenez rien pour le voyage, leur dit-il, ni bâton, ni sac, ni pain, ni argent, et n'ayez pas deux tuniques.\n4 Dans quelque maison que vous entriez, restez-y; et c'est de là que vous partirez.\n5 Et, si les gens ne vous reçoivent pas, sortez de cette ville, et secouez la poussière de vos pieds, en témoignage contre eux.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 9:3-5"
+        }
+      ]
+    }
+  }
+}

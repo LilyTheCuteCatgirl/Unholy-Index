@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-16-19-20-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Moses instructs the people not to keep manna until morning.",
+  "passages": [
+    {
+      "reference": "Exodus 16:19-20",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "19 Moses said to them, “Let no one leave of it until the morning.”\n20 Notwithstanding they didn’t listen to Moses, but some of them left of it until the morning, so it bred worms and became foul; and Moses was angry with them.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Moïse ordonne au peuple de ne pas conserver la manne jusqu’au matin.",
+      "passages": [
+        {
+          "reference": "Exode 16:19-20",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "19 Moïse leur dit: Que personne n'en laisse jusqu'au matin.\n20 Ils n'écoutèrent pas Moïse, et il y eut des gens qui en laissèrent jusqu'au matin; mais il s'y mit des vers, et cela devint infect. Moïse fut irrité contre ces gens.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 16:19-20"
+        }
+      ]
+    }
+  }
+}

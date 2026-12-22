@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-11-41-42-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Give alms and observe justice and the love of God without neglecting the other stated duties.",
+  "passages": [
+    {
+      "reference": "Luke 11:41-42",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "41 But give for gifts to the needy those things which are within, and behold, all things will be clean to you.\n42 But woe to you Pharisees! For you tithe mint and rue and every herb, but you bypass justice and God’s love. You ought to have done these, and not to have left the other undone.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Donner l’aumône et observer la justice et l’amour de Dieu sans négliger les autres devoirs indiqués.",
+      "passages": [
+        {
+          "reference": "Luc 11:41-42",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "41 Donnez plutôt en aumônes ce qui est dedans, et voici, toutes choses seront pures pour vous.\n42 Mais malheur à vous, pharisiens! parce que vous payez la dîme de la menthe, de la rue, et de toutes les herbes, et que vous négligez la justice et l'amour de Dieu: c'est là ce qu'il fallait pratiquer, sans omettre les autres choses.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 11:41-42"
+        }
+      ]
+    }
+  }
+}

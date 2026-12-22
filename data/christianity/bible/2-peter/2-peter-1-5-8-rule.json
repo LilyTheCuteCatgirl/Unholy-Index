@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-2-peter-1-5-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Add the listed virtues to faith, including knowledge, self-control, patience and love.",
+  "passages": [
+    {
+      "reference": "2 Peter 1:5-8",
+      "book": "2 Peter",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 Yes, and for this very cause adding on your part all diligence, in your faith supply moral excellence; and in moral excellence, knowledge;\n6 and in knowledge, self-control; and in self-control, perseverance; and in perseverance, godliness;\n7 and in godliness, brotherly affection; and in brotherly affection, love.\n8 For if these things are yours and abound, they make you to not be idle or unfruitful in the knowledge of our Lord Jesus Christ.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Pet.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Joindre à la foi les vertus énumérées, notamment la connaissance, la maîtrise de soi, la patience et l’amour.",
+      "passages": [
+        {
+          "reference": "2 Pierre 1:5-8",
+          "book": "2 Pierre",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 à cause de cela même, faites tous vos efforts pour joindre à votre foi la vertu, à la vertu la science,\n6 à la science la tempérance, à la tempérance la patience, à la patience la piété,\n7 à la piété l'amour fraternel, à l'amour fraternel la charité.\n8 Car si ces choses sont en vous, et y sont avec abondance, elles ne vous laisseront point oisifs ni stériles pour la connaissance de notre Seigneur Jésus-Christ.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Pet.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "2 Peter 1:5-8"
+        }
+      ]
+    }
+  }
+}

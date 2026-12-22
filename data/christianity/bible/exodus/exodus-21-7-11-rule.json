@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-21-7-11-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "The text specifies restrictions and rights when a daughter is sold as a female servant.",
+  "passages": [
+    {
+      "reference": "Exodus 21:7-11",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 “If a man sells his daughter to be a female servant, she shall not go out as the male servants do.\n8 If she doesn’t please her master, who has married her to himself, then he shall let her be redeemed. He shall have no right to sell her to a foreign people, since he has dealt deceitfully with her.\n9 If he marries her to his son, he shall deal with her as a daughter.\n10 If he takes another wife to himself, he shall not diminish her food, her clothing, and her marital rights.\n11 If he doesn’t do these three things for her, she may go free without paying any money.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte précise les restrictions et les droits lorsqu’une fille est vendue comme servante.",
+      "passages": [
+        {
+          "reference": "Exode 21:7-11",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 Si un homme vend sa fille pour être esclave, elle ne sortira point comme sortent les esclaves.\n8 Si elle déplaît à son maître, qui s'était proposé de la prendre pour femme, il facilitera son rachat; mais il n'aura pas le pouvoir de la vendre à des étrangers, après lui avoir été infidèle.\n9 S'il la destine à son fils, il agira envers elle selon le droit des filles.\n10 S'il prend une autre femme, il ne retranchera rien pour la première à la nourriture, au vêtement, et au droit conjugal.\n11 Et s'il ne fait pas pour elle ces trois choses, elle pourra sortir sans rien payer, sans donner de l'argent.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 21:7-11"
+        }
+      ]
+    }
+  }
+}

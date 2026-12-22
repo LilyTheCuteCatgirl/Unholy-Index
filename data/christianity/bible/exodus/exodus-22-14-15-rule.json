@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-14-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "Compensate for damage to a borrowed animal when its owner is absent; the stated exceptions apply.",
+  "passages": [
+    {
+      "reference": "Exodus 22:14-15",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 “If a man borrows anything of his neighbor’s, and it is injured, or dies, its owner not being with it, he shall surely make restitution.\n15 If its owner is with it, he shall not make it good. If it is a leased thing, it came for its lease.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dédommager la perte d’un animal emprunté lorsque son propriétaire est absent ; les exceptions précisées s’appliquent.",
+      "passages": [
+        {
+          "reference": "Exode 22:14-15",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Si un homme emprunte à un autre un animal, et que l'animal se casse un membre ou qu'il meure, en l'absence de son maître, il y aura lieu à restitution.\n15 Si le maître est présent, il n'y aura pas lieu à restitution. Si l'animal a été loué, le prix du louage suffira.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:14-15"
+        }
+      ]
+    }
+  }
+}

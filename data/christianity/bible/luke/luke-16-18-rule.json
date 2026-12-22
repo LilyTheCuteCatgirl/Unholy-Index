@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-luke-16-18-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Divorcing one's wife and marrying another, or marrying a divorced woman, is described as adultery.",
+  "passages": [
+    {
+      "reference": "Luke 16:18",
+      "book": "Luke",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18 “Everyone who divorces his wife and marries another commits adultery. He who marries one who is divorced from a husband commits adultery.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Luke.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Répudier sa femme et en épouser une autre, ou épouser une femme répudiée, est présenté comme un adultère.",
+      "passages": [
+        {
+          "reference": "Luc 16:18",
+          "book": "Luc",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18 Quiconque répudie sa femme et en épouse une autre commet un adultère, et quiconque épouse une femme répudiée par son mari commet un adultère.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Luke.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Luke 16:18"
+        }
+      ]
+    }
+  }
+}

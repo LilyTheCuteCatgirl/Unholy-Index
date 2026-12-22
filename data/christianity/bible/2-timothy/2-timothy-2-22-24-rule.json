@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-2-timothy-2-22-24-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Flee youthful lusts, pursue righteousness, love and peace, and avoid foolish disputes.",
+  "passages": [
+    {
+      "reference": "2 Timothy 2:22-24",
+      "book": "2 Timothy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 Flee from youthful lusts; but pursue righteousness, faith, love, and peace with those who call on the Lord out of a pure heart.\n23 But refuse foolish and ignorant questionings, knowing that they generate strife.\n24 The Lord’s servant must not quarrel, but be gentle toward all, able to teach, patient,",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/2Tim.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Fuir les passions de la jeunesse, rechercher la justice, l’amour et la paix et éviter les discussions insensées.",
+      "passages": [
+        {
+          "reference": "2 Timothée 2:22-24",
+          "book": "2 Timothée",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Fuis les passions de la jeunesse, et recherche la justice, la foi, la charité, la paix, avec ceux qui invoquent le Seigneur d'un coeur pur.\n23 Repousse les discussions folles et inutiles, sachant qu'elles font naître des querelles.\n24 Or, il ne faut pas qu'un serviteur du Seigneur ait des querelles; il doit, au contraire, avoir de la condescendance pour tous, être propre à enseigner, doué de patience;",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/2Tim.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "2 Timothy 2:22-24"
+        }
+      ]
+    }
+  }
+}

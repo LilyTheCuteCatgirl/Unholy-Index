@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-12-3-5-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "Each household is to take a specified unblemished year-old animal for Passover; small households may share with a neighbor.",
+  "passages": [
+    {
+      "reference": "Exodus 12:3-5",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "3 Speak to all the congregation of Israel, saying, ‘On the tenth day of this month, they shall take to them every man a lamb, according to their fathers’ houses, a lamb for a household;\n4 and if the household is too little for a lamb, then he and his neighbor next to his house shall take one according to the number of the souls. You shall make your count for the lamb according to what everyone can eat.\n5 Your lamb shall be without defect, a male a year old. You shall take it from the sheep or from the goats.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Chaque maison doit prendre un animal d’un an sans défaut pour la Pâque ; les petites maisons peuvent le partager avec un voisin.",
+      "passages": [
+        {
+          "reference": "Exode 12:3-5",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "3 Parlez à toute l'assemblée d'Israël, et dites: Le dixième jour de ce mois, on prendra un agneau pour chaque famille, un agneau pour chaque maison.\n4 Si la maison est trop peu nombreuse pour un agneau, on le prendra avec son plus proche voisin, selon le nombre des personnes; vous compterez pour cet agneau d'après ce que chacun peut manger.\n5 Ce sera un agneau sans défaut, mâle, âgé d'un an; vous pourrez prendre un agneau ou un chevreau.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 12:3-5"
+        }
+      ]
+    }
+  }
+}

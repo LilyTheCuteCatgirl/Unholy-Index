@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-15-29-31-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Use the same rule for unintentional wrongdoing by natives and foreigners; deliberate defiance is assigned the stated penalty.",
+  "passages": [
+    {
+      "reference": "Numbers 15:29-31",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "29 You shall have one law for him who does anything unwittingly, for him who is native-born among the children of Israel, and for the stranger who lives as a foreigner among them.\n30 “‘But the soul who does anything with a high hand, whether he is native-born or a foreigner, blasphemes the LORD. That soul shall be cut off from among his people.\n31 Because he has despised the LORD’s word, and has broken his commandment, that soul shall be utterly cut off. His iniquity shall be on him.’”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Appliquer la même règle aux fautes involontaires de l’indigène et de l’étranger ; la transgression délibérée entraîne la peine précisée.",
+      "passages": [
+        {
+          "reference": "Nombres 15:29-31",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "29 Pour l'indigène parmi les enfants d'Israël et pour l'étranger en séjour au milieu d'eux, il y aura pour vous une même loi, quand on péchera involontairement.\n30 Mais si quelqu'un, indigène ou étranger, agit la main levée, il outrage l'Eternel; celui-là sera retranché du milieu de son peuple.\n31 Il a méprisé la parole de l'Eternel, et il a violé son commandement: celui-là sera retranché, il portera la peine de son iniquité.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 15:29-31"
+        }
+      ]
+    }
+  }
+}

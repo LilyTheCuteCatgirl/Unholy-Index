@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-7-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["permission"],
+  "description": "A person called while enslaved is told not to be troubled by it and may use the opportunity for freedom if available.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 7:21",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 Were you called being a bondservant? Don’t let that bother you, but if you get an opportunity to become free, use it.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Celui qui a été appelé en étant esclave ne doit pas s’en inquiéter et peut profiter de la possibilité de devenir libre.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 7:21",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 As-tu été appelé étant esclave, ne t'en inquiète pas; mais si tu peux devenir libre, profites-en plutôt.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 7:21"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-16-21-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not plant an Asherah beside the altar or set up a sacred pillar.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 16:21-22",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "21 You shall not plant for yourselves an Asherah of any kind of tree beside the LORD your God’s altar, which you shall make for yourselves.\n22 Neither shall you set yourself up a sacred stone which the LORD your God hates.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas planter d’idole auprès de l’autel ni ériger de statue sacrée.",
+      "passages": [
+        {
+          "reference": "Deutéronome 16:21-22",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "21 Tu ne fixeras aucune idole de bois à côté de l'autel que tu élèveras à l'Eternel, ton Dieu.\n22 Tu ne dresseras point des statues, qui sont en aversion à l'Eternel, ton Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 16:21-22"
+        }
+      ]
+    }
+  }
+}

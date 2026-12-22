@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-6-9-12-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "A Nazirite accidentally defiled by a corpse must observe the specified purification and restart the vow.",
+  "passages": [
+    {
+      "reference": "Numbers 6:9-12",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "9 “‘If any man dies very suddenly beside him, and he defiles the head of his separation, then he shall shave his head in the day of his cleansing. On the seventh day he shall shave it.\n10 On the eighth day he shall bring two turtledoves or two young pigeons to the priest, to the door of the Tent of Meeting.\n11 The priest shall offer one for a sin offering, and the other for a burnt offering, and make atonement for him, because he sinned by reason of the dead, and shall make his head holy that same day.\n12 He shall separate to the LORD the days of his separation, and shall bring a male lamb a year old for a trespass offering; but the former days shall be void, because his separation was defiled.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Un naziréen rendu impur par un mort accidentellement doit observer la purification prescrite et recommencer son vœu.",
+      "passages": [
+        {
+          "reference": "Nombres 6:9-12",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "9 Si quelqu'un meurt subitement près de lui, et que sa tête consacrée devienne ainsi souillée, il se rasera la tête le jour de sa purification, il se la rasera le septième jour.\n10 Le huitième jour, il apportera au sacrificateur deux tourterelles ou deux jeunes pigeons, à l'entrée de la tente d'assignation.\n11 Le sacrificateur sacrifiera l'un comme victime expiatoire, et l'autre comme holocauste, et il fera pour lui l'expiation de son péché à l'occasion du mort. Le naziréen sanctifiera ainsi sa tête ce jour-là\n12 Il consacrera de nouveau à l'Eternel les jours de son naziréat, et il offrira un agneau d'un an en sacrifice de culpabilité; les jours précédents ne seront point comptés, parce que son naziréat a été souillé.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 6:9-12"
+        }
+      ]
+    }
+  }
+}

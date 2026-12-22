@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-hijr-15-98-99-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Glorify the Lord, prostrate and worship him until certainty comes.",
+  "passages": [
+    {
+      "reference": "Al-Hijr (15:98-99)",
+      "book": "Al-Hijr",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "98 But hymn the praise of thy Lord, and be of those who make prostration (unto Him)\n99 And serve thy Lord till the Inevitable cometh unto thee",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Glorifier le Seigneur, se prosterner et L’adorer jusqu’à ce que vienne la certitude.",
+      "passages": [
+        {
+          "reference": "Hedjr (15:98-99)",
+          "book": "Hedjr",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "98 Glorifie donc Ton Seigneur par Sa louange et sois de ceux qui se prosternent;\n99 et adore ton Seigneur jusqu'à ce que te vienne la certitude (la mort).",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/15:98",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Hijr (15:98-99)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-psalms-50-14-15-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Offer thanksgiving, pay vows and call upon God in trouble.",
+  "passages": [
+    {
+      "reference": "Psalms 50:14-15",
+      "book": "Psalms",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "14 Offer to God the sacrifice of thanksgiving. Pay your vows to the Most High.\n15 Call on me in the day of trouble. I will deliver you, and you will honor me.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Ps.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Offrir des actions de grâces, accomplir ses vœux et invoquer Dieu dans la détresse.",
+      "passages": [
+        {
+          "reference": "Psaumes 50:14-15",
+          "book": "Psaumes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "14 Offre pour sacrifice à Dieu des actions de grâces, Et accomplis tes voeux envers le Très-Haut.\n15 Et invoque-moi au jour de la détresse; Je te délivrerai, et tu me glorifieras.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Ps.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Psalms 50:14-15"
+        }
+      ]
+    }
+  }
+}

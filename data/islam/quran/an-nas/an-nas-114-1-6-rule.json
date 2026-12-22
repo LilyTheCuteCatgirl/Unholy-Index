@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-an-nas-114-1-6-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Seek refuge in the Lord of mankind from the evil of the withdrawing whisperer.",
+  "passages": [
+    {
+      "reference": "An-Nas (114:1-6)",
+      "book": "An-Nas",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "1 Say: I seek refuge in the Lord of mankind\n2 The King of mankind\n3 The god of mankind\n4 From the evil of the sneaking whisperer\n5 Who whispereth in the hearts of mankind\n6 Of the jinn and of mankind",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Chercher refuge auprès du Seigneur des hommes contre le mal du mauvais conseiller furtif.",
+      "passages": [
+        {
+          "reference": "Les hommes (114:1-6)",
+          "book": "Les hommes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "1 Dis: «Je cherche protection auprès du Seigneur des hommes.\n2 Le Souverain des hommes,\n3 Dieu des hommes,\n4 contre le mal du mauvais conseiller, furtif,\n5 qui souffle le mal dans les poitrines des hommes,\n6 qu'il (le conseiller) soit un djinn, ou un être humain».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/114:1",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "An-Nas (114:1-6)"
+        }
+      ]
+    }
+  }
+}

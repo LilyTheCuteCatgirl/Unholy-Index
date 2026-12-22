@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-malachi-3-8-10-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Bring the full tithe into the storehouse.",
+  "passages": [
+    {
+      "reference": "Malachi 3:8-10",
+      "book": "Malachi",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 Will a man rob God? Yet you rob me! But you say, ‘How have we robbed you?’ In tithes and offerings.\n9 You are cursed with the curse; for you rob me, even this whole nation.\n10 Bring the whole tithe into the storehouse, that there may be food in my house, and test me now in this,” says the LORD of Armies, “if I will not open you the windows of heaven, and pour you out a blessing, that there will not be enough room for.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Mal.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Apporter la totalité de la dîme dans la maison du trésor.",
+      "passages": [
+        {
+          "reference": "Malachie 3:8-10",
+          "book": "Malachie",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Un homme trompe-t-il Dieu? Car vous me trompez, Et vous dites: En quoi t'avons-nous trompé? Dans les dîmes et les offrandes.\n9 Vous êtes frappés par la malédiction, Et vous me trompez, La nation tout entière!\n10 Apportez à la maison du trésor toutes les dîmes, Afin qu'il y ait de la nourriture dans ma maison; Mettez-moi de la sorte à l'épreuve, Dit l'Eternel des armées. Et vous verrez si je n'ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Mal.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Malachi 3:8-10"
+        }
+      ]
+    }
+  }
+}

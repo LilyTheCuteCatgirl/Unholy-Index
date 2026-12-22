@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-munafiqun-63-10-11-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Spend from the provisions given before death comes.",
+  "passages": [
+    {
+      "reference": "Al-Munafiqun (63:10-11)",
+      "book": "Al-Munafiqun",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "10 And spend of that wherewith We have provided you before death cometh unto one of you and he saith: My Lord! If only thou wouldst reprieve me for a little while, then I would give alms and be among the righteous\n11 But Allah reprieveth no soul when its term cometh, and Allah is Informed of what ye do",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dépenser de ce qui a été accordé avant que ne vienne la mort.",
+      "passages": [
+        {
+          "reference": "Les hypocrites (63:10-11)",
+          "book": "Les hypocrites",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "10 Et dépensez de ce que Nous vous avons octroyé avant que la mort ne vienne à l'un de vous et qu'il dise alors: «Seigneur! si seulement Tu m'accordais un court délai: je ferais l'aumône et serais parmi les gens de bien».\n11 Allah cependant n'accorde jamais de délai à une âme dont le terme est arrivé. Et Allah est Parfaitement Connaisseur de ce que vous faites.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/63:10",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Munafiqun (63:10-11)"
+        }
+      ]
+    }
+  }
+}

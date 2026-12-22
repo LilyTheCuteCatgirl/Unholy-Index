@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-19-16-19-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "The text prescribes purification for those who touch a corpse, bones or a grave.",
+  "passages": [
+    {
+      "reference": "Numbers 19:16-19",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 “Whoever in the open field touches one who is slain with a sword, or a dead body, or a bone of a man, or a grave, shall be unclean seven days.\n17 “For the unclean, they shall take of the ashes of the burning of the sin offering; and running water shall be poured on them in a vessel.\n18 A clean person shall take hyssop, dip it in the water, and sprinkle it on the tent, on all the vessels, on the persons who were there, and on him who touched the bone, or the slain, or the dead, or the grave.\n19 The clean person shall sprinkle on the unclean on the third day, and on the seventh day. On the seventh day, he shall purify him. He shall wash his clothes and bathe himself in water, and shall be clean at evening.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Le texte prescrit une purification pour ceux qui touchent un cadavre, des ossements ou un tombeau.",
+      "passages": [
+        {
+          "reference": "Nombres 19:16-19",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 Quiconque touchera, dans les champs, un homme tué par l'épée, ou un mort, ou des ossements humains, ou un sépulcre, sera impur pendant sept jours.\n17 On prendra, pour celui qui est impur, de la cendre de la victime expiatoire qui a été brûlée, et on mettra dessus de l'eau vive dans un vase.\n18 Un homme pur prendra de l'hysope, et la trempera dans l'eau; puis il en fera l'aspersion sur la tente, sur tous les ustensiles, sur les personnes qui sont là, sur celui qui a touché des ossements, ou un homme tué, ou un mort, ou un sépulcre.\n19 Celui qui est pur fera l'aspersion sur celui qui est impur, le troisième jour et le septième jour, et il le purifiera le septième jour. Il lavera ses vêtements, et se lavera dans l'eau; et le soir, il sera pur.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 19:16-19"
+        }
+      ]
+    }
+  }
+}

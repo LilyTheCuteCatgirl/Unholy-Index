@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-james-1-5-6-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "If lacking wisdom, ask God in faith without doubting.",
+  "passages": [
+    {
+      "reference": "James 1:5-6",
+      "book": "James",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.\n6 But let him ask in faith, without any doubting, for he who doubts is like a wave of the sea, driven by the wind and tossed.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Jas.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Si l’on manque de sagesse, la demander à Dieu avec foi sans douter.",
+      "passages": [
+        {
+          "reference": "Jacques 1:5-6",
+          "book": "Jacques",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Si quelqu'un d'entre vous manque de sagesse, qu'il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée.\n6 Mais qu'il la demande avec foi, sans douter; car celui qui doute est semblable au flot de la mer, agité par le vent et poussé de côté et d'autre.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Jas.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "James 1:5-6"
+        }
+      ]
+    }
+  }
+}

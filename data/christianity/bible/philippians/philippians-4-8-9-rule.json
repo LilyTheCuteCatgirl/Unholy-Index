@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-philippians-4-8-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Think on the listed virtuous things and practice what was learned.",
+  "passages": [
+    {
+      "reference": "Philippians 4:8-9",
+      "book": "Philippians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "8 Finally, brothers, whatever things are true, whatever things are honorable, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report: if there is any virtue and if there is anything worthy of praise, think about these things.\n9 Do the things which you learned, received, heard, and saw in me, and the God of peace will be with you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Phil.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Penser aux choses vertueuses énumérées et pratiquer ce qui a été appris.",
+      "passages": [
+        {
+          "reference": "Philippiens 4:8-9",
+          "book": "Philippiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "8 Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées.\n9 Ce que vous avez appris, reçu et entendu de moi, et ce que vous avez vu en moi, pratiquez-le. Et le Dieu de paix sera avec vous.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Phil.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Philippians 4:8-9"
+        }
+      ]
+    }
+  }
+}

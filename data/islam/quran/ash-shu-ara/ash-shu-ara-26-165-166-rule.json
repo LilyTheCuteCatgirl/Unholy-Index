@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ash-shu-ara-26-165-166-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "The conduct of the people addressed, approaching men and leaving their created wives, is condemned.",
+  "passages": [
+    {
+      "reference": "Ash-Shu'ara (26:165-166)",
+      "book": "Ash-Shu'ara",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "165 What! Of all creatures do ye come unto the males\n166 And leave the wives your Lord created for you? Nay, but ye are froward folk",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "La conduite du peuple interpellé, qui s’approche des hommes et délaisse les épouses créées pour lui, est condamnée.",
+      "passages": [
+        {
+          "reference": "Les poètes (26:165-166)",
+          "book": "Les poètes",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "165 Accomplissez-vous l'acte charnel avec les mâles de ce monde?\n166 Et délaissez-vous les épouses que votre Seigneur a créées pour vous? Mais vous n'êtes que des gens transgresseurs».",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/26:165",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ash-Shu'ara (26:165-166)"
+        }
+      ]
+    }
+  }
+}

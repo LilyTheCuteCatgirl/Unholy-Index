@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-deuteronomy-16-1-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Observe Passover as prescribed, eat unleavened bread and do no work on the stated assembly day.",
+  "passages": [
+    {
+      "reference": "Deuteronomy 16:1-8",
+      "book": "Deuteronomy",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Observe the month of Abib, and keep the Passover to the LORD your God; for in the month of Abib the LORD your God brought you out of Egypt by night.\n2 You shall sacrifice the Passover to the LORD your God, of the flock and the herd, in the place which the LORD shall choose to cause his name to dwell there.\n3 You shall eat no leavened bread with it. You shall eat unleavened bread with it seven days, even the bread of affliction (for you came out of the land of Egypt in haste) that you may remember the day when you came out of the land of Egypt all the days of your life.\n4 No yeast shall be seen with you in all your borders seven days; neither shall any of the meat, which you sacrifice the first day at evening, remain all night until the morning.\n5 You may not sacrifice the Passover within any of your gates which the LORD your God gives you;\n6 but at the place which the LORD your God shall choose to cause his name to dwell in, there you shall sacrifice the Passover at evening, at the going down of the sun, at the season that you came out of Egypt.\n7 You shall roast and eat it in the place which the LORD your God chooses. In the morning you shall return to your tents.\n8 Six days you shall eat unleavened bread. On the seventh day shall be a solemn assembly to the LORD your God. You shall do no work.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Deut.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Observer la Pâque selon la prescription, manger des pains sans levain et ne faire aucun ouvrage le jour d’assemblée indiqué.",
+      "passages": [
+        {
+          "reference": "Deutéronome 16:1-8",
+          "book": "Deutéronome",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Observe le mois des épis, et célèbre la Pâque en l'honneur de l'Eternel, ton Dieu; car c'est dans le mois des épis que l'Eternel, ton Dieu, t'a fait sortir d'Egypte, pendant la nuit.\n2 Tu sacrifieras la Pâque à l'Eternel, ton Dieu, tes victimes de menu et de gros bétail, dans le lieu que l'Eternel choisira pour y faire résider son nom.\n3 Pendant la fête, tu ne mangeras pas du pain levé, mais tu mangeras sept jours des pains sans levain, du pain d'affliction, car c'est avec précipitation que tu es sorti du pays d'Egypte: il en sera ainsi, afin que tu te souviennes toute ta vie du jour où tu es sorti du pays d'Egypte.\n4 On ne verra point chez toi de levain, dans toute l'étendue de ton pays, pendant sept jours; et aucune partie des victimes que tu sacrifieras le soir du premier jour ne sera gardée pendant la nuit jusqu'au matin.\n5 Tu ne pourras point sacrifier la Pâque dans l'un quelconque des lieux que l'Eternel, ton Dieu, te donne pour demeure;\n6 mais c'est dans le lieu que choisira l'Eternel, ton Dieu, pour y faire résider son nom, que tu sacrifieras la Pâque, le soir, au coucher du soleil, à l'époque de ta sortie d'Egypte.\n7 Tu feras cuire la victime, et tu la mangeras dans le lieu que choisira l'Eternel, ton Dieu. Et le matin, tu pourras t'en retourner et t'en aller vers tes tentes.\n8 Pendant six jours, tu mangeras des pains sans levain; et le septième jour, il y aura une assemblée solennelle en l'honneur de l'Eternel, ton Dieu: tu ne feras aucun ouvrage.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Deut.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Deuteronomy 16:1-8"
+        }
+      ]
+    }
+  }
+}

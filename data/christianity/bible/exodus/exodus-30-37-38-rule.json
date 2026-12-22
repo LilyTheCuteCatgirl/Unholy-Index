@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-30-37-38-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition"],
+  "description": "Do not make incense of the prescribed sacred composition for personal enjoyment.",
+  "passages": [
+    {
+      "reference": "Exodus 30:37-38",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "37 You shall not make this incense, according to its composition, for yourselves: it shall be to you holy for the LORD.\n38 Whoever shall make any like that, to smell of it, he shall be cut off from his people.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas fabriquer du parfum de la composition sacrée prescrite pour son usage personnel.",
+      "passages": [
+        {
+          "reference": "Exode 30:37-38",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "37 Vous ne ferez point pour vous de parfum semblable, dans les mêmes proportions; vous le regarderez comme saint, et réservé pour l'Eternel.\n38 Quiconque en fera de semblable, pour le sentir, sera retranché de son peuple.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 30:37-38"
+        }
+      ]
+    }
+  }
+}

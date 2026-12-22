@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-muhammad-47-33-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition", "obligation"],
+  "description": "Obey Allah and the Messenger and do not nullify one's works.",
+  "passages": [
+    {
+      "reference": "Muhammad (47:33)",
+      "book": "Muhammad",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "O ye who believe! Obey Allah and obey the messenger, and render not your actions vain",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Obéir à Allah et au Messager et ne pas rendre vaines ses œuvres.",
+      "passages": [
+        {
+          "reference": "Mohammed (47:33)",
+          "book": "Mohammed",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "O vous qui avez cru ! Obéissez à Allah, obéissez au Messager, et ne rendez pas vaines vos œuvres.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/47:33",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Muhammad (47:33)"
+        }
+      ]
+    }
+  }
+}

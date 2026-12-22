@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-25-29-31-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation", "permission"],
+  "description": "A house in a walled city may be redeemed within one year; houses in unwalled villages follow the stated land rules.",
+  "passages": [
+    {
+      "reference": "Leviticus 25:29-31",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "29 “‘If a man sells a dwelling house in a walled city, then he may redeem it within a whole year after it has been sold. For a full year he shall have the right of redemption.\n30 If it isn’t redeemed within the space of a full year, then the house that is in the walled city shall be made sure in perpetuity to him who bought it, throughout his generations. It shall not be released in the Jubilee.\n31 But the houses of the villages which have no wall around them shall be accounted for with the fields of the country: they may be redeemed, and they shall be released in the Jubilee.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Une maison dans une ville murée peut être rachetée dans l’année ; les maisons des villages sans murailles suivent les règles foncières indiquées.",
+      "passages": [
+        {
+          "reference": "Lévitique 25:29-31",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "29 Si un homme vend une maison d'habitation dans une ville entourée de murs, il aura le droit de rachat jusqu'à l'accomplissement d'une année depuis la vente; son droit de rachat durera un an.\n30 Mais si cette maison située dans une ville entourée de murs n'est pas rachetée avant l'accomplissement d'une année entière, elle restera à perpétuité à l'acquéreur et à ses descendants; il n'en sortira point au jubilé.\n31 Les maisons des villages non entourés de murs seront considérées comme des fonds de terre; elles pourront être rachetées, et l'acquéreur en sortira au jubilé.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 25:29-31"
+        }
+      ]
+    }
+  }
+}

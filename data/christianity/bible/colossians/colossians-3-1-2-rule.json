@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-colossians-3-1-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Seek the things above and set one's mind on them rather than earthly things.",
+  "passages": [
+    {
+      "reference": "Colossians 3:1-2",
+      "book": "Colossians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 If then you were raised together with Christ, seek the things that are above, where Christ is, seated on the right hand of God.\n2 Set your mind on the things that are above, not on the things that are on the earth.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Col.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Rechercher les choses d’en haut et y attacher sa pensée plutôt qu’aux choses terrestres.",
+      "passages": [
+        {
+          "reference": "Colossiens 3:1-2",
+          "book": "Colossiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Si donc vous êtes ressuscités avec Christ, cherchez les choses d'en haut, où Christ est assis à la droite de Dieu.\n2 Affectionnez-vous aux choses d'en haut, et non à celles qui sont sur la terre.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Col.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Colossians 3:1-2"
+        }
+      ]
+    }
+  }
+}

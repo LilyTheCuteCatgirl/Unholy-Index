@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-corinthians-16-1-2-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Set aside a collection for the saints on the first day of each week according to prosperity.",
+  "passages": [
+    {
+      "reference": "1 Corinthians 16:1-2",
+      "book": "1 Corinthians",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "1 Now concerning the collection for the saints: as I commanded the assemblies of Galatia, you do likewise.\n2 On the first day of every week, let each one of you save as he may prosper, that no collections are made when I come.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Cor.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Mettre de côté une collecte pour les saints le premier jour de chaque semaine selon sa prospérité.",
+      "passages": [
+        {
+          "reference": "1 Corinthiens 16:1-2",
+          "book": "1 Corinthiens",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "1 Pour ce qui concerne la collecte en faveur des saints, agissez, vous aussi, comme je l'ai ordonné aux Eglises de la Galatie.\n2 Que chacun de vous, le premier jour de la semaine, mette à part chez lui ce qu'il pourra, selon sa prospérité, afin qu'on n'attende pas mon arrivée pour recueillir les dons.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Cor.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Corinthians 16:1-2"
+        }
+      ]
+    }
+  }
+}

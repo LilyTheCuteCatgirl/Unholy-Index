@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-genesis-2-16-17-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "permission"],
+  "description": "The man may eat from the garden's trees except the tree of the knowledge of good and evil.",
+  "passages": [
+    {
+      "reference": "Genesis 2:16-17",
+      "book": "Genesis",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "16 The LORD God commanded the man, saying, “You may freely eat of every tree of the garden;\n17 but you shall not eat of the tree of the knowledge of good and evil; for in the day that you eat of it, you will surely die.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Gen.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’homme peut manger des arbres du jardin sauf de l’arbre de la connaissance du bien et du mal.",
+      "passages": [
+        {
+          "reference": "Genèse 2:16-17",
+          "book": "Genèse",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "16 L'Eternel Dieu donna cet ordre à l'homme: Tu pourras manger de tous les arbres du jardin;\n17 mais tu ne mangeras pas de l'arbre de la connaissance du bien et du mal, car le jour où tu en mangeras, tu mourras.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Gen.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Genesis 2:16-17"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-19-5-8-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Eat the peace offering within the stated time and burn what remains on the third day; eating it on the third day is forbidden.",
+  "passages": [
+    {
+      "reference": "Leviticus 19:5-8",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "5 “‘When you offer a sacrifice of peace offerings to the LORD, you shall offer it so that you may be accepted.\n6 It shall be eaten the same day you offer it, and on the next day. If anything remains until the third day, it shall be burned with fire.\n7 If it is eaten at all on the third day, it is an abomination. It will not be accepted;\n8 but everyone who eats it shall bear his iniquity, because he has profaned the holy thing of the LORD, and that soul shall be cut off from his people.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Manger le sacrifice d’actions de grâces dans le délai indiqué et brûler ce qui reste le troisième jour ; en manger le troisième jour est interdit.",
+      "passages": [
+        {
+          "reference": "Lévitique 19:5-8",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "5 Quand vous offrirez à l'Eternel un sacrifice d'actions de grâces, vous l'offrirez en sorte qu'il soit agréé.\n6 La victime sera mangée le jour où vous la sacrifierez, ou le lendemain; ce qui restera jusqu'au troisième jour sera brûlé au feu.\n7 Si l'on en mange le troisième jour, ce sera une chose infecte: le sacrifice ne sera point agréé.\n8 Celui qui en mangera portera la peine de son péché, car il profane ce qui est consacré à l'Eternel: cette personne-là sera retranchée de son peuple.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 19:5-8"
+        }
+      ]
+    }
+  }
+}

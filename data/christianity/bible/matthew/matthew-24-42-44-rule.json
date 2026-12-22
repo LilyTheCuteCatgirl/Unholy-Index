@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-matthew-24-42-44-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Keep watch and be ready because the hour is unknown.",
+  "passages": [
+    {
+      "reference": "Matthew 24:42-44",
+      "book": "Matthew",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "42 Watch therefore, for you don’t know in what hour your Lord comes.\n43 But know this, that if the master of the house had known in what watch of the night the thief was coming, he would have watched, and would not have allowed his house to be broken into.\n44 Therefore also be ready, for in an hour that you don’t expect, the Son of Man will come.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Matt.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Veiller et être prêt parce que l’heure est inconnue.",
+      "passages": [
+        {
+          "reference": "Matthieu 24:42-44",
+          "book": "Matthieu",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "42 Veillez donc, puisque vous ne savez pas quel jour votre Seigneur viendra.\n43 Sachez-le bien, si le maître de la maison savait à quelle veille de la nuit le voleur doit venir, il veillerait et ne laisserait pas percer sa maison.\n44 C'est pourquoi, vous aussi, tenez-vous prêts, car le Fils de l'homme viendra à l'heure où vous n'y penserez pas.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Matt.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Matthew 24:42-44"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-30-18-21-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Aaron and his sons must wash hands and feet at the basin before entering or serving at the altar.",
+  "passages": [
+    {
+      "reference": "Exodus 30:18-21",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "18 “You shall also make a basin of bronze, and its base of bronze, in which to wash. You shall put it between the Tent of Meeting and the altar, and you shall put water in it.\n19 Aaron and his sons shall wash their hands and their feet in it.\n20 When they go into the Tent of Meeting, they shall wash with water, that they don’t die; or when they come near to the altar to minister, to burn an offering made by fire to the LORD.\n21 So they shall wash their hands and their feet, that they not die. This shall be a statute forever to them, even to him and to his descendants throughout their generations.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Aaron et ses fils doivent laver leurs mains et leurs pieds à la cuve avant d’entrer ou de servir à l’autel.",
+      "passages": [
+        {
+          "reference": "Exode 30:18-21",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "18 Tu feras une cuve d'airain, avec sa base d'airain, pour les ablutions; tu la placeras entre la tente d'assignation et l'autel, et tu y mettras de l'eau,\n19 avec laquelle Aaron et ses fils se laveront les mains et les pieds.\n20 Lorsqu'ils entreront dans la tente d'assignation, ils se laveront avec cette eau, afin qu'ils ne meurent point; et aussi lorsqu'ils s'approcheront de l'autel, pour faire le service et pour offrir des sacrifices à l'Eternel.\n21 Ils se laveront les mains et les pieds, afin qu'ils ne meurent point. Ce sera une loi perpétuelle pour Aaron, pour ses fils et pour leurs descendants.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 30:18-21"
+        }
+      ]
+    }
+  }
+}

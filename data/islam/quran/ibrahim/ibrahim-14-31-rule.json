@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ibrahim-14-31-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Tell believing servants to establish prayer and spend from their provision secretly and openly.",
+  "passages": [
+    {
+      "reference": "Ibrahim (14:31)",
+      "book": "Ibrahim",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Tell My bondmen who believe to establish worship and spend of that which We have given them, secretly and publicly, before a day cometh wherein there will be neither traffick nor befriending",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Dire aux serviteurs croyants d’accomplir la prière et de dépenser de ce qui leur est accordé en secret et ouvertement.",
+      "passages": [
+        {
+          "reference": "Abraham, la paix soit avec lui (14:31)",
+          "book": "Abraham, la paix soit avec lui",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Dis à Mes serviteurs qui ont cru, qu'ils accomplissent la Salât et qu'ils dépensent [dans le bien] en secret et en public de ce que Nous leur avons attribué, avant que vienne le jour où il n'y a ni rachat ni amitié.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/14:31",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ibrahim (14:31)"
+        }
+      ]
+    }
+  }
+}

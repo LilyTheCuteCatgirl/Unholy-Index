@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-proverbs-20-22-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Do not say that one will repay evil; wait for the LORD.",
+  "passages": [
+    {
+      "reference": "Proverbs 20:22",
+      "book": "Proverbs",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 Don’t say, “I will pay back evil.” Wait for the LORD, and he will save you.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Prov.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas dire que l’on rendra le mal ; attendre l’Éternel.",
+      "passages": [
+        {
+          "reference": "Proverbes 20:22",
+          "book": "Proverbes",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Ne dis pas: Je rendrai le mal. Espère en l'Eternel, et il te délivrera.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Prov.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Proverbs 20:22"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-22-7-9-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Disputes over entrusted property or theft are to be resolved as prescribed, with double restitution in the stated cases.",
+  "passages": [
+    {
+      "reference": "Exodus 22:7-9",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "7 “If a man delivers to his neighbor money or stuff to keep, and it is stolen out of the man’s house, if the thief is found, he shall pay double.\n8 If the thief isn’t found, then the master of the house shall come near to God, to find out whether or not he has put his hand on his neighbor’s goods.\n9 For every matter of trespass, whether it is for ox, for donkey, for sheep, for clothing, or for any kind of lost thing, about which one says, ‘This is mine,’ the cause of both parties shall come before God. He whom God condemns shall pay double to his neighbor.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Les litiges portant sur des biens confiés ou volés doivent être réglés selon la prescription, avec restitution au double dans les cas indiqués.",
+      "passages": [
+        {
+          "reference": "Exode 22:7-9",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "7 Si un homme donne à un autre de l'argent ou des objets à garder, et qu'on les vole dans la maison de ce dernier, le voleur fera une restitution au double, dans le cas où il serait trouvé.\n8 Si le voleur ne se trouve pas, le maître de la maison se présentera devant Dieu, pour déclarer qu'il n'a pas mis la main sur le bien de son prochain.\n9 Dans toute affaire frauduleuse concernant un boeuf, un âne, un agneau, un vêtement, ou un objet perdu, au sujet duquel on dira: C'est cela! -la cause des deux parties ira jusqu'à Dieu; celui que Dieu condamnera fera à son prochain une restitution au double.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 22:7-9"
+        }
+      ]
+    }
+  }
+}

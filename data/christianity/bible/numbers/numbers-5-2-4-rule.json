@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-numbers-5-2-4-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["obligation"],
+  "description": "Send those with the specified skin disease, discharge or corpse impurity outside the camp.",
+  "passages": [
+    {
+      "reference": "Numbers 5:2-4",
+      "book": "Numbers",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "2 “Command the children of Israel that they put out of the camp every leper, everyone who has a discharge, and whoever is unclean by a corpse.\n3 You shall put both male and female outside of the camp so that they don’t defile their camp, in the midst of which I dwell.”\n4 The children of Israel did so, and put them outside of the camp; as the LORD spoke to Moses, so the children of Israel did.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Num.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Faire sortir du camp ceux qui présentent l’affection cutanée, l’écoulement ou l’impureté due à un mort précisés.",
+      "passages": [
+        {
+          "reference": "Nombres 5:2-4",
+          "book": "Nombres",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "2 Ordonne aux enfants d'Israël de renvoyer du camp tout lépreux, et quiconque a une gonorrhée ou est souillé par un mort.\n3 Hommes ou femmes, vous les renverrez, vous les renverrez hors du camp, afin qu'ils ne souillent pas le camp au milieu duquel j'ai ma demeure.\n4 Les enfants d'Israël firent ainsi, et ils les renvoyèrent hors du camp; comme l'Eternel l'avait ordonné à Moïse, ainsi firent les enfants d'Israël.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Num.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Numbers 5:2-4"
+        }
+      ]
+    }
+  }
+}

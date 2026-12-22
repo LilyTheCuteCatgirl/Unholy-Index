@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-leviticus-25-35-38-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation"],
+  "description": "Support an impoverished brother and do not take interest or profit from him.",
+  "passages": [
+    {
+      "reference": "Leviticus 25:35-38",
+      "book": "Leviticus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "35 “‘If your brother has become poor, and his hand can’t support himself among you, then you shall uphold him. He shall live with you like an alien and a temporary resident.\n36 Take no interest from him or profit; but fear your God, that your brother may live among you.\n37 You shall not lend him your money at interest, nor give him your food for profit.\n38 I am the LORD your God, who brought you out of the land of Egypt, to give you the land of Canaan, and to be your God.",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Lev.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Soutenir un frère appauvri et ne pas prendre de lui d’intérêt ni de profit.",
+      "passages": [
+        {
+          "reference": "Lévitique 25:35-38",
+          "book": "Lévitique",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "35 Si ton frère devient pauvre, et que sa main fléchisse près de toi, tu le soutiendras; tu feras de même pour celui qui est étranger et qui demeure dans le pays, afin qu'il vive avec toi.\n36 Tu ne tireras de lui ni intérêt ni usure, tu craindras ton Dieu, et ton frère vivra avec toi.\n37 Tu ne lui prêteras point ton argent à intérêt, et tu ne lui prêteras point tes vivres à usure.\n38 Je suis l'Eternel, ton Dieu, qui vous ai fait sortir du pays d'Egypte, pour vous donner le pays de Canaan, pour être votre Dieu.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Lev.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Leviticus 25:35-38"
+        }
+      ]
+    }
+  }
+}

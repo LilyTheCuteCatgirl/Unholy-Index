@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-exodus-16-23-26-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["prohibition", "obligation", "permission"],
+  "description": "Prepare manna before the Sabbath and keep the remainder overnight; no manna is to be gathered on the seventh day.",
+  "passages": [
+    {
+      "reference": "Exodus 16:23-26",
+      "book": "Exodus",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "23 He said to them, “This is that which the LORD has spoken, ‘Tomorrow is a solemn rest, a holy Sabbath to the LORD. Bake that which you want to bake, and boil that which you want to boil; and all that remains over lay up for yourselves to be kept until the morning.’”\n24 They laid it up until the morning, as Moses ordered, and it didn’t become foul, and there were no worms in it.\n25 Moses said, “Eat that today, for today is a Sabbath to the LORD. Today you shall not find it in the field.\n26 Six days you shall gather it, but on the seventh day is the Sabbath. In it there shall be none.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/Exod.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Préparer la manne avant le sabbat et garder le reste jusqu’au lendemain ; ne pas en ramasser le septième jour.",
+      "passages": [
+        {
+          "reference": "Exode 16:23-26",
+          "book": "Exode",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "23 Et Moïse leur dit: C'est ce que l'Eternel a ordonné. Demain est le jour du repos, le sabbat consacré à l'Eternel; faites cuire ce que vous avez à faire cuire, faites bouillir ce que vous avez à faire bouillir, et mettez en réserve jusqu'au matin tout ce qui restera.\n24 Ils le laissèrent jusqu'au matin, comme Moïse l'avait ordonné; et cela ne devint point infect, et il ne s'y mit point de vers.\n25 Moïse dit: Mangez-le aujourd'hui, car c'est le jour du sabbat; aujourd'hui vous n'en trouverez point dans la campagne.\n26 Pendant six jours vous en ramasserez; mais le septième jour, qui est le sabbat, il n'y en aura point.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/Exod.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "Exodus 16:23-26"
+        }
+      ]
+    }
+  }
+}

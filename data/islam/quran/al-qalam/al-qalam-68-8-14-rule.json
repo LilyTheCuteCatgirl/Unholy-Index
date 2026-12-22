@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-al-qalam-68-8-14-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["prohibition"],
+  "description": "Do not obey deniers or the person described by the listed vices.",
+  "passages": [
+    {
+      "reference": "Al-Qalam (68:8-14)",
+      "book": "Al-Qalam",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "8 Therefor obey not thou the rejecters\n9 Who would have had thee compromise, that they may compromise\n10 Neither obey thou each feeble oath-monger\n11 Detracter, spreader abroad of slanders\n12 Hinderer of the good, transgressor, malefactor\n13 Greedy therewithal, intrusive\n14 It is because he is possessed of wealth and children",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Ne pas obéir aux négateurs ni à la personne décrite par les vices énumérés.",
+      "passages": [
+        {
+          "reference": "La plume (68:8-14)",
+          "book": "La plume",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "8 N'obéis pas à ceux qui crient au mensonge,\n9 Ils aimeraient bien que tu transiges avec eux afin qu'ils transigent avec toi.\n10 Et n'obéis à aucun grand jureur, méprisable,\n11 grand diffamateur, grand colporteur de médisance,\n12 grand empêcheur du bien, transgresseur, grand pécheur,\n13 au cœur dur, et en plus de cela bâtard.\n14 Même s'il est doté de richesses et (de nombreux) enfants.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/68:8",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Al-Qalam (68:8-14)"
+        }
+      ]
+    }
+  }
+}

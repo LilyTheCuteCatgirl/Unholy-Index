@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-at-tur-52-48-49-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Wait patiently for the Lord's judgment and glorify him at the stated times.",
+  "passages": [
+    {
+      "reference": "At-Tur (52:48-49)",
+      "book": "At-Tur",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "48 So wait patiently (O Muhammad) for thy Lord's decree, for surely thou art in Our sight; and hymn the praise of thy Lord when thou uprisest\n49 And in the night-time also hymn His praise, and at the setting of the stars",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Patienter jusqu’au jugement du Seigneur et Le glorifier aux moments indiqués.",
+      "passages": [
+        {
+          "reference": "Le mont Sinaï (52:48-49)",
+          "book": "Le mont Sinaï",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "48 Et supporte patiemment la décision de ton Seigneur. Car en vérité, tu es sous Nos yeux. Et célèbre la gloire de ton Seigneur quand tu te lèves;\n49 Glorifie-Le une partie de la nuit et au déclin des étoiles.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/52:48",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "At-Tur (52:48-49)"
+        }
+      ]
+    }
+  }
+}

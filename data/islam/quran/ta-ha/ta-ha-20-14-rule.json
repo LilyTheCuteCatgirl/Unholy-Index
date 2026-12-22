@@ -1,0 +1,49 @@
+{
+  "id": "islam-quran-ta-ha-20-14-rule",
+  "type": "rule",
+  "religion": "islam",
+  "categories": ["obligation"],
+  "description": "Worship Allah and establish prayer for his remembrance.",
+  "passages": [
+    {
+      "reference": "Ta-Ha (20:14)",
+      "book": "Ta-Ha",
+      "work": "Quran",
+      "version": "Pickthall (1930)",
+      "text": "Lo! I, even I, am Allah, There is no Allah save Me. So serve Me and establish worship for My remembrance",
+      "sources": [
+        {
+          "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/extra/english_pickthall.json",
+          "label": "Pickthall (1930)"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "Adorer Allah et accomplir la prière pour Son rappel.",
+      "passages": [
+        {
+          "reference": "Ta ha (20:14)",
+          "book": "Ta ha",
+          "work": "Coran",
+          "version": "Muhammad Hamidullah · Tanzil (2011)",
+          "text": "Certes, c'est Moi Allah: point de divinité que Moi. Adore-Moi donc et accomplis la Salât pour te souvenir de Moi.",
+          "sources": [
+            {
+              "url": "https://tanzil.net/#trans/fr.hamidullah/20:14",
+              "label": "Muhammad Hamidullah · Tanzil (2011)"
+            },
+            {
+              "url": "https://tanzil.net/trans/",
+              "label": "Tanzil · édition et conditions d’utilisation"
+            }
+          ],
+          "license": "Droits de redistribution à vérifier ; Tanzil : usage non commercial",
+          "originalReference": "Ta-Ha (20:14)"
+        }
+      ]
+    }
+  }
+}

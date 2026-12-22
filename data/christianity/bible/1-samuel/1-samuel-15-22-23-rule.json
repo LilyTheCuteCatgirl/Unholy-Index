@@ -1,0 +1,45 @@
+{
+  "id": "christianity-bible-1-samuel-15-22-23-rule",
+  "type": "rule",
+  "religion": "christianity",
+  "categories": ["not-recommended"],
+  "description": "Obedience is stated to be better than sacrifice and listening better than the fat of rams.",
+  "passages": [
+    {
+      "reference": "1 Samuel 15:22-23",
+      "book": "1 Samuel",
+      "work": "Bible",
+      "version": "WEB",
+      "text": "22 Samuel said, “Has the LORD as great delight in burnt offerings and sacrifices, as in obeying the LORD’s voice? Behold, to obey is better than sacrifice, and to listen than the fat of rams.\n23 For rebellion is as the sin of witchcraft, and stubbornness is as idolatry and teraphim. Because you have rejected the LORD’s word, he has also rejected you from being king.”",
+      "sources": [
+        {
+          "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/en/web/books/1Sam.json",
+          "label": "World English Bible — source text"
+        }
+      ],
+      "license": "Public domain"
+    }
+  ],
+  "translations": {
+    "fr": {
+      "description": "L’obéissance est présentée comme préférable au sacrifice et l’écoute à la graisse des béliers.",
+      "passages": [
+        {
+          "reference": "1 Samuel 15:22-23",
+          "book": "1 Samuel",
+          "work": "Bible",
+          "version": "LSG 1910",
+          "text": "22 Samuel dit: L'Eternel trouve-t-il du plaisir dans les holocaustes et les sacrifices, comme dans l'obéissance à la voix de l'Eternel? Voici, l'obéissance vaut mieux que les sacrifices, et l'observation de sa parole vaut mieux que la graisse des béliers.\n23 Car la désobéissance est aussi coupable que la divination, et la résistance ne l'est pas moins que l'idolâtrie et les théraphim. Puisque tu as rejeté la parole de l'Eternel, il te rejette aussi comme roi.",
+          "sources": [
+            {
+              "url": "https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/fr/lsg/books/1Sam.json",
+              "label": "Louis Segond 1910 — texte source"
+            }
+          ],
+          "license": "Public domain (Louis Segond 1910)",
+          "originalReference": "1 Samuel 15:22-23"
+        }
+      ]
+    }
+  }
+}
